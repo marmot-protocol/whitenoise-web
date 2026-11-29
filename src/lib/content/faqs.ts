@@ -17,7 +17,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Is White Noise free?",
                 featured: true,
-                answer: "Yes. White Noise is free to download and open source. Running your own relay or choosing a paid relay service can have separate costs, but you do not need to run a server to get started.",
+                answer: "Yes, in both senses. The app is completely free to use. It is also free and open-source software, so anyone can read, change and share the code. The White Noise apps use the AGPL-3.0 license, and the Marmot protocol and MDK library that other apps build on use the permissive MIT license.",
             },
             {
                 question: "Who pays for White Noise?",
@@ -51,7 +51,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             },
             {
                 question: "Can I use the same identity on multiple devices?",
-                answer: "Linked-device support is still being developed in the Marmot protocol. Importing the same identity key on another device does not by itself transfer your conversations or their encryption state. Do not rely on a second installation as a synchronized backup of your chats.",
+                answer: "You can sign in with the same private key on another phone, and your profile comes with you. Chats and group membership stay on the device where they started, so members need to invite you again on the new one. Linked devices that sync your chats are in development in the Marmot protocol.",
                 link: {
                     label: "Read about multi-device development",
                     href: "/docs/marmot/ideas/multi-device.md",
@@ -79,7 +79,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             },
             {
                 question: "What happens if I lose my phone or private key?",
-                answer: "White Noise cannot reset or recover your private key for you. Keep a secure backup of your identity key, but remember that the key alone is not a backup of your message history. If a device or key is stolen, treat that identity as compromised and tell your contacts through another trusted channel. Encryption cannot erase messages already stored on the stolen device.",
+                answer: "Back up your private key (nsec) before you change or lose a phone. It’s how you sign in as yourself again, and only you hold it, so White Noise can’t recover it for you. The key restores your profile, not your chats: message history stays on the old device, so ask group members to invite you again. If a phone or key is stolen, tell your contacts through another channel and stop using that profile.",
             },
             {
                 question: "What information does White Noise collect?",
@@ -103,7 +103,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Can I choose my relays or run my own?",
                 answer: "Yes. White Noise lets you configure relays, and you can run a compatible Nostr relay yourself. People in a conversation need a shared way to exchange messages, so relay choices must work for the group. Operating your own relay gives you control over that server, but does not give you control over copies held elsewhere.",
-                link: { label: "Explore the protocol and tools", href: "/build" },
+                link: { label: "Change your relays", href: "/docs/settings/relays" },
             },
             {
                 question: "What if I can’t connect?",
@@ -126,7 +126,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Which agents can I connect?",
                 featured: true,
-                answer: "MDK provides integrations for Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi, and Goose. Run the connector alongside your existing agent on a supported Mac or Linux computer, add its White Noise identity, and invite it to a conversation. The setup guide covers installation and which accounts are allowed to message it.",
+                answer: "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi and Goose. Your agent keeps working on your own Mac or Linux computer, with its usual tools and accounts, and you message it from White Noise on your phone. Paste a setup prompt into your agent, approve the install, then add the agent’s public key in New Message. The setup guide covers which accounts can message it.",
                 link: { label: "Connect your agent", href: guideInfo.agents.path },
             },
             {

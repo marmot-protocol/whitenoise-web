@@ -20,7 +20,7 @@ export const guideInfo = {
         path: "/build",
         navigationLabel: "Developer guide sections",
         description:
-            "Build a messaging client with Marmot. Choose a library, understand the basics, and explore the code.",
+            "Add end-to-end encrypted group chat to your app, with Nostr identities and no phone number. Choose a library, learn the basics and explore the code.",
     },
     marmot: {
         title: "Marmot Protocol",

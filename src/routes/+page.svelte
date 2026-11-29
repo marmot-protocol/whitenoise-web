@@ -59,7 +59,7 @@ const schema = {
     </div>
     <Testimonials />
     <section class="faq-section" id="faqs">
-        <h2>Few things<br />you might ask.</h2>
+        <h2>A few things<br />you might ask.</h2>
         <div>
             <div class="faq-items">
                 {#each homepageFaqs as faq}

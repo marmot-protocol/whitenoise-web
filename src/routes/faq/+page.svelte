@@ -15,7 +15,7 @@ import { faqGroups, faqSchema } from "#lib/content/faqs.js";
 />
 <JsonLd schema={faqSchema(faqGroups.flatMap((group) => group.items))} />
 <div class="site-width faq-page">
-    <PageIntro title="Frequently asked questions." description="Getting started, keeping conversations private, and making White Noise your own." />
+    <PageIntro title="Frequently asked questions." description="Getting started, privacy, groups, relays and connecting your own AI agent." />
     <div class="faq-groups">
         {#each faqGroups as group}
             <section class="faq-group" id={`faq-${group.id}`} aria-labelledby={`faq-heading-${group.id}`}>

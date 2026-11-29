@@ -5,10 +5,12 @@ import PageIntro from "#lib/components/site/PageIntro.svelte";
 import PageMeta from "#lib/components/site/PageMeta.svelte";
 import Action from "#lib/components/system/Action.svelte";
 import Grid from "#lib/components/system/Grid.svelte";
+import Text from "#lib/components/system/Text.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
 
 const options: {
     name: string;
+    requires: string;
     setup: string;
     downloads: {
         label: string;
@@ -18,6 +20,7 @@ const options: {
 }[] = [
     {
         name: "iPhone",
+        requires: "Requires iOS 18 or newer.",
         setup: "/docs/get-started/install/ios",
         downloads: [
             {
@@ -28,6 +31,7 @@ const options: {
     },
     {
         name: "Android",
+        requires: "Requires Android 11 or newer.",
         setup: "/docs/get-started/install/android",
         downloads: [
             {
@@ -64,7 +68,7 @@ const schema = {
 
 <PageMeta
     title="Download"
-    description="Download White Noise for iPhone and Android."
+    description="Get White Noise free for iPhone from the App Store, or for Android from Zapstore, Google Play or GitHub. No phone number or email required."
     path="/download"
 />
 
@@ -78,6 +82,7 @@ const schema = {
         {#each options as option}
             <section class="download-option">
                 <h2>{option.name}</h2>
+                <Text role="small" tone="muted">{option.requires}</Text>
                 <div class="download-actions">
                     {#each option.downloads as download}
                         <Action

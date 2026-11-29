@@ -20,9 +20,9 @@ export const homepageFeatures: HomepageFeature[] = [
         },
     },
     {
-        title: ["Choose how", "people know you."],
+        title: ["Separate profiles", "for friends and work."],
         description:
-            "Pick a name and start chatting. You can keep one profile for friends and another for work, and switch between them in Settings. Share a profile with a link or QR code. Profiles are public, so a nickname works fine.",
+            "Pick a name and start chatting. Keep one profile for friends and another for work, and switch between them. Share each one with a link or QR code.",
         artwork: "identity-balloon",
     },
     {

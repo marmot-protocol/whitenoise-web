@@ -43,7 +43,10 @@ const schema = {
 <JsonLd {schema} />
 <div class="site-width">
     <div class="contribute-hero">
-        <PageIntro title="Good things are built together." />
+        <PageIntro
+            title="Good things are built together."
+            description="White Noise is open source and backed by a nonprofit. Write code, test releases, translate the app or donate."
+        />
         <Artwork name="children-plant" />
     </div>
     <Grid class="contribution-list">
@@ -58,9 +61,9 @@ const schema = {
         <header class="donation-intro">
             <Text as="h2" role="section">Support the work.</Text>
             <Text role="body" tone="muted">
-                Building a private messenger takes ongoing care: writing and reviewing code,
-                testing releases, fixing bugs, and making the app easier to use. Your donation
-                supports the people doing that work and the continued development of White Noise.
+                Donations go to the Internet Privacy Foundation, the nonprofit behind White Noise.
+                They pay for writing and reviewing code, testing releases, fixing bugs and making
+                the app easier to use.
             </Text>
         </header>
         <Action href="https://ipf.dev/donate/" label="Donate" icon="external" external />
