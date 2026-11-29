@@ -17,7 +17,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Is White Noise free?",
                 featured: true,
-                answer: "Yes. White Noise is free to download and open source. Running your own relay or choosing a paid relay service can have separate costs, but you do not need to run a server to get started.",
+                answer: "Yes, in both senses. The app is completely free to use. It is also free and open-source software, so anyone can read, change and share the code. The White Noise apps use the AGPL-3.0 license, and the Marmot protocol and MDK library that other apps build on use the permissive MIT license.",
             },
             {
                 question: "Who pays for White Noise?",
@@ -32,12 +32,26 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
                 link: { label: "See download options", href: "/download" },
             },
             {
-                question: "How do I find and add someone?",
-                answer: "Exchange White Noise profiles using a profile link, QR code, or public key, then start a conversation in the app. Your public key identifies you and is safe to share. Your private key controls your identity: keep it secret and never send it to a contact.",
+                question: "How do I start or join a chat?",
+                featured: true,
+                answer: "To start a chat, use the other person’s profile link or QR code. If a friend sent you a download link, set up White Noise and send them your public profile link. Open their invitation in Chats and tap Accept.",
+                link: { label: "See how to start a chat", href: "/download#first-message" },
+            },
+            {
+                question: "What if my invitation didn’t arrive?",
+                answer: "Open White Noise while online and check Chats. If it’s missing, give the sender your public profile link so they can check they invited the right profile. If you use the same profile on another device or in a compatible app, check there too.",
+                link: {
+                    label: "Troubleshoot a chat invitation",
+                    href: "/docs/troubleshooting/invitations",
+                },
+            },
+            {
+                question: "Do I need a Nostr account?",
+                answer: "No. You can create a profile directly in White Noise. If you already have a Nostr account, you can sign in with it. Your chats from other apps stay where they are. Share your public profile link with contacts and keep your private sign-in key secret.",
             },
             {
                 question: "Can I use the same identity on multiple devices?",
-                answer: "Linked-device support is still being developed in the Marmot protocol. Importing the same identity key on another device does not by itself transfer your conversations or their encryption state. Do not rely on a second installation as a synchronized backup of your chats.",
+                answer: "You can sign in with the same private key on another phone, and your profile comes with you. Chats and group membership stay on the device where they started, so members need to invite you again on the new one. Linked devices that sync your chats are in development in the Marmot protocol.",
                 link: {
                     label: "Read about multi-device development",
                     href: "/docs/marmot/ideas/multi-device.md",
@@ -52,11 +66,11 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Who can read my messages?",
                 featured: true,
-                answer: "Messages are end-to-end encrypted for the participants in your conversation. White Noise and the relays carrying those messages cannot read their content. Participants can still copy or share what they receive, and someone with access to an unlocked or compromised device may be able to read messages on it.",
+                answer: "Only the people in the chat. Messages, photos and files are end-to-end encrypted on the sender’s device and decrypted on each participant’s device. The relays and media servers that deliver them hold only encrypted copies. People in the chat can still copy or share what they receive, an AI agent in the chat may pass messages to its model provider, and anyone with your unlocked or compromised device may be able to read messages on it.",
             },
             {
-                question: "Does using White Noise make me anonymous?",
-                answer: "No phone number or email is required, but that is not a guarantee of anonymity. Your public profile, the information you share, and network information such as your IP address can reveal things about you. You can choose a display name, including a pseudonym, while deciding what to share with others.",
+                question: "What can other people see about me?",
+                answer: "Your profile name, photo and bio are public, so choose what you’re comfortable sharing. A nickname works fine. White Noise never asks for your phone number or email, so it can’t show them to anyone. Relay operators can see network details such as your IP address, and what you share in chats can reveal things about you.",
             },
             {
                 question: "Where are my messages and files stored?",
@@ -65,7 +79,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             },
             {
                 question: "What happens if I lose my phone or private key?",
-                answer: "White Noise cannot reset or recover your private key for you. Keep a secure backup of your identity key, but remember that the key alone is not a backup of your message history. If a device or key is stolen, treat that identity as compromised and tell your contacts through another trusted channel. Encryption cannot erase messages already stored on the stolen device.",
+                answer: "Back up your private key (nsec) before you change or lose a phone. It’s how you sign in as yourself again, and only you hold it, so White Noise can’t recover it for you. The key restores your profile, not your chats: message history stays on the old device, so ask group members to invite you again. If a phone or key is stolen, tell your contacts through another channel and stop using that profile.",
             },
             {
                 question: "What information does White Noise collect?",
@@ -89,11 +103,15 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Can I choose my relays or run my own?",
                 answer: "Yes. White Noise lets you configure relays, and you can run a compatible Nostr relay yourself. People in a conversation need a shared way to exchange messages, so relay choices must work for the group. Operating your own relay gives you control over that server, but does not give you control over copies held elsewhere.",
-                link: { label: "Explore the protocol and tools", href: "/build" },
+                link: { label: "Change your relays", href: "/docs/settings/relays" },
             },
             {
-                question: "Can White Noise be blocked?",
-                answer: "Yes. A network provider or government can block particular servers or restrict internet access. Independent relays reduce reliance on one operator and can provide alternative routes, but White Noise cannot guarantee connectivity. Encryption protects message content; it does not make network traffic invisible or impossible to block.",
+                question: "What if I can’t connect?",
+                answer: "First check that your phone is online, then follow the connection guide. A chat can use several relays, so one unreachable server doesn’t stop it. White Noise still needs a working internet connection and cannot guarantee connectivity.",
+                link: {
+                    label: "Troubleshoot your connection",
+                    href: "/docs/troubleshooting/connection",
+                },
             },
             {
                 question: "What can group admins do?",
@@ -108,7 +126,7 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Which agents can I connect?",
                 featured: true,
-                answer: "MDK provides integrations for Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi, and Goose. Run the connector alongside your existing agent on a supported Mac or Linux computer, add its White Noise identity, and invite it to a conversation. The setup guide covers installation and which accounts are allowed to message it.",
+                answer: "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi and Goose. Your agent keeps working on your own Mac or Linux computer, with its usual tools and accounts, and you message it from White Noise on your phone. Paste a setup prompt into your agent, approve the install, then add the agent’s public key in New Message. The setup guide covers which accounts can message it.",
                 link: { label: "Connect your agent", href: guideInfo.agents.path },
             },
             {

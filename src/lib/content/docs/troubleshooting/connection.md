@@ -2,7 +2,7 @@
 
 **Outcome:** White Noise reaches relays again, so messages can send and arrive.
 
-White Noise cannot guarantee connectivity. Network providers and governments can block servers or restrict internet access. Encryption protects message content, but relay operators can still see connection details such as your IP address.
+Most connection problems come from the device’s network, a VPN or proxy, or an unreachable relay. The steps below check each one. Encryption protects your messages on any network, but relay operators can still see connection details such as your IP address.
 
 ## Diagnose
 

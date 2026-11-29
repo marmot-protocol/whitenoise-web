@@ -12,7 +12,7 @@ export const homepageFeatures: HomepageFeature[] = [
     {
         title: ["Private messages.", "Private groups."],
         description:
-            "Talk one to one or bring a group together. Every message is end-to-end encrypted with MLS, an open internet standard built for group chat. Only the people in the conversation can read it. Even White Noise can’t.",
+            "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your phone, so only the people in the chat can read it.",
         artwork: "conversation",
         link: {
             label: "Why privacy matters",
@@ -20,15 +20,15 @@ export const homepageFeatures: HomepageFeature[] = [
         },
     },
     {
-        title: ["No phone number.", "No email."],
+        title: ["Separate profiles", "for friends and work."],
         description:
-            "Choose a name and start. White Noise doesn’t ask for a phone number, email address or real name. Create as many identities as you like: one for friends, one for work, a new one for people you’ve just met. You decide how you’re known.",
+            "Pick a name and start chatting. Keep one profile for friends and another for work, and switch between them. Share each one with a link or QR code.",
         artwork: "identity-balloon",
     },
     {
-        title: ["All your AI", "in a single app"],
+        title: ["Message your AI agent."],
         description:
-            "An agent is just another contact. Seven work today: Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi and Goose. Run the connector next to your agent on a Mac or Linux computer, then message it from your phone. It sits in the same list as everyone else, and it’s useful before any of your friends join.",
+            "Give your agent its next task or check its progress while you’re away from your desk. Connect Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi or Goose running on your Mac or Linux computer. It appears in your chat list like any other contact.",
         artwork: "agent-contact",
         id: "agents",
         link: {
@@ -39,13 +39,13 @@ export const homepageFeatures: HomepageFeature[] = [
     {
         title: ["No central server."],
         description:
-            "White Noise delivers messages through independent servers called relays. You choose which ones to use, and your identity and contacts stay yours when you change them. A conversation can use several relays, so others can keep carrying messages if one goes offline. You can even run your own.",
+            "Your chats don’t depend on one company’s servers. Messages travel through independent servers called relays, and a chat can use several, so the others keep delivering if one goes offline. You choose your relays, and your profile and contacts stay yours when you switch. You can even run your own.",
         artwork: "network-flower",
     },
     {
         title: ["We can’t lock you in."],
         description:
-            "White Noise is built on Marmot, an open messaging protocol anyone can build on without asking permission. That means other developers can create compatible apps, giving you more choice in how you connect.",
+            "Your profile isn’t tied to our app. White Noise is built on Marmot, an open messaging protocol any developer can use, so other apps can be built to chat with White Noise.",
         artwork: "band",
         id: "interoperability",
         link: {
@@ -56,7 +56,7 @@ export const homepageFeatures: HomepageFeature[] = [
     {
         title: ["Open source.", "Open standards."],
         description:
-            "White Noise’s code is open for anyone to inspect, improve, or build on. You don’t have to take our word for how it works. Developers can check the code, help fix problems, or use it to create something of their own. Open standards let others build apps that work with it.",
+            "You don’t have to take our word for how White Noise protects your chats. The code is public, so anyone can inspect it, help fix problems or build on it. The encryption follows MLS, an open internet standard for group messaging.",
         artwork: "children-plant",
         link: {
             label: "Explore the code",
@@ -66,7 +66,7 @@ export const homepageFeatures: HomepageFeature[] = [
     {
         title: ["Built with", "the community."],
         description:
-            "Help make White Noise better. Share feedback, test new releases, translate, or contribute code and design. You don’t need to be a developer to make a difference. Simply telling us what feels confusing or what you wish worked better is a good place to start.",
+            "Help shape the app you use. Tell us what feels confusing or what you wish worked better, test new releases, translate, or contribute code and design. You don’t need to be a developer to make a difference.",
         artwork: "smith-chain",
         link: {
             label: "Get involved",
