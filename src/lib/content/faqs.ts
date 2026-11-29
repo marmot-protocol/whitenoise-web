@@ -66,11 +66,11 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
             {
                 question: "Who can read my messages?",
                 featured: true,
-                answer: "The app decrypts messages on participants’ devices. Delivery servers handle encrypted copies. Participants can still copy or share what they receive. Someone with access to an unlocked or compromised device may be able to read messages there.",
+                answer: "Only the people in the chat. Messages, photos and files are end-to-end encrypted on the sender’s device and decrypted on each participant’s device. The relays and media servers that deliver them hold only encrypted copies. People in the chat can still copy or share what they receive, an AI agent in the chat may pass messages to its model provider, and anyone with your unlocked or compromised device may be able to read messages on it.",
             },
             {
-                question: "Does using White Noise make me anonymous?",
-                answer: "No phone number or email is required, but that is not a guarantee of anonymity. Your public profile, the information you share, and network information such as your IP address can reveal things about you. You can choose a display name, including a pseudonym, while deciding what to share with others.",
+                question: "What can other people see about me?",
+                answer: "Your profile name, photo and bio are public, so choose what you’re comfortable sharing. A nickname works fine. White Noise never asks for your phone number or email, so it can’t show them to anyone. Relay operators can see network details such as your IP address, and what you share in chats can reveal things about you.",
             },
             {
                 question: "Where are my messages and files stored?",
@@ -106,8 +106,12 @@ export const faqGroups: { id: string; title: string; items: Faq[] }[] = [
                 link: { label: "Explore the protocol and tools", href: "/build" },
             },
             {
-                question: "Can White Noise be blocked?",
-                answer: "Yes. A network provider or government can block particular servers or restrict internet access. Independent relays reduce reliance on one operator and can provide alternative routes, but White Noise cannot guarantee connectivity. Encryption protects message content; it does not make network traffic invisible or impossible to block.",
+                question: "What if I can’t connect?",
+                answer: "First check that your phone is online, then follow the connection guide. A chat can use several relays, so one unreachable server doesn’t stop it. White Noise still needs a working internet connection and cannot guarantee connectivity.",
+                link: {
+                    label: "Troubleshoot your connection",
+                    href: "/docs/troubleshooting/connection",
+                },
             },
             {
                 question: "What can group admins do?",

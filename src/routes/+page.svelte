@@ -27,7 +27,7 @@ const schema = {
 <PageMeta
     title="White Noise | Private chat without a phone number"
     site=""
-    description="Message one person or start a private group chat. White Noise is free and open source. No phone number or email required."
+    description="End-to-end encrypted messages, photos and voice messages with one person or a whole group. White Noise is free and open source. No phone number or email required."
     path="/"
 />
 <JsonLd {schema} /><JsonLd schema={faqSchema(homepageFaqs)} />

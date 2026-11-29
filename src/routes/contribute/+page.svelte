@@ -13,14 +13,14 @@ const ways = [
     {
         title: "Build with us.",
         description:
-            "Fix an app bug, improve the Marmot libraries, or build your own messaging app.",
+            "Fix an app bug, improve the Marmot libraries, or build your own app that works with White Noise.",
         label: "For developers",
         href: "/build",
     },
     {
         title: "Join the community.",
         description:
-            "Test a release, share feedback, translate the app, or help with design and writing.",
+            "Test a release, share feedback, translate the app, or help with design and writing. No coding needed.",
         label: "Join on Signal",
         href: "https://signal.group/#CjQKICPlUduq29DjYD_EJQEBwu1EcEMR5QMZqcMlde026LBaEhCGS-kIM7uhNqtwtby57yQ1",
     },

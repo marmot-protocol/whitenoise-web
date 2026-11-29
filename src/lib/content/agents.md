@@ -2,7 +2,7 @@
 
 ## Getting started
 
-Your agent can install the connector after you approve the changes. The agent keeps running on your computer with the tools and accounts you’ve set up.
+Message your agent from your phone while it keeps working on your computer, with the tools and accounts you’ve already set up. Your agent can install the connector itself after you approve the changes.
 
 You’ll need White Noise on your phone, a working agent runtime on your Mac or Linux computer, and your White Noise account’s public key (`npub`).
 
