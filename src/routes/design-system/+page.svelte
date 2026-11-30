@@ -12,23 +12,20 @@ import Surface from "#lib/components/system/Surface.svelte";
 import Text from "#lib/components/system/Text.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
 import { type IconName, iconMeanings, icons } from "#lib/design-system/icons.js";
-import {
-    breakpoints,
-    contrastRatio,
-    describeValue,
-    pixels,
-    tokenById,
-    tokens,
-} from "#lib/design-system/tokens.js";
-import { type TextRole, textRoles, typography } from "#lib/design-system/typography.js";
+import { breakpoints } from "#lib/design-system/runtime.js";
+import type { TextRole } from "#lib/design-system/typography.js";
 import "#lib/design-system/reference.css";
+import type { PageProps } from "./$types";
 
+let { data }: PageProps = $props();
+const { tokens, typography, textRoles, contrastPairs } = $derived(data);
+const tokenById = $derived(Object.fromEntries(tokens.map((token) => [token.id, token])));
 let query = $state("");
 let category = $state("All");
 let showReviewOnly = $state(false);
 let guides = $state(true);
 let actionFeedback = $state("");
-const categories = ["All", ...new Set(tokens.map((t) => t.category))];
+const categories = $derived(["All", ...new Set(tokens.map((t) => t.category))]);
 const filtered = $derived(
     tokens.filter(
         (t) =>
@@ -39,11 +36,13 @@ const filtered = $derived(
                 .includes(query.toLowerCase())
     )
 );
-const colors = tokens.filter((t) => t.category === "Color");
-const spacing = tokens
-    .filter((t) => t.category === "Spacing" && t.status === "established")
-    .sort((a, b) => Number.parseFloat(a.value) - Number.parseFloat(b.value));
-const rhythm = tokens.filter((t) => t.category === "Rhythm");
+const colors = $derived(tokens.filter((t) => t.category === "Color"));
+const spacing = $derived(
+    tokens
+        .filter((t) => t.category === "Spacing" && t.status === "established")
+        .sort((a, b) => Number.parseFloat(a.value) - Number.parseFloat(b.value))
+);
+const rhythm = $derived(tokens.filter((t) => t.category === "Rhythm"));
 const specimens: { role: TextRole; title: string; sample: string; use: string }[] = [
     {
         role: "display",
@@ -110,6 +109,15 @@ const artNames = [
     "children-plant",
     "smith-chain",
 ] as const;
+function pixels(id: string) {
+    const value = tokenById[id].value;
+    return Number.parseFloat(value) * (value.endsWith("rem") ? 16 : 1);
+}
+
+function describeValue(value: string) {
+    return value.replace(/var\(--([\w-]+)\)/g, (_, id: string) => tokenById[id]?.value ?? id);
+}
+
 function recipeFor(role: TextRole) {
     return typography.filter((recipe) =>
         recipe.selectors
@@ -152,8 +160,8 @@ function recipeFor(role: TextRole) {
         <h3 class="ds-subtitle">Text contrast</h3>
         <div class="ds-table-wrap"><table class="ds-table"><caption>Computed from the token values. AA requires 4.5:1 for normal text or 3:1 for large text.</caption>
             <thead><tr><th>Pair</th><th>Light</th><th>Dark</th><th>Current use</th></tr></thead><tbody>
-                {#each [["color-ink", "color-paper", "Primary text"], ["color-muted", "color-paper", "Supporting text"], ["color-muted", "color-surface", "Addresses on gray"], ["color-muted", "color-paper", "Signed-event links"], ["color-hero-muted", "color-paper", "Hero tagline — accepted contrast exception"], ["color-inverse-muted", "color-inverse-surface", "Copyright"]] as [front, back, use]}
-                    <tr><td>{front} / {back}</td><td>{contrastRatio(tokenById[front].value, tokenById[back].value).toFixed(2)}:1</td><td>{contrastRatio(tokenById[front].darkValue ?? tokenById[front].value, tokenById[back].darkValue ?? tokenById[back].value).toFixed(2)}:1</td><td>{use}</td></tr>
+                {#each contrastPairs as { front, back, use, light, dark }}
+                    <tr><td>{front} / {back}</td><td>{light}:1</td><td>{dark}:1</td><td>{use}</td></tr>
                 {/each}
             </tbody></table></div>
     </section>

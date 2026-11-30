@@ -49,7 +49,7 @@ onMount(() => {
         stop();
         const left =
             nextPair.getBoundingClientRect().left - openingPair.getBoundingClientRect().left;
-        rail.scrollTo({ left, behavior: "smooth" });
+        rail.scrollTo({ left, behavior: "instant" });
     };
 
     function schedule() {

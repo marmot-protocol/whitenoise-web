@@ -46,15 +46,6 @@ export function contrastRatio(foreground: string, background: string) {
     return (values[0] + 0.05) / (values[1] + 0.05);
 }
 
-/** Numeric documentation is derived from tokens at the default 16px root. */
-export function pixels(id: string) {
-    const value = tokenById[id].value;
-    return Number.parseFloat(value) * (value.endsWith("rem") ? 16 : 1);
-}
-export function describeValue(value: string): string {
-    return value.replace(/var\(--([\w-]+)\)/g, (_, id: string) => tokenById[id]?.value ?? id);
-}
-
 export function renderRuntime() {
     return `// Generated from the design-system catalog. Run bun run tokens:generate.\nexport const breakpoints = { mobile: ${breakpoints.mobile}, tablet: ${breakpoints.tablet} } as const;\nexport const copyFeedbackMs = ${motion.copyFeedbackMs};\n`;
 }
