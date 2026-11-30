@@ -2,9 +2,9 @@
 
 ## Getting started
 
-Marmot is a protocol for end-to-end encrypted group messaging. It gives different clients a shared set of rules for identities, groups, and messages.
+White Noise uses Marmot for end-to-end encrypted group messaging. Clients identify accounts with Nostr public keys, manage group encryption with Messaging Layer Security (MLS), and currently deliver messages through Nostr relays.
 
-White Noise is an app built on Marmot. Other clients can implement the same protocol. This page introduces the main concepts; the full specification on GitHub covers the formats, validation rules, and behavior needed to build a client.
+The specification defines the formats, validation rules, and behavior clients must follow.
 
 [Read the full specification on GitHub](https://github.com/marmot-protocol/marmot/blob/master/README.md)
 

@@ -2,9 +2,9 @@
 
 ## Getting started
 
-Marmot provides the messaging protocol; its libraries give you a starting point for building a client. Your app supplies the interface around accounts, conversations, and messages.
+Marmot is the protocol. A Marmot library is your starting point, and your app supplies the interface for accounts, conversations, and messages.
 
-Start with MDK, the Marmot Development Kit, written in Rust. It is the flagship Marmot library: White Noise is built on it, and it gets most of the protocol's research and development.
+The Marmot Development Kit (MDK) is the Rust library White Noise uses. Most of Marmot's research and development goes into MDK.
 
 Marmot libraries are also available in other languages:
 
@@ -35,7 +35,9 @@ What your app is responsible for:
 
 Another approach may fit better if you need a server to read, search or moderate message content, or contact discovery by phone number.
 
-When Marmot fits, start with the two-person chat tutorial in the developer guides.
+If your app already has direct messages, keep that flow during a pilot and test Marmot for groups alongside it.
+
+[Build a two-person chat](/docs/build/first-chat) to see one account accept an invitation and receive an encrypted message through a temporary local Nostr relay. The tutorial also checks that the group and message are still there after a restart.
 
 ## MDK
 

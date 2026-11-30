@@ -13,21 +13,21 @@ export const guideInfo = {
         path: "/agents",
         navigationLabel: "Agent guide sections",
         description:
-            "Connect a supported agent you run on a Mac or Linux computer, then message it from White Noise on your phone.",
+            "Connect a supported agent you already run on a Mac or Linux computer to White Noise on your phone.",
     },
     builders: {
         title: "For developers",
         path: "/build",
         navigationLabel: "Developer guide sections",
         description:
-            "Add end-to-end encrypted group chat to your app, with Nostr identities and no phone number. Choose a library, learn the basics and explore the code.",
+            "Add end-to-end encrypted group chat to your app. Marmot uses Nostr identities, with no phone number required.",
     },
     marmot: {
         title: "Marmot Protocol",
         path: "/docs/marmot/README.md",
         navigationLabel: "Protocol guide sections",
         description:
-            "A short introduction to the protocol behind White Noise: identities, encrypted groups, and message delivery.",
+            "See what clients have to agree on to send and receive group invitations and encrypted group messages.",
     },
 };
 const sections = {

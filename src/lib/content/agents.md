@@ -1,14 +1,14 @@
-# Connect your agent.
+# Message your agent from your phone
 
 ## Getting started
 
-Message your agent from your phone while it keeps working on your computer, with the tools and accounts you’ve already set up. Your agent can install the connector itself after you approve the changes.
+Away from your desk, open the White Noise conversation where you started a task and ask how it's going. The agent runs with the tools and accounts you set up on your computer. It can install the connector after you review and approve the proposed changes.
 
 You’ll need White Noise on your phone, a working agent runtime on your Mac or Linux computer, and your White Noise account’s public key (`npub`).
 
 1. Choose your agent below. Copy its setup prompt and paste it into that agent on your computer.
 2. Give the agent your White Noise public key (`npub`) when it asks. Review the proposed changes and approve installation when you’re ready.
-3. After setup, add the agent’s public key in New Message in White Noise and send a test message.
+3. After setup, open New Message in White Noise and add the agent's public key. Send a harmless test message and check for a reply.
 
 You can also follow the manual setup guides linked below.
 
