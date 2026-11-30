@@ -18,14 +18,18 @@ describe("self-contained guide content", () => {
             expect(new Set(ids).size).toBe(ids.length);
             const destinations = [...prose.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
             expect(destinations.length).toBeGreaterThan(0);
+            const tutorial = "/docs/build/first-chat";
+            expect(destinations.filter((href) => href === tutorial)).toHaveLength(
+                area === "builders" ? 1 : 0
+            );
             expect(
                 destinations.every(
                     (href) =>
+                        (area === "builders" && href === tutorial) ||
                         href.startsWith("https://github.com/") ||
                         href.startsWith("https://gitworkshop.dev/")
                 )
             ).toBe(true);
-            expect(prose).not.toMatch(/href="\/(?:agents|build|docs)/);
             expect(prose.replace(/<[^>]+>/g, " ").split(/\s+/).length).toBeLessThan(650);
         });
     }
