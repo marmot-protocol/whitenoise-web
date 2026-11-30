@@ -68,6 +68,8 @@ The IPF supporter lettermark was adapted from the [official IPF favicon](https:/
 
 Current illustrations in `static/images/artwork/` are the user-approved WebPs from `/Users/vladimirkrstic/Workspaces/ffmpeg-tools/output/half-size-webp-2026-09-13`, supplied September 13, 2026. Copy these files unchanged; do not re-encode them. Source dimensions and visible alpha bounds (above 16, excluding near-transparent export noise) live in `src/lib/design-system/artwork.ts`. The shared viewport preserves proportions and uses the approved artwork layout.
 
+Artwork lazy-loads the appropriate size from 512px and 1024px derivatives and the original. Regenerate each derivative with `ffmpeg -i INPUT.webp -frames:v 1 -vf 'scale=WIDTH:-1:flags=lanczos' -c:v libwebp -compression_level 4 -quality 78 -pix_fmt yuva420p NAME-WIDTH.webp`. Use `512` or `1024` for `WIDTH`.
+
 | Site asset | Supplied file | Placement |
 | --- | --- | --- |
 | `conversation.webp` | `Private Conversation-half.webp` | Private messages. Private groups. |
