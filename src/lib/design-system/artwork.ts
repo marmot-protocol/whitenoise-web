@@ -16,7 +16,7 @@ export const artworkGeometry = {
     ) as Record<ArtworkName, [number, number, number, number]>,
 };
 
-// All calculations use rem-sized reference units. The SVG scales the resulting
+// All calculations use rem-sized reference units. The artwork frame scales this
 // geometry uniformly, including the existing 1rem inset, at every breakpoint.
 const height = measurements.model.frameHeightRem;
 const width = (height * artworkGeometry.ratioWidth) / artworkGeometry.ratioHeight;

@@ -66,7 +66,11 @@ Manrope is self-hosted through `@fontsource-variable/manrope`. The Vite build ke
 
 The IPF supporter lettermark was adapted from the [official IPF favicon](https://ipf.dev/favicon.svg) on September 15, 2026: its straight-edged letter contours were traced into SVG, the square background removed, and the letters made black as requested. Its optical frame and the OpenSats frame are documented in the design-system README; original letter shapes and proportions are preserved.
 
-Current illustrations in `static/images/artwork/` are the user-approved WebPs from `/Users/vladimirkrstic/Workspaces/ffmpeg-tools/output/half-size-webp-2026-09-13`, supplied September 13, 2026. Copy these files unchanged; do not re-encode them. Source dimensions and visible alpha bounds (above 16, excluding near-transparent export noise) live in `src/lib/design-system/artwork.ts`. The shared viewport preserves proportions and uses the approved artwork layout.
+Current illustrations in `static/images/artwork/` are the user-approved WebPs from `/Users/vladimirkrstic/Workspaces/ffmpeg-tools/output/half-size-webp-2026-09-13`, supplied September 13, 2026. Keep the approved `NAME.webp` source files byte-for-byte. Use those originals to generate the delivery sizes below. Source dimensions and visible alpha bounds (above 16, excluding near-transparent export noise) live in `src/lib/design-system/artwork.ts`. The shared viewport preserves proportions and uses the approved artwork layout.
+
+Artwork lazy-loads 512px, 1024px or full-width AVIF, with WebP at the same widths for browsers without AVIF. Generate the AVIF derivatives with ImageMagick and libheif using `magick INPUT.webp -filter Lanczos -resize WIDTHx -quality 65 -define heic:speed=5 NAME-WIDTH.avif`. Omit resizing for `NAME.avif`.
+
+Generate WebP derivatives with `ffmpeg -i INPUT.webp -frames:v 1 -vf 'scale=WIDTH:-1:flags=lanczos' -c:v libwebp -compression_level 4 -quality 78 -pix_fmt yuva420p NAME-WIDTH.webp`. Use `512` or `1024` for `WIDTH`.
 
 | Site asset | Supplied file | Placement |
 | --- | --- | --- |

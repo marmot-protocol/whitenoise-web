@@ -1,5 +1,6 @@
 <script lang="ts">
 import "@fontsource-variable/manrope";
+import manropeLatin from "@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url";
 import "../app.css";
 import "#lib/design-system/tokens.css";
 import "#lib/design-system/primitives.css";
@@ -40,6 +41,7 @@ const websiteSchema = {
 </div>
 
 <svelte:head>
+    <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin="anonymous" />
     <link rel="agent-skills" href="/.well-known/agent-skills/index.json" />
     <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
 </svelte:head>

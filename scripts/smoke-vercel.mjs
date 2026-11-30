@@ -45,7 +45,22 @@ try {
     // either hydrates the page or leaves the prerendered HTML in place.
     const clientScripts = [...new Set(html.match(/_app\/immutable\/[^"']+\.js/g))];
     assert.equal(clientScripts.length, 1, "Prerendered pages must load one client bundle");
-    await readFile(new URL(`../.vercel/output/static/${clientScripts[0]}`, import.meta.url));
+    const clientBundle = await readFile(
+        new URL(`../.vercel/output/static/${clientScripts[0]}`, import.meta.url),
+        "utf8"
+    );
+    const [referenceToken] = JSON.parse(
+        await readFile(new URL("../src/lib/design-system/tokens.json", import.meta.url), "utf8")
+    );
+    const referenceHtml = await readFile(
+        new URL("../.vercel/output/static/design-system.html", import.meta.url),
+        "utf8"
+    );
+    assert.ok(referenceHtml.includes(referenceToken.note), "The reference must render its catalog");
+    assert.ok(
+        !clientBundle.includes(referenceToken.note),
+        "Reference-only token documentation must stay out of the shared client bundle"
+    );
 
     const outputConfig = JSON.parse(
         await readFile(new URL("../.vercel/output/config.json", import.meta.url), "utf8")

@@ -14,10 +14,11 @@ const manualScrollThreshold = 12;
 let viewport = $state<HTMLDivElement>();
 
 onMount(() => {
-    if (!viewport || pairs.length < 2) return;
+    if (!viewport) return;
     const rail = viewport;
     const openingPair = rail.firstElementChild;
-    if (!openingPair) return;
+    const nextPair = openingPair?.nextElementSibling;
+    if (!openingPair || !nextPair) return;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const listeners = new AbortController();
     const { signal } = listeners;
@@ -43,11 +44,13 @@ onMount(() => {
         );
     }
 
-    function advance() {
+    const advance = () => {
         if (!canAdvance()) return;
         stop();
-        rail.scrollTo({ left: rail.clientWidth, behavior: "smooth" });
-    }
+        const left =
+            nextPair.getBoundingClientRect().left - openingPair.getBoundingClientRect().left;
+        rail.scrollTo({ left, behavior: "instant" });
+    };
 
     function schedule() {
         window.clearTimeout(timer);
@@ -109,7 +112,7 @@ onMount(() => {
                         </blockquote>
                         <figcaption>
                             <a href={source}>
-                                <img class="avatar" src={`/images/testimonials/${avatar}.webp`} alt="" width="48" height="48" />
+                                <img class="avatar" src={`/images/testimonials/${avatar}.webp`} alt="" width="48" height="48" loading="lazy" decoding="async" />
                                 <span>
                                     <span class="author type-ui underline">{name}</span>
                                     {#if context}
@@ -139,6 +142,7 @@ onMount(() => {
         display: grid;
         grid-auto-flow: column;
         grid-auto-columns: 100%;
+        column-gap: var(--gap-columns);
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         scrollbar-color: var(--color-muted) var(--color-surface);
