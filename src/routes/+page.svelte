@@ -1,5 +1,6 @@
 <script lang="ts">
 import JsonLd from "#lib/components/JsonLd.svelte";
+import AppDemos from "#lib/components/site/AppDemos.svelte";
 import Artwork from "#lib/components/site/Artwork.svelte";
 import PageMeta from "#lib/components/site/PageMeta.svelte";
 import Supporters from "#lib/components/site/Supporters.svelte";
@@ -45,6 +46,7 @@ const schema = {
         </div>
     </section>
     <Supporters />
+    <AppDemos />
     <div class="home-features" id="features">
         {#each homepageFeatures as feature}
             <section class="feature-block illustrated" id={feature.id}>
