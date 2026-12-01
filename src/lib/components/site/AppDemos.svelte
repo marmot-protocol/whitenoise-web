@@ -97,6 +97,7 @@ const previews = $state<(HTMLVideoElement | undefined)[]>([]);
 const visibility = $state<(number | null)[]>(demos.map(() => null));
 const unavailable = $state(demos.map(() => false));
 let active = $state<number | undefined>(undefined);
+const canPausePreviews = $derived(previewsOn || active !== undefined);
 let requested = $state(false);
 let cursor = 0;
 let attempt = 0;
@@ -210,11 +211,13 @@ $effect(() => {
 });
 
 function togglePreviews() {
-    if (previewsOn) {
-        if (active !== undefined) cursor = active;
-        stopPreview();
+    if (!canPausePreviews) {
+        playPreviews = true;
+        return;
     }
-    playPreviews = !previewsOn;
+    if (active !== undefined) cursor = active;
+    stopPreview();
+    if (previewsOn) playPreviews = false;
 }
 
 async function watch(event: MouseEvent, demo: Demo) {
@@ -261,7 +264,7 @@ function close() {
         <h2 id="app-demos-heading">See White Noise in action.</h2>
         {#if previewsAvailable}
             <button type="button" class="preview-toggle" onclick={togglePreviews}>
-                {previewsOn ? "Pause previews" : "Play previews"}
+                {canPausePreviews ? "Pause previews" : "Play previews"}
             </button>
         {/if}
     </div>
