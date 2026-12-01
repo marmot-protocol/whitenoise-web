@@ -1,0 +1,12 @@
+[
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "dev.ipf.whitenoise.android",
+            "sha256_cert_fingerprints": [
+                "E3:CA:27:B3:5A:14:F3:E6:7D:0F:A6:8C:27:0C:9A:33:05:39:AC:89:93:0D:89:E6:E5:C0:5B:EB:A8:F0:3B:7A"
+            ]
+        }
+    }
+]
