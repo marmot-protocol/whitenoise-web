@@ -1,0 +1,124 @@
+{
+    "skipLink": "Siirry sisältöön",
+    "header": {
+        "home": "White Noisen etusivu",
+        "mainNavigation": "Päävalikko",
+        "mobileNavigation": "Mobiilivalikko",
+        "openMenu": "Avaa valikko",
+        "closeMenu": "Sulje valikko",
+        "more": "Lisää",
+        "moreActive": "Lisää / {page}"
+    },
+    "navigation": {
+        "home": "Etusivu",
+        "privacyMatters": "Yksityisyydellä on väliä",
+        "contribute": "Osallistu",
+        "blog": "Blogi",
+        "faq": "UKK",
+        "privacyPolicy": "Tietosuojakäytäntö",
+        "termsOfService": "Käyttöehdot",
+        "canary": "Avoimuusilmoitus",
+        "download": "Lataa"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Dokumentaatio",
+            "navigationLabel": "Dokumentaation osiot",
+            "description": "White Noisen käyttöoppaat, asetukset ja vianmääritys.",
+            "sections": {
+                "getStarted": "Aloittaminen",
+                "using": "White Noisen käyttö",
+                "settings": "Asetukset",
+                "troubleshooting": "Vianmääritys",
+                "agents": "Agentit",
+                "build": "Kehitys"
+            }
+        },
+        "agents": {
+            "title": "Agentit",
+            "navigationLabel": "Agenttioppaan osiot",
+            "description": "Yhdistä Mac- tai Linux-tietokoneella jo käyttämäsi tuettu agentti puhelimesi White Noiseen.",
+            "sections": {
+                "gettingStarted": "Aloittaminen"
+            }
+        },
+        "builders": {
+            "title": "Kehittäjille",
+            "navigationLabel": "Kehittäjäoppaan osiot",
+            "description": "Lisää sovellukseesi päästä päähän salattu ryhmäkeskustelu. Marmot käyttää Nostr-identiteettejä, joten puhelinnumeroa ei tarvita.",
+            "sections": {
+                "gettingStarted": "Aloittaminen",
+                "choosingMarmot": "Miksi valita Marmot",
+                "clientFlow": "Asiakassovelluksen toiminta",
+                "protocolBasics": "Protokollan perusteet",
+                "repositories": "Koodivarastot"
+            }
+        },
+        "marmot": {
+            "title": "Marmot-protokolla",
+            "navigationLabel": "Protokollaoppaan osiot",
+            "description": "Katso, mistä asiakassovellusten on sovittava voidakseen lähettää ja vastaanottaa ryhmäkutsuja ja salattuja ryhmäviestejä.",
+            "sections": {
+                "gettingStarted": "Aloittaminen",
+                "identity": "Identiteetti",
+                "groupsAndEncryption": "Ryhmät ja salaus",
+                "messageDelivery": "Viestien toimitus"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "Tällä sivulla",
+        "codeExample": "Koodiesimerkki",
+        "scrollableTable": "Vieritettävä dokumentaatiotaulukko",
+        "currentSection": "{navigation}: {section}"
+    },
+    "notices": {
+        "legalTranslation": "Tämä käännös helpottaa tutustumista asiakirjaan. Jos käännös poikkeaa englanninkielisestä versiosta, sovelletaan englanninkielistä versiota.",
+        "legalTranslationLink": "Lue englanninkielinen versio",
+        "untranslated": "Tätä sivua ei vielä ole saatavilla kielelläsi, joten se näytetään englanniksi."
+    },
+    "language": {
+        "menu": "Kieli: {language}",
+        "navigation": "Kielet"
+    },
+    "theme": {
+        "toLight": "Vaihda vaaleaan teemaan",
+        "toDark": "Vaihda tummaan teemaan"
+    },
+    "closing": {
+        "statement": "Keskustelu kuuluu vain\nsen osallistujille.",
+        "download": "Lataa"
+    },
+    "footer": {
+        "legalNavigation": "Oikeudelliset tiedot",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Projektin tukijat",
+        "heading": "Projektia tukevat"
+    },
+    "copy": {
+        "action": "Kopioi {label}",
+        "copied": "Kopioitu: {label}.",
+        "unavailable": "Kopiointi ei ole käytettävissä. Valitse teksti ja kopioi se itse."
+    },
+    "error": {
+        "notFound": "Sivua ei löydy",
+        "failed": "Jokin meni pieleen",
+        "notFoundHeading": "Sivua ei löydy.",
+        "failedHeading": "Jokin meni pieleen.",
+        "backHome": "Takaisin etusivulle",
+        "messages": {
+            "notFound": "Ei löydy",
+            "internalError": "Sisäinen virhe",
+            "retry": "Yritä hetken kuluttua uudelleen.",
+            "contentUnavailable": "Sisältö ei ole tilapäisesti saatavilla. Yritä hetken kuluttua uudelleen.",
+            "documentationNotFound": "Dokumentaatiota ei löydy",
+            "blogPostNotFound": "Blogikirjoitusta ei löydy",
+            "agentGuideNotFound": "Agenttiopasta ei löydy"
+        }
+    },
+    "schema": {
+        "websiteDescription": "Yksityinen avoimen lähdekoodin viestisovellus. Päästä päähän salatut keskustelut ilman puhelinnumeroa tai sähköpostiosoitetta."
+    }
+}

@@ -45,6 +45,9 @@ describe("guideTitle", () => {
             "iOS diagnostics and local logs"
         );
         expect(guideTitle({ title: "Relays", platform: "shared" })).toBe("Relays");
+        expect(
+            guideTitle({ title: "Nachricht senden", platform: "ios" }, "{title} auf {platform}")
+        ).toBe("Nachricht senden auf iOS");
     });
 });
 

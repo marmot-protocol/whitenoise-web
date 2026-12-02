@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "Privacidade importa",
+        "description": "Conversas privadas nos dão espaço para pensar, nos aproximar dos outros e ser quem somos. Conheça os princípios do White Noise."
+    },
+    "schema": {
+        "headline": "A privacidade faz parte de ser humano.",
+        "description": "Por que as conversas privadas importam e como o White Noise lida com elas."
+    },
+    "intro": {
+        "title": "A privacidade faz parte de ser humano.",
+        "description": "Uma conversa com um amigo. Uma pergunta que você ainda não quer fazer em voz alta. Uma ideia que precisa de espaço para amadurecer."
+    },
+    "sections": {
+        "room": {
+            "heading": "Espaço para ser você mesmo.",
+            "paragraphs": [
+                "A gente fala de outro jeito quando sabe que alguém está ouvindo. Em um espaço privado, podemos organizar as ideias, mudar de opinião e nos aproximar dos outros sem ter de fazer cena para uma plateia.",
+                "Esse espaço também deveria existir na internet. As mensagens que enviamos todos os dias merecem o mesmo cuidado de uma conversa a portas fechadas."
+            ]
+        },
+        "encryption": {
+            "heading": "Privacidade em cada conversa.",
+            "paragraphs": [
+                "O White Noise usa criptografia de ponta a ponta em todas as conversas, entre duas pessoas ou em grupo. Assim, as fotos, mensagens de voz e planos que você compartilha só chegam a quem participa da conversa. Os participantes ainda podem copiar ou compartilhar o que recebem. Um agente de IA na conversa pode encaminhar mensagens ao provedor do modelo ou às ferramentas conectadas.",
+                "Você pode criar um perfil sem número de telefone ou e-mail. O nome, a foto e a bio do perfil são públicos. Escolha o que você se sente à vontade para compartilhar."
+            ]
+        },
+        "choice": {
+            "heading": "Uma escolha que vale a pena preservar.",
+            "paragraphs": [
+                "Queremos um mundo em que conversar em particular seja algo normal. Um mundo em que seja fácil falar com as pessoas sem abrir mão do controle sobre cada conversa.",
+                "O White Noise é uma contribuição para esse objetivo. O projeto ainda está crescendo, e você pode ajudar a moldá-lo."
+            ]
+        },
+        "practice": {
+            "heading": "Como cumprimos esse compromisso.",
+            "paragraphs": [
+                "Suas chaves e seu histórico de conversas ficam armazenados no seu dispositivo. Servidores chamados relays armazenam e encaminham cópias criptografadas das suas mensagens. Cada mensagem de grupo é assinada com uma chave de uso único em vez da chave do perfil. Quem opera um relay pode ver seu endereço IP e identificar quais mensagens criptografadas pertencem ao mesmo grupo. Isso vale também para a Internet Privacy Foundation nos relays que ela opera. Toda lista de contatos que você publica no Nostr é pública.",
+                "Queremos saber se o app realmente funciona, quais recursos as pessoas usam e onde surgem problemas. Por isso, pedimos sua permissão. O compartilhamento de dados de uso e telemetria fica desativado até você ativá-lo, e você pode recusar sem perder nada. A análise de uso do app usa eventos predefinidos e valores agrupados por faixa. A telemetria inclui medições agregadas de desempenho, um identificador de instalação que pode ser redefinido, informações do app e do dispositivo e endereços dos relays. Nenhum desses dois tipos de dados inclui o conteúdo de mensagens, chaves públicas, contatos ou identificadores de contas e grupos. Usamos nossos próprios servidores para essas medições. O app não tem identificadores de publicidade nem rastreadores. Os registros de diagnóstico de grupo têm um controle de compartilhamento separado. No iOS e no Android, ativar esse compartilhamento envia automaticamente à IPF os registros elegíveis. Esses registros mais detalhados incluem identificadores de grupos e mensagens, mas nunca o conteúdo de mensagens nem material de chaves criptográficas.",
+                "É fácil afirmar que pedimos permissão e mais difícil documentar o que acontece. Por isso, detalhamos exatamente o que sai do seu dispositivo, o que nossos servidores podem ou não deduzir desses dados e por quanto tempo eles são armazenados."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Leia nossa Política de Privacidade",
+        "description": "Veja como o White Noise trata seus dados, quais informações coleta e quais opções você tem para proteger sua privacidade."
+    }
+}

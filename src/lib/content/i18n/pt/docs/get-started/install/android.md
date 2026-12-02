@@ -1,0 +1,93 @@
+# Instalar e configurar o White Noise
+
+O White Noise para Android funciona no Android 11 ou posterior. Depois de instalá-lo, você pode criar um perfil novo ou entrar com uma identidade Nostr que já tenha.
+
+## Obter o app
+
+1. No Android, recomendamos instalar o White Noise pela [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
+2. Na página do White Noise, escolha **Download** e siga as instruções de instalação da Zapstore. Se a Zapstore não tiver uma versão para o seu celular, use outra opção de download.
+3. Se você preferir usar o Google Play ou baixar pelo GitHub, veja [Download](/download) para essas opções.
+4. Abra o White Noise para chegar à tela de boas-vindas.
+
+**Resultado esperado:** a tela de boas-vindas mostra **Cadastrar** e **Entrar**. Se o app informar um problema de conexão, conecte-se ao Wi-Fi ou aos dados móveis e toque em **Tentar novamente**.
+
+<figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Tela de boas-vindas com as opções Entrar e Cadastrar." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Escolha Cadastrar para um perfil novo ou Entrar para uma identidade existente. Selecione a imagem para ampliar.</figcaption></figure>
+
+## Criar um perfil novo
+
+**Antes de se cadastrar, saiba que seu perfil é público.** Todos na rede podem ver os dados que você publica, inclusive sua foto, então considere usar um apelido em vez do seu nome real.
+
+1. Toque em **Cadastrar** na tela de boas-vindas para abrir o formulário **Cadastrar**.
+2. Confira o **Nome** que as pessoas verão. O White Noise preenche um nome gerado. Edite-o ou toque em **Sugerir nome** para outro. Se você apagar o campo, o White Noise publica um nome gerado.
+3. Se quiser, adicione um texto em **Sobre** ou toque em **Adicionar foto** e escolha **Escolher fotos** ou **Escolher arquivos**. **Buscar imagem na Web** envia sua pesquisa e seu endereço IP ao DuckDuckGo e aos hospedeiros das imagens; para evitar isso, escolha uma imagem do seu dispositivo. Use **Alterar foto** ou **Remover foto** para ajustá-la.
+4. Toque em **Cadastrar** e aguarde enquanto o White Noise mostra **Criando identidade**, **Enviando…** e **Publicando perfil…**.
+
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Formulário de cadastro com Adicionar foto e um campo Nome vazio." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Adicione uma foto de perfil, se quiser, e digite o nome que as pessoas verão. Selecione a imagem para ampliar.</figcaption></figure>
+
+Se a criação da identidade parar, verifique sua conexão e toque em **Cadastrar** de novo. Se a identidade foi criada, mas o envio da foto ou a publicação do perfil parou no meio, toque em **Tentar novamente**, o que mantém a mesma identidade. Você também pode escolher **Continuar sem estas alterações**, que mantém a identidade; edite seu perfil depois em [Perfis](/docs/using/profiles/android).
+
+## Entrar com uma identidade existente
+
+Para um backup criptografado, siga primeiro [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
+
+Uma identidade Nostr tem duas chaves: sua chave pública (npub) é o endereço que você compartilha com as pessoas, e sua chave privada (nsec) permite que você entre na conta. Mantenha seu nsec em segredo, pois qualquer pessoa que o tenha pode agir como você.
+
+1. Toque em **Entrar** na tela de boas-vindas para abrir o formulário da chave privada.
+2. Cole ou digite seu nsec em **Digite a chave privada**. Para escaneá-lo, toque em **Escanear código QR** e permita o acesso à câmera.
+3. Toque em **Entrar** e aguarde enquanto aparece **Entrando…**. Em seguida, o White Noise termina de configurar sua conta. Quando você consegue entrar, o White Noise limpa o campo da chave e a área de transferência.
+
+<figure><a href="/docs/android/sign-in.svg"><img src="/docs/android/sign-in.svg" alt="Formulário de entrada com um campo de chave privada vazio e o botão do leitor de QR." loading="lazy" width="360" height="235" /></a><figcaption class="type-small">O campo da chave privada aceita seu nsec. O botão de QR abre o leitor. Selecione a imagem para ampliar.</figcaption></figure>
+
+**Entrar com Amber** aparece apenas quando o app assinador Amber está instalado. Toque nele, aprove a solicitação de identidade no seu assinador (etapa 1 de 2) e depois assine a prova de identidade (etapa 2 de 2). Se o Amber informar que a entrada foi cancelada, comece de novo pela tela de boas-vindas.
+
+Se você tiver perfis salvos neste dispositivo, a tela de boas-vindas oferece **Continuar como** com o nome de um perfil, ou **Escolher perfil**.
+
+Mensagens de entrada e o que fazer:
+
+- **Essa é uma chave pública. Insira sua chave secreta (nsec) para entrar.** Troque o npub pelo seu nsec.
+- **Isso não parece uma chave nsec ou npub válida.** Verifique se há erros de digitação ou caracteres faltando.
+- **Não foi possível entrar com essa chave. Verifique-a e tente novamente.** Isso também aparece para uma chave criptografada que começa com `ncryptsec1`, que esta tela não consegue importar.
+- **A configuração da conta não foi concluída. Toque em entrar novamente para retomá-la.** ou **A configuração da conta ainda está sendo concluída. Toque em entrar novamente para finalizá-la.** Toque em **Entrar** de novo.
+- **Estado de conta inesperado, então a entrada foi interrompida. Nada foi alterado.** Veja [Problemas de acesso](/docs/troubleshooting/access).
+
+Sem conexão, o White Noise diz **Sem conexão com a internet** e pede que você reconecte e tente novamente.
+
+## Concluir a configuração da conta
+
+Se **Entrar** continuar aberto depois que você entrar, o White Noise está verificando sua conta em etapas. A barra de progresso mostra a etapa atual, e a página mostra uma decisão por vez. As verificações cobrem seu perfil, lista de pessoas seguidas, relays de leitura e escrita, relays da caixa de entrada, uso do dispositivo e chaves de mensagens. Você vê **Verificando sua conta…**, a etapa atual (**Etapa X de Y**) e quantas etapas estão concluídas. Algumas verificações demoram mais. Toque em **Detalhes** para ver cada verificação em **Verificações de configuração**, com um estado como **Aguardando**, **Verificando**, **Pronto**, **Precisa de atenção**, **Tentar novamente**, **Aguardando o app de assinatura** ou **Pulado**. **Outras opções** lista mais ações.
+
+Se aparecer uma decisão sobre relays, toque em **Revisar as alterações sugeridas** ou **Rever relés**, e depois inspecione as listas de leitura e escrita propostas. As recomendações mantêm as entradas de relay existentes, enquanto uma lista personalizada remove as entradas que você deixar de fora. As alterações podem afetar seus outros apps Nostr, então revise as listas antes de escolher **Salvar**. Escolha **Descartar proposta** se não quiser publicá-las.
+
+<figure><a href="/docs/android/setup-relays.svg"><img src="/docs/android/setup-relays.svg" alt="Configuração da conta, etapa 3 de 6, Relays de leitura e escrita, com listas de relays de exemplo, Salvar e Descartar proposta." loading="lazy" width="360" height="665" /></a><figcaption class="type-small">Revise os relays de leitura e escrita propostos e depois salve-os ou descarte suas alterações. Selecione a imagem para ampliar.</figcaption></figure>
+
+Ao ver **Adicionar um perfil?**, escolha **Editar perfil** ou **Continuar sem perfil**. Adicionar um perfil atualiza seu perfil em outros apps Nostr.
+
+<figure><a href="/docs/android/setup-checklist.svg"><img src="/docs/android/setup-checklist.svg" alt="Configuração da conta na etapa 1 de 6, Perfil, com Continuar sem perfil e Editar perfil." loading="lazy" width="360" height="380" /></a><figcaption class="type-small">A configuração da conta pergunta se você quer adicionar um perfil. Você pode continuar sem um e adicioná-lo depois. Selecione a imagem para ampliar.</figcaption></figure>
+
+**Conversas neste dispositivo** (também exibido como **Um telefone por conta**) vem em seguida. As conversas não são sincronizadas entre celulares, então use esta conta em um celular por vez. Se o White Noise encontrar chaves de mensagens de outro app ou dispositivo, este dispositivo mantém uma lista de conversas separada, as conversas do outro app continuam lá, e uma nova conversa com você pode chegar em qualquer um dos apps. Se ele não conseguir verificar, avisa isso e dá o mesmo alerta. Leia o alerta e toque no botão de confirmação para continuar.
+
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuração da conta, etapa 5 de 6, Conversas neste dispositivo, explicando que as conversas do outro app continuam lá, com botões para confirmar e continuar ou ver Detalhes." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">A configuração explica que este dispositivo mantém suas próprias conversas quando a conta já tem chaves de mensagens de outro app ou dispositivo. Selecione a imagem para ampliar.</figcaption></figure>
+
+Se não for possível alcançar um relay ou se for necessário um assinador, escolha **Tentar outro relay de descoberta** ou **Reconectar o app de assinatura**. Se a configuração parar, toque em **Retomar verificações**. Para parar, escolha **Cancelar configuração**.
+
+Quando todas as verificações estiverem prontas, o White Noise mostra **Abrindo suas conversas…**; toque em **Abrir conversas** se ele esperar. Para sair antes, escolha **Concluir mais tarde**: seu progresso é salvo, e você escolhe esta conta de novo para terminar. Tudo o que já foi publicado continua nos relays.
+
+<figure><a href="/docs/android/setup-ready.svg"><img src="/docs/android/setup-ready.svg" alt="Mensagem Abrindo suas conversas com um botão Abrir conversas." loading="lazy" width="360" height="135" /></a><figcaption class="type-small">Depois das seis etapas, a configuração abre suas conversas. Selecione a imagem para ampliar.</figcaption></figure>
+
+## Escolher se deseja compartilhar diagnósticos
+
+Depois que a configuração termina, **Ajude a melhorar o White Noise** aparece sobre suas conversas com duas chaves, ambas desativadas até você ativá-las:
+
+- **Compartilhar dados de uso**: uso de recursos e desempenho do app.
+- **Compartilhar registros de diagnóstico**: dados técnicos sobre o envio de mensagens.
+
+Não há botão de confirmação. Ao fechar o painel, o app salva suas escolhas. Sem nenhuma escolha, as duas opções ficam desativadas. Você pode mudar isso depois em **Configurações** > **Privacidade e segurança** > **Diagnóstico e melhorias**; veja [Privacidade](/docs/using/privacy/android#diagnostics).
+
+## Recuperar uma configuração inacabada
+
+O White Noise oferece duas opções de recuperação, e nenhuma delas restaura o histórico de conversas anterior.
+
+- **Recuperar** aparece no aviso **Recuperar esta conta?** quando uma entrada anterior parou no meio. Recuperar limpa a configuração inacabada e tenta entrar de novo. As chaves de convite que já foram publicadas podem continuar nos relays. **Cancelar** fecha o aviso e não altera nada.
+- **Recuperar configuração** aparece em **Recuperar a configuração para entrar?** em um perfil salvo cuja configuração precisa de reparo. Ele faz o logout desse perfil e limpa a configuração que não terminou, então você precisa entrar de novo por conta própria com a chave privada do perfil. Tudo o que já foi publicado nos relays continua lá, e nada novo é publicado. Em seguida, o White Noise diz **Configuração apagada. Entre novamente com a chave privada deste perfil.**
+
+Se a entrada parar por causa de um estado de conta inesperado, o White Noise informa que nada foi alterado. Veja [Problemas de acesso](/docs/troubleshooting/access) para mais ajuda.

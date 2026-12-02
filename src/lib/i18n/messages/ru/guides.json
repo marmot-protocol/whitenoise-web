@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Скопируйте и вставьте в {name}",
+        "label": "запрос на настройку {name}",
+        "text": "текст запроса на настройку {name}"
+    },
+    "furtherGuides": {
+        "heading": "Другие руководства",
+        "agents": {
+            "access": "Разрешения и доступ",
+            "routing": "Чаты и проекты",
+            "files": "Файлы и вложения",
+            "recovery": "Восстановление прерванной работы",
+            "stop": "Остановка агента"
+        },
+        "builders": {
+            "firstChat": "Создание чата для двоих",
+            "quickstart": "Локальная проверка исходного кода",
+            "stateAndErrors": "Состояние и ошибки",
+            "compatibility": "Проверка совместимости",
+            "contribute": "Как предложить изменение"
+        }
+    },
+    "repositories": {
+        "heading": "Репозитории",
+        "groups": {
+            "libraries": "Библиотеки",
+            "apps": "Приложения"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit. Библиотеки на Rust для разработки клиентов обмена сообщениями.",
+            "marmotTs": "Реализация Marmot на TypeScript.",
+            "ios": "Нативное приложение для iPhone на Swift.",
+            "android": "Нативное приложение для Android на Kotlin.",
+            "macos": "Нативное приложение для Mac на Swift.",
+            "linux": "Нативное приложение для Linux на Odin."
+        }
+    }
+}

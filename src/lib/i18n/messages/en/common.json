@@ -1,0 +1,124 @@
+{
+    "skipLink": "Skip to content",
+    "header": {
+        "home": "White Noise home",
+        "mainNavigation": "Main navigation",
+        "mobileNavigation": "Mobile navigation",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu",
+        "more": "More",
+        "moreActive": "More / {page}"
+    },
+    "navigation": {
+        "home": "Home",
+        "privacyMatters": "Privacy Matters",
+        "contribute": "Contribute",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "canary": "Canary",
+        "download": "Download"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Documentation",
+            "navigationLabel": "Documentation sections",
+            "description": "Task guides, Settings and troubleshooting for White Noise.",
+            "sections": {
+                "getStarted": "Get started",
+                "using": "Using White Noise",
+                "settings": "Settings",
+                "troubleshooting": "Troubleshooting",
+                "agents": "Agents",
+                "build": "Build"
+            }
+        },
+        "agents": {
+            "title": "Agents",
+            "navigationLabel": "Agent guide sections",
+            "description": "Connect a supported agent you already run on a Mac or Linux computer to White Noise on your phone.",
+            "sections": {
+                "gettingStarted": "Getting started"
+            }
+        },
+        "builders": {
+            "title": "For developers",
+            "navigationLabel": "Developer guide sections",
+            "description": "Add end-to-end encrypted group chat to your app. Marmot uses Nostr identities, with no phone number required.",
+            "sections": {
+                "gettingStarted": "Getting started",
+                "choosingMarmot": "Choosing Marmot",
+                "clientFlow": "Client flow",
+                "protocolBasics": "Protocol basics",
+                "repositories": "Repositories"
+            }
+        },
+        "marmot": {
+            "title": "Marmot Protocol",
+            "navigationLabel": "Protocol guide sections",
+            "description": "See what clients have to agree on to send and receive group invitations and encrypted group messages.",
+            "sections": {
+                "gettingStarted": "Getting started",
+                "identity": "Identity",
+                "groupsAndEncryption": "Groups and encryption",
+                "messageDelivery": "Message delivery"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "On this page",
+        "codeExample": "Code example",
+        "scrollableTable": "Scrollable documentation table",
+        "currentSection": "{navigation}: {section}"
+    },
+    "notices": {
+        "legalTranslation": "This is a translation for your convenience. If it differs from the English version, the English version applies.",
+        "legalTranslationLink": "Read the English version",
+        "untranslated": "This page is not yet available in your language, so it is shown in English."
+    },
+    "language": {
+        "menu": "Language: {language}",
+        "navigation": "Languages"
+    },
+    "theme": {
+        "toLight": "Switch to light mode",
+        "toDark": "Switch to dark mode"
+    },
+    "closing": {
+        "statement": "Keep the conversation\nto the people in it.",
+        "download": "Download"
+    },
+    "footer": {
+        "legalNavigation": "Legal",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Project supporters",
+        "heading": "With support from"
+    },
+    "copy": {
+        "action": "Copy {label}",
+        "copied": "{label} copied.",
+        "unavailable": "Copy is unavailable. Select the text and copy it manually."
+    },
+    "error": {
+        "notFound": "Page not found",
+        "failed": "Something went wrong",
+        "notFoundHeading": "Page not found.",
+        "failedHeading": "Something went wrong.",
+        "backHome": "Back to home",
+        "messages": {
+            "notFound": "Not Found",
+            "internalError": "Internal Error",
+            "retry": "Please try again shortly.",
+            "contentUnavailable": "Content is temporarily unavailable. Please try again shortly.",
+            "documentationNotFound": "Documentation not found",
+            "blogPostNotFound": "Blog post not found",
+            "agentGuideNotFound": "Agent guide not found"
+        }
+    },
+    "schema": {
+        "websiteDescription": "A private, open-source messenger. End-to-end encrypted conversations without a phone number or email."
+    }
+}

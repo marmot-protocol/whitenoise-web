@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Canari de transparence",
+        "description": "Déclaration de transparence de White Noise et de l’Internet Privacy Foundation, publiée sous forme de canari."
+    },
+    "name": "Canari de White Noise",
+    "intro": "Sur cette page, l’Internet Privacy Foundation publie sa déclaration périodique de transparence concernant White Noise. Nous prévoyons de la confirmer chaque mois.",
+    "lastReaffirmed": "Dernière confirmation : {date}",
+    "noAttestation": "Aucune attestation publiée pour le moment",
+    "viewLatest": "Voir le dernier événement signé",
+    "note": "Si cette page n’est pas mise à jour au rythme prévu, ce seul fait ne permet de tirer aucune conclusion précise. Des retards peuvent survenir pour des raisons de fonctionnement courantes.",
+    "past": {
+        "heading": "Attestations précédentes",
+        "empty": "Aucune attestation précédente pour le moment.",
+        "view": "Voir l’événement signé",
+        "viewLabel": "Voir l’événement signé : {title}"
+    }
+}

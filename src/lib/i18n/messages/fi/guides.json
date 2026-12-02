@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Kopioi ja liitä agenttiin {name}",
+        "label": "Käyttöönottokehote agentille {name}",
+        "text": "Käyttöönottokehotteen teksti agentille {name}"
+    },
+    "furtherGuides": {
+        "heading": "Lisää oppaita",
+        "agents": {
+            "access": "Käyttöoikeudet ja pääsy",
+            "routing": "Keskustelut ja projektit",
+            "files": "Tiedostot ja liitteet",
+            "recovery": "Jatka keskeytynyttä työtä",
+            "stop": "Pysäytä agentti"
+        },
+        "builders": {
+            "firstChat": "Toteuta kahdenkeskinen keskustelu",
+            "quickstart": "Tarkista lähdekoodi paikallisesti",
+            "stateAndErrors": "Tila ja virheet",
+            "compatibility": "Tarkista yhteensopivuus",
+            "contribute": "Ehdota muutosta"
+        }
+    },
+    "repositories": {
+        "heading": "Koodivarastot",
+        "groups": {
+            "libraries": "Kirjastot",
+            "apps": "Sovellukset"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit. Rust-kirjastoja viestisovellusten kehittämiseen.",
+            "marmotTs": "Marmotin TypeScript-toteutus.",
+            "ios": "Swiftillä toteutettu natiivi iPhone-sovellus.",
+            "android": "Kotlinilla toteutettu natiivi Android-sovellus.",
+            "macos": "Swiftillä toteutettu natiivi Mac-sovellus.",
+            "linux": "Odinilla toteutettu natiivi Linux-sovellus."
+        }
+    }
+}

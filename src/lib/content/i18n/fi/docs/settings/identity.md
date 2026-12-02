@@ -1,0 +1,76 @@
+# Henkilöllisyys, avaimet ja uloskirjautuminen
+
+Profiilisi tunnistetaan avainparista. Jaa **julkinen avaimesi**, jotta ihmiset löytävät sinut ja voivat ottaa sinuun yhteyttä. Jokainen, jolla on **yksityinen avaimesi**, voi käyttää profiiliasi, eikä White Noise voi palauttaa sitä sinulle.
+
+Alla olevat ohjeet koskevat Androidia ja iOS:ää. Linuxissa käytä oppaita [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/linux) holvin salasanoja, identiteetin avaimia ja varmuuskopioiden rajoituksia varten sekä [Profiilisi](/docs/using/profiles/linux) tilin poistamista varten. Älä käytä puhelimen varmuuskopiointiohjetta Linux-holvin palauttamiseen.
+
+> **Tärkeää:** Yksityinen avaimesi palauttaa vain identiteettisi. Tyhjennyksen jälkeen aiemmat ryhmät, viestit ja media ovat poissa kyseiseltä laitteelta, vaikka kirjautuisit uudelleen samalla avaimella, ja tarvitset uudet kutsut ryhmiin liittymiseen. Katso Palautus: [Android](/docs/using/recovery/android) tai [iOS](/docs/using/recovery/ios).
+
+## Salatun varmuuskopion tuonti
+
+White Noise vie identiteetin varmuuskopiot NIP-49-`ncryptsec1`-merkkijonoina, jotka on suojattu salalauseellasi. Nykyiset sisäänkirjautumisnäkymät vaativat salaamattoman yksityisen avaimen, joka näkyy näissä oppaissa muodossa `nsec`. Ennen kuin poistat identiteetin tai sen sovellustiedot, pidä nykyinen profiili kirjautuneena laitteellaan ja pidä `ncryptsec1`-varmuuskopio ja sen salalause saatavilla. Kysy ajoympäristön tai sovellusten ylläpitäjiltä luotettavaa tapaa purkaa NIP-49 paikallisesti ja varmista, että se tuottaa `nsec`-avaimesi, ennen kuin poistat mitään. Pidä avain ja salalause laitteilla, joihin luotat; vältä verkkomuuntimia ja verkkoon lataamista.
+
+## Kutsuavaimet
+
+Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissäsi, jotta muut voivat lisätä sinut ryhmiin. Tarvitset vähintään yhden julkaistun vastaanottaaksesi uusia ryhmäkutsuja. Molemmilla alustoilla kohdassa **Kehittäjätyökalut > Avainpaketit** on **Julkaise uusi avainpaketti**. iOS:ssä ota **Kehittäjätyökalut** ensin käyttöön. Androidissa se on kohdassa **Asetukset** > **Ohjeet ja tuki** > **Kehittäjätyökalut** > **Avainpaketit**; **Julkaise uudelleen** julkaisee nykyisen avainpaketin uudelleen korvaamatta sitä, ja **Poista avainpaketti** julkaisee poistotapahtuman ja tyhjentää kyseisen paketin paikallisesta välimuistista. Katso Ryhmät: [Android](/docs/using/groups/android) tai [iOS](/docs/using/groups/ios).
+
+## Android: profiilin avaimet
+
+Avaa **Asetukset** > **Tili** > **Profiilin avaimet**. Yläosassa näkyy, käyttääkö profiili paikallista allekirjoitusta (**Paikallinen allekirjoitus**) vai ulkoista allekirjoittajaa (**Ulkoinen allekirjoittaja**). Siinä näkyy myös, onko tilin istunto käynnissä, sekä yhteyden tila.
+
+- **Julkinen avain**: **Kopioi julkinen avain** kopioi julkisen avaimesi.
+- **Yksityinen avain** (vain paikallinen allekirjoitus): **Näytä yksityinen avain** paljastaa avaimen kopioimatta sitä, ja **Kopioi yksityinen avain** kopioi sen. White Noise tyhjentää kyseisen kopion leikepöydältä noin 60 sekunnin kuluttua, ellet kopioi ensin jotain muuta, ja Android voi suorittaa tyhjennyksen myöhässä.
+- Jos kirjauduit sisään Amberilla, yksityinen avain on Amberissa, joten hallitse varmuuskopioita Amberissa.
+
+### Vie yksityinen avain
+
+1. Napauta **Profiilin avaimet** -näkymässä kohdan **Vie** alla **Vie salattu yksityinen avain**.
+2. Anna pitkä, yksilöllinen salasana kahdesti. Sovellus näyttää sen vahvuuden, ja tarvitset tätä salasanaa salatun tiedoston avaamiseen.
+3. Napauta **Vie** tallentaaksesi tiedoston tai **Näytä varmuuskopio** kopioidaksesi tai viedäksesi sen. Esikatselu piilotetaan 30 sekunnin kuluttua tai kun poistut näkymästä.
+
+**Vie yksityinen avain** avaa kohdan **Pidä yksityinen avaimesi turvassa**, jossa jaat tai tallennat raa'an avaimen suojaamattomana selkotekstitiedostona. Se altistaa avaimen sille sovellukselle, jonka valitset. Salattu varmuuskopio tai luotettava salasanahallinta on turvallisempi. Jos vienti vanhenee, palaa Profiilin avaimiin ja aloita alusta; avaintietoja ei kirjoitettu. Katso [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/android).
+
+### Kirjaudu ulos
+
+**Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja Profiilin avainten kohdassa **Tilin istunto**.
+
+
+- **Pysyy tällä laitteella:** Ryhmäsi ja viestihistoriasi säilyvät, samoin luonnoksesi. Profiili pysyy käytettävissä tällä laitteella, joten voit kirjautua takaisin sisään tilinvalitsimesta.
+- **Mikä muuttuu:** Tämän tilin ilmoitukset loppuvat ja väliaikainen sovellusdata tyhjennetään.
+- **Poista kutsuavaimet releistä**: Oletuksena päällä. Yrittää poistaa ne, jotta et saa uusia ryhmäkutsuja uloskirjautuneena ollessasi. Poista käytöstä, jos haluat jättää ne julkaistuiksi.
+
+Jos sovellus kertoo, että joitakin kutsuavaimia saattaa yhä olla releissä, olet kirjautunut ulos, mutta nämä avaimet voivat yhä olla julkaistuina.
+
+### Kirjaudu ulos ja tyhjennä
+
+> **Varoitus:** Tämä poistaa pysyvästi tämän tilin viestit ja ryhmien salaustiedot ja poistaa sen sisäänkirjautumisavaimen tältä laitteelta. Sen julkaistut kutsuavaimet poistetaan myös releistä. Voit kirjautua uudelleen sisään samalla avaimella, mutta aiemmat ryhmät, viestit ja media ovat poissa tältä laitteelta. Varmuuskopioi ensin yksityinen avaimesi.
+
+1. Napauta **Profiilin avaimet** -näkymässä kohdassa **Tilin istunto** **Kirjaudu ulos ja tyhjennä**, kun yksityinen avaimesi on varmuuskopioitu turvallisesti.
+2. Kirjoita vahvistuskenttään WIPE ja napauta sitten **Tyhjennä**.
+3. Sovellus poistuu ryhmistäsi ja poistaa kutsuavaimesi. Sen jälkeen se tyhjentää paikalliset tiedot ja ilmoittaa, kuinka monesta ryhmästä poistuttiin ja kuinka monta avainta poistettiin.
+
+Jos tuloksena on **Paikallisten tietojen tyhjennys jäi kesken**, osa tiedoista voi olla yhä laitteella.
+
+## iOS: profiilin avaimet
+
+Avaa **Asetukset > Profiilin avaimet**. **Julkinen avain** näyttää vain npubisi, ja vieressä on kopiointipainike. Kohdassa **Yksityinen avain** **Näytä yksityinen avain** ja **Kopioi yksityinen avain** pyytävät kumpikin vahvistuksen ja paljastavat tai kopioivat sitten selkotekstisen avaimen. Tämä merkitsee avaimen pysyvästi niin, että sitä on käsitelty suojaamattomana.
+
+Kohdassa **Varmuuskopioi yksityinen avaimesi**:
+
+- **Varmuuskopioi salasanalla** avaa **Salattu yksityinen avain** -taulun. Anna **Salasana** ja **Vahvista salasana** ja napauta sitten **Vie** jakaaksesi ncryptsec1-varmuuskopion. White Noise ei koskaan tallenna salasanaa.
+- **Varmuuskopioi ilman salasanaa** kysyy **Viedäänkö ilman salasanaa?**. Napauta **Vie avain** jakaaksesi selkotekstisen avaimen ja merkitäksesi sen pysyvästi niin, että sitä on käsitelty suojaamattomana.
+
+## iOS: kirjaudu ulos ja poista profiili
+
+Molemmat toiminnot ovat pääasetusnäkymän alareunassa, ja ne koskevat aktiivista profiilia.
+
+- **Kirjaudu ulos** avaa ikkunan. Kun **Tyhjennä paikalliset tiedot** on pois päältä, tämä profiili ja sen paikalliset tiedot pysyvät tällä laitteella, ja sen **Kirjaudu sisään** -painike tervetulonäkymän **Valmis kirjautumaan** -luettelossa vaatii edelleen sen yksityisen avaimen. **Kirjaudu sisään toisella tilillä** käyttää eri avainta. Kun **Tyhjennä paikalliset tiedot** on päällä, tämän profiilin keskustelut, media ja salainen avain poistetaan tältä laitteelta ja poistut ryhmistäsi; kirjoita profiilin nimi ja napauta sitten **Kirjaudu ulos ja poista tiedot**.
+- **Poista profiili** on Androidin Kirjaudu ulos ja tyhjennä -toiminnon vastine iOS:ssä. Se kirjaa sinut ulos ja poistaa pysyvästi tämän profiilin keskustelut, median, luonnokset, salaisen avaimen ja paikalliset asetukset tältä laitteelta. Poistut ryhmistäsi, eikä se vaikuta muihin profiileihisi. Vahvista kirjoittamalla profiilin nimi täsmälleen. Jos se epäonnistuu, näkymässä lukee Profiilia ei voitu pyyhkiä.
+
+Keskusteluista poistuminen voi kestää jopa minuutin, joten pidä White Noise auki, kunnes se on valmis. Jos **Siivouksen tiedot** tulee näkyviin, osa siivouksesta ei valmistunut, ja näkymä luettelee, mitä poistettiin ja mitä saattaa olla jäljellä.
+
+> **Varoitus:** Kun profiili on poistettu tai sen paikalliset tiedot tyhjennetty, uudelleen sisäänkirjautuminen samalla avaimella säilyttää identiteettisi, mutta ei palauta aiempia ryhmiä, viestejä tai mediaa. Tarvitset uudet ryhmäkutsut. Muille jäsenille jo toimitetut salatut viestit ja itsenäisten releiden pitämät kopiot pysyvät siellä, missä ne ovat.
+
+> **Varoitus:** Varmuuskopioi jokaisen profiilin yksityinen avain ja varmista toimiva paikallinen palautustapa jokaiselle salatulle varmuuskopiolle, ennen kuin tyhjennät kaikki sovelluksen tiedot.
+
+**Tyhjennä sovelluksen tiedot** kohdassa Yksityisyys ja suojaus poistaa kaikki profiilit ja kaikki paikalliset tiedot iPhonesta. Katso [iOS:n asetukset](/docs/settings/ios).

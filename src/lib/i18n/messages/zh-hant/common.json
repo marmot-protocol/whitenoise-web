@@ -1,0 +1,124 @@
+{
+    "skipLink": "跳至主要內容",
+    "header": {
+        "home": "White Noise 首頁",
+        "mainNavigation": "主導覽",
+        "mobileNavigation": "行動版導覽",
+        "openMenu": "開啟選單",
+        "closeMenu": "關閉選單",
+        "more": "更多",
+        "moreActive": "更多 / {page}"
+    },
+    "navigation": {
+        "home": "首頁",
+        "privacyMatters": "隱私為何重要",
+        "contribute": "參與專案",
+        "blog": "部落格",
+        "faq": "常見問題",
+        "privacyPolicy": "隱私權政策",
+        "termsOfService": "服務條款",
+        "canary": "透明度聲明",
+        "download": "下載"
+    },
+    "guides": {
+        "documentation": {
+            "title": "文件",
+            "navigationLabel": "文件章節",
+            "description": "瞭解如何使用及設定 White Noise，以及如何排除問題。",
+            "sections": {
+                "getStarted": "開始使用",
+                "using": "使用 White Noise",
+                "settings": "設定",
+                "troubleshooting": "疑難排解",
+                "agents": "代理程式",
+                "build": "開發"
+            }
+        },
+        "agents": {
+            "title": "代理程式",
+            "navigationLabel": "代理程式指南章節",
+            "description": "將你已在 Mac 或 Linux 電腦上執行的受支援代理程式連接到手機上的 White Noise。",
+            "sections": {
+                "gettingStarted": "開始使用"
+            }
+        },
+        "builders": {
+            "title": "開發者指南",
+            "navigationLabel": "開發者指南章節",
+            "description": "為你的應用程式加入端對端加密群組聊天。Marmot 使用 Nostr 身分，無需電話號碼。",
+            "sections": {
+                "gettingStarted": "入門",
+                "choosingMarmot": "選用 Marmot",
+                "clientFlow": "用戶端流程",
+                "protocolBasics": "協定基礎",
+                "repositories": "程式碼存放庫"
+            }
+        },
+        "marmot": {
+            "title": "Marmot 協定",
+            "navigationLabel": "協定指南章節",
+            "description": "瞭解用戶端收發群組邀請及加密群組訊息時，必須遵循哪些共同規則。",
+            "sections": {
+                "gettingStarted": "入門",
+                "identity": "身分",
+                "groupsAndEncryption": "群組與加密",
+                "messageDelivery": "訊息傳遞"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "本頁目錄",
+        "codeExample": "程式碼範例",
+        "scrollableTable": "可捲動的文件表格",
+        "currentSection": "{navigation}：{section}"
+    },
+    "notices": {
+        "legalTranslation": "本譯文僅供參考。如與英文版本有出入，以英文版本為準。",
+        "legalTranslationLink": "閱讀英文版",
+        "untranslated": "此頁面尚未翻譯成你的語言，目前顯示英文版。"
+    },
+    "language": {
+        "menu": "語言：{language}",
+        "navigation": "語言"
+    },
+    "theme": {
+        "toLight": "切換至淺色模式",
+        "toDark": "切換至深色模式"
+    },
+    "closing": {
+        "statement": "聊天裡的話，\n只留給聊天的人。",
+        "download": "下載"
+    },
+    "footer": {
+        "legalNavigation": "法律資訊",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "專案支持者",
+        "heading": "感謝以下支持者"
+    },
+    "copy": {
+        "action": "複製{label}",
+        "copied": "已複製{label}。",
+        "unavailable": "複製功能無法使用。請選取文字並手動複製。"
+    },
+    "error": {
+        "notFound": "找不到頁面",
+        "failed": "出了點問題",
+        "notFoundHeading": "找不到頁面。",
+        "failedHeading": "出了點問題。",
+        "backHome": "返回首頁",
+        "messages": {
+            "notFound": "找不到內容",
+            "internalError": "內部錯誤",
+            "retry": "請稍後再試。",
+            "contentUnavailable": "內容暫時無法存取，請稍後再試。",
+            "documentationNotFound": "找不到文件",
+            "blogPostNotFound": "找不到部落格文章",
+            "agentGuideNotFound": "找不到代理程式指南"
+        }
+    },
+    "schema": {
+        "websiteDescription": "保護隱私的開放原始碼通訊軟體。聊天採用端對端加密，無需電話號碼或電子郵件地址。"
+    }
+}

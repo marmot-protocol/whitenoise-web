@@ -4,6 +4,8 @@ import { cp, mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import captures from "../src/lib/content/documentation-captures.json" with { type: "json" };
+import localeConfig from "../src/lib/i18n/locales.json" with { type: "json" };
 import { publicStaticPages, withMarkdownRouting } from "./markdown-routing.mjs";
 
 // Keep the function outside the checkout so missing dependencies cannot resolve
@@ -66,7 +68,13 @@ try {
         await readFile(new URL("../.vercel/output/config.json", import.meta.url), "utf8")
     );
     const filesystem = outputConfig.routes.findIndex((route) => route.handle === "filesystem");
-    for (const path of ["/docs/index.json", "/docs/baseline.json", "/docs/captures.json"]) {
+    for (const path of [
+        "/docs/index.json",
+        "/docs/index.de.json",
+        "/docs/index.zh-hant.json",
+        "/docs/baseline.json",
+        "/docs/captures.json",
+    ]) {
         const headerRule = outputConfig.routes
             .slice(0, filesystem)
             .find(
@@ -162,6 +170,54 @@ try {
         "text/html; charset=utf-8",
         "The static legacy .md URL must retain its HTML type"
     );
+    for (const { code } of localeConfig.locales.filter(({ code }) => code !== "en")) {
+        const override = Object.values(outputConfig.overrides).find(
+            ({ path }) => path === `${code}/docs/marmot/README.md`
+        );
+        assert.equal(
+            override?.contentType,
+            "text/html; charset=utf-8",
+            `/${code}/docs/marmot/README.md must be served as HTML`
+        );
+    }
+    for (const [slug, ids] of [
+        ["get-started/install/android", ["welcome", "sign-up"]],
+        ["using/groups/android", ["group-review", "group-actions"]],
+    ]) {
+        const figures = ids.map((id) => {
+            const capture = captures.find((candidate) => candidate.id === id);
+            assert.ok(capture, `The ${id} capture must be recorded`);
+            return capture;
+        });
+        for (const { code, lang } of localeConfig.locales) {
+            const prefix = code === localeConfig.defaultLocale ? "" : `/${code}`;
+            const path = `${prefix}/docs/${slug}`;
+            const entry = Object.entries(outputConfig.overrides).find(
+                ([file, override]) => file.endsWith(".html") && `/${override.path}` === path
+            );
+            assert.ok(entry, `${path} must appear in the static deployment`);
+            const guide = await readFile(
+                new URL(`../.vercel/output/static/${entry[0]}`, import.meta.url),
+                "utf8"
+            );
+            assert.ok(guide.includes(`<html lang="${lang}">`), `${path} must set its language`);
+            for (const { presentation, locales } of figures) {
+                const original = presentation.url;
+                const screenshot = locales?.[code]
+                    ? original.replace(/\/([^/]+)$/, `/${code}/$1`)
+                    : original;
+                assert.ok(guide.includes(`src="${screenshot}"`), `${path} must show ${screenshot}`);
+                assert.ok(
+                    (
+                        await readFile(
+                            new URL(`../.vercel/output/static${screenshot}`, import.meta.url)
+                        )
+                    ).length,
+                    `${screenshot} must be included in the static deployment`
+                );
+            }
+        }
+    }
     const snapshots = JSON.parse(await readFile(join(isolatedBundle, "agent-pages.json"), "utf8"));
     for (const [path, snapshot] of Object.entries(snapshots)) {
         const entry = Object.entries(outputConfig.overrides).find(

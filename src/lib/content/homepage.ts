@@ -1,83 +1,37 @@
 import type { ArtworkName } from "#lib/design-system/artwork.js";
 
+/** Text for each feature is in the home namespace under `features.<key>`. */
 type HomepageFeature = {
-    title: string[];
-    description: string;
+    key: string;
     artwork: ArtworkName;
     id?: string;
-    link?: { label: string; href: string };
+    /** English path of the feature's link; its label is `features.<key>.link`. */
+    href?: string;
 };
 
 export const homepageFeatures: HomepageFeature[] = [
+    { key: "privateMessages", artwork: "conversation", href: "/privacy-matters" },
+    { key: "profiles", artwork: "identity-balloon" },
+    { key: "agents", artwork: "agent-contact", id: "agents", href: "/agents" },
+    { key: "relays", artwork: "network-flower" },
     {
-        title: ["Private messages.", "Private groups."],
-        description:
-            "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your phone, so only the people in the chat can read it.",
-        artwork: "conversation",
-        link: {
-            label: "Why privacy matters",
-            href: "/privacy-matters",
-        },
-    },
-    {
-        title: ["Separate profiles", "for friends and work."],
-        description:
-            "Pick a name and start chatting. Keep one profile for friends and another for work, and switch between them. Share each one with a link or QR code.",
-        artwork: "identity-balloon",
-    },
-    {
-        title: ["Message your AI agent."],
-        description:
-            "Give your agent its next task or check its progress while you’re away from your desk. Connect Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi or Goose running on your Mac or Linux computer. It appears in your chat list like any other contact.",
-        artwork: "agent-contact",
-        id: "agents",
-        link: {
-            label: "Connect your agent",
-            href: "/agents",
-        },
-    },
-    {
-        title: ["No central server."],
-        description:
-            "Your chats don’t depend on one company’s servers. Messages travel through independent servers called relays, and a chat can use several, so the others keep delivering if one goes offline. You choose your relays, and your profile and contacts stay yours when you switch. You can even run your own.",
-        artwork: "network-flower",
-    },
-    {
-        title: ["We can’t lock you in."],
-        description:
-            "Your profile isn’t tied to our app. White Noise is built on Marmot, an open messaging protocol any developer can use, so other apps can be built to chat with White Noise.",
+        key: "interoperability",
         artwork: "band",
         id: "interoperability",
-        link: {
-            label: "Explore Marmot",
-            href: "/docs/marmot/README.md",
-        },
+        href: "/docs/marmot/README.md",
     },
-    {
-        title: ["Open source.", "Open standards."],
-        description:
-            "You don’t have to take our word for how White Noise protects your chats. The code is public, so anyone can inspect it, help fix problems or build on it. The encryption follows MLS, an open internet standard for group messaging.",
-        artwork: "children-plant",
-        link: {
-            label: "Explore the code",
-            href: "/build",
-        },
-    },
-    {
-        title: ["Built with", "the community."],
-        description:
-            "Help shape the app you use. Tell us what feels confusing or what you wish worked better, test new releases, translate, or contribute code and design. You don’t need to be a developer to make a difference.",
-        artwork: "smith-chain",
-        link: {
-            label: "Get involved",
-            href: "/contribute",
-        },
-    },
+    { key: "openSource", artwork: "children-plant", href: "/build" },
+    { key: "community", artwork: "smith-chain", href: "/contribute" },
 ];
 
+/**
+ * Quotes and names stay as published. A descriptive context is a message under
+ * `testimonials.context.<contextKey>` in the home namespace; a social handle is literal.
+ */
 type HomepageTestimonial = {
     name: string;
-    context?: string;
+    contextKey?: string;
+    handle?: string;
     quote: string;
     source: string;
     avatar: string;
@@ -87,35 +41,35 @@ export const homepageTestimonials: HomepageTestimonial[] = [
     {
         name: "Guy Swann",
         avatar: "guy-swann",
-        context: "Host of Bitcoin Audible",
+        contextKey: "guySwann",
         quote: "Just switched to White Noise for my agent conversation … This is so cool",
         source: "https://x.com/TheGuySwann/status/2103592338451013740",
     },
     {
         name: "GIGAZINE",
         avatar: "gigazine",
-        context: "Hands-on review",
+        contextKey: "gigazine",
         quote: "White Noise is free to use and does not require an email address or phone number to register",
         source: "https://gigazine.net/gsc_news/en/20250714-whitenoise-chat-secure-messaging-nostr/",
     },
     {
         name: "Forever Laura",
         avatar: "forever-laura",
-        context: "@Laurastacksats",
+        handle: "@Laurastacksats",
         quote: "You’ll be amazed at how much it’s improved in just a few months. Private messaging is here, folks.",
         source: "https://x.com/Laurastacksats/status/2052682296843461109",
     },
     {
         name: "Juraj Bednár",
         avatar: "juraj-bednar",
-        context: "Creator of Third Ear",
+        contextKey: "jurajBednar",
         quote: "I now use White Noise primarily and SimpleX secondarily, and I talk to my Hermes agent over White Noise too.",
         source: "https://primal.net/e/2efa11b75832b86256eaec439bc9031f4de1ffeffa925e306d06dd78c7b8b0ea",
     },
     {
         name: "GG",
         avatar: "gg",
-        context: "@UnruggableGG",
+        handle: "@UnruggableGG",
         quote: "it's getting super close to the Signal UX.",
         source: "https://x.com/UnruggableGG/status/2118729627677991058",
     },
@@ -140,7 +94,7 @@ export const homepageTestimonials: HomepageTestimonial[] = [
     {
         name: "pyYTn9",
         avatar: "pyytn9",
-        context: "@tn9_py",
+        handle: "@tn9_py",
         quote: "@whitenoisechat works so well with my agents - thanks for getting this working so well. UX is brill!",
         source: "https://x.com/tn9_py/status/2119788919327772748",
     },

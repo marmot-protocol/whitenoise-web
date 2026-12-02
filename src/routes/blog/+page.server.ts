@@ -1,15 +1,18 @@
-import { error } from "@sveltejs/kit";
+import { splitLocale } from "#lib/i18n/index.js";
 import { blogMetadata } from "#lib/server/blog-presentation.js";
+import { messagesFor, pageError } from "#lib/server/messages.js";
 import { fetchBlogPostsCached } from "#lib/server/nostr.js";
 import type { PageServerLoad } from "./$types";
 
-export const load: PageServerLoad = async () => {
+export const load: PageServerLoad = async ({ url }) => {
     const posts = await fetchBlogPostsCached().catch((cause: unknown) => {
         console.error("[content] Content request failed", cause);
-        error(503, "Content is temporarily unavailable. Please try again shortly.");
+        pageError(503, "contentUnavailable");
     });
 
+    const { locale } = splitLocale(url.pathname);
     return {
+        messages: messagesFor(locale, "blog"),
         posts: posts.map(blogMetadata),
     };
 };

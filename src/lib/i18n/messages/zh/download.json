@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "下载",
+        "description": "从 App Store 免费下载 iPhone 版 White Noise，或从 Zapstore、Google Play 或 GitHub 免费下载 Android 版。无需手机号码或电子邮箱。"
+    },
+    "schema": {
+        "description": "下载 White Noise 私密聊天应用，适用于 iPhone 和 Android。"
+    },
+    "intro": {
+        "title": "下载 White Noise",
+        "description": "点两下即可创建个人资料。"
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "需要 iOS 18 或更高版本。"
+        },
+        "android": {
+            "name": "Android",
+            "requires": "需要 Android 11 或更高版本。"
+        }
+    },
+    "stores": {
+        "githubRelease": "GitHub 发布版本"
+    },
+    "setUp": "在 {platform} 上设置",
+    "firstMessage": {
+        "heading": "发起或加入聊天",
+        "start": "要发起聊天，请使用对方的个人资料链接或二维码。如果对方还没有 White Noise，请把{link}发给对方。",
+        "downloadLink": "下载链接",
+        "join": "如果朋友发给你一个下载链接，请创建个人资料，然后把你的公开个人资料链接发给对方。在{settings}中点按你的个人资料，再依次点按{shareProfile}和{shareProfileUrl}。看到对方的邀请出现在{chats}中后，打开邀请并点按{accept}。",
+        "app": {
+            "settings": "设置",
+            "shareProfile": "分享个人资料（Android 上为“分享与连接”）",
+            "shareProfileUrl": "分享个人资料链接",
+            "chats": "聊天",
+            "accept": "接受"
+        },
+        "iphone": "在 iPhone 上开始首次聊天",
+        "android": "在 Android 上开始首次聊天",
+        "faq": "查看所有问题"
+    }
+}

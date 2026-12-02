@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Kopyalayıp {name} içine yapıştırın",
+        "label": "{name} kurulum istemi",
+        "text": "{name} kurulum isteminin metni"
+    },
+    "furtherGuides": {
+        "heading": "Diğer kılavuzlar",
+        "agents": {
+            "access": "İzinler ve erişim",
+            "routing": "Sohbetler ve projeler",
+            "files": "Dosyalar ve ekler",
+            "recovery": "Yarım kalan işi kurtarma",
+            "stop": "Ajanı durdurma"
+        },
+        "builders": {
+            "firstChat": "İki kişilik sohbet geliştirme",
+            "quickstart": "Kaynak kodu yerelde denetleme",
+            "stateAndErrors": "Durum ve hatalar",
+            "compatibility": "Uyumluluğu denetleme",
+            "contribute": "Değişiklik önerme"
+        }
+    },
+    "repositories": {
+        "heading": "Kod depoları",
+        "groups": {
+            "libraries": "Kitaplıklar",
+            "apps": "Uygulamalar"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit. Mesajlaşma istemcileri geliştirmek için Rust kitaplıkları.",
+            "marmotTs": "Marmot’un TypeScript uygulaması.",
+            "ios": "Swift ile geliştirilmiş yerel iPhone uygulaması.",
+            "android": "Kotlin ile geliştirilmiş yerel Android uygulaması.",
+            "macos": "Swift ile geliştirilmiş yerel Mac uygulaması.",
+            "linux": "Odin ile geliştirilmiş yerel Linux uygulaması."
+        }
+    }
+}

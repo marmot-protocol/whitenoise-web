@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Copy and paste into {name}",
+        "label": "{name} setup prompt",
+        "text": "{name} setup prompt text"
+    },
+    "furtherGuides": {
+        "heading": "More guides",
+        "agents": {
+            "access": "Permissions and access",
+            "routing": "Conversations and projects",
+            "files": "Files and attachments",
+            "recovery": "Recover interrupted work",
+            "stop": "Stop an agent"
+        },
+        "builders": {
+            "firstChat": "Build a two-person chat",
+            "quickstart": "Run a local source check",
+            "stateAndErrors": "State and errors",
+            "compatibility": "Check compatibility",
+            "contribute": "Contribute a change"
+        }
+    },
+    "repositories": {
+        "heading": "Repositories",
+        "groups": {
+            "libraries": "Libraries",
+            "apps": "Apps"
+        },
+        "descriptions": {
+            "mdk": "The Marmot Development Kit. Rust libraries for building messaging clients.",
+            "marmotTs": "The TypeScript implementation of Marmot.",
+            "ios": "The native iPhone app, built in Swift.",
+            "android": "The native Android app, built in Kotlin.",
+            "macos": "The native Mac app, built in Swift.",
+            "linux": "The native Linux app, built in Odin."
+        }
+    }
+}

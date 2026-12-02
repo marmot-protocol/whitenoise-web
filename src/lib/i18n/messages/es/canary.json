@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Canario de vigilancia",
+        "description": "Canario de vigilancia y declaración de transparencia de White Noise y la Internet Privacy Foundation."
+    },
+    "name": "Canario de vigilancia de White Noise",
+    "intro": "En esta página, la Internet Privacy Foundation publica su declaración periódica de transparencia sobre White Noise. Tenemos previsto reafirmarla cada mes.",
+    "lastReaffirmed": "Última confirmación: {date}",
+    "noAttestation": "Aún no se ha publicado ninguna confirmación",
+    "viewLatest": "Ver el último evento firmado",
+    "note": "Si esta página tarda más de lo previsto en actualizarse, la demora por sí sola no permite sacar una conclusión concreta. Puede haber retrasos por motivos operativos habituales.",
+    "past": {
+        "heading": "Confirmaciones anteriores",
+        "empty": "Aún no hay confirmaciones anteriores.",
+        "view": "Ver evento firmado",
+        "viewLabel": "Ver evento firmado: {title}"
+    }
+}

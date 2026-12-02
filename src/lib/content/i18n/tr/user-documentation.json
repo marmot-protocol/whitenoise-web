@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Android ayarları",
+        "description": "Android'de bir White Noise ayarını bulun ve neyi değiştirdiğini görün."
+    },
+    "settings/ios": {
+        "title": "iOS ayarları",
+        "description": "iPhone'da bir White Noise ayarını bulun ve neyi değiştirdiğini görün."
+    },
+    "settings/android/diagnostics": {
+        "title": "Android tanılama ve yerel günlükler",
+        "description": "Android için White Noise'ın hangi tanılama verilerini paylaşacağını seçin; cihazınızda saklanan günlükleri inceleyin, dışa aktarın veya temizleyin."
+    },
+    "settings/ios/diagnostics": {
+        "title": "iOS tanılama ve yerel günlükler",
+        "description": "iOS için White Noise'ın hangi tanılama verilerini paylaşacağını seçin; iPhone'unuzdaki denetim günlüklerini dışa aktarın veya temizleyin."
+    },
+    "settings/relays": {
+        "title": "Röleler",
+        "description": "Rölelerin profilinizi yayımlamayı, davet almayı ve destek sohbetlerini nasıl etkilediği ve bunları Android ile iOS'ta nasıl yöneteceğiniz."
+    },
+    "settings/identity": {
+        "title": "Kimlik, anahtarlar ve oturumu kapatma",
+        "description": "Açık ve özel anahtarlarınız, bunları güvenle dışa aktarma ve Android ile iOS'ta oturumu kapatmanın, silmenin, bir profili silmenin ve uygulama verilerini silmenin neyi kaldırdığı."
+    },
+    "get-started/install/android": {
+        "title": "White Noise'u kurun ve ayarlayın",
+        "description": "White Noise'u Android'e kurun ve bir profil oluşturun."
+    },
+    "get-started/install/ios": {
+        "title": "White Noise'u kurun ve ayarlayın",
+        "description": "White Noise'u iPhone'a kurun ve bir profil oluşturun."
+    },
+    "get-started/first-message/android": {
+        "title": "Mesaj gönderin",
+        "description": "White Noise'ta Android'de birini bulun ve sohbet başlatın."
+    },
+    "get-started/first-message/ios": {
+        "title": "Mesaj gönderin",
+        "description": "White Noise'ta iPhone'da birini bulun ve sohbet başlatın."
+    },
+    "using/profiles/android": {
+        "title": "Profiliniz",
+        "description": "Android'de herkese açık profilinizi düzenleyin, fotoğraf veya kapak görseli ekleyin, profil değiştirin veya ekleyin ve profilinizi paylaşın."
+    },
+    "using/profiles/ios": {
+        "title": "Profiliniz",
+        "description": "iOS'ta profilinizi düzenleyin ve paylaşın, profiller arasında geçiş yapın, oturumu kapatın ve bir profili silin."
+    },
+    "using/contacts/android": {
+        "title": "Kişiler",
+        "description": "Android'de insanları bulun, kişileri yönetin, özel takma adlar ve notlar ekleyin, kişi başına bildirimleri ayarlayın."
+    },
+    "using/contacts/ios": {
+        "title": "Kişiler",
+        "description": "iOS'ta insanları bulun, sohbet ve grup başlatın, arkadaşlarınızı White Noise'a davet edin."
+    },
+    "using/groups/android": {
+        "title": "Gruplar",
+        "description": "Bir grup oluşturun, üyeleri ve ayarları yönetin, gruptan ayrılın veya grubu silin ve Android'de eşitlenmeyi bırakan bir grubu kurtarın."
+    },
+    "using/groups/ios": {
+        "title": "Gruplar",
+        "description": "Bir grup oluşturun, üyeleri ve ayarları yönetin, gruptan ayrılın veya grubu silin ve iPhone'da eşitlenmeyi bırakan bir grubu kurtarın."
+    },
+    "using/messages/android": {
+        "title": "Mesajlar",
+        "description": "Sohbet başlatın, mesaj yazıp gönderin; mesajları yanıtlayın, bunlara tepki verin, düzenleyin, iletin, seçin veya silin."
+    },
+    "using/messages/ios": {
+        "title": "Mesajlar",
+        "description": "iPhone'da metin gönderin, mesaj dikte edin; özel emoji, çıkartma, sesli mesaj ve anket kullanın."
+    },
+    "using/media/android": {
+        "title": "Medya ve indirmeler",
+        "description": "Fotoğraf, video, dosya ve sesli mesajları gönderin ve düzenleyin, medyayı görüntüleyin ve kaydedin, indirmeleri denetleyin."
+    },
+    "using/media/ios": {
+        "title": "Medya ve indirmeler",
+        "description": "iPhone'da fotoğraf, video, sesli mesaj ve GIF gönderin, medyayı görüntüleyin ve kaydedin, indirmeleri ve depolamayı yönetin."
+    },
+    "using/notifications/android": {
+        "title": "Bildirimler",
+        "description": "Bildirimlere izin verin, push veya yerel teslimatı seçin, önizlemeleri gizleyin ve uyarıları geciktiren Android ayarlarını kontrol edin."
+    },
+    "using/notifications/ios": {
+        "title": "Bildirimler",
+        "description": "iPhone'da bildirimlere izin verin, Yerel Bildirimler ile Native Push'u açın, Kilit Ekranı önizlemelerini ve bahsetme uyarılarını ayarlayın."
+    },
+    "using/recovery/android": {
+        "title": "Hesabınızı yedekleyin ve kurtarın",
+        "description": "Özel anahtarınızı yedekleyin, oturumu kapatın veya bu Android cihazdaki bir hesabı silin."
+    },
+    "using/recovery/ios": {
+        "title": "Hesabınızı yedekleyin ve kurtarın",
+        "description": "iPhone'da özel anahtarınızı dışa aktarın, onunla giriş yapın, oturumu kapatın veya bir profili silin."
+    },
+    "using/privacy/android": {
+        "title": "Gizlilik ve güvenlik ayarları",
+        "description": "Android'de ekran güvenliği, uygulama kilidi, engelleme, kaybolan mesajlar ve tanılama."
+    },
+    "using/privacy/ios": {
+        "title": "Gizlilik ve güvenlik ayarları",
+        "description": "iPhone'da uygulama değiştirici gizliliği, Otomatik Kilit, engelleme, bildirimler, bağlantı önizlemeleri ve uygulama verilerini silme."
+    },
+    "troubleshooting/access": {
+        "title": "Hesap erişimi",
+        "description": "White Noise kimliğinizi yeniden kullanın ve bir özel anahtarın neyi geri getirebileceğini öğrenin."
+    },
+    "troubleshooting/invitations": {
+        "title": "Davetler",
+        "description": "Eksik veya geciken davetlerin sorununu giderin."
+    },
+    "troubleshooting/delivery": {
+        "title": "Mesaj teslimi",
+        "description": "Bir mesajın cihazınızdan çıkıp çıkmadığını ve alıcının alıp almadığını kontrol edin."
+    },
+    "troubleshooting/notifications": {
+        "title": "Bildirimler",
+        "description": "White Noise arka plandayken yeni mesajlar için uyarı alın."
+    },
+    "troubleshooting/media": {
+        "title": "Medya ve dosyalar",
+        "description": "Ekleri gönderin ve açın, başkalarından gelen dosyaları güvenle ele alın."
+    },
+    "troubleshooting/connection": {
+        "title": "Bağlantı",
+        "description": "Mesajların gönderilip alınabilmesi için rölelere yeniden bağlanın."
+    },
+    "troubleshooting/report-problem": {
+        "title": "Sorun bildirme",
+        "description": "Kişilerinizin gizliliğini korurken bakımcıların ihtiyaç duyduğu bilgileri toplayın."
+    },
+    "agents/access": {
+        "title": "Ajan erişimi",
+        "description": "Bir bağlayıcıyı kurmadan önce ajanınıza kimin mesaj gönderebileceğine ve neye erişebileceğine karar verin."
+    },
+    "agents/routing": {
+        "title": "Ajan yönlendirmesi",
+        "description": "Bir mesajın doğru çalışma ortamına, hesaba, sohbete ve projeye ulaştığını doğrulayın."
+    },
+    "agents/files": {
+        "title": "Ajan dosyaları",
+        "description": "Bir ajanla medyayı güvenle paylaşın ve işlendiğini doğrulayın."
+    },
+    "agents/recovery": {
+        "title": "Ajanı kurtarma",
+        "description": "Kesintiye uğrayan işi, önceki etkileri denetleyerek kurtarın."
+    },
+    "agents/stop": {
+        "title": "Ajanı durdurma",
+        "description": "Bir ajanı nasıl durduracağınızı seçin ve her yolun neyi değiştirdiğini görün."
+    },
+    "build/quickstart": {
+        "title": "Derleme hızlı başlangıcı",
+        "description": "Sabitlenmiş bir MDK commit’i çekin ve küçük bir yerel depolama testi grubu çalıştırın."
+    },
+    "build/first-chat": {
+        "title": "İki kişilik bir sohbet geliştirin",
+        "description": "İki hesabın şifreli bir grubu paylaştığı ve yerel bir röle üzerinden mesaj alışverişi yaptığı küçük bir Rust programı geliştirin."
+    },
+    "build/state-and-errors": {
+        "title": "Durum ve hatalar",
+        "description": "Yerel istemci durumunu koruyun, gönderme ve alma durumunu ayrı izleyin ve hatalardan güvenle kurtarın."
+    },
+    "build/compatibility": {
+        "title": "İstemci uyumluluğu",
+        "description": "Belirli istemci ve kitaplık sürümleri arasında hangi Marmot akışlarının çalıştığını test edin ve kaydedin."
+    },
+    "build/contribute": {
+        "title": "Katkıda bulunun",
+        "description": "Bir depo seçin ve özel veriler çıkarılmış, yeniden üretilebilir bir rapor hazırlayın."
+    },
+    "compatibility": {
+        "title": "Uyumluluk",
+        "description": "Platform gereksinimlerini ve kayıtlı doğrulama temellerini kontrol edin."
+    },
+    "settings/android/translation": {
+        "title": "Mesajları çevirme",
+        "description": "Offline Translator'ı yükleyin ve çeviri dillerini seçin."
+    },
+    "settings/android/dictation": {
+        "title": "Metin dikte etme",
+        "description": "Konuşma tanımayı kurun ve dikte edilen metni göndermeden önce gözden geçirin."
+    },
+    "using/profiles/linux": {
+        "title": "Profiliniz",
+        "description": "Herkese açık profilinizi düzenleyin ve paylaşın, Linux hesaplarını değiştirin veya ekleyin; oturumu kapatmayı hesabı kaldırmaktan ayırt edin."
+    },
+    "using/contacts/linux": {
+        "title": "Kişiler",
+        "description": "Linux'ta kişilere göz atın ve paylaşın, yerel takma adlar kaydedin, CSV ve JSON içe veya dışa aktarın, insanları kaldırın veya engelleyin."
+    },
+    "using/groups/linux": {
+        "title": "Gruplar",
+        "description": "Linux gruplarını oluşturun ve gruplara katılın, grup ayrıntılarını düzenleyin, üyeleri davet edin, yöneticileri yönetin, kaybolan mesajları ayarlayın ve güvenle ayrılın."
+    },
+    "using/messages/linux": {
+        "title": "Mesajlar",
+        "description": "Linux'ta mesaj gönderin, yanıtlayın, düzenleyin, iletin, yerel geçmişte arayın, okunabilir dökümleri dışa aktarın ve mesajları silin."
+    },
+    "using/media/linux": {
+        "title": "Fotoğraflar, dosyalar ve sesli mesajlar",
+        "description": "Linux'ta dosya ve sesli kayıt gönderin, ekleri önizleyin ve kaydedin, sesi yerel olarak metne dönüştürün ve bağlantı önizlemelerini denetleyin."
+    },
+    "using/notifications/linux": {
+        "title": "Bildirimler",
+        "description": "Linux masaüstü uyarılarını, önizleme gizliliğini ve sesleri ayarlayın, sohbetleri sessize alın ve eksik bildirimleri teşhis edin."
+    },
+    "settings/linux": {
+        "title": "Linux ayarları",
+        "description": "Linux başlangıç, görünüm, bildirim, ağ, kimlik, depolama ve gizlilik ayarlarını, her yedekleme denetiminin sınırlarıyla birlikte bulun."
+    },
+    "settings/linux/diagnostics": {
+        "title": "Linux tanılama ve yerel günlükler",
+        "description": "Linux tanılama paylaşımını, ayrı denetim günlüğü kaydedicisini, dosya silmeyi ve mevcut saklama bilgilerinin sınırlarını anlayın."
+    },
+    "get-started/install/linux": {
+        "title": "White Noise'u kurun ve ayarlayın",
+        "description": "Bir Linux AppImage, Flatpak veya taşınabilir tarball seçin, cihaz kasanızı oluşturun ve yerel anahtarlı ya da uzak imzalayıcılı bir hesap ekleyin."
+    },
+    "get-started/first-message/linux": {
+        "title": "Mesaj gönderin",
+        "description": "Röle ve davet anahtarı hazırlığını kontrol edin, kişilerden bir Linux sohbeti başlatın veya grup oluşturun, mesaj gönderin ve davetlere yanıt verin."
+    },
+    "using/recovery/linux": {
+        "title": "Hesabınızı yedekleyin ve kurtarın",
+        "description": "Yerel kimlikleri veya uzak imzalayıcıları Linux ayarlarından ayrı yedekleyin; parola kaybının, oturumu kapatmanın ve kaldırmanın nelere mal olabileceğini anlayın."
+    },
+    "using/privacy/linux": {
+        "title": "Gizlilik denetimleri",
+        "description": "Linux kasa kilidini, bağlantı ve harita denetimlerini, bildirim önizlemelerini, kişi engellemeyi ve proxy ayarlarını tam klasör şifrelemesi varsaymadan kullanın."
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "meta": {
+        "title": "Häufig gestellte Fragen",
+        "description": "Antworten zu den ersten Schritten mit White Noise, Privatsphäre, Identität, Gruppen, Relays und verbundenen Agenten."
+    },
+    "intro": {
+        "title": "Häufig gestellte Fragen.",
+        "description": "Erste Schritte, Privatsphäre, Gruppen, Relays und die Verbindung mit deinem eigenen KI-Agenten."
+    },
+    "groups": {
+        "gettingStarted": {
+            "title": "Erste Schritte",
+            "items": {
+                "free": {
+                    "question": "Ist White Noise frei und kostenlos?",
+                    "answer": "Ja, in beiderlei Hinsicht. Die App ist vollständig kostenlos. Sie ist außerdem freie, quelloffene Software. Alle dürfen den Code lesen, ändern und weitergeben. Die White-Noise-Apps stehen unter der AGPL-3.0. Das Marmot-Protokoll und die MDK-Bibliothek, auf denen auch andere Apps aufbauen, stehen unter der freizügigen MIT-Lizenz."
+                },
+                "funding": {
+                    "question": "Wer finanziert White Noise?",
+                    "answer": "White Noise wird von der gemeinnützigen Internet Privacy Foundation sowie von OpenSats, der Human Rights Foundation und And Other Stuff unterstützt. Das Projekt nimmt auch Spenden an. Die App zeigt keine Werbung, und IPF verkauft keine personenbezogenen Daten.",
+                    "link": "Projekt unterstützen"
+                },
+                "devices": {
+                    "question": "Welche Geräte kann ich nutzen?",
+                    "answer": "White Noise gibt es für iPhone im App Store und auch für Android. Für Android empfehlen wir Zapstore. Die App ist außerdem über Google Play und zum Download auf GitHub verfügbar.",
+                    "link": "Download-Optionen ansehen"
+                },
+                "startChat": {
+                    "question": "Wie starte ich einen Chat oder trete einem bei?",
+                    "answer": "Nutze den Profil-Link oder QR-Code der anderen Person, um einen Chat zu starten. Wenn dir jemand einen Download-Link geschickt hat, richte White Noise ein und schick der Person deinen öffentlichen Profil-Link. Öffne ihre Einladung in der Chatliste und tippe auf „Annehmen“.",
+                    "link": "So startest du einen Chat"
+                },
+                "missingInvitation": {
+                    "question": "Was tun, wenn meine Einladung nicht ankommt?",
+                    "answer": "Öffne White Noise mit aktiver Internetverbindung und prüfe deine Chatliste. Fehlt die Einladung, schick der Person, die sie gesendet hat, deinen öffentlichen Profil-Link. So kann sie prüfen, ob sie das richtige Profil eingeladen hat. Wenn du dasselbe Profil auf einem anderen Gerät oder in einer kompatiblen App nutzt, sieh auch dort nach.",
+                    "link": "Probleme mit Einladungen beheben"
+                },
+                "nostrAccount": {
+                    "question": "Brauche ich ein Nostr-Konto?",
+                    "answer": "Nein. Du kannst direkt in White Noise ein Profil erstellen. Wenn du schon ein Nostr-Konto hast, kannst du dich damit anmelden. Deine Chats aus anderen Apps bleiben dort. Teile deinen öffentlichen Profil-Link mit deinen Kontakten und halte deinen privaten Anmeldeschlüssel geheim."
+                },
+                "multipleDevices": {
+                    "question": "Kann ich dieselbe Identität auf mehreren Geräten nutzen?",
+                    "answer": "Mit demselben privaten Schlüssel kannst du dich auf einem anderen Handy anmelden und dein Profil mitnehmen. Chats und Gruppenmitgliedschaften bleiben auf dem Gerät, auf dem sie entstanden sind. Die Mitglieder müssen dich deshalb auf dem neuen Gerät erneut einladen. Die Verknüpfung von Geräten zur Synchronisierung von Chats wird im Marmot-Protokoll derzeit entwickelt.",
+                    "link": "Mehr zur Entwicklung für mehrere Geräte"
+                }
+            }
+        },
+        "privacyAndIdentity": {
+            "title": "Privatsphäre und Identität",
+            "items": {
+                "readers": {
+                    "question": "Wer kann meine Nachrichten lesen?",
+                    "answer": "Nur die Personen im Chat. Nachrichten, Fotos und Dateien werden auf dem Gerät der sendenden Person Ende zu Ende verschlüsselt und auf den Geräten der Teilnehmenden entschlüsselt. Die Relays und Medienserver, die sie zustellen, speichern ausschließlich verschlüsselte Kopien. Personen im Chat können das Empfangene dennoch kopieren oder teilen. Ein KI-Agent im Chat kann Nachrichten an seinen Modellanbieter weitergeben. Wer Zugriff auf dein entsperrtes oder kompromittiertes Gerät hat, kann möglicherweise die Nachrichten darauf lesen."
+                },
+                "visibility": {
+                    "question": "Was können andere über mich sehen?",
+                    "answer": "Profilname, Profilfoto und Kurzbeschreibung sind öffentlich. Wähle also Angaben, die du teilen möchtest. Ein Spitzname reicht. White Noise fragt nie nach deiner Telefonnummer oder E-Mail-Adresse und kann sie daher niemandem anzeigen. Wer ein Relay betreibt, kann Netzwerkdaten wie deine IP-Adresse sehen. Auch was du in Chats teilst, kann etwas über dich verraten."
+                },
+                "storage": {
+                    "question": "Wo werden meine Nachrichten und Dateien gespeichert?",
+                    "answer": "Unterhaltungsdaten werden auf deinem Gerät gespeichert. Unabhängige Relays speichern auch verschlüsselte Nachrichtenereignisse und leiten sie weiter. Wie lange sie diese speichern, hängt vom jeweiligen Relay ab. Medien in verschlüsselten Unterhaltungen werden vor dem Hochladen auf Medienserver verschlüsselt. Die öffentlichen Profilangaben und Profilbilder sind für alle einsehbar. Kopien auf unabhängigen Servern können bestehen bleiben.",
+                    "link": "Datenschutzerklärung lesen"
+                },
+                "lostKey": {
+                    "question": "Was passiert, wenn ich mein Handy oder meinen privaten Schlüssel verliere?",
+                    "answer": "Sichere deinen privaten Schlüssel (nsec), solange du noch Zugriff auf dein Handy hast. Mit ihm kannst du dich auch nach einem Wechsel oder Verlust wieder mit deiner Identität anmelden. Nur du hast ihn, deshalb kann White Noise ihn nicht für dich wiederherstellen. Der Schlüssel stellt dein Profil wieder her. Dein Nachrichtenverlauf bleibt auf dem alten Gerät. Bitte deshalb die Gruppenmitglieder, dich erneut einzuladen. Wenn dein Handy oder Schlüssel gestohlen wird, informiere deine Kontakte auf einem anderen Weg und nutze das Profil nicht weiter."
+                },
+                "dataCollection": {
+                    "question": "Welche Informationen erhebt White Noise?",
+                    "answer": "Die Freigabe von Nutzungs- und Telemetriedaten ist standardmäßig deaktiviert. Wenn du sie einschaltest, übermittelt die Produktanalyse vordefinierte Ereignisse und in Wertebereiche eingeteilte Messwerte. Die Telemetrie umfasst Leistungsmesswerte, eine zurücksetzbare Installationskennung, Informationen zur App und zum Gerät sowie Relay-Adressen. Beide umfassen weder Nachrichteninhalte noch Kontakte, Konto- oder Gruppenkennungen. Die Freigabe von Gruppendiagnoseprotokollen erfordert eine gesonderte Zustimmung. Diese Protokolle enthalten Gruppen- und Nachrichtenkennungen. Schaltest du die Freigabe unter iOS oder Android ein, werden die dafür vorgesehenen Protokolle automatisch an IPF übertragen. Push-Benachrichtigungen, öffentliche Profile und verbundene Dienste haben eigene Datenflüsse, die in der Datenschutzerklärung beschrieben sind.",
+                    "link": "Nachlesen, welche Daten wann geteilt werden"
+                }
+            }
+        },
+        "groupsAndNetwork": {
+            "title": "Gruppen und Netzwerk",
+            "items": {
+                "relay": {
+                    "question": "Was ist ein Relay?",
+                    "answer": "Ein Relay ist ein Server, der im Nostr-Netzwerk Nachrichten empfängt, speichert und weiterleitet. White Noise verschlüsselt die Inhalte von Unterhaltungen, bevor es sie an Relays sendet. Wer ein Relay betreibt, kann Verbindungsdaten wie deine IP-Adresse sehen, die verschlüsselten Nachrichten aber nicht lesen."
+                },
+                "relayOffline": {
+                    "question": "Was passiert, wenn ein Relay ausfällt?",
+                    "answer": "Marmot unterstützt die Zustellung über mehrere Relays. So hängt eine Unterhaltung nicht von einem einzigen Server ab. Andere gemeinsam genutzte Relays können weiter Nachrichten zustellen, solange sie erreichbar sind. Die Zustellung kann sich dennoch verzögern, wenn Teilnehmende kein geeignetes Relay erreichen oder ihre Internetverbindung verlieren."
+                },
+                "chooseRelays": {
+                    "question": "Kann ich meine Relays auswählen oder ein eigenes betreiben?",
+                    "answer": "Ja. In White Noise kannst du Relays konfigurieren und selbst ein kompatibles Nostr-Relay betreiben. Die Personen in einer Unterhaltung brauchen einen gemeinsamen Weg, um Nachrichten auszutauschen. Die ausgewählten Relays müssen daher für die ganze Gruppe funktionieren. Wenn du ein eigenes Relay betreibst, hast du die Kontrolle über diesen Server. Anderswo gespeicherte Kopien liegen außerhalb deiner Kontrolle.",
+                    "link": "Deine Relays ändern"
+                },
+                "connection": {
+                    "question": "Was tun, wenn keine Verbindung zustande kommt?",
+                    "answer": "Prüfe zuerst, ob dein Handy online ist, und folge dann der Anleitung zur Verbindung. Ein Chat kann mehrere Relays nutzen. Ein einzelner nicht erreichbarer Server legt ihn daher nicht lahm. White Noise braucht weiterhin eine funktionierende Internetverbindung und kann die Erreichbarkeit nicht garantieren.",
+                    "link": "Verbindungsprobleme beheben"
+                },
+                "admins": {
+                    "question": "Was können Gruppenadmins tun?",
+                    "answer": "Admins verwalten die Gruppenmitgliedschaft. Sie können nach den Regeln der Gruppe Mitglieder hinzufügen und entfernen. Sobald die Entfernung im Verschlüsselungszustand der Gruppe wirksam ist, kann das entfernte Mitglied mit seinen alten Schlüsseln keine neuen Nachrichten mehr entschlüsseln. Bereits empfangene, gespeicherte oder geteilte Nachrichten werden dadurch nicht gelöscht."
+                }
+            }
+        },
+        "agents": {
+            "title": "Agenten",
+            "items": {
+                "supportedAgents": {
+                    "question": "Welche Agenten kann ich verbinden?",
+                    "answer": "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi und Goose. Dein Agent arbeitet auf deinem eigenen Mac oder Linux-Rechner mit seinen üblichen Tools und Konten weiter. Du schreibst ihm von White Noise auf deinem Handy aus. Füge den Einrichtungs-Prompt in deinen Agenten ein, bestätige die Installation und füge dann den öffentlichen Schlüssel des Agenten unter „Neue Nachricht“ hinzu. Die Anleitung zur Einrichtung erklärt, welche Konten ihm schreiben können.",
+                    "link": "Deinen Agenten verbinden"
+                },
+                "agentEncryption": {
+                    "question": "Was schützt die Verschlüsselung, wenn ich einem Agenten schreibe?",
+                    "answer": "Sie verhindert, dass die beteiligten Relays die Nachrichten zwischen White Noise und dem Connector des Agenten lesen können. Der Agent erhält die Nachricht, damit er antworten kann. Was danach passiert, hängt von seinem Modellanbieter, seinen Tools und seinen Protokolleinstellungen ab. Ein Cloud-Modell läuft auch mit der Verbindung über White Noise weiterhin in der Cloud."
+                }
+            }
+        }
+    }
+}

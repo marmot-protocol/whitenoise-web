@@ -1,0 +1,124 @@
+{
+    "skipLink": "跳到正文",
+    "header": {
+        "home": "White Noise 首页",
+        "mainNavigation": "主导航",
+        "mobileNavigation": "移动端导航",
+        "openMenu": "打开菜单",
+        "closeMenu": "关闭菜单",
+        "more": "更多",
+        "moreActive": "更多 / {page}"
+    },
+    "navigation": {
+        "home": "首页",
+        "privacyMatters": "隐私为何重要",
+        "contribute": "参与项目",
+        "blog": "博客",
+        "faq": "常见问题",
+        "privacyPolicy": "隐私政策",
+        "termsOfService": "服务条款",
+        "canary": "透明度声明",
+        "download": "下载"
+    },
+    "guides": {
+        "documentation": {
+            "title": "文档",
+            "navigationLabel": "文档章节",
+            "description": "了解如何使用和设置 White Noise，以及如何排查问题。",
+            "sections": {
+                "getStarted": "开始使用",
+                "using": "使用 White Noise",
+                "settings": "设置",
+                "troubleshooting": "问题排查",
+                "agents": "智能体",
+                "build": "开发"
+            }
+        },
+        "agents": {
+            "title": "智能体",
+            "navigationLabel": "智能体指南章节",
+            "description": "将 Mac 或 Linux 电脑上已在运行的受支持智能体连接到手机上的 White Noise。",
+            "sections": {
+                "gettingStarted": "开始使用"
+            }
+        },
+        "builders": {
+            "title": "开发者指南",
+            "navigationLabel": "开发者指南章节",
+            "description": "为你的应用加入端到端加密群聊。Marmot 使用 Nostr 身份，无需手机号码。",
+            "sections": {
+                "gettingStarted": "入门",
+                "choosingMarmot": "选择 Marmot",
+                "clientFlow": "客户端流程",
+                "protocolBasics": "协议基础",
+                "repositories": "代码仓库"
+            }
+        },
+        "marmot": {
+            "title": "Marmot 协议",
+            "navigationLabel": "协议指南章节",
+            "description": "了解客户端收发群组邀请和加密群组消息时需要遵循哪些共同规则。",
+            "sections": {
+                "gettingStarted": "入门",
+                "identity": "身份",
+                "groupsAndEncryption": "群组与加密",
+                "messageDelivery": "消息传递"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "本页目录",
+        "codeExample": "代码示例",
+        "scrollableTable": "可滚动的文档表格",
+        "currentSection": "{navigation}：{section}"
+    },
+    "notices": {
+        "legalTranslation": "本译文仅供参考。如与英文版有出入，以英文版为准。",
+        "legalTranslationLink": "阅读英文版",
+        "untranslated": "此页面暂未翻译成你的语言，当前显示英文版。"
+    },
+    "language": {
+        "menu": "语言：{language}",
+        "navigation": "语言"
+    },
+    "theme": {
+        "toLight": "切换到浅色模式",
+        "toDark": "切换到深色模式"
+    },
+    "closing": {
+        "statement": "聊天里的话，\n只留给聊天的人。",
+        "download": "下载"
+    },
+    "footer": {
+        "legalNavigation": "法律信息",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "项目支持方",
+        "heading": "感谢以下支持方"
+    },
+    "copy": {
+        "action": "复制{label}",
+        "copied": "已复制{label}。",
+        "unavailable": "复制功能不可用。请选择文字并手动复制。"
+    },
+    "error": {
+        "notFound": "找不到页面",
+        "failed": "出了点问题",
+        "notFoundHeading": "找不到页面。",
+        "failedHeading": "出了点问题。",
+        "backHome": "返回首页",
+        "messages": {
+            "notFound": "找不到内容",
+            "internalError": "内部错误",
+            "retry": "请稍后重试。",
+            "contentUnavailable": "内容暂时无法访问，请稍后重试。",
+            "documentationNotFound": "找不到文档",
+            "blogPostNotFound": "找不到博客文章",
+            "agentGuideNotFound": "找不到智能体指南"
+        }
+    },
+    "schema": {
+        "websiteDescription": "一款保护隐私的开源聊天应用。端到端加密聊天，无需手机号码或电子邮箱。"
+    }
+}

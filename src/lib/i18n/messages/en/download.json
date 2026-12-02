@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Download",
+        "description": "Get White Noise free for iPhone from the App Store, or for Android from Zapstore, Google Play or GitHub. No phone number or email required."
+    },
+    "schema": {
+        "description": "Download the White Noise private messenger for iPhone and Android."
+    },
+    "intro": {
+        "title": "Download White Noise",
+        "description": "It takes two taps to create a profile."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Requires iOS 18 or newer."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Requires Android 11 or newer."
+        }
+    },
+    "stores": {
+        "githubRelease": "GitHub Release"
+    },
+    "setUp": "Set up on {platform}",
+    "firstMessage": {
+        "heading": "Start or join a chat",
+        "start": "To start a chat, use the other person’s profile link or QR code. If they need White Noise, send them the {link}.",
+        "downloadLink": "download link",
+        "join": "If a friend sent you a download link, create a profile and send them your public profile link. In {settings}, tap your profile, then {shareProfile} and {shareProfileUrl}. When their invitation appears in {chats}, open it and tap {accept}.",
+        "app": {
+            "settings": "Settings",
+            "shareProfile": "Share Profile",
+            "shareProfileUrl": "Share Profile URL",
+            "chats": "Chats",
+            "accept": "Accept"
+        },
+        "iphone": "First chat on iPhone",
+        "android": "First chat on Android",
+        "faq": "See all questions"
+    }
+}

@@ -1,0 +1,34 @@
+# Lähetä viesti
+
+Molemmilla on oltava White Noise tai jokin toinen yhteensopiva Marmot-sovellus, joka on otettu käyttöön ja yhdistetty. Henkilön tunnistaa Nostr-julkisesta avaimesta (osoite, joka alkaa merkeillä `npub`). Hänen sovelluksensa on myös julkaistava kutsuavaimet, jotta voit aloittaa keskustelun. Jos se ei onnistu, katso [Kutsuongelmat](/docs/troubleshooting/invitations).
+
+Kahdenkeskisen keskustelun voi aloittaa kohdasta **Uusi viesti** henkilön Nostr-osoitteella tai npub-avaimella. Myös profiilin QR-koodin skannaus toimii.
+
+## Aloita keskustelu
+
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Keskustelut-työkalupalkki, jossa Uusi viesti -painike on oikeassa yläkulmassa." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Käytä Keskustelut-näkymässä Uusi viesti -painiketta oikeassa yläkulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+1. Napauta **Keskustelut**-näkymässä **Uusi viesti**, niin **Uusi keskustelu** -näkymä aukeaa.
+2. Kirjoita henkilön Nostr-osoite tai npub tai napauta **Skannaa QR-koodi**, jos haluat skannata hänen profiilikoodinsa.
+3. Valitse henkilö tuloksista. **Vahvistettu**-merkki tarkoittaa, että hänen osoitteensa on vahvistettu.
+
+Jos sinulla on jo keskustelu kyseisen henkilön kanssa, White Noise pyytää valitsemaan olemassa olevan keskustelun tai napauttamaan **Aloita uusi keskustelu**. Jos haku ei löydä profiilia, varmista osoite henkilöltä itseltään. Jos haku tai keskustelun luominen epäonnistuu, tarkista yhteytesi ja napauta **Yritä uudelleen**.
+
+<figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Uusi keskustelu -näkymä, jossa on Uusi ryhmä, Skannaa QR-koodi ja nimen tai npub-avaimen hakukenttä." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Hae nimellä tai npub-avaimella alareunassa tai valitse Skannaa QR-koodi. Tässä esimerkissä ei ole vielä yhteystietoja. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+## Lähetä ensimmäinen viesti
+
+1. Avaa uusi keskustelu ja etsi kehote, joka pyytää sinua lähettämään ensimmäisen viestin.
+2. Kirjoita viesti kirjoituskenttään ja lähetä se.
+
+**Odotettu tulos:** tekstisi näkyy keskustelussa. Paikallinen lähetystila kertoo etenemisestä vain laitteellasi, eikä vastaanottaja välttämättä ole vielä verkossa tai lukenut viestiä.
+
+Jos viestin kohdalla lukee **Ei toimitettu**, napauta sitä ja valitse **Yritä uudelleen**, jos haluat lähettää sen uudelleen, tai **Poista**, jos haluat hylätä sen. Jos White Noise kertoo, että olet estänyt tämän henkilön, tarkista napauttamalla **Näytä profiili**, kuka hän on, ja napauta sitten **Poista esto**, jotta voit lähettää viestejä. Jos keskustelun synkronointi on yhä kesken, odota hetki ja napauta **Yritä uudelleen**. Jos viestien lähetys epäonnistuu toistuvasti, katso [Toimitusongelmat](/docs/troubleshooting/delivery).
+
+## Kutsu uusi henkilö
+
+Napauta Uusi keskustelu -näkymässä **Kutsu White Noiseen** tai **Jaa kutsu**, jolloin jakovaihtoehdot aukeavat ja mukana on kutsu ladata sovellus.
+
+## Hyväksy tai hylkää kutsu
+
+Kun joku kutsuu sinut keskusteluun tai ryhmään, keskustelussa näkyvät **Hyväksy** ja **Hylkää**. Avaa kutsu ja napauta **Hyväksy**, jos haluat liittyä, tai **Hylkää**, jos haluat kieltäytyä. Lisäapua saat sivulta [Kutsuongelmat](/docs/troubleshooting/invitations).

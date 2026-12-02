@@ -1,6 +1,7 @@
 import { redirect } from "@sveltejs/kit";
 import type { Handle } from "@sveltejs/kit/hooks";
 import { getCanonicalRedirect } from "#lib/canonical-url.js";
+import { localeInfo, splitLocale } from "#lib/i18n/index.js";
 import { pageMarkdown, prefersMarkdown, varyOnAccept } from "#lib/server/agent-markdown.js";
 import { building } from "$app/env";
 
@@ -16,7 +17,10 @@ export const handle: Handle = async ({ event, resolve }) => {
         !building &&
         ["GET", "HEAD"].includes(event.request.method) &&
         prefersMarkdown(event.request.headers.get("Accept"));
-    let response = await resolve(event);
+    const { lang } = localeInfo(splitLocale(event.url.pathname).locale);
+    let response = await resolve(event, {
+        transformPageChunk: ({ html }) => html.replace('<html lang="en">', `<html lang="${lang}">`),
+    });
     if (response.headers.get("Content-Type")?.startsWith("text/html")) {
         varyOnAccept(response.headers);
         if (markdown && response.status === 200) {

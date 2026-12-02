@@ -1010,6 +1010,72 @@ body {
         gap: var(--gap-columns);
     }
 }
+/*
+ * Translated navigation labels can be wider than the desktop header. The header then
+ * measures itself and switches to the menu button layout above the tablet breakpoint,
+ * using the same rules as the media query above.
+ */
+.site-header[data-compact] {
+    .desktop-nav,
+    .header-actions > .theme-toggle {
+        display: none;
+    }
+    .header-actions {
+        padding-left: 0;
+    }
+    .compact-page-name {
+        display: block;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--gap-columns);
+        min-width: var(--icon-target);
+        min-height: var(--icon-target);
+    }
+    .header-inner {
+        position: static;
+    }
+    .mobile-nav:not([hidden]) {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        padding-inline: var(--space-32);
+        border-inline: 0;
+        border-top: 0;
+        max-height: calc(var(--viewport-height) - var(--size-header));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .mobile-nav > .theme-toggle {
+        align-self: flex-start;
+    }
+    .mobile-more summary {
+        justify-content: space-between;
+        min-height: var(--icon-target);
+        white-space: normal;
+    }
+    .mobile-more-links {
+        display: flex;
+        flex-direction: column;
+        padding-left: var(--space-24);
+        border-left: var(--stroke-hairline) solid var(--color-rule);
+        margin-bottom: var(--space-12);
+    }
+    .mobile-nav a {
+        padding-block: var(--space-12);
+    }
+    .mobile-nav a[aria-current],
+    .mobile-nav a:hover {
+        text-decoration: underline;
+        text-underline-offset: var(--space-4);
+    }
+}
 @media (max-width: 640px) {
     html:has(.compact-guide-nav) {
         scroll-padding-top: calc(

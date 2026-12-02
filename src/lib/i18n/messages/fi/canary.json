@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Avoimuusilmoitus (warrant canary)",
+        "description": "White Noisen ja Internet Privacy Foundationin avoimuusilmoitus (warrant canary)."
+    },
+    "name": "White Noisen avoimuusilmoitus",
+    "intro": "Tällä sivulla Internet Privacy Foundation julkaisee White Noisea koskevan säännöllisen avoimuusilmoituksensa. Tarkoituksenamme on vahvistaa ilmoitus uudelleen joka kuukausi.",
+    "lastReaffirmed": "Viimeksi vahvistettu: {date}",
+    "noAttestation": "Ei vielä julkaistuja vahvistuksia",
+    "viewLatest": "Näytä uusin allekirjoitettu tapahtuma",
+    "note": "Jos sivua ei päivitetä odotetussa aikataulussa, pelkästä viivästyksestä ei pidä tehdä yksiselitteisiä johtopäätöksiä. Tavalliset toimintaan liittyvät syyt voivat aiheuttaa viiveitä.",
+    "past": {
+        "heading": "Aiemmat vahvistukset",
+        "empty": "Aiempia vahvistuksia ei vielä ole.",
+        "view": "Näytä allekirjoitettu tapahtuma",
+        "viewLabel": "Näytä allekirjoitettu tapahtuma: {title}"
+    }
+}

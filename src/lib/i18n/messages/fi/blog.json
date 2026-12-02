@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blogi",
+        "description": "White Noise -tiimin uusimmat päivitykset ja artikkelit turvallisesta viestinnästä, yksityisyydestä ja Nostr-protokollasta."
+    },
+    "name": "White Noisen blogi",
+    "schemaDescription": "Projektin kuulumisia ja artikkeleita turvallisesta viestinnästä, yksityisyydestä ja Marmot-protokollasta.",
+    "empty": {
+        "heading": "Hiljainen hetki.",
+        "text": "Verkosta ei juuri nyt ole saatavilla artikkeleita. Voit palata myöhemmin tai tutustua kehittäjien oppaisiin ja koodivarastoihin."
+    },
+    "post": {
+        "back": "Takaisin blogiin",
+        "published": "Julkaistu {date}",
+        "description": "Lue {title} White Noisen blogista"
+    }
+}

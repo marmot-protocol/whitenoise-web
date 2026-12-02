@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "Gizlilik neden önemli?",
+        "description": "Özel sohbetler bize düşünme, yakınlaşma ve kendimiz olma alanı açar. White Noise’un dayandığı ilkeleri okuyun."
+    },
+    "schema": {
+        "headline": "Gizlilik insan olmanın bir parçası.",
+        "description": "Özel sohbetlerin neden önemli olduğu ve White Noise’un gizliliğe yaklaşımı."
+    },
+    "intro": {
+        "title": "Gizlilik insan olmanın bir parçası.",
+        "description": "Bir arkadaşla sohbet. Yüksek sesle sormaya hazır olmadığınız bir soru. Gelişmesi için zamana ihtiyaç duyan bir fikir."
+    },
+    "sections": {
+        "room": {
+            "heading": "Kendiniz olabileceğiniz bir alan.",
+            "paragraphs": [
+                "Birinin dinlediğini bildiğimizde farklı konuşuruz. Kimsenin bizi izlemediği bir ortamda düşüncelerimizi toparlayabilir, fikrimizi değiştirebilir ve kimseye kendimizi kanıtlamaya çalışmadan yakınlaşabiliriz.",
+                "Bu alan internette de olmalı. Günlük mesajlarımız, kapalı kapılar ardındaki bir konuşma kadar özeni hak eder."
+            ]
+        },
+        "encryption": {
+            "heading": "Her sohbette gizlilik.",
+            "paragraphs": [
+                "White Noise, bire bir ve grup sohbetlerinin tümünü uçtan uca şifreler. Böylece paylaştığınız fotoğraflar, sesli mesajlar ve planlar yalnızca sohbetteki kişilere ulaşır. Katılımcılar aldıklarını kopyalayabilir veya paylaşabilir. Sohbetteki bir yapay zekâ ajanı, mesajları model sağlayıcısına veya bağlı araçlara aktarabilir.",
+                "Telefon numarası veya e-posta olmadan profil oluşturabilirsiniz. Profilinizdeki ad, fotoğraf ve hakkınızda yazdığınız bilgiler herkese açıktır. Paylaşmakta sakınca görmediğiniz bilgileri seçin."
+            ]
+        },
+        "choice": {
+            "heading": "Korumaya değer bir seçenek.",
+            "paragraphs": [
+                "Özel iletişimin olağan olduğu bir dünya istiyoruz. İnsanlara kolayca ulaşabildiğimiz ve bunu yaparken sohbetlerimiz üzerindeki denetimi elden bırakmadığımız bir dünya.",
+                "White Noise bu çabaya bir katkı. Proje hâlâ gelişiyor ve siz de bu gelişime katkıda bulunabilirsiniz."
+            ]
+        },
+        "practice": {
+            "heading": "Bu ilkeleri nasıl uyguluyoruz?",
+            "paragraphs": [
+                "Anahtarlarınız ve sohbet geçmişiniz cihazınızda saklanır. Röle denen sunucular mesajlarınızın şifreli kopyalarını saklar ve iletir. Her grup mesajı profil anahtarınız yerine tek kullanımlık bir anahtarla imzalanır. Röle operatörleri IP adresinizi ve hangi şifreli mesajların aynı gruba ait olduğunu görebilir. Internet Privacy Foundation da çalıştırdığı rölelerde bu bilgileri görebilir. Nostr’da yayımladığınız kişi listeleri herkese açıktır.",
+                "Uygulamanın düzgün çalışıp çalışmadığını, hangi özelliklerin kullanıldığını ve nerede sorun çıktığını bilmek istiyoruz. Bunun için izninizi istiyoruz. Siz açana kadar kullanım verileri ve telemetri paylaşılmaz. Paylaşmamayı seçerseniz bir kaybınız olmaz. Ürün analitiği, önceden tanımlanmış olayları ve aralıklara ayrılmış değerleri kullanır. Telemetri toplu performans ölçümlerini, sıfırlanabilir bir kurulum tanımlayıcısını, uygulama ve cihaz bilgilerini ve röle adreslerini içerir. İki veri akışında da mesaj içeriği, açık anahtarlar, kişiler veya hesap ve grup tanımlayıcıları bulunmaz. Bu ölçümler için kendi sunucularımızı kullanıyoruz. Uygulamada reklam tanımlayıcıları veya izleme araçları yok. Grup tanılama günlükleri ayrı bir ayarla paylaşılır. iOS ve Android’de paylaşımı açarsanız uygun günlükler otomatik olarak IPF’ye yüklenir. Daha ayrıntılı olan bu günlükler, grup ve mesaj tanımlayıcılarını içerir. Mesaj içeriği veya anahtarlara ait veriler asla bu günlüklere girmez.",
+                "İzin istediğimizi söylemek kolay, bunu belgelemek daha zor. Bu yüzden cihazınızdan hangi verilerin çıktığını, sunucularımızın bunlardan hangi bilgileri çıkarabildiğini ve hangi bilgileri çıkaramadığını, ayrıca verilerin ne kadar süre saklandığını ayrıntılarıyla yazdık."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Gizlilik Politikamızı okuyun",
+        "description": "White Noise’un verilerinizi nasıl işlediğini, hangi bilgileri topladığını ve gizlilikle ilgili hangi seçenekleri sunduğunu öğrenin."
+    }
+}

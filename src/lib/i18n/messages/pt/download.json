@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Baixar",
+        "description": "Baixe o White Noise de graça para iPhone na App Store ou para Android no Zapstore, Google Play ou GitHub. Você não precisa de número de telefone nem de e-mail."
+    },
+    "schema": {
+        "description": "Baixe o White Noise, o app de mensagens privado para iPhone e Android."
+    },
+    "intro": {
+        "title": "Baixe o White Noise",
+        "description": "Bastam dois toques para criar um perfil."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Requer iOS 18 ou posterior."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Requer Android 11 ou posterior."
+        }
+    },
+    "stores": {
+        "githubRelease": "Versão no GitHub"
+    },
+    "setUp": "Configurar no {platform}",
+    "firstMessage": {
+        "heading": "Inicie ou entre em uma conversa",
+        "start": "Para iniciar uma conversa, use o link do perfil ou o código QR da outra pessoa. Se ela ainda precisar instalar o White Noise, envie o {link}.",
+        "downloadLink": "link de download",
+        "join": "Se um amigo enviou a você um link de download, crie um perfil e envie a ele o link do seu perfil público. Em {settings}, toque no seu perfil, depois em {shareProfile} e em {shareProfileUrl}. Quando o convite aparecer em {chats}, abra-o e toque em {accept}.",
+        "app": {
+            "settings": "Configurações",
+            "shareProfile": "Compartilhar perfil (Compartilhar e conectar no Android)",
+            "shareProfileUrl": "Compartilhar URL do perfil",
+            "chats": "Bate-papos (Conversas no Android)",
+            "accept": "Aceitar"
+        },
+        "iphone": "Primeira conversa no iPhone",
+        "android": "Primeira conversa no Android",
+        "faq": "Veja todas as perguntas"
+    }
+}

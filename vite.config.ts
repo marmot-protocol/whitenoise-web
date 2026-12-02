@@ -3,6 +3,7 @@ import { sveltekit } from "@sveltejs/kit/vite";
 import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
+import localeConfig from "./src/lib/i18n/locales.json" with { type: "json" };
 
 // Vercel sets this for the project, and the adapter then adds a deployment cookie that
 // requires split entry chunks, so the build fails with one bundle. One bundle already
@@ -17,6 +18,15 @@ export default defineConfig(({ command }) => ({
             // One client bundle per deploy: a crawler rendering older HTML either hydrates the
             // whole page or keeps the prerendered HTML, never a missing chunk's error page.
             output: { bundleStrategy: "single" },
+            // Each language's home page starts a crawl through its localized links.
+            prerender: {
+                entries: [
+                    "*",
+                    ...localeConfig.locales
+                        .filter(({ code }) => code !== localeConfig.defaultLocale)
+                        .map(({ code }) => `/${code}` as const),
+                ],
+            },
             csp: {
                 mode: "auto",
                 directives: {
@@ -43,7 +53,9 @@ export default defineConfig(({ command }) => ({
                 // Preserve the public .md URL while serving its prerendered page as HTML.
                 server.middlewares.use((request, _response, next) => {
                     const url = new URL(request.url ?? "/", "http://preview.local");
-                    if (url.pathname === "/docs/marmot/README.md") {
+                    if (
+                        /^(?:\/[a-z]{2}(?:-[a-z]+)?)?\/docs\/marmot\/README\.md$/.test(url.pathname)
+                    ) {
                         request.url = `${url.pathname}.html${url.search}`;
                     }
                     next();

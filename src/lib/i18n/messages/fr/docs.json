@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Documentation",
+        "description": "Guides d’utilisation de White Noise sur Android, iOS et Linux, avec de l’aide sur les paramètres et les agents connectés."
+    },
+    "hub": {
+        "heading": "Guides",
+        "platform": "Plateforme",
+        "allPlatforms": "Toutes les plateformes",
+        "search": "Rechercher un guide",
+        "results": {
+            "one": "{count} guide",
+            "other": "{count} guides"
+        },
+        "noResults": "Essayez une recherche plus courte ou sélectionnez Toutes les plateformes.",
+        "noSectionResults": "Aucun guide correspondant dans cette section.",
+        "moreResults": "Plus de résultats",
+        "searchLoading": "Chargement de la recherche en texte intégral",
+        "searchReady": "La recherche en texte intégral est prête.",
+        "searchError": "La recherche porte uniquement sur les titres et les résumés. La recherche en texte intégral est indisponible.",
+        "searchRetry": "Relancer la recherche en texte intégral",
+        "compatibility": "Versions et compatibilité",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} sur {platform}",
+        "navigation": "Navigation du guide",
+        "allGuides": "Tous les guides",
+        "platform": "Plateforme du guide",
+        "readFor": "Lire ce guide pour {platform}",
+        "contents": "Contenu de la page",
+        "iosCaptures": "Les images montrent des versions compilées localement dans le simulateur iOS. Elles n’attestent pas d’une validation pour l’App Store. Certaines images des guides iOS sont antérieures à la version du code relue. Consultez la page « {link} ».",
+        "iosCapturesLink": "Captures d’écran sur iPhone : détails et limites",
+        "iosNoCaptures": "Ce guide ne contient pas encore de captures d’écran iOS.",
+        "continueReading": "Continuer la lecture",
+        "previous": "Précédent : {title}",
+        "next": "Suivant : {title}"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "defaultLocale": "en",
+    "locales": [
+        { "code": "en", "lang": "en", "ogLocale": "en_US", "name": "English" },
+        { "code": "de", "lang": "de", "ogLocale": "de_DE", "name": "Deutsch" },
+        { "code": "es", "lang": "es", "ogLocale": "es_ES", "name": "Español" },
+        { "code": "fi", "lang": "fi", "ogLocale": "fi_FI", "name": "Suomi" },
+        { "code": "fr", "lang": "fr", "ogLocale": "fr_FR", "name": "Français" },
+        { "code": "it", "lang": "it", "ogLocale": "it_IT", "name": "Italiano" },
+        { "code": "pt", "lang": "pt-BR", "ogLocale": "pt_BR", "name": "Português" },
+        { "code": "ru", "lang": "ru", "ogLocale": "ru_RU", "name": "Русский" },
+        { "code": "tr", "lang": "tr", "ogLocale": "tr_TR", "name": "Türkçe" },
+        { "code": "zh", "lang": "zh-Hans", "ogLocale": "zh_CN", "name": "简体中文" },
+        { "code": "zh-hant", "lang": "zh-Hant", "ogLocale": "zh_TW", "name": "繁體中文" }
+    ]
+}

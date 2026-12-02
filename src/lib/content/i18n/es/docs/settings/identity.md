@@ -1,0 +1,76 @@
+# Identidad, claves y cierre de sesión
+
+Tu perfil se identifica mediante un par de claves. Comparte tu **clave pública** para que otras personas puedan encontrarte y conectar contigo. Quien tenga tu **clave privada** puede usar tu perfil, y White Noise no puede recuperarla por ti.
+
+Los procedimientos siguientes cubren Android e iOS. En Linux, usa [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) para las contraseñas de la bóveda, las claves de identidad y los límites de las copias de seguridad, y [Tu perfil](/docs/using/profiles/linux) para eliminar la cuenta. No uses el procedimiento de copia de seguridad del teléfono para recuperar una bóveda de Linux.
+
+> **Importante:** Tu clave privada solo restaura tu identidad. Después de un borrado, los grupos, mensajes y archivos multimedia anteriores desaparecen de ese dispositivo, incluso si vuelves a iniciar sesión con la misma clave, y necesitas invitaciones nuevas para volver a unirte a los grupos. Consulta Recuperación para [Android](/docs/using/recovery/android) o [iOS](/docs/using/recovery/ios).
+
+## Importar una copia de seguridad cifrada
+
+White Noise exporta las copias de seguridad de identidad como cadenas NIP-49 `ncryptsec1` protegidas con tu frase de contraseña. Las pantallas de inicio de sesión actuales requieren una clave privada descifrada, que en estas guías aparece como `nsec`. Antes de eliminar una identidad o los datos de su app, mantén el perfil existente con la sesión iniciada en su dispositivo y ten a mano la copia de seguridad `ncryptsec1` y su frase de contraseña. Pide a los responsables del runtime o de la app un método de confianza para descifrar NIP-49 en local, y confirma que produce tu `nsec` antes de eliminar nada. Guarda la clave y la frase de contraseña en dispositivos de confianza; evita los conversores en línea y las subidas web.
+
+## Claves de invitación
+
+Las claves de invitación, también llamadas paquetes de claves, se publican en tus relés para que otras personas puedan añadirte a grupos. Necesitas al menos una publicada para recibir invitaciones nuevas a grupos. En ambas plataformas, **Herramientas de desarrollo > Gestión de paquetes de llaves** (en iOS, **Paquetes de llaves**) tiene **Publicar nuevo paquete de claves** (en iOS, **Publicar nuevo paquete de llaves**). En iOS, activa primero **Herramientas de desarrollo**. En Android, está en **Configuración** > **Ayuda y soporte** > **Herramientas de desarrollo** > **Gestión de paquetes de llaves**; **Actualizar paquetes de llaves** publica de nuevo el paquete de claves actual sin reemplazarlo, y **Eliminar paquete de claves** publica un evento de eliminación y borra ese paquete de la caché local. Consulta Grupos para [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
+
+## Android: claves del perfil
+
+Abre **Configuración** > **Perfil** > **Claves del perfil**. El encabezado muestra si el perfil usa **Firma local** o un **Firmante externo**. También muestra si la sesión de la cuenta está en ejecución, junto con el estado de la conexión.
+
+- **Llave pública**: **Copiar clave pública** copia tu clave pública.
+- **Clave privada** (solo con firma local): **Mostrar clave privada** revela la clave sin copiarla, y **Copiar clave privada** la copia. White Noise borra esa copia del portapapeles pasados unos 60 segundos, salvo que copies otra cosa antes, y Android puede ejecutar el borrado con retraso.
+- Si iniciaste sesión con Amber, Amber guarda la clave privada, así que administra las copias de seguridad en Amber.
+
+### Exportar la clave privada
+
+1. En **Exportar**, en la pantalla **Claves del perfil**, toca **Exportar clave privada cifrada**.
+2. Escribe dos veces una contraseña larga y única. La app muestra su solidez, y necesitas esta contraseña para abrir el archivo cifrado.
+3. Toca **Exportar** para guardar un archivo, o **Ver copia de seguridad** para copiarla o exportarla. La vista previa se oculta a los 30 segundos o cuando sales de la pantalla.
+
+**Exportar nsec** abre **Mantén segura tu clave privada**, donde compartes o guardas la clave sin procesar como un archivo de texto plano sin protección. Expone la clave a la app que elijas. Una copia de seguridad cifrada o un gestor de contraseñas de confianza es más seguro. Si la exportación caduca, vuelve a Claves del perfil y empieza de nuevo; no se escribió ningún dato de la clave. Consulta [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/android).
+
+### Cerrar sesión
+
+**Cerrar sesión** está al final de **Configuración** y en **Sesión de cuenta**, dentro de Claves del perfil.
+
+
+- **Permanece en este dispositivo:** Se conservan tus grupos y tu historial de mensajes, y también tus borradores. El perfil sigue disponible en este dispositivo, así que puedes volver a iniciar sesión desde el selector de cuentas.
+- **Qué cambia:** Las notificaciones de esta cuenta se detienen y se borran los datos temporales de la app.
+- **Eliminar las claves de invitación de los relays**: Activado de forma predeterminada. Intenta eliminarlas para que no recibas invitaciones de grupo nuevas mientras tienes la sesión cerrada. Desactívalo para dejarlas publicadas.
+
+Si la app dice que algunas claves de invitación pueden seguir en los relés, tu sesión está cerrada pero esas claves pueden seguir publicadas.
+
+### Cerrar sesión y borrar
+
+> **Advertencia:** Esto elimina de forma permanente los mensajes y los datos de cifrado de grupo de esta cuenta y quita de este dispositivo su clave de inicio de sesión. Sus claves de invitación publicadas también se eliminan de los relés. Puedes volver a iniciar sesión con la misma clave, pero los grupos, mensajes y archivos multimedia anteriores desaparecen de este dispositivo. Haz antes una copia de seguridad de tu clave privada.
+
+1. En **Sesión de cuenta**, dentro de **Claves del perfil**, toca **Cerrar sesión y borrar** una vez que tu clave privada tenga una copia de seguridad segura.
+2. Escribe WIPE en el campo de confirmación y toca **Borrar**.
+3. La app abandona tus grupos y elimina tus claves de invitación. Después borra los datos locales e informa de cuántos grupos se abandonaron y cuántas claves se eliminaron.
+
+Si el resultado es **Borrado de datos locales incompleto**, puede que queden algunos datos en el dispositivo.
+
+## iOS: claves del perfil
+
+Abre **Configuración > Llaves del perfil**. **Llave pública** muestra solo tu npub, con un botón para copiar. En **Llave privada**, **Mostrar clave privada** y **Copiar llave privada** piden cada uno una confirmación y después revelan o copian la clave en texto sin cifrar. Al hacerlo, la clave queda marcada de forma permanente como gestionada de manera insegura.
+
+En **Haz una copia de tu llave privada**:
+
+- **Crear copia con contraseña** abre la hoja **Llave privada cifrada**. Escribe una **Contraseña** y **Confirmar contraseña** y toca **Exportar** para compartir una copia de seguridad ncryptsec1. White Noise nunca guarda la contraseña.
+- **Crear copia sin contraseña** pregunta **¿Exportar sin contraseña?**. Toca **Exportar llave** para compartir la clave en texto sin cifrar y marcarla de forma permanente como gestionada de manera insegura.
+
+## iOS: cerrar sesión y eliminar el perfil
+
+Ambas acciones están al final de la pantalla principal de Configuración y se aplican al perfil activo.
+
+- **Cerrar sesión** abre una hoja. Con **Borrar datos locales** desactivado, este perfil y sus datos locales permanecen en este dispositivo, y su botón **Iniciar sesión** en la lista **Listo para iniciar sesión** de la pantalla de bienvenida sigue requiriendo su clave privada. **Iniciar sesión con otra cuenta** usa una clave distinta. Con **Borrar datos locales** activado, los chats, los archivos multimedia y la clave secreta de este perfil se borran de este dispositivo y abandonas tus grupos; escribe el nombre del perfil y toca **Cerrar sesión y eliminar datos**.
+- **Eliminar perfil** es el equivalente en iOS de Cerrar sesión y borrar en Android. Cierra tu sesión y elimina de forma permanente de este dispositivo los chats, los archivos multimedia, los borradores, la clave secreta y los ajustes locales de este perfil. Abandonas tus grupos, y tus otros perfiles no se ven afectados. Escribe el nombre del perfil exactamente para confirmar. Si falla, la pantalla dice No se pudo borrar el perfil.
+
+Abandonar los chats puede tardar hasta un minuto, así que mantén White Noise abierto hasta que termine. Si aparece **Detalles de la limpieza**, es que parte de la limpieza no terminó, y la pantalla enumera lo que se eliminó y lo que puede quedar.
+
+> **Advertencia:** Después de eliminar un perfil o borrar sus datos locales, volver a iniciar sesión con la misma clave conserva tu identidad, pero no restaura los grupos, mensajes ni archivos multimedia anteriores. Necesitarás invitaciones de grupo nuevas. Los mensajes cifrados que ya se entregaron a otros miembros y las copias que conservan relés independientes se quedan donde están.
+
+> **Advertencia:** Haz una copia de seguridad de la clave privada de cada perfil y confirma que tienes un método de recuperación local que funcione para cada copia de seguridad cifrada antes de borrar todos los datos de la app.
+
+**Borrar datos de la app** en Privacidad y seguridad elimina todos los perfiles y todos los datos locales del iPhone. Consulta [Configuración de iOS](/docs/settings/ios).

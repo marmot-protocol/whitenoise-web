@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | 無需電話號碼的私密聊天",
+        "description": "與一個人或整個群組分享端對端加密的訊息、照片及語音訊息。White Noise 免費且開放原始碼，無需電話號碼或電子郵件地址。"
+    },
+    "schema": {
+        "description": "保護隱私的開放原始碼通訊軟體，支援私訊、群組聊天與代理程式連線。對話採用端對端加密。無需電話號碼或電子郵件地址。"
+    },
+    "hero": {
+        "tagline": "私密聊天，無需電話號碼。",
+        "lead": "傳訊息給一個人，或開始群組聊天。無需電子郵件地址。",
+        "download": "下載",
+        "firstChat": "瞭解如何開始聊天",
+        "note": "免費、開放原始碼，沒有廣告。"
+    },
+    "demo": {
+        "heading": "看看怎麼用",
+        "description": "將收到的西班牙文訊息翻成英文，再用英文撰寫回覆，以西班牙文傳送。",
+        "play": "播放 Android 示範影片",
+        "failed": "無法播放示範影片。",
+        "openVideo": "開啟影片",
+        "setup": "設定 Offline Translator",
+        "transcriptTitle": "查看示範步驟",
+        "transcript": {
+            "translate": "長按 Elena 傳來的西班牙文訊息，點選「翻譯」。英文譯文是「See you at seven at the west gate?」（七點在西門見？）",
+            "reply": "輸入「I have the tickets.」（票在我這裡。）收起鍵盤，開啟附件選單，再點選「翻譯」。",
+            "send": "確認西班牙文預覽「Tengo las entradas.」，再點選「傳送」，把西班牙文回覆傳到聊天中。"
+        },
+        "videoLabel": "White Noise Android 翻譯示範影片"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "私密訊息。\n私密群組。",
+            "description": "和一個人或整個群組分享訊息、照片、語音訊息及檔案。這些內容都會在離開手機前經過端對端加密，只有聊天中的人能讀取。",
+            "link": "隱私為何重要"
+        },
+        "profiles": {
+            "title": "朋友和工作，\n用不同的個人檔案。",
+            "description": "選個名字就能開始聊天。與朋友聊天用一份個人檔案，工作用另一份，兩者可以切換。每份個人檔案都能透過連結或 QR 碼分享。"
+        },
+        "agents": {
+            "title": "傳訊息給你的 AI 代理程式。",
+            "description": "離開電腦後，還是能交代代理程式下一項任務或查看進度。連接在你的 Mac 或 Linux 電腦上執行的 Hermes、OpenClaw、Codex、Claude Code、OpenCode、Pi 或 Goose。它會像其他聯絡人一樣出現在聊天清單中。",
+            "link": "連接你的代理程式"
+        },
+        "relays": {
+            "title": "沒有中央伺服器。",
+            "description": "你的聊天無需依賴任何單一公司的伺服器。訊息透過稱為中繼站的獨立伺服器傳遞。一場聊天可以使用多個中繼站，其中一個離線時，其餘的仍可傳遞訊息。你可以選擇中繼站，換了中繼站，個人檔案和聯絡人依然由你掌握。你甚至可以自行架設中繼站。"
+        },
+        "interoperability": {
+            "title": "個人檔案不受單一應用程式限制。",
+            "description": "你的個人檔案不受我們的應用程式限制。White Noise 採用 Marmot，這是任何開發者都能使用的開放通訊協定，因此開發者也能打造可與 White Noise 互通的聊天應用程式。",
+            "link": "瞭解 Marmot"
+        },
+        "openSource": {
+            "title": "開放原始碼。\n開放標準。",
+            "description": "White Noise 如何保護聊天，從程式碼就能看出來。程式碼公開，任何人都能檢查、協助修正問題，或以此為基礎開發其他應用。加密依循 MLS，這是群組通訊的開放網際網路標準。",
+            "link": "查看程式碼"
+        },
+        "community": {
+            "title": "和社群一起\n打造這款應用程式。",
+            "description": "一起改進你使用的應用程式。告訴我們哪裡不清楚、哪裡可以更好用，也可以測試新版本、參與翻譯，或貢獻程式碼與設計。就算不會寫程式，也能一起參與。",
+            "link": "參與專案"
+        }
+    },
+    "testimonials": {
+        "heading": "大家怎麼說",
+        "hint": "左右捲動，或按方向鍵瀏覽引言。",
+        "source": "閱讀原文",
+        "context": {
+            "guySwann": "Bitcoin Audible 主持人",
+            "gigazine": "實際操作評測",
+            "jurajBednar": "Third Ear 創作者"
+        }
+    },
+    "faq": {
+        "heading": "你可能想問的\n幾個問題。",
+        "all": "查看所有問題"
+    }
+}

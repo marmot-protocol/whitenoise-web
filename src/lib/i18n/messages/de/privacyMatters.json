@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "Warum Privatsphäre zählt",
+        "description": "Private Gespräche geben uns Raum zum Nachdenken, für Nähe und dafür, wir selbst zu sein. Lies, welche Grundsätze hinter White Noise stehen."
+    },
+    "schema": {
+        "headline": "Privatsphäre gehört zum Menschsein.",
+        "description": "Warum private Gespräche wichtig sind und wie White Noise mit ihnen umgeht."
+    },
+    "intro": {
+        "title": "Privatsphäre gehört zum Menschsein.",
+        "description": "Ein Gespräch mit einem Freund. Eine Frage, die du noch nicht laut stellen willst. Eine Idee, die sich erst entwickeln muss."
+    },
+    "sections": {
+        "room": {
+            "heading": "Raum, um du selbst zu sein.",
+            "paragraphs": [
+                "Wir sprechen anders, wenn wir wissen, dass jemand mithört. Im Privaten können wir Dinge klären, unsere Meinung ändern und einander näherkommen, ohne vor Publikum eine Rolle spielen zu müssen.",
+                "Diesen Freiraum sollte es auch online geben. Alltägliche Nachrichten verdienen dieselbe Sorgfalt wie ein Gespräch hinter verschlossener Tür."
+            ]
+        },
+        "encryption": {
+            "heading": "Privatsphäre in jedem Chat.",
+            "paragraphs": [
+                "White Noise verschlüsselt jeden Chat Ende zu Ende, ob zu zweit oder in einer Gruppe. So erreichen die Fotos, Sprachnachrichten und Pläne, die du teilst, nur die Personen im Chat. Sie können das Empfangene weiterhin kopieren oder teilen. Ein KI-Agent im Chat kann Nachrichten an seinen Modellanbieter oder verbundene Tools weitergeben.",
+                "Du kannst ein Profil ohne Telefonnummer oder E-Mail-Adresse erstellen. Name, Foto und Kurzbeschreibung in deinem Profil sind öffentlich. Wähle also nur Angaben, die du teilen möchtest."
+            ]
+        },
+        "choice": {
+            "heading": "Diese Wahl soll uns bleiben.",
+            "paragraphs": [
+                "Wir wollen eine Welt, in der private Kommunikation selbstverständlich ist. In der du andere leicht erreichst, ohne dabei die Kontrolle über jedes Gespräch abzugeben.",
+                "White Noise ist ein Beitrag dazu. Die App entwickelt sich weiter, und du kannst sie mitgestalten."
+            ]
+        },
+        "practice": {
+            "heading": "Wie wir das umsetzen.",
+            "paragraphs": [
+                "Deine Schlüssel und dein Chatverlauf werden auf deinem Gerät gespeichert. Server, sogenannte Relays, speichern verschlüsselte Kopien deiner Nachrichten und leiten sie weiter. Jede Gruppennachricht wird mit einem Einmalschlüssel statt mit deinem Profilschlüssel signiert. Wer ein Relay betreibt, kann deine IP-Adresse sehen und erkennen, welche verschlüsselten Nachrichten zur selben Gruppe gehören. Das gilt auch für die Internet Privacy Foundation auf den Relays, die sie betreibt. Jede Nostr-Kontaktliste, die du veröffentlichst, ist öffentlich.",
+                "Wir wollen wissen, ob die App funktioniert, welche Funktionen genutzt werden und wo Fehler auftreten. Deshalb fragen wir nach deiner Zustimmung. Nutzungs- und Telemetriedaten werden erst geteilt, wenn du das einschaltest. Wenn du ablehnst, hast du keine Nachteile. Für die Produktanalyse werden vordefinierte Ereignisse und in Wertebereiche eingeteilte Messwerte verwendet. Die Telemetrie umfasst zusammengefasste Leistungsmesswerte, eine zurücksetzbare Installationskennung, Informationen zur App und zum Gerät sowie Relay-Adressen. Zu diesen Daten gehören weder Nachrichteninhalte noch öffentliche Schlüssel, Kontakte, Konto- oder Gruppenkennungen. Für diese Messungen verwenden wir eigene Server. Die App enthält keine Werbekennungen oder Tracker. Ob du Gruppendiagnoseprotokolle teilst, entscheidest du separat. Aktivierst du die Freigabe auf iOS oder Android, werden die dafür vorgesehenen Protokolle automatisch an IPF übertragen. Diese ausführlicheren Protokolle enthalten Gruppen- und Nachrichtenkennungen, aber niemals Nachrichteninhalte oder Schlüsselmaterial.",
+                "Dass wir um Erlaubnis bitten, lässt sich leicht behaupten und schwerer dokumentieren. Deshalb haben wir genau aufgeschrieben, was dein Gerät verlässt, was unsere Server daraus ableiten können und was nicht, und wie lange die Daten gespeichert werden."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Datenschutzerklärung lesen",
+        "description": "Erfahre, wie White Noise mit deinen Daten umgeht, welche Informationen erhoben werden und welche Möglichkeiten du beim Datenschutz hast."
+    }
+}

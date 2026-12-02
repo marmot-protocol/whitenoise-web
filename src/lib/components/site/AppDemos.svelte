@@ -3,6 +3,7 @@ import { tick } from "svelte";
 import Action from "#lib/components/system/Action.svelte";
 import Disclosure from "#lib/components/system/Disclosure.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
+import { href, t } from "#lib/i18n/page.js";
 
 const clip = "/demos/android-translate.mp4";
 let player: HTMLVideoElement;
@@ -23,21 +24,21 @@ async function start(event: MouseEvent) {
 
 <section class="feature-block illustrated" id="app-demos" aria-labelledby="app-demos-heading">
     <div class="feature-copy">
-        <h2 id="app-demos-heading">See how the app works</h2>
-        <p>Read an incoming Spanish message in English, then type a reply in English and send it in Spanish.</p>
+        <h2 id="app-demos-heading">{t("demo.heading")}</h2>
+        <p>{t("demo.description")}</p>
         <div class="demo-actions">
             {#if !started}
-                <Action href={clip} onclick={start} label="Play Android demo" variant="secondary" />
+                <Action href={clip} onclick={start} label={t("demo.play")} variant="secondary" />
             {:else if failed}
-                <div role="status">The demo could not play. <TextLink href={clip}>Open the video</TextLink></div>
+                <div role="status">{t("demo.failed")} <TextLink href={clip}>{t("demo.openVideo")}</TextLink></div>
             {/if}
-            <TextLink href="/docs/settings/android/translation">Set up Offline Translator</TextLink>
+            <TextLink href={href("/docs/settings/android/translation")}>{t("demo.setup")}</TextLink>
         </div>
-        <Disclosure title="Read the demo">
+        <Disclosure title={t("demo.transcriptTitle")}>
             <ol>
-                <li>Long-press Elena’s Spanish message and tap Translate. It reads “See you at seven at the west gate?”</li>
-                <li>Type “I have the tickets.” Close the keyboard, open the attachment menu and tap Translate.</li>
-                <li>Check the Spanish preview, “Tengo las entradas.” Tap Send to put the Spanish reply in the chat.</li>
+                <li>{t("demo.transcript.translate")}</li>
+                <li>{t("demo.transcript.reply")}</li>
+                <li>{t("demo.transcript.send")}</li>
             </ol>
         </Disclosure>
     </div>
@@ -55,7 +56,7 @@ async function start(event: MouseEvent) {
             controls
             playsinline
             hidden={!started || failed}
-            aria-label="White Noise Android translation demo"
+            aria-label={t("demo.videoLabel")}
             bind:this={player}
             onerror={() => { failed = true; }}
         ></video>

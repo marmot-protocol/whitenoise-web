@@ -1,8 +1,9 @@
 <script lang="ts">
 import Surface from "#lib/components/system/Surface.svelte";
+import { t } from "#lib/i18n/page.js";
 </script>
-<Surface class="supporters" label="Project supporters">
-    <p>With support from</p>
+<Surface class="supporters" label={t("supporters.label")}>
+    <p>{t("supporters.heading")}</p>
     <div>
         <img
             src="/images/ipf.svg"

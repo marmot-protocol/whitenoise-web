@@ -2,7 +2,11 @@
 // for information about these interfaces
 declare global {
     namespace App {
-        // interface Error {}
+        interface Error {
+            message: string;
+            /** A key under `error.messages` in the common namespace, shown in the page's language. */
+            code?: string;
+        }
         // interface Locals {}
         // interface PageData {}
         interface PageState {

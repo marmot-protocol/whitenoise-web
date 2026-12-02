@@ -3,13 +3,17 @@ import JsonLd from "#lib/components/JsonLd.svelte";
 import BlogImage from "#lib/components/site/BlogImage.svelte";
 import PageMeta from "#lib/components/site/PageMeta.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLang, currentLocale, href, t } from "#lib/i18n/page.js";
+import { canonicalUrl } from "#lib/seo.js";
 import type { PageData } from "./$types";
 
 let { data }: { data: PageData } = $props();
+const english = $derived(currentLocale() === DEFAULT_LOCALE ? undefined : "en");
 
 function formatDate(timestamp: number): string {
     const date = new Date(timestamp * 1000);
-    return date.toLocaleDateString("en-US", {
+    return date.toLocaleDateString(currentLocale() === DEFAULT_LOCALE ? "en-US" : currentLang(), {
         day: "numeric",
         month: "short",
         year: "numeric",
@@ -20,11 +24,10 @@ function formatDate(timestamp: number): string {
 const blogSchema = $derived.by(() => ({
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "White Noise Blog",
-    description:
-        "Project updates and articles about secure messaging, privacy, and the Marmot Protocol.",
-    url: "https://www.whitenoise.chat/blog",
-    inLanguage: "en",
+    name: t("name"),
+    description: t("schemaDescription"),
+    url: canonicalUrl(href("/blog")),
+    inLanguage: currentLang(),
     publisher: {
         "@type": "Organization",
         name: "Internet Privacy Foundation",
@@ -35,29 +38,26 @@ const blogSchema = $derived.by(() => ({
         itemListElement: data.posts.map((post, index) => ({
             "@type": "ListItem",
             position: index + 1,
-            url: `https://www.whitenoise.chat/blog/${post.naddr}`,
+            url: canonicalUrl(href(`/blog/${post.naddr}`)),
             name: post.title,
         })),
     },
 }));
 </script>
 
-<PageMeta
-    title="Blog"
-    description="Latest updates and articles from the White Noise team about secure messaging, privacy, and the Nostr protocol."
-    path="/blog"
-/>
+<PageMeta title={t("meta.title")} description={t("meta.description")} path="/blog" />
 
 <JsonLd schema={blogSchema} />
 
 <div class="site-width">
-    <h1 class="sr-only">White Noise Blog</h1>
+    <h1 class="sr-only">{t("name")}</h1>
     <div class="blog-list">
         {#each data.posts as post}
-            <a class="blog-entry" href={`/blog/${post.naddr}`} aria-label={post.title}
+            <a class="blog-entry" href={href(`/blog/${post.naddr}`)} aria-label={post.title}
                 ><article>
-                    <h2>{post.title}</h2>
-                    {#if post.summary}<p>{post.summary}</p>{/if}
+                    <!-- Posts are published in English. -->
+                    <h2 lang={english}>{post.title}</h2>
+                    {#if post.summary}<p lang={english}>{post.summary}</p>{/if}
                     <time
                         datetime={new Date(
                             (post.publishedAt ?? post.createdAt) * 1000,
@@ -68,12 +68,9 @@ const blogSchema = $derived.by(() => ({
             >
         {:else}
             <section class="empty-blog">
-                <h2>A quiet moment.</h2>
-                <p>
-                    No articles are available from the network right now. You can check back later
-                    or explore the developer guides and repositories.
-                </p>
-                <TextLink href="/build">For developers</TextLink>
+                <h2>{t("empty.heading")}</h2>
+                <p>{t("empty.text")}</p>
+                <TextLink href={href("/build")}>{t("guides.builders.title")}</TextLink>
             </section>
         {/each}
     </div>

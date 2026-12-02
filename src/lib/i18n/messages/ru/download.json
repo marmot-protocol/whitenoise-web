@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Скачать",
+        "description": "Скачайте White Noise бесплатно: для iPhone в App Store, для Android в Zapstore, Google Play или на GitHub. Номер телефона и электронная почта не нужны."
+    },
+    "schema": {
+        "description": "Скачайте White Noise, мессенджер для приватного общения на iPhone и Android."
+    },
+    "intro": {
+        "title": "Скачать White Noise",
+        "description": "Профиль создаётся в два нажатия."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Требуется iOS 18 или новее."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Требуется Android 11 или новее."
+        }
+    },
+    "stores": {
+        "githubRelease": "Выпуск на GitHub"
+    },
+    "setUp": "Настройка на {platform}",
+    "firstMessage": {
+        "heading": "Как начать чат или присоединиться к нему",
+        "start": "Чтобы начать чат, воспользуйтесь ссылкой на профиль собеседника или его QR-кодом. Если у собеседника ещё нет White Noise, отправьте ему {link}.",
+        "downloadLink": "ссылку для скачивания",
+        "join": "Если друг прислал вам ссылку для скачивания, создайте профиль и отправьте ему ссылку на свой публичный профиль. Откройте раздел «{settings}», нажмите на свой профиль, затем «{shareProfile}» и «{shareProfileUrl}». Когда приглашение появится в разделе «{chats}», откройте его и нажмите «{accept}».",
+        "app": {
+            "settings": "Настройки",
+            "shareProfile": "Поделиться профилем (в Android: Поделиться и подключиться)",
+            "shareProfileUrl": "Поделиться ссылкой на профиль",
+            "chats": "Чаты",
+            "accept": "Принять"
+        },
+        "iphone": "Первый чат на iPhone",
+        "android": "Первый чат на Android",
+        "faq": "Все вопросы"
+    }
+}

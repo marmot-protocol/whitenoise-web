@@ -4,12 +4,18 @@ import PageIntro from "#lib/components/site/PageIntro.svelte";
 import PageMeta from "#lib/components/site/PageMeta.svelte";
 import Surface from "#lib/components/system/Surface.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLang, currentLocale, href, t } from "#lib/i18n/page.js";
+import { canonicalUrl } from "#lib/seo.js";
 import type { PageData } from "./$types";
 
 let { data }: { data: PageData } = $props();
+// Statements and signed events stay in English on every language's page.
+const english = $derived(currentLocale() === DEFAULT_LOCALE ? undefined : "en");
 
 function formatDate(timestamp: number): string {
-    return new Date(timestamp * 1000).toLocaleDateString("en-US", {
+    const lang = currentLocale() === DEFAULT_LOCALE ? "en-US" : currentLang();
+    return new Date(timestamp * 1000).toLocaleDateString(lang, {
         day: "numeric",
         month: "long",
         year: "numeric",
@@ -23,96 +29,69 @@ const latestTimestamp = $derived(
     latestAttestation ? (latestAttestation.publishedAt ?? latestAttestation.createdAt) : null
 );
 
-const canarySchema = {
+const canarySchema = $derived({
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "White Noise Canary",
-    description:
-        "Warrant canary and transparency statement for White Noise and the Internet Privacy Foundation.",
-    url: "https://www.whitenoise.chat/canary",
-    inLanguage: "en",
+    name: t("name"),
+    description: t("meta.description"),
+    url: canonicalUrl(href("/canary")),
+    inLanguage: currentLang(),
     publisher: {
         "@type": "Organization",
         name: "Internet Privacy Foundation",
         url: "https://ipf.dev",
     },
-};
+});
 </script>
 
-<PageMeta
-    title="Warrant canary"
-    description="Warrant canary and transparency statement for White Noise and the Internet Privacy Foundation."
-    path="/canary"
-/>
+<PageMeta title={t("meta.title")} description={t("meta.description")} path="/canary" />
 
 <JsonLd schema={canarySchema} />
 
 <div class="site-width">
-    <PageIntro
-        title="White Noise Canary"
-        description="This page serves as the Internet Privacy Foundation's regular transparency statement for White Noise. We intend to re-affirm this statement monthly."
-    />
+    <PageIntro title={t("name")} description={t("intro")} />
     <article class="article-body canary-body">
         <Surface class="canary-latest">
             <h2>
-                Last re-affirmed:
-                {#if latestTimestamp}
-                    {formatDate(latestTimestamp)}
-                {:else}
-                    No published attestation yet
-                {/if}
+                {t("lastReaffirmed", {
+                    date: latestTimestamp ? formatDate(latestTimestamp) : t("noAttestation"),
+                })}
             </h2>
             {#if latestAttestation}
-                <div>
+                <div lang={english}>
                     {#each latestAttestation.content.split(/\n\s*\n/) as paragraph}
                         <p>{paragraph}</p>
                     {/each}
                 </div>
             {:else}
-                <div>
-                    <p>
-                        As of March 30, 2026, Internet Privacy Foundation has not received any
-                        national security letters, FISA court orders, or gagged legal demands
-                        requiring us to conceal their existence.
-                    </p>
-                    <p>
-                        As of March 30, 2026, Internet Privacy Foundation has not been compelled to
-                        install backdoors, weaken encryption, or modify White Noise to facilitate
-                        surveillance.
-                    </p>
+                <div lang={english}>
+                    {#each data.fallbackStatement as paragraph}<p>{paragraph}</p>{/each}
                 </div>
             {/if}
             {#if latestAttestation}
-                <TextLink href={latestAttestation.url}
-
-                    external>
-                    View latest signed event
-                </TextLink>
+                <TextLink href={latestAttestation.url} external>{t("viewLatest")}</TextLink>
             {/if}
         </Surface>
 
         <section class="canary-note">
-            <p>
-                If this page is not updated on its expected cadence, readers should not draw any
-                single conclusion from that fact alone. Delays can happen for ordinary operational
-                reasons.
-            </p>
+            <p>{t("note")}</p>
         </section>
 
         <section>
-            <h2>Past attestations</h2>
+            <h2>{t("past.heading")}</h2>
             {#if pastAttestations.length === 0}
-                <p>No past attestations yet.</p>
+                <p>{t("past.empty")}</p>
             {:else}
                 <div class="canary-attestations">
                     {#each pastAttestations as attestation}
                         <article class="canary-attestation">
-                            <h3>{attestation.title}</h3>
-                            <TextLink href={attestation.url}
-
+                            <h3 lang={english}>{attestation.title}</h3>
+                            <TextLink
+                                href={attestation.url}
                                 external
-
-                                ariaLabel={`View signed event: ${attestation.title}`}>View signed event</TextLink>
+                                ariaLabel={t("past.viewLabel", { title: attestation.title })}
+                                >{t("past.view")}</TextLink
+                            >
                         </article>
                     {/each}
                 </div>

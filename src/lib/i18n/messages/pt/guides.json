@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Copie e cole em {name}",
+        "label": "Prompt de configuração para {name}",
+        "text": "Texto do prompt de configuração para {name}"
+    },
+    "furtherGuides": {
+        "heading": "Mais guias",
+        "agents": {
+            "access": "Permissões e acesso",
+            "routing": "Conversas e projetos",
+            "files": "Arquivos e anexos",
+            "recovery": "Retomar um trabalho interrompido",
+            "stop": "Parar um agente"
+        },
+        "builders": {
+            "firstChat": "Criar uma conversa entre duas pessoas",
+            "quickstart": "Verificar o código-fonte localmente",
+            "stateAndErrors": "Estado e erros",
+            "compatibility": "Verificar a compatibilidade",
+            "contribute": "Propor uma alteração"
+        }
+    },
+    "repositories": {
+        "heading": "Repositórios",
+        "groups": {
+            "libraries": "Bibliotecas",
+            "apps": "Apps"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit. Bibliotecas em Rust para criar clientes de mensagens.",
+            "marmotTs": "A implementação do Marmot em TypeScript.",
+            "ios": "O app nativo para iPhone, desenvolvido em Swift.",
+            "android": "O app nativo para Android, desenvolvido em Kotlin.",
+            "macos": "O app nativo para Mac, desenvolvido em Swift.",
+            "linux": "O app nativo para Linux, desenvolvido em Odin."
+        }
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | Private chat without a phone number",
+        "description": "End-to-end encrypted messages, photos and voice messages with one person or a whole group. White Noise is free and open source. No phone number or email required."
+    },
+    "schema": {
+        "description": "A private, open-source messenger for direct messages, groups, and connected agents. End-to-end encrypted conversations. No phone number or email required."
+    },
+    "hero": {
+        "tagline": "Chat privately. No phone number required.",
+        "lead": "Message one person or start a group chat. No email needed.",
+        "download": "Download",
+        "firstChat": "See how to start a chat",
+        "note": "Free, open source and ad-free."
+    },
+    "demo": {
+        "heading": "See how the app works",
+        "description": "Read an incoming Spanish message in English, then type a reply in English and send it in Spanish.",
+        "play": "Play Android demo",
+        "failed": "The demo could not play.",
+        "openVideo": "Open the video",
+        "setup": "Set up Offline Translator",
+        "transcriptTitle": "Read the demo",
+        "transcript": {
+            "translate": "Long-press Elena’s Spanish message and tap Translate. It reads “See you at seven at the west gate?”",
+            "reply": "Type “I have the tickets.” Close the keyboard, open the attachment menu and tap Translate.",
+            "send": "Check the Spanish preview, “Tengo las entradas.” Tap Send to put the Spanish reply in the chat."
+        },
+        "videoLabel": "White Noise Android translation demo"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "Private messages.\nPrivate groups.",
+            "description": "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your phone, so only the people in the chat can read it.",
+            "link": "Why privacy matters"
+        },
+        "profiles": {
+            "title": "Separate profiles\nfor friends and work.",
+            "description": "Pick a name and start chatting. Keep one profile for friends and another for work, and switch between them. Share each one with a link or QR code."
+        },
+        "agents": {
+            "title": "Message your AI agent.",
+            "description": "Give your agent its next task or check its progress while you’re away from your desk. Connect Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi or Goose running on your Mac or Linux computer. It appears in your chat list like any other contact.",
+            "link": "Connect your agent"
+        },
+        "relays": {
+            "title": "No central server.",
+            "description": "Your chats don’t depend on one company’s servers. Messages travel through independent servers called relays, and a chat can use several, so the others keep delivering if one goes offline. You choose your relays, and your profile and contacts stay yours when you switch. You can even run your own."
+        },
+        "interoperability": {
+            "title": "We can’t lock you in.",
+            "description": "Your profile isn’t tied to our app. White Noise is built on Marmot, an open messaging protocol any developer can use, so other apps can be built to chat with White Noise.",
+            "link": "Explore Marmot"
+        },
+        "openSource": {
+            "title": "Open source.\nOpen standards.",
+            "description": "You don’t have to take our word for how White Noise protects your chats. The code is public, so anyone can inspect it, help fix problems or build on it. The encryption follows MLS, an open internet standard for group messaging.",
+            "link": "Explore the code"
+        },
+        "community": {
+            "title": "Built with\nthe community.",
+            "description": "Help shape the app you use. Tell us what feels confusing or what you wish worked better, test new releases, translate, or contribute code and design. You don’t need to be a developer to make a difference.",
+            "link": "Get involved"
+        }
+    },
+    "testimonials": {
+        "heading": "What people are saying",
+        "hint": "Scroll sideways or use arrow keys to browse quotes.",
+        "source": "read original source",
+        "context": {
+            "guySwann": "Host of Bitcoin Audible",
+            "gigazine": "Hands-on review",
+            "jurajBednar": "Creator of Third Ear"
+        }
+    },
+    "faq": {
+        "heading": "A few things\nyou might ask.",
+        "all": "See all questions"
+    }
+}

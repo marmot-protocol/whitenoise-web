@@ -39,4 +39,18 @@ describe("guide browsing context", () => {
         });
         expect(guideIndexUrl("android", "")).toBe("/docs");
     });
+
+    it("keeps the guide index in the reader's language", () => {
+        expect(guideIndexUrl("android", "", undefined, "de")).toBe("/de/docs");
+        expect(guideIndexUrl("ios", "relay", "settings/relays", "fr")).toBe(
+            "/fr/docs?platform=ios&q=relay#guide-settings-relays"
+        );
+        expect(guideReturnUrl("/de/docs?platform=linux#guide-using-media-linux", "ios", "de")).toBe(
+            "/de/docs?platform=linux#guide-using-media-linux"
+        );
+        expect(guideReturnUrl(null, "ios", "es")).toBe("/es/docs?platform=ios");
+        expect(withGuideContext("/de/docs/settings/relays", "/de/docs?q=x")).toBe(
+            "/de/docs/settings/relays?guides=%2Fde%2Fdocs%3Fq%3Dx"
+        );
+    });
 });

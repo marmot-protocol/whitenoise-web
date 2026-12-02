@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | 无需手机号码的私密聊天",
+        "description": "和一个人或整个群组分享端到端加密的消息、照片和语音。White Noise 免费开源，无需手机号码或电子邮箱。"
+    },
+    "schema": {
+        "description": "保护隐私的开源聊天应用，支持私聊、群聊和连接智能体。对话采用端到端加密。无需手机号码或电子邮箱。"
+    },
+    "hero": {
+        "tagline": "私密聊天，无需手机号码。",
+        "lead": "给一个人发消息，或发起群聊。无需电子邮箱。",
+        "download": "下载",
+        "firstChat": "了解如何开始聊天",
+        "note": "免费、开源、无广告。"
+    },
+    "demo": {
+        "heading": "看看怎么用",
+        "description": "把收到的西班牙语消息译成英语，再用英语撰写回复，以西班牙语发送。",
+        "play": "播放 Android 演示",
+        "failed": "无法播放演示。",
+        "openVideo": "打开视频",
+        "setup": "设置 Offline Translator",
+        "transcriptTitle": "查看演示步骤",
+        "transcript": {
+            "translate": "长按 Elena 发来的西班牙语消息，然后点按“翻译”。英文译文是“See you at seven at the west gate?”（七点在西门见？）",
+            "reply": "输入“I have the tickets.”（票在我这儿。）收起键盘，打开附件菜单，然后点按“翻译”。",
+            "send": "查看西班牙语预览“Tengo las entradas.”，然后点按“发送”，将西班牙语回复发到聊天中。"
+        },
+        "videoLabel": "White Noise Android 翻译演示"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "私密消息。\n私密群聊。",
+            "description": "和一个人或整个群组分享消息、照片、语音和文件。它们离开你的手机之前就经过端到端加密，只有聊天参与者能查看。",
+            "link": "隐私为何重要"
+        },
+        "profiles": {
+            "title": "朋友和工作，\n用不同的个人资料。",
+            "description": "选个名字就能开始聊天。和朋友聊天用一份个人资料，工作用另一份，两者之间可以切换。每份个人资料都能通过链接或二维码分享。"
+        },
+        "agents": {
+            "title": "给你的 AI 智能体发消息。",
+            "description": "离开电脑后，照样能给智能体布置下一项任务或查看进度。连接在你的 Mac 或 Linux 电脑上运行的 Hermes、OpenClaw、Codex、Claude Code、OpenCode、Pi 或 Goose。它会像其他联系人一样出现在聊天列表里。",
+            "link": "连接你的智能体"
+        },
+        "relays": {
+            "title": "没有中心服务器。",
+            "description": "你的聊天不依赖某一家公司的服务器。消息通过称为中继的独立服务器传递。一次聊天可使用多个中继，一个离线，其他的仍可传递消息。你可以选择中继，切换后仍掌控自己的个人资料和联系人，甚至可以自行运行中继。"
+        },
+        "interoperability": {
+            "title": "你的个人资料不受应用限制。",
+            "description": "你的个人资料不绑定我们的应用。White Noise 基于 Marmot，这是一种任何开发者都能使用的开放消息协议，因此其他应用也能实现与 White Noise 互通。",
+            "link": "了解 Marmot"
+        },
+        "openSource": {
+            "title": "开源代码。\n开放标准。",
+            "description": "White Noise 如何保护聊天，代码里都能查到。代码公开，任何人都能检查、帮助修复问题或在此基础上开发。加密遵循 MLS，这是用于群组通信的开放互联网标准。",
+            "link": "查看代码"
+        },
+        "community": {
+            "title": "和社区一起\n打造这款应用。",
+            "description": "参与改进你使用的应用。告诉我们哪里不好懂、哪里可以更好用，也可以测试新版本、参与翻译，或贡献代码和设计。不懂开发也能帮上忙。",
+            "link": "参与项目"
+        }
+    },
+    "testimonials": {
+        "heading": "大家怎么说",
+        "hint": "左右滚动或按方向键浏览引语。",
+        "source": "阅读原文",
+        "context": {
+            "guySwann": "Bitcoin Audible 主持人",
+            "gigazine": "上手评测",
+            "jurajBednar": "Third Ear 创建者"
+        }
+    },
+    "faq": {
+        "heading": "你可能想问的\n几个问题。",
+        "all": "查看所有问题"
+    }
+}

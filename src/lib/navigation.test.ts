@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { currentGuideArea, currentPageLabel, isActiveDestination } from "./navigation";
+import { lookupMessage } from "./i18n/index";
+import common from "./i18n/messages/en/common.json";
+import { currentGuideArea, isActiveDestination, currentPageLabel as labelOf } from "./navigation";
+
+const currentPageLabel = (pathname: string) =>
+    labelOf(pathname, (key) => String(lookupMessage(common, key)));
 
 describe("site navigation", () => {
     it("keeps nested pages under their destination without matching unrelated prefixes", () => {
@@ -37,5 +42,25 @@ describe("site navigation", () => {
         expect(currentGuideArea("/agents/hermes")).toBeUndefined();
         expect(currentGuideArea("/docs/mdk/README.md")).toBeUndefined();
         expect(currentGuideArea("/docs/marmot/features/multi-device.md")).toBeUndefined();
+    });
+
+    it("treats a language prefix as the same destination", () => {
+        expect(isActiveDestination("/de/blog/article", "/blog")).toBe(true);
+        expect(isActiveDestination("/de", "/download")).toBe(false);
+        expect(isActiveDestination("/de/docs/marmot/README.md", "/docs")).toBe(false);
+        expect(isActiveDestination("/fr/docs/settings/relays", "/docs")).toBe(true);
+        expect(currentPageLabel("/de")).toBe("Home");
+        expect(currentPageLabel("/de/privacy")).toBe("Privacy Policy");
+        expect(currentPageLabel("/zh/agents/hermes")).toBe("Agents");
+        expect(currentPageLabel("/de/missing")).toBe("");
+        expect(currentGuideArea("/de/docs/settings/android")).toBe("documentation");
+        expect(currentGuideArea("/es/build")).toBe("builders");
+        expect(currentGuideArea("/de/docs/marmot/README.md")).toBe("marmot");
+        expect(currentGuideArea("/de/agents/hermes")).toBeUndefined();
+    });
+
+    it("passes the message key, not English text, to the label lookup", () => {
+        expect(labelOf("/de/canary", (key) => `[${key}]`)).toBe("[navigation.canary]");
+        expect(labelOf("/de/build", (key) => `[${key}]`)).toBe("[guides.builders.title]");
     });
 });

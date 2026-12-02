@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog",
+        "description": "White Noise ekibinden güvenli mesajlaşma, gizlilik ve Nostr protokolü hakkında son haberler ve yazılar."
+    },
+    "name": "White Noise Blogu",
+    "schemaDescription": "Proje haberleri ve güvenli mesajlaşma, gizlilik ve Marmot protokolü hakkında yazılar.",
+    "empty": {
+        "heading": "Şimdilik ortalık sessiz.",
+        "text": "Şu anda ağdan alınabilecek bir yazı yok. Daha sonra tekrar bakabilir veya geliştirici kılavuzlarını ve kod depolarını inceleyebilirsiniz."
+    },
+    "post": {
+        "back": "Bloga dön",
+        "published": "Yayın tarihi: {date}",
+        "description": "White Noise blogunda “{title}” yazısını okuyun"
+    }
+}

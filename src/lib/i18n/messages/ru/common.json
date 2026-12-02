@@ -1,0 +1,124 @@
+{
+    "skipLink": "К содержанию",
+    "header": {
+        "home": "Главная страница White Noise",
+        "mainNavigation": "Основная навигация",
+        "mobileNavigation": "Навигация на мобильных устройствах",
+        "openMenu": "Открыть меню",
+        "closeMenu": "Закрыть меню",
+        "more": "Ещё",
+        "moreActive": "Ещё / {page}"
+    },
+    "navigation": {
+        "home": "Главная",
+        "privacyMatters": "Приватность",
+        "contribute": "Участвовать",
+        "blog": "Блог",
+        "faq": "Частые вопросы",
+        "privacyPolicy": "Политика конфиденциальности",
+        "termsOfService": "Условия использования",
+        "canary": "Канарейка",
+        "download": "Скачать"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Документация",
+            "navigationLabel": "Разделы документации",
+            "description": "Руководства по работе с White Noise, его настройке и устранению неполадок.",
+            "sections": {
+                "getStarted": "Первые шаги",
+                "using": "Работа с White Noise",
+                "settings": "Настройки",
+                "troubleshooting": "Устранение неполадок",
+                "agents": "Агенты",
+                "build": "Разработка"
+            }
+        },
+        "agents": {
+            "title": "Агенты",
+            "navigationLabel": "Разделы руководства по агентам",
+            "description": "Подключите поддерживаемого агента, который уже работает на вашем Mac или компьютере с Linux, к White Noise на телефоне.",
+            "sections": {
+                "gettingStarted": "Начало работы"
+            }
+        },
+        "builders": {
+            "title": "Разработчикам",
+            "navigationLabel": "Разделы руководства для разработчиков",
+            "description": "Добавьте в своё приложение групповые чаты со сквозным шифрованием. Marmot использует идентификаторы Nostr и не требует номера телефона.",
+            "sections": {
+                "gettingStarted": "Начало работы",
+                "choosingMarmot": "Когда подходит Marmot",
+                "clientFlow": "Сценарий работы клиента",
+                "protocolBasics": "Основы протокола",
+                "repositories": "Репозитории"
+            }
+        },
+        "marmot": {
+            "title": "Протокол Marmot",
+            "navigationLabel": "Разделы руководства по протоколу",
+            "description": "Узнайте, что должны согласовать клиенты, чтобы отправлять и получать приглашения в группы и зашифрованные групповые сообщения.",
+            "sections": {
+                "gettingStarted": "Начало работы",
+                "identity": "Идентификация",
+                "groupsAndEncryption": "Группы и шифрование",
+                "messageDelivery": "Доставка сообщений"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "На этой странице",
+        "codeExample": "Пример кода",
+        "scrollableTable": "Таблица с прокруткой",
+        "currentSection": "{navigation}: {section}"
+    },
+    "notices": {
+        "legalTranslation": "Перевод приведён для вашего удобства. При расхождениях применяется английская версия.",
+        "legalTranslationLink": "Читать английскую версию",
+        "untranslated": "Страница пока недоступна на вашем языке и показана на английском."
+    },
+    "language": {
+        "menu": "Язык: {language}",
+        "navigation": "Языки"
+    },
+    "theme": {
+        "toLight": "Включить светлую тему",
+        "toDark": "Включить тёмную тему"
+    },
+    "closing": {
+        "statement": "Пусть разговор\nбудет между вами.",
+        "download": "Скачать"
+    },
+    "footer": {
+        "legalNavigation": "Правовая информация",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Кто поддерживает проект",
+        "heading": "При поддержке"
+    },
+    "copy": {
+        "action": "Копировать: {label}",
+        "copied": "Скопировано: {label}.",
+        "unavailable": "Автоматическое копирование недоступно. Выделите текст и скопируйте его вручную."
+    },
+    "error": {
+        "notFound": "Страница не найдена",
+        "failed": "Что-то пошло не так",
+        "notFoundHeading": "Страница не найдена.",
+        "failedHeading": "Что-то пошло не так.",
+        "backHome": "На главную",
+        "messages": {
+            "notFound": "Не найдено",
+            "internalError": "Внутренняя ошибка",
+            "retry": "Повторите попытку чуть позже.",
+            "contentUnavailable": "Материалы временно недоступны. Повторите попытку чуть позже.",
+            "documentationNotFound": "Документация не найдена",
+            "blogPostNotFound": "Запись в блоге не найдена",
+            "agentGuideNotFound": "Руководство по агентам не найдено"
+        }
+    },
+    "schema": {
+        "websiteDescription": "Приватный мессенджер с открытым исходным кодом. Чаты со сквозным шифрованием без номера телефона или электронной почты."
+    }
+}

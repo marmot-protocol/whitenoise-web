@@ -1,0 +1,124 @@
+{
+    "skipLink": "Zum Inhalt springen",
+    "header": {
+        "home": "White Noise – Startseite",
+        "mainNavigation": "Hauptnavigation",
+        "mobileNavigation": "Mobile Navigation",
+        "openMenu": "Menü öffnen",
+        "closeMenu": "Menü schließen",
+        "more": "Mehr",
+        "moreActive": "Mehr / {page}"
+    },
+    "navigation": {
+        "home": "Startseite",
+        "privacyMatters": "Warum Privatsphäre zählt",
+        "contribute": "Mitmachen",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacyPolicy": "Datenschutzerklärung",
+        "termsOfService": "Nutzungsbedingungen",
+        "canary": "Warrant Canary",
+        "download": "Download"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Dokumentation",
+            "navigationLabel": "Abschnitte der Dokumentation",
+            "description": "Anleitungen, Einstellungen und Hilfe bei Problemen mit White Noise.",
+            "sections": {
+                "getStarted": "Erste Schritte",
+                "using": "White Noise verwenden",
+                "settings": "Einstellungen",
+                "troubleshooting": "Probleme beheben",
+                "agents": "Agenten",
+                "build": "Entwicklung"
+            }
+        },
+        "agents": {
+            "title": "Agenten",
+            "navigationLabel": "Abschnitte der Anleitung zu Agenten",
+            "description": "Verbinde einen unterstützten Agenten, den du bereits auf einem Mac oder Linux-Rechner betreibst, mit White Noise auf deinem Handy.",
+            "sections": {
+                "gettingStarted": "Erste Schritte"
+            }
+        },
+        "builders": {
+            "title": "Für Entwickler",
+            "navigationLabel": "Abschnitte der Anleitung für Entwickler",
+            "description": "Ergänze deine App um Ende-zu-Ende-verschlüsselte Gruppenchats. Marmot verwendet Nostr-Identitäten und braucht keine Telefonnummer.",
+            "sections": {
+                "gettingStarted": "Erste Schritte",
+                "choosingMarmot": "Marmot wählen",
+                "clientFlow": "Client-Ablauf",
+                "protocolBasics": "Grundlagen des Protokolls",
+                "repositories": "Repositories"
+            }
+        },
+        "marmot": {
+            "title": "Marmot-Protokoll",
+            "navigationLabel": "Abschnitte der Anleitung zum Protokoll",
+            "description": "Lies, worauf sich Clients einigen müssen, um Gruppeneinladungen und verschlüsselte Gruppennachrichten zu senden und zu empfangen.",
+            "sections": {
+                "gettingStarted": "Erste Schritte",
+                "identity": "Identität",
+                "groupsAndEncryption": "Gruppen und Verschlüsselung",
+                "messageDelivery": "Nachrichtenzustellung"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "Auf dieser Seite",
+        "codeExample": "Codebeispiel",
+        "scrollableTable": "Scrollbare Tabelle in der Dokumentation",
+        "currentSection": "{navigation}: {section}"
+    },
+    "notices": {
+        "legalTranslation": "Diese Übersetzung dient Ihrer Information. Bei Abweichungen ist die englische Fassung maßgeblich.",
+        "legalTranslationLink": "Englische Fassung lesen",
+        "untranslated": "Diese Seite ist in deiner Sprache noch nicht verfügbar und wird auf Englisch angezeigt."
+    },
+    "language": {
+        "menu": "Sprache: {language}",
+        "navigation": "Sprachen"
+    },
+    "theme": {
+        "toLight": "Zum hellen Design wechseln",
+        "toDark": "Zum dunklen Design wechseln"
+    },
+    "closing": {
+        "statement": "Euer Gespräch soll\nunter euch bleiben.",
+        "download": "Download"
+    },
+    "footer": {
+        "legalNavigation": "Rechtliches",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Unterstützer des Projekts",
+        "heading": "Mit Unterstützung von"
+    },
+    "copy": {
+        "action": "{label} kopieren",
+        "copied": "{label} kopiert.",
+        "unavailable": "Automatisches Kopieren ist nicht verfügbar. Markiere den Text und kopiere ihn manuell."
+    },
+    "error": {
+        "notFound": "Seite nicht gefunden",
+        "failed": "Etwas ist schiefgelaufen",
+        "notFoundHeading": "Seite nicht gefunden.",
+        "failedHeading": "Etwas ist schiefgelaufen.",
+        "backHome": "Zurück zur Startseite",
+        "messages": {
+            "notFound": "Nicht gefunden",
+            "internalError": "Interner Fehler",
+            "retry": "Versuch es bitte gleich noch einmal.",
+            "contentUnavailable": "Der Inhalt ist vorübergehend nicht verfügbar. Versuch es bitte gleich noch einmal.",
+            "documentationNotFound": "Dokumentation nicht gefunden",
+            "blogPostNotFound": "Blogbeitrag nicht gefunden",
+            "agentGuideNotFound": "Anleitung zu Agenten nicht gefunden"
+        }
+    },
+    "schema": {
+        "websiteDescription": "Ein quelloffener Messenger für private Chats. Ende-zu-Ende-verschlüsselte Unterhaltungen ohne Telefonnummer oder E-Mail-Adresse."
+    }
+}

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { access, readFile } from "node:fs/promises";
 
-import { documentationImage } from "./documentation-images.mjs";
+import { documentationImage, localizedCaptures } from "./documentation-images.mjs";
 
 const root = new URL("../", import.meta.url);
 const readJson = async (path) => JSON.parse(await readFile(new URL(path, root), "utf8"));
@@ -145,6 +145,86 @@ assert.deepEqual(
     ["/docs", "/docs/marmot/README.md", ...pages.map((page) => `/docs/${page.slug}`)].sort(),
     "Published documentation routes must match the registry and preserved legacy page"
 );
+const siteLocales = (await readJson("src/lib/i18n/locales.json")).locales
+    .map(({ code }) => code)
+    .filter((code) => code !== "en");
+let localizedCount = 0;
+
+/**
+ * A localized capture shows the same screen in another app language, with its own
+ * image digest, dimensions, crop, highlights, alt text and capture evidence.
+ */
+async function checkLocalizedCapture(image, baselineCapture, kind) {
+    const label = `${image.id} (${image.locale})`;
+    assert(siteLocales.includes(image.locale), `Unknown capture language: ${label}`);
+    assert.equal(
+        image.url,
+        `/docs/${image.platform}/${image.locale}/${image.url.split("/").at(-1)}`
+    );
+    assert.match(image.capturedAt, /^\d{4}-\d{2}-\d{2}/, `Capture date: ${label}`);
+    assert.notEqual(image.imageSha256, baselineCapture.imageSha256, `Unchanged image: ${label}`);
+    assert.match(image.source, /^[a-f0-9]{40}$/, `Capture source: ${label}`);
+    assert(image.presentation.alt?.trim(), `Localized alt text: ${label}`);
+    if (kind === "device") {
+        assert.match(image.apkSha256, /^[a-f0-9]{64}$/);
+        assert.equal(image.cleanupVerified, true, `Device cleanup evidence: ${label}`);
+    } else if (kind === "source-render") {
+        assert.equal(image.source, baseline.android.captureSource, `Render source: ${label}`);
+        assert(image.test?.includes("#"), `Rendering test: ${label}`);
+        assert(image.qualifiers, `Rendering qualifiers: ${label}`);
+    } else if (kind === "desktop") {
+        assert(image.build, `Release version: ${label}`);
+        assert(
+            image.packageUrl?.startsWith(
+                `https://github.com/marmot-protocol/whitenoise-linux/releases/download/${image.build}/WhiteNoise-${image.build}-`
+            ),
+            `Versioned package URL: ${label}`
+        );
+        assert.equal(image.cleanupVerified, true, `Desktop cleanup evidence: ${label}`);
+        for (const digest of [image.packageSha256, image.executableSha256])
+            assert.match(digest, /^[a-f0-9]{64}$/);
+    } else if (kind === "simulator") {
+        assert.match(image.executableSha256, /^[a-f0-9]{64}$/);
+    }
+    const bytes = await readFile(new URL(`static${image.url}`, root));
+    assert.equal(
+        createHash("sha256").update(bytes).digest("hex"),
+        image.imageSha256,
+        `Changed capture: ${label}`
+    );
+    assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+    assert.equal(bytes.readUInt32BE(16), image.dimensions.width, `Capture width: ${label}`);
+    assert.equal(bytes.readUInt32BE(20), image.dimensions.height, `Capture height: ${label}`);
+    const { crop, highlights } = image.presentation;
+    if (kind === "device")
+        assert(crop.y >= 132 && crop.y + crop.height <= 2330, `System bars in crop: ${label}`);
+    assert(
+        crop.x >= 0 &&
+            crop.y >= 0 &&
+            crop.width > 0 &&
+            crop.height > 0 &&
+            crop.x + crop.width <= image.dimensions.width &&
+            crop.y + crop.height <= image.dimensions.height,
+        `Crop exceeds image: ${label}`
+    );
+    for (const rectangle of highlights)
+        assert(
+            rectangle.x >= crop.x &&
+                rectangle.y >= crop.y &&
+                rectangle.width > 0 &&
+                rectangle.height > 0 &&
+                rectangle.x + rectangle.width <= crop.x + crop.width &&
+                rectangle.y + rectangle.height <= crop.y + crop.height,
+            `Highlight outside crop: ${label}`
+        );
+    assert.equal(
+        await readFile(new URL(`static${image.presentation.url}`, root), "utf8"),
+        documentationImage(image, bytes),
+        `Presentation must preserve the original pixels and measured crop: ${label}`
+    );
+    localizedCount += 1;
+}
+
 assert.equal(new Set(captures.map((capture) => capture.id)).size, captures.length);
 for (const capture of captures) {
     assert(capture.guides.length > 0, "Capture must illustrate a guide");
@@ -305,6 +385,8 @@ for (const capture of captures) {
         "Presentation must preserve the original pixels and measured crop"
     );
     assert.match(capture.source, /^[a-f0-9]{40}$/);
+    for (const localized of localizedCaptures(capture))
+        await checkLocalizedCapture(localized, capture, kind);
 }
 await access(new URL("docs/documentation-maintenance.md", root));
 assert(
@@ -314,7 +396,7 @@ assert(
     "Documentation sitemap must remain discoverable"
 );
 console.log(
-    `Documentation integrity: ${pages.length} guides, ${captures.length} verified capture files`
+    `Documentation integrity: ${pages.length} guides, ${captures.length} verified capture files, ${localizedCount} localized captures`
 );
 
 const screenCoverage = await readJson("src/lib/content/documentation-screens.json");

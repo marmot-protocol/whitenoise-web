@@ -6,12 +6,15 @@ let {
     as = "p",
     role = "body",
     tone = "ink",
+    lang,
     children,
 }: {
     as?: "h1" | "h2" | "h3" | "p" | "span";
     role?: TextRole;
     tone?: "ink" | "muted" | "inverse";
+    /** Marks text in another language than its surroundings. */
+    lang?: string;
     children: Snippet;
 } = $props();
 </script>
-<svelte:element this={as} class={`system-text type-${role} tone-${tone}`}>{@render children()}</svelte:element>
+<svelte:element this={as} class={`system-text type-${role} tone-${tone}`} {lang}>{@render children()}</svelte:element>

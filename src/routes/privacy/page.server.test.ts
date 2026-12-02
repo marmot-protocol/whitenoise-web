@@ -3,7 +3,9 @@ import { load } from "./+page.server";
 
 describe("legal page navigation", () => {
     it("preserves the introduction and gives every contents link a unique section target", async () => {
-        const data = await load({} as Parameters<typeof load>[0]);
+        const data = await load({
+            url: new URL("https://www.whitenoise.chat/privacy"),
+        } as Parameters<typeof load>[0]);
         if (!data) throw new Error("Missing legal page data");
         expect(data.introductionHtml).toContain("<h1>");
         expect(data.introductionHtml).toContain("October 13, 2026");
@@ -13,5 +15,6 @@ describe("legal page navigation", () => {
             expect(data.sectionsHtml).toContain(`<h2 id="${section.id}">${section.title}</h2>`);
         }
         expect(data.sectionsHtml).not.toContain("<h1>");
+        expect(data.translated).toBe(false);
     });
 });

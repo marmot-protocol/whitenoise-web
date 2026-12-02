@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "title": "Osallistu ja lahjoita",
+        "description": "Auta kehittämään White Noisea. Osallistu ohjelmoimalla, suunnittelemalla, kääntämällä, antamalla palautetta tai tukemalla rahallisesti."
+    },
+    "schema": {
+        "name": "Osallistu White Noisen kehittämiseen",
+        "description": "Auta parantamaan White Noisea ohjelmoimalla, suunnittelemalla, testaamalla, kääntämällä tai lahjoittamalla."
+    },
+    "intro": {
+        "title": "Hyvää syntyy yhdessä.",
+        "description": "White Noise on avoimen lähdekoodin sovellus, jota tukee voittoa tavoittelematon säätiö. Kirjoita koodia, testaa julkaisuja, käännä sovellusta tai lahjoita."
+    },
+    "ways": {
+        "build": {
+            "title": "Kehitä kanssamme.",
+            "description": "Korjaa sovelluksen virhe, paranna Marmot-kirjastoja tai kehitä oma sovellus, joka toimii White Noisen kanssa.",
+            "link": "Kehittäjille"
+        },
+        "community": {
+            "title": "Liity yhteisöön.",
+            "description": "Testaa julkaisua, anna palautetta, käännä sovellusta tai auta suunnittelussa ja kirjoittamisessa. Ohjelmointitaitoja ei tarvita.",
+            "link": "Liity Signalissa"
+        }
+    },
+    "donate": {
+        "label": "Tue White Noisea",
+        "heading": "Tue työtämme.",
+        "text": "Lahjoitukset menevät White Noisen taustalla toimivalle voittoa tavoittelemattomalle Internet Privacy Foundationille. Niillä rahoitetaan koodin kirjoittamista ja katselmointia, julkaisujen testaamista, virheiden korjaamista ja sovelluksen käytettävyyden parantamista.",
+        "action": "Lahjoita"
+    }
+}

@@ -1,8 +1,9 @@
 import agents from "#lib/content/agents.md?raw";
 import build from "#lib/content/build.md?raw";
-import { faqGroups } from "#lib/content/faqs.js";
+import { type FaqMessages, faqGroupsFrom } from "#lib/content/faqs.js";
 import marmot from "#lib/content/marmot.md?raw";
 import overview from "#lib/content/overview.md?raw";
+import faqMessages from "#lib/i18n/messages/en/faq.json";
 import {
     documentationApplicability,
     documentationEvidence,
@@ -11,7 +12,8 @@ import {
 
 export const prerender = true;
 export function GET() {
-    const faq = faqGroups
+    // Machine endpoints stay English.
+    const faq = faqGroupsFrom(faqMessages as FaqMessages)
         .map(
             (group) =>
                 `## ${group.title}\n\n${group.items

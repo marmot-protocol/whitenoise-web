@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Documentação",
+        "description": "Guias para usar o White Noise no Android, iOS e Linux, com ajuda sobre configurações e agentes conectados."
+    },
+    "hub": {
+        "heading": "Guias",
+        "platform": "Plataforma",
+        "allPlatforms": "Todas as plataformas",
+        "search": "Buscar um guia",
+        "results": {
+            "one": "{count} guia",
+            "other": "{count} guias"
+        },
+        "noResults": "Tente um termo mais curto ou escolha Todas as plataformas.",
+        "noSectionResults": "Nenhum guia encontrado nesta seção.",
+        "moreResults": "Mais resultados",
+        "searchLoading": "Carregando busca no texto completo",
+        "searchReady": "Busca no texto completo pronta.",
+        "searchError": "A busca está limitada aos títulos e resumos. A busca no texto completo está indisponível.",
+        "searchRetry": "Repetir busca no texto completo",
+        "compatibility": "Versões e compatibilidade",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} para {platform}",
+        "navigation": "Navegação do guia",
+        "allGuides": "Todos os guias",
+        "platform": "Plataforma do guia",
+        "readFor": "Leia o guia para {platform}",
+        "contents": "Conteúdo da página",
+        "iosCaptures": "As imagens mostram versões compiladas localmente e executadas no simulador do iOS, sem comprovar aprovação na App Store. Algumas imagens dos guias de iOS são anteriores à revisão do código-fonte analisada. Consulte {link}.",
+        "iosCapturesLink": "detalhes e limites das capturas de tela do iPhone",
+        "iosNoCaptures": "Este guia ainda não tem capturas de tela do iOS.",
+        "continueReading": "Continue lendo",
+        "previous": "Anterior: {title}",
+        "next": "Próximo: {title}"
+    }
+}

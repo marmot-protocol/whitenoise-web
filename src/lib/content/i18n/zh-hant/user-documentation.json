@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Android 設定",
+        "description": "找出 Android 上的 White Noise 設定，並了解它會改變什麼。"
+    },
+    "settings/ios": {
+        "title": "iOS 設定",
+        "description": "找出 iPhone 上的 White Noise 設定，並了解它會改變什麼。"
+    },
+    "settings/android/diagnostics": {
+        "title": "Android 診斷和本機記錄",
+        "description": "選擇 White Noise for Android 分享哪些診斷資料，並檢視、匯出或清除儲存在裝置上的日誌。"
+    },
+    "settings/ios/diagnostics": {
+        "title": "iOS 診斷和本機記錄",
+        "description": "選擇 White Noise for iOS 分享哪些診斷資料，並匯出或清除你 iPhone 上的稽核記錄。"
+    },
+    "settings/relays": {
+        "title": "中繼站",
+        "description": "中繼站如何影響發布你的個人檔案、接收邀請和支援聊天，以及如何在 Android 和 iOS 上管理它們。"
+    },
+    "settings/identity": {
+        "title": "身分、金鑰和登出",
+        "description": "你的公鑰和私鑰、如何安全地匯出它們，以及在 Android 和 iOS 上登出、清除、刪除個人檔案和清除應用程式資料各會移除什麼。"
+    },
+    "get-started/install/android": {
+        "title": "安裝並設定 White Noise",
+        "description": "在 Android 上安裝 White Noise 並建立個人檔案。"
+    },
+    "get-started/install/ios": {
+        "title": "安裝並設定 White Noise",
+        "description": "在 iPhone 上安裝 White Noise 並建立個人檔案。"
+    },
+    "get-started/first-message/android": {
+        "title": "傳送訊息",
+        "description": "在 Android 版 White Noise 中找到對方並開始聊天。"
+    },
+    "get-started/first-message/ios": {
+        "title": "傳送訊息",
+        "description": "在 iPhone 版 White Noise 中找到對方並開始聊天。"
+    },
+    "using/profiles/android": {
+        "title": "你的個人檔案",
+        "description": "在 Android 上編輯你的公開個人檔案、新增照片或橫幅、切換或新增個人檔案，並分享你的個人檔案。"
+    },
+    "using/profiles/ios": {
+        "title": "你的個人檔案",
+        "description": "在 iOS 上編輯和分享你的個人檔案、在個人檔案之間切換、登出，以及刪除個人檔案。"
+    },
+    "using/contacts/android": {
+        "title": "聯絡人",
+        "description": "在 Android 上尋找人、管理聯絡人、新增私人暱稱和備註，並為單一對象設定通知。"
+    },
+    "using/contacts/ios": {
+        "title": "聯絡人",
+        "description": "在 iOS 上尋找聯絡人、發起聊天和建立群組，並邀請朋友使用 White Noise。"
+    },
+    "using/groups/android": {
+        "title": "群組",
+        "description": "在 Android 上建立群組、管理成員和設定、離開或刪除群組，並復原停止同步的群組。"
+    },
+    "using/groups/ios": {
+        "title": "群組",
+        "description": "在 iPhone 上建立群組、管理成員和設定、離開或刪除群組，並復原停止同步的群組。"
+    },
+    "using/messages/android": {
+        "title": "訊息",
+        "description": "開始聊天、輸入並傳送訊息，以及回覆、回應、編輯、轉發、選取或刪除訊息。"
+    },
+    "using/messages/ios": {
+        "title": "訊息",
+        "description": "在 iPhone 上傳送文字、聽寫訊息，並使用自訂表情符號、貼圖、語音訊息和投票。"
+    },
+    "using/media/android": {
+        "title": "媒體與下載",
+        "description": "傳送並編輯照片、影片、檔案和語音訊息，檢視並儲存媒體，以及控制下載。"
+    },
+    "using/media/ios": {
+        "title": "媒體與下載",
+        "description": "在 iPhone 上傳送照片、影片、語音訊息和 GIF，檢視並儲存媒體，以及管理下載與儲存空間。"
+    },
+    "using/notifications/android": {
+        "title": "通知",
+        "description": "允許通知、選擇推播或本機傳送方式、隱藏預覽，並檢查會延遲提醒的 Android 設定。"
+    },
+    "using/notifications/ios": {
+        "title": "通知",
+        "description": "在 iPhone 上允許通知、開啟本機通知和 Native Push，並設定鎖定畫面預覽和提及提醒。"
+    },
+    "using/recovery/android": {
+        "title": "備份與復原你的帳號",
+        "description": "在這部 Android 裝置上備份你的私鑰、登出或清除帳號。"
+    },
+    "using/recovery/ios": {
+        "title": "備份與復原你的帳號",
+        "description": "在 iPhone 上匯出你的私鑰、使用它登入、登出或刪除個人檔案。"
+    },
+    "using/privacy/android": {
+        "title": "隱私與安全設定",
+        "description": "Android 上的螢幕安全、應用程式鎖定、封鎖、閱後即焚訊息和診斷。"
+    },
+    "using/privacy/ios": {
+        "title": "隱私與安全設定",
+        "description": "iPhone 上的應用程式切換器隱私、自動鎖定、封鎖、通知、連結預覽和清除應用程式資料。"
+    },
+    "troubleshooting/access": {
+        "title": "帳號存取",
+        "description": "重新取得你 White Noise 身分的使用權，並了解私鑰能還原什麼。"
+    },
+    "troubleshooting/invitations": {
+        "title": "邀請",
+        "description": "疑難排解遺失或延遲的邀請。"
+    },
+    "troubleshooting/delivery": {
+        "title": "訊息送達",
+        "description": "檢查訊息是否已離開你的裝置，以及收件人是否已收到。"
+    },
+    "troubleshooting/notifications": {
+        "title": "通知",
+        "description": "在 White Noise 處於背景時，收到新訊息的提醒。"
+    },
+    "troubleshooting/media": {
+        "title": "媒體和檔案",
+        "description": "傳送和開啟附件，並安全地處理來自他人的檔案。"
+    },
+    "troubleshooting/connection": {
+        "title": "連線",
+        "description": "重新連上中繼站，讓訊息能夠傳送和送達。"
+    },
+    "troubleshooting/report-problem": {
+        "title": "回報問題",
+        "description": "整理維護者所需的資訊，同時保護你聯絡人的隱私。"
+    },
+    "agents/access": {
+        "title": "代理程式存取權",
+        "description": "安裝連接器前，先決定誰能傳訊息給你的代理程式，以及它能存取哪些資源。"
+    },
+    "agents/routing": {
+        "title": "代理程式路由",
+        "description": "確認訊息送達正確的執行環境、帳號、對話及專案。"
+    },
+    "agents/files": {
+        "title": "代理程式檔案",
+        "description": "安全地與代理程式分享媒體，並確認媒體已處理。"
+    },
+    "agents/recovery": {
+        "title": "復原代理程式",
+        "description": "檢查先前作業造成的影響，並復原中斷的工作。"
+    },
+    "agents/stop": {
+        "title": "停止代理程式",
+        "description": "選擇停止代理程式的方式，並瞭解各種方式會造成哪些變更。"
+    },
+    "build/quickstart": {
+        "title": "建置快速入門",
+        "description": "取出指定的 MDK 提交版本，並在本機執行一小組儲存測試。"
+    },
+    "build/first-chat": {
+        "title": "建立雙人聊天",
+        "description": "撰寫一個小型 Rust 程式，讓兩個帳號共用一個加密群組，並透過本機中繼站交換一則訊息。"
+    },
+    "build/state-and-errors": {
+        "title": "狀態與錯誤",
+        "description": "保護本機用戶端狀態，分別追蹤傳送及接收狀態，並在出錯時安全復原。"
+    },
+    "build/compatibility": {
+        "title": "用戶端相容性",
+        "description": "測試並記錄哪些 Marmot 流程能在特定版本的用戶端和程式庫之間運作。"
+    },
+    "build/contribute": {
+        "title": "貢獻",
+        "description": "選擇一個程式碼存放庫，撰寫附有重現步驟的報告，並移除其中的私密資料。"
+    },
+    "compatibility": {
+        "title": "相容性",
+        "description": "查看平台需求和已記錄的驗證基準。"
+    },
+    "settings/android/translation": {
+        "title": "翻譯訊息",
+        "description": "安裝 Offline Translator 並選擇翻譯語言。"
+    },
+    "settings/android/dictation": {
+        "title": "聽寫文字",
+        "description": "設定語音辨識，並在傳送前檢查聽寫出的文字。"
+    },
+    "using/profiles/linux": {
+        "title": "你的個人檔案",
+        "description": "編輯和分享你的公開個人檔案、切換或新增 Linux 帳號，並區分登出與移除帳號。"
+    },
+    "using/contacts/linux": {
+        "title": "聯絡人",
+        "description": "在 Linux 上瀏覽和分享聯絡人、儲存本機暱稱、匯入或匯出 CSV 和 JSON，以及移除或封鎖他人。"
+    },
+    "using/groups/linux": {
+        "title": "群組",
+        "description": "在 Linux 上建立並加入群組、編輯群組詳細資料、邀請成員、管理管理員、設定限時訊息，並安全離開。"
+    },
+    "using/messages/linux": {
+        "title": "訊息",
+        "description": "在 Linux 上傳送、回覆、編輯、轉寄訊息，搜尋本機歷史記錄、匯出可閱讀的對話記錄，以及刪除訊息。"
+    },
+    "using/media/linux": {
+        "title": "照片、檔案和語音訊息",
+        "description": "在 Linux 上傳送檔案和語音錄音、預覽並儲存附件、在本機轉寫音訊，以及控制連結預覽。"
+    },
+    "using/notifications/linux": {
+        "title": "通知",
+        "description": "在 Linux 上設定桌面通知、通知預覽的隱私選項和提示音，將聊天靜音，並排查收不到通知的問題。"
+    },
+    "settings/linux": {
+        "title": "Linux 設定",
+        "description": "找出 Linux 的啟動、外觀、通知、網路、身分、儲存空間和隱私設定，以及各項備份控制的限制。"
+    },
+    "settings/linux/diagnostics": {
+        "title": "Linux 診斷和本機記錄",
+        "description": "了解 Linux 如何分享診斷資料、獨立的稽核記錄功能、如何刪除檔案，以及現有保留資訊的限制。"
+    },
+    "get-started/install/linux": {
+        "title": "安裝並設定 White Noise",
+        "description": "選擇 Linux 的 AppImage、Flatpak 或可攜式 tarball，建立裝置保管庫，並新增本機金鑰或遠端簽署工具帳號。"
+    },
+    "get-started/first-message/linux": {
+        "title": "傳送訊息",
+        "description": "檢查中繼與邀請金鑰是否就緒，接著在 Linux 上從聯絡人發起聊天或建立群組，傳送訊息並回應邀請。"
+    },
+    "using/recovery/linux": {
+        "title": "備份與復原你的帳號",
+        "description": "將本機身分或遠端簽署工具與 Linux 設定分開備份，並了解密碼遺失、登出和移除可能造成哪些損失。"
+    },
+    "using/privacy/linux": {
+        "title": "隱私控制",
+        "description": "使用 Linux 的保管庫鎖定、連結與地圖控制、通知預覽、聯絡人封鎖和代理設定，且不假設整個資料夾都已加密。"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "title": "Katkıda bulunun ve bağış yapın",
+        "description": "White Noise’u geliştirmemize yardım edin. Kod yazın, tasarım veya çeviri yapın, geri bildirim verin ya da maddi destek sağlayın."
+    },
+    "schema": {
+        "name": "White Noise’a katkıda bulunun",
+        "description": "Kod yazarak, tasarım yaparak, test ederek, çevirerek veya bağış yaparak White Noise’u iyileştirin."
+    },
+    "intro": {
+        "title": "Güzel şeyler birlikte yapılır.",
+        "description": "White Noise açık kaynaklıdır ve kâr amacı gütmeyen bir kuruluş tarafından desteklenir. Kod yazın, sürümleri test edin, uygulamayı çevirin veya bağış yapın."
+    },
+    "ways": {
+        "build": {
+            "title": "Bizimle geliştirin.",
+            "description": "Uygulamadaki bir hatayı düzeltin, Marmot kitaplıklarını iyileştirin veya White Noise ile uyumlu kendi uygulamanızı geliştirin.",
+            "link": "Geliştiriciler için"
+        },
+        "community": {
+            "title": "Topluluğa katılın.",
+            "description": "Bir sürümü test edin, geri bildirim verin, uygulamayı çevirin veya tasarım ve metinlere katkı sağlayın. Kod bilmeniz gerekmez.",
+            "link": "Signal’da topluluğa katıl"
+        }
+    },
+    "donate": {
+        "label": "White Noise’u destekleyin",
+        "heading": "Projeye destek olun.",
+        "text": "Bağışlar, White Noise’u destekleyen ve kâr amacı gütmeyen Internet Privacy Foundation’a gider. Bu bağışlar kod yazma ve inceleme, sürümleri test etme, hataları düzeltme ve uygulamayı daha kolay kullanılır hâle getirme çalışmalarını finanse eder.",
+        "action": "Bağış yap"
+    }
+}
