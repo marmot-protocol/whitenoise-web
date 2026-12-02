@@ -9,8 +9,9 @@ onMount(() => {
     hydrated = true;
 });
 
+const url = $derived(hydrated ? (page.shallow?.url ?? page.url) : page.url);
 const links = $derived(
-    languageLinks(page.url.pathname, hydrated ? page.url.search : "", hydrated ? page.url.hash : "")
+    languageLinks(url.pathname, hydrated ? url.search : "", hydrated ? url.hash : "")
 );
 </script>
 

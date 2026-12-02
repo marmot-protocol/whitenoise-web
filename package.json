@@ -63,7 +63,8 @@
     },
     "overrides": {
         "glob": "^14.0.2",
-        "source-map-js": "^1.2.2"
+        "source-map-js": "^1.2.2",
+        "tar": "^8.0.0"
     },
     "trustedDependencies": []
 }
