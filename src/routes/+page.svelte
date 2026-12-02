@@ -9,40 +9,42 @@ import Action from "#lib/components/system/Action.svelte";
 import Disclosure from "#lib/components/system/Disclosure.svelte";
 import Text from "#lib/components/system/Text.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
-import { faqSchema, homepageFaqs } from "#lib/content/faqs.js";
+import { faqSchema } from "#lib/content/faqs.js";
 import { homepageFeatures } from "#lib/content/homepage.js";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLang, currentLocale, href, t } from "#lib/i18n/page.js";
+import { canonicalUrl } from "#lib/seo.js";
+import type { PageProps } from "./$types";
 
-const schema = {
+let { data }: PageProps = $props();
+
+const schema = $derived({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
     operatingSystem: ["iOS", "Android"],
-    description:
-        "A private, open-source messenger for direct messages, groups, and connected agents. End-to-end encrypted conversations. No phone number or email required.",
-    url: "https://www.whitenoise.chat/",
+    description: t("schema.description"),
+    url: canonicalUrl(href("/")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-};
+});
 </script>
 
-<PageMeta
-    title="White Noise | Private chat without a phone number"
-    site=""
-    description="End-to-end encrypted messages, photos and voice messages with one person or a whole group. White Noise is free and open source. No phone number or email required."
-    path="/"
-/>
-<JsonLd {schema} /><JsonLd schema={faqSchema(homepageFaqs)} />
+{#snippet lines(text: string)}{#each text.split("\n") as line, index}{#if index > 0}<br />{/if}{line}{/each}{/snippet}
+
+<PageMeta title={t("meta.title")} site="" description={t("meta.description")} path="/" />
+<JsonLd {schema} /><JsonLd schema={faqSchema(data.faqs, currentLocale() === DEFAULT_LOCALE ? undefined : currentLang())} />
 <div class="homepage site-width">
     <section class="home-hero">
         <div class="hero-title">
             <h1>White Noise</h1>
-            <p class="hero-tagline">Chat privately. No phone number required.</p>
+            <p class="hero-tagline">{t("hero.tagline")}</p>
         </div>
         <div class="hero-action" id="hero-download">
-            <Text role="lead">Message one person or start a group chat. No email needed.</Text>
-            <Action href="/download" label="Download" icon="down" />
-            <TextLink href="/download#first-message">See how to start a chat</TextLink>
-            <Text role="small" tone="muted">Free, open source and ad-free.</Text>
+            <Text role="lead">{t("hero.lead")}</Text>
+            <Action href={href("/download")} label={t("hero.download")} icon="down" />
+            <TextLink href={href("/download#first-message")}>{t("hero.firstChat")}</TextLink>
+            <Text role="small" tone="muted">{t("hero.note")}</Text>
         </div>
     </section>
     <Supporters />
@@ -51,9 +53,9 @@ const schema = {
         {#each homepageFeatures as feature}
             <section class="feature-block illustrated" id={feature.id}>
                 <div class="feature-copy">
-                    <h2>{#each feature.title as line, index}{#if index > 0}<br />{/if}{line}{/each}</h2>
-                    <p>{feature.description}</p>
-                    {#if feature.link}<TextLink href={feature.link.href}>{feature.link.label}</TextLink>{/if}
+                    <h2>{@render lines(t(`features.${feature.key}.title`))}</h2>
+                    <p>{t(`features.${feature.key}.description`)}</p>
+                    {#if feature.href}<TextLink href={href(feature.href)}>{t(`features.${feature.key}.link`)}</TextLink>{/if}
                 </div>
                 <Artwork normalization="visual-mass" name={feature.artwork} />
             </section>
@@ -61,17 +63,17 @@ const schema = {
     </div>
     <Testimonials />
     <section class="faq-section" id="faqs">
-        <h2>A few things<br />you might ask.</h2>
+        <h2>{@render lines(t("faq.heading"))}</h2>
         <div>
             <div class="faq-items">
-                {#each homepageFaqs as faq}
+                {#each data.faqs as faq}
                     <Disclosure title={faq.question}>
                         <p>{faq.answer}</p>
-                        {#if faq.link}<TextLink href={faq.link.href} external={faq.link.external}>{faq.link.label}</TextLink>{/if}
+                        {#if faq.link}<TextLink href={faq.link.external ? faq.link.href : href(faq.link.href)} external={faq.link.external}>{faq.link.label}</TextLink>{/if}
                     </Disclosure>
                 {/each}
             </div>
-            <TextLink href="/faq">See all questions</TextLink>
+            <TextLink href={href("/faq")}>{t("faq.all")}</TextLink>
         </div>
     </section>
 </div>

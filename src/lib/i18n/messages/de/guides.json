@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "Kopieren und in {name} einfügen",
+        "label": "Einrichtungs-Prompt für {name}",
+        "text": "Text des Einrichtungs-Prompts für {name}"
+    },
+    "furtherGuides": {
+        "heading": "Weitere Anleitungen",
+        "agents": {
+            "access": "Berechtigungen und Zugriff",
+            "routing": "Unterhaltungen und Projekte",
+            "files": "Dateien und Anhänge",
+            "recovery": "Unterbrochene Arbeit wiederaufnehmen",
+            "stop": "Agenten stoppen"
+        },
+        "builders": {
+            "firstChat": "Chat für zwei Personen entwickeln",
+            "quickstart": "Quellcode lokal prüfen",
+            "stateAndErrors": "Zustand und Fehler",
+            "compatibility": "Kompatibilität prüfen",
+            "contribute": "Eine Änderung beisteuern"
+        }
+    },
+    "repositories": {
+        "heading": "Repositories",
+        "groups": {
+            "libraries": "Bibliotheken",
+            "apps": "Apps"
+        },
+        "descriptions": {
+            "mdk": "Das Marmot Development Kit. Rust-Bibliotheken für die Entwicklung von Messaging-Clients.",
+            "marmotTs": "Die TypeScript-Implementierung von Marmot.",
+            "ios": "Die native iPhone-App, in Swift geschrieben.",
+            "android": "Die native Android-App, in Kotlin geschrieben.",
+            "macos": "Die native Mac-App, in Swift geschrieben.",
+            "linux": "Die native Linux-App, in Odin geschrieben."
+        }
+    }
+}

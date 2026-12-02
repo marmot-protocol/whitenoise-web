@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Android 设置",
+        "description": "查找 Android 上的 White Noise 设置，了解它会改变什么。"
+    },
+    "settings/ios": {
+        "title": "iOS 设置",
+        "description": "查找 iPhone 上的 White Noise 设置，了解它会改变什么。"
+    },
+    "settings/android/diagnostics": {
+        "title": "Android 诊断和本地日志",
+        "description": "选择 White Noise Android 版分享哪些诊断数据，并查看、导出或清除存储在你设备上的日志。"
+    },
+    "settings/ios/diagnostics": {
+        "title": "iOS 诊断和本地日志",
+        "description": "选择 White Noise iOS 版分享哪些诊断数据，并导出或清除你 iPhone 上的审计日志。"
+    },
+    "settings/relays": {
+        "title": "中继",
+        "description": "中继如何影响发布你的个人资料、接收邀请和支持聊天，以及如何在 Android 和 iOS 上管理它们。"
+    },
+    "settings/identity": {
+        "title": "身份、密钥和退出登录",
+        "description": "你的公钥和私钥、如何安全导出它们，以及在 Android 和 iOS 上，退出登录、清除、删除个人资料和抹除应用数据分别会移除什么。"
+    },
+    "get-started/install/android": {
+        "title": "安装并设置 White Noise",
+        "description": "在 Android 上安装 White Noise 并创建个人资料。"
+    },
+    "get-started/install/ios": {
+        "title": "安装并设置 White Noise",
+        "description": "在 iPhone 上安装 White Noise 并创建个人资料。"
+    },
+    "get-started/first-message/android": {
+        "title": "发送消息",
+        "description": "在 Android 上的 White Noise 中找到某个人并开始聊天。"
+    },
+    "get-started/first-message/ios": {
+        "title": "发送消息",
+        "description": "在 iPhone 上的 White Noise 中找到某个人并开始聊天。"
+    },
+    "using/profiles/android": {
+        "title": "你的个人资料",
+        "description": "在 Android 上编辑你的公开个人资料、添加照片或横幅、切换或添加个人资料，并分享你的个人资料。"
+    },
+    "using/profiles/ios": {
+        "title": "你的个人资料",
+        "description": "在 iOS 上编辑并分享你的个人资料、在个人资料之间切换、退出登录以及删除个人资料。"
+    },
+    "using/contacts/android": {
+        "title": "联系人",
+        "description": "在 Android 上查找人员、管理联系人、添加私人昵称和备注，并为每个人设置通知。"
+    },
+    "using/contacts/ios": {
+        "title": "联系人",
+        "description": "在 iOS 上查找联系人、发起聊天和创建群组，并邀请好友使用 White Noise。"
+    },
+    "using/groups/android": {
+        "title": "群组",
+        "description": "在 Android 上创建群组、管理成员和设置、退出或删除群组，并恢复停止同步的群组。"
+    },
+    "using/groups/ios": {
+        "title": "群组",
+        "description": "在 iPhone 上创建群组、管理成员和设置、退出或删除群组，并恢复停止同步的群组。"
+    },
+    "using/messages/android": {
+        "title": "消息",
+        "description": "发起聊天、输入并发送消息，以及回复、回应、编辑、转发、选择或删除消息。"
+    },
+    "using/messages/ios": {
+        "title": "消息",
+        "description": "在 iPhone 上发送文字、听写消息，并使用自定义表情、贴纸、语音消息和投票。"
+    },
+    "using/media/android": {
+        "title": "媒体和下载",
+        "description": "发送和编辑照片、视频、文件和语音消息，查看和保存媒体，并控制下载。"
+    },
+    "using/media/ios": {
+        "title": "媒体和下载",
+        "description": "在 iPhone 上发送照片、视频、语音消息和 GIF，查看和保存媒体，并管理下载和存储空间。"
+    },
+    "using/notifications/android": {
+        "title": "通知",
+        "description": "允许通知、选择推送或本地送达方式、隐藏预览，并检查会延迟提醒的 Android 设置。"
+    },
+    "using/notifications/ios": {
+        "title": "通知",
+        "description": "在 iPhone 上允许通知、开启本地通知和 Native Push、设置锁定屏幕预览和提及提醒。"
+    },
+    "using/recovery/android": {
+        "title": "备份并恢复你的账号",
+        "description": "在此 Android 设备上备份你的私钥、退出登录或清除账号。"
+    },
+    "using/recovery/ios": {
+        "title": "备份并恢复你的账号",
+        "description": "在 iPhone 上导出你的私钥、用它登录、退出登录或删除个人资料。"
+    },
+    "using/privacy/android": {
+        "title": "隐私和安全设置",
+        "description": "Android 上的屏幕安全、应用锁、屏蔽、阅后即焚消息和诊断。"
+    },
+    "using/privacy/ios": {
+        "title": "隐私和安全设置",
+        "description": "iPhone 上的应用切换器隐私、自动锁定、屏蔽、通知、链接预览和抹除应用数据。"
+    },
+    "troubleshooting/access": {
+        "title": "账号访问",
+        "description": "重新使用你的 White Noise 身份，并了解私钥能恢复什么。"
+    },
+    "troubleshooting/invitations": {
+        "title": "邀请",
+        "description": "排查缺失或延迟的邀请。"
+    },
+    "troubleshooting/delivery": {
+        "title": "消息送达",
+        "description": "检查消息是否已离开你的设备，以及收件人是否已收到。"
+    },
+    "troubleshooting/notifications": {
+        "title": "通知",
+        "description": "在 White Noise 处于后台时，收到新消息的提醒。"
+    },
+    "troubleshooting/media": {
+        "title": "媒体和文件",
+        "description": "发送和打开附件，并安全地处理来自他人的文件。"
+    },
+    "troubleshooting/connection": {
+        "title": "连接",
+        "description": "重新连接中继，让消息可以发送和接收。"
+    },
+    "troubleshooting/report-problem": {
+        "title": "报告问题",
+        "description": "收集维护者所需的事实，同时保护你联系人的隐私。"
+    },
+    "agents/access": {
+        "title": "智能体的访问权限",
+        "description": "在安装连接器之前，确定谁可以给你的智能体发消息，以及它能访问什么。"
+    },
+    "agents/routing": {
+        "title": "智能体路由",
+        "description": "确认消息送达正确的运行环境、账号、会话和项目。"
+    },
+    "agents/files": {
+        "title": "智能体的文件",
+        "description": "安全地与智能体分享媒体，并确认它已被处理。"
+    },
+    "agents/recovery": {
+        "title": "恢复智能体",
+        "description": "恢复被中断的工作，同时检查之前已产生的影响。"
+    },
+    "agents/stop": {
+        "title": "停止智能体",
+        "description": "选择停止智能体的方式，并了解每种方式会改变什么。"
+    },
+    "build/quickstart": {
+        "title": "构建快速入门",
+        "description": "检出指定的 MDK 提交，并在本地运行一小组存储测试。"
+    },
+    "build/first-chat": {
+        "title": "构建一个两人聊天",
+        "description": "构建一个小型 Rust 程序：两个账号共享一个加密群组，并通过本地网络中继器交换一条消息。"
+    },
+    "build/state-and-errors": {
+        "title": "状态与错误",
+        "description": "保护本地客户端状态，分开跟踪发送和接收状态，并安全地从错误中恢复。"
+    },
+    "build/compatibility": {
+        "title": "客户端兼容性",
+        "description": "测试并记录哪些 Marmot 流程能在特定的客户端和库版本之间正常工作。"
+    },
+    "build/contribute": {
+        "title": "参与贡献",
+        "description": "选择一个代码仓库，并准备一份已删去私人数据、可复现的报告。"
+    },
+    "compatibility": {
+        "title": "兼容性",
+        "description": "检查平台要求以及已记录的验证基线。"
+    },
+    "settings/android/translation": {
+        "title": "翻译消息",
+        "description": "安装 Offline Translator 并选择翻译语言。"
+    },
+    "settings/android/dictation": {
+        "title": "听写文本",
+        "description": "设置语音识别，并在发送前查看听写出的文字。"
+    },
+    "using/profiles/linux": {
+        "title": "你的个人资料",
+        "description": "编辑并分享你的公开个人资料、切换或添加 Linux 账号，并分清退出登录与移除账号的区别。"
+    },
+    "using/contacts/linux": {
+        "title": "联系人",
+        "description": "在 Linux 上浏览和分享联系人、保存本地昵称、导入或导出 CSV 和 JSON，以及移除或屏蔽他人。"
+    },
+    "using/groups/linux": {
+        "title": "群组",
+        "description": "在 Linux 上创建和加入群组、编辑群组详情、邀请成员、管理管理员、设置阅后即焚消息，并安全退出。"
+    },
+    "using/messages/linux": {
+        "title": "消息",
+        "description": "在 Linux 上发送、回复、编辑、转发消息，搜索本地历史记录，导出可阅读的对话记录，以及删除消息。"
+    },
+    "using/media/linux": {
+        "title": "照片、文件和语音消息",
+        "description": "在 Linux 上发送文件和语音录音，预览和保存附件，在本地转写音频，并控制链接预览。"
+    },
+    "using/notifications/linux": {
+        "title": "通知",
+        "description": "在 Linux 上设置桌面通知、通知预览的隐私选项和提示音，将聊天静音，并排查收不到通知的问题。"
+    },
+    "settings/linux": {
+        "title": "Linux 设置",
+        "description": "查找 Linux 的启动、外观、通知、网络、身份、存储和隐私设置，以及每项备份控件的局限。"
+    },
+    "settings/linux/diagnostics": {
+        "title": "Linux 诊断和本地日志",
+        "description": "了解 Linux 的诊断分享、独立的审计日志记录器、文件删除，以及现有保留期限信息的局限。"
+    },
+    "get-started/install/linux": {
+        "title": "安装并设置 White Noise",
+        "description": "选择 Linux 的 AppImage、Flatpak 或便携式 tarball，创建设备保险库，并添加本地密钥或远程签名器账号。"
+    },
+    "get-started/first-message/linux": {
+        "title": "发送消息",
+        "description": "检查网络中继器和邀请密钥是否就绪，然后在 Linux 上从联系人发起聊天或创建群组，发送消息并回应邀请。"
+    },
+    "using/recovery/linux": {
+        "title": "备份并恢复你的账号",
+        "description": "把本地身份或远程签名器与 Linux 设置分开备份，并了解密码丢失、退出登录和移除账号可能造成哪些损失。"
+    },
+    "using/privacy/linux": {
+        "title": "隐私控制",
+        "description": "使用 Linux 的保险库锁定、链接和地图控制、通知预览、联系人屏蔽和代理设置，而不要假定整个文件夹都已加密。"
+    }
+}

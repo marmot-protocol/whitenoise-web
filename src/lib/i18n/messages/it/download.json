@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Scarica",
+        "description": "Scarica White Noise gratis per iPhone dall’App Store o per Android da Zapstore, Google Play o GitHub. Non serve un numero di telefono né un indirizzo email."
+    },
+    "schema": {
+        "description": "Scarica White Noise, l’app di messaggistica privata per iPhone e Android."
+    },
+    "intro": {
+        "title": "Scarica White Noise",
+        "description": "Bastano due tocchi per creare un profilo."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Richiede iOS 18 o versioni successive."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Richiede Android 11 o versioni successive."
+        }
+    },
+    "stores": {
+        "githubRelease": "Versione su GitHub"
+    },
+    "setUp": "Configura su {platform}",
+    "firstMessage": {
+        "heading": "Avvia una chat o partecipa",
+        "start": "Per avviare una chat, usa il link al profilo o il codice QR dell’altra persona. Se deve ancora installare White Noise, inviale il {link}.",
+        "downloadLink": "link per il download",
+        "join": "Se un amico ti ha inviato un link per il download, crea un profilo e inviagli il link al tuo profilo pubblico. In {settings}, tocca il tuo profilo, poi {shareProfile} e {shareProfileUrl}. Quando il suo invito compare in {chats}, aprilo e tocca {accept}.",
+        "app": {
+            "settings": "Impostazioni",
+            "shareProfile": "Condividi profilo (Condividi e connetti su Android)",
+            "shareProfileUrl": "Condividi URL del profilo",
+            "chats": "Chat (Conversazioni su Android)",
+            "accept": "Accetta"
+        },
+        "iphone": "Prima chat su iPhone",
+        "android": "Prima chat su Android",
+        "faq": "Vedi tutte le domande"
+    }
+}

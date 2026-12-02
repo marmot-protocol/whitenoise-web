@@ -11,7 +11,7 @@
         "build": "vite build && node scripts/markdown-routing.mjs",
         "preview": "vite preview --host 0.0.0.0",
         "prepare": "svelte-kit sync",
-        "ci": "bun run docs:check && biome ci . && bun run test && bun run check && bun run build && bun run test:deployment",
+        "ci": "bun run docs:check && bun run i18n:check && biome ci . && bun run test && bun run check && bun run build && bun run test:deployment",
         "lint": "biome check",
         "lint:write": "biome check --write",
         "format": "biome format --write",
@@ -24,7 +24,8 @@
         "canary:publish": "./scripts/publish-canary.sh",
         "tokens:generate": "bun scripts/generate-tokens.ts",
         "artwork:measure": "${ARTWORK_PYTHON:-python3} scripts/measure-artwork.py",
-        "docs:check": "node scripts/check-documentation.mjs"
+        "docs:check": "node scripts/check-documentation.mjs",
+        "i18n:check": "node scripts/check-translations.mjs"
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.8",
@@ -62,7 +63,8 @@
     },
     "overrides": {
         "glob": "^14.0.2",
-        "source-map-js": "^1.2.2"
+        "source-map-js": "^1.2.2",
+        "tar": "^8.0.0"
     },
     "trustedDependencies": []
 }

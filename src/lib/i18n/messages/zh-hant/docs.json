@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "文件",
+        "description": "White Noise 的 Android、iOS 和 Linux 使用指南，涵蓋應用程式設定與代理程式連線。"
+    },
+    "hub": {
+        "heading": "指南",
+        "platform": "平台",
+        "allPlatforms": "所有平台",
+        "search": "搜尋指南",
+        "results": {
+            "one": "{count} 篇指南",
+            "other": "{count} 篇指南"
+        },
+        "noResults": "試試較短的關鍵字，或選擇「所有平台」。",
+        "noSectionResults": "這個章節沒有符合的指南。",
+        "moreResults": "更多結果",
+        "searchLoading": "正在載入全文搜尋",
+        "searchReady": "可以使用全文搜尋了。",
+        "searchError": "全文搜尋無法使用，目前僅搜尋標題與摘要。",
+        "searchRetry": "重試全文搜尋",
+        "compatibility": "版本與相容性",
+        "platformTitle": "{title}（{platform}）"
+    },
+    "guide": {
+        "titleOnPlatform": "{title}（{platform}）",
+        "navigation": "指南導覽",
+        "allGuides": "所有指南",
+        "platform": "指南適用平台",
+        "readFor": "閱讀 {platform} 指南",
+        "contents": "本頁目錄",
+        "iosCaptures": "圖片來自在本機 iOS 模擬器中執行的建置版本，不代表具備 App Store 上架資格。部分 iOS 指南圖片的擷取時間早於所審查的原始碼版本。詳見{link}。",
+        "iosCapturesLink": "iPhone 截圖詳情與限制",
+        "iosNoCaptures": "本指南尚無 iOS 截圖。",
+        "continueReading": "繼續閱讀",
+        "previous": "上一篇：{title}",
+        "next": "下一篇：{title}"
+    }
+}

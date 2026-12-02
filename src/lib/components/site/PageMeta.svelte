@@ -1,4 +1,6 @@
 <script lang="ts">
+import { LOCALES, localeInfo, localizePath } from "#lib/i18n/index.js";
+import { currentLocale } from "#lib/i18n/page.js";
 import { canonicalUrl, DEFAULT_SOCIAL_IMAGE, pageTitle, SITE_NAME } from "#lib/seo.js";
 
 type SocialImage = { url: string; alt?: string; width?: number; height?: number };
@@ -17,7 +19,7 @@ let {
     /** The page name without the site suffix. */
     title: string;
     description?: string;
-    /** Root-relative canonical path. Omit only for pages that are not indexed. */
+    /** Root-relative English path; each language's URL is derived from it. Omit only for pages that are not indexed. */
     path?: string;
     site?: string;
     type?: "website" | "article";
@@ -29,7 +31,14 @@ let {
 } = $props();
 
 const fullTitle = $derived(pageTitle(title, site));
-const url = $derived(path && !robots ? canonicalUrl(path) : undefined);
+const locale = $derived(currentLocale());
+const url = $derived(path && !robots ? canonicalUrl(localizePath(path, locale)) : undefined);
+// Every page exists in every language; untranslated parts fall back to English text.
+const alternates = $derived(
+    path && !robots
+        ? LOCALES.map(({ code, lang }) => ({ lang, href: canonicalUrl(localizePath(path, code)) }))
+        : []
+);
 const socialImage = $derived<SocialImage>(image ?? DEFAULT_SOCIAL_IMAGE);
 </script>
 
@@ -38,8 +47,10 @@ const socialImage = $derived<SocialImage>(image ?? DEFAULT_SOCIAL_IMAGE);
     {#if description}<meta name="description" content={description} />{/if}
     {#if robots}<meta name="robots" content={robots} />{/if}
     {#if url}<link rel="canonical" href={url} />{/if}
+    {#each alternates as alternate}<link rel="alternate" hreflang={alternate.lang} href={alternate.href} />{/each}
+    {#if path && !robots}<link rel="alternate" hreflang="x-default" href={canonicalUrl(path)} />{/if}
     <meta property="og:site_name" content={SITE_NAME} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content={localeInfo(locale).ogLocale} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={fullTitle} />
     {#if description}<meta property="og:description" content={description} />{/if}

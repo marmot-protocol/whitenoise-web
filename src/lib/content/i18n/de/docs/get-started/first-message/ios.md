@@ -1,0 +1,34 @@
+# Nachricht senden
+
+Ihr müsst beide White Noise oder einen anderen kompatiblen Marmot-Client eingerichtet und verbunden haben. Ein öffentlicher Nostr-Schlüssel (eine Adresse, die mit `npub` beginnt) identifiziert die Person. Außerdem muss ihre App Einladungsschlüssel veröffentlichen, damit du einen Chat starten kannst. Wenn das fehlschlägt, siehe [Probleme mit Einladungen](/docs/troubleshooting/invitations).
+
+Du kannst über **Neue Nachricht** einen direkten Chat starten, indem du die Nostr-Adresse oder npub der Person verwendest. Auch das Scannen ihres Profil-QR-Codes funktioniert.
+
+## Chat starten
+
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Die Chats-Symbolleiste mit dem Button „Neue Nachricht“ oben rechts." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Verwende in „Chats“ den Button „Neue Nachricht“ oben rechts. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
+1. Tippe in **Chats** auf **Neue Nachricht**, um den Bildschirm **Neuer Chat** zu öffnen.
+2. Gib die Nostr-Adresse oder npub der Person ein oder tippe auf **QR-Code scannen**, um ihren Profilcode zu scannen.
+3. Wähle die Person aus den Ergebnissen aus. Ein Abzeichen **Verifiziert** bedeutet, dass ihre Adresse verifiziert wurde.
+
+Wenn du bereits einen Chat mit dieser Person hast, bittet dich White Noise, eine bestehende Unterhaltung auszuwählen oder auf **Beginnen Sie ein neues Gespräch** zu tippen. Wenn die Suche kein Profil findet, kläre die Adresse mit der Person ab. Wenn die Suche oder das Erstellen des Chats fehlschlägt, prüfe deine Verbindung und tippe auf **Erneut versuchen**.
+
+<figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Der Bildschirm „Neuer Chat“ mit „Neue Gruppe“, „QR-Code scannen“ und einem Suchfeld für Name oder npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Suche unten nach Name oder npub oder wähle „QR-Code scannen“. In diesem Beispiel gibt es noch keine Kontakte. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
+## Erste Nachricht senden
+
+1. Öffne den neuen Chat und achte auf die Aufforderung, die erste Nachricht zu senden.
+2. Tippe deine Nachricht in das Eingabefeld und sende sie ab.
+
+**Erwartetes Ergebnis:** Dein Text erscheint im Chat. Ein lokaler Sendestatus zeigt nur den Fortschritt auf deinem Gerät an; die empfangende Person kann noch offline sein oder die Nachricht noch nicht gelesen haben.
+
+Wenn eine Nachricht **Nicht geliefert** anzeigt, tippe darauf und wähle dann **Erneut versuchen**, um sie noch einmal zu senden, oder **Löschen**, um sie zu verwerfen. Wenn White Noise meldet, dass du diese Person blockiert hast, tippe auf **Profil ansehen**, um zu prüfen, wer es ist, und dann auf **Entsperren**, um Nachrichten zu senden. Wenn der Chat noch synchronisiert wird, warte einen Moment und tippe auf **Erneut versuchen**. Wenn Nachrichten weiterhin fehlschlagen, siehe [Probleme bei der Zustellung](/docs/troubleshooting/delivery).
+
+## Neue Personen einladen
+
+Tippe auf dem Bildschirm „Neuer Chat“ auf **Zu White Noise einladen** oder **Einladung teilen**, um deine Teilen-Optionen mit einer Einladung zum Herunterladen der App zu öffnen.
+
+## Einladung annehmen oder ablehnen
+
+Wenn dich jemand zu einem Chat oder einer Gruppe einlädt, zeigt die Unterhaltung **Annehmen** und **Ablehnen**. Öffne sie und tippe auf **Annehmen**, um beizutreten, oder auf **Ablehnen**, um sie abzulehnen. Weitere Hilfe findest du unter [Probleme mit Einladungen](/docs/troubleshooting/invitations).

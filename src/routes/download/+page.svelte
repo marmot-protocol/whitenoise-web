@@ -7,31 +7,27 @@ import Action from "#lib/components/system/Action.svelte";
 import Grid from "#lib/components/system/Grid.svelte";
 import Text from "#lib/components/system/Text.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
+import { href, t, tp } from "#lib/i18n/page.js";
+import { canonicalUrl } from "#lib/seo.js";
 
+// Store names are product names and stay as written; GitHub Release is a message.
 const options: {
-    name: string;
-    requires: string;
+    key: "iphone" | "android";
     setup: string;
     downloads: {
-        label: string;
+        label?: string;
+        message?: string;
         href: string;
         variant?: "primary" | "secondary";
     }[];
 }[] = [
     {
-        name: "iPhone",
-        requires: "Requires iOS 18 or newer.",
+        key: "iphone",
         setup: "/docs/get-started/install/ios",
-        downloads: [
-            {
-                label: "App Store",
-                href: "https://apps.apple.com/app/id6773000993",
-            },
-        ],
+        downloads: [{ label: "App Store", href: "https://apps.apple.com/app/id6773000993" }],
     },
     {
-        name: "Android",
-        requires: "Requires Android 11 or newer.",
+        key: "android",
         setup: "/docs/get-started/install/android",
         downloads: [
             {
@@ -44,77 +40,69 @@ const options: {
                 variant: "secondary",
             },
             {
-                label: "GitHub Release",
+                message: "stores.githubRelease",
                 href: "https://github.com/marmot-protocol/whitenoise-android/releases/latest",
                 variant: "secondary",
             },
         ],
     },
 ];
-
-const schema = {
+const schema = $derived({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
     operatingSystem: ["iOS", "Android"],
-    description: "Download the White Noise private messenger for iPhone and Android.",
-    url: "https://www.whitenoise.chat/download",
+    description: t("schema.description"),
+    url: canonicalUrl(href("/download")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     downloadUrl: options.flatMap(({ downloads }) => downloads.map(({ href }) => href)),
     isAccessibleForFree: true,
-};
+});
 </script>
 
 <PageMeta
-    title="Download"
-    description="Get White Noise free for iPhone from the App Store, or for Android from Zapstore, Google Play or GitHub. No phone number or email required."
+    title={t("meta.title")}
+    description={t("meta.description")}
     path="/download"
 />
 
 <JsonLd {schema} />
 <div class="site-width">
     <PageIntro
-        title="Download White Noise"
-        description="It takes two taps to create a profile."
+        title={t("intro.title")}
+        description={t("intro.description")}
     />
     <Grid columns={2} class="download-options">
         {#each options as option}
             <section class="download-option">
-                <h2>{option.name}</h2>
-                <Text role="small" tone="muted">{option.requires}</Text>
+                <h2>{t(`options.${option.key}.name`)}</h2>
+                <Text role="small" tone="muted">{t(`options.${option.key}.requires`)}</Text>
                 <div class="download-actions">
                     {#each option.downloads as download}
                         <Action
                             external
                             href={download.href}
-                            label={download.label}
+                            label={download.message ? t(download.message) : (download.label ?? "")}
                             variant={download.variant}
                             icon="down"
                         />
                     {/each}
                 </div>
-                <TextLink href={option.setup}>Set up on {option.name}</TextLink>
+                <TextLink href={href(option.setup)}>{t("setUp", { platform: t(`options.${option.key}.name`) })}</TextLink>
             </section>
         {/each}
     </Grid>
     <section id="first-message" class="download-help">
         <div>
-            <h2>Start or join a chat</h2>
-            <p>
-                To start a chat, use the other person’s profile link or QR code. If they need White Noise, send them the
-                <TextLink href="/download">download link</TextLink>.
-            </p>
-            <p>
-                If a friend sent you a download link, create a profile and send them your public profile link.
-                In <strong>Settings</strong>, tap your profile, then <strong>Share Profile</strong> and
-                <strong>Share Profile URL</strong>. When their invitation appears in <strong>Chats</strong>,
-                open it and tap <strong>Accept</strong>.
-            </p>
+            <h2>{t("firstMessage.heading")}</h2>
+            <p>{#each tp("firstMessage.start") as part}{#if part.slot === "link"}<TextLink href={href("/download")}>{t("firstMessage.downloadLink")}</TextLink>{:else}{part.text}{/if}{/each}</p>
+            <!-- App labels are messages so each language can match the app's own wording. -->
+            <p>{#each tp("firstMessage.join") as part}{#if part.slot}<strong>{t(`firstMessage.app.${part.slot}`)}</strong>{:else}{part.text}{/if}{/each}</p>
             <div class="download-help-links">
-                <TextLink href="/docs/get-started/first-message/ios">First chat on iPhone</TextLink>
-                <TextLink href="/docs/get-started/first-message/android">First chat on Android</TextLink>
-                <TextLink href="/faq">See all questions</TextLink>
+                <TextLink href={href("/docs/get-started/first-message/ios")}>{t("firstMessage.iphone")}</TextLink>
+                <TextLink href={href("/docs/get-started/first-message/android")}>{t("firstMessage.android")}</TextLink>
+                <TextLink href={href("/faq")}>{t("firstMessage.faq")}</TextLink>
             </div>
         </div>
         <Artwork name="smith-chain" />

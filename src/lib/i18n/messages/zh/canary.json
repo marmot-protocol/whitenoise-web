@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "司法要求透明度声明",
+        "description": "White Noise 与 Internet Privacy Foundation 关于司法要求的透明度声明。"
+    },
+    "name": "White Noise 透明度声明",
+    "intro": "本页是 Internet Privacy Foundation 就 White Noise 定期发布的透明度声明。我们计划每月重申本声明。",
+    "lastReaffirmed": "上次重申：{date}",
+    "noAttestation": "尚未发布经签名的声明",
+    "viewLatest": "查看最新签名事件",
+    "note": "如果本页未按预期频率更新，读者不应仅据此得出任何特定结论。日常运营也可能造成延迟。",
+    "past": {
+        "heading": "过往签名声明",
+        "empty": "暂无过往签名声明。",
+        "view": "查看签名事件",
+        "viewLabel": "查看签名事件：{title}"
+    }
+}

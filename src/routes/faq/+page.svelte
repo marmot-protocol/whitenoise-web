@@ -5,17 +5,26 @@ import PageMeta from "#lib/components/site/PageMeta.svelte";
 import Disclosure from "#lib/components/system/Disclosure.svelte";
 import Text from "#lib/components/system/Text.svelte";
 import TextLink from "#lib/components/system/TextLink.svelte";
-import { faqGroups, faqSchema } from "#lib/content/faqs.js";
+import { type FaqMessages, faqGroupsFrom, faqSchema } from "#lib/content/faqs.js";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLang, currentLocale, href, t, tm } from "#lib/i18n/page.js";
+
+const faqGroups = $derived(faqGroupsFrom({ groups: tm<FaqMessages["groups"]>("groups") }));
 </script>
 
 <PageMeta
-    title="Frequently asked questions"
-    description="Answers about getting started with White Noise, privacy, identity, groups, relays, and connected agents."
+    title={t("meta.title")}
+    description={t("meta.description")}
     path="/faq"
 />
-<JsonLd schema={faqSchema(faqGroups.flatMap((group) => group.items))} />
+<JsonLd
+    schema={faqSchema(
+        faqGroups.flatMap((group) => group.items),
+        currentLocale() === DEFAULT_LOCALE ? undefined : currentLang()
+    )}
+/>
 <div class="site-width faq-page">
-    <PageIntro title="Frequently asked questions." description="Getting started, privacy, groups, relays and connecting your own AI agent." />
+    <PageIntro title={t("intro.title")} description={t("intro.description")} />
     <div class="faq-groups">
         {#each faqGroups as group}
             <section class="faq-group" id={`faq-${group.id}`} aria-labelledby={`faq-heading-${group.id}`}>
@@ -24,7 +33,7 @@ import { faqGroups, faqSchema } from "#lib/content/faqs.js";
                     {#each group.items as faq}
                         <Disclosure title={faq.question}>
                             <p>{faq.answer}</p>
-                            {#if faq.link}<TextLink href={faq.link.href} external={faq.link.external}>{faq.link.label}</TextLink>{/if}
+                            {#if faq.link}<TextLink href={faq.link.external ? faq.link.href : href(faq.link.href)} external={faq.link.external}>{faq.link.label}</TextLink>{/if}
                         </Disclosure>
                     {/each}
                 </div>

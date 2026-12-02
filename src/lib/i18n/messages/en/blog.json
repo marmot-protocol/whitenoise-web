@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog",
+        "description": "Latest updates and articles from the White Noise team about secure messaging, privacy, and the Nostr protocol."
+    },
+    "name": "White Noise Blog",
+    "schemaDescription": "Project updates and articles about secure messaging, privacy, and the Marmot Protocol.",
+    "empty": {
+        "heading": "A quiet moment.",
+        "text": "No articles are available from the network right now. You can check back later or explore the developer guides and repositories."
+    },
+    "post": {
+        "back": "Back to blog",
+        "published": "Published on {date}",
+        "description": "Read {title} on the White Noise blog"
+    }
+}

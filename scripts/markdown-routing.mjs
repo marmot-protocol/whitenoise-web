@@ -23,7 +23,7 @@ export function withMarkdownRouting(config) {
         insertion,
         0,
         {
-            src: "^/docs/(?:index|baseline|captures)\\.json$",
+            src: "^/docs/(?:index|index\\.[a-z]{2}(?:-[a-z]+)?|baseline|captures)\\.json$",
             headers: {
                 "Access-Control-Allow-Origin": "*",
                 "Cache-Control": "public, max-age=300",
@@ -61,6 +61,12 @@ export async function buildMarkdownRouting(output) {
         // File-specific MIME metadata preserves the legacy .md page's HTML
         // without overwriting negotiated function responses.
         override.contentType = "text/html; charset=utf-8";
+    }
+    // Each language's copy of the Marmot guide is also an HTML page at a .md URL.
+    for (const override of Object.values(config.overrides)) {
+        if (/^[a-z]{2}(?:-[a-z]+)?\/docs\/marmot\/README\.md$/.test(override.path ?? "")) {
+            override.contentType = "text/html; charset=utf-8";
+        }
     }
     const functions = join(output, "functions", "![-]");
     for (const name of await readdir(functions)) {

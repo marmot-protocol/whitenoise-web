@@ -1,7 +1,29 @@
 import { Marked } from "marked";
 import sanitizeHtml from "sanitize-html";
 
-export function renderDocumentation(markdown: string) {
+export type RenderOptions = {
+    /** Heading IDs from the English source, so anchors and links work in every language. */
+    headingIds?: readonly string[];
+    /** Rewrites root-relative link and image URLs, e.g. to a localized page or capture. */
+    rewriteUrl?: (url: string, kind: "link" | "image") => string;
+    /** Image attributes measured from a localized capture. */
+    imageAttributes?: (url: string) => { alt?: string; width: string; height: string } | undefined;
+    /** Accessible names for generated regions. */
+    labels?: { code: string; table: string };
+};
+
+const ENGLISH_LABELS = { code: "Code example", table: "Scrollable documentation table" };
+const CAPTURE_URL =
+    /^\/docs\/(?:android|ios|linux)\/(?:[a-z]{2}(?:-[a-z]+)?\/)?[a-z-]+\.(?:svg|png)$/;
+
+export function renderDocumentation(markdown: string, options: RenderOptions = {}) {
+    const {
+        headingIds,
+        rewriteUrl = (url: string) => url,
+        imageAttributes,
+        labels = ENGLISH_LABELS,
+    } = options;
+    let headingIndex = 0;
     const headings: { id: string; text: string; depth: number }[] = [];
     const slugs = new Set<string>();
     let title = "Documentation";
@@ -21,7 +43,9 @@ export function renderDocumentation(markdown: string) {
                     .toLowerCase()
                     .replace(/[^\p{L}\p{N}_\s-]/gu, "")
                     .replace(/\s/g, "-");
-                let id = base || "section";
+                let id = headingIds?.[headingIndex] ?? base ?? "section";
+                headingIndex++;
+                if (!id) id = "section";
                 let count = 1;
                 while (slugs.has(id)) id = `${base || "section"}-${count++}`;
                 slugs.add(id);
@@ -88,34 +112,40 @@ export function renderDocumentation(markdown: string) {
         transformTags: {
             pre: () => ({
                 tagName: "pre",
-                attribs: { tabindex: "0", role: "region", "aria-label": "Code example" },
+                attribs: { tabindex: "0", role: "region", "aria-label": labels.code },
             }),
-            a: (_tag, attributes) => ({
-                tagName: "a",
-                attribs: {
-                    ...attributes,
-                    ...(attributes.href
-                        ? {
-                              href: attributes.href,
-                              rel: "noopener noreferrer",
-                          }
-                        : {}),
-                    ...(/^\/docs\/(?:android|ios|linux)\/[a-z-]+\.(?:svg|png)$/.test(
-                        attributes.href ?? ""
-                    )
-                        ? { "data-sveltekit-reload": "" }
-                        : {}),
-                },
-            }),
+            a: (_tag, attributes) => {
+                const href = attributes.href?.startsWith("/")
+                    ? rewriteUrl(
+                          attributes.href,
+                          CAPTURE_URL.test(attributes.href) ? "image" : "link"
+                      )
+                    : attributes.href;
+                return {
+                    tagName: "a",
+                    attribs: {
+                        ...attributes,
+                        ...(href ? { href, rel: "noopener noreferrer" } : {}),
+                        ...(CAPTURE_URL.test(href ?? "") ? { "data-sveltekit-reload": "" } : {}),
+                    },
+                };
+            },
             img: (_tag, attributes) => ({
                 tagName: "img",
-                attribs: { ...attributes, loading: "lazy" },
+                attribs: {
+                    ...attributes,
+                    ...(attributes.src ? imageAttributes?.(attributes.src) : undefined),
+                    ...(attributes.src?.startsWith("/")
+                        ? { src: rewriteUrl(attributes.src, "image") }
+                        : {}),
+                    loading: "lazy",
+                },
             }),
         },
     })
         .replace(
             /<table>/g,
-            '<div class="technical-scroll" tabindex="0" role="region" aria-label="Scrollable documentation table"><table>'
+            `<div class="technical-scroll" tabindex="0" role="region" aria-label="${labels.table.replace(/"/g, "&quot;")}"><table>`
         )
         .replace(/<\/table>/g, "</table></div>");
     return { title, html, headings };

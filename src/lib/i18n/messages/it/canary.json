@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Warrant canary",
+        "description": "Warrant canary e dichiarazione di trasparenza di White Noise e della Internet Privacy Foundation."
+    },
+    "name": "Warrant canary di White Noise",
+    "intro": "Questa pagina è la dichiarazione periodica di trasparenza della Internet Privacy Foundation per White Noise. Intendiamo riconfermarla ogni mese.",
+    "lastReaffirmed": "Ultima conferma: {date}",
+    "noAttestation": "Nessuna attestazione pubblicata per ora",
+    "viewLatest": "Vedi l’ultimo evento firmato",
+    "note": "Se questa pagina non viene aggiornata alla scadenza prevista, il ritardo da solo non autorizza alcuna conclusione precisa. Possono esserci normali ritardi operativi.",
+    "past": {
+        "heading": "Attestazioni precedenti",
+        "empty": "Nessuna attestazione precedente per ora.",
+        "view": "Vedi l’evento firmato",
+        "viewLabel": "Vedi l’evento firmato: {title}"
+    }
+}

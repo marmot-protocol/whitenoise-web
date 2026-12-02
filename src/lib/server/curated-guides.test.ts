@@ -6,8 +6,8 @@ import { curatedGuide } from "./curated-guides";
 
 describe("self-contained guide content", () => {
     for (const area of ["agents", "builders", "marmot"] as const) {
-        it(`${area} keeps anchors local and full documentation links on source hosts`, () => {
-            const document = curatedGuide(area);
+        it(`${area} keeps anchors local and full documentation links on source hosts`, async () => {
+            const document = await curatedGuide(area);
             const prose = document.sections
                 ? document.sections.map((section) => section.html + section.afterHtml).join(" ")
                 : document.html;
@@ -34,8 +34,8 @@ describe("self-contained guide content", () => {
         });
     }
 
-    it("keeps every runtime's exact copyable prompt with its guide section", () => {
-        const document = curatedGuide("agents");
+    it("keeps every runtime's exact copyable prompt with its guide section", async () => {
+        const document = await curatedGuide("agents");
         const sections = document.sections ?? [];
         expect(sections.map((section) => section.name.toLowerCase())).toEqual([
             "getting started",
@@ -67,8 +67,8 @@ describe("self-contained guide content", () => {
         expect(displayedIds).toEqual(guideLinks.agents.map((link) => link.id));
     });
 
-    it("sends each setup prompt once without an unused full article", () => {
-        const document = curatedGuide("agents");
+    it("sends each setup prompt once without an unused full article", async () => {
+        const document = await curatedGuide("agents");
         expect(document.html).toBeUndefined();
         expect(document.title).toBe(agents.split("\n")[0].replace(/^# /, ""));
         const payload = JSON.stringify(document);

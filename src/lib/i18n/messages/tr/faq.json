@@ -1,0 +1,118 @@
+{
+    "meta": {
+        "title": "Sık sorulan sorular",
+        "description": "White Noise’a başlama, gizlilik, kimlik, gruplar, röleler ve bağlı ajanlar hakkında yanıtlar."
+    },
+    "intro": {
+        "title": "Sık sorulan sorular.",
+        "description": "İlk adımlar, gizlilik, gruplar, röleler ve kendi yapay zekâ ajanınızı bağlama."
+    },
+    "groups": {
+        "gettingStarted": {
+            "title": "Başlarken",
+            "items": {
+                "free": {
+                    "question": "White Noise ücretsiz mi?",
+                    "answer": "Evet, kullanımı tamamen ücretsiz. White Noise aynı zamanda özgür ve açık kaynaklı bir yazılım. Herkes kodu inceleyebilir, değiştirebilir ve paylaşabilir. White Noise uygulamaları AGPL-3.0 lisansını kullanır. Başka uygulamaların da temelini oluşturabilen Marmot protokolü ve MDK kitaplığı ise daha az kısıtlayıcı olan MIT lisansını kullanır."
+                },
+                "funding": {
+                    "question": "White Noise’u kim finanse ediyor?",
+                    "answer": "White Noise’u kâr amacı gütmeyen Internet Privacy Foundation ile birlikte OpenSats, Human Rights Foundation ve And Other Stuff destekliyor. Proje bağış da kabul ediyor. Uygulama reklam göstermez ve IPF kişisel bilgileri satmaz.",
+                    "link": "Projeyi destekle"
+                },
+                "devices": {
+                    "question": "Hangi cihazları kullanabilirim?",
+                    "answer": "White Noise’u iPhone için App Store’dan indirebilirsiniz. Uygulama Android’de de kullanılabilir. Android için Zapstore’u öneriyoruz. Google Play ve GitHub üzerinden de indirebilirsiniz.",
+                    "link": "İndirme seçenekleri"
+                },
+                "startChat": {
+                    "question": "Nasıl sohbet başlatırım veya bir sohbete katılırım?",
+                    "answer": "Sohbet başlatmak için karşı tarafın profil bağlantısını veya QR kodunu kullanın. Bir arkadaşınız size indirme bağlantısı gönderdiyse White Noise’u kurun ve herkese açık profil bağlantınızı ona gönderin. “Sohbetler” bölümünde daveti açın ve “Kabul et” düğmesine dokunun.",
+                    "link": "Sohbet başlatmayı öğrenin"
+                },
+                "missingInvitation": {
+                    "question": "Davetim gelmediyse ne yapmalıyım?",
+                    "answer": "İnternete bağlıyken White Noise’u açın ve “Sohbetler” bölümüne bakın. Davet görünmüyorsa gönderenin doğru profili davet ettiğini kontrol edebilmesi için herkese açık profil bağlantınızı paylaşın. Aynı profili başka bir cihazda veya uyumlu bir uygulamada kullanıyorsanız orayı da kontrol edin.",
+                    "link": "Gelmeyen davetleri kontrol edin"
+                },
+                "nostrAccount": {
+                    "question": "Nostr hesabına ihtiyacım var mı?",
+                    "answer": "Hayır. Doğrudan White Noise’ta profil oluşturabilirsiniz. Zaten bir Nostr hesabınız varsa onunla giriş yapabilirsiniz. Diğer uygulamalardaki sohbetleriniz olduğu yerde kalır. Herkese açık profil bağlantınızı kişilerinizle paylaşın ve giriş için kullandığınız özel anahtarı gizli tutun."
+                },
+                "multipleDevices": {
+                    "question": "Aynı kimliği birden fazla cihazda kullanabilir miyim?",
+                    "answer": "Başka bir telefonda aynı özel anahtarla giriş yaptığınızda profilinizi kullanabilirsiniz. Sohbetler ve grup üyelikleri ilk kullanıldıkları cihazda kalır. Bu nedenle grup üyelerinin sizi yeni cihazda tekrar davet etmesi gerekir. Sohbetlerinizi eşitleyecek şekilde cihazları bağlama özelliği Marmot protokolünde geliştiriliyor.",
+                    "link": "Çoklu cihaz desteği hakkında bilgi alın"
+                }
+            }
+        },
+        "privacyAndIdentity": {
+            "title": "Gizlilik ve kimlik",
+            "items": {
+                "readers": {
+                    "question": "Mesajlarımı kim okuyabilir?",
+                    "answer": "Yalnızca sohbetteki kişiler. Mesajlar, fotoğraflar ve dosyalar gönderenin cihazında uçtan uca şifrelenir. Şifreleri her katılımcının cihazında çözülür. İletimi sağlayan röleler ve medya sunucuları yalnızca şifreli kopyaları tutar. Sohbetteki kişiler aldıklarını kopyalayabilir veya paylaşabilir. Sohbette bir yapay zekâ ajanı varsa mesajları model sağlayıcısına aktarabilir. Kilidi açık veya güvenliği ihlal edilmiş cihazınıza erişen biri de cihazdaki mesajları okuyabilir."
+                },
+                "visibility": {
+                    "question": "Başkaları benim hakkımda neleri görebilir?",
+                    "answer": "Profil adınız, fotoğrafınız ve hakkınızda yazdığınız bilgiler herkese açıktır. Paylaşmakta sakınca görmediğiniz bilgileri seçin. Takma ad kullanabilirsiniz. White Noise telefon numaranızı veya e-posta adresinizi hiçbir zaman istemez, dolayısıyla bunları kimseye gösteremez. Röle operatörleri IP adresiniz gibi ağ bilgilerini görebilir. Sohbetlerde paylaştıklarınız da hakkınızda bilgi verebilir."
+                },
+                "storage": {
+                    "question": "Mesajlarım ve dosyalarım nerede saklanıyor?",
+                    "answer": "Sohbet verileri cihazınızda saklanır. Bağımsız röleler şifreli mesaj olaylarını da saklar ve iletir. Saklama politikaları röleye göre değişir. Şifreli sohbetlerde paylaşılan medya, medya sunucularına yüklenmeden önce şifrelenir. Profil bilgilerini ve profil fotoğraflarını herkes görebilir. Kopyaları bağımsız sunucularda kalabilir.",
+                    "link": "Gizlilik Politikasını okuyun"
+                },
+                "lostKey": {
+                    "question": "Telefonumu veya özel anahtarımı kaybedersem ne olur?",
+                    "answer": "Telefonunuzu değiştirme veya kaybetme ihtimaline karşı özel anahtarınızı (nsec) önceden yedekleyin. Profilinize yeniden giriş yapmanızı sağlayan anahtarı yalnızca siz saklarsınız. Bu yüzden White Noise anahtarınızı sizin için kurtaramaz. Anahtarla profilinizi geri alabilirsiniz. Sohbet geçmişi eski cihazda kaldığı için grup üyelerinden sizi tekrar davet etmelerini isteyin. Telefonunuz veya anahtarınız çalınırsa kişilerinize başka bir kanaldan haber verin ve o profili kullanmayı bırakın."
+                },
+                "dataCollection": {
+                    "question": "White Noise hangi bilgileri toplar?",
+                    "answer": "Kullanım verilerinin ve telemetrinin paylaşımı varsayılan olarak kapalıdır. Paylaşım açılırsa ürün analitiği önceden tanımlanmış olayları ve aralıklara ayrılmış değerleri gönderir. Telemetri performans ölçümlerini, sıfırlanabilir bir kurulum tanımlayıcısını, uygulama ve cihaz bilgilerini ve röle adreslerini içerir. Bu verilerin hiçbirinde mesaj içeriği, kişiler veya hesap ve grup tanımlayıcıları bulunmaz. Grup tanılama günlüklerinin paylaşımı ayrıca açılır ve bu günlükler grup ve mesaj tanımlayıcılarını içerir. iOS ve Android’de günlük paylaşımı açıldığında uygun günlükler otomatik olarak IPF’ye yüklenir. Anlık bildirimler, herkese açık profiller ve bağlı hizmetlerin veri akışları ayrıdır ve Gizlilik Politikasında açıklanır.",
+                    "link": "Neyin ne zaman paylaşıldığını görün"
+                }
+            }
+        },
+        "groupsAndNetwork": {
+            "title": "Gruplar ve ağ",
+            "items": {
+                "relay": {
+                    "question": "Röle nedir?",
+                    "answer": "Röle, Nostr ağı üzerinden mesajları alan, saklayan ve ileten bir sunucudur. White Noise sohbet içeriğini rölelere göndermeden önce şifreler. Bir röle operatörü şifreli mesajları okuyamasa da IP adresiniz gibi bağlantı bilgilerini görebilir."
+                },
+                "relayOffline": {
+                    "question": "Bir röle çevrimdışı olursa ne olur?",
+                    "answer": "Marmot birden fazla röle üzerinden teslimatı destekler. Böylece sohbet tek bir sunucuya bağlı kalmaz. Sohbetin kullandığı diğer erişilebilir röleler mesajları iletmeye devam edebilir. Katılımcılar uygun bir röleye ulaşamaz veya internet bağlantılarını kaybederse mesajların teslimi gecikebilir."
+                },
+                "chooseRelays": {
+                    "question": "Rölelerimi seçebilir veya kendi rölemi çalıştırabilir miyim?",
+                    "answer": "Evet. White Noise’ta röleleri yapılandırabilir ve uyumlu bir Nostr rölesini kendiniz çalıştırabilirsiniz. Sohbettekilerin mesaj alışverişi için ortak bir yola ihtiyacı vardır, bu yüzden röle seçimleri gruptaki herkes için uygun olmalıdır. Kendi rölenizi çalıştırarak o sunucuyu denetleyebilirsiniz. Başka yerlerde tutulan kopyalar üzerindeki denetim size geçmez.",
+                    "link": "Rölelerinizi değiştirin"
+                },
+                "connection": {
+                    "question": "Bağlanamazsam ne yapmalıyım?",
+                    "answer": "Önce telefonunuzun internete bağlı olduğunu kontrol edin, ardından bağlantı kılavuzunu izleyin. Bir sohbet birden fazla röle kullanabilir. Bu yüzden tek bir sunucuya ulaşılamaması sohbeti durdurmaz. White Noise çalışan bir internet bağlantısına ihtiyaç duyar ve her zaman bağlantı kurulacağını garanti edemez.",
+                    "link": "Bağlantı sorunlarını giderin"
+                },
+                "admins": {
+                    "question": "Grup yöneticileri neler yapabilir?",
+                    "answer": "Yöneticiler grup üyeliğini yönetir. Grubun kurallarına göre üye ekleyebilir veya çıkarabilirler. Üyenin çıkarılması grubun şifreleme durumuna yansıdığında, çıkarılan üye eski anahtarlarıyla yeni mesajların şifresini çözemez. Daha önce aldığı, kaydettiği veya paylaştığı mesajlar silinmez."
+                }
+            }
+        },
+        "agents": {
+            "title": "Ajanlar",
+            "items": {
+                "supportedAgents": {
+                    "question": "Hangi ajanları bağlayabilirim?",
+                    "answer": "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi ve Goose. Ajanınız Mac veya Linux bilgisayarınızda her zamanki araçları ve hesaplarıyla çalışmaya devam eder. Telefonunuzdaki White Noise’tan ona mesaj gönderirsiniz. Kurulum istemini ajanınıza yapıştırın, kurulumu onaylayın ve ardından “Yeni mesaj” ekranına ajanın açık anahtarını ekleyin. Kurulum kılavuzu, hangi hesapların ajana mesaj gönderebileceğini açıklar.",
+                    "link": "Ajanınızı bağlayın"
+                },
+                "agentEncryption": {
+                    "question": "Bir ajana mesaj gönderdiğimde şifreleme neyi korur?",
+                    "answer": "Şifreleme, rölelerin White Noise ile ajanın bağlayıcısı arasında taşıdığı mesajları okumasını engeller. Ajan yanıt verebilmek için mesajı alır. Bundan sonrası model sağlayıcısına, araçlara ve günlük ayarlarına bağlıdır. White Noise üzerinden bağlansanız da bir bulut modeli bulutta çalışır."
+                }
+            }
+        }
+    }
+}

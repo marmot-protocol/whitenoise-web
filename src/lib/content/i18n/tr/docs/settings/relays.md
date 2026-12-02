@@ -1,0 +1,63 @@
+# Röleler
+
+Röleler, profilinizin bilgi yayımlamasını, sohbet davetleri almasını ve mesaj iletmesini sağlar. Her profilin kendi röle ayarları vardır. Başkalarının uygulamaları, size nereden ulaşacaklarını bulmak için yayımladığınız röle listelerini okur; bu listeler eksikse insanlar sizi davet edemeyebilir.
+
+## Röle rolleri
+
+| Rol | Android etiketi | iOS etiketi | Amaç |
+|---|---|---|---|
+| Paylaşma | Nerede paylaşırım (Profil) | Hesap Aktarmaları | Profilinizi ve bağlantı bilgilerinizi yayımlar. Düzenlemeler NIP-65 röle listeniz olarak yayımlanır. |
+| Alma | Nerede alırım (Gelen kutusu) | Gelen Kutusu Röleleri | İnsanların size sohbet ve grup davetleri gönderdiği yer. Düzenlemeler gelen kutusu röle listeniz olarak yayımlanır. |
+
+Aşağıdaki Android ve iOS röle denetimleri wss:// URL'leri gerektirir. Linux röle denetimleri için [Linux ayarları](/docs/settings/linux) sayfasına bakın.
+
+## Android
+
+<figure><a href="/docs/android/relays.svg"><img src="/docs/android/relays.svg" alt="Yayımlanmış Nerede paylaşırım ve Nerede alırım listeleri çerçeveyle vurgulanmış, beş profil rölesi ve Röle Ekle içeren Ağ röleleri ekranı." loading="lazy" width="1080" height="2160" /></a><figcaption class="type-small">Röle listeleri, Nerede paylaşırım ve Nerede alırım listelerinin yayımlanıp yayımlanmadığını gösterir. Profil röleleri, bu profilin kullandığı her röleyi listeler. Büyütmek için görsele dokunun.</figcaption></figure>
+
+**Ayarlar > Profil > Ağ röleleri** yolunu açın. **Röle listeleri**, listelerinizin yayımlanıp yayımlanmadığını gösterir; **Profil röleleri** ise bu profilin kullandığı her röleyi listeler. Bir röleye dokunarak onun adresini ve **Kullanım Amacı** rollerini gösteren **Röle** ekranını açın.
+
+### Röle ekleme
+
+1. **Röle Ekle**'ye dokunun.
+2. wss:// ile başlayan benzersiz bir URL girin.
+3. **Kullanım Amacı** altında en az bir rol seçin, ardından kaydedin.
+
+### Röle kaldırma
+
+Röleyi açın ve **Röleyi kaldır**'a dokunun, ardından onaylayın. Bu profil röleyi kullanmayı bırakır ve mevcut sohbetler kendi rölelerini korur. Bir rol için tek röle buysa **Röleyi kaldır** kullanılamaz ve ekran önce o rol için başka bir röle eklemenizi ister.
+
+### Röle listeleri
+
+Durum Yayınlandı, Eksik veya Durum kullanılamıyor gösterir. **Durumu yenile** durumu yeniden denetler. **Eksik listeleri yayınlayın**, insanların size nereden ulaşacağını bulabilmesi için eksik listeleri yayımlar. Yayımlama başarısız olursa röle ayarlarınız korunur.
+
+**Dikkat edilmesi gerekiyor** olarak işaretlenen bir röle, güvenli bir wss:// adresi olmayan veya kullanılamayan bir adresle içe aktarılmıştır. Rol atamaları içe aktarma sırasında korunmuştur. Yerine güvenli bir röle ekleyin veya içe aktarılan röleyi kaldırın.
+
+İçe aktarılan bir .onion rölesi **Tor gerekli** olarak işaretlenir. White Noise Tor üzerinden bağlanmaz; bu yüzden o röleyi atlar. Listeleri burada düzenlerseniz bu röle olmadan yeniden yayımlanırlar.
+
+### Varsayılanları geri yükleme
+
+> **Uyarı:** **Varsayılan Röleleri Geri Yükle**, bu profilin röle listesini ve rol atamalarını varsayılanlarla değiştirir ve özel röleleriniz kaldırılır.
+
+### Destek sohbeti
+
+**Destek ile sohbet** (**Ayarlar > Yardım ve destek** altında), profilde yayımlanmış bir alıcı rölesi gerektirir. Destek ekranı **Profil aktarıcıları dikkat gerektiriyor** diyorsa **Aktarıcıları Aç**'a dokunun.
+
+## iOS
+
+Görsel, bir App Store ikili dosyasını değil, önceki bir yerel iOS Simulator yapısını gösterir. Bkz. [iPhone yakalama ayrıntıları](/docs/compatibility#iphone).
+
+<figure><a href="/docs/ios/relays.svg"><img src="/docs/ios/relays.svg" alt="Röle ekle denetimleriyle Hesap Aktarmaları ve Gelen Kutusu Röleleri'ni gösteren iOS Röleler ekranı." loading="lazy" width="1206" height="2120" /></a><figcaption class="type-small">Hesap Aktarmaları ve Gelen Kutusu Röleleri ayrı listelere sahiptir. Bunlar bu yapay profilin örnek adresleridir; garantili varsayılanlar değildir. Büyütmek için görsele dokunun.</figcaption></figure>
+
+**Ayarlar > Röleler** yolunu açın. Boş bir liste Yayınlanan röle yok gösterir.
+
+1. **Hesap Aktarmaları** veya **Gelen Kutusu Röleleri** içinde **Röle ekle**'ye dokunun.
+2. wss:// ile başlayan bir röle URL'si girin, ardından **Ekle**'ye dokunun.
+
+Bir röleyi kaldırmak için onu sola kaydırıp silin veya **Düzenle**'ye dokunup silme denetimlerini kullanın. Her liste en az bir röle tutmalıdır; bu yüzden sonuncuyu kaldırmaya çalışırsanız White Noise **En az bir röle bulundurun.** gösterir.
+
+**Yayınlanan Aktarma Listeleri**, her listede yayımlanan rölelerle ve bir sayıyla birlikte genişletilebilir **NIP-65** ve **Gelen kutusu** satırlarına sahiptir. Alt bilgi **Tüm aktarma listeleri yayınlanır.** der veya eksik listeleri adlandırır ve yayımlamak için bir röle eklemenizi ister. Ekran yüklenemezse **Yeniden dene**'ye dokunun.
+
+## Davet anahtarları
+
+Davet anahtarları, diğer adıyla anahtar paketleri, başkalarının sizi gruplara ekleyebilmesi için rölelere yayımlanır. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity) ve Gruplar kılavuzu: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) veya [Linux](/docs/using/groups/linux).

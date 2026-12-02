@@ -1,85 +1,87 @@
 import { agentRuntimes } from "#lib/documentation.js";
+import { splitLocale } from "#lib/i18n/index.js";
 
 export type GuideArea = "agents" | "builders" | "marmot" | "documentation";
-export const guideInfo = {
-    documentation: {
-        title: "Documentation",
-        path: "/docs",
-        navigationLabel: "Documentation sections",
-        description: "Task guides, Settings and troubleshooting for White Noise.",
-    },
-    agents: {
-        title: "Agents",
-        path: "/agents",
-        navigationLabel: "Agent guide sections",
-        description:
-            "Connect a supported agent you already run on a Mac or Linux computer to White Noise on your phone.",
-    },
-    builders: {
-        title: "For developers",
-        path: "/build",
-        navigationLabel: "Developer guide sections",
-        description:
-            "Add end-to-end encrypted group chat to your app. Marmot uses Nostr identities, with no phone number required.",
-    },
-    marmot: {
-        title: "Marmot Protocol",
-        path: "/docs/marmot/README.md",
-        navigationLabel: "Protocol guide sections",
-        description:
-            "See what clients have to agree on to send and receive group invitations and encrypted group messages.",
-    },
+
+/**
+ * Where each guide lives. Its title, navigation label and description are messages under
+ * `guides.<area>` in the common namespace.
+ */
+export const guideInfo: Record<GuideArea, { path: string }> = {
+    documentation: { path: "/docs" },
+    agents: { path: "/agents" },
+    builders: { path: "/build" },
+    marmot: { path: "/docs/marmot/README.md" },
 };
-const sections = {
+
+/** Message keys for a guide's title, section navigation label and description. */
+export function guideMessageKeys(area: GuideArea) {
+    return {
+        title: `guides.${area}.title`,
+        navigationLabel: `guides.${area}.navigationLabel`,
+        description: `guides.${area}.description`,
+    };
+}
+
+// Section names are messages; product and runtime names are the same in every language.
+type Section = [id: string, label: { key: string } | { name: string }];
+const named = (name: string) => ({ name });
+const sections: Record<GuideArea, Section[]> = {
     documentation: [
-        ["get-started", "Get started"],
-        ["using", "Using White Noise"],
-        ["settings", "Settings"],
-        ["troubleshooting", "Troubleshooting"],
-        ["agents", "Agents"],
-        ["build", "Build"],
+        ["get-started", { key: "getStarted" }],
+        ["using", { key: "using" }],
+        ["settings", { key: "settings" }],
+        ["troubleshooting", { key: "troubleshooting" }],
+        ["agents", { key: "agents" }],
+        ["build", { key: "build" }],
     ],
     agents: [
-        ["getting-started", "Getting started"],
-        ["hermes", "Hermes"],
-        ["openclaw", "OpenClaw"],
-        ["codex", "Codex"],
-        ["claude", "Claude"],
-        ["opencode", "OpenCode"],
-        ["pi", "Pi"],
-        ["goose", "Goose"],
+        ["getting-started", { key: "gettingStarted" }],
+        ["hermes", named("Hermes")],
+        ["openclaw", named("OpenClaw")],
+        ["codex", named("Codex")],
+        ["claude", named("Claude")],
+        ["opencode", named("OpenCode")],
+        ["pi", named("Pi")],
+        ["goose", named("Goose")],
     ],
     builders: [
-        ["getting-started", "Getting started"],
-        ["choosing-marmot", "Choosing Marmot"],
-        ["mdk", "MDK"],
-        ["typescript", "TypeScript"],
-        ["client-flow", "Client flow"],
-        ["protocol-basics", "Protocol basics"],
-        ["repositories-heading", "Repositories"],
+        ["getting-started", { key: "gettingStarted" }],
+        ["choosing-marmot", { key: "choosingMarmot" }],
+        ["mdk", named("MDK")],
+        ["typescript", named("TypeScript")],
+        ["client-flow", { key: "clientFlow" }],
+        ["protocol-basics", { key: "protocolBasics" }],
+        ["repositories-heading", { key: "repositories" }],
     ],
     marmot: [
-        ["getting-started", "Getting started"],
-        ["identity", "Identity"],
-        ["groups-and-encryption", "Groups and encryption"],
-        ["message-delivery", "Message delivery"],
+        ["getting-started", { key: "gettingStarted" }],
+        ["identity", { key: "identity" }],
+        ["groups-and-encryption", { key: "groupsAndEncryption" }],
+        ["message-delivery", { key: "messageDelivery" }],
     ],
 };
-function linksFor(area: GuideArea) {
+
+/** A guide section link: `message` is a common message key, `name` a literal product name. */
+export type GuideLink = { id: string; href: string; message?: string; name?: string };
+
+function linksFor(area: GuideArea): GuideLink[] {
     return sections[area].map(([id, label]) => ({
         id,
-        label,
         href: `${guideInfo[area].path}#${id}`,
+        ...("key" in label ? { message: `guides.${area}.sections.${label.key}` } : label),
     }));
 }
-export const guideLinks = {
+export const guideLinks: Record<GuideArea, GuideLink[]> = {
     documentation: linksFor("documentation"),
     agents: linksFor("agents"),
     builders: linksFor("builders"),
     marmot: linksFor("marmot"),
 };
 
-export function activeGuide(area: GuideArea, pathname: string, hash: string): string {
+/** The active section of a guide. Localized paths such as `/de/agents` count as `/agents`. */
+export function activeGuide(area: GuideArea, localizedPathname: string, hash: string): string {
+    const pathname = splitLocale(localizedPathname).path;
     if (pathname === guideInfo[area].path) {
         return guideLinks[area].find((link) => hash === `#${link.id}`)?.id || "getting-started";
     }

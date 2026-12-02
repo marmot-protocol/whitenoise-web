@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | Telefon numarası olmadan gizli sohbet",
+        "description": "Bir kişiyle veya tüm grupla uçtan uca şifreli mesaj, fotoğraf ve sesli mesaj paylaşın. White Noise ücretsiz ve açık kaynaklıdır. Telefon numarası veya e-posta gerekmez."
+    },
+    "schema": {
+        "description": "Bire bir sohbetler, gruplar ve bağlı ajanlar için gizliliğe odaklanan açık kaynaklı mesajlaşma uygulaması. Sohbetler uçtan uca şifrelidir. Telefon numarası veya e-posta gerekmez."
+    },
+    "hero": {
+        "tagline": "Gizli sohbet. Telefon numarası gerekmez.",
+        "lead": "Bir kişiye mesaj gönderin veya grup sohbeti başlatın. E-posta gerekmez.",
+        "download": "İndir",
+        "firstChat": "Sohbet başlatmayı öğrenin",
+        "note": "Ücretsiz, açık kaynaklı ve reklamsız."
+    },
+    "demo": {
+        "heading": "Uygulamanın nasıl çalıştığını görün",
+        "description": "Gelen İspanyolca mesajı İngilizce okuyun. Ardından yanıtınızı İngilizce yazıp İspanyolca gönderin.",
+        "play": "Android videosunu oynat",
+        "failed": "Video oynatılamadı.",
+        "openVideo": "Videoyu aç",
+        "setup": "Offline Translator’ı kur",
+        "transcriptTitle": "Videodaki adımları okuyun",
+        "transcript": {
+            "translate": "Elena’nın İspanyolca mesajına basılı tutun ve “Çevir”e dokunun. İngilizce çeviride “See you at seven at the west gate?” (“Saat yedide batı kapısında buluşalım mı?”) yazıyor.",
+            "reply": "“I have the tickets.” (“Biletler bende.”) yazın. Klavyeyi kapatın, dosya eki menüsünü açın ve “Çevir”e dokunun.",
+            "send": "İspanyolca önizlemeyi kontrol edin: “Tengo las entradas.” İspanyolca yanıtı sohbete göndermek için “Mesaj gönder”e dokunun."
+        },
+        "videoLabel": "Android’de White Noise çeviri demosu"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "Gizli mesajlar.\nGizli gruplar.",
+            "description": "Bir kişiyle veya tüm grupla mesaj, fotoğraf, sesli mesaj ve dosya paylaşın. Her biri telefonunuzdan çıkmadan uçtan uca şifrelenir, böylece içeriğine yalnızca sohbetteki kişiler erişebilir.",
+            "link": "Gizlilik neden önemli?"
+        },
+        "profiles": {
+            "title": "Arkadaşlar ve iş için\nayrı profiller.",
+            "description": "Bir ad seçip sohbete başlayın. Arkadaşlarınız ve işiniz için ayrı profiller kullanın ve aralarında geçiş yapın. Her profili bağlantı veya QR koduyla paylaşabilirsiniz."
+        },
+        "agents": {
+            "title": "Yapay zekâ ajanınıza yazın.",
+            "description": "Bilgisayarınızın başında değilken ajanınıza yeni bir görev verin veya işin nasıl gittiğine bakın. Mac veya Linux bilgisayarınızda çalışan Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi ya da Goose’u bağlayın. Ajan, diğer kişiler gibi sohbet listenizde görünür.",
+            "link": "Ajanınızı bağlayın"
+        },
+        "relays": {
+            "title": "Merkezi sunucu yok.",
+            "description": "Sohbetleriniz tek bir şirketin sunucularına bağlı değildir. Mesajlar röle denen bağımsız sunuculardan geçer. Bir sohbet birden fazla röle kullanabilir. Bir röle çevrimdışı olursa diğerleri iletime devam eder. Rölelerinizi kendiniz seçersiniz. Röle değiştirseniz de profiliniz ve kişileriniz sizde kalır. İsterseniz kendi rölenizi de çalıştırabilirsiniz."
+        },
+        "interoperability": {
+            "title": "Profiliniz uygulamamıza bağlı kalmaz.",
+            "description": "Profiliniz uygulamamıza bağlı değildir. White Noise, her geliştiricinin kullanabileceği açık mesajlaşma protokolü Marmot üzerine kurulu. Bu sayede White Noise ile mesajlaşabilen başka uygulamalar da geliştirilebilir.",
+            "link": "Marmot’u keşfedin"
+        },
+        "openSource": {
+            "title": "Açık kaynak.\nAçık standartlar.",
+            "description": "White Noise’un sohbetlerinizi nasıl koruduğunu kendiniz inceleyebilirsiniz. Kaynak kodu herkese açık. Herkes kodu inceleyebilir, sorunların çözümüne yardım edebilir veya kendi projesinde kullanabilir. Şifreleme, grup mesajlaşması için açık bir internet standardı olan MLS’ye dayanır.",
+            "link": "Kodu inceleyin"
+        },
+        "community": {
+            "title": "Toplulukla birlikte\ngeliştiriliyor.",
+            "description": "Kullandığınız uygulamanın gelişimine katkıda bulunun. Nerede zorlandığınızı veya nelerin daha iyi çalışmasını istediğinizi anlatın, yeni sürümleri test edin, çeviri yapın ya da kod ve tasarıma katkı sağlayın. Katkıda bulunmak için geliştirici olmanız gerekmez.",
+            "link": "Katkıda bulunun"
+        }
+    },
+    "testimonials": {
+        "heading": "White Noise hakkında ne diyorlar?",
+        "hint": "Alıntıları görmek için yana kaydırın veya ok tuşlarını kullanın.",
+        "source": "özgün kaynağı okuyun",
+        "context": {
+            "guySwann": "Bitcoin Audible sunucusu",
+            "gigazine": "Uygulama incelemesi",
+            "jurajBednar": "Third Ear’ın yaratıcısı"
+        }
+    },
+    "faq": {
+        "heading": "Aklınıza gelebilecek\nbirkaç soru.",
+        "all": "Tüm sorular"
+    }
+}

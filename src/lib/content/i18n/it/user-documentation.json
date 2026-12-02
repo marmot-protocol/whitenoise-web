@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Impostazioni di Android",
+        "description": "Trova un'impostazione di White Noise su Android e scopri cosa cambia."
+    },
+    "settings/ios": {
+        "title": "Impostazioni di iOS",
+        "description": "Trova un'impostazione di White Noise su iPhone e scopri cosa cambia."
+    },
+    "settings/android/diagnostics": {
+        "title": "Diagnostica di Android e log locali",
+        "description": "Scegli quali dati diagnostici condivide White Noise per Android, e controlla, esporta o cancella i log salvati sul tuo dispositivo."
+    },
+    "settings/ios/diagnostics": {
+        "title": "Diagnostica di iOS e log locali",
+        "description": "Scegli quali dati diagnostici condivide White Noise per iOS, ed esporta o cancella i log di audit sul tuo iPhone."
+    },
+    "settings/relays": {
+        "title": "Relay",
+        "description": "Come i relay influenzano la pubblicazione del tuo profilo, la ricezione degli inviti e le chat con l'assistenza, e come gestirli su Android e iOS."
+    },
+    "settings/identity": {
+        "title": "Identità, chiavi e uscita",
+        "description": "Le tue chiavi pubblica e privata, come esportarle in sicurezza e cosa rimuovono su Android e iOS l'uscita, la cancellazione, l'eliminazione di un profilo e la cancellazione dei dati dell'app."
+    },
+    "get-started/install/android": {
+        "title": "Installa e configura White Noise",
+        "description": "Installa White Noise su Android e crea un profilo."
+    },
+    "get-started/install/ios": {
+        "title": "Installa e configura White Noise",
+        "description": "Installa White Noise su iPhone e crea un profilo."
+    },
+    "get-started/first-message/android": {
+        "title": "Invia un messaggio",
+        "description": "Trova qualcuno e avvia una chat in White Noise su Android."
+    },
+    "get-started/first-message/ios": {
+        "title": "Invia un messaggio",
+        "description": "Trova qualcuno e avvia una chat in White Noise su iPhone."
+    },
+    "using/profiles/android": {
+        "title": "Il tuo profilo",
+        "description": "Modifica il tuo profilo pubblico, aggiungi una foto o un banner, cambia o aggiungi profili e condividi il tuo profilo su Android."
+    },
+    "using/profiles/ios": {
+        "title": "Il tuo profilo",
+        "description": "Modifica e condividi il tuo profilo, passa da un profilo all'altro, esci ed elimina un profilo su iOS."
+    },
+    "using/contacts/android": {
+        "title": "Contatti",
+        "description": "Trova persone, gestisci i contatti, aggiungi soprannomi e note privati e imposta le notifiche per singola persona su Android."
+    },
+    "using/contacts/ios": {
+        "title": "Contatti",
+        "description": "Trova persone, avvia chat e gruppi e invita gli amici su White Noise su iOS."
+    },
+    "using/groups/android": {
+        "title": "Gruppi",
+        "description": "Crea un gruppo, gestisci membri e impostazioni, lascialo o eliminalo e recupera un gruppo che smette di sincronizzarsi su Android."
+    },
+    "using/groups/ios": {
+        "title": "Gruppi",
+        "description": "Crea un gruppo, gestisci membri e impostazioni, lascialo o eliminalo e recupera un gruppo che smette di sincronizzarsi su iPhone."
+    },
+    "using/messages/android": {
+        "title": "Messaggi",
+        "description": "Avvia una chat, scrivi e invia messaggi, e rispondi, reagisci, modifica, inoltra, seleziona o elimina messaggi."
+    },
+    "using/messages/ios": {
+        "title": "Messaggi",
+        "description": "Invia testo, detta un messaggio e usa emoji personalizzate, sticker, messaggi vocali e sondaggi su iPhone."
+    },
+    "using/media/android": {
+        "title": "Contenuti multimediali e download",
+        "description": "Invia e modifica foto, video, file e messaggi vocali, guarda e salva i contenuti e controlla i download."
+    },
+    "using/media/ios": {
+        "title": "Contenuti multimediali e download",
+        "description": "Invia foto, video, messaggi vocali e GIF, guarda e salva i contenuti e gestisci download e spazio di archiviazione su iPhone."
+    },
+    "using/notifications/android": {
+        "title": "Notifiche",
+        "description": "Consenti le notifiche, scegli la consegna push o locale, nascondi le anteprime e controlla le impostazioni di Android che ritardano gli avvisi."
+    },
+    "using/notifications/ios": {
+        "title": "Notifiche",
+        "description": "Consenti le notifiche, attiva Notifiche locali e Native Push, imposta le anteprime nella schermata di blocco e gli avvisi per le menzioni su iPhone."
+    },
+    "using/recovery/android": {
+        "title": "Esegui il backup e recupera il tuo account",
+        "description": "Esegui il backup della tua chiave privata, esci o cancella un account da questo dispositivo Android."
+    },
+    "using/recovery/ios": {
+        "title": "Esegui il backup e recupera il tuo account",
+        "description": "Esporta la tua chiave privata, accedi con essa, esci o elimina un profilo su iPhone."
+    },
+    "using/privacy/android": {
+        "title": "Impostazioni di privacy e sicurezza",
+        "description": "Sicurezza dello schermo, blocco dell'app, blocco delle persone, messaggi effimeri e diagnostica su Android."
+    },
+    "using/privacy/ios": {
+        "title": "Impostazioni di privacy e sicurezza",
+        "description": "Privacy nel selettore delle app, Blocco automatico, blocco delle persone, notifiche, anteprime dei link e cancellazione dei dati dell'app su iPhone."
+    },
+    "troubleshooting/access": {
+        "title": "Accesso all'account",
+        "description": "Torna a usare la tua identità White Noise e scopri cosa può ripristinare una chiave privata."
+    },
+    "troubleshooting/invitations": {
+        "title": "Inviti",
+        "description": "Risolvi i problemi degli inviti mancanti o in ritardo."
+    },
+    "troubleshooting/delivery": {
+        "title": "Consegna dei messaggi",
+        "description": "Controlla se un messaggio ha lasciato il tuo dispositivo e se il destinatario l'ha ricevuto."
+    },
+    "troubleshooting/notifications": {
+        "title": "Notifiche",
+        "description": "Ricevi avvisi per i nuovi messaggi mentre White Noise è in background."
+    },
+    "troubleshooting/media": {
+        "title": "Contenuti multimediali e file",
+        "description": "Invia e apri allegati, e gestisci in modo sicuro i file ricevuti da altri."
+    },
+    "troubleshooting/connection": {
+        "title": "Connessione",
+        "description": "Riconnettiti ai relay così i messaggi possono partire e arrivare."
+    },
+    "troubleshooting/report-problem": {
+        "title": "Segnala un problema",
+        "description": "Raccogli i fatti che servono ai responsabili proteggendo la privacy dei tuoi contatti."
+    },
+    "agents/access": {
+        "title": "Accesso dell’agente",
+        "description": "Decidi chi può scrivere al tuo agente e a cosa può accedere prima di installare un connettore."
+    },
+    "agents/routing": {
+        "title": "Instradamento dell’agente",
+        "description": "Conferma che un messaggio arrivi al runtime, all’account, alla conversazione e al progetto giusti."
+    },
+    "agents/files": {
+        "title": "File dell’agente",
+        "description": "Condividi contenuti multimediali con un agente in sicurezza e conferma che siano stati elaborati."
+    },
+    "agents/recovery": {
+        "title": "Recupera un agente",
+        "description": "Recupera il lavoro interrotto verificando gli effetti dei tentativi precedenti."
+    },
+    "agents/stop": {
+        "title": "Ferma un agente",
+        "description": "Scegli come fermare un agente e scopri cosa cambia con ciascun percorso."
+    },
+    "build/quickstart": {
+        "title": "Guida rapida alla compilazione",
+        "description": "Passa a un commit MDK fissato ed esegui un piccolo gruppo di test locale sull’archiviazione."
+    },
+    "build/first-chat": {
+        "title": "Costruisci una chat a due",
+        "description": "Costruisci un piccolo programma Rust in cui due account condividono un gruppo cifrato e si scambiano un messaggio tramite un relay locale."
+    },
+    "build/state-and-errors": {
+        "title": "Stato ed errori",
+        "description": "Proteggi lo stato locale del client, tieni separati lo stato di invio e di ricezione e risolvi gli errori in sicurezza."
+    },
+    "build/compatibility": {
+        "title": "Compatibilità dei client",
+        "description": "Prova e registra quali flussi Marmot funzionano tra versioni specifiche di client e librerie."
+    },
+    "build/contribute": {
+        "title": "Contribuire",
+        "description": "Scegli un repository e prepara una segnalazione riproducibile senza dati privati."
+    },
+    "compatibility": {
+        "title": "Compatibilità",
+        "description": "Controlla i requisiti delle piattaforme e le versioni di riferimento verificate."
+    },
+    "settings/android/translation": {
+        "title": "Traduci i messaggi",
+        "description": "Installa Offline Translator e scegli le lingue di traduzione."
+    },
+    "settings/android/dictation": {
+        "title": "Detta testo",
+        "description": "Configura il riconoscimento vocale e rivedi il testo dettato prima di inviarlo."
+    },
+    "using/profiles/linux": {
+        "title": "Il tuo profilo",
+        "description": "Modifica e condividi il tuo profilo pubblico, cambia o aggiungi account Linux e distingui l'uscita dalla rimozione di un account."
+    },
+    "using/contacts/linux": {
+        "title": "Contatti",
+        "description": "Sfoglia e condividi i contatti, salva soprannomi locali, importa o esporta CSV e JSON, e rimuovi o blocca persone su Linux."
+    },
+    "using/groups/linux": {
+        "title": "Gruppi",
+        "description": "Crea e unisciti a gruppi su Linux, modifica i dettagli del gruppo, invita membri, gestisci gli admin, imposta i messaggi effimeri e lascia il gruppo in sicurezza."
+    },
+    "using/messages/linux": {
+        "title": "Messaggi",
+        "description": "Invia, rispondi, modifica, inoltra, cerca nella cronologia locale, esporta trascrizioni leggibili ed elimina messaggi su Linux."
+    },
+    "using/media/linux": {
+        "title": "Foto, file e messaggi vocali",
+        "description": "Invia file e registrazioni vocali, visualizza in anteprima e salva gli allegati, trascrivi l'audio in locale e controlla le anteprime dei link su Linux."
+    },
+    "using/notifications/linux": {
+        "title": "Notifiche",
+        "description": "Imposta gli avvisi sul desktop Linux, la privacy delle anteprime e i suoni, silenzia le chat e diagnostica le notifiche mancanti."
+    },
+    "settings/linux": {
+        "title": "Impostazioni di Linux",
+        "description": "Trova le impostazioni di Linux per avvio, aspetto, notifiche, rete, identità, archiviazione e privacy, con i limiti di ogni controllo di backup."
+    },
+    "settings/linux/diagnostics": {
+        "title": "Diagnostica di Linux e log locali",
+        "description": "Capisci la condivisione della diagnostica su Linux, il registratore separato dei log di audit, l'eliminazione dei file e i limiti delle informazioni disponibili sulla conservazione."
+    },
+    "get-started/install/linux": {
+        "title": "Installa e configura White Noise",
+        "description": "Scegli un AppImage, un Flatpak o un tarball portatile per Linux, crea la cassaforte del dispositivo e aggiungi un account con chiave locale o firmatario remoto."
+    },
+    "get-started/first-message/linux": {
+        "title": "Invia un messaggio",
+        "description": "Controlla che relay e chiavi di invito siano pronti, avvia una chat Linux dai contatti o crea un gruppo, invia un messaggio e rispondi agli inviti."
+    },
+    "using/recovery/linux": {
+        "title": "Esegui il backup e recupera il tuo account",
+        "description": "Esegui il backup delle identità locali o dei firmatari remoti separatamente dalle impostazioni di Linux, e capisci cosa possono far perdere la perdita della password, l'uscita e la rimozione."
+    },
+    "using/privacy/linux": {
+        "title": "Controlli della privacy",
+        "description": "Usa il blocco della cassaforte su Linux, i controlli di link e mappe, le anteprime delle notifiche, il blocco dei contatti e le impostazioni del proxy senza dare per scontata la cifratura dell'intera cartella."
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Documentation",
+        "description": "Guides for using White Noise on Android, iOS and Linux, with help for settings and connected agents."
+    },
+    "hub": {
+        "heading": "Guides",
+        "platform": "Platform",
+        "allPlatforms": "All platforms",
+        "search": "Find a guide",
+        "results": {
+            "one": "{count} guide",
+            "other": "{count} guides"
+        },
+        "noResults": "Try a shorter search, or choose All platforms.",
+        "noSectionResults": "No matching guides in this section.",
+        "moreResults": "More results",
+        "searchLoading": "Loading full-text search",
+        "searchReady": "Full-text search ready.",
+        "searchError": "Searching titles and summaries. Full-text search is unavailable.",
+        "searchRetry": "Retry full-text search",
+        "compatibility": "Versions and compatibility",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} on {platform}",
+        "navigation": "Guide navigation",
+        "allGuides": "All guides",
+        "platform": "Guide platform",
+        "readFor": "Read this guide for {platform}",
+        "contents": "Page contents",
+        "iosCaptures": "Images show local iOS Simulator builds, not App Store qualification. Across the iOS guides, some images predate the reviewed source. See {link}.",
+        "iosCapturesLink": "iPhone capture details and limitations",
+        "iosNoCaptures": "This guide does not yet have iOS screenshots.",
+        "continueReading": "Continue reading",
+        "previous": "Previous: {title}",
+        "next": "Next: {title}"
+    }
+}

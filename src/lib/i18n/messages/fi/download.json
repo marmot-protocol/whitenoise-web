@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Lataa",
+        "description": "Lataa White Noise maksutta iPhonelle App Storesta tai Androidille Zapstoresta, Google Playsta tai GitHubista. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+    },
+    "schema": {
+        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle ja Androidille."
+    },
+    "intro": {
+        "title": "Lataa White Noise",
+        "description": "Luo profiili kahdella napautuksella."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Vaatii iOS 18:n tai uudemman."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Vaatii Android 11:n tai uudemman."
+        }
+    },
+    "stores": {
+        "githubRelease": "GitHub-julkaisu"
+    },
+    "setUp": "Käyttöönotto ({platform})",
+    "firstMessage": {
+        "heading": "Aloita keskustelu tai liity siihen",
+        "start": "Aloita keskustelu toisen henkilön profiililinkin tai QR-koodin avulla. Jos hän tarvitsee White Noisen, lähetä hänelle {link}.",
+        "downloadLink": "latauslinkki",
+        "join": "Jos ystäväsi lähetti sinulle latauslinkin, luo profiili ja lähetä hänelle julkinen profiililinkkisi. Avaa {settings}, napauta profiiliasi ja valitse sitten {shareProfile} ja {shareProfileUrl}. Kun kutsu tulee näkyviin kohdassa {chats}, avaa se ja napauta {accept}.",
+        "app": {
+            "settings": "Asetukset",
+            "shareProfile": "Jaa profiili",
+            "shareProfileUrl": "Jaa profiilin URL",
+            "chats": "Keskustelut",
+            "accept": "Hyväksy"
+        },
+        "iphone": "Ensimmäinen keskustelu iPhonella",
+        "android": "Ensimmäinen keskustelu Androidilla",
+        "faq": "Katso kaikki kysymykset"
+    }
+}

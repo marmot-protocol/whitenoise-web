@@ -30,10 +30,13 @@ const platformNames = { android: "Android", ios: "iOS" } as const;
  * Platform guides share their visible heading with their counterpart, so the document title
  * names the platform to keep each URL distinct in search results.
  */
-export function guideTitle(page: { title: string; platform: string }): string {
+export function guideTitle(
+    page: { title: string; platform: string },
+    pattern = "{title} on {platform}"
+): string {
     const name = platformNames[page.platform as keyof typeof platformNames];
     if (!name || new RegExp(`\\b${name}\\b`, "i").test(page.title)) return page.title;
-    return `${page.title} on ${name}`;
+    return pattern.replace("{title}", page.title).replace("{platform}", name);
 }
 
 const PUBLISHER = {
@@ -56,15 +59,20 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
     };
 }
 
-/** Schema.org description of a how-to or reference guide. */
-export function guideSchema(guide: { title: string; description: string; path: string }) {
+/** Schema.org description of a how-to or reference guide at `path`, in its URL's language. */
+export function guideSchema(guide: {
+    title: string;
+    description: string;
+    path: string;
+    inLanguage?: string;
+}) {
     return {
         "@context": "https://schema.org",
         "@type": "TechArticle",
         headline: guide.title,
         description: guide.description,
         url: canonicalUrl(guide.path),
-        inLanguage: "en",
+        inLanguage: guide.inLanguage ?? "en",
         isAccessibleForFree: true,
         publisher: PUBLISHER,
         about: { "@type": "SoftwareApplication", name: SITE_NAME, url: `${SITE_ORIGIN}/` },

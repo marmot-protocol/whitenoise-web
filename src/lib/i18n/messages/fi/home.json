@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | Yksityiset keskustelut ilman puhelinnumeroa",
+        "description": "Päästä päähän salatut viestit, kuvat ja ääniviestit kahden kesken tai ryhmässä. White Noise on maksuton ja avointa lähdekoodia. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+    },
+    "schema": {
+        "description": "Yksityinen avoimen lähdekoodin viestisovellus kahdenkeskisiin keskusteluihin, ryhmille ja yhdistetyille agenteille. Keskustelut salataan päästä päähän. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+    },
+    "hero": {
+        "tagline": "Keskustele yksityisesti ilman puhelinnumeroa.",
+        "lead": "Lähetä viesti yhdelle henkilölle tai aloita ryhmäkeskustelu. Et tarvitse sähköpostiosoitetta.",
+        "download": "Lataa",
+        "firstChat": "Katso, miten keskustelu aloitetaan",
+        "note": "Maksuton, avoimen lähdekoodin sovellus ilman mainoksia."
+    },
+    "demo": {
+        "heading": "Katso, miten sovellus toimii",
+        "description": "Lue saamasi espanjankielinen viesti englanniksi. Kirjoita sitten vastaus englanniksi ja lähetä se espanjaksi.",
+        "play": "Toista Android-demo",
+        "failed": "Demoa ei voitu toistaa.",
+        "openVideo": "Avaa video",
+        "setup": "Ota Offline Translator käyttöön",
+        "transcriptTitle": "Lue demon vaiheet",
+        "transcript": {
+            "translate": "Paina Elenan espanjankielistä viestiä pitkään ja napauta Käännä. Siinä lukee ”See you at seven at the west gate?” (Nähdäänkö seitsemältä länsiportilla?)",
+            "reply": "Kirjoita ”I have the tickets.” (Minulla on liput.) Sulje näppäimistö, avaa liitevalikko ja napauta Käännä.",
+            "send": "Tarkista espanjankielinen esikatselu ”Tengo las entradas.” Napauta Lähetä, niin espanjankielinen vastaus ilmestyy keskusteluun."
+        },
+        "videoLabel": "White Noisen käännösdemo Androidilla"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "Yksityiset viestit.\nYksityiset ryhmät.",
+            "description": "Jaa viestejä, kuvia, ääniviestejä ja tiedostoja yhden henkilön tai kokonaisen ryhmän kanssa. Ne kaikki salataan päästä päähän ennen kuin ne lähtevät puhelimestasi, joten vain keskustelun osallistujat voivat lukea ne.",
+            "link": "Miksi yksityisyys on tärkeää"
+        },
+        "profiles": {
+            "title": "Eri profiilit\nystäville ja työhön.",
+            "description": "Valitse nimi ja aloita keskustelu. Käytä yhtä profiilia ystäville ja toista työasioihin. Voit vaihtaa profiilista toiseen ja jakaa kummankin linkillä tai QR-koodilla."
+        },
+        "agents": {
+            "title": "Lähetä viesti tekoälyagentillesi.",
+            "description": "Anna agentille seuraava tehtävä tai tarkista työn eteneminen, kun olet poissa koneen ääreltä. Yhdistä Macilla tai Linux-tietokoneella toimiva Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi tai Goose. Agentti näkyy keskusteluluettelossa muiden kontaktien tapaan.",
+            "link": "Yhdistä agenttisi"
+        },
+        "relays": {
+            "title": "Ei keskitettyä palvelinta.",
+            "description": "Keskustelusi eivät ole yhden yrityksen palvelimien varassa. Viestit kulkevat riippumattomien palvelimien eli releiden kautta. Keskustelu voi käyttää useita releitä, joten muut jatkavat viestien välittämistä, jos jokin niistä lakkaa toimimasta. Valitset releesi itse, ja profiilisi ja yhteystietosi säilyvät, vaikka vaihdat releitä. Voit myös ylläpitää omaa relettä."
+        },
+        "interoperability": {
+            "title": "Voit vaihtaa sovellusta.",
+            "description": "Profiilisi ei ole sidottu White Noiseen. White Noise perustuu Marmotiin, avoimeen viestiprotokollaan, jota kuka tahansa kehittäjä voi käyttää. Muutkin sovellukset voivat siksi tarjota keskusteluja White Noisen käyttäjien kanssa.",
+            "link": "Tutustu Marmotiin"
+        },
+        "openSource": {
+            "title": "Avoin lähdekoodi.\nAvoimet standardit.",
+            "description": "Voit itse tarkistaa, miten White Noise suojaa keskustelusi. Koodi on julkista, joten kuka tahansa voi tutkia sitä, auttaa korjaamaan ongelmia tai käyttää sitä oman työnsä pohjana. Salaus noudattaa MLS:ää, ryhmäviestintään tarkoitettua avointa internetstandardia.",
+            "link": "Tutustu koodiin"
+        },
+        "community": {
+            "title": "Kehitetty yhdessä\nyhteisön kanssa.",
+            "description": "Vaikuta käyttämääsi sovellukseen. Kerro, mikä on epäselvää tai minkä toivoisit toimivan paremmin, testaa uusia julkaisuja, käännä sovellusta tai osallistu ohjelmointiin ja suunnitteluun. Voit auttaa myös ilman kehittäjän taitoja.",
+            "link": "Osallistu"
+        }
+    },
+    "testimonials": {
+        "heading": "Mitä muut sanovat",
+        "hint": "Selaa lainauksia vierittämällä sivusuunnassa tai nuolinäppäimillä.",
+        "source": "lue alkuperäinen lähde",
+        "context": {
+            "guySwann": "Bitcoin Audiblen juontaja",
+            "gigazine": "Käyttötestiin perustuva arvio",
+            "jurajBednar": "Third Earin luoja"
+        }
+    },
+    "faq": {
+        "heading": "Usein kysyttyä",
+        "all": "Katso kaikki kysymykset"
+    }
+}

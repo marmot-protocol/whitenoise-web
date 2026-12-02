@@ -1,0 +1,34 @@
+# Enviar uma mensagem
+
+As duas pessoas precisam ter o White Noise, ou outro cliente Marmot compatível, configurado e conectado. Uma chave pública Nostr (um endereço que começa com `npub`) identifica a pessoa. O app dela também precisa publicar chaves de convite para que você possa iniciar uma conversa. Se isso falhar, veja [Problemas com convites](/docs/troubleshooting/invitations).
+
+Você pode iniciar um chat direto em **Nova mensagem** usando o endereço Nostr ou o npub da pessoa. Escanear o código QR do perfil dela também funciona.
+
+## Iniciar um chat
+
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra de ferramentas de Bate-papos com o botão Nova mensagem no canto superior direito." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Em Bate-papos, use o botão Nova mensagem no canto superior direito. Selecione a imagem para ampliar.</figcaption></figure>
+
+1. Em **Bate-papos**, toque em **Nova mensagem** para abrir a tela **Novo chat**.
+2. Digite o endereço Nostr ou o npub da pessoa, ou toque em **Escanear código QR** para escanear o código do perfil dela.
+3. Escolha a pessoa nos resultados. O selo **Verificado** indica que o endereço dela foi verificado.
+
+Se você já tem um chat com essa pessoa, o White Noise pede que você escolha uma conversa existente ou toque em **Iniciar nova conversa**. Se a busca não encontrar nenhum perfil, confirme o endereço com a pessoa. Se a busca ou a criação do chat falhar, verifique sua conexão e toque em **Tentar novamente**.
+
+<figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Tela Novo chat com Novo grupo, Escanear código QR e um campo de busca por nome ou npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Pesquise por nome ou npub na parte inferior, ou escolha Escanear código QR. Este exemplo não tem contatos existentes. Selecione a imagem para ampliar.</figcaption></figure>
+
+## Enviar sua primeira mensagem
+
+1. Abra o novo chat e procure a indicação para enviar a primeira mensagem.
+2. Digite sua mensagem no campo de composição e envie.
+
+**Resultado esperado:** seu texto aparece no chat. Um status de envio local informa o progresso apenas no seu dispositivo, e a pessoa pode ainda estar offline ou não ter lido a mensagem.
+
+Se uma mensagem mostrar **Não entregue**, toque nela e escolha **Tentar novamente** para reenviar ou **Excluir** para descartá-la. Se o White Noise disser que você bloqueou essa pessoa, toque em **Ver perfil** para conferir quem ela é e depois em **Desbloquear** para enviar mensagens. Se o chat ainda estiver sincronizando, aguarde um momento e toque em **Tentar novamente**. Veja [Problemas de entrega](/docs/troubleshooting/delivery) se as mensagens continuarem falhando.
+
+## Convidar alguém novo
+
+Na tela Novo chat, toque em **Convidar para o White Noise** ou **Compartilhar convite** para abrir suas opções de compartilhamento com um convite para baixar o app.
+
+## Aceitar ou recusar um convite
+
+Quando alguém convida você para um chat ou grupo, a conversa mostra **Aceitar** e **Recusar**. Abra-a e toque em **Aceitar** para entrar ou em **Recusar** para negar. Veja [Problemas com convites](/docs/troubleshooting/invitations) para mais ajuda.

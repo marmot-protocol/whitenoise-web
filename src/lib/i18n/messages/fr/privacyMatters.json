@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "La vie privée compte",
+        "description": "Les discussions privées nous laissent le temps de réfléchir, de tisser des liens et d’être nous-mêmes. Découvrez les principes qui guident White Noise."
+    },
+    "schema": {
+        "headline": "La vie privée fait partie de ce qui nous rend humains.",
+        "description": "Pourquoi les discussions privées comptent et comment White Noise les protège."
+    },
+    "intro": {
+        "title": "La vie privée fait partie de ce qui nous rend humains.",
+        "description": "Une discussion avec un ami. Une question que vous n’êtes pas encore prêt à poser à voix haute. Une idée à laquelle il faut laisser le temps de mûrir."
+    },
+    "sections": {
+        "room": {
+            "heading": "Un espace pour être soi-même.",
+            "paragraphs": [
+                "On ne parle pas de la même façon quand on sait qu’on nous écoute. En privé, on peut réfléchir ensemble, changer d’avis et se rapprocher sans avoir à jouer un rôle devant un public.",
+                "Cet espace devrait aussi exister en ligne. Nos messages du quotidien méritent autant d’attention qu’une discussion à huis clos."
+            ]
+        },
+        "encryption": {
+            "heading": "La confidentialité au cœur de chaque discussion.",
+            "paragraphs": [
+                "White Noise chiffre de bout en bout chaque discussion, à deux ou en groupe. Les photos, messages vocaux et projets que vous partagez ne parviennent ainsi qu’aux participants. Ils peuvent toujours copier ou partager ce qu’ils reçoivent, et un agent IA présent dans la discussion peut transmettre les messages au fournisseur de son modèle ou à des outils connectés.",
+                "Vous pouvez créer un profil sans numéro de téléphone ni adresse e-mail. Le nom, la photo et la biographie de votre profil sont publics. Choisissez des informations que vous souhaitez rendre publiques."
+            ]
+        },
+        "choice": {
+            "heading": "Une liberté à préserver.",
+            "paragraphs": [
+                "Nous voulons que la communication privée soit la norme. Que chacun puisse facilement entrer en contact avec les autres tout en gardant la maîtrise de ses conversations.",
+                "White Noise y contribue. L’application continue d’évoluer et vous pouvez participer à son développement."
+            ]
+        },
+        "practice": {
+            "heading": "Nos engagements en pratique.",
+            "paragraphs": [
+                "Vos clés et l’historique de vos discussions sont stockés sur votre appareil. Des serveurs appelés relais stockent et transmettent des copies chiffrées de vos messages. Chaque message de groupe est signé avec une clé à usage unique et non avec votre clé de profil. Les exploitants de relais peuvent voir votre adresse IP et repérer les messages chiffrés qui appartiennent à un même groupe. Cela vaut aussi pour l’Internet Privacy Foundation sur les relais qu’elle exploite. Toute liste de contacts Nostr que vous publiez est publique.",
+                "Nous voulons savoir si l’application fonctionne, quelles fonctionnalités sont utilisées et où surviennent les problèmes. Nous vous demandons donc votre accord. Le partage des données d’utilisation et de télémétrie reste désactivé tant que vous ne l’activez pas, et le refuser ne vous coûte rien. Les statistiques d’utilisation reposent sur des événements prédéfinis et des valeurs regroupées par catégories. La télémétrie comprend des mesures agrégées de performance, un identifiant d’installation réinitialisable, des informations sur l’application et l’appareil, ainsi que les adresses des relais. Aucun de ces flux ne comprend le contenu des messages, les clés publiques, les contacts ou les identifiants de compte ou de groupe. Nous utilisons nos propres serveurs pour ces mesures. L’application ne contient ni identifiant publicitaire ni traqueur. Les journaux de diagnostic des groupes disposent d’un réglage de partage distinct. Sur iOS et Android, l’activation du partage envoie automatiquement à l’Internet Privacy Foundation les journaux qui remplissent les conditions de partage. Ces journaux plus détaillés contiennent les identifiants de groupe et de message, mais jamais le contenu des messages ni de données cryptographiques liées aux clés.",
+                "Il est facile d’affirmer que nous demandons votre accord, et plus difficile d’en rendre compte. Nous avons donc décrit précisément ce qui quitte votre appareil, ce que nos serveurs peuvent ou non en déduire, et la durée de conservation de ces données."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Lire notre politique de confidentialité",
+        "description": "Découvrez comment White Noise traite vos données, quelles informations sont collectées et quels choix vous pouvez faire pour protéger votre vie privée."
+    }
+}

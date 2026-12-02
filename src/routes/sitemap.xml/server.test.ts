@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import locales from "#lib/i18n/locales.json";
 
 const { fetchBlogPostsCachedMock } = vi.hoisted(() => ({
     fetchBlogPostsCachedMock: vi.fn(),
@@ -54,6 +55,38 @@ describe("sitemap GET", () => {
         expect(xml).toContain("<loc>https://www.whitenoise.chat/download</loc>");
         expect(xml).toContain("<loc>https://www.whitenoise.chat/blog/naddr1blog</loc>");
         expect(xml).toContain("<lastmod>2023-11-14</lastmod>");
+    });
+
+    it("lists every language of each page with hreflang alternates", async () => {
+        fetchBlogPostsCachedMock.mockResolvedValue([
+            {
+                createdAt: 1_700_000_000,
+                naddr: "naddr1blog",
+            },
+        ]);
+
+        const xml = await (await GET(createRequestEvent())).text();
+
+        expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
+        for (const path of ["/download", "/blog/naddr1blog", "/docs/marmot/README.md"]) {
+            for (const { code, lang } of locales.locales) {
+                const href = `https://www.whitenoise.chat${code === "en" ? "" : `/${code}`}${path}`;
+                expect(xml).toContain(`<loc>${href}</loc>`);
+                expect(xml).toContain(
+                    `<xhtml:link rel="alternate" hreflang="${lang}" href="${href}"/>`
+                );
+            }
+        }
+        expect(xml).toContain(
+            '<xhtml:link rel="alternate" hreflang="x-default" href="https://www.whitenoise.chat/download"/>'
+        );
+        expect(xml).toContain("<loc>https://www.whitenoise.chat/de</loc>");
+        // Language entries keep their own changefreq, priority and lastmod.
+        const german = xml.match(/<url>\s*<loc>[^<]*\/de\/blog\/naddr1blog<\/loc>.*?<\/url>/s)?.[0];
+        expect(german).toContain("<lastmod>2023-11-14</lastmod>");
+        expect(german).toContain("<priority>0.6</priority>");
+        // Non-localizable files are not prefixed.
+        expect(xml).not.toContain("/de/docs/mdk/");
     });
 
     it("escapes blog urls in the generated xml", async () => {

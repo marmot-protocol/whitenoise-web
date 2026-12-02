@@ -2,6 +2,11 @@
 import { onMount } from "svelte";
 import Text from "#lib/components/system/Text.svelte";
 import { homepageTestimonials } from "#lib/content/homepage.js";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLocale, t } from "#lib/i18n/page.js";
+
+// Quotes stay as published, in English.
+const quoteLang = $derived(currentLocale() === DEFAULT_LOCALE ? undefined : "en");
 
 const pairSize = 2;
 const pairs = Array.from(
@@ -99,15 +104,15 @@ onMount(() => {
 </script>
 
 <section class="testimonials" id="testimonials">
-    <h2 id="testimonials-heading" class="type-section">What people are saying</h2>
-    <p class="hint type-caption tone-muted" id="testimonials-hint">Scroll sideways or use arrow keys to browse quotes.</p>
+    <h2 id="testimonials-heading" class="type-section">{t("testimonials.heading")}</h2>
+    <p class="hint type-caption tone-muted" id="testimonials-hint">{t("testimonials.hint")}</p>
     <!-- svelte-ignore a11y_no_noninteractive_tabindex (The scroll container needs focus for native keyboard scrolling.) -->
     <div class="quotes" role="region" aria-labelledby="testimonials-heading" aria-describedby="testimonials-hint" tabindex="0" bind:this={viewport}>
         {#each pairs as pair (pair[0].source)}
             <div class="pair">
-                {#each pair as { name, context, quote, source, avatar } (source)}
+                {#each pair as { name, contextKey, handle, quote, source, avatar } (source)}
                     <figure>
-                        <blockquote cite={source}>
+                        <blockquote cite={source} lang={quoteLang}>
                             <Text role="lead">“{quote}”</Text>
                         </blockquote>
                         <figcaption>
@@ -115,10 +120,12 @@ onMount(() => {
                                 <img class="avatar" src={`/images/testimonials/${avatar}.webp`} alt="" width="48" height="48" loading="lazy" decoding="async" />
                                 <span>
                                     <span class="author type-ui underline">{name}</span>
-                                    {#if context}
-                                        <span class="context type-caption tone-muted">{context}</span>
+                                    {#if contextKey}
+                                        <span class="context type-caption tone-muted">{t(`testimonials.context.${contextKey}`)}</span>
+                                    {:else if handle}
+                                        <span class="context type-caption tone-muted">{handle}</span>
                                     {/if}
-                                    <span class="sr-only"> — read original source</span>
+                                    <span class="sr-only"> — {t("testimonials.source")}</span>
                                 </span>
                             </a>
                         </figcaption>

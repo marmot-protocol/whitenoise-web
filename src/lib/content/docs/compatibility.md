@@ -20,8 +20,10 @@ Requires iOS 18 or newer. Get it from the App Store; see [Download](/download).
 Requires Android 11 or newer. Get it from Zapstore (recommended), Google Play or GitHub; see [Download](/download).
 
 - Release: `android-v2026.11.17`, build 27, source `045fd9be34aa05de3347a9337622c6a671a8a703`.
-- Evidence: source review of the release. Screenshots from the CI preview build of [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), source `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37, synthetic test data, navigated on a device. That build predates the release by four media and picture-loading changes, chat header shortcuts, the PDF and HTML reader and a Members page fix. None of these change the screens shown.
+- Evidence: source review of the release. English device screenshots from the CI preview build of [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), source `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37, synthetic test data, navigated on a device. That build predates the release by four media and picture-loading changes, chat header shortcuts, the PDF and HTML reader and a Members page fix. None of these change the screens shown.
 - Missing checks: full delivery testing.
+
+Localized Android device captures use the CI preview of [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) with synthetic test data.
 
 ### Linux
 

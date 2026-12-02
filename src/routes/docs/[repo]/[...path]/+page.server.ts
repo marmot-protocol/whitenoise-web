@@ -1,23 +1,32 @@
-import { error, redirect } from "@sveltejs/kit";
+import { redirect } from "@sveltejs/kit";
 import userPages from "#lib/content/user-documentation.json";
 import { docUrl, validDocSource } from "#lib/documentation.js";
+import { localizePath, splitLocale } from "#lib/i18n/index.js";
+import { messagesFor, pageError } from "#lib/server/messages.js";
 import type { EntryGenerator, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, url }) => {
     const { repo, path } = params;
     const slug = path ? `${repo}/${path}` : repo;
+    const { locale, path: pathname } = splitLocale(url.pathname);
     if (userPages.some((page) => (page as { slug: string }).slug === slug)) {
         const { documentationPage } = await import("#lib/server/user-documentation.js");
-        return { userDocument: documentationPage(slug) };
+        return {
+            messages: messagesFor(locale, "docs"),
+            userDocument: await documentationPage(slug, locale),
+        };
     }
-    if (!validDocSource(repo, path)) error(404, "Documentation not found");
+    if (!validDocSource(repo, path)) pageError(404, "documentationNotFound");
     if (repo === "marmot" && path === "README.md") {
         const { curatedGuide } = await import("#lib/server/curated-guides.js");
-        return { document: curatedGuide("marmot") };
+        return {
+            messages: messagesFor(locale, "guides"),
+            document: await curatedGuide("marmot", locale),
+        };
     }
-    if (repo === "mdk" && path === "README.md") redirect(307, "/build#mdk");
+    if (repo === "mdk" && path === "README.md") redirect(307, localizePath("/build#mdk", locale));
     const canonical = docUrl({ repo, path });
-    if (canonical !== url.pathname) redirect(307, canonical);
+    if (canonical !== pathname) redirect(307, localizePath(canonical, locale));
     redirect(307, `https://github.com/marmot-protocol/${repo}/blob/master/${path}`, {
         external: ["https://github.com"],
     });

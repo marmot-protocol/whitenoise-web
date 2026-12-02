@@ -1,0 +1,118 @@
+{
+    "meta": {
+        "title": "Preguntas frecuentes",
+        "description": "Respuestas sobre los primeros pasos con White Noise, privacidad, identidad, grupos, relés y agentes conectados."
+    },
+    "intro": {
+        "title": "Preguntas frecuentes.",
+        "description": "Primeros pasos, privacidad, grupos, relés y cómo conectar tu propio agente de IA."
+    },
+    "groups": {
+        "gettingStarted": {
+            "title": "Primeros pasos",
+            "items": {
+                "free": {
+                    "question": "¿White Noise es libre y gratis?",
+                    "answer": "Sí, en ambos sentidos. Usar la app es totalmente gratis. Además, es software libre y de código abierto. Cualquiera puede leer, modificar y compartir el código. Las apps de White Noise usan la licencia AGPL-3.0. El protocolo Marmot y la biblioteca MDK, que sirven de base para otras apps, se publican bajo la licencia permisiva MIT."
+                },
+                "funding": {
+                    "question": "¿Quién financia White Noise?",
+                    "answer": "White Noise cuenta con el apoyo de la Internet Privacy Foundation, una organización sin fines de lucro, junto con OpenSats, la Human Rights Foundation y And Other Stuff. También acepta donaciones. La app no muestra anuncios y la IPF no vende información personal.",
+                    "link": "Apoya el proyecto"
+                },
+                "devices": {
+                    "question": "¿Qué dispositivos puedo usar?",
+                    "answer": "White Noise está disponible en App Store para iPhone y también hay una versión para Android. Para Android recomendamos Zapstore. También puedes descargar la app desde Google Play o GitHub.",
+                    "link": "Ver opciones de descarga"
+                },
+                "startChat": {
+                    "question": "¿Cómo inicio un chat o me uno a uno?",
+                    "answer": "Para iniciar un chat, usa el enlace o el código QR del perfil de la otra persona. Si alguien te envió un enlace de descarga, configura White Noise y envíale el enlace de tu perfil público. Abre su invitación en la lista de chats y toca «Aceptar».",
+                    "link": "Cómo iniciar un chat"
+                },
+                "missingInvitation": {
+                    "question": "¿Qué hago si no me llega una invitación?",
+                    "answer": "Abre White Noise con conexión a Internet y revisa la lista de chats. Si la invitación no aparece, envía el enlace de tu perfil público a la persona que te invitó para que compruebe si invitó al perfil correcto. Si usas el mismo perfil en otro dispositivo o en una app compatible, revisa allí también.",
+                    "link": "Resuelve problemas con las invitaciones"
+                },
+                "nostrAccount": {
+                    "question": "¿Necesito una cuenta de Nostr?",
+                    "answer": "No. Puedes crear un perfil directamente en White Noise. Si ya tienes una cuenta de Nostr, puedes iniciar sesión con ella. Tus chats de otras apps se quedan donde están. Comparte el enlace de tu perfil público con tus contactos y mantén en secreto tu clave privada de inicio de sesión."
+                },
+                "multipleDevices": {
+                    "question": "¿Puedo usar la misma identidad en varios dispositivos?",
+                    "answer": "Puedes iniciar sesión con la misma clave privada en otro móvil y conservar tu perfil. Los chats y la pertenencia a grupos se mantienen en el dispositivo donde se establecieron. Los miembros del grupo deben volver a invitarte en el nuevo dispositivo. La vinculación de dispositivos para sincronizar los chats está en desarrollo en el protocolo Marmot.",
+                    "link": "Más sobre el desarrollo para varios dispositivos"
+                }
+            }
+        },
+        "privacyAndIdentity": {
+            "title": "Privacidad e identidad",
+            "items": {
+                "readers": {
+                    "question": "¿Quién puede leer mis mensajes?",
+                    "answer": "Solo las personas del chat. Los mensajes, las fotos y los archivos se cifran de extremo a extremo en el dispositivo de quien los envía y se descifran en el de cada participante. Los relés y los servidores de archivos que se encargan de la entrega solo conservan copias cifradas. Las personas del chat pueden copiar o compartir lo que reciben. Un agente de IA en el chat puede transmitir mensajes al proveedor de su modelo. Cualquiera que tenga acceso a tu dispositivo desbloqueado o comprometido podría leer los mensajes que contiene."
+                },
+                "visibility": {
+                    "question": "¿Qué pueden ver otras personas sobre mí?",
+                    "answer": "Tu nombre de perfil, tu foto y tu biografía son públicos. Elige datos que te sientas a gusto compartiendo. Puedes usar un apodo. White Noise nunca te pide tu número de teléfono ni tu correo electrónico, así que no puede mostrárselos a nadie. Quienes operan los relés pueden ver datos de red, como tu dirección IP. Lo que compartas en los chats también puede revelar información sobre ti."
+                },
+                "storage": {
+                    "question": "¿Dónde se guardan mis mensajes y archivos?",
+                    "answer": "Los datos de las conversaciones se guardan en tu dispositivo. Los relés independientes también almacenan y reenvían eventos de mensajes cifrados. Cada relé tiene sus propias reglas sobre cuánto tiempo los guarda. Las fotos y otros archivos que compartes en conversaciones cifradas se cifran antes de subirlos a los servidores que los alojan. La información pública del perfil y las fotos de perfil están a la vista de cualquiera. Puede que queden copias en servidores independientes.",
+                    "link": "Lee la política de privacidad"
+                },
+                "lostKey": {
+                    "question": "¿Qué pasa si pierdo mi móvil o mi clave privada?",
+                    "answer": "Guarda una copia de tu clave privada (nsec) antes de cambiar de móvil o perderlo. La necesitas para volver a iniciar sesión con tu identidad. Solo tú la tienes, así que White Noise no puede recuperarla por ti. La clave te permite recuperar tu perfil. El historial de mensajes se queda en el dispositivo anterior, así que pide a los miembros de los grupos que te inviten otra vez. Si te roban el móvil o la clave, avisa a tus contactos por otro medio y deja de usar ese perfil."
+                },
+                "dataCollection": {
+                    "question": "¿Qué información recopila White Noise?",
+                    "answer": "El envío de datos de uso y telemetría está desactivado de forma predeterminada. Si lo activas, el análisis del producto envía eventos predefinidos y valores agrupados por intervalos. La telemetría incluye mediciones de rendimiento, un identificador de instalación que puedes restablecer, información de la app y del dispositivo, y direcciones de relés. Ninguno de los dos envíos incluye contenido de mensajes, contactos ni identificadores de cuentas o grupos. Los registros de diagnóstico de grupo solo se comparten si activas esa opción por separado. Incluyen identificadores de grupos y mensajes. En iOS y Android, al activar esta opción, los registros que cumplen los requisitos se envían automáticamente a la IPF. Las notificaciones push, los perfiles públicos y los servicios conectados tienen sus propios flujos de datos, que se explican en la política de privacidad.",
+                    "link": "Consulta qué se comparte y cuándo"
+                }
+            }
+        },
+        "groupsAndNetwork": {
+            "title": "Grupos y red",
+            "items": {
+                "relay": {
+                    "question": "¿Qué es un relé?",
+                    "answer": "Un relé es un servidor que recibe, almacena y reenvía mensajes en la red Nostr. White Noise cifra el contenido de las conversaciones antes de enviarlo a los relés. Quien opera un relé puede ver datos de conexión como tu dirección IP, aunque no puede leer los mensajes cifrados."
+                },
+                "relayOffline": {
+                    "question": "¿Qué pasa si un relé se desconecta?",
+                    "answer": "Marmot permite entregar mensajes a través de varios relés para que la conversación no dependa de un solo servidor. Los demás relés que compartan los participantes pueden seguir entregando mensajes si siguen accesibles. La entrega puede retrasarse si los participantes no pueden acceder a un relé adecuado o pierden su conexión a Internet."
+                },
+                "chooseRelays": {
+                    "question": "¿Puedo elegir mis relés o gestionar uno propio?",
+                    "answer": "Sí. White Noise te permite configurar los relés y puedes operar un relé de Nostr compatible. Las personas de una conversación necesitan una vía común para intercambiar mensajes. Los relés que elijas deben funcionar para todo el grupo. Operar tu propio relé te da el control sobre ese servidor. Las copias que se conserven en otros servidores quedan fuera de tu control.",
+                    "link": "Cambia tus relés"
+                },
+                "connection": {
+                    "question": "¿Qué hago si no puedo conectarme?",
+                    "answer": "Primero comprueba que tu móvil tenga conexión a Internet y luego sigue la guía de conexión. Un chat puede usar varios relés, de modo que un solo servidor inaccesible no lo detiene. White Noise sigue necesitando una conexión a Internet activa y no puede garantizar la conectividad.",
+                    "link": "Resuelve problemas de conexión"
+                },
+                "admins": {
+                    "question": "¿Qué pueden hacer los administradores de un grupo?",
+                    "answer": "Los administradores gestionan la pertenencia al grupo. Pueden añadir y eliminar miembros según las reglas del grupo. Cuando la eliminación surte efecto en el estado de cifrado del grupo, el miembro eliminado ya no puede descifrar mensajes nuevos con sus claves anteriores. La eliminación no borra los mensajes que ya recibió, guardó o compartió."
+                }
+            }
+        },
+        "agents": {
+            "title": "Agentes",
+            "items": {
+                "supportedAgents": {
+                    "question": "¿Qué agentes puedo conectar?",
+                    "answer": "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi y Goose. Tu agente sigue trabajando en tu propia computadora Mac o Linux con sus herramientas y cuentas habituales. Tú le escribes desde White Noise en el móvil. Pega las instrucciones de configuración en tu agente, aprueba la instalación y añade la clave pública del agente en «Nuevo mensaje». La guía de configuración explica qué cuentas pueden escribirle.",
+                    "link": "Conecta tu agente"
+                },
+                "agentEncryption": {
+                    "question": "¿Qué protege el cifrado cuando escribo a un agente?",
+                    "answer": "Impide que los relés que transportan los mensajes entre White Noise y el conector del agente puedan leerlos. El agente recibe el mensaje para poder responder. Su proveedor de modelos, sus herramientas y la configuración de los registros determinan qué ocurre después. Si el modelo se ejecuta en la nube, seguirá haciéndolo al conectarte mediante White Noise."
+                }
+            }
+        }
+    }
+}

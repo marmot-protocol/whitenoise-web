@@ -4,6 +4,8 @@ import PageMeta from "#lib/components/site/PageMeta.svelte";
 import Icon from "#lib/components/system/Icon.svelte";
 import Text from "#lib/components/system/Text.svelte";
 import { guideFilters, guideIndexUrl, withGuideContext } from "#lib/documentation-browsing.js";
+import { DEFAULT_LOCALE } from "#lib/i18n/index.js";
+import { currentLang, currentLocale, href, t, tc } from "#lib/i18n/page.js";
 import { replaceState } from "$app/navigation";
 import { page as currentPage } from "$app/state";
 import type { PageData } from "./$types";
@@ -19,9 +21,11 @@ const filters = $derived(
         : { platform: "android", query: "" }
 );
 const query = $derived(filters.query);
+const language = $derived(currentLang());
+const searchQuery = $derived(query.trim().toLocaleLowerCase(language));
 const platform = $derived(filters.platform);
 function setFilters(selected: string, value: string) {
-    replaceState(guideIndexUrl(selected, value), {
+    replaceState(guideIndexUrl(selected, value, undefined, currentLocale()), {
         ...currentPage.state,
         guideFilters: { platform: selected, query: value },
     });
@@ -59,14 +63,14 @@ async function loadSearch(value: string) {
         return;
     searchState = "loading";
     try {
-        const response = await fetch("/docs/index.json", { signal: AbortSignal.timeout(8000) });
+        // Each language searches its own guide text; English keeps the public index URL.
+        const locale = currentLocale();
+        const index = locale === DEFAULT_LOCALE ? "/docs/index.json" : `/docs/index.${locale}.json`;
+        const response = await fetch(index, { signal: AbortSignal.timeout(8000) });
         if (!response.ok) throw new Error("Search index unavailable");
-        const index = await response.json();
+        const { pages } = await response.json();
         searchText = Object.fromEntries(
-            index.pages.map((page: { slug: string; searchText: string }) => [
-                page.slug,
-                page.searchText,
-            ])
+            pages.map((page: { slug: string; searchText: string }) => [page.slug, page.searchText])
         );
         searchState = "ready";
     } catch {
@@ -74,12 +78,12 @@ async function loadSearch(value: string) {
     }
 }
 const groups = [
-    ["get-started", "Get started"],
-    ["using", "Using White Noise"],
-    ["settings", "Settings"],
-    ["troubleshooting", "Troubleshooting"],
-    ["agents", "Agents"],
-    ["build", "Build"],
+    ["get-started", "getStarted"],
+    ["using", "using"],
+    ["settings", "settings"],
+    ["troubleshooting", "troubleshooting"],
+    ["agents", "agents"],
+    ["build", "build"],
 ];
 const eligible = $derived(
     data.pages.filter(
@@ -88,9 +92,7 @@ const eligible = $derived(
 );
 const matches = $derived(
     eligible.filter((item) =>
-        `${item.title} ${item.description}`
-            .toLocaleLowerCase()
-            .includes(query.trim().toLocaleLowerCase())
+        `${item.title} ${item.description}`.toLocaleLowerCase(language).includes(searchQuery)
     )
 );
 const additionalMatches = $derived(
@@ -98,44 +100,41 @@ const additionalMatches = $derived(
         ? eligible.filter(
               (item) =>
                   !matches.some((match) => match.slug === item.slug) &&
-                  (searchText[item.slug] ?? "")
-                      .toLocaleLowerCase()
-                      .includes(query.trim().toLocaleLowerCase())
+                  (searchText[item.slug] ?? "").toLocaleLowerCase(language).includes(searchQuery)
           )
         : []
 );
 const resultCount = $derived(matches.length + additionalMatches.length);
 function destination(item: { url: string; slug: string }) {
-    return withGuideContext(item.url, guideIndexUrl(platform, query, item.slug));
+    return withGuideContext(
+        href(item.url),
+        guideIndexUrl(platform, query, item.slug, currentLocale())
+    );
 }
 </script>
 
-<PageMeta
-    title="Documentation"
-    description="Guides for using White Noise on Android, iOS and Linux, with help for settings and connected agents."
-    path="/docs"
-/>
+<PageMeta title={t("meta.title")} description={t("meta.description")} path="/docs" />
 <div class="site-width">
-    <header class="docs-hub-header"><Text as="h1" role="display">Guides</Text><select aria-label="Platform" class="docs-platform-select type-ui" id="docs-platform" value={platform} onchange={(event) => setFilters(event.currentTarget.value, query)}><option value="all">All platforms</option><option value="android">Android</option><option value="ios">iOS</option><option value="linux">Linux</option></select></header>
+    <header class="docs-hub-header"><Text as="h1" role="display">{t("hub.heading")}</Text><select aria-label={t("hub.platform")} class="docs-platform-select type-ui" id="docs-platform" value={platform} onchange={(event) => setFilters(event.currentTarget.value, query)}><option value="all">{t("hub.allPlatforms")}</option><option value="android">Android</option><option value="ios">iOS</option><option value="linux">Linux</option></select></header>
     <div class="technical-content">
         <form class="docs-hub-search" role="search" onsubmit={(event) => event.preventDefault()}>
-            <input aria-label="Find a guide" id="docs-search" class="docs-search-input type-small" type="search" value={query} oninput={(event) => setFilters(platform, event.currentTarget.value)} placeholder="Find a guide" />
+            <input aria-label={t("hub.search")} id="docs-search" class="docs-search-input type-small" type="search" value={query} oninput={(event) => setFilters(platform, event.currentTarget.value)} placeholder={t("hub.search")} />
         </form>
-        <p class="docs-hub-results type-small">{#if query.trim()}{resultCount} {resultCount === 1 ? "guide" : "guides"}{/if}</p>
-        {#if resultCount === 0 && searchState !== "loading"}<p>Try a shorter search, or choose All platforms.</p>{/if}
+        <p class="docs-hub-results type-small">{#if query.trim()}{tc("hub.results", resultCount)}{/if}</p>
+        {#if resultCount === 0 && searchState !== "loading"}<p>{t("hub.noResults")}</p>{/if}
         <div class="documentation-body">
-        {#each groups as [category, title]}
+        {#each groups as [category, key]}
                 <section id={category} aria-labelledby={`${category}-title`} hidden={!!query.trim() && !matches.some((item) => item.category === category)}>
-                    <h2 id={`${category}-title`}>{title}</h2>
+                    <h2 id={`${category}-title`}>{t(`guides.documentation.sections.${key}`)}</h2>
                     {#if matches.some((page) => page.category === category)}
-                    <ul class="docs-hub-list">{#each matches.filter((page) => page.category === category) as page (page.slug)}<li id={`guide-${page.slug.replaceAll("/", "-")}`}><a class="docs-hub-row" href={destination(page)}><div><strong class="type-ui">{page.title}{platform === "all" && page.platform !== "shared" ? ` (${page.platformLabel})` : ""}</strong>{#if category === "get-started"}<p class="type-small">{page.description}</p>{/if}</div><Icon name="right" /></a></li>{/each}</ul>
-                    {:else}<p>No matching guides in this section.</p>{/if}
+                    <ul class="docs-hub-list">{#each matches.filter((page) => page.category === category) as page (page.slug)}<li id={`guide-${page.slug.replaceAll("/", "-")}`}><a class="docs-hub-row" href={destination(page)}><div><strong class="type-ui">{platform === "all" && page.platform !== "shared" ? t("hub.platformTitle", { title: page.title, platform: page.platformLabel }) : page.title}</strong>{#if category === "get-started"}<p class="type-small">{page.description}</p>{/if}</div><Icon name="right" /></a></li>{/each}</ul>
+                    {:else}<p>{t("hub.noSectionResults")}</p>{/if}
                 </section>
         {/each}
-        {#if additionalMatches.length}<section aria-labelledby="more-results"><h2 id="more-results">More results</h2><ul class="docs-hub-list">{#each additionalMatches as item (item.slug)}<li id={`guide-${item.slug.replaceAll("/", "-")}`}><a class="docs-hub-row" href={destination(item)}><strong class="type-ui">{item.title}{platform === "all" && item.platform !== "shared" ? ` (${item.platformLabel})` : ""}</strong><Icon name="right" /></a></li>{/each}</ul></section>{/if}
-        <p class="docs-hub-results type-small" role="status" aria-live="polite">{#if query.trim()}{#if searchState === "loading"}Loading full-text search{/if}{#if searchState === "ready"}Full-text search ready.{/if}{#if searchState === "error"}Searching titles and summaries. Full-text search is unavailable.{/if}{/if}</p>
-        {#if searchState === "error" && query.trim()}<button type="button" class="wn-button secondary" onclick={() => { searchState = "idle"; loadSearch(query); }}>Retry full-text search</button>{/if}
-        <p><a href="/docs/compatibility">Versions and compatibility</a></p>
+        {#if additionalMatches.length}<section aria-labelledby="more-results"><h2 id="more-results">{t("hub.moreResults")}</h2><ul class="docs-hub-list">{#each additionalMatches as item (item.slug)}<li id={`guide-${item.slug.replaceAll("/", "-")}`}><a class="docs-hub-row" href={destination(item)}><strong class="type-ui">{platform === "all" && item.platform !== "shared" ? t("hub.platformTitle", { title: item.title, platform: item.platformLabel }) : item.title}</strong><Icon name="right" /></a></li>{/each}</ul></section>{/if}
+        <p class="docs-hub-results type-small" role="status" aria-live="polite">{#if query.trim()}{#if searchState === "loading"}{t("hub.searchLoading")}{/if}{#if searchState === "ready"}{t("hub.searchReady")}{/if}{#if searchState === "error"}{t("hub.searchError")}{/if}{/if}</p>
+        {#if searchState === "error" && query.trim()}<button type="button" class="wn-button secondary" onclick={() => { searchState = "idle"; loadSearch(query); }}>{t("hub.searchRetry")}</button>{/if}
+        <p><a href={href("/docs/compatibility")}>{t("hub.compatibility")}</a></p>
         </div>
     </div>
 </div>

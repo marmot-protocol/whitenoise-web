@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Yasal talep kanaryası",
+        "description": "White Noise ve Internet Privacy Foundation için yasal talep kanaryası ve şeffaflık beyanı."
+    },
+    "name": "White Noise Kanaryası",
+    "intro": "Internet Privacy Foundation, White Noise için düzenli şeffaflık beyanını bu sayfada yayımlar. Beyanı her ay yeniden doğrulamayı planlıyoruz.",
+    "lastReaffirmed": "Son doğrulama: {date}",
+    "noAttestation": "Henüz yayımlanmış doğrulama yok",
+    "viewLatest": "Son imzalı olayı görüntüle",
+    "note": "Bu sayfanın beklenen zamanda güncellenmemesi, tek başına kesin bir sonuca varmak için yeterli değildir. Olağan işleyişten kaynaklanan gecikmeler olabilir.",
+    "past": {
+        "heading": "Önceki doğrulamalar",
+        "empty": "Henüz önceki doğrulama yok.",
+        "view": "İmzalı olayı görüntüle",
+        "viewLabel": "İmzalı olayı görüntüle: {title}"
+    }
+}

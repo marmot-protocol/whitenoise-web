@@ -20,6 +20,7 @@ Development and production preview servers listen on the local network for phone
 ## Quality checks
 
 ```bash
+bun run i18n:check
 bun run test
 bun run lint:write
 bun run format
@@ -34,6 +35,7 @@ bun run build
 - Appearance follows the device by default, with a persistent light/dark icon toggle in the top navigation. The small `static/theme.js` bootstrap applies saved choices before page paint; the design-system catalog owns both palettes.
 - `src/lib/design-system/README.md` documents the active tokens, typography and component contracts. `/design-system` is the noindex reference, omitted from navigation and the sitemap. Run `bun run tokens:generate` after editing a catalog and include its generated CSS and runtime constants with the source.
 - Homepage features live in `src/lib/content/homepage.ts`; FAQ pages, structured data and text exports share `src/lib/content/faqs.ts`. The short Agents, Build and Marmot guides use local Markdown in `src/lib/content`; full upstream documentation remains on GitHub. Legacy documentation URLs retain their redirects.
+- English pages keep their existing URLs. Translated pages use language prefixes, and the language menu saves the reader's choice without cookies. Follow the [website translation skill](.agents/skills/website-translations/SKILL.md) when editing English copy, guide catalogs or screenshots. CI checks the translations against their English sources.
 - Blog posts and canary attestations come from Nostr. Keep their loaders, sanitization, cache behavior and signed data intact. The privacy policy source is `src/lib/content/privacy-policy.md`.
 - Generated exports and temporary browser evidence belong in ignored `output/` or `tmp/` directories. They are not production assets. Superseded design explorations and screenshots remain recoverable from Git history.
 - The site uses the Vercel adapter. `bun run ci` runs the release checks locally; publishing still requires explicit authorization.

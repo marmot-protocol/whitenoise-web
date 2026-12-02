@@ -1,0 +1,124 @@
+{
+    "skipLink": "İçeriğe geç",
+    "header": {
+        "home": "White Noise ana sayfası",
+        "mainNavigation": "Ana gezinme menüsü",
+        "mobileNavigation": "Mobil gezinme menüsü",
+        "openMenu": "Menüyü aç",
+        "closeMenu": "Menüyü kapat",
+        "more": "Diğer",
+        "moreActive": "Diğer / {page}"
+    },
+    "navigation": {
+        "home": "Ana sayfa",
+        "privacyMatters": "Gizlilik",
+        "contribute": "Katkıda bulun",
+        "blog": "Blog",
+        "faq": "SSS",
+        "privacyPolicy": "Gizlilik Politikası",
+        "termsOfService": "Hizmet Şartları",
+        "canary": "Kanarya",
+        "download": "İndir"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Belgeler",
+            "navigationLabel": "Belge bölümleri",
+            "description": "White Noise için kullanım kılavuzları, ayarlar ve sorun giderme.",
+            "sections": {
+                "getStarted": "Başlarken",
+                "using": "White Noise kullanımı",
+                "settings": "Ayarlar",
+                "troubleshooting": "Sorun giderme",
+                "agents": "Ajanlar",
+                "build": "Geliştirme"
+            }
+        },
+        "agents": {
+            "title": "Ajanlar",
+            "navigationLabel": "Ajan kılavuzu bölümleri",
+            "description": "Mac veya Linux bilgisayarınızda çalıştırdığınız desteklenen bir ajanı telefonunuzdaki White Noise’a bağlayın.",
+            "sections": {
+                "gettingStarted": "Başlarken"
+            }
+        },
+        "builders": {
+            "title": "Geliştiriciler için",
+            "navigationLabel": "Geliştirici kılavuzu bölümleri",
+            "description": "Uygulamanıza uçtan uca şifreli grup sohbeti ekleyin. Marmot, Nostr kimliklerini kullanır ve telefon numarası gerektirmez.",
+            "sections": {
+                "gettingStarted": "Başlarken",
+                "choosingMarmot": "Marmot’u seçmek",
+                "clientFlow": "İstemci akışı",
+                "protocolBasics": "Protokol temelleri",
+                "repositories": "Kod depoları"
+            }
+        },
+        "marmot": {
+            "title": "Marmot Protokolü",
+            "navigationLabel": "Protokol kılavuzu bölümleri",
+            "description": "İstemcilerin grup davetleri ve şifreli grup mesajları gönderip alabilmek için hangi konularda anlaşması gerektiğini öğrenin.",
+            "sections": {
+                "gettingStarted": "Başlarken",
+                "identity": "Kimlik",
+                "groupsAndEncryption": "Gruplar ve şifreleme",
+                "messageDelivery": "Mesaj iletimi"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "Bu sayfada",
+        "codeExample": "Kod örneği",
+        "scrollableTable": "Kaydırılabilir kılavuz tablosu",
+        "currentSection": "{navigation}: {section}"
+    },
+    "notices": {
+        "legalTranslation": "Bu çeviri kolaylık sağlamak için sunulmuştur. İngilizce sürümle farklılık varsa İngilizce sürüm geçerlidir.",
+        "legalTranslationLink": "İngilizce sürümü okuyun",
+        "untranslated": "Bu sayfa henüz dilinize çevrilmediği için İngilizce gösteriliyor."
+    },
+    "language": {
+        "menu": "Dil: {language}",
+        "navigation": "Diller"
+    },
+    "theme": {
+        "toLight": "Açık temaya geç",
+        "toDark": "Koyu temaya geç"
+    },
+    "closing": {
+        "statement": "Sohbet aranızda\nkalsın.",
+        "download": "İndir"
+    },
+    "footer": {
+        "legalNavigation": "Yasal bilgiler",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Projeyi destekleyenler",
+        "heading": "Destekleyenler"
+    },
+    "copy": {
+        "action": "Kopyala: {label}",
+        "copied": "Kopyalandı: {label}.",
+        "unavailable": "Kopyalama özelliği kullanılamıyor. Metni seçip elle kopyalayın."
+    },
+    "error": {
+        "notFound": "Sayfa bulunamadı",
+        "failed": "Bir sorun oluştu",
+        "notFoundHeading": "Sayfa bulunamadı.",
+        "failedHeading": "Bir sorun oluştu.",
+        "backHome": "Ana sayfaya dön",
+        "messages": {
+            "notFound": "Bulunamadı",
+            "internalError": "İç hata",
+            "retry": "Lütfen biraz sonra tekrar deneyin.",
+            "contentUnavailable": "İçerik geçici olarak kullanılamıyor. Lütfen biraz sonra tekrar deneyin.",
+            "documentationNotFound": "Belge bulunamadı",
+            "blogPostNotFound": "Blog yazısı bulunamadı",
+            "agentGuideNotFound": "Ajan kılavuzu bulunamadı"
+        }
+    },
+    "schema": {
+        "websiteDescription": "Gizliliğe odaklanan açık kaynaklı mesajlaşma uygulaması. Telefon numarası veya e-posta gerektirmeyen, uçtan uca şifreli sohbetler."
+    }
+}

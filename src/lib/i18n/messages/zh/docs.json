@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "文档",
+        "description": "White Noise 的 Android、iOS 和 Linux 使用指南，涵盖应用设置和智能体连接。"
+    },
+    "hub": {
+        "heading": "指南",
+        "platform": "平台",
+        "allPlatforms": "所有平台",
+        "search": "搜索指南",
+        "results": {
+            "one": "{count} 篇指南",
+            "other": "{count} 篇指南"
+        },
+        "noResults": "试试更简短的关键词，或选择“所有平台”。",
+        "noSectionResults": "本节没有匹配的指南。",
+        "moreResults": "更多结果",
+        "searchLoading": "正在加载全文搜索",
+        "searchReady": "全文搜索已就绪。",
+        "searchError": "全文搜索不可用，当前仅搜索标题和摘要。",
+        "searchRetry": "重试全文搜索",
+        "compatibility": "版本与兼容性",
+        "platformTitle": "{title}（{platform}）"
+    },
+    "guide": {
+        "titleOnPlatform": "{title}（{platform}）",
+        "navigation": "指南导航",
+        "allGuides": "全部指南",
+        "platform": "指南适用平台",
+        "readFor": "阅读 {platform} 指南",
+        "contents": "本页目录",
+        "iosCaptures": "图片来自在本地 iOS 模拟器中运行的构建版本，不代表具备 App Store 上架资格。部分 iOS 指南图片的拍摄时间早于所审查的源码版本。详见{link}。",
+        "iosCapturesLink": "iPhone 截图详情与限制",
+        "iosNoCaptures": "本指南尚无 iOS 截图。",
+        "continueReading": "继续阅读",
+        "previous": "上一篇：{title}",
+        "next": "下一篇：{title}"
+    }
+}

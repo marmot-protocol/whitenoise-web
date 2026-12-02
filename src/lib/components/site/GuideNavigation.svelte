@@ -7,7 +7,10 @@ import {
     guideAtPosition,
     guideInfo,
     guideLinks,
+    guideMessageKeys,
 } from "#lib/documentation-navigation.js";
+import { splitLocale } from "#lib/i18n/index.js";
+import { href, t } from "#lib/i18n/page.js";
 import { afterNavigate } from "$app/navigation";
 import { page } from "$app/state";
 
@@ -41,9 +44,13 @@ const links: { id: string; label: string; href: string }[] = $derived(
               label: heading.text,
               href: `${page.url.pathname}#${heading.id}`,
           }))
-        : guideLinks[area]
+        : guideLinks[area].map((link) => ({
+              id: link.id,
+              label: link.message ? t(link.message) : (link.name ?? link.id),
+              href: href(link.href),
+          }))
 );
-const navigationLabel = $derived(guideInfo[area].navigationLabel);
+const navigationLabel = $derived(t(guideMessageKeys(area).navigationLabel));
 let scrolledGuide = $state<string>();
 const selected = $derived(
     scrolledGuide ??
@@ -55,7 +62,7 @@ let sidebar = $state<HTMLElement>();
 $effect(() => {
     const pathname = page.url.pathname;
     scrolledGuide = undefined;
-    if (pathname !== guideInfo[area].path && area !== "documentation") return;
+    if (splitLocale(pathname).path !== guideInfo[area].path && area !== "documentation") return;
     const targets = links.flatMap(({ id }) => {
         const element = window.document.getElementById(id);
         return element ? [{ id, element }] : [];
@@ -99,15 +106,17 @@ $effect(() => {
     };
 });
 const currentLabel = $derived(
-    links.find((link) => link.id === selected)?.label ?? links[0]?.label ?? "Documentation"
+    links.find((link) => link.id === selected)?.label ??
+        links[0]?.label ??
+        t(guideMessageKeys("documentation").title)
 );
 </script>
 
 <svelte:window onkeydown={escapeMenu} onclick={dismiss} onfocusin={dismiss} onresize={resize} />
 {#if compact}
     <details class="compact-guide-nav nav-more" bind:this={menu} bind:open={open}>
-        <summary class="site-width type-ui" bind:this={trigger} aria-label={`${navigationLabel}: ${currentLabel}`} onclick={() => onopen?.()}>
-            <span>{area === "documentation" ? "On this page" : currentLabel}</span><Icon name="chevron" />
+        <summary class="site-width type-ui" bind:this={trigger} aria-label={t("documentation.currentSection", { navigation: navigationLabel, section: currentLabel })} onclick={() => onopen?.()}>
+            <span>{area === "documentation" ? t("documentation.onThisPage") : currentLabel}</span><Icon name="chevron" />
         </summary>
         <nav class="nav-more-links guide-menu-links" aria-label={navigationLabel}>
             {#each links as link}
@@ -117,7 +126,7 @@ const currentLabel = $derived(
     </details>
 {:else}
     <aside class="guide-sidebar" bind:this={sidebar}>
-        <p class="guide-sidebar-title type-ui">{area === "documentation" ? "On this page" : guideInfo[area].title}</p>
+        <p class="guide-sidebar-title type-ui">{area === "documentation" ? t("documentation.onThisPage") : t(guideMessageKeys(area).title)}</p>
         <nav aria-label={navigationLabel}>
             {#each links as link}
                 <a class="type-ui" href={link.href} aria-current={link.id === selected ? (link.href.includes("#") ? "location" : "page") : undefined}>{link.label}</a>

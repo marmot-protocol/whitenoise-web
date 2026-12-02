@@ -1,41 +1,33 @@
+/** Group names and repository descriptions are messages under `repositories` in guides. */
 export const repositoryGroups = [
     {
-        name: "Libraries",
+        key: "libraries",
         repositories: [
+            { key: "mdk", name: "MDK", href: "https://github.com/marmot-protocol/mdk" },
             {
-                name: "MDK",
-                description:
-                    "The Marmot Development Kit. Rust libraries for building messaging clients.",
-                href: "https://github.com/marmot-protocol/mdk",
-            },
-            {
+                key: "marmotTs",
                 name: "marmot-ts",
-                description: "The TypeScript implementation of Marmot.",
                 href: "https://github.com/marmot-protocol/marmot-ts",
             },
         ],
     },
     {
-        name: "Apps",
+        key: "apps",
         repositories: [
+            { key: "ios", name: "iOS", href: "https://github.com/marmot-protocol/whitenoise-ios" },
             {
-                name: "iOS",
-                description: "The native iPhone app, built in Swift.",
-                href: "https://github.com/marmot-protocol/whitenoise-ios",
-            },
-            {
+                key: "android",
                 name: "Android",
-                description: "The native Android app, built in Kotlin.",
                 href: "https://github.com/marmot-protocol/whitenoise-android",
             },
             {
+                key: "macos",
                 name: "macOS",
-                description: "The native Mac app, built in Swift.",
                 href: "https://github.com/marmot-protocol/whitenoise-mac",
             },
             {
+                key: "linux",
                 name: "Linux",
-                description: "The native Linux app, built in Odin.",
                 href: "https://github.com/marmot-protocol/whitenoise-linux",
             },
         ],

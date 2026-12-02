@@ -52,6 +52,10 @@ The current implementation and design-system reference supersede all historical 
 - Blog entries always have an image area. Missing/failed images use the canonical white logo on ink. Preserve published image colors. Articles have one muted, chevron “Back to blog” link at the top, underlined on hover only.
 - Long-form headings and body content use shared reading widths and spacing, including subsections. Preserve FAQ disclosures and the homepage `#faqs` anchor.
 
+## Languages
+
+The site is translated into the languages in `src/lib/i18n/locales.json`. Before changing English text in `src/lib/content`, `src/lib/i18n/messages/en` or guide titles, or touching any translation or localized screenshot, read `.agents/skills/website-translations/SKILL.md`: an English edit leaves its translations stale until they are updated, and `bun run i18n:check` fails CI on stale or malformed translations.
+
 ## Content and security boundaries
 
 - Signed Nostr content is untrusted input until signature, author, kind and request-filter validation succeeds. Preserve the signed source text and identifiers. Render blog Markdown only after sanitization; canary statements display signed text.

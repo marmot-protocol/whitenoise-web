@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Dokumentaatio",
+        "description": "White Noisen käyttöoppaat Androidille, iOS:lle ja Linuxille sekä ohjeet asetuksiin ja yhdistettyihin agentteihin."
+    },
+    "hub": {
+        "heading": "Oppaat",
+        "platform": "Alusta",
+        "allPlatforms": "Kaikki alustat",
+        "search": "Etsi opasta",
+        "results": {
+            "one": "{count} opas",
+            "other": "{count} opasta"
+        },
+        "noResults": "Kokeile lyhyempää hakua tai valitse Kaikki alustat.",
+        "noSectionResults": "Tässä osiossa ei ole hakua vastaavia oppaita.",
+        "moreResults": "Lisää tuloksia",
+        "searchLoading": "Ladataan kokotekstihakua",
+        "searchReady": "Kokotekstihaku on valmis.",
+        "searchError": "Haku kattaa otsikot ja yhteenvedot. Kokotekstihaku ei ole käytettävissä.",
+        "searchRetry": "Yritä kokotekstihakua uudelleen",
+        "compatibility": "Versiot ja yhteensopivuus",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} ({platform})",
+        "navigation": "Oppaan navigointi",
+        "allGuides": "Kaikki oppaat",
+        "platform": "Oppaan alusta",
+        "readFor": "Lue {platform}-ohje",
+        "contents": "Sivun sisältö",
+        "iosCaptures": "Kuvissa näkyy paikallisesti käännettyjä sovellusversioita iOS-simulaattorissa. Kuvat eivät osoita sovelluksen kelpoisuutta App Storeen. Osa iOS-oppaiden kuvista on vanhempia kuin katselmoitu lähdekoodi. Katso {link}.",
+        "iosCapturesLink": "iPhone-kuvakaappausten tiedot ja rajoitukset",
+        "iosNoCaptures": "Tässä oppaassa ei vielä ole iOS-kuvakaappauksia.",
+        "continueReading": "Jatka lukemista",
+        "previous": "Edellinen: {title}",
+        "next": "Seuraava: {title}"
+    }
+}

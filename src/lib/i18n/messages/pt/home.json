@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "title": "White Noise | Conversas privadas sem número de telefone",
+        "description": "Mensagens, fotos e mensagens de voz com criptografia de ponta a ponta, entre duas pessoas ou em grupo. O White Noise é gratuito e tem código aberto. Você não precisa de número de telefone nem de e-mail."
+    },
+    "schema": {
+        "description": "Um app de mensagens privado e de código aberto para conversas diretas, grupos e agentes conectados. Conversas com criptografia de ponta a ponta. Você não precisa de número de telefone nem de e-mail."
+    },
+    "hero": {
+        "tagline": "Converse em particular. Sem número de telefone.",
+        "lead": "Envie mensagem para uma pessoa ou inicie uma conversa em grupo. Você não precisa de e-mail.",
+        "download": "Baixar",
+        "firstChat": "Veja como iniciar uma conversa",
+        "note": "Gratuito, de código aberto e sem anúncios."
+    },
+    "demo": {
+        "heading": "Veja como o app funciona",
+        "description": "Leia em inglês uma mensagem recebida em espanhol. Depois, escreva uma resposta em inglês e envie em espanhol.",
+        "play": "Assistir à demonstração no Android",
+        "failed": "Não foi possível reproduzir a demonstração.",
+        "openVideo": "Abrir o vídeo",
+        "setup": "Configure o Offline Translator",
+        "transcriptTitle": "Ler a transcrição",
+        "transcript": {
+            "translate": "Toque e segure a mensagem em espanhol da Elena e toque em Traduzir. A tradução é “See you at seven at the west gate?” (Nos vemos às sete na entrada oeste?).",
+            "reply": "Digite “I have the tickets.” (Estou com os ingressos.) Feche o teclado, abra o menu de anexos e toque em Traduzir.",
+            "send": "Confira a prévia em espanhol, “Tengo las entradas.” Toque em Enviar para mandar a resposta em espanhol na conversa."
+        },
+        "videoLabel": "Demonstração de tradução do White Noise no Android"
+    },
+    "features": {
+        "privateMessages": {
+            "title": "Mensagens privadas.\nGrupos privados.",
+            "description": "Compartilhe mensagens, fotos, mensagens de voz e arquivos com uma pessoa ou com o grupo inteiro. O conteúdo é criptografado de ponta a ponta antes de sair do seu celular. Assim, só quem participa da conversa pode ler o que você compartilha.",
+            "link": "Por que a privacidade importa"
+        },
+        "profiles": {
+            "title": "Perfis separados\npara amigos e trabalho.",
+            "description": "Escolha um nome e comece a conversar. Use um perfil para os amigos e outro para o trabalho e alterne entre eles. Compartilhe cada perfil com um link ou código QR."
+        },
+        "agents": {
+            "title": "Envie mensagens para seu agente de IA.",
+            "description": "Dê ao seu agente a próxima tarefa ou veja o andamento do trabalho enquanto está longe do computador. Conecte Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi ou Goose rodando no seu Mac ou computador Linux. O agente aparece na lista de conversas como qualquer outro contato.",
+            "link": "Conecte seu agente"
+        },
+        "relays": {
+            "title": "Sem servidor central.",
+            "description": "Suas conversas não dependem dos servidores de uma única empresa. As mensagens passam por servidores independentes chamados relays. Uma conversa pode usar vários relays. Se um sair do ar, os outros continuam entregando mensagens. Você escolhe os relays. Quando troca de relays, o perfil e os contatos continuam sendo seus. Você pode até operar seu próprio relay."
+        },
+        "interoperability": {
+            "title": "Você tem liberdade para trocar de app.",
+            "description": "Seu perfil não fica preso ao nosso app. O White Noise usa o Marmot, um protocolo aberto de mensagens que qualquer desenvolvedor pode usar para criar apps que se comunicam com o White Noise.",
+            "link": "Explore o Marmot"
+        },
+        "openSource": {
+            "title": "Código aberto.\nPadrões abertos.",
+            "description": "Você mesmo pode conferir como o White Noise protege suas conversas. O código é público. Qualquer pessoa pode examiná-lo, ajudar a corrigir problemas ou usá-lo como base para outros projetos. A criptografia segue o MLS, um padrão aberto da internet para mensagens em grupo.",
+            "link": "Explore o código"
+        },
+        "community": {
+            "title": "Feito com\na comunidade.",
+            "description": "Ajude a melhorar o app que você usa. Conte o que achou confuso ou o que gostaria que funcionasse melhor, teste novas versões, traduza ou contribua com código e design. Você pode fazer a diferença sem saber programar.",
+            "link": "Participe"
+        }
+    },
+    "testimonials": {
+        "heading": "O que as pessoas estão dizendo",
+        "hint": "Role para o lado ou use as setas do teclado para navegar pelas citações.",
+        "source": "leia na fonte original",
+        "context": {
+            "guySwann": "Apresentador do Bitcoin Audible",
+            "gigazine": "Análise na prática",
+            "jurajBednar": "Criador do Third Ear"
+        }
+    },
+    "faq": {
+        "heading": "Algumas perguntas\nque você talvez tenha.",
+        "all": "Veja todas as perguntas"
+    }
+}

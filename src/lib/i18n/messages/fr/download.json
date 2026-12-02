@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "Télécharger",
+        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store ou sur Android depuis Zapstore, Google Play ou GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
+    },
+    "schema": {
+        "description": "Téléchargez White Noise, la messagerie privée pour iPhone et Android."
+    },
+    "intro": {
+        "title": "Télécharger White Noise",
+        "description": "Deux pressions suffisent pour créer un profil."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "Nécessite iOS 18 ou une version ultérieure."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Nécessite Android 11 ou une version ultérieure."
+        }
+    },
+    "stores": {
+        "githubRelease": "Version GitHub"
+    },
+    "setUp": "Installation sur {platform}",
+    "firstMessage": {
+        "heading": "Démarrer ou rejoindre une discussion",
+        "start": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de l’autre personne. Si elle doit installer White Noise, envoyez-lui le {link}.",
+        "downloadLink": "lien de téléchargement",
+        "join": "Si un proche vous a envoyé un lien de téléchargement, créez un profil et envoyez-lui le lien public de votre profil. Dans {settings}, touchez votre profil, puis {shareProfile} et {shareProfileUrl}. Lorsque son invitation apparaît dans {chats}, ouvrez-la et touchez {accept}.",
+        "app": {
+            "settings": "Paramètres",
+            "shareProfile": "Partager le profil (Partager et connecter sur Android)",
+            "shareProfileUrl": "Partager l’URL du profil",
+            "chats": "Discussions",
+            "accept": "Accepter"
+        },
+        "iphone": "Première discussion sur iPhone",
+        "android": "Première discussion sur Android",
+        "faq": "Voir toutes les questions"
+    }
+}

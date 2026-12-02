@@ -1,10 +1,11 @@
 <script lang="ts">
 import { onMount } from "svelte";
 import Icon from "#lib/components/system/Icon.svelte";
+import { t } from "#lib/i18n/page.js";
 
 let dark = $state(false);
 let ready = $state(false);
-const label = $derived(dark ? "Switch to light mode" : "Switch to dark mode");
+const label = $derived(dark ? t("theme.toLight") : t("theme.toDark"));
 
 onMount(() => {
     const theme = window.whiteNoiseTheme;

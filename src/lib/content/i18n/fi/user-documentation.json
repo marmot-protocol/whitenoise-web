@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Androidin asetukset",
+        "description": "Löydä White Noisen asetus Androidissa ja katso, mitä se muuttaa."
+    },
+    "settings/ios": {
+        "title": "iOS:n asetukset",
+        "description": "Löydä White Noisen asetus iPhonessa ja katso, mitä se muuttaa."
+    },
+    "settings/android/diagnostics": {
+        "title": "Androidin diagnostiikka ja paikalliset lokit",
+        "description": "Valitse, mitä diagnostiikkadataa White Noise Androidille jakaa, ja tarkastele, vie tai tyhjennä laitteellesi tallennettuja lokeja."
+    },
+    "settings/ios/diagnostics": {
+        "title": "iOS:n diagnostiikka ja paikalliset lokit",
+        "description": "Valitse, mitä diagnostiikkadataa White Noise iOS:lle jakaa, ja vie tai tyhjennä iPhonesi audit-lokit."
+    },
+    "settings/relays": {
+        "title": "Releet",
+        "description": "Miten releet vaikuttavat profiilisi julkaisemiseen, kutsujen vastaanottamiseen ja tukikeskusteluihin sekä miten niitä hallitaan Androidissa ja iOS:ssä."
+    },
+    "settings/identity": {
+        "title": "Henkilöllisyys, avaimet ja uloskirjautuminen",
+        "description": "Julkinen ja yksityinen avaimesi, miten ne viedään turvallisesti ja mitä uloskirjautuminen, tyhjennys, profiilin poistaminen ja sovelluksen tietojen tyhjentäminen poistavat Androidissa ja iOS:ssä."
+    },
+    "get-started/install/android": {
+        "title": "Asenna White Noise ja ota se käyttöön",
+        "description": "Asenna White Noise Androidille ja luo profiili."
+    },
+    "get-started/install/ios": {
+        "title": "Asenna White Noise ja ota se käyttöön",
+        "description": "Asenna White Noise iPhoneen ja luo profiili."
+    },
+    "get-started/first-message/android": {
+        "title": "Lähetä viesti",
+        "description": "Etsi joku ja aloita keskustelu White Noisessa Androidilla."
+    },
+    "get-started/first-message/ios": {
+        "title": "Lähetä viesti",
+        "description": "Etsi joku ja aloita keskustelu White Noisessa iPhonella."
+    },
+    "using/profiles/android": {
+        "title": "Profiilisi",
+        "description": "Muokkaa julkista profiiliasi, lisää kuva tai kansikuva, vaihda profiilia tai lisää profiileja ja jaa profiilisi Androidilla."
+    },
+    "using/profiles/ios": {
+        "title": "Profiilisi",
+        "description": "Muokkaa ja jaa profiilisi, vaihda profiilien välillä, kirjaudu ulos ja poista profiili iOS:llä."
+    },
+    "using/contacts/android": {
+        "title": "Yhteystiedot",
+        "description": "Etsi ihmisiä, hallitse yhteystietoja, lisää yksityisiä lempinimiä ja muistiinpanoja ja aseta henkilökohtaiset ilmoitukset Androidilla."
+    },
+    "using/contacts/ios": {
+        "title": "Yhteystiedot",
+        "description": "Etsi ihmisiä, aloita keskusteluja ja ryhmiä ja kutsu ystäviä White Noiseen iOS:llä."
+    },
+    "using/groups/android": {
+        "title": "Ryhmät",
+        "description": "Luo ryhmä, hallitse jäseniä ja asetuksia, poistu ryhmästä tai poista se ja palauta ryhmä, joka lakkaa synkronoimasta, Androidilla."
+    },
+    "using/groups/ios": {
+        "title": "Ryhmät",
+        "description": "Luo ryhmä, hallitse jäseniä ja asetuksia, poistu ryhmästä tai poista se ja palauta ryhmä, joka lakkaa synkronoimasta, iPhonella."
+    },
+    "using/messages/android": {
+        "title": "Viestit",
+        "description": "Aloita keskustelu, kirjoita ja lähetä viestejä sekä vastaa viesteihin, reagoi, muokkaa, välitä, valitse tai poista niitä."
+    },
+    "using/messages/ios": {
+        "title": "Viestit",
+        "description": "Lähetä tekstiä, sanele viesti ja käytä mukautettuja emojeja, tarroja, ääniviestejä ja kyselyjä iPhonella."
+    },
+    "using/media/android": {
+        "title": "Media ja lataukset",
+        "description": "Lähetä ja muokkaa kuvia, videoita, tiedostoja ja ääniviestejä, katso ja tallenna mediaa sekä hallitse latauksia."
+    },
+    "using/media/ios": {
+        "title": "Media ja lataukset",
+        "description": "Lähetä kuvia, videoita, ääniviestejä ja GIF-kuvia, katso ja tallenna mediaa sekä hallitse latauksia ja tallennustilaa iPhonella."
+    },
+    "using/notifications/android": {
+        "title": "Ilmoitukset",
+        "description": "Salli ilmoitukset, valitse push- tai paikallinen toimitus, piilota esikatselut ja tarkista Androidin asetukset, jotka viivästyttävät ilmoituksia."
+    },
+    "using/notifications/ios": {
+        "title": "Ilmoitukset",
+        "description": "Salli ilmoitukset, kytke päälle paikalliset ilmoitukset ja push-ilmoitukset sekä aseta lukitusnäytön esikatselut ja mainintailmoitukset iPhonella."
+    },
+    "using/recovery/android": {
+        "title": "Tilin varmuuskopiointi ja palautus",
+        "description": "Varmuuskopioi yksityinen avaimesi, kirjaudu ulos tai tyhjennä tili tältä Android-laitteelta."
+    },
+    "using/recovery/ios": {
+        "title": "Tilin varmuuskopiointi ja palautus",
+        "description": "Vie yksityinen avaimesi, kirjaudu sillä sisään, kirjaudu ulos tai poista profiili iPhonella."
+    },
+    "using/privacy/android": {
+        "title": "Yksityisyys- ja suojausasetukset",
+        "description": "Näytön suojaus, sovelluksen lukitus, estäminen, katoavat viestit ja diagnostiikka Androidilla."
+    },
+    "using/privacy/ios": {
+        "title": "Yksityisyys- ja suojausasetukset",
+        "description": "Sovellusvalitsimen yksityisyys, automaattinen lukitus, estäminen, ilmoitukset, linkkien esikatselut ja sovelluksen tietojen tyhjentäminen iPhonella."
+    },
+    "troubleshooting/access": {
+        "title": "Tilin käyttö",
+        "description": "Saa White Noise -henkilöllisyytesi takaisin käyttöön ja opi, mitä yksityinen avain voi palauttaa."
+    },
+    "troubleshooting/invitations": {
+        "title": "Kutsut",
+        "description": "Selvitä puuttuvia tai viivästyneitä kutsuja."
+    },
+    "troubleshooting/delivery": {
+        "title": "Viestien toimitus",
+        "description": "Tarkista, lähtikö viesti laitteeltasi ja saiko vastaanottaja sen."
+    },
+    "troubleshooting/notifications": {
+        "title": "Ilmoitukset",
+        "description": "Saa hälytykset uusista viesteistä, kun White Noise on taustalla."
+    },
+    "troubleshooting/media": {
+        "title": "Media ja tiedostot",
+        "description": "Lähetä ja avaa liitteitä ja käsittele muiden tiedostoja turvallisesti."
+    },
+    "troubleshooting/connection": {
+        "title": "Yhteys",
+        "description": "Yhdistä uudelleen releisiin, jotta viestit voivat lähteä ja saapua."
+    },
+    "troubleshooting/report-problem": {
+        "title": "Ilmoita ongelmasta",
+        "description": "Kerää tiedot, joita ylläpitäjät tarvitsevat, ja suojaa samalla yhteystietojesi yksityisyyttä."
+    },
+    "agents/access": {
+        "title": "Agentin käyttöoikeudet",
+        "description": "Päätä, kuka saa lähettää agentillesi viestejä ja mihin sillä on pääsy, ennen kuin asennat liittimen."
+    },
+    "agents/routing": {
+        "title": "Agentin reititys",
+        "description": "Varmista, että viesti päätyy oikealle ympäristölle, tilille, keskustelulle ja projektille."
+    },
+    "agents/files": {
+        "title": "Agentin tiedostot",
+        "description": "Jaa mediaa agentille turvallisesti ja varmista, että se käsiteltiin."
+    },
+    "agents/recovery": {
+        "title": "Palauta agentti",
+        "description": "Palauta keskeytynyt työ ja tarkista samalla aiemmat vaikutukset."
+    },
+    "agents/stop": {
+        "title": "Pysäytä agentti",
+        "description": "Valitse, miten pysäytät agentin, ja katso, mitä kukin tapa muuttaa."
+    },
+    "build/quickstart": {
+        "title": "Rakentamisen pikaopas",
+        "description": "Hae kiinnitetty MDK-commit ja aja pieni paikallinen tallennustestiryhmä."
+    },
+    "build/first-chat": {
+        "title": "Rakenna kahden hengen keskustelu",
+        "description": "Rakenna pieni Rust-ohjelma, jossa kaksi tiliä jakaa salatun ryhmän ja vaihtaa viestin paikallisen releen kautta."
+    },
+    "build/state-and-errors": {
+        "title": "Tila ja virheet",
+        "description": "Suojaa asiakasohjelman paikallinen tila, seuraa lähetys- ja vastaanottotilaa erikseen ja toivu virheistä turvallisesti."
+    },
+    "build/compatibility": {
+        "title": "Asiakasohjelmien yhteensopivuus",
+        "description": "Testaa ja kirjaa, mitkä Marmot-kulut toimivat tiettyjen asiakasohjelma- ja kirjastoversioiden välillä."
+    },
+    "build/contribute": {
+        "title": "Osallistu",
+        "description": "Valitse repositorio ja valmistele toistettava raportti, josta yksityiset tiedot on poistettu."
+    },
+    "compatibility": {
+        "title": "Yhteensopivuus",
+        "description": "Tarkista alustojen vaatimukset ja kirjatut varmennuksen lähtötasot."
+    },
+    "settings/android/translation": {
+        "title": "Viestien kääntäminen",
+        "description": "Asenna Offline Translator ja valitse käännöskielet."
+    },
+    "settings/android/dictation": {
+        "title": "Tekstin saneleminen",
+        "description": "Ota puheentunnistus käyttöön ja tarkista saneltu teksti ennen lähettämistä."
+    },
+    "using/profiles/linux": {
+        "title": "Profiilisi",
+        "description": "Muokkaa ja jaa julkista profiiliasi, vaihda Linux-tilejä tai lisää niitä ja erota uloskirjautuminen tilin poistamisesta."
+    },
+    "using/contacts/linux": {
+        "title": "Yhteystiedot",
+        "description": "Selaa ja jaa yhteystietoja, tallenna paikallisia lempinimiä, tuo tai vie CSV- ja JSON-tiedostoja sekä poista tai estä ihmisiä Linuxilla."
+    },
+    "using/groups/linux": {
+        "title": "Ryhmät",
+        "description": "Luo ryhmiä ja liity niihin Linuxissa, muokkaa ryhmän tietoja, kutsu jäseniä, hallitse ylläpitäjiä, aseta katoavat viestit ja poistu turvallisesti."
+    },
+    "using/messages/linux": {
+        "title": "Viestit",
+        "description": "Lähetä, vastaa, muokkaa, välitä, hae paikallisesta historiasta, vie luettavia keskusteluhistorioita ja poista viestejä Linuxissa."
+    },
+    "using/media/linux": {
+        "title": "Kuvat, tiedostot ja ääniviestit",
+        "description": "Lähetä tiedostoja ja ääninauhoituksia, esikatsele ja tallenna liitteitä, litteroi ääntä paikallisesti ja hallitse linkkien esikatseluja Linuxissa."
+    },
+    "using/notifications/linux": {
+        "title": "Ilmoitukset",
+        "description": "Aseta Linuxin työpöytäilmoitukset, esikatselun yksityisyys ja äänet, mykistä keskusteluja ja selvitä puuttuvia ilmoituksia."
+    },
+    "settings/linux": {
+        "title": "Linuxin asetukset",
+        "description": "Löydä Linuxin käynnistys-, ulkoasu-, ilmoitus-, verkko-, identiteetti-, tallennustila- ja yksityisyysasetukset sekä kunkin varmuuskopioinnin hallintalaitteen rajoitukset."
+    },
+    "settings/linux/diagnostics": {
+        "title": "Linuxin diagnostiikka ja paikalliset lokit",
+        "description": "Ymmärrä Linuxin diagnostiikan jakaminen, erillinen audit-lokien tallennin, tiedostojen poisto ja saatavilla olevien säilytystietojen rajat."
+    },
+    "get-started/install/linux": {
+        "title": "Asenna White Noise ja ota se käyttöön",
+        "description": "Valitse Linuxille AppImage, Flatpak tai siirrettävä tarball, luo laitteen holvi ja lisää paikallisen avaimen tai etäallekirjoittajan tili."
+    },
+    "get-started/first-message/linux": {
+        "title": "Lähetä viesti",
+        "description": "Tarkista releiden ja kutsuavainten valmius, aloita Linux-keskustelu yhteystiedoista tai luo ryhmä, lähetä viesti ja vastaa kutsuihin."
+    },
+    "using/recovery/linux": {
+        "title": "Tilin varmuuskopiointi ja palautus",
+        "description": "Varmuuskopioi paikalliset identiteetit tai etäallekirjoittajat erillään Linuxin asetuksista ja ymmärrä, mitä salasanan menetys, uloskirjautuminen ja poistaminen voivat hävittää."
+    },
+    "using/privacy/linux": {
+        "title": "Yksityisyyden hallinta",
+        "description": "Käytä Linuxin holvin lukitusta, linkki- ja karttavalintoja, ilmoitusten esikatseluja, yhteystietojen estoa ja välityspalvelinasetuksia olettamatta koko kansion salausta."
+    }
+}

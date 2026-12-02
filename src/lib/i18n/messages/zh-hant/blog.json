@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "部落格",
+        "description": "White Noise 團隊關於安全通訊、隱私及 Nostr 協定的最新消息與文章。"
+    },
+    "name": "White Noise 部落格",
+    "schemaDescription": "專案動態，以及關於安全通訊、隱私和 Marmot 協定的文章。",
+    "empty": {
+        "heading": "暫時沒有文章。",
+        "text": "目前無法從網路取得文章。你可以稍後再來，或先瀏覽開發者指南和程式碼存放庫。"
+    },
+    "post": {
+        "back": "返回部落格",
+        "published": "發布於 {date}",
+        "description": "在 White Noise 部落格閱讀〈{title}〉"
+    }
+}

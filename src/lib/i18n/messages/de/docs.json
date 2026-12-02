@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Dokumentation",
+        "description": "Anleitungen zu White Noise auf Android, iOS und Linux sowie Hilfe zu Einstellungen und verbundenen Agenten."
+    },
+    "hub": {
+        "heading": "Anleitungen",
+        "platform": "Plattform",
+        "allPlatforms": "Alle Plattformen",
+        "search": "Anleitung suchen",
+        "results": {
+            "one": "{count} Anleitung",
+            "other": "{count} Anleitungen"
+        },
+        "noResults": "Versuch es mit einem kürzeren Suchbegriff oder wähle „Alle Plattformen“.",
+        "noSectionResults": "Keine passenden Anleitungen in diesem Abschnitt.",
+        "moreResults": "Weitere Ergebnisse",
+        "searchLoading": "Volltextsuche wird geladen",
+        "searchReady": "Volltextsuche ist bereit.",
+        "searchError": "Die Volltextsuche ist nicht verfügbar. Gesucht wird in Titeln und Kurzbeschreibungen.",
+        "searchRetry": "Volltextsuche erneut laden",
+        "compatibility": "Versionen und Kompatibilität",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} unter {platform}",
+        "navigation": "Navigation der Anleitung",
+        "allGuides": "Alle Anleitungen",
+        "platform": "Plattform der Anleitung",
+        "readFor": "Diese Anleitung für {platform} lesen",
+        "contents": "Inhalt dieser Seite",
+        "iosCaptures": "Die Bilder zeigen lokale Builds im iOS-Simulator und dienen nicht als Nachweis der Eignung für den App Store. Einige Bilder in den iOS-Anleitungen stammen aus einem älteren Stand als der geprüfte Quellcode. Siehe {link}.",
+        "iosCapturesLink": "Details und Einschränkungen der iPhone-Aufnahmen",
+        "iosNoCaptures": "Für diese Anleitung gibt es noch keine iOS-Screenshots.",
+        "continueReading": "Weiterlesen",
+        "previous": "Zurück: {title}",
+        "next": "Weiter: {title}"
+    }
+}

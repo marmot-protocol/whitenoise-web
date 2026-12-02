@@ -1,0 +1,118 @@
+{
+    "meta": {
+        "title": "Questions fréquentes",
+        "description": "Réponses à vos questions sur les premiers pas avec White Noise, la vie privée, l’identité, les groupes, les relais et les agents connectés."
+    },
+    "intro": {
+        "title": "Questions fréquentes.",
+        "description": "Premiers pas, vie privée, groupes, relais et connexion de votre propre agent IA."
+    },
+    "groups": {
+        "gettingStarted": {
+            "title": "Premiers pas",
+            "items": {
+                "free": {
+                    "question": "White Noise est-il gratuit ?",
+                    "answer": "Oui. L’application est utilisable gratuitement et c’est aussi un logiciel libre et open source. Tout le monde peut donc lire, modifier et partager son code. Les applications White Noise sont sous licence AGPL-3.0. Le protocole Marmot et la bibliothèque MDK, sur lesquels reposent d’autres applications, utilisent la licence permissive MIT."
+                },
+                "funding": {
+                    "question": "Qui finance White Noise ?",
+                    "answer": "White Noise bénéficie du soutien de l’Internet Privacy Foundation, un organisme à but non lucratif, ainsi que d’OpenSats, de la Human Rights Foundation et d’And Other Stuff. Le projet accepte aussi les dons. L’application n’affiche aucune publicité et l’IPF ne vend pas de données personnelles.",
+                    "link": "Soutenir le projet"
+                },
+                "devices": {
+                    "question": "Quels appareils puis-je utiliser ?",
+                    "answer": "White Noise est disponible sur l’App Store pour iPhone, ainsi que sur Android. Nous recommandons Zapstore pour Android. L’application est également disponible sur Google Play et GitHub.",
+                    "link": "Voir les options de téléchargement"
+                },
+                "startChat": {
+                    "question": "Comment démarrer ou rejoindre une discussion ?",
+                    "answer": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de l’autre personne. Si un proche vous a envoyé un lien de téléchargement, configurez White Noise et envoyez-lui le lien public de votre profil. Ouvrez son invitation dans Discussions et touchez Accepter.",
+                    "link": "Voir comment démarrer une discussion"
+                },
+                "missingInvitation": {
+                    "question": "Que faire si je n’ai pas reçu mon invitation ?",
+                    "answer": "Ouvrez White Noise quand vous êtes en ligne et regardez dans Discussions. Si vous n’y voyez pas l’invitation, donnez à l’expéditeur le lien public de votre profil pour qu’il puisse vérifier qu’il a invité le bon profil. Si vous utilisez le même profil sur un autre appareil ou dans une application compatible, vérifiez aussi de ce côté.",
+                    "link": "Résoudre un problème d’invitation"
+                },
+                "nostrAccount": {
+                    "question": "Ai-je besoin d’un compte Nostr ?",
+                    "answer": "Non. Vous pouvez créer un profil directement dans White Noise. Si vous avez déjà un compte Nostr, vous pouvez vous connecter avec ce compte. Vos discussions restent dans les autres applications où elles ont eu lieu. Communiquez le lien public de votre profil à vos contacts et gardez secrète votre clé privée de connexion."
+                },
+                "multipleDevices": {
+                    "question": "Puis-je utiliser la même identité sur plusieurs appareils ?",
+                    "answer": "Vous pouvez vous connecter sur un autre téléphone avec la même clé privée et y retrouver votre profil. Les discussions et l’appartenance aux groupes restent sur l’appareil où elles ont commencé. Les membres doivent donc vous inviter de nouveau sur le nouvel appareil. La synchronisation des discussions entre appareils liés est en cours de développement dans le protocole Marmot.",
+                    "link": "En savoir plus sur la prise en charge de plusieurs appareils"
+                }
+            }
+        },
+        "privacyAndIdentity": {
+            "title": "Confidentialité et identité",
+            "items": {
+                "readers": {
+                    "question": "Qui peut lire mes messages ?",
+                    "answer": "Seuls les participants à la discussion. Les messages, photos et fichiers sont chiffrés de bout en bout sur l’appareil de l’expéditeur et déchiffrés sur celui de chaque participant. Les relais et les serveurs de médias qui les acheminent ne détiennent que des copies chiffrées. Les participants peuvent toujours copier ou partager ce qu’ils reçoivent. Un agent IA présent dans la discussion peut transmettre les messages au fournisseur de son modèle. Toute personne ayant accès à votre appareil déverrouillé ou compromis pourrait y lire les messages."
+                },
+                "visibility": {
+                    "question": "Que peuvent voir les autres à mon sujet ?",
+                    "answer": "Le nom, la photo et la biographie de votre profil sont publics. Choisissez des informations que vous souhaitez rendre publiques. Un pseudonyme suffit. White Noise ne vous demande jamais votre numéro de téléphone ni votre adresse e-mail et ne peut donc les montrer à personne. Les exploitants de relais peuvent voir des informations réseau telles que votre adresse IP. Ce que vous partagez dans les discussions peut aussi révéler des informations à votre sujet."
+                },
+                "storage": {
+                    "question": "Où sont stockés mes messages et mes fichiers ?",
+                    "answer": "Les données de discussion sont stockées sur votre appareil. Des relais indépendants stockent et transmettent aussi les événements de message chiffrés. Leurs règles de conservation varient. Les médias partagés dans une discussion chiffrée sont eux-mêmes chiffrés avant leur envoi aux serveurs de médias. Les informations publiques du profil et les photos de profil sont accessibles à tous. Des copies peuvent subsister sur des serveurs indépendants.",
+                    "link": "Lire la politique de confidentialité"
+                },
+                "lostKey": {
+                    "question": "Que se passe-t-il si je perds mon téléphone ou ma clé privée ?",
+                    "answer": "Sauvegardez votre clé privée (nsec) avant de changer de téléphone ou de le perdre. Elle vous permet de vous reconnecter avec votre profil. Vous seul détenez cette clé et White Noise ne peut pas la récupérer pour vous. La clé vous redonne accès à votre profil. L’historique des discussions reste sur l’ancien appareil, alors demandez aux membres des groupes de vous inviter de nouveau. Si vous vous faites voler votre téléphone ou votre clé, prévenez vos contacts par un autre moyen et cessez d’utiliser ce profil."
+                },
+                "dataCollection": {
+                    "question": "Quelles informations White Noise collecte-t-il ?",
+                    "answer": "Le partage des données d’utilisation et de télémétrie est désactivé par défaut. Si vous l’activez, les statistiques d’utilisation transmettent des événements prédéfinis et des valeurs regroupées par catégories. La télémétrie comprend des mesures de performance, un identifiant d’installation réinitialisable, des informations sur l’application et l’appareil, ainsi que les adresses des relais. Aucun de ces flux ne comprend le contenu des messages, les contacts ou les identifiants de compte ou de groupe. Le partage des journaux de diagnostic des groupes fait l’objet d’un choix distinct. Ces journaux contiennent des identifiants de groupe et de message. Sur iOS et Android, l’activation du partage des journaux envoie automatiquement à l’IPF ceux qui remplissent les conditions de partage. Les notifications push, les profils publics et les services connectés ont leurs propres flux de données, décrits dans la politique de confidentialité.",
+                    "link": "Voir quelles données sont partagées et quand"
+                }
+            }
+        },
+        "groupsAndNetwork": {
+            "title": "Groupes et réseau",
+            "items": {
+                "relay": {
+                    "question": "Qu’est-ce qu’un relais ?",
+                    "answer": "Un relais est un serveur qui reçoit, stocke et transmet des messages sur le réseau Nostr. White Noise chiffre le contenu des discussions avant de l’envoyer aux relais. Un exploitant de relais ne peut pas lire les messages chiffrés, mais peut voir des informations sur la connexion, comme votre adresse IP."
+                },
+                "relayOffline": {
+                    "question": "Que se passe-t-il si un relais devient indisponible ?",
+                    "answer": "Marmot permet d’acheminer les messages via plusieurs relais. Une discussion ne dépend donc pas d’un seul serveur. Les autres relais accessibles que les participants ont en commun peuvent continuer à acheminer des messages. L’acheminement peut toutefois être retardé si les participants ne peuvent pas atteindre un relais adapté ou perdent leur connexion Internet."
+                },
+                "chooseRelays": {
+                    "question": "Puis-je choisir mes relais ou en exploiter un moi-même ?",
+                    "answer": "Oui. White Noise vous permet de configurer vos relais et vous pouvez exploiter votre propre relais Nostr compatible. Les participants à une discussion ont besoin d’un moyen commun pour échanger des messages. Les relais choisis doivent donc convenir au groupe. Exploiter votre propre relais vous donne la maîtrise de ce serveur. Les copies conservées ailleurs vous échappent.",
+                    "link": "Changer de relais"
+                },
+                "connection": {
+                    "question": "Que faire si je n’arrive pas à me connecter ?",
+                    "answer": "Vérifiez d’abord que votre téléphone est connecté à Internet, puis suivez le guide de connexion. Une discussion peut utiliser plusieurs relais et se poursuivre lorsqu’un serveur est injoignable. White Noise a toutefois besoin d’une connexion Internet fonctionnelle et ne peut pas garantir la connectivité.",
+                    "link": "Résoudre un problème de connexion"
+                },
+                "admins": {
+                    "question": "Que peuvent faire les administrateurs d’un groupe ?",
+                    "answer": "Les administrateurs gèrent les membres du groupe. Ils peuvent notamment en ajouter et en retirer conformément aux règles du groupe. Une fois le retrait pris en compte dans l’état de chiffrement du groupe, le membre retiré ne peut plus déchiffrer les nouveaux messages avec ses anciennes clés. Le retrait n’efface pas les messages déjà reçus, enregistrés ou partagés par cette personne."
+                }
+            }
+        },
+        "agents": {
+            "title": "Agents",
+            "items": {
+                "supportedAgents": {
+                    "question": "Quels agents puis-je connecter ?",
+                    "answer": "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi et Goose. Votre agent continue à fonctionner sur votre Mac ou votre ordinateur Linux avec ses outils et comptes habituels. Vous lui écrivez depuis White Noise sur votre téléphone. Collez les instructions de configuration dans votre agent, approuvez l’installation, puis ajoutez sa clé publique dans Nouveau message. Le guide de configuration indique quels comptes peuvent lui écrire.",
+                    "link": "Connecter votre agent"
+                },
+                "agentEncryption": {
+                    "question": "Que protège le chiffrement quand j’écris à un agent ?",
+                    "answer": "Il empêche les relais d’acheminement de lire les messages échangés entre White Noise et le connecteur de l’agent. L’agent reçoit le message pour pouvoir répondre. Le fournisseur de son modèle, ses outils et ses paramètres de journalisation déterminent ce qui se passe ensuite. Connecter un agent via White Noise ne fait pas tourner un modèle distant en local."
+                }
+            }
+        }
+    }
+}

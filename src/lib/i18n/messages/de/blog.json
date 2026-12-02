@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog",
+        "description": "Aktuelle Meldungen und Artikel vom White-Noise-Team über sichere Kommunikation, Datenschutz und das Nostr-Protokoll."
+    },
+    "name": "White-Noise-Blog",
+    "schemaDescription": "Neuigkeiten zum Projekt und Artikel über sichere Kommunikation, Datenschutz und das Marmot-Protokoll.",
+    "empty": {
+        "heading": "Ein ruhiger Moment.",
+        "text": "Zurzeit sind keine Artikel aus dem Netzwerk verfügbar. Schau später wieder vorbei oder sieh dir die Anleitungen für Entwickler und die Repositories an."
+    },
+    "post": {
+        "back": "Zurück zum Blog",
+        "published": "Veröffentlicht am {date}",
+        "description": "Lies {title} im White-Noise-Blog"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "title": "Contribute and donate",
+        "description": "Help build White Noise. Contribute code, design, translations, feedback, or financial support."
+    },
+    "schema": {
+        "name": "Contribute to White Noise",
+        "description": "Help improve White Noise through code, design, testing, translation, or donations."
+    },
+    "intro": {
+        "title": "Good things are built together.",
+        "description": "White Noise is open source and backed by a nonprofit. Write code, test releases, translate the app or donate."
+    },
+    "ways": {
+        "build": {
+            "title": "Build with us.",
+            "description": "Fix an app bug, improve the Marmot libraries, or build your own app that works with White Noise.",
+            "link": "For developers"
+        },
+        "community": {
+            "title": "Join the community.",
+            "description": "Test a release, share feedback, translate the app, or help with design and writing. No coding needed.",
+            "link": "Join on Signal"
+        }
+    },
+    "donate": {
+        "label": "Support White Noise",
+        "heading": "Support the work.",
+        "text": "Donations go to the Internet Privacy Foundation, the nonprofit behind White Noise. They pay for writing and reviewing code, testing releases, fixing bugs and making the app easier to use.",
+        "action": "Donate"
+    }
+}

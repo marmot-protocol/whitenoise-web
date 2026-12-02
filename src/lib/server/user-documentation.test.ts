@@ -1,25 +1,30 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import captures from "../content/documentation-captures.json";
 import screenCoverage from "../content/documentation-screens.json";
 import { pageMarkdown } from "./agent-markdown";
 import { documentationIndex, documentationPage, documentationPages } from "./user-documentation";
 
 describe("user documentation registry", () => {
-    it("gives each inventoried screen a working guide and section", () => {
+    it("gives each inventoried screen a working guide and section", async () => {
         const seen = new Set<string>();
+        const guides = new Map<string, Awaited<ReturnType<typeof documentationPage>>>();
         for (const screen of screenCoverage.screens) {
             const key = `${screen.platform}:${screen.id}`;
             expect(seen.has(key), key).toBe(false);
             seen.add(key);
             const [route, anchor] = screen.guide.split("#");
-            const page = documentationPage(route.replace("/docs/", ""));
+            const page =
+                guides.get(route) ?? (await documentationPage(route.replace("/docs/", "")));
+            guides.set(route, page);
             expect(page, key).toBeTruthy();
             expect([screen.platform, "shared"], key).toContain(page.platform);
             if (!["text", "delegated"].includes(screen.visual)) {
                 expect(
-                    page.captures.map((capture) => capture.id),
+                    captures.find((capture) => capture.id === screen.visual)?.guides,
                     key
-                ).toContain(screen.visual);
+                ).toContain(page.slug);
+                expect(page.hasCaptures, key).toBe(true);
             }
             expect(
                 page.headings.map((heading) => heading.id),
@@ -43,9 +48,9 @@ describe("user documentation registry", () => {
         }
     });
 
-    it("preserves consequences and platform instructions in readable exports", () => {
+    it("preserves consequences and platform instructions in readable exports", async () => {
         for (const page of documentationPages) {
-            const rendered = documentationPage(page.slug);
+            const rendered = await documentationPage(page.slug);
             const markdown = pageMarkdown(
                 `<main><h1>${page.title}</h1>${rendered.html}</main>`,
                 new URL(`https://www.whitenoise.chat/docs/${page.slug}`)
@@ -66,8 +71,8 @@ describe("user documentation registry", () => {
         }
     });
 
-    it("preserves wipe consequences before destructive instructions in agent exports", () => {
-        const document = documentationPage("settings/identity");
+    it("preserves wipe consequences before destructive instructions in agent exports", async () => {
+        const document = await documentationPage("settings/identity");
         const markdown = pageMarkdown(
             `<main><h1>${document.title}</h1>${document.html}</main>`,
             new URL("https://www.whitenoise.chat/docs/settings/identity")
@@ -82,12 +87,12 @@ describe("user documentation registry", () => {
         );
     });
 
-    it("explains encrypted-backup import limits before destructive recovery steps", () => {
+    it("explains encrypted-backup import limits before destructive recovery steps", async () => {
         for (const [slug, destructiveSection] of [
             ["using/recovery/android", "## Sign out and wipe"],
             ["using/recovery/ios", "## Delete a profile"],
         ]) {
-            const document = documentationPage(slug);
+            const document = await documentationPage(slug);
             const markdown = pageMarkdown(
                 `<main><h1>${document.title}</h1>${document.html}</main>`,
                 new URL(`https://www.whitenoise.chat/docs/${slug}`)
@@ -102,8 +107,8 @@ describe("user documentation registry", () => {
         }
     });
 
-    it("keeps a usable-key requirement before iOS erasure in text exports", () => {
-        const document = documentationPage("using/privacy/ios");
+    it("keeps a usable-key requirement before iOS erasure in text exports", async () => {
+        const document = await documentationPage("using/privacy/ios");
         const markdown = pageMarkdown(
             `<main><h1>${document.title}</h1>${document.html}</main>`,
             new URL("https://www.whitenoise.chat/docs/using/privacy/ios")
@@ -131,29 +136,29 @@ describe("user documentation registry", () => {
         expect(settings).toContain("confirm that you can recover each key");
     });
 
-    it("illustrates Android account-entry stages without website download screenshots", () => {
-        const android = documentationPage("get-started/install/android");
+    it("illustrates Android account-entry stages without website download screenshots", async () => {
+        const android = await documentationPage("get-started/install/android");
         for (const image of ["welcome", "sign-up", "sign-in", "setup-checklist", "setup-ready"])
             expect(android.html).toContain(`/docs/android/${image}.svg`);
         for (const platform of ["android", "ios"]) {
-            expect(documentationPage(`get-started/install/${platform}`).html).not.toMatch(
+            expect((await documentationPage(`get-started/install/${platform}`)).html).not.toMatch(
                 /(?:android-download|ios-download|zapstore-download)\.svg/
             );
         }
-        expect(documentationPage("using/profiles/android").html).toContain(
+        expect((await documentationPage("using/profiles/android")).html).toContain(
             "/docs/android/add-profile.svg"
         );
     });
 
-    it("continues onboarding on the same platform through message and backup guides", () => {
+    it("continues onboarding on the same platform through message and backup guides", async () => {
         for (const platform of ["android", "ios", "linux"]) {
-            expect(documentationPage(`get-started/install/${platform}`).next?.url).toBe(
+            expect((await documentationPage(`get-started/install/${platform}`)).next?.url).toBe(
                 `/docs/get-started/first-message/${platform}`
             );
-            expect(documentationPage(`get-started/first-message/${platform}`).next?.url).toBe(
-                `/docs/using/recovery/${platform}`
-            );
-            expect(documentationPage(`using/recovery/${platform}`).previous?.url).toBe(
+            expect(
+                (await documentationPage(`get-started/first-message/${platform}`)).next?.url
+            ).toBe(`/docs/using/recovery/${platform}`);
+            expect((await documentationPage(`using/recovery/${platform}`)).previous?.url).toBe(
                 `/docs/get-started/first-message/${platform}`
             );
         }
@@ -185,10 +190,10 @@ describe("user documentation registry", () => {
         for (const page of documentationIndex()) expect(routes).toContain(page.url);
     });
 
-    it("switches the same task rather than sending readers to a platform homepage", () => {
+    it("switches the same task rather than sending readers to a platform homepage", async () => {
         for (const platform of ["android", "ios", "linux"]) {
             expect(
-                documentationPage(`get-started/first-message/${platform}`).platforms.map(
+                (await documentationPage(`get-started/first-message/${platform}`)).platforms.map(
                     (variant) => variant.url
                 )
             ).toEqual([
@@ -197,20 +202,22 @@ describe("user documentation registry", () => {
                 "/docs/get-started/first-message/linux",
             ]);
         }
-        expect(documentationPage("compatibility").platforms).toEqual([]);
+        expect((await documentationPage("compatibility")).platforms).toEqual([]);
         expect(
-            documentationPage("settings/android/translation").platforms.map(
+            (await documentationPage("settings/android/translation")).platforms.map(
                 (variant) => variant.platform
             )
         ).toEqual(["android"]);
     });
 
-    it("rejects unknown and traversal-like documentation paths", () => {
-        expect(() => documentationPage("unknown")).toThrow();
-        expect(() => documentationPage("../settings/android")).toThrow();
+    it("rejects unknown and traversal-like documentation paths", async () => {
+        await expect(documentationPage("unknown")).rejects.toMatchObject({ status: 404 });
+        await expect(documentationPage("../settings/android")).rejects.toMatchObject({
+            status: 404,
+        });
     });
 
-    it("keeps every in-site documentation link and anchor resolvable", () => {
+    it("keeps every in-site documentation link and anchor resolvable", async () => {
         for (const page of documentationPages) {
             for (const match of page.markdown.matchAll(/\]\((\/docs\/[^)\s]+)\)/g)) {
                 const [path, hash] = match[1].split("#");
@@ -221,7 +228,7 @@ describe("user documentation registry", () => {
                     ).toBeGreaterThan(0);
                     continue;
                 }
-                const target = documentationPage(path.slice("/docs/".length));
+                const target = await documentationPage(path.slice("/docs/".length));
                 if (hash) expect(target.headings.some((heading) => heading.id === hash)).toBe(true);
             }
         }

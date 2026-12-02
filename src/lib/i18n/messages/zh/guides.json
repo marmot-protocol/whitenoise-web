@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "复制并粘贴到 {name}",
+        "label": "{name} 设置提示词",
+        "text": "{name} 设置提示词正文"
+    },
+    "furtherGuides": {
+        "heading": "更多指南",
+        "agents": {
+            "access": "权限与访问",
+            "routing": "对话与项目",
+            "files": "文件与附件",
+            "recovery": "恢复中断的工作",
+            "stop": "停止智能体"
+        },
+        "builders": {
+            "firstChat": "构建双人聊天",
+            "quickstart": "在本地检查源码",
+            "stateAndErrors": "状态与错误",
+            "compatibility": "检查兼容性",
+            "contribute": "提交改动"
+        }
+    },
+    "repositories": {
+        "heading": "代码仓库",
+        "groups": {
+            "libraries": "库",
+            "apps": "应用"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit，一组用于构建消息客户端的 Rust 库。",
+            "marmotTs": "Marmot 的 TypeScript 实现。",
+            "ios": "用 Swift 构建的原生 iPhone 应用。",
+            "android": "用 Kotlin 构建的原生 Android 应用。",
+            "macos": "用 Swift 构建的原生 Mac 应用。",
+            "linux": "用 Odin 构建的原生 Linux 应用。"
+        }
+    }
+}

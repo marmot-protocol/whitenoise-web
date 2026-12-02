@@ -1,8 +1,9 @@
-import { error } from "@sveltejs/kit";
 import baseline from "#lib/content/documentation-baseline.json";
 import captures from "#lib/content/documentation-captures.json";
 import content from "#lib/content/user-documentation.json";
-import { renderDocumentation } from "./docs-markdown";
+import { DEFAULT_LOCALE, type Locale } from "#lib/i18n/index.js";
+import { renderLocalizedMarkdown, translatedMarkdown } from "./localized-content";
+import { pageError } from "./messages.js";
 
 export type Platform = "android" | "ios" | "linux" | "shared";
 export type DocumentationPage = {
@@ -27,6 +28,26 @@ export const documentationPages: DocumentationPage[] = (
     markdown: markdownSources[`/src/lib/content/docs/${page.slug}.md`] as string,
 }));
 const bySlug = new Map(documentationPages.map((page) => [page.slug, page]));
+
+// Translated titles and descriptions: i18n/<locale>/user-documentation.json maps slug to text.
+const registryTranslations = import.meta.glob<
+    Record<string, { title: string; description: string }>
+>("/src/lib/content/i18n/*/user-documentation.json", { import: "default", eager: true });
+
+/** A guide's title and description in `locale`, falling back to English. */
+export function localizedGuideText(slug: string, locale: Locale) {
+    const page = bySlug.get(slug);
+    const translated =
+        locale === DEFAULT_LOCALE
+            ? undefined
+            : registryTranslations[`/src/lib/content/i18n/${locale}/user-documentation.json`]?.[
+                  slug
+              ];
+    return {
+        title: translated?.title || page?.title || slug,
+        description: translated?.description || page?.description || "",
+    };
+}
 const platformLabels = { android: "Android", ios: "iOS", linux: "Linux", shared: "All platforms" };
 export function documentationApplicability(page: Pick<DocumentationPage, "category" | "platform">) {
     if (page.category === "agents") return baseline.connector;
@@ -47,15 +68,16 @@ const pageIndex = documentationPages.map(({ markdown, ...page }) => ({
     evidence: documentationEvidence(page),
 }));
 
-export function documentationIndex() {
-    return pageIndex;
+export function documentationIndex(locale: Locale = DEFAULT_LOCALE) {
+    if (locale === DEFAULT_LOCALE) return pageIndex;
+    return pageIndex.map((page) => ({ ...page, ...localizedGuideText(page.slug, locale) }));
 }
 
-export function documentationPage(slug: string) {
+export async function documentationPage(slug: string, locale: Locale = DEFAULT_LOCALE) {
     const page = bySlug.get(slug);
-    if (!page) error(404, "Documentation not found");
+    if (!page) pageError(404, "documentationNotFound");
     const { markdown, ...metadata } = page;
-    const rendered = renderDocumentation(markdown);
+    const rendered = await renderLocalizedMarkdown(locale, `docs/${slug}.md`, markdown);
     const platforms =
         page.platform === "shared"
             ? []
@@ -90,16 +112,34 @@ export function documentationPage(slug: string) {
     const position = sequence.indexOf(slug);
     const readingLink = (target: string | undefined) => {
         const item = target ? bySlug.get(target) : undefined;
-        return item ? { title: item.title, url: `/docs/${item.slug}` } : null;
+        return item
+            ? { title: localizedGuideText(item.slug, locale).title, url: `/docs/${item.slug}` }
+            : null;
     };
     return {
         ...metadata,
+        ...localizedGuideText(slug, locale),
+        translated: rendered.translated,
         previous: readingLink(position > 0 ? sequence[position - 1] : undefined),
         next: readingLink(position >= 0 ? sequence[position + 1] : undefined),
         checkedAt: baseline.checkedAt,
         html: rendered.html,
         headings: rendered.headings,
-        captures: captures.filter((capture) => capture.guides.includes(page.slug)),
+        hasCaptures: captures.some((capture) => capture.guides.includes(page.slug)),
         platforms,
     };
+}
+
+/** The search index for `locale`: searchText comes from the translated Markdown when present. */
+export async function localizedDocumentationIndex(locale: Locale = DEFAULT_LOCALE) {
+    const pages = documentationIndex(locale);
+    if (locale === DEFAULT_LOCALE) return pages;
+    return Promise.all(
+        pages.map(async (page) => {
+            const translated = await translatedMarkdown(locale, `docs/${page.slug}.md`);
+            return translated
+                ? { ...page, searchText: translated.replace(/[#*_`>|[\]]/g, " ") }
+                : page;
+        })
+    );
 }

@@ -23,6 +23,7 @@ import { load } from "./+page.server";
 function createLoadEvent(naddr = "naddr1test"): Parameters<typeof load>[0] {
     return {
         params: { naddr },
+        url: new URL(`https://www.whitenoise.chat/blog/${naddr}`),
     } as Parameters<typeof load>[0];
 }
 
@@ -122,6 +123,7 @@ describe("blog post page load", () => {
                 createdAt: post.createdAt,
             },
             safeHtml: "<h1>Hello</h1>",
+            messages: expect.objectContaining({ name: "White Noise Blog" }),
         });
         expect(renderBlogHtmlMock).toHaveBeenCalledWith("# Hello");
     });

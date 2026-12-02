@@ -1,0 +1,118 @@
+{
+    "meta": {
+        "title": "Usein kysytyt kysymykset",
+        "description": "Vastauksia White Noisen käyttöönotosta, yksityisyydestä, identiteetistä, ryhmistä, releistä ja yhdistetyistä agenteista."
+    },
+    "intro": {
+        "title": "Usein kysytyt kysymykset.",
+        "description": "Aloittaminen, yksityisyys, ryhmät, releet ja oman tekoälyagentin yhdistäminen."
+    },
+    "groups": {
+        "gettingStarted": {
+            "title": "Aloittaminen",
+            "items": {
+                "free": {
+                    "question": "Onko White Noise ilmainen?",
+                    "answer": "Kyllä, sekä maksuton että vapaa. Sovelluksen käyttö on täysin maksutonta. Se on myös vapaa ja avoimen lähdekoodin ohjelmisto, joten kuka tahansa voi lukea, muuttaa ja jakaa koodia. White Noise -sovellukset käyttävät AGPL-3.0-lisenssiä. Marmot-protokolla ja MDK-kirjasto, joihin muut sovellukset voivat perustua, käyttävät sallivaa MIT-lisenssiä."
+                },
+                "funding": {
+                    "question": "Kuka rahoittaa White Noisea?",
+                    "answer": "White Noisea tukevat voittoa tavoittelematon Internet Privacy Foundation sekä OpenSats, Human Rights Foundation ja And Other Stuff. Projekti ottaa myös vastaan lahjoituksia. Sovelluksessa ei ole mainoksia, eikä IPF myy henkilötietoja.",
+                    "link": "Tue projektia"
+                },
+                "devices": {
+                    "question": "Millä laitteilla voin käyttää White Noisea?",
+                    "answer": "White Noise on saatavilla iPhonelle App Storesta sekä Androidille. Suosittelemme Androidille Zapstorea. Sovelluksen voi ladata myös Google Playsta ja GitHubista.",
+                    "link": "Katso latausvaihtoehdot"
+                },
+                "startChat": {
+                    "question": "Miten aloitan keskustelun tai liityn siihen?",
+                    "answer": "Aloita keskustelu toisen henkilön profiililinkin tai QR-koodin avulla. Jos ystäväsi lähetti sinulle latauslinkin, ota White Noise käyttöön ja lähetä hänelle julkinen profiililinkkisi. Avaa kutsu Keskustelut-näkymässä ja napauta Hyväksy.",
+                    "link": "Katso, miten keskustelu aloitetaan"
+                },
+                "missingInvitation": {
+                    "question": "Mitä teen, jos kutsu ei saapunut?",
+                    "answer": "Avaa White Noise verkossa ja tarkista Keskustelut-näkymä. Jos kutsua ei näy, lähetä kutsujalle julkinen profiililinkkisi, jotta hän voi tarkistaa kutsuneensa oikean profiilin. Jos käytät samaa profiilia toisella laitteella tai yhteensopivassa sovelluksessa, tarkista myös sieltä.",
+                    "link": "Selvitä, miksi keskustelukutsu ei saapunut"
+                },
+                "nostrAccount": {
+                    "question": "Tarvitsenko Nostr-tilin?",
+                    "answer": "Et. Voit luoda profiilin suoraan White Noisessa. Jos sinulla on jo Nostr-tili, voit kirjautua sillä. Muiden sovellusten keskustelut jäävät niihin sovelluksiin. Jaa julkinen profiililinkkisi yhteyshenkilöillesi ja pidä kirjautumiseen käyttämäsi yksityinen avain salassa."
+                },
+                "multipleDevices": {
+                    "question": "Voinko käyttää samaa identiteettiä usealla laitteella?",
+                    "answer": "Voit kirjautua toisella puhelimella samalla yksityisellä avaimella, jolloin profiilisi on käytettävissä sielläkin. Keskustelut ja ryhmäjäsenyydet pysyvät alkuperäisellä laitteella. Ryhmän jäsenten on siksi kutsuttava sinut uudelleen, jotta pääset ryhmiin uudella laitteella. Marmot-protokollaan kehitetään linkitettyjen laitteiden tukea, jotta keskustelut voidaan synkronoida.",
+                    "link": "Lue usean laitteen tuen kehityksestä"
+                }
+            }
+        },
+        "privacyAndIdentity": {
+            "title": "Yksityisyys ja identiteetti",
+            "items": {
+                "readers": {
+                    "question": "Kuka voi lukea viestejäni?",
+                    "answer": "Vain keskustelun osallistujat. Viestit, kuvat ja tiedostot salataan päästä päähän lähettäjän laitteella, ja salaus puretaan jokaisen osallistujan laitteella. Niitä välittävillä releillä ja mediapalvelimilla on vain salatut kopiot. Osallistujat voivat silti kopioida tai jakaa vastaanottamansa sisällön. Keskustelussa oleva tekoälyagentti voi välittää viestejä mallinsa tarjoajalle. Myös henkilö, joka saa käyttöönsä lukitsemattoman tai vaarantuneen laitteesi, voi pystyä lukemaan sillä olevia viestejä."
+                },
+                "visibility": {
+                    "question": "Mitä muut näkevät minusta?",
+                    "answer": "Profiilisi nimi, kuva ja kuvausteksti ovat julkisia, joten valitse sellaiset, jotka olet valmis jakamaan. Lempinimi käy hyvin. White Noise ei koskaan pyydä puhelinnumeroasi tai sähköpostiosoitettasi, joten se ei voi näyttää niitä muille. Releiden ylläpitäjät voivat nähdä verkkotietoja, kuten IP-osoitteesi, ja keskusteluissa jakamasi asiat voivat paljastaa tietoja sinusta."
+                },
+                "storage": {
+                    "question": "Mihin viestini ja tiedostoni tallennetaan?",
+                    "answer": "Keskustelutiedot tallennetaan laitteellesi. Riippumattomat releet tallentavat ja välittävät myös salattuja viestitapahtumia. Niiden säilytyskäytännöt vaihtelevat. Salatuissa keskusteluissa jaettu media salataan ennen sen lähettämistä mediapalvelimille. Profiilin julkiset tiedot ja profiilikuvat ovat julkisia, ja niiden kopioita voi jäädä riippumattomille palvelimille.",
+                    "link": "Lue tietosuojakäytäntö"
+                },
+                "lostKey": {
+                    "question": "Mitä tapahtuu, jos kadotan puhelimeni tai yksityisen avaimeni?",
+                    "answer": "Varmuuskopioi yksityinen avaimesi (nsec) ennen puhelimen vaihtoa tai katoamista. Pääset sillä kirjautumaan omalla profiilillasi uudelleen. Avain on vain sinulla, joten White Noise ei voi palauttaa sitä puolestasi. Avaimella saat profiilisi takaisin. Viestihistoria jää vanhalle laitteelle, joten pyydä ryhmien jäseniä kutsumaan sinut uudelleen. Jos puhelimesi tai avaimesi varastetaan, kerro asiasta yhteyshenkilöillesi toista kautta ja lopeta kyseisen profiilin käyttö."
+                },
+                "dataCollection": {
+                    "question": "Mitä tietoja White Noise kerää?",
+                    "answer": "Käyttötietojen ja telemetrian jakaminen on oletusarvoisesti pois päältä. Jos käytät sitä, tuoteanalytiikka lähettää ennalta määriteltyjä tapahtumia ja luokkiin jaettuja arvoja. Telemetria sisältää suorituskykymittauksia, nollattavan asennustunnisteen, sovellus- ja laitetietoja sekä releiden osoitteet. Kumpikaan ei sisällä viestien sisältöä, yhteystietoja tai tilien ja ryhmien tunnisteita. Ryhmien diagnostiikkalokien jakaminen otetaan käyttöön erikseen. Lokit sisältävät ryhmien ja viestien tunnisteita. Kun otat lokien jakamisen käyttöön iOS:llä tai Androidilla, jakoehdot täyttävät lokit lähetetään automaattisesti IPF:lle. Push-ilmoitusten, julkisten profiilien ja yhdistettyjen palvelujen omat tietovirrat kuvataan tietosuojakäytännössä.",
+                    "link": "Katso, mitä tietoja jaetaan ja milloin"
+                }
+            }
+        },
+        "groupsAndNetwork": {
+            "title": "Ryhmät ja verkko",
+            "items": {
+                "relay": {
+                    "question": "Mikä on rele?",
+                    "answer": "Rele on palvelin, joka vastaanottaa, tallentaa ja välittää viestejä Nostr-verkossa. White Noise salaa keskustelun sisällön ennen kuin lähettää sen releille. Releen ylläpitäjä ei voi lukea salattuja viestejä, mutta voi silti nähdä verkkoyhteyden tietoja, kuten IP-osoitteesi."
+                },
+                "relayOffline": {
+                    "question": "Mitä tapahtuu, jos rele lakkaa toimimasta?",
+                    "answer": "Marmot tukee viestien välittämistä usean releen kautta, joten keskustelu ei riipu yhdestä palvelimesta. Keskustelun muut tavoitettavissa olevat yhteiset releet voivat jatkaa viestien välittämistä. Viestien toimitus voi silti viivästyä, jos osallistujat eivät saa yhteyttä sopivaan releeseen tai menettävät internetyhteytensä."
+                },
+                "chooseRelays": {
+                    "question": "Voinko valita releeni tai ylläpitää omaa?",
+                    "answer": "Kyllä. Voit määrittää releet White Noisessa ja ylläpitää itse yhteensopivaa Nostr-relettä. Keskustelun osallistujat tarvitsevat yhteisen tavan vaihtaa viestejä, joten valittujen releiden on toimittava koko ryhmälle. Oman releen ylläpito antaa sinulle määräysvallan kyseiseen palvelimeen. Muualla olevat kopiot eivät ole hallinnassasi.",
+                    "link": "Vaihda releitä"
+                },
+                "connection": {
+                    "question": "Mitä teen, jos en saa yhteyttä?",
+                    "answer": "Tarkista ensin puhelimesi internetyhteys ja noudata sitten yhteysoppaan ohjeita. Keskustelu voi käyttää useita releitä, joten yhden palvelimen tavoittamattomuus ei katkaise keskustelua. White Noise tarvitsee toimivan internetyhteyden eikä voi taata yhteyden toimivuutta.",
+                    "link": "Selvitä yhteysongelma"
+                },
+                "admins": {
+                    "question": "Mitä ryhmän ylläpitäjät voivat tehdä?",
+                    "answer": "Ylläpitäjät hallinnoivat ryhmän jäsenyyksiä ja voivat lisätä ja poistaa jäseniä ryhmän sääntöjen mukaan. Kun jäsenen poisto tulee voimaan ryhmän salaustilassa, poistettu jäsen ei voi purkaa uusien viestien salausta vanhoilla avaimillaan. Poisto ei hävitä viestejä, jotka hän on jo vastaanottanut, tallentanut tai jakanut."
+                }
+            }
+        },
+        "agents": {
+            "title": "Agentit",
+            "items": {
+                "supportedAgents": {
+                    "question": "Mitä agentteja voin yhdistää?",
+                    "answer": "Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi ja Goose. Agenttisi jatkaa työtään omalla Macillasi tai Linux-tietokoneellasi samoilla työkaluilla ja tileillä kuin ennenkin. Lähetät sille viestejä puhelimesi White Noisesta. Liitä käyttöönottokehote agenttiisi, hyväksy asennus ja lisää sitten agentin julkinen avain kohdassa Uusi viesti. Käyttöönotto-opas kertoo, mitkä tilit voivat lähettää agentille viestejä.",
+                    "link": "Yhdistä agenttisi"
+                },
+                "agentEncryption": {
+                    "question": "Mitä salaus suojaa, kun lähetän viestejä agentille?",
+                    "answer": "Salaus estää välittäviä releitä lukemasta White Noisen ja agentin yhdysosan välillä kulkevia viestejä. Agentti vastaanottaa viestin voidakseen vastata. Mallin tarjoaja, työkalut ja lokiasetukset määräävät, mitä sen jälkeen tapahtuu. Yhdistäminen White Noisen kautta ei siirrä pilvessä toimivaa mallia paikalliselle laitteelle."
+                }
+            }
+        }
+    }
+}

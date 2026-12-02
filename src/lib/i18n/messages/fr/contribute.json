@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "title": "Contribuer et faire un don",
+        "description": "Aidez à développer White Noise. Vous pouvez contribuer au code, à la conception ou aux traductions, donner votre avis ou nous soutenir financièrement."
+    },
+    "schema": {
+        "name": "Contribuer à White Noise",
+        "description": "Aidez à améliorer White Noise en participant au développement, à la conception, aux tests ou à la traduction, ou en faisant un don."
+    },
+    "intro": {
+        "title": "Les bonnes idées prennent forme quand on les construit ensemble.",
+        "description": "White Noise est open source et soutenu par un organisme à but non lucratif. Écrivez du code, testez les nouvelles versions, traduisez l’application ou faites un don."
+    },
+    "ways": {
+        "build": {
+            "title": "Développez avec nous.",
+            "description": "Corrigez un bug, améliorez les bibliothèques Marmot ou créez votre propre application compatible avec White Noise.",
+            "link": "Pour les développeurs"
+        },
+        "community": {
+            "title": "Rejoignez la communauté.",
+            "description": "Testez une version, donnez votre avis, traduisez l’application ou aidez à la conception et à la rédaction. Aucune compétence en programmation n’est requise.",
+            "link": "Nous rejoindre sur Signal"
+        }
+    },
+    "donate": {
+        "label": "Soutenir White Noise",
+        "heading": "Soutenez notre travail.",
+        "text": "Les dons vont à l’Internet Privacy Foundation, l’organisme à but non lucratif qui porte White Noise. Ils financent l’écriture et la revue du code, les tests des nouvelles versions, la correction des bugs et l’amélioration de la prise en main de l’application.",
+        "action": "Faire un don"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "title": "Belgeler",
+        "description": "Android, iOS ve Linux’ta White Noise kullanımı, ayarlar ve bağlı ajanlar için kılavuzlar."
+    },
+    "hub": {
+        "heading": "Kılavuzlar",
+        "platform": "Platform",
+        "allPlatforms": "Tüm platformlar",
+        "search": "Kılavuz ara",
+        "results": {
+            "one": "{count} kılavuz",
+            "other": "{count} kılavuz"
+        },
+        "noResults": "Daha kısa bir arama yapmayı deneyin veya “Tüm platformlar”ı seçin.",
+        "noSectionResults": "Bu bölümde aramanıza uygun kılavuz bulunamadı.",
+        "moreResults": "Daha fazla sonuç",
+        "searchLoading": "Tam metin araması yükleniyor",
+        "searchReady": "Tam metin araması hazır.",
+        "searchError": "Tam metin araması kullanılamıyor. Başlıklarda ve özetlerde arama yapılıyor.",
+        "searchRetry": "Tam metin aramasını yeniden dene",
+        "compatibility": "Sürümler ve uyumluluk",
+        "platformTitle": "{title} ({platform})"
+    },
+    "guide": {
+        "titleOnPlatform": "{title} ({platform})",
+        "navigation": "Kılavuzda gezinme",
+        "allGuides": "Tüm kılavuzlar",
+        "platform": "Kılavuz platformu",
+        "readFor": "{platform} kılavuzunu okuyun",
+        "contents": "Sayfa içeriği",
+        "iosCaptures": "Görseller, iOS Simulator’da çalışan yerel derlemeleri gösterir ve App Store uygunluğunu doğrulamaz. iOS kılavuzlarındaki bazı görseller, incelenen kaynak kodu sürümünden öncesine aittir. Bkz. {link}.",
+        "iosCapturesLink": "iPhone ekran görüntülerinin ayrıntıları ve kısıtları",
+        "iosNoCaptures": "Bu kılavuzda henüz iOS ekran görüntüsü yok.",
+        "continueReading": "Okumaya devam et",
+        "previous": "Önceki: {title}",
+        "next": "Sonraki: {title}"
+    }
+}

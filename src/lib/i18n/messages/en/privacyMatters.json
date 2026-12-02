@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "Privacy matters",
+        "description": "Private conversations give us room to think, connect, and be ourselves. Read about the principles behind White Noise."
+    },
+    "schema": {
+        "headline": "Privacy is part of being human.",
+        "description": "Why private conversations matter, and how White Noise approaches them."
+    },
+    "intro": {
+        "title": "Privacy is part of being human.",
+        "description": "A conversation with a friend. A question you’re not ready to ask out loud. An idea that needs room to grow."
+    },
+    "sections": {
+        "room": {
+            "heading": "Room to be yourself.",
+            "paragraphs": [
+                "We speak differently when we know someone is listening. Private spaces let us work things out, change our minds, and connect without performing for an audience.",
+                "That space should exist online, too. The everyday messages we send deserve the same care as a conversation behind a closed door."
+            ]
+        },
+        "encryption": {
+            "heading": "Privacy, built into the conversation.",
+            "paragraphs": [
+                "White Noise end-to-end encrypts every chat, one to one or in a group, so the photos, voice messages and plans you share reach only the people in the chat. They can still copy or share what they receive, and an AI agent in the chat may pass messages to its model provider or connected tools.",
+                "You can create a profile without a phone number or email. The name, photo and bio on your profile are public, so choose ones you’re comfortable sharing."
+            ]
+        },
+        "choice": {
+            "heading": "A choice worth keeping.",
+            "paragraphs": [
+                "We want a world where private communication is ordinary. Where it’s easy to reach people without giving up control of every conversation along the way.",
+                "White Noise is one contribution to that work. It’s still growing, and there’s room for you to help shape it."
+            ]
+        },
+        "practice": {
+            "heading": "Holding ourselves to it.",
+            "paragraphs": [
+                "Your keys and chat history are stored on your device. Servers called relays store and forward encrypted copies of your messages. Each group message is signed with a single-use key rather than your profile key. Whoever runs a relay can see your IP address and which encrypted messages belong to the same group. This includes the Internet Privacy Foundation on relays it runs. Any Nostr contact list you publish is public.",
+                "We do want to know whether the app actually works—which features people use, and where things break. So we ask. Sharing usage and telemetry is off until you turn it on, and declining costs you nothing. Product analytics uses predefined events and bucketed values. Telemetry includes aggregate performance measurements, a resettable installation identifier, app and device information, and relay addresses. Neither stream includes message content, public keys, contacts, or account and group identifiers. We use our own servers for these measurements, and there are no advertising identifiers or trackers in the app. Group diagnostic logs have a separate sharing control; on iOS and Android, enabling sharing automatically uploads eligible logs to IPF. These more detailed logs include group and message identifiers, but never message content or key material.",
+                "Asking for permission is easy to claim and harder to document, so we wrote down exactly what leaves your device, what our servers can and cannot infer from it, and how long any of it is kept."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Read our Privacy Policy",
+        "description": "See how White Noise handles your data, what information is collected, and the privacy choices available to you."
+    }
+}

@@ -3,6 +3,28 @@ import { readFile, writeFile } from "node:fs/promises";
 // SVG viewports crop authentic screenshots without repainting app content.
 // Coordinates are measured artwork geometry, not website layout tokens.
 const root = new URL("../", import.meta.url);
+/** Moves a capture file into its language folder: /docs/android/de/chats.png. */
+export function localizedImageUrl(url, locale) {
+    return url.replace(/\/([a-z-]+\.(?:svg|png))$/, `/${locale}/$1`);
+}
+/**
+ * Each localized capture is a full capture record: the English entry with the
+ * language's own image, evidence, crop, highlights and alt text layered over it.
+ */
+export function localizedCaptures(capture) {
+    return Object.entries(capture.locales ?? {}).map(([locale, entry]) => ({
+        ...capture,
+        ...entry,
+        locale,
+        locales: undefined,
+        url: localizedImageUrl(capture.url, locale),
+        presentation: {
+            ...capture.presentation,
+            ...entry.presentation,
+            url: localizedImageUrl(capture.presentation.url, locale),
+        },
+    }));
+}
 export function documentationImage(capture, bytes) {
     const { crop, highlights, alt } = capture.presentation;
     const escapeXml = (text) =>
@@ -16,10 +38,12 @@ if (process.argv.includes("--write")) {
         await readFile(new URL("src/lib/content/documentation-captures.json", root), "utf8")
     );
     for (const capture of captures) {
-        const bytes = await readFile(new URL(`static${capture.url}`, root));
-        await writeFile(
-            new URL(`static${capture.presentation.url}`, root),
-            documentationImage(capture, bytes)
-        );
+        for (const image of [capture, ...localizedCaptures(capture)]) {
+            const bytes = await readFile(new URL(`static${image.url}`, root));
+            await writeFile(
+                new URL(`static${image.presentation.url}`, root),
+                documentationImage(image, bytes)
+            );
+        }
     }
 }

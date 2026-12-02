@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "博客",
+        "description": "White Noise 团队关于安全通信、隐私和 Nostr 协议的最新动态及文章。"
+    },
+    "name": "White Noise 博客",
+    "schemaDescription": "项目动态，以及关于安全通信、隐私和 Marmot 协议的文章。",
+    "empty": {
+        "heading": "暂时没有文章。",
+        "text": "目前无法从网络获取文章。你可以稍后再来，或先浏览开发者指南和代码仓库。"
+    },
+    "post": {
+        "back": "返回博客",
+        "published": "发布于 {date}",
+        "description": "在 White Noise 博客阅读《{title}》"
+    }
+}

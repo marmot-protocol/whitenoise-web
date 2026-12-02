@@ -1,0 +1,39 @@
+{
+    "prompt": {
+        "instruction": "複製並貼到 {name}",
+        "label": "{name} 設定提示詞",
+        "text": "{name} 設定提示詞內容"
+    },
+    "furtherGuides": {
+        "heading": "更多指南",
+        "agents": {
+            "access": "權限與存取",
+            "routing": "對話與專案",
+            "files": "檔案與附件",
+            "recovery": "復原中斷的工作",
+            "stop": "停止代理程式"
+        },
+        "builders": {
+            "firstChat": "開發雙人聊天",
+            "quickstart": "在本機檢查原始碼",
+            "stateAndErrors": "狀態與錯誤",
+            "compatibility": "檢查相容性",
+            "contribute": "提交變更"
+        }
+    },
+    "repositories": {
+        "heading": "程式碼存放庫",
+        "groups": {
+            "libraries": "程式庫",
+            "apps": "應用程式"
+        },
+        "descriptions": {
+            "mdk": "Marmot Development Kit，一組用於開發通訊用戶端的 Rust 程式庫。",
+            "marmotTs": "Marmot 的 TypeScript 實作。",
+            "ios": "以 Swift 開發的原生 iPhone 應用程式。",
+            "android": "以 Kotlin 開發的原生 Android 應用程式。",
+            "macos": "以 Swift 開發的原生 Mac 應用程式。",
+            "linux": "以 Odin 開發的原生 Linux 應用程式。"
+        }
+    }
+}

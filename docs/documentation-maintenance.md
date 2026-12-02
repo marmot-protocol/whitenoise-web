@@ -18,8 +18,9 @@ The approved Simple rows design uses native input/select controls with underline
 2. Compare changed screens, labels, actions and permissions with the guide source references and screen inventory. Give onboarding, recovery and destructive actions an explicit review, because mistakes there cost users the most.
 3. Update the affected prose from verified evidence, keeping important consequences before the relevant action. Obtain the required substantive prose review and exact-revision prose checks.
 4. Review associated screenshots. Replace images when labels, navigation or appearance change; retain an accurate capture baseline for unchanged images.
-5. Test links, headings, explicit platform selection, keyboard use, mobile layouts, 200% browser zoom and HTML/Markdown representations in production output and the hosted preview.
-6. Publish through a reviewed PR and verify the deployed revision. Keep the previous deployment available for rollback.
+5. Update the translations of every changed guide and its localized screenshots, following `.agents/skills/website-translations/SKILL.md`. Regenerate the app glossaries for the new revision first, because translated guides quote the apps' own labels.
+6. Test links, headings, explicit platform selection, keyboard use, mobile layouts, 200% browser zoom and HTML/Markdown representations in production output and the hosted preview.
+7. Publish through a reviewed PR and verify the deployed revision. Keep the previous deployment available for rollback.
 
 ## Screenshots
 

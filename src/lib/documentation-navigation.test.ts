@@ -15,6 +15,20 @@ describe("documentation navigation", () => {
         expect(activeGuide("agents", "/agents/codex", "#setup")).toBe("codex");
         expect(activeGuide("builders", "/docs/mdk/crates/marmot-app/README.md", "")).toBe("mdk");
     });
+    it("finds the active section on localized paths", () => {
+        expect(activeGuide("agents", "/de/agents", "#codex")).toBe("codex");
+        expect(activeGuide("agents", "/de/agents/goose", "")).toBe("goose");
+        expect(activeGuide("marmot", "/fr/docs/marmot/README.md", "#identity")).toBe("identity");
+    });
+    it("labels sections with common messages or literal product names", () => {
+        expect(guideLinks.agents[0]).toMatchObject({
+            message: "guides.agents.sections.gettingStarted",
+        });
+        expect(guideLinks.agents[1]).toMatchObject({ id: "hermes", name: "Hermes" });
+        expect(
+            guideLinks.builders.find((link) => link.id === "repositories-heading")?.message
+        ).toBe("guides.builders.sections.repositories");
+    });
 });
 
 describe("guide scroll position", () => {

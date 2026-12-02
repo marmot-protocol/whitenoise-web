@@ -1,0 +1,234 @@
+{
+    "settings/android": {
+        "title": "Android-Einstellungen",
+        "description": "Finde eine White-Noise-Einstellung unter Android und sieh, was sie ändert."
+    },
+    "settings/ios": {
+        "title": "iOS-Einstellungen",
+        "description": "Finde eine White-Noise-Einstellung auf dem iPhone und sieh, was sie ändert."
+    },
+    "settings/android/diagnostics": {
+        "title": "Android-Diagnose und lokale Protokolle",
+        "description": "Lege fest, welche Diagnosedaten White Noise für Android teilt, und sieh dir die auf deinem Gerät gespeicherten Protokolle an, exportiere oder lösche sie."
+    },
+    "settings/ios/diagnostics": {
+        "title": "iOS-Diagnose und lokale Protokolle",
+        "description": "Lege fest, welche Diagnosedaten White Noise für iOS teilt, und exportiere oder lösche die Auditprotokolle auf deinem iPhone."
+    },
+    "settings/relays": {
+        "title": "Relays",
+        "description": "Wie Relays das Veröffentlichen deines Profils, den Empfang von Einladungen und Support-Chats beeinflussen und wie du sie unter Android und iOS verwaltest."
+    },
+    "settings/identity": {
+        "title": "Identität, Schlüssel und Abmelden",
+        "description": "Dein öffentlicher und dein privater Schlüssel, wie du sie sicher exportierst und was Abmelden, Löschen, das Löschen eines Profils und das Löschen der App-Daten unter Android und iOS entfernen."
+    },
+    "get-started/install/android": {
+        "title": "White Noise installieren und einrichten",
+        "description": "Installiere White Noise unter Android und erstelle ein Profil."
+    },
+    "get-started/install/ios": {
+        "title": "White Noise installieren und einrichten",
+        "description": "Installiere White Noise auf dem iPhone und erstelle ein Profil."
+    },
+    "get-started/first-message/android": {
+        "title": "Nachricht senden",
+        "description": "Finde jemanden und starte einen Chat in White Noise unter Android."
+    },
+    "get-started/first-message/ios": {
+        "title": "Nachricht senden",
+        "description": "Finde jemanden und starte einen Chat in White Noise auf dem iPhone."
+    },
+    "using/profiles/android": {
+        "title": "Dein Profil",
+        "description": "Bearbeite dein öffentliches Profil, füge ein Foto oder Banner hinzu, wechsle oder füge Profile hinzu und teile dein Profil unter Android."
+    },
+    "using/profiles/ios": {
+        "title": "Dein Profil",
+        "description": "Bearbeite und teile dein Profil, wechsle zwischen Profilen, melde dich ab und lösche ein Profil unter iOS."
+    },
+    "using/contacts/android": {
+        "title": "Kontakte",
+        "description": "Finde Personen, verwalte Kontakte, füge private Spitznamen und Notizen hinzu und lege Benachrichtigungen pro Person unter Android fest."
+    },
+    "using/contacts/ios": {
+        "title": "Kontakte",
+        "description": "Finde Personen, starte Chats und Gruppen und lade Freunde unter iOS zu White Noise ein."
+    },
+    "using/groups/android": {
+        "title": "Gruppen",
+        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, verlasse oder lösche sie und stelle eine Gruppe wieder her, die unter Android nicht mehr synchronisiert wird."
+    },
+    "using/groups/ios": {
+        "title": "Gruppen",
+        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, verlasse oder lösche sie und stelle eine Gruppe wieder her, die auf dem iPhone nicht mehr synchronisiert wird."
+    },
+    "using/messages/android": {
+        "title": "Nachrichten",
+        "description": "Starte einen Chat, tippe und sende Nachrichten und antworte, reagiere, bearbeite, leite weiter, wähle aus oder lösche Nachrichten."
+    },
+    "using/messages/ios": {
+        "title": "Nachrichten",
+        "description": "Sende Text, diktiere eine Nachricht und nutze eigene Emojis, Sticker, Sprachnachrichten und Umfragen auf dem iPhone."
+    },
+    "using/media/android": {
+        "title": "Medien und Downloads",
+        "description": "Sende und bearbeite Fotos, Videos, Dateien und Sprachnachrichten, sieh dir Medien an und speichere sie, und steuere Downloads."
+    },
+    "using/media/ios": {
+        "title": "Medien und Downloads",
+        "description": "Sende Fotos, Videos, Sprachnachrichten und GIFs, sieh dir Medien an und speichere sie, und verwalte Downloads und Speicher auf dem iPhone."
+    },
+    "using/notifications/android": {
+        "title": "Benachrichtigungen",
+        "description": "Erlaube Benachrichtigungen, wähle Push- oder lokale Zustellung, blende Vorschauen aus und prüfe Android-Einstellungen, die Hinweise verzögern."
+    },
+    "using/notifications/ios": {
+        "title": "Benachrichtigungen",
+        "description": "Erlaube Benachrichtigungen, schalte Lokale Benachrichtigungen und Native Push ein und lege Sperrbildschirm-Vorschauen und Erwähnungshinweise auf dem iPhone fest."
+    },
+    "using/recovery/android": {
+        "title": "Dein Konto sichern und wiederherstellen",
+        "description": "Sichere deinen privaten Schlüssel, melde dich ab oder lösche ein Konto von diesem Android-Gerät."
+    },
+    "using/recovery/ios": {
+        "title": "Dein Konto sichern und wiederherstellen",
+        "description": "Exportiere deinen privaten Schlüssel, melde dich damit an, melde dich ab oder lösche ein Profil auf dem iPhone."
+    },
+    "using/privacy/android": {
+        "title": "Datenschutz- und Sicherheitseinstellungen",
+        "description": "Bildschirmsicherheit, App-Sperre, Blockieren, verschwindende Nachrichten und Diagnose unter Android."
+    },
+    "using/privacy/ios": {
+        "title": "Datenschutz- und Sicherheitseinstellungen",
+        "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Benachrichtigungen, Link-Vorschauen und Löschen der App-Daten auf dem iPhone."
+    },
+    "troubleshooting/access": {
+        "title": "Kontozugriff",
+        "description": "Gewinne die Nutzung deiner White-Noise-Identität zurück und erfahre, was ein privater Schlüssel wiederherstellen kann."
+    },
+    "troubleshooting/invitations": {
+        "title": "Einladungen",
+        "description": "Behebe fehlende oder verspätete Einladungen."
+    },
+    "troubleshooting/delivery": {
+        "title": "Nachrichtenzustellung",
+        "description": "Prüfe, ob eine Nachricht dein Gerät verlassen hat und ob der Empfänger sie erhalten hat."
+    },
+    "troubleshooting/notifications": {
+        "title": "Benachrichtigungen",
+        "description": "Erhalte Benachrichtigungen über neue Nachrichten, während White Noise im Hintergrund läuft."
+    },
+    "troubleshooting/media": {
+        "title": "Medien und Dateien",
+        "description": "Sende und öffne Anhänge und gehe sicher mit Dateien von anderen um."
+    },
+    "troubleshooting/connection": {
+        "title": "Verbindung",
+        "description": "Verbinde dich wieder mit Relays, damit Nachrichten gesendet werden und ankommen."
+    },
+    "troubleshooting/report-problem": {
+        "title": "Ein Problem melden",
+        "description": "Sammle die Fakten, die Maintainer brauchen, und schütze dabei die Privatsphäre deiner Kontakte."
+    },
+    "agents/access": {
+        "title": "Zugriff des Agenten",
+        "description": "Lege fest, wer deinem Agenten schreiben darf und worauf er zugreifen kann, bevor du einen Connector installierst."
+    },
+    "agents/routing": {
+        "title": "Routing des Agenten",
+        "description": "Vergewissere dich, dass eine Nachricht bei der richtigen Laufzeitumgebung, dem richtigen Konto, der richtigen Unterhaltung und dem richtigen Projekt ankommt."
+    },
+    "agents/files": {
+        "title": "Dateien des Agenten",
+        "description": "Teile Medien sicher mit einem Agenten und prüfe, ob sie verarbeitet wurden."
+    },
+    "agents/recovery": {
+        "title": "Agenten wiederherstellen",
+        "description": "Stelle unterbrochene Arbeit wieder her und prüfe dabei frühere Auswirkungen."
+    },
+    "agents/stop": {
+        "title": "Agenten stoppen",
+        "description": "Wähle, wie du einen Agenten stoppst, und sieh, was jeder Weg verändert."
+    },
+    "build/quickstart": {
+        "title": "Schnellstart zum Entwickeln",
+        "description": "Checke einen festgelegten MDK-Commit aus und führe eine kleine lokale Speichertestgruppe aus."
+    },
+    "build/first-chat": {
+        "title": "Chat für zwei Personen bauen",
+        "description": "Baue ein kleines Rust-Programm, in dem zwei Konten über ein lokales Relay eine verschlüsselte Gruppe teilen und eine Nachricht austauschen."
+    },
+    "build/state-and-errors": {
+        "title": "Zustand und Fehler",
+        "description": "Schütze den lokalen Client-Zustand, verfolge Sende- und Empfangsstatus getrennt und behebe Fehler sicher."
+    },
+    "build/compatibility": {
+        "title": "Client-Kompatibilität",
+        "description": "Teste und dokumentiere, welche Marmot-Abläufe zwischen bestimmten Client- und Bibliotheksversionen funktionieren."
+    },
+    "build/contribute": {
+        "title": "Mitwirken",
+        "description": "Wähle ein Repository und bereite einen reproduzierbaren Bericht ohne private Daten vor."
+    },
+    "compatibility": {
+        "title": "Kompatibilität",
+        "description": "Prüfe die Plattformanforderungen und die festgehaltenen Prüfstände."
+    },
+    "settings/android/translation": {
+        "title": "Nachrichten übersetzen",
+        "description": "Installiere Offline Translator und wähle Übersetzungssprachen."
+    },
+    "settings/android/dictation": {
+        "title": "Text diktieren",
+        "description": "Richte die Spracherkennung ein und prüfe diktierten Text vor dem Senden."
+    },
+    "using/profiles/linux": {
+        "title": "Dein Profil",
+        "description": "Bearbeite und teile dein öffentliches Profil, wechsle oder füge Linux-Konten hinzu und unterscheide das Abmelden vom Entfernen eines Kontos."
+    },
+    "using/contacts/linux": {
+        "title": "Kontakte",
+        "description": "Durchsuche und teile Kontakte, speichere lokale Spitznamen, importiere oder exportiere CSV und JSON und entferne oder blockiere Personen unter Linux."
+    },
+    "using/groups/linux": {
+        "title": "Gruppen",
+        "description": "Erstelle Linux-Gruppen und tritt ihnen bei, bearbeite Gruppendetails, lade Mitglieder ein, verwalte Admins, stelle verschwindende Nachrichten ein und verlasse Gruppen sicher."
+    },
+    "using/messages/linux": {
+        "title": "Nachrichten",
+        "description": "Sende, antworte, bearbeite, leite weiter, durchsuche den lokalen Verlauf, exportiere lesbare Transkripte und lösche Nachrichten unter Linux."
+    },
+    "using/media/linux": {
+        "title": "Fotos, Dateien und Sprachnachrichten",
+        "description": "Sende Dateien und Sprachaufnahmen, zeige Anhänge in der Vorschau an und speichere sie, transkribiere Audio lokal und steuere Linkvorschauen unter Linux."
+    },
+    "using/notifications/linux": {
+        "title": "Benachrichtigungen",
+        "description": "Lege Linux-Desktop-Hinweise, den Datenschutz von Vorschauen und Töne fest, schalte Chats stumm und finde fehlende Benachrichtigungen."
+    },
+    "settings/linux": {
+        "title": "Linux-Einstellungen",
+        "description": "Finde die Linux-Einstellungen für Start, Erscheinungsbild, Benachrichtigungen, Netzwerk, Identität, Speicher und Datenschutz, mit den Grenzen jeder Backup-Steuerung."
+    },
+    "settings/linux/diagnostics": {
+        "title": "Linux-Diagnose und lokale Protokolle",
+        "description": "Verstehe das Teilen von Diagnosedaten unter Linux, die separate Aufzeichnung von Audit-Protokollen, das Löschen von Dateien und die Grenzen der verfügbaren Angaben zur Aufbewahrung."
+    },
+    "get-started/install/linux": {
+        "title": "White Noise installieren und einrichten",
+        "description": "Wähle ein Linux-AppImage, Flatpak oder einen portablen Tarball, erstelle deinen Geräte-Tresor und füge ein Konto mit lokalem Schlüssel oder Remote-Signer hinzu."
+    },
+    "get-started/first-message/linux": {
+        "title": "Nachricht senden",
+        "description": "Prüfe die Bereitschaft von Relays und Einladungsschlüsseln, starte einen Linux-Chat aus Kontakten oder erstelle eine Gruppe, sende eine Nachricht und antworte auf Einladungen."
+    },
+    "using/recovery/linux": {
+        "title": "Dein Konto sichern und wiederherstellen",
+        "description": "Sichere lokale Identitäten oder Remote-Signer getrennt von den Linux-Einstellungen und verstehe, was Passwortverlust, Abmelden und Entfernen kosten können."
+    },
+    "using/privacy/linux": {
+        "title": "Datenschutzeinstellungen",
+        "description": "Nutze das Sperren des Linux-Tresors, Link- und Kartenoptionen, Benachrichtigungsvorschauen, das Blockieren von Kontakten und Proxy-Einstellungen, ohne von einer Verschlüsselung des ganzen Ordners auszugehen."
+    }
+}

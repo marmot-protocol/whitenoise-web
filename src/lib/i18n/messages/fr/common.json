@@ -1,0 +1,124 @@
+{
+    "skipLink": "Aller au contenu",
+    "header": {
+        "home": "Accueil de White Noise",
+        "mainNavigation": "Navigation principale",
+        "mobileNavigation": "Navigation mobile",
+        "openMenu": "Ouvrir le menu",
+        "closeMenu": "Fermer le menu",
+        "more": "Plus",
+        "moreActive": "Plus / {page}"
+    },
+    "navigation": {
+        "home": "Accueil",
+        "privacyMatters": "La vie privée compte",
+        "contribute": "Contribuer",
+        "blog": "Blog",
+        "faq": "FAQ",
+        "privacyPolicy": "Politique de confidentialité",
+        "termsOfService": "Conditions d’utilisation",
+        "canary": "Canari",
+        "download": "Télécharger"
+    },
+    "guides": {
+        "documentation": {
+            "title": "Documentation",
+            "navigationLabel": "Sections de la documentation",
+            "description": "Guides pratiques, paramètres et dépannage pour White Noise.",
+            "sections": {
+                "getStarted": "Premiers pas",
+                "using": "Utiliser White Noise",
+                "settings": "Paramètres",
+                "troubleshooting": "Dépannage",
+                "agents": "Agents",
+                "build": "Développement"
+            }
+        },
+        "agents": {
+            "title": "Agents",
+            "navigationLabel": "Sections du guide des agents",
+            "description": "Connectez à White Noise sur votre téléphone un agent compatible qui fonctionne déjà sur votre Mac ou votre ordinateur Linux.",
+            "sections": {
+                "gettingStarted": "Premiers pas"
+            }
+        },
+        "builders": {
+            "title": "Pour les développeurs",
+            "navigationLabel": "Sections du guide des développeurs",
+            "description": "Ajoutez des discussions de groupe chiffrées de bout en bout à votre application. Marmot utilise des identités Nostr sans exiger de numéro de téléphone.",
+            "sections": {
+                "gettingStarted": "Premiers pas",
+                "choosingMarmot": "Pourquoi choisir Marmot",
+                "clientFlow": "Fonctionnement du client",
+                "protocolBasics": "Principes du protocole",
+                "repositories": "Dépôts de code"
+            }
+        },
+        "marmot": {
+            "title": "Protocole Marmot",
+            "navigationLabel": "Sections du guide du protocole",
+            "description": "Découvrez les règles communes que les clients doivent suivre pour envoyer et recevoir des invitations et des messages de groupe chiffrés.",
+            "sections": {
+                "gettingStarted": "Premiers pas",
+                "identity": "Identité",
+                "groupsAndEncryption": "Groupes et chiffrement",
+                "messageDelivery": "Acheminement des messages"
+            }
+        }
+    },
+    "documentation": {
+        "onThisPage": "Sur cette page",
+        "codeExample": "Exemple de code",
+        "scrollableTable": "Tableau défilant de la documentation",
+        "currentSection": "{navigation} : {section}"
+    },
+    "notices": {
+        "legalTranslation": "Cette traduction vous est fournie pour faciliter la lecture. En cas de divergence, la version anglaise fait foi.",
+        "legalTranslationLink": "Lire la version anglaise",
+        "untranslated": "Cette page s’affiche en anglais en attendant sa traduction dans votre langue."
+    },
+    "language": {
+        "menu": "Langue : {language}",
+        "navigation": "Langues"
+    },
+    "theme": {
+        "toLight": "Passer au mode clair",
+        "toDark": "Passer au mode sombre"
+    },
+    "closing": {
+        "statement": "Gardez vos discussions\nentre participants.",
+        "download": "Télécharger"
+    },
+    "footer": {
+        "legalNavigation": "Mentions légales",
+        "copyright": "© {year} Internet Privacy Foundation"
+    },
+    "supporters": {
+        "label": "Soutiens du projet",
+        "heading": "Avec le soutien de"
+    },
+    "copy": {
+        "action": "Copier {label}",
+        "copied": "Copié : {label}.",
+        "unavailable": "La copie est indisponible. Sélectionnez le texte et copiez-le manuellement."
+    },
+    "error": {
+        "notFound": "Page introuvable",
+        "failed": "Une erreur est survenue",
+        "notFoundHeading": "Page introuvable.",
+        "failedHeading": "Une erreur est survenue.",
+        "backHome": "Retour à l’accueil",
+        "messages": {
+            "notFound": "Introuvable",
+            "internalError": "Erreur interne",
+            "retry": "Veuillez réessayer dans un instant.",
+            "contentUnavailable": "Le contenu est temporairement indisponible. Veuillez réessayer dans un instant.",
+            "documentationNotFound": "Documentation introuvable",
+            "blogPostNotFound": "Article de blog introuvable",
+            "agentGuideNotFound": "Guide de l’agent introuvable"
+        }
+    },
+    "schema": {
+        "websiteDescription": "Une messagerie privée et open source. Des discussions chiffrées de bout en bout sans numéro de téléphone ni adresse e-mail."
+    }
+}

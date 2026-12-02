@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "title": "參與貢獻與捐款",
+        "description": "一起開發 White Noise。貢獻程式碼、設計、翻譯，提供意見回饋，或捐款支持。"
+    },
+    "schema": {
+        "name": "為 White Noise 做出貢獻",
+        "description": "透過撰寫程式碼、設計、測試、翻譯或捐款，協助改進 White Noise。"
+    },
+    "intro": {
+        "title": "一起把它做得更好。",
+        "description": "White Noise 是由非營利組織支持的開放原始碼應用程式。你可以撰寫程式碼、測試新版本、翻譯應用程式或捐款。"
+    },
+    "ways": {
+        "build": {
+            "title": "和我們一起開發。",
+            "description": "修正應用程式的錯誤、改進 Marmot 程式庫，或開發你自己的應用程式，讓它能與 White Noise 互通。",
+            "link": "開發者指南"
+        },
+        "community": {
+            "title": "加入社群。",
+            "description": "測試新版本、提供意見回饋、翻譯應用程式，或參與設計與寫作。無需會寫程式。",
+            "link": "在 Signal 上加入"
+        }
+    },
+    "donate": {
+        "label": "支持 White Noise",
+        "heading": "捐款支持專案。",
+        "text": "捐款由支持 White Noise 的非營利組織 Internet Privacy Foundation 收取。款項用於撰寫和審查程式碼、測試新版本、修正錯誤，以及讓應用程式更好用。",
+        "action": "捐款"
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "title": "Yksityisyydellä on väliä",
+        "description": "Yksityisissä keskusteluissa voimme ajatella rauhassa, lähentyä ja olla omia itsejämme. Lue White Noisen periaatteista."
+    },
+    "schema": {
+        "headline": "Yksityisyys on osa ihmisyyttä.",
+        "description": "Miksi yksityiset keskustelut ovat tärkeitä ja miten White Noise suojaa niitä."
+    },
+    "intro": {
+        "title": "Yksityisyys on osa ihmisyyttä.",
+        "description": "Keskustelu ystävän kanssa. Kysymys, jota et ole vielä valmis esittämään ääneen. Ajatus, jolle haluat antaa aikaa kasvaa."
+    },
+    "sections": {
+        "room": {
+            "heading": "Tilaa olla oma itsesi.",
+            "paragraphs": [
+                "Puhumme eri tavalla, kun tiedämme, että joku kuuntelee. Yksityisessä tilassa voimme selvitellä asioita, muuttaa mieltämme ja päästä lähemmäs toisiamme ilman yleisölle esiintymistä.",
+                "Sellaista tilaa pitäisi olla myös verkossa. Arkiset viestimme ansaitsevat yhtä hyvän suojan kuin keskustelu suljetun oven takana."
+            ]
+        },
+        "encryption": {
+            "heading": "Yksityisyys kuuluu keskusteluun.",
+            "paragraphs": [
+                "White Noise salaa jokaisen keskustelun päästä päähän, niin kahden kesken kuin ryhmissä. Jakamasi kuvat, ääniviestit ja suunnitelmat tavoittavat siten vain keskustelun osallistujat. He voivat silti kopioida tai jakaa vastaanottamansa sisällön, ja keskustelussa oleva tekoälyagentti voi välittää viestejä mallinsa tarjoajalle tai käyttämilleen työkaluille.",
+                "Voit luoda profiilin ilman puhelinnumeroa tai sähköpostiosoitetta. Profiilisi nimi, kuva ja kuvausteksti ovat julkisia, joten valitse sellaiset, jotka olet valmis jakamaan."
+            ]
+        },
+        "choice": {
+            "heading": "Mahdollisuus, joka kannattaa säilyttää.",
+            "paragraphs": [
+                "Haluamme, että yksityinen viestintä on arkipäivää. Että muihin on helppo pitää yhteyttä ja keskustelut saa pitää omassa hallinnassa.",
+                "White Noise tekee osansa tämän eteen. Sovellus kehittyy edelleen, ja voit osallistua sen kehittämiseen."
+            ]
+        },
+        "practice": {
+            "heading": "Näin toimimme käytännössä.",
+            "paragraphs": [
+                "Avaimesi ja keskusteluhistoriasi tallennetaan laitteellesi. Releiksi kutsutut palvelimet tallentavat ja välittävät viestiesi salattuja kopioita. Jokainen ryhmäviesti allekirjoitetaan kertakäyttöisellä avaimella profiiliavaimesi sijaan. Releen ylläpitäjä voi nähdä IP-osoitteesi ja sen, mitkä salatut viestit kuuluvat samaan ryhmään. Tämä koskee myös Internet Privacy Foundationia sen omilla releillä. Julkaisemasi Nostr-yhteystietoluettelot ovat julkisia.",
+                "Haluamme tietää, toimiiko sovellus käytännössä, mitä ominaisuuksia käytetään ja missä ilmenee ongelmia. Siksi kysymme lupaasi. Käyttötietojen ja telemetrian jakaminen on pois päältä, kunnes otat sen käyttöön. Kieltäytyminen ei maksa sinulle mitään. Tuoteanalytiikka käyttää ennalta määriteltyjä tapahtumia ja luokkiin jaettuja arvoja. Telemetria sisältää koostettuja suorituskykymittauksia, nollattavan asennustunnisteen, sovellus- ja laitetietoja sekä releiden osoitteet. Kumpikaan tietovirta ei sisällä viestien sisältöä, julkisia avaimia, yhteystietoja tai tilien ja ryhmien tunnisteita. Käytämme näihin mittauksiin omia palvelimiamme. Sovelluksessa ei ole mainostunnisteita eikä seurantatyökaluja. Ryhmien diagnostiikkalokeilla on oma jakamisasetuksensa. iOS:llä ja Androidilla jakamisen käyttöönotto lähettää jakoehdot täyttävät lokit automaattisesti Internet Privacy Foundationille. Nämä tarkemmat lokit sisältävät ryhmien ja viestien tunnisteet. Viestien sisältöä tai avainmateriaalia niissä ei koskaan ole.",
+                "On helppo sanoa, että pyydämme lupaa. Sen osoittaminen käytännössä on vaikeampaa. Siksi olemme kirjanneet tarkasti, mitä tietoja laitteeltasi lähtee, mitä palvelimemme voivat ja eivät voi niistä päätellä sekä kuinka kauan tietoja säilytetään."
+            ]
+        }
+    },
+    "policy": {
+        "link": "Lue tietosuojakäytäntömme",
+        "description": "Katso, miten White Noise käsittelee tietojasi, mitä tietoja kerätään ja miten voit vaikuttaa yksityisyyteesi."
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "İndir",
+        "description": "White Noise’u iPhone için App Store’dan, Android için Zapstore, Google Play veya GitHub’dan ücretsiz indirin. Telefon numarası veya e-posta gerekmez."
+    },
+    "schema": {
+        "description": "Gizliliğe odaklanan mesajlaşma uygulaması White Noise’u iPhone ve Android için indirin."
+    },
+    "intro": {
+        "title": "White Noise’u indirin",
+        "description": "İki dokunuşla profil oluşturabilirsiniz."
+    },
+    "options": {
+        "iphone": {
+            "name": "iPhone",
+            "requires": "iOS 18 veya üzeri gerekir."
+        },
+        "android": {
+            "name": "Android",
+            "requires": "Android 11 veya üzeri gerekir."
+        }
+    },
+    "stores": {
+        "githubRelease": "GitHub sürümü"
+    },
+    "setUp": "{platform} kurulumu",
+    "firstMessage": {
+        "heading": "Sohbet başlatın veya sohbete katılın",
+        "start": "Sohbet başlatmak için karşı tarafın profil bağlantısını veya QR kodunu kullanın. Henüz White Noise kullanmıyorsa {link} gönderin.",
+        "downloadLink": "indirme bağlantısını",
+        "join": "Bir arkadaşınız size indirme bağlantısı gönderdiyse bir profil oluşturun ve herkese açık profil bağlantınızı ona gönderin. {settings} bölümünde önce profilinize, sonra {shareProfile} ve {shareProfileUrl} seçeneklerine dokunun. Davet {chats} bölümünde göründüğünde açın ve {accept} düğmesine dokunun.",
+        "app": {
+            "settings": "Ayarlar",
+            "shareProfile": "Profili paylaş (Android’de Paylaş ve bağlan)",
+            "shareProfileUrl": "Profil URL’sini paylaş",
+            "chats": "Sohbetler",
+            "accept": "Kabul et"
+        },
+        "iphone": "iPhone’da ilk sohbet",
+        "android": "Android’de ilk sohbet",
+        "faq": "Tüm sorular"
+    }
+}
