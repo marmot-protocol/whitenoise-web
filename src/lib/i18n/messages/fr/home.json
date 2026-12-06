@@ -13,21 +13,6 @@
         "firstChat": "Voir comment démarrer une discussion",
         "note": "Gratuit, open source et sans publicité."
     },
-    "demo": {
-        "heading": "Découvrez l’application en action",
-        "description": "Lisez en anglais un message reçu en espagnol, puis rédigez une réponse en anglais et envoyez-la en espagnol.",
-        "play": "Lancer la démo Android",
-        "failed": "La démo n’a pas pu être lue.",
-        "openVideo": "Ouvrir la vidéo",
-        "setup": "Configurer Offline Translator",
-        "transcriptTitle": "Lire les étapes de la démo",
-        "transcript": {
-            "translate": "Faites un appui long sur le message d’Elena en espagnol, puis touchez Traduire. Le message indique « See you at seven at the west gate? » (On se retrouve à sept heures à l’entrée ouest ?).",
-            "reply": "Saisissez « I have the tickets. » (J’ai les billets.) Fermez le clavier, ouvrez le menu des pièces jointes, puis touchez Traduire.",
-            "send": "Vérifiez l’aperçu en espagnol, « Tengo las entradas. » Touchez Envoyer pour envoyer la réponse en espagnol dans la discussion."
-        },
-        "videoLabel": "Démonstration de la traduction dans White Noise sur Android"
-    },
     "features": {
         "privateMessages": {
             "title": "Messages privés.\nGroupes privés.",

@@ -13,21 +13,6 @@
         "firstChat": "Veja como iniciar uma conversa",
         "note": "Gratuito, de código aberto e sem anúncios."
     },
-    "demo": {
-        "heading": "Veja como o app funciona",
-        "description": "Leia em inglês uma mensagem recebida em espanhol. Depois, escreva uma resposta em inglês e envie em espanhol.",
-        "play": "Assistir à demonstração no Android",
-        "failed": "Não foi possível reproduzir a demonstração.",
-        "openVideo": "Abrir o vídeo",
-        "setup": "Configure o Offline Translator",
-        "transcriptTitle": "Ler a transcrição",
-        "transcript": {
-            "translate": "Toque e segure a mensagem em espanhol da Elena e toque em Traduzir. A tradução é “See you at seven at the west gate?” (Nos vemos às sete na entrada oeste?).",
-            "reply": "Digite “I have the tickets.” (Estou com os ingressos.) Feche o teclado, abra o menu de anexos e toque em Traduzir.",
-            "send": "Confira a prévia em espanhol, “Tengo las entradas.” Toque em Enviar para mandar a resposta em espanhol na conversa."
-        },
-        "videoLabel": "Demonstração de tradução do White Noise no Android"
-    },
     "features": {
         "privateMessages": {
             "title": "Mensagens privadas.\nGrupos privados.",

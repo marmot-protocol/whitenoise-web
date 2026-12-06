@@ -13,21 +13,6 @@
         "firstChat": "Sohbet başlatmayı öğrenin",
         "note": "Ücretsiz, açık kaynaklı ve reklamsız."
     },
-    "demo": {
-        "heading": "Uygulamanın nasıl çalıştığını görün",
-        "description": "Gelen İspanyolca mesajı İngilizce okuyun. Ardından yanıtınızı İngilizce yazıp İspanyolca gönderin.",
-        "play": "Android videosunu oynat",
-        "failed": "Video oynatılamadı.",
-        "openVideo": "Videoyu aç",
-        "setup": "Offline Translator’ı kur",
-        "transcriptTitle": "Videodaki adımları okuyun",
-        "transcript": {
-            "translate": "Elena’nın İspanyolca mesajına basılı tutun ve “Çevir”e dokunun. İngilizce çeviride “See you at seven at the west gate?” (“Saat yedide batı kapısında buluşalım mı?”) yazıyor.",
-            "reply": "“I have the tickets.” (“Biletler bende.”) yazın. Klavyeyi kapatın, dosya eki menüsünü açın ve “Çevir”e dokunun.",
-            "send": "İspanyolca önizlemeyi kontrol edin: “Tengo las entradas.” İspanyolca yanıtı sohbete göndermek için “Mesaj gönder”e dokunun."
-        },
-        "videoLabel": "Android’de White Noise çeviri demosu"
-    },
     "features": {
         "privateMessages": {
             "title": "Gizli mesajlar.\nGizli gruplar.",

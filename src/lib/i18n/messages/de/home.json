@@ -13,21 +13,6 @@
         "firstChat": "So startest du einen Chat",
         "note": "Kostenlos, quelloffen und werbefrei."
     },
-    "demo": {
-        "heading": "So funktioniert die App",
-        "description": "Lies eine eingehende spanische Nachricht auf Englisch. Schreib dann eine Antwort auf Englisch und sende sie auf Spanisch.",
-        "play": "Android-Demo abspielen",
-        "failed": "Die Demo konnte nicht abgespielt werden.",
-        "openVideo": "Video öffnen",
-        "setup": "Offline Translator einrichten",
-        "transcriptTitle": "Demo nachlesen",
-        "transcript": {
-            "translate": "Halte Elenas spanische Nachricht gedrückt und tippe auf „Übersetzen“. Auf Englisch lautet sie „See you at seven at the west gate?“ (Sehen wir uns um sieben am Westtor?).",
-            "reply": "Schreib „I have the tickets.“ (Ich habe die Eintrittskarten.) Schließe die Tastatur, öffne das Menü für Anhänge und tippe auf „Übersetzen“.",
-            "send": "Prüfe die spanische Vorschau „Tengo las entradas.“ Tippe auf „Nachricht senden“, um die spanische Antwort im Chat zu senden."
-        },
-        "videoLabel": "Übersetzungsdemo von White Noise für Android"
-    },
     "features": {
         "privateMessages": {
             "title": "Private Nachrichten.\nPrivate Gruppen.",

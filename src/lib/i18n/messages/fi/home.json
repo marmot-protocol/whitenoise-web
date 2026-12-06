@@ -13,21 +13,6 @@
         "firstChat": "Katso, miten keskustelu aloitetaan",
         "note": "Maksuton, avoimen lähdekoodin sovellus ilman mainoksia."
     },
-    "demo": {
-        "heading": "Katso, miten sovellus toimii",
-        "description": "Lue saamasi espanjankielinen viesti englanniksi. Kirjoita sitten vastaus englanniksi ja lähetä se espanjaksi.",
-        "play": "Toista Android-demo",
-        "failed": "Demoa ei voitu toistaa.",
-        "openVideo": "Avaa video",
-        "setup": "Ota Offline Translator käyttöön",
-        "transcriptTitle": "Lue demon vaiheet",
-        "transcript": {
-            "translate": "Paina Elenan espanjankielistä viestiä pitkään ja napauta Käännä. Siinä lukee ”See you at seven at the west gate?” (Nähdäänkö seitsemältä länsiportilla?)",
-            "reply": "Kirjoita ”I have the tickets.” (Minulla on liput.) Sulje näppäimistö, avaa liitevalikko ja napauta Käännä.",
-            "send": "Tarkista espanjankielinen esikatselu ”Tengo las entradas.” Napauta Lähetä, niin espanjankielinen vastaus ilmestyy keskusteluun."
-        },
-        "videoLabel": "White Noisen käännösdemo Androidilla"
-    },
     "features": {
         "privateMessages": {
             "title": "Yksityiset viestit.\nYksityiset ryhmät.",

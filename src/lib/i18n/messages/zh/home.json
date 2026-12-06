@@ -13,21 +13,6 @@
         "firstChat": "了解如何开始聊天",
         "note": "免费、开源、无广告。"
     },
-    "demo": {
-        "heading": "看看怎么用",
-        "description": "把收到的西班牙语消息译成英语，再用英语撰写回复，以西班牙语发送。",
-        "play": "播放 Android 演示",
-        "failed": "无法播放演示。",
-        "openVideo": "打开视频",
-        "setup": "设置 Offline Translator",
-        "transcriptTitle": "查看演示步骤",
-        "transcript": {
-            "translate": "长按 Elena 发来的西班牙语消息，然后点按“翻译”。英文译文是“See you at seven at the west gate?”（七点在西门见？）",
-            "reply": "输入“I have the tickets.”（票在我这儿。）收起键盘，打开附件菜单，然后点按“翻译”。",
-            "send": "查看西班牙语预览“Tengo las entradas.”，然后点按“发送”，将西班牙语回复发到聊天中。"
-        },
-        "videoLabel": "White Noise Android 翻译演示"
-    },
     "features": {
         "privateMessages": {
             "title": "私密消息。\n私密群聊。",

@@ -13,21 +13,6 @@
         "firstChat": "See how to start a chat",
         "note": "Free, open source and ad-free."
     },
-    "demo": {
-        "heading": "See how the app works",
-        "description": "Read an incoming Spanish message in English, then type a reply in English and send it in Spanish.",
-        "play": "Play Android demo",
-        "failed": "The demo could not play.",
-        "openVideo": "Open the video",
-        "setup": "Set up Offline Translator",
-        "transcriptTitle": "Read the demo",
-        "transcript": {
-            "translate": "Long-press Elena’s Spanish message and tap Translate. It reads “See you at seven at the west gate?”",
-            "reply": "Type “I have the tickets.” Close the keyboard, open the attachment menu and tap Translate.",
-            "send": "Check the Spanish preview, “Tengo las entradas.” Tap Send to put the Spanish reply in the chat."
-        },
-        "videoLabel": "White Noise Android translation demo"
-    },
     "features": {
         "privateMessages": {
             "title": "Private messages.\nPrivate groups.",

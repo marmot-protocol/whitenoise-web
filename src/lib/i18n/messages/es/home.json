@@ -13,21 +13,6 @@
         "firstChat": "Cómo iniciar un chat",
         "note": "Gratis, de código abierto y sin anuncios."
     },
-    "demo": {
-        "heading": "Mira cómo funciona la app",
-        "description": "Lee en inglés un mensaje que recibiste en español. Luego escribe una respuesta en inglés y envíala en español.",
-        "play": "Reproducir la demo de Android",
-        "failed": "No se pudo reproducir la demostración.",
-        "openVideo": "Abrir el video",
-        "setup": "Configurar Offline Translator",
-        "transcriptTitle": "Leer la demostración",
-        "transcript": {
-            "translate": "Mantén pulsado el mensaje en español de Elena y toca «Traducir». En inglés dice «See you at seven at the west gate?» («¿Nos vemos a las siete en la puerta oeste?»).",
-            "reply": "Escribe «I have the tickets.» («Tengo las entradas»). Cierra el teclado, abre el menú de adjuntos y toca «Traducir».",
-            "send": "Comprueba que la vista previa en español diga «Tengo las entradas.» y toca «Enviar mensaje» para enviar la respuesta en español al chat."
-        },
-        "videoLabel": "Demostración de traducción en White Noise para Android"
-    },
     "features": {
         "privateMessages": {
             "title": "Mensajes privados.\nGrupos privados.",
