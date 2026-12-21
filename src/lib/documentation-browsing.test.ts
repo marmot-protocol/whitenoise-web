@@ -22,6 +22,13 @@ describe("guide browsing context", () => {
         expect(context).toContain("#guide-using-media-linux");
         expect(guideReturnUrl(null, "linux")).toBe("/docs?platform=linux");
     });
+    it("keeps macOS as its own guide filter", () => {
+        expect(guideFilters(new URL("https://www.whitenoise.chat/docs?platform=macos"))).toEqual({
+            platform: "macos",
+            query: "",
+        });
+        expect(guideReturnUrl(null, "macos")).toBe("/docs?platform=macos");
+    });
     it("rejects external or unrelated return destinations and unexpected fragments", () => {
         for (const value of [
             "https://other.example/docs",

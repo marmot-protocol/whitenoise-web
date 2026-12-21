@@ -12660,5 +12660,581 @@
             "alt": "Group Moderation screen showing No reports to review."
         },
         "locales": {}
+    },
+    {
+        "id": "macos-welcome",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/welcome.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "68afd0a73bafed8c2083bd9af33e399ea4f07a5f6d61b6f1f2c69a3283423b6d",
+        "dimensions": {
+            "width": 480,
+            "height": 680
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["get-started/install/macos"],
+        "presentation": {
+            "url": "/docs/macos/welcome.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 480,
+                "height": 680
+            },
+            "highlights": [],
+            "alt": "White Noise for macOS welcome screen with Sign In and Sign Up buttons."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-sign-up",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/sign-up.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "7c352d5c4401a6678434aa2041e132486d44c73e475be1593b616d4b51798481",
+        "dimensions": {
+            "width": 480,
+            "height": 680
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["get-started/install/macos"],
+        "presentation": {
+            "url": "/docs/macos/sign-up.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 480,
+                "height": 680
+            },
+            "highlights": [],
+            "alt": "Create Your Profile screen in White Noise for macOS showing Name, About, Add Photo, public visibility note and Create Profile."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-sign-in",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/sign-in.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "fcb52cc90b9e18cce134d504020cdc80f5475faa9f2e3a0cc2b661f87608565d",
+        "dimensions": {
+            "width": 480,
+            "height": 680
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["get-started/install/macos"],
+        "presentation": {
+            "url": "/docs/macos/sign-in.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 480,
+                "height": 680
+            },
+            "highlights": [],
+            "alt": "Sign In screen in White Noise for macOS with an empty Private Key field and Use a Remote Signer button."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-new-chat",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/new-chat.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "81839df9d70e397041fbe7b12a2057cef5da1198b21f9c37a94d71138b0d7e12",
+        "dimensions": {
+            "width": 1040,
+            "height": 700
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["get-started/first-message/macos", "using/contacts/macos"],
+        "presentation": {
+            "url": "/docs/macos/new-chat.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 1040,
+                "height": 700
+            },
+            "highlights": [],
+            "alt": "New Chat search panel in White Noise for macOS showing a contact lookup result for a synthetic profile."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-conversation",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/conversation.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "80b9ff05b22dc3b3b8370d3508a36786c5073902da437477f7d6b35f40f51bfc",
+        "dimensions": {
+            "width": 1040,
+            "height": 700
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["get-started/first-message/macos", "using/messages/macos"],
+        "presentation": {
+            "url": "/docs/macos/conversation.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 1040,
+                "height": 700
+            },
+            "highlights": [],
+            "alt": "White Noise for macOS showing a synthetic group conversation with fictional messages and the message composer."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-new-group",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/new-group.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "c34e1672c66934c10ec2526b39335e1d452d69c34d8dcd1cf9ceb01d789b549f",
+        "dimensions": {
+            "width": 1040,
+            "height": 700
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/groups/macos"],
+        "presentation": {
+            "url": "/docs/macos/new-group.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 1040,
+                "height": 700
+            },
+            "highlights": [],
+            "alt": "Set Up Group panel in White Noise for macOS with group name, Disappearing messages selector, selected member and Create button."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-group-info",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/group-info.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "67127d0b192698d2bd8d560486259c81446ba16b41394fc1eb8f1145c4c4b7e1",
+        "dimensions": {
+            "width": 1040,
+            "height": 700
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/groups/macos"],
+        "presentation": {
+            "url": "/docs/macos/group-info.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 1040,
+                "height": 700
+            },
+            "highlights": [],
+            "alt": "Group info inspector in White Noise for macOS showing quick actions, Quantum-Safe status, View Shared Media, Members and Reports."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-profile",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/profile.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "2c37cb0fe4685b4877cdc254b42fc3270a5ed439c1260100da8eda15d1b5346a",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/profiles/macos"],
+        "presentation": {
+            "url": "/docs/macos/profile.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Profile settings in White Noise for macOS showing the settings sidebar, profile card, Name, Nostr address and About fields."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-data-usage",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/data-usage.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "767b050c53ed295b2c089d34b4fed3a94aebc9571a33fc0dd8773c66b834bc4e",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/media/macos"],
+        "presentation": {
+            "url": "/docs/macos/data-usage.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Data Usage settings in White Noise for macOS showing download folder, storage limits, Manage Storage and Media Cache."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-notifications",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/notifications.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "e90b144b400a52a0d1f0c4ebefde856d69bb7b53093af77777675fc63b1489d4",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/notifications/macos"],
+        "presentation": {
+            "url": "/docs/macos/notifications.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Notifications settings in White Noise for macOS showing Allow Notifications, Local notifications and Preview options."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-devices",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/devices.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "b83dd0b8eeb2879729e43007324d2ce4038c2bf9932abad8a76292ab5d721242",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/recovery/macos"],
+        "presentation": {
+            "url": "/docs/macos/devices.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Devices settings in White Noise for macOS showing Add Device, Link This Mac and unrecognized Sign-Ins."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-privacy-security",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/privacy-security.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "3424006f154b82e883dc98f67b13ef58b07f57d796de4832158915d3bd19cb4b",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["using/privacy/macos"],
+        "presentation": {
+            "url": "/docs/macos/privacy-security.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Privacy & Security settings in White Noise for macOS showing Remote Content and Diagnostics & Improvements toggles."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-diagnostics-consent",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/diagnostics-consent.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "915103b6677fad5764967df4bfa3f694ca097738f80c939fe7d67d929c0a2684",
+        "dimensions": {
+            "width": 1040,
+            "height": 700
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["settings/macos/diagnostics"],
+        "presentation": {
+            "url": "/docs/macos/diagnostics-consent.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 1040,
+                "height": 700
+            },
+            "highlights": [],
+            "alt": "Help Improve White Noise sheet in White Noise for macOS with both optional sharing switches turned off."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-appearance",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/appearance.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "282441c479e56b937671eb18c4708af249f54c595b2d401cbf565108176ed6a5",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["settings/macos"],
+        "presentation": {
+            "url": "/docs/macos/appearance.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Appearance settings in White Noise for macOS showing Appearance theme, Language and Double-Click Reaction."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-preferences",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/preferences.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "46cd4511cafec8d7a4b61ed0acc2039884b1e41380063cfafa37c8a4605d48fa",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["settings/macos"],
+        "presentation": {
+            "url": "/docs/macos/preferences.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Preferences settings in White Noise for macOS showing Startup, Quick Reactions, Translation and Dictation."
+        },
+        "locales": {}
+    },
+    {
+        "id": "macos-relays",
+        "kind": "macos-app",
+        "platform": "macos",
+        "url": "/docs/macos/relays.png",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "build": "2026.12.21 (34)",
+        "configuration": "Debug",
+        "bundleId": "dev.ipf.whitenoise.mac.dev",
+        "os": "macOS 27.2.1",
+        "executableSha256": "f23098433d6e6d59595abde73c4011f38ae6cbe0083b8ad33b63107288a005a1",
+        "debugDylibSha256": "f4cff1ad5bae85f98b368609fd244d00f0873b4c64cbe1c0614d12d9b136b43a",
+        "imageSha256": "3507d1cbcb3cd69284cbc0bbf70af481eee63e5e7e1478c422eeb264b8e286c3",
+        "dimensions": {
+            "width": 760,
+            "height": 672
+        },
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profiles; fictional two-member group",
+        "verification": "navigated local macOS build; delivery across separate devices not tested",
+        "cleanupVerified": true,
+        "cleanup": "Removed isolated dev Application Support and Preferences after capture; production White Noise data untouched",
+        "guides": ["settings/macos"],
+        "presentation": {
+            "url": "/docs/macos/relays.svg",
+            "crop": {
+                "x": 0,
+                "y": 0,
+                "width": 760,
+                "height": 672
+            },
+            "highlights": [],
+            "alt": "Relays settings in White Noise for macOS showing Account Relays, connection status, Restore Defaults and Add Relay."
+        },
+        "locales": {}
     }
 ]

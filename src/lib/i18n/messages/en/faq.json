@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Which devices can I use?",
-                    "answer": "White Noise runs on iPhone, Android, Windows and Linux. Get it from the App Store for iPhone. For Android we recommend Zapstore; Google Play and GitHub downloads are also available. The Windows and Linux app downloads from GitHub.",
+                    "answer": "White Noise runs on iPhone, Android, Mac, Windows and Linux. Get it from the App Store for iPhone. For Android we recommend Zapstore; Google Play and GitHub downloads are also available. Mac (Apple silicon), Windows and Linux downloads are on GitHub.",
                     "link": "See download options"
                 },
                 "startChat": {

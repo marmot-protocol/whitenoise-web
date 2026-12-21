@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "我可以在哪些设备上使用？",
-                    "answer": "White Noise 可在 iPhone、Android、Windows 和 Linux 上使用。iPhone 版可从 App Store 下载。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。Windows 和 Linux 版从 GitHub 下载。",
+                    "answer": "White Noise 可在 iPhone、Android、Mac、Windows 和 Linux 上使用。iPhone 版可从 App Store 下载。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。Mac（Apple 芯片）、Windows 和 Linux 版可从 GitHub 下载。",
                     "link": "查看下载选项"
                 },
                 "startChat": {

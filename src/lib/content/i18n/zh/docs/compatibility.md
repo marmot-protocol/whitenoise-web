@@ -1,6 +1,6 @@
 # 兼容性
 
-这里列出了用于核对指南的版本和源代码。其他指南会链接到本页的版本说明。要获取 iPhone、Android、Windows 和 Linux 软件包，请参阅[下载](/download)。
+本页列出这些指南所核对的发布版本和源码基线。其他指南会链接到这里，以便把版本细节集中在一处。要获取 iPhone、Android、Mac、Windows 和 Linux 软件包，请参阅[下载](/download)。
 
 ## 平台基线
 
@@ -38,6 +38,14 @@
 - Windows 核对依据：发布文件清单、`SHA256SUMS.txt`、无代码签名的安装程序文件头和便携版 zip 的文件清单。安装位置、数据文件夹、更新和卸载行为以应用源代码及其 Velopack 1.2.158 更新程序为准。
 - 尚未验证：运行任一 Windows 软件包、安装 AppImage 和 Flatpak、远程签名器、关联设备、完整恢复、桌面通知集成、跨客户端消息送达。
 
+### macOS
+
+需要搭载 Apple 芯片且运行 macOS 15.6 或更新版本的 Mac。请从[下载](/download)或 [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) 获取经 Developer ID 公证的磁盘映像（`White-Noise-macOS-arm64.dmg`），或从[源代码仓库](https://github.com/marmot-protocol/whitenoise-mac)自行构建；请参阅[安装并设置 White Noise](/docs/get-started/install/macos)。
+
+- 发布版本：`v2026.12.21`，构建号 34，提交 `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`，于 2026 年 12 月 21 日核查。直接分发的 DMG 构建包含通过 Sparkle 2 实现的自动更新（**White Noise > 检查更新…**）。
+- 截图：十六张英文截图，截取自 macOS 27.2.1 上未经修改的 `v2026.12.21`（构建号 34）本地 Debug 构建，使用合成的个人资料和一个两名成员的虚构群组，且诊断共享处于关闭状态。截取后已移除隔离的开发数据。
+- 尚未检查：跨独立设备的端到端消息送达、桌面通知操作、设备关联和恢复。
+
 ### 代理连接器电脑
 
 目前网站上的设置指南列出了 Mac 和 Linux。是否支持 Windows 尚不清楚。
@@ -45,11 +53,12 @@
 ## 这意味着什么
 
 - iOS 和 Android 的说明使用上面列出的已审阅源码。已审阅的 iOS 源码比 App Store 版本新。iOS 截图来自三个分别标明的本地构建，其中包括 14 张来自已审阅的 2026.12.18 (61) 构建的截图。如果某个控件与你看到的不同，请对照你的应用版本和对应平台基线，并在有新版本时更新应用。
+- macOS 的操作步骤依据上面核查的发布版本。如果某个控件与你看到的不同，请对照你的应用版本和 macOS 基线，并选择 **White Noise > 检查更新…**（或从 GitHub Releases 安装最新的 DMG）。
 - Linux 和 Windows 的说明依据最新稳定版。桌面应用使用密码加密的保险库，并有自己的备份步骤。手机端的恢复步骤不适用于该保险库。
 - 设备截图使用合成测试数据，展示如何在应用中操作。真实设备间的消息传递不在截图验证范围内。其他应用插图来自 Android 项目提交的 2026.11.17 版界面参考图，只用于说明控件，未验证这些功能在设备上的运行情况。
 - 这些指南已对照上述来源核对过，但尚未在每个版本上做端到端测试。
 - 混合使用不同应用版本和不同客户端的整体情况仍未测试。
-- 在 Android 和已审阅的 iOS 源码中，关联设备后可以在多台设备上使用同一账号；关联设备可以加入兼容的聊天，这些聊天也可以共享较早的消息（参阅 Android 上的[已关联设备](/docs/using/devices/android)和 iOS 上的[设备](/docs/settings/ios#devices)）。关联设备也是 Linux 和 Windows 应用的新功能，本指南尚未测试；设备不关联时，第二个安装实例不会同步历史记录。
+- 在 Android、已审阅的 iOS 源码和 macOS 中，关联设备后可以在多台设备上使用同一账号；关联设备可以加入兼容的聊天，这些聊天也可以共享较早的消息（参阅 Android 上的[已关联设备](/docs/using/devices/android)、iOS 上的[设备](/docs/settings/ios#devices)和 macOS 上的[将这台 Mac 关联到另一台设备](/docs/using/recovery/macos#link-this-mac-to-another-device)）。关联设备也是 Linux 和 Windows 应用的新功能，本指南尚未测试；设备不关联时，第二个安装实例不会同步历史记录。
 - 代理连接器运行在你的 Mac 或 Linux 电脑上，与手机应用相互独立。
 
 关于固定的 MDK 源码、Rust 工具链和重点测试结果，请参阅[构建快速入门](/docs/build/quickstart)。
@@ -59,6 +68,8 @@
 在 iPhone 上，打开“设置”，然后依次进入“通用”和“iPhone 储存空间”，选择 White Noise 即可查看已安装的版本。在 Android 上，打开 **设置 > 帮助和支持 > 帮助 > 关于与许可证**。**版本**和**版本号**分别显示当前安装的版本和构建号。请把它们与 GitHub Releases 上的发布名称对照，例如 `android-v2026.11.17`。Android 系统中 White Noise 的应用详情也会显示版本。
 
 在 Windows 和 Linux 上，打开 **Settings > Help & about**，将显示的版本与桌面应用的 GitHub 发布标签对照。
+
+在 macOS 上，打开设置。在侧边栏底部的 **White Noise ·** 后面可以看到版本和构建号。
 
 ## 报告问题
 

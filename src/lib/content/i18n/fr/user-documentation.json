@@ -103,6 +103,14 @@
         "title": "Paramètres de confidentialité et de sécurité",
         "description": "Confidentialité du sélecteur d’applications, verrouillage automatique, blocage, chargement des médias et des liens, mode Isolement et effacement des données de l’app sur iPhone."
     },
+    "using/devices/android": {
+        "title": "Appareils associés",
+        "description": "Associez un autre appareil à votre compte White Noise sur Android, vérifiez l’état de sa synchronisation et supprimez-le."
+    },
+    "using/agents/android": {
+        "title": "Discuter avec des agents IA",
+        "description": "Suivez, orientez, approuvez et arrêtez le travail d’un agent IA dans une discussion White Noise sur Android."
+    },
     "troubleshooting/access": {
         "title": "Accès au compte",
         "description": "Retrouvez l’usage de votre identité White Noise et découvrez ce qu’une clé privée peut restaurer."
@@ -231,12 +239,52 @@
         "title": "Contrôles de confidentialité",
         "description": "Verrouillez le coffre et gérez les liens, les lieux, les aperçus de notifications, le blocage de contacts et le proxy sous Windows ou Linux. Le chiffrement ne couvre pas l’ensemble du dossier de données."
     },
-    "using/devices/android": {
-        "title": "Appareils associés",
-        "description": "Associez un autre appareil à votre compte White Noise sur Android, vérifiez l’état de sa synchronisation et supprimez-le."
+    "settings/macos": {
+        "title": "Paramètres macOS",
+        "description": "Trouvez un paramètre de White Noise sur votre Mac et voyez ce qu’il change."
     },
-    "using/agents/android": {
-        "title": "Discuter avec des agents IA",
-        "description": "Suivez, orientez, approuvez et arrêtez le travail d’un agent IA dans une discussion White Noise sur Android."
+    "settings/macos/diagnostics": {
+        "title": "Diagnostic macOS et journaux locaux",
+        "description": "Choisissez les données de diagnostic que partage White Noise sur macOS. Envoyez, effacez ou exportez les journaux de votre Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Installer et configurer White Noise",
+        "description": "Installez White Noise sur un Mac doté d’une puce Apple, puis créez un profil ou connectez-vous."
+    },
+    "get-started/first-message/macos": {
+        "title": "Envoyer un message",
+        "description": "Trouvez une personne, ouvrez une discussion et répondez aux invitations dans White Noise sur votre Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Votre profil",
+        "description": "Modifiez et partagez votre profil, changez de profil, déconnectez-vous ou supprimez un profil sur votre Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contacts",
+        "description": "Voyez qui vous suivez, enregistrez des surnoms, ajoutez des personnes à des groupes, bloquez-les ou signalez-les sur votre Mac."
+    },
+    "using/groups/macos": {
+        "title": "Groupes",
+        "description": "Créez un groupe, gérez ses membres et ses admins, quittez-le ou fermez-le et traitez les signalements sur votre Mac."
+    },
+    "using/messages/macos": {
+        "title": "Messages",
+        "description": "Répondez aux messages ou ajoutez des réactions. Modifiez, transférez, traduisez, recherchez, supprimez ou signalez des messages sur votre Mac."
+    },
+    "using/media/macos": {
+        "title": "Médias et téléchargements",
+        "description": "Envoyez des fichiers, messages vocaux, GIF et autocollants. Ouvrez et enregistrez des médias et gérez les téléchargements et le stockage sur votre Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notifications",
+        "description": "Autorisez les notifications, activez-les pour chaque profil et choisissez ce qu’elles affichent sur votre Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Sauvegarder et récupérer votre compte",
+        "description": "Sauvegardez votre clé privée, connectez-vous avec cette clé et associez votre Mac à vos autres appareils."
+    },
+    "using/privacy/macos": {
+        "title": "Paramètres de confidentialité et de sécurité",
+        "description": "Gérez les contenus distants, les personnes bloquées et les diagnostics, et effacez les données de l’application sur votre Mac."
     }
 }

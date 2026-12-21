@@ -91,14 +91,6 @@
         "title": "Hesabınızı yedekleyin ve kurtarın",
         "description": "Özel anahtarınızı yedekleyin, oturumu kapatın veya bu Android cihazdaki bir hesabı silin."
     },
-    "using/devices/android": {
-        "title": "Bağlı cihazlar",
-        "description": "Android’de White Noise hesabınıza başka bir cihaz bağlayın, eşitleme durumunu kontrol edin ve cihazı kaldırın."
-    },
-    "using/agents/android": {
-        "title": "Yapay zekâ ajanlarıyla sohbet edin",
-        "description": "Android’de bir White Noise sohbetinde yapay zekâ ajanının çalışmasını izleyin, yönlendirin, onaylayın ve durdurun."
-    },
     "using/recovery/ios": {
         "title": "Hesabınızı yedekleyin ve kurtarın",
         "description": "iPhone'da özel anahtarınızı dışa aktarın, onunla giriş yapın, oturumu kapatın veya bir profili silin."
@@ -110,6 +102,14 @@
     "using/privacy/ios": {
         "title": "Gizlilik ve güvenlik ayarları",
         "description": "iPhone’da uygulama değiştirici gizliliği, otomatik kilit, engelleme, medya ve bağlantı yükleme, Kilitleme Modu ve uygulama verilerini silme."
+    },
+    "using/devices/android": {
+        "title": "Bağlı cihazlar",
+        "description": "Android’de White Noise hesabınıza başka bir cihaz bağlayın, eşitleme durumunu kontrol edin ve cihazı kaldırın."
+    },
+    "using/agents/android": {
+        "title": "Yapay zekâ ajanlarıyla sohbet edin",
+        "description": "Android’de bir White Noise sohbetinde yapay zekâ ajanının çalışmasını izleyin, yönlendirin, onaylayın ve durdurun."
     },
     "troubleshooting/access": {
         "title": "Hesap erişimi",
@@ -238,5 +238,53 @@
     "using/privacy/linux": {
         "title": "Gizlilik denetimleri",
         "description": "Windows veya Linux'ta kasayı kilitleyin, bağlantı ve konum isteklerini, bildirim önizlemelerini, kişi engellemeyi ve proxy'yi yönetin. Hangi yerel dosyaların şifreli kaldığını öğrenin."
+    },
+    "settings/macos": {
+        "title": "macOS ayarları",
+        "description": "Mac’inizde bir White Noise ayarını bulun ve neyi değiştirdiğini görün."
+    },
+    "settings/macos/diagnostics": {
+        "title": "macOS tanılama ve yerel günlükler",
+        "description": "macOS için White Noise’un hangi tanılama verilerini paylaşacağını seçin. Mac’inizde günlükleri yükleyin, temizleyin veya dışa aktarın."
+    },
+    "get-started/install/macos": {
+        "title": "White Noise'u kurun ve ayarlayın",
+        "description": "Apple çipli bir Mac’te White Noise’u kurun, ardından profil oluşturun veya oturum açın."
+    },
+    "get-started/first-message/macos": {
+        "title": "Mesaj gönderin",
+        "description": "Mac’inizde White Noise ile birini bulun, sohbet başlatın ve davetleri yanıtlayın."
+    },
+    "using/profiles/macos": {
+        "title": "Profiliniz",
+        "description": "Mac’inizde profilinizi düzenleyin ve paylaşın. Profiller arasında geçiş yapın, oturumu kapatın veya profil silin."
+    },
+    "using/contacts/macos": {
+        "title": "Kişiler",
+        "description": "Kimi takip ettiğinizi görün, takma ad kaydedin, gruplara kişi ekleyin ve Mac’inizde birini engelleyin veya bildirin."
+    },
+    "using/groups/macos": {
+        "title": "Gruplar",
+        "description": "Mac’inizde grup oluşturun, üyeleri ve yöneticileri yönetin, gruptan ayrılın veya grubu kapatın ve bildirimleri ele alın."
+    },
+    "using/messages/macos": {
+        "title": "Mesajlar",
+        "description": "Mac’inizde mesajlara yanıt verin veya tepki ekleyin. Mesajları düzenleyin, iletin, çevirin, arayın, silin veya bildirin."
+    },
+    "using/media/macos": {
+        "title": "Medya ve indirmeler",
+        "description": "Mac’inizde dosya, sesli mesaj, GIF ve çıkartma gönderin. Medyayı açıp kaydedin, indirmeleri ve depolamayı yönetin."
+    },
+    "using/notifications/macos": {
+        "title": "Bildirimler",
+        "description": "Mac’inizde bildirimlere izin verin, bunları profil bazında açın ve ne göstereceklerini seçin."
+    },
+    "using/recovery/macos": {
+        "title": "Hesabınızı yedekleyin ve kurtarın",
+        "description": "Özel anahtarınızı yedekleyin, anahtarla oturum açın ve Mac’inizi diğer cihazlarınıza bağlayın."
+    },
+    "using/privacy/macos": {
+        "title": "Gizlilik ve güvenlik ayarları",
+        "description": "Mac’inizde uzak içeriği, engellenen kullanıcıları ve tanılamayı yönetin veya uygulama verilerini silin."
     }
 }

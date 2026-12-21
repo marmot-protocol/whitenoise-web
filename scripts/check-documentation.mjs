@@ -14,6 +14,7 @@ const sourceRevisions = {
     "whitenoise-android": baseline.android.currentSource,
     "whitenoise-ios": baseline.ios.source,
     "whitenoise-linux": baseline.linux.source,
+    "whitenoise-mac": baseline.macos.source,
     "whitenoise-web": baseline.connector.guideSource,
     mdk: baseline.development.mdkSource,
     marmot: baseline.development.protocolSource,
@@ -43,6 +44,8 @@ const requiredTasks = [
     "settings/ios",
     "settings/linux",
     "settings/linux/diagnostics",
+    "settings/macos",
+    "settings/macos/diagnostics",
     "settings/android/diagnostics",
     "settings/android/translation",
     "settings/android/dictation",
@@ -53,33 +56,43 @@ const requiredTasks = [
     "get-started/install/android",
     "get-started/install/ios",
     "get-started/install/linux",
+    "get-started/install/macos",
     "get-started/first-message/android",
     "get-started/first-message/ios",
     "get-started/first-message/linux",
+    "get-started/first-message/macos",
     "using/profiles/android",
     "using/profiles/ios",
     "using/profiles/linux",
+    "using/profiles/macos",
     "using/contacts/android",
     "using/contacts/ios",
     "using/contacts/linux",
+    "using/contacts/macos",
     "using/groups/android",
     "using/groups/ios",
     "using/groups/linux",
+    "using/groups/macos",
     "using/messages/android",
     "using/messages/ios",
     "using/messages/linux",
+    "using/messages/macos",
     "using/media/android",
     "using/media/ios",
     "using/media/linux",
+    "using/media/macos",
     "using/notifications/android",
     "using/notifications/ios",
     "using/notifications/linux",
+    "using/notifications/macos",
     "using/recovery/android",
     "using/recovery/ios",
     "using/recovery/linux",
+    "using/recovery/macos",
     "using/privacy/android",
     "using/privacy/ios",
     "using/privacy/linux",
+    "using/privacy/macos",
     "using/devices/android",
     "using/agents/android",
     "troubleshooting/access",
@@ -116,7 +129,7 @@ for (const page of pages) {
         page.slug === "compatibility" || page.slug.startsWith(`${page.category}/`),
         `Unexpected guide namespace: ${page.slug}`
     );
-    const platform = page.slug.match(/\/(android|ios|linux)(?:\/|$)/)?.[1] ?? "shared";
+    const platform = page.slug.match(/\/(android|ios|macos|linux)(?:\/|$)/)?.[1] ?? "shared";
     assert.equal(page.platform, platform, `Wrong platform: ${page.slug}`);
     assert(/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(page.slug), "Unsafe documentation slug");
     assert(routes.includes(`/docs/${page.slug}`), `Missing Markdown routing for ${page.slug}`);
@@ -188,6 +201,8 @@ async function checkLocalizedCapture(image, baselineCapture, kind) {
             assert.match(digest, /^[a-f0-9]{64}$/);
     } else if (kind === "simulator") {
         assert.match(image.executableSha256, /^[a-f0-9]{64}$/);
+    } else if (kind === "macos-app") {
+        assert.match(image.executableSha256, /^[a-f0-9]{64}$/);
     }
     const bytes = await readFile(new URL(`static${image.url}`, root));
     assert.equal(
@@ -242,7 +257,7 @@ for (const capture of captures) {
         );
     const kind = capture.kind ?? "device";
     assert(
-        ["device", "source-render", "desktop", "simulator"].includes(kind),
+        ["device", "source-render", "desktop", "simulator", "macos-app"].includes(kind),
         "Unknown image evidence kind"
     );
     if (kind === "device") {
@@ -336,8 +351,27 @@ for (const capture of captures) {
                 Number.isInteger(size) && size > 0,
                 "Desktop image dimensions must be positive pixels"
             );
+    } else if (kind === "macos-app") {
+        assert.equal(capture.platform, "macos");
+        assert.equal(capture.source, baseline.macos.source);
+        assert.equal(capture.build, baseline.macos.version);
+        assert.match(capture.os, /^macOS \d+\.\d+(?:\.\d+)?$/);
+        for (const digest of [capture.executableSha256, capture.imageSha256])
+            assert.match(digest, /^[a-f0-9]{64}$/);
+        assert.equal(typeof capture.cleanupVerified, "boolean");
+        assert(
+            !capture.apkSha256 && !capture.sourceImage,
+            "macOS captures must not claim Android or source-render evidence"
+        );
+        assert.match(capture.capturedAt, /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z)?$/);
+        assert(!Number.isNaN(Date.parse(capture.capturedAt)), "Invalid macOS capture date");
+        for (const size of [capture.dimensions.width, capture.dimensions.height])
+            assert(
+                Number.isInteger(size) && size > 0,
+                "macOS image dimensions must be positive pixels"
+            );
     }
-    assert(["android", "ios", "linux"].includes(capture.platform));
+    assert(["android", "ios", "linux", "macos"].includes(capture.platform));
     assert(
         new RegExp(`^/docs/${capture.platform}/[a-z-]+\\.png$`).test(capture.url),
         "Unexpected capture path"
@@ -355,7 +389,7 @@ for (const capture of captures) {
         capture.imageSha256,
         `Changed capture: ${capture.id}`
     );
-    if (kind === "desktop" || kind === "simulator") {
+    if (kind === "desktop" || kind === "simulator" || kind === "macos-app") {
         assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
         assert.equal(bytes.readUInt32BE(16), capture.dimensions.width);
         assert.equal(bytes.readUInt32BE(20), capture.dimensions.height);
@@ -409,7 +443,8 @@ for (const screen of screenCoverage.screens) {
     const key = `${screen.platform}:${screen.id}`;
     assert(!screenKeys.has(key), `Duplicate screen: ${key}`);
     screenKeys.add(key);
-    const repository = `whitenoise-${screen.platform}`;
+    const repository =
+        screen.platform === "macos" ? "whitenoise-mac" : `whitenoise-${screen.platform}`;
     assert(
         screen.source.startsWith(
             `https://github.com/marmot-protocol/${repository}/blob/${sourceRevisions[repository]}/`

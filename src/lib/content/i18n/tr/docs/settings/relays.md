@@ -9,7 +9,7 @@ Röleler, profilinizin bilgi yayımlamasını, sohbet davetleri almasını ve me
 | Paylaşma | Nerede paylaşırım (Profil) | Hesap Aktarmaları | Profilinizi ve bağlantı bilgilerinizi yayımlar. Düzenlemeler NIP-65 röle listeniz olarak yayımlanır. |
 | Alma | Nerede alırım (Gelen kutusu) | Gelen Kutusu Röleleri | İnsanların size sohbet ve grup davetleri gönderdiği yer. Düzenlemeler gelen kutusu röle listeniz olarak yayımlanır. |
 
-Aşağıdaki Android ve iOS röle denetimleri wss:// URL'leri gerektirir. Windows ve Linux röle denetimleri için [Linux ve Windows ayarları](/docs/settings/linux) sayfasına bakın.
+Aşağıdaki Android ve iOS röle denetimleri wss:// URL'leri gerektirir. Windows ve Linux röle denetimleri için [Linux ve Windows ayarları](/docs/settings/linux) sayfasına bakın. macOS için [macOS ayarları](/docs/settings/macos#relays) kılavuzuna bakın.
 
 ## Android
 
@@ -68,4 +68,4 @@ Oturum açtığınızda White Noise bu profilin röle listelerini denetler ve de
 
 ## Davet anahtarları
 
-Davet anahtarları, diğer adıyla anahtar paketleri, başkalarının sizi gruplara ekleyebilmesi için rölelere yayımlanır. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity) ve Gruplar kılavuzu: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) veya [Windows ve Linux](/docs/using/groups/linux).
+Davet anahtarları, diğer adıyla anahtar paketleri, başkalarının sizi gruplara ekleyebilmesi için rölelere yayımlanır. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity) ve Gruplar kılavuzu: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) veya [Windows ve Linux](/docs/using/groups/linux).

@@ -5,7 +5,7 @@ import { DEFAULT_LOCALE, type Locale } from "#lib/i18n/index.js";
 import { renderLocalizedMarkdown, translatedMarkdown } from "./localized-content";
 import { pageError } from "./messages.js";
 
-export type Platform = "android" | "ios" | "linux" | "shared";
+export type Platform = "android" | "ios" | "macos" | "linux" | "shared";
 export type DocumentationPage = {
     slug: string;
     title: string;
@@ -51,6 +51,7 @@ export function localizedGuideText(slug: string, locale: Locale) {
 const platformLabels = {
     android: "Android",
     ios: "iOS",
+    macos: "macOS",
     linux: "Linux & Windows",
     shared: "All platforms",
 };
@@ -58,7 +59,12 @@ export function documentationApplicability(page: Pick<DocumentationPage, "catego
     if (page.category === "agents") return baseline.connector;
     if (page.category === "build") return baseline.development;
     return page.platform === "shared"
-        ? { android: baseline.android, ios: baseline.ios, linux: baseline.linux }
+        ? {
+              android: baseline.android,
+              ios: baseline.ios,
+              macos: baseline.macos,
+              linux: baseline.linux,
+          }
         : baseline[page.platform];
 }
 export function documentationEvidence(page: Pick<DocumentationPage, "platform">) {
@@ -86,9 +92,9 @@ export async function documentationPage(slug: string, locale: Locale = DEFAULT_L
     const platforms =
         page.platform === "shared"
             ? []
-            : (["android", "ios", "linux"] as const).flatMap((platform) => {
+            : (["android", "ios", "macos", "linux"] as const).flatMap((platform) => {
                   const variant = bySlug.get(
-                      slug.replace(/\/(android|ios|linux)(?=\/|$)/, `/${platform}`)
+                      slug.replace(/\/(android|ios|macos|linux)(?=\/|$)/, `/${platform}`)
                   );
                   return variant
                       ? [

@@ -9,7 +9,7 @@ Relays let your profile publish information, receive chat invitations and delive
 | Posting | Where I post (Profile) | Account Relays | Publishes your profile and connection information. Edits are published as your NIP-65 relay list. |
 | Receiving | Where I receive (Inbox) | Inbox Relays | Where people send you chat and group invitations. Edits are published as your inbox relay list. |
 
-The Android and iOS relay controls below require wss:// URLs. For Windows and Linux relay controls, see [Linux and Windows settings](/docs/settings/linux).
+The Android and iOS relay controls below require wss:// URLs. For Windows and Linux relay controls, see [Linux and Windows settings](/docs/settings/linux). For macOS, see [macOS settings](/docs/settings/macos#relays).
 
 ## Android
 
@@ -68,4 +68,4 @@ When you sign in, White Noise checks this profile's relay lists and can propose 
 
 ## Invitation keys
 
-Invitation keys, also called key packages, are published to relays so others can add you to groups. See [Identity and keys](/docs/settings/identity) and Groups for [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) or [Windows and Linux](/docs/using/groups/linux).
+Invitation keys, also called key packages, are published to relays so others can add you to groups. See [Identity and keys](/docs/settings/identity) and Groups for [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) or [Windows and Linux](/docs/using/groups/linux).

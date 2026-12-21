@@ -91,14 +91,6 @@
         "title": "Esegui il backup e recupera il tuo account",
         "description": "Esegui il backup della tua chiave privata, esci o cancella un account da questo dispositivo Android."
     },
-    "using/devices/android": {
-        "title": "Dispositivi collegati",
-        "description": "Collega un altro dispositivo al tuo account White Noise su Android, controllane la sincronizzazione e rimuovilo."
-    },
-    "using/agents/android": {
-        "title": "Chatta con gli agenti IA",
-        "description": "Segui, guida, approva e interrompi il lavoro di un agente IA in una chat di White Noise su Android."
-    },
     "using/recovery/ios": {
         "title": "Esegui il backup e recupera il tuo account",
         "description": "Esporta la tua chiave privata, accedi con essa, esci o elimina un profilo su iPhone."
@@ -110,6 +102,14 @@
     "using/privacy/ios": {
         "title": "Impostazioni di privacy e sicurezza",
         "description": "Privacy nel selettore delle app, Blocco automatico, blocco delle persone, caricamento di contenuti multimediali e link, modalità di isolamento e cancellazione dei dati dell'app su iPhone."
+    },
+    "using/devices/android": {
+        "title": "Dispositivi collegati",
+        "description": "Collega un altro dispositivo al tuo account White Noise su Android, controllane la sincronizzazione e rimuovilo."
+    },
+    "using/agents/android": {
+        "title": "Chatta con gli agenti IA",
+        "description": "Segui, guida, approva e interrompi il lavoro di un agente IA in una chat di White Noise su Android."
     },
     "troubleshooting/access": {
         "title": "Accesso all'account",
@@ -238,5 +238,53 @@
     "using/privacy/linux": {
         "title": "Controlli della privacy",
         "description": "Gestisci il blocco della cassaforte, i link e le posizioni, le anteprime delle notifiche, il blocco dei contatti e il proxy su Windows o Linux. Scopri cosa copre la cifratura nella cartella dei dati."
+    },
+    "settings/macos": {
+        "title": "Impostazioni di macOS",
+        "description": "Trova un’impostazione di White Noise sul Mac e scopri cosa modifica."
+    },
+    "settings/macos/diagnostics": {
+        "title": "Diagnostica di macOS e log locali",
+        "description": "Scegli quali dati diagnostici condivide White Noise per macOS. Invia, cancella o esporta i log sul Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Installa e configura White Noise",
+        "description": "Installa White Noise su un Mac con chip Apple, poi crea un profilo o accedi."
+    },
+    "get-started/first-message/macos": {
+        "title": "Invia un messaggio",
+        "description": "Trova una persona, avvia una chat e rispondi agli inviti in White Noise sul Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Il tuo profilo",
+        "description": "Modifica e condividi il tuo profilo, passa a un altro profilo, esci o elimina un profilo sul Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contatti",
+        "description": "Controlla chi segui, salva soprannomi, aggiungi persone ai gruppi, bloccale o segnalale sul Mac."
+    },
+    "using/groups/macos": {
+        "title": "Gruppi",
+        "description": "Crea un gruppo, gestisci membri e amministratori, esci dal gruppo o chiudilo e gestisci le segnalazioni sul Mac."
+    },
+    "using/messages/macos": {
+        "title": "Messaggi",
+        "description": "Rispondi ai messaggi, aggiungi reazioni, modificane il testo, inoltrali, traducili, cercali, eliminali o segnalali sul Mac."
+    },
+    "using/media/macos": {
+        "title": "Contenuti multimediali e download",
+        "description": "Invia file, messaggi vocali, GIF e adesivi. Apri e salva i contenuti multimediali e gestisci download e spazio sul Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notifiche",
+        "description": "Consenti le notifiche, attivale per ogni profilo e scegli cosa mostrano sul Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Esegui il backup e recupera il tuo account",
+        "description": "Fai il backup della chiave privata, accedi con la chiave e collega il Mac agli altri dispositivi."
+    },
+    "using/privacy/macos": {
+        "title": "Impostazioni di privacy e sicurezza",
+        "description": "Gestisci contenuti remoti, utenti bloccati, diagnostica e cancellazione dei dati dell’app sul Mac."
     }
 }

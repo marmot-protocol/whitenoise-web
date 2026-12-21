@@ -2,14 +2,15 @@
 
 好的回報會描述發生了什麼事以及發生在哪裡，再與你的預期做比較。它會盡可能少分享對話資料。
 
-**隱私優先。** 螢幕截圖和記錄可能洩漏你聯絡人的名稱和金鑰。複製的訊息也會洩漏其中的文字。請裁切或遮蓋他人的資料，並在分享他們所寫的任何內容之前先徵求同意。群組診斷日誌是另一項需要選擇加入的設定，內容包含群組和訊息識別碼。在 iOS 和 Android 上，開啟記錄分享後，符合條件的記錄會自動上傳到 IPF。
+**隱私優先。** 螢幕截圖和記錄可能洩漏你聯絡人的名稱和金鑰。複製的訊息也會洩漏其中的文字。請裁切或遮蓋他人的資料，並在分享他們所寫的任何內容之前先徵求同意。群組診斷日誌是另一項需要選擇加入的設定，內容包含群組和訊息識別碼。在 iOS 和 Android 上，開啟記錄分享後，符合條件的記錄會自動上傳到 IPF。在 macOS 上，啟用這項功能也可能上傳 Mac 上已有的記錄。
 
 ## 回報管道
 
-在 Android 上，開啟 **設定 > 說明與支援 > 聯絡 White Noise 團隊**，此選項會在有使用中的個人檔案時出現。在 iOS 上，開啟 **設定 > 與支援人員聊天**。在 Windows 和 Linux 上，開啟 **Settings > Help & about > Reach out to support**。以上方式都會在 White Noise 內開啟說明。如果是可重現的錯誤，請選擇受影響的專案：
+在 Android 上，開啟 **設定 > 說明與支援 > 聯絡 White Noise 團隊**，此選項會在有使用中的個人檔案時出現。在 iOS 上，開啟 **設定 > 與支援人員聊天**。在 macOS 上，開啟設定，前往**支援**，然後按一下**開始聊天**或**開啟聊天**。在 Windows 和 Linux 上，開啟 **Settings > Help & about > Reach out to support**。以上方式都會在 White Noise 內開啟說明。如果是可重現的錯誤，請選擇受影響的專案：
 
 - [Android 問題](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 問題](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [macOS 問題](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Windows 和 Linux 問題](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [代理程式連接器問題](https://github.com/marmot-protocol/mdk/issues)
 - [網站問題](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@
 
 ## 回報之前
 
-關於 Windows 和 Linux 的記錄控制及其隱私限制，請參閱 [Linux 和 Windows 診斷與本機記錄](/docs/settings/linux/diagnostics)。
+關於 Windows 和 Linux 的記錄控制及其隱私限制，請參閱 [Linux 和 Windows 診斷與本機記錄](/docs/settings/linux/diagnostics)。在 macOS 上，請參閱 [macOS 診斷和本機記錄](/docs/settings/macos/diagnostics)。
 
 1. 記下你的平台和裝置。也請加上你的 White Noise 版本；[相容性](/docs/compatibility#find-your-version)說明了版本顯示的位置。
 2. 寫下導致問題的步驟以及發生的時間。如果出現了錯誤標籤，也請完整複製。

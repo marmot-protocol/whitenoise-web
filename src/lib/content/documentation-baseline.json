@@ -35,6 +35,18 @@
         "captureEvidence": "Debug-Production on iPhone 17, iOS 27.2 Simulator; not App Store or physical-device qualification",
         "capturedAt": "2026-12-21"
     },
+    "macos": {
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "version": "2026.12.21 (34)",
+        "minimumOS": "macOS 15.6",
+        "architectures": ["Apple silicon (arm64)"],
+        "channel": "GitHub Releases: Developer ID notarized Direct DMG with Sparkle 2 updates; also buildable from source",
+        "evidence": "source-reviewed against v2026.12.21 (build 34); selected screens navigated in a local macOS build",
+        "screenshots": "Sixteen local macOS build captures covering onboarding, chat, group setup and Settings using synthetic profiles and a fictional two-member group",
+        "captureEvidence": "Local Debug build of v2026.12.21 (34) on macOS 27.2.1; isolated dev data removed after capture",
+        "capturedAt": "2026-12-21",
+        "behaviorQualification": "Full end-to-end delivery across separate devices, notifications, device-linking and recovery validation pending"
+    },
     "linux": {
         "source": "084ac37092f613167f255546fb26e331540aeb98",
         "releaseSource": "084ac37092f613167f255546fb26e331540aeb98",

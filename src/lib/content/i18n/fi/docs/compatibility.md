@@ -1,6 +1,6 @@
 # Yhteensopivuus
 
-Tällä sivulla luetellaan julkaisut ja lähdeversiot, joiden perusteella oppaat on tarkistettu. Muut oppaat linkittävät tänne, jotta versiotiedot löytyvät samasta paikasta. Katso iPhone-, Android-, Windows- ja Linux-paketit sivulta [Lataa](/download).
+Tällä sivulla luetellaan julkaisut ja lähdeversiot, joiden perusteella oppaat on tarkistettu. Muut oppaat linkittävät tänne, jotta versiotiedot löytyvät samasta paikasta. Katso iPhone-, Android-, Mac-, Windows- ja Linux-paketit sivulta [Lataa](/download).
 
 ## Alustojen versiot
 
@@ -38,6 +38,14 @@ Työpöytäsovellus toimii Windows 10:ssä ja uudemmissa Windows-versioissa sek�
 - Windows-tietojen lähteet: julkaisun tiedostoluettelo ja `SHA256SUMS.txt`, asennusohjelman tiedosto-otsake, jossa ei ole koodiallekirjoitusta, sekä siirrettävän zip-paketin tiedostoluettelo. Asennus- ja tietokansio sekä päivitys- ja poistotoiminta tarkistettiin sovelluksen lähteestä ja sen Velopack 1.2.158 -päivitysohjelmasta.
 - Tarkistamatta: kummankaan Windows-paketin suoritus, AppImagen ja Flatpakin asennus, etäallekirjoittajat, linkitetyt laitteet, täysi palautus, työpöytäilmoitusten integrointi sekä viestien toimitus eri asiakasohjelmien välillä.
 
+### macOS
+
+Tarvitset Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Hanki Developer ID -notarisoitu levytiedosto (`White-Noise-macOS-arm64.dmg`) sivulta [Lataa](/download) tai [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) -sivulta tai koosta sovellus [lähdekoodista](https://github.com/marmot-protocol/whitenoise-mac). Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/macos).
+
+- Julkaisu: `v2026.12.21`, koonti 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, tarkistettu 21. joulukuuta 2026. Suorissa DMG-koontiversioissa on automaattiset päivitykset Sparkle 2:n kautta (**White Noise > Tarkista päivitykset…**).
+- Kuvakaappaukset: kuusitoista englanninkielistä kuvaa muuttamattomasta paikallisesta Debug-koontiversiosta julkaisusta `v2026.12.21` (koonti 34) macOS 27.2.1:ssä, käyttäen synteettisiä profiileja ja kuvitteellista kahden jäsenen ryhmää diagnostiikan jakamisen ollessa pois päältä. Erilliset kehitystiedot poistettiin kuvauksen jälkeen.
+- Tarkistamatta: päästä päähän -toimitus erillisten laitteiden välillä, työpöytäilmoitusten toiminnot, laitteiden linkitys ja palauttaminen.
+
 ### Agenttiliittimen tietokone
 
 Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Windows-tuesta ei ole tietoa.
@@ -45,11 +53,12 @@ Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Wind
 ## Mitä tämä tarkoittaa
 
 - iOS- ja Android-ohjeet perustuvat yllä oleviin tarkistettuihin lähteisiin. Tarkistettu iOS-lähde on App Store -versiota uudempi. iOS-kuvakaappaukset kattavat kolme erikseen tunnistettua paikallista koontiversiota, mukaan lukien neljätoista kuvaa tarkistetusta 2026.12.18 (61) -koontiversiosta. Jos jokin hallintalaite poikkeaa, vertaa sovelluksesi versiota alustan versiotietoihin ja päivitä sovellus, jos uudempi julkaisu on saatavilla.
+- macOS-ohjeet perustuvat yllä mainittuun tarkistettuun julkaisuun. Jos jokin hallintalaite poikkeaa, vertaa sovelluksesi versiota macOS-versiotietoihin ja valitse **White Noise > Tarkista päivitykset…** (tai asenna uusin DMG GitHub Releasesistä).
 - Linux- ja Windows-ohjeet noudattavat uusinta vakaata julkaisua. Työpöytäsovellus käyttää salasanalla salattua holvia ja erillistä varmuuskopiointimenettelyä. Puhelimen palautusohjeet eivät koske tätä holvia.
 - Laitteilta otetuissa kuvakaappauksissa on synteettistä testidataa, ja ne näyttävät, miten sovelluksessa liikutaan. Viestien toimitus oikeiden laitteiden välillä ei kuulunut niiden tarkoitukseen. Muut sovelluskuvitukset ovat Android-projektin versionhallintaan tallennettuja käyttöliittymän viitekuvia versiosta 2026.11.17. Ne havainnollistavat hallintalaitteita väittämättä, että kyseiset toiminnot olisi ajettu laitteella.
 - Oppaat on tarkistettu näitä lähteitä vastaan, mutta niitä ei ole testattu kokonaisuudessaan päästä päähän jokaisella julkaisulla.
 - Sekaversioita ja eri asiakasohjelmien yhdistelmiä ei ole testattu yhdessä kokonaisuutena.
-- Androidissa ja tarkistetussa iOS-lähteessä voit linkittää laitteita käyttääksesi niillä samaa tiliä; yhteensopivat keskustelut voivat ottaa linkitetyt laitteet mukaan ja jakaa aiempia viestejä (katso [Linkitetyt laitteet](/docs/using/devices/android) Androidissa ja [Laitteet](/docs/settings/ios#devices) iOS:ssä). Linkitetyt laitteet ovat myös Linux- ja Windows-sovelluksen uusi ominaisuus, jota ei testattu näitä oppaita varten; ilman linkitystä toinen asennus ei synkronoi historiaasi.
+- Androidissa, tarkistetussa iOS-lähteessä ja macOS:ssä voit linkittää laitteita käyttääksesi niillä samaa tiliä; yhteensopivat keskustelut voivat ottaa linkitetyt laitteet mukaan ja jakaa aiempia viestejä (katso [Linkitetyt laitteet](/docs/using/devices/android) Androidissa, [Laitteet](/docs/settings/ios#devices) iOS:ssä ja [Linkitä tämä Mac toiseen laitteeseen](/docs/using/recovery/macos#link-this-mac-to-another-device) macOS:ssä). Linkitetyt laitteet ovat myös Linux- ja Windows-sovelluksen uusi ominaisuus, jota ei testattu näitä oppaita varten; ilman linkitystä toinen asennus ei synkronoi historiaasi.
 - Agenttiliittimet toimivat Macissa tai Linux-tietokoneessa erillään puhelinsovelluksesta.
 
 Kiinnitetystä MDK-lähteestä, Rust-työkaluketjusta ja kohdennetusta testituloksesta kerrotaan oppaassa [Pikaopas koontiin](/docs/build/quickstart).
@@ -59,6 +68,8 @@ Kiinnitetystä MDK-lähteestä, Rust-työkaluketjusta ja kohdennetusta testitulo
 iPhonessa avaa Asetukset, sitten Yleiset, sitten iPhonen tallennustila ja valitse White Noise, niin näet asennetun version. Androidissa avaa **Asetukset > Ohjeet ja tuki > Ohje > Tietoja ja lisenssit**. **Versio** ja **Koontiversio** näyttävät, mikä on asennettuna. Vertaa niitä GitHub Releasesin julkaisunimiin, kuten `android-v2026.11.17`. Myös Androidin järjestelmän sovellustiedot näyttävät White Noisen version.
 
 Avaa Windowsissa tai Linuxissa **Settings > Help & about** ja vertaa versiota työpöytäsovelluksen GitHub-julkaisun tunnisteeseen.
+
+Avaa macOS:ssä asetukset. Versio ja koonti näkyvät sivupalkin alareunassa kohdan **White Noise ·** jälkeen.
 
 ## Ilmoita ongelmasta
 

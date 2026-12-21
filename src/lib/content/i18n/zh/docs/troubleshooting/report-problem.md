@@ -2,14 +2,15 @@
 
 一份好的报告会描述发生了什么以及在哪里发生，然后把它与你的预期作比较。它会尽可能少地分享对话数据。
 
-**隐私优先。** 截图和日志可能暴露你联系人的名称和密钥。复制的消息也会暴露其中的文字。请裁剪或遮盖其他人的详情，并在分享他们写的任何内容之前先征得他们的同意。群组诊断日志是单独的、需要主动选择加入的选项，并包含群组和消息标识符。在 iOS 和 Android 上，开启日志分享会把符合条件的日志自动上传到 IPF。
+**隐私优先。** 截图和日志可能暴露你联系人的名称和密钥。复制的消息也会暴露其中的文字。请裁剪或遮盖其他人的详情，并在分享他们写的任何内容之前先征得他们的同意。群组诊断日志是单独的、需要主动选择加入的选项，并包含群组和消息标识符。在 iOS 和 Android 上，开启日志分享会把符合条件的日志自动上传到 IPF。在 macOS 上，开启此项也可能上传 Mac 上已有的日志。
 
 ## 在哪里报告
 
-在 Android 上，打开 **设置 > 帮助和支持 > 联系 White Noise 团队**，它会在有个人资料处于使用状态时出现。在 iOS 上，打开 **设置 > 与支持人员聊天**。在 Windows 和 Linux 上，打开 **Settings > Help & about > Reach out to support**。以上方式都会在 White Noise 内部打开帮助。对于可以复现的错误，请选择受影响的项目：
+在 Android 上，打开 **设置 > 帮助和支持 > 联系 White Noise 团队**，它会在有个人资料处于使用状态时出现。在 iOS 上，打开 **设置 > 与支持人员聊天**。在 macOS 上，打开设置，进入**支持**，然后点击**开始聊天**或**打开聊天**。在 Windows 和 Linux 上，打开 **Settings > Help & about > Reach out to support**。以上方式都会在 White Noise 内部打开帮助。对于可以复现的错误，请选择受影响的项目：
 
 - [Android 问题](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 问题](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [macOS 问题](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Windows 和 Linux 问题](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [智能体连接器问题](https://github.com/marmot-protocol/mdk/issues)
 - [网站问题](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@
 
 ## 报告之前
 
-关于 Windows 和 Linux 的日志控件及其隐私限制，请参阅 [Linux 和 Windows 诊断与本地日志](/docs/settings/linux/diagnostics)。
+关于 Windows 和 Linux 的日志控件及其隐私限制，请参阅 [Linux 和 Windows 诊断与本地日志](/docs/settings/linux/diagnostics)。在 macOS 上，请参阅 [macOS 诊断和本地日志](/docs/settings/macos/diagnostics)。
 
 1. 记下你的平台和设备。也请加上你的 White Noise 版本；[兼容性](/docs/compatibility#find-your-version)说明了在哪里可以找到它。
 2. 写下导致问题的步骤以及问题发生的时间。如果出现了错误标签，也请原样复制下来。

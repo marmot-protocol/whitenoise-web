@@ -1,6 +1,6 @@
 # Compatibilidad
 
-En esta página se indican las versiones y el código fuente con los que se comprobaron estas guías. Las demás guías enlazan aquí para reunir los detalles de las versiones en un solo lugar. Consulta [Descargar](/download) para los paquetes de iPhone, Android, Windows y Linux.
+En esta página se indican las versiones y el código fuente con los que se comprobaron estas guías. Las demás guías enlazan aquí para reunir los detalles de las versiones en un solo lugar. Consulta [Descargar](/download) para los paquetes de iPhone, Android, Mac, Windows y Linux.
 
 ## Versiones de referencia por plataforma
 
@@ -38,6 +38,14 @@ La aplicación de escritorio funciona en Windows 10 o posterior y en Linux. En [
 - Comprobaciones en Windows: la lista de archivos de la versión y `SHA256SUMS.txt`, el encabezado del instalador, que carece de firma de código, y el contenido del ZIP portátil. La ubicación de la instalación y de los datos, las actualizaciones y la desinstalación se documentaron a partir del código de la aplicación y su actualizador Velopack 1.2.158.
 - Pruebas pendientes: ejecutar los dos paquetes para Windows, instalar AppImage y Flatpak, probar firmantes remotos, dispositivos vinculados, recuperación completa, integración de notificaciones de escritorio y entrega entre clientes.
 
+### macOS
+
+Requiere macOS 15.6 o posterior en una Mac con chip de Apple. Consigue la imagen de disco notarizada con Developer ID (`White-Noise-macOS-arm64.dmg`) desde [Descargar](/download) o [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), o compílala desde el [repositorio del código fuente](https://github.com/marmot-protocol/whitenoise-mac); consulta [Instala y configura White Noise](/docs/get-started/install/macos).
+
+- Versión: `v2026.12.21`, compilación 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, comprobada el 21 de diciembre de 2026. Las compilaciones directas en DMG incluyen actualizaciones automáticas mediante Sparkle 2 (**White Noise > Buscar actualizaciones…**).
+- Capturas de pantalla: dieciséis capturas en inglés tomadas de una compilación local Debug sin modificar de `v2026.12.21` (compilación 34) en macOS 27.2.1, con perfiles sintéticos y un grupo ficticio de dos miembros, con el uso compartido de diagnósticos desactivado. Los datos de desarrollo aislados se eliminaron después de la captura.
+- Comprobaciones pendientes: entrega de extremo a extremo entre dispositivos separados, acciones desde notificaciones de escritorio, vinculación de dispositivos y recuperación.
+
 ### Computadora del conector de agentes
 
 La guía de configuración actual del sitio web menciona Mac y Linux. Se desconoce si Windows es compatible.
@@ -45,11 +53,12 @@ La guía de configuración actual del sitio web menciona Mac y Linux. Se descono
 ## Qué significa esto
 
 - Las instrucciones de iOS y Android usan los códigos fuente revisados indicados arriba. El código fuente revisado de iOS es más reciente que la versión de la App Store. Las capturas de iOS abarcan tres compilaciones locales identificadas por separado, incluidas catorce capturas de la compilación revisada 2026.12.18 (61). Si un control es distinto, compara la versión de tu app con la versión de referencia de su plataforma y actualiza la app cuando haya una versión más reciente.
+- Las instrucciones de macOS usan la versión revisada indicada arriba. Si un control es distinto, compara la versión de tu app con la versión de referencia de macOS y elige **White Noise > Buscar actualizaciones…** (o instala el último DMG desde GitHub Releases).
 - Las instrucciones para Linux y Windows corresponden a la última versión estable. La aplicación de escritorio usa una bóveda cifrada con contraseña y tiene su propio procedimiento de copia de seguridad. Las instrucciones de recuperación del teléfono no sirven para esa bóveda.
 - Las capturas de un dispositivo usan datos de prueba sintéticos y muestran cómo navegar por la aplicación. La entrega de mensajes entre dispositivos reales quedó fuera de esa prueba. Las ilustraciones adicionales usan imágenes de referencia de la interfaz guardadas en el repositorio del proyecto Android para la versión 2026.11.17. Muestran los controles sin afirmar que esas funciones se ejecutaron en un dispositivo.
 - Las guías se comprobaron con estos códigos fuente y no se han probado de extremo a extremo en cada versión.
 - Tampoco se ha probado el funcionamiento conjunto de distintas versiones de la app ni de distintos clientes.
-- En Android y en la versión de iOS revisada, puedes vincular dispositivos para usar la misma cuenta en todos ellos; los dispositivos pueden incorporarse a chats compatibles y compartir mensajes anteriores (consulta [Dispositivos vinculados](/docs/using/devices/android) en Android y [Dispositivos](/docs/settings/ios#devices) en iOS). Los dispositivos vinculados también son una función nueva en la aplicación para Linux y Windows y aún no se han probado para estas guías; sin vincularlos, una segunda instalación no sincroniza tu historial.
+- En Android, en la versión de iOS revisada y en macOS, puedes vincular dispositivos para usar la misma cuenta en todos ellos; los dispositivos pueden incorporarse a chats compatibles y compartir mensajes anteriores (consulta [Dispositivos vinculados](/docs/using/devices/android) en Android, [Dispositivos](/docs/settings/ios#devices) en iOS y [Vincula este Mac con otro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device) en macOS). Los dispositivos vinculados también son una función nueva en la aplicación para Linux y Windows y aún no se han probado para estas guías; sin vincularlos, una segunda instalación no sincroniza tu historial.
 - Los conectores de agentes se ejecutan en tu Mac o tu computadora Linux, separados de la app del teléfono.
 
 Para el código fuente fijado de MDK, la cadena de herramientas de Rust y el resultado de las pruebas específicas, consulta [Guía rápida para compilar](/docs/build/quickstart).
@@ -59,6 +68,8 @@ Para el código fuente fijado de MDK, la cadena de herramientas de Rust y el res
 En iPhone, abre Ajustes, luego General, luego Almacenamiento del iPhone, y selecciona White Noise para ver la versión que tienes instalada. En Android, abre **Configuración > Ayuda y soporte > Ayuda > Acerca de y licencias**. **Versión** y **Compilación** muestran lo que está instalado. Compáralas con los nombres de las versiones en GitHub Releases, como `android-v2026.11.17`. Los detalles de la app White Noise en el sistema de Android también muestran la versión.
 
 En Windows y Linux, abre **Settings > Help & about** y compara la versión con la etiqueta de la versión de escritorio en GitHub.
+
+En macOS, abre la configuración. La versión y la compilación aparecen al final de la barra lateral, después de **White Noise ·**.
 
 ## Informa de un problema
 

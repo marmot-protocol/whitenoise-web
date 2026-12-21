@@ -94,11 +94,12 @@ async function androidStrings(revision, folder) {
     return strings;
 }
 
-async function iosCatalog(revision) {
-    const path = (await files("whitenoise-ios", revision)).find(
+/** The String Catalog of an Apple app (whitenoise-ios or whitenoise-mac). */
+async function appleCatalog(repo, revision) {
+    const path = (await files(repo, revision)).find(
         (file) => file.endsWith("Localizable.xcstrings") && !file.includes("InfoPlist")
     );
-    return JSON.parse(await raw("whitenoise-ios", revision, path)).strings;
+    return JSON.parse(await raw(repo, revision, path)).strings;
 }
 
 /** Translated entries of a gettext catalog: English msgid -> msgstr. */
@@ -132,7 +133,7 @@ async function revisionFor(repo, pinned, hasLanguage) {
 }
 
 const androidFolder = (code) => ({ "zh-hant": "values-b+zh+Hant" })[code] ?? `values-${code}`;
-const iosLanguage = (code) => ({ zh: "zh-Hans", "zh-hant": "zh-Hant" })[code] ?? code;
+const appleLanguage = (code) => ({ zh: "zh-Hans", "zh-hant": "zh-Hant" })[code] ?? code;
 
 async function glossary(code) {
     const rows = new Set();
@@ -160,17 +161,21 @@ async function glossary(code) {
         sources.push(`android@${androidRevision}`);
     }
 
-    const iosRevision = await revisionFor("whitenoise-ios", baseline.ios.source, async (revision) =>
-        Object.values(await iosCatalog(revision)).some(
-            (entry) => entry.localizations?.[iosLanguage(code)]
-        )
-    );
-    if (iosRevision) {
-        for (const [key, entry] of Object.entries(await iosCatalog(iosRevision))) {
-            const value = entry.localizations?.[iosLanguage(code)]?.stringUnit?.value;
-            add("ios", entry.localizations?.en?.stringUnit?.value ?? key, value);
+    for (const [platform, repo, pinned] of [
+        ["ios", "whitenoise-ios", baseline.ios.source],
+        ["macos", "whitenoise-mac", baseline.macos.source],
+    ]) {
+        const revision = await revisionFor(repo, pinned, async (candidate) =>
+            Object.values(await appleCatalog(repo, candidate)).some(
+                (entry) => entry.localizations?.[appleLanguage(code)]
+            )
+        );
+        if (!revision) continue;
+        for (const [key, entry] of Object.entries(await appleCatalog(repo, revision))) {
+            const value = entry.localizations?.[appleLanguage(code)]?.stringUnit?.value;
+            add(platform, entry.localizations?.en?.stringUnit?.value ?? key, value);
         }
-        sources.push(`ios@${iosRevision}`);
+        sources.push(`${platform}@${revision}`);
     }
 
     const poPath = `lang/${code}/LC_MESSAGES/wnl-ui.po`;

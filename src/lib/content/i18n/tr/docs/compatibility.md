@@ -1,6 +1,6 @@
 # Uyumluluk
 
-Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. iPhone, Android, Windows ve Linux paketleri için [İndir](/download) sayfasına bakın.
+Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. iPhone, Android, Mac, Windows ve Linux paketleri için [İndir](/download) sayfasına bakın.
 
 ## Platform temelleri
 
@@ -38,6 +38,14 @@ Masaüstü uygulaması Windows 10 ve sonrasında, ayrıca Linux'ta çalışır. 
 - Windows için incelenenler: sürüm dosyalarının listesi, `SHA256SUMS.txt`, kod imzası taşımayan yükleyicinin dosya başlığı ve taşınabilir ZIP'in içerik listesi. Kurulum konumu, veri klasörü, güncellemeler ve kaldırma davranışı uygulama kaynak koduna ve Velopack 1.2.158 güncelleyicisine dayanır.
 - Yapılmayan kontroller: Windows paketlerinden herhangi birini çalıştırma, AppImage ve Flatpak kurulumu, uzak imzalayıcılar, bağlı cihazlar, tam kurtarma, masaüstü bildirim entegrasyonu ve istemciler arası teslim.
 
+### macOS
+
+Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü bir Mac gerekir. Developer ID ile noter onaylı disk görüntüsünü (`White-Noise-macOS-arm64.dmg`) [İndir](/download) sayfasından veya [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) üzerinden edinin ya da [kaynak kod deposundan](https://github.com/marmot-protocol/whitenoise-mac) derleyin; bkz. [White Noise'ı yükleme ve kurma](/docs/get-started/install/macos).
+
+- Sürüm: `v2026.12.21`, derleme 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, 21 Aralık 2026’da denetlendi. Doğrudan DMG derlemeleri, Sparkle 2 üzerinden otomatik güncellemeleri içerir (**White Noise > Güncellemeleri Denetle…**).
+- Ekran görüntüleri: macOS 27.2.1 üzerinde `v2026.12.21` (derleme 34) sürümünün değiştirilmemiş yerel bir Debug derlemesinden, tanılama paylaşımı kapalıyken yapay profiller ve iki üyeli kurgusal bir grup kullanılarak alınmış on altı İngilizce ekran görüntüsü. Yalıtılmış geliştirme verileri yakalama sonrasında kaldırıldı.
+- Eksik denetimler: ayrı cihazlar arasında uçtan uca teslim, masaüstü bildirim işlemleri, cihaz bağlama ve kurtarma.
+
 ### Ajan bağlayıcısının çalıştığı bilgisayar
 
 Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows desteği bilinmiyor.
@@ -45,11 +53,12 @@ Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows deste
 ## Bunun anlamı
 
 - iOS ve Android talimatları yukarıdaki incelenen kaynakları kullanır. İncelenen iOS kaynağı App Store sürümünden yenidir. iOS ekran görüntüleri, incelenen 2026.12.18 (61) yapısından on dört yakalama dahil olmak üzere ayrı ayrı tanımlanmış üç yerel yapıya yayılır. Bir denetim farklıysa uygulama sürümünüzü kendi platform temeliyle karşılaştırın ve daha yeni bir sürüm varsa uygulamayı güncelleyin.
+- macOS yönergeleri yukarıdaki incelenen sürümü temel alır. Bir denetim farklıysa uygulama sürümünüzü macOS temeliyle karşılaştırın ve **White Noise > Güncellemeleri Denetle…** komutunu seçin (veya GitHub Releases’tan en son DMG’yi yükleyin).
 - Linux ve Windows talimatları en son kararlı sürümü temel alır. Masaüstü uygulaması parolayla şifrelenmiş bir kasa kullanır ve kendine özgü bir yedekleme yöntemi vardır. Telefona yönelik kurtarma talimatları bu kasa için geçerli değildir.
 - Cihaz ekran görüntüleri sentetik test verileri kullanır ve uygulamada nasıl gezinileceğini gösterir. Gerçek cihazlar arasında mesaj teslimi bu çalışmanın kapsamı dışındaydı. Diğer uygulama görselleri, Android projesinin kaynak deposundaki 2026.11.17 sürümüne ait arayüz çizimlerini kullanır. Bu görseller denetimleri gösterir ancak özelliklerin cihazda çalıştırıldığını belgelemez.
 - Kılavuzlar bu kaynaklara göre denetlendi ve her sürümde uçtan uca test edilmiş değildir.
 - Karışık uygulama sürümleri ve karışık istemciler bir bütün olarak birlikte test edilmemiştir.
-- Android’de ve incelenen iOS kaynağında aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayabilirsiniz; uyumlu sohbetler katılabilir ve önceki mesajları paylaşabilir (bkz. Android’de [Bağlı cihazlar](/docs/using/devices/android) ve iOS’ta [Cihazlar](/docs/settings/ios#devices)). Bağlı cihazlar, Linux ve Windows uygulamasında da yeni bir özelliktir ve bu kılavuzlar için test edilmemiştir; cihazları bağlamadığınız sürece ikinci bir kurulum geçmişinizi eşitlemez.
+- Android’de, incelenen iOS kaynağında ve macOS’ta aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayabilirsiniz; uyumlu sohbetler katılabilir ve önceki mesajları paylaşabilir (bkz. Android’de [Bağlı cihazlar](/docs/using/devices/android), iOS’ta [Cihazlar](/docs/settings/ios#devices) ve macOS’ta [Bu Mac’i başka bir cihaza bağlama](/docs/using/recovery/macos#link-this-mac-to-another-device)). Bağlı cihazlar, Linux ve Windows uygulamasında da yeni bir özelliktir ve bu kılavuzlar için test edilmemiştir; cihazları bağlamadığınız sürece ikinci bir kurulum geçmişinizi eşitlemez.
 - Ajan bağlayıcıları Mac veya Linux bilgisayarınızda, telefon uygulamasından ayrı çalışır.
 
 Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Derleme hızlı başlangıcı](/docs/build/quickstart) sayfasına bakın.
@@ -59,6 +68,8 @@ Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Der
 iPhone'da Ayarlar'ı, ardından Genel'i, ardından iPhone Depolama Alanı'nı açın ve yüklü sürümü görmek için White Noise'ı seçin. Android'de **Ayarlar > Yardım ve destek > Yardım > Hakkında ve lisanslar** yolunu açın. **Sürüm** ve **Yapı** neyin yüklü olduğunu gösterir. Bunları GitHub Releases üzerindeki sürüm adlarıyla, örneğin `android-v2026.11.17` ile karşılaştırın. Android'in White Noise için sistem uygulama ayrıntıları da sürümü gösterir.
 
 Windows ve Linux'ta **Settings > Help & about** yolunu açın ve sürümü masaüstü uygulamasının GitHub sürüm etiketiyle karşılaştırın.
+
+macOS’ta ayarları açın. Sürüm ve derleme numarası kenar çubuğunun altında, **White Noise ·** ifadesinden sonra görünür.
 
 ## Sorun bildirin
 

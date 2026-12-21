@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "На каких устройствах работает White Noise?",
-                    "answer": "White Noise работает на iPhone, Android, Windows и Linux. Для iPhone приложение есть в App Store. Для Android мы рекомендуем Zapstore; приложение также можно скачать в Google Play или на GitHub. Приложение для Windows и Linux скачивается с GitHub.",
+                    "answer": "White Noise работает на iPhone, Android, Mac, Windows и Linux. Для iPhone приложение есть в App Store. Для Android мы рекомендуем Zapstore; приложение также можно скачать в Google Play или на GitHub. Загрузки для Mac (с чипом Apple), Windows и Linux доступны на GitHub.",
                     "link": "Где скачать"
                 },
                 "startChat": {

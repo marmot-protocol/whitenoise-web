@@ -103,6 +103,14 @@
         "title": "Datenschutz- und Sicherheitseinstellungen",
         "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Laden von Medien und Links, Blockierungsmodus und Löschen der App-Daten auf dem iPhone."
     },
+    "using/devices/android": {
+        "title": "Verknüpfte Geräte",
+        "description": "Verknüpfe unter Android ein weiteres Gerät mit deinem White-Noise-Konto, prüfe, ob es synchronisiert wird, und entferne es."
+    },
+    "using/agents/android": {
+        "title": "Mit KI-Agenten chatten",
+        "description": "Verfolge, steuere, genehmige und stoppe die Arbeit eines KI-Agenten in einem White-Noise-Chat unter Android."
+    },
     "troubleshooting/access": {
         "title": "Kontozugriff",
         "description": "Gewinne die Nutzung deiner White-Noise-Identität zurück und erfahre, was ein privater Schlüssel wiederherstellen kann."
@@ -231,12 +239,52 @@
         "title": "Datenschutzeinstellungen",
         "description": "Sperre den Tresor und verwalte Links, Standorte, Benachrichtigungsvorschauen, blockierte Kontakte und Proxy-Einstellungen unter Windows oder Linux. Die Verschlüsselung deckt nicht den gesamten Datenordner ab."
     },
-    "using/devices/android": {
-        "title": "Verknüpfte Geräte",
-        "description": "Verknüpfe unter Android ein weiteres Gerät mit deinem White-Noise-Konto, prüfe, ob es synchronisiert wird, und entferne es."
+    "settings/macos": {
+        "title": "macOS-Einstellungen",
+        "description": "Finde die White-Noise-Einstellungen auf dem Mac und sieh, was sie ändern."
     },
-    "using/agents/android": {
-        "title": "Mit KI-Agenten chatten",
-        "description": "Verfolge, steuere, genehmige und stoppe die Arbeit eines KI-Agenten in einem White-Noise-Chat unter Android."
+    "settings/macos/diagnostics": {
+        "title": "macOS-Diagnose und lokale Protokolle",
+        "description": "Lege fest, welche Diagnosedaten White Noise teilt. Lade Protokolle auf deinem Mac hoch, lösche oder exportiere sie."
+    },
+    "get-started/install/macos": {
+        "title": "White Noise installieren und einrichten",
+        "description": "Richte White Noise auf einem Mac mit Apple-Chip ein und erstelle ein Profil oder melde dich an."
+    },
+    "get-started/first-message/macos": {
+        "title": "Nachricht senden",
+        "description": "Finde jemanden, starte einen Chat und beantworte Einladungen in White Noise auf dem Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Dein Profil",
+        "description": "Bearbeite und teile dein Profil. Wechsle zwischen Profilen, melde dich ab oder lösche ein Profil auf dem Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Kontakte",
+        "description": "Sieh, wem du folgst. Speichere Spitznamen, füge Personen zu Gruppen hinzu und blockiere oder melde sie auf dem Mac."
+    },
+    "using/groups/macos": {
+        "title": "Gruppen",
+        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Admins, verlasse oder beende sie und bearbeite Meldungen auf dem Mac."
+    },
+    "using/messages/macos": {
+        "title": "Nachrichten",
+        "description": "Beantworte Nachrichten und reagiere darauf. Leite sie auf dem Mac weiter, bearbeite, übersetze, suche, lösche oder melde sie."
+    },
+    "using/media/macos": {
+        "title": "Medien und Downloads",
+        "description": "Sende Dateien, Sprachnachrichten, GIFs und Sticker. Öffne und speichere Medien und verwalte Downloads und Speicher auf dem Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Benachrichtigungen",
+        "description": "Erlaube Benachrichtigungen, schalte sie für einzelne Profile ein und bestimme ihren Inhalt auf dem Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Dein Konto sichern und wiederherstellen",
+        "description": "Sichere deinen privaten Schlüssel, melde dich damit an und verknüpfe deinen Mac mit deinen anderen Geräten."
+    },
+    "using/privacy/macos": {
+        "title": "Datenschutz- und Sicherheitseinstellungen",
+        "description": "Steuere externe Inhalte und Diagnosedaten, verwalte blockierte Personen und lösche App-Daten auf dem Mac."
     }
 }

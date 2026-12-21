@@ -103,6 +103,14 @@
         "title": "Configurações de privacidade e segurança",
         "description": "Privacidade no seletor de apps, bloqueio automático, bloqueio de perfis, carregamento de mídia e links, Modo de Isolamento e exclusão de dados do app no iPhone."
     },
+    "using/devices/android": {
+        "title": "Dispositivos vinculados",
+        "description": "Vincule um dispositivo à sua conta do White Noise no Android, confira o status da sincronização e remova o dispositivo."
+    },
+    "using/agents/android": {
+        "title": "Conversar com agentes de IA",
+        "description": "Acompanhe, oriente, aprove e interrompa o trabalho de um agente de IA em uma conversa do White Noise para Android."
+    },
     "troubleshooting/access": {
         "title": "Acesso à conta",
         "description": "Volte a usar sua identidade do White Noise e saiba o que uma chave privada pode restaurar."
@@ -175,14 +183,6 @@
         "title": "Compatibilidade",
         "description": "Consulte os requisitos de cada plataforma e as bases de verificação registradas."
     },
-    "using/devices/android": {
-        "title": "Dispositivos vinculados",
-        "description": "Vincule um dispositivo à sua conta do White Noise no Android, confira o status da sincronização e remova o dispositivo."
-    },
-    "using/agents/android": {
-        "title": "Conversar com agentes de IA",
-        "description": "Acompanhe, oriente, aprove e interrompa o trabalho de um agente de IA em uma conversa do White Noise para Android."
-    },
     "settings/android/translation": {
         "title": "Traduzir mensagens",
         "description": "Instale o Offline Translator e escolha os idiomas de tradução."
@@ -238,5 +238,53 @@
     "using/privacy/linux": {
         "title": "Controles de privacidade",
         "description": "Controle o bloqueio do cofre, links e localizações, prévias de notificações, bloqueio de contatos e proxy no Windows ou no Linux. Veja quais dados são criptografados."
+    },
+    "settings/macos": {
+        "title": "Configurações do macOS",
+        "description": "Encontre uma configuração do White Noise no Mac e veja o que ela muda."
+    },
+    "settings/macos/diagnostics": {
+        "title": "Diagnóstico e logs locais do macOS",
+        "description": "Escolha quais dados de diagnóstico o White Noise para macOS compartilha. Envie, apague ou exporte os logs do Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Instalar e configurar o White Noise",
+        "description": "Instale o White Noise em um Mac com chip da Apple. Depois crie um perfil ou faça login."
+    },
+    "get-started/first-message/macos": {
+        "title": "Enviar uma mensagem",
+        "description": "Encontre uma pessoa, inicie uma conversa e responda a convites no White Noise no Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Seu perfil",
+        "description": "Edite e compartilhe seu perfil, alterne entre perfis, saia da conta ou exclua um perfil no Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contatos",
+        "description": "Veja quem você segue, salve apelidos, adicione pessoas a grupos e bloqueie ou denuncie alguém no Mac."
+    },
+    "using/groups/macos": {
+        "title": "Grupos",
+        "description": "Crie um grupo, gerencie membros e admins, saia do grupo ou encerre-o e cuide das denúncias no Mac."
+    },
+    "using/messages/macos": {
+        "title": "Mensagens",
+        "description": "Responda, reaja, edite, encaminhe, traduza, pesquise, exclua e denuncie mensagens no Mac."
+    },
+    "using/media/macos": {
+        "title": "Mídia e downloads",
+        "description": "Envie arquivos, mensagens de voz, GIFs e figurinhas. Abra e salve mídias e gerencie downloads e armazenamento no Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notificações",
+        "description": "Permita notificações, ative-as por perfil e escolha o que elas mostram no Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Faça backup e recupere sua conta",
+        "description": "Faça backup da chave privada, entre com ela e vincule seu Mac aos outros dispositivos."
+    },
+    "using/privacy/macos": {
+        "title": "Configurações de privacidade e segurança",
+        "description": "Controle conteúdo remoto e diagnósticos, gerencie usuários bloqueados e apague dados do app no Mac."
     }
 }

@@ -1,6 +1,6 @@
 # Compatibilità
 
-Questa pagina elenca le versioni e il codice sorgente usati per verificare le guide. Le altre guide rimandano qui per tenere insieme le informazioni sulle versioni. Vedi [Download](/download) per i pacchetti per iPhone, Android, Windows e Linux.
+Questa pagina elenca le versioni e il codice sorgente usati per verificare le guide. Le altre guide rimandano qui per tenere insieme le informazioni sulle versioni. Vedi [Download](/download) per i pacchetti per iPhone, Android, Mac, Windows e Linux.
 
 ## Versioni di riferimento per piattaforma
 
@@ -38,6 +38,14 @@ L'app desktop funziona su Windows 10 o successivo e su Linux. Le [versioni su Gi
 - Verifiche per Windows: elenco dei file della versione, `SHA256SUMS.txt`, intestazione del programma di installazione, privo di firma del codice, ed elenco dei file nell'archivio ZIP portatile. Il percorso di installazione, la cartella dei dati e il funzionamento di aggiornamento e disinstallazione sono stati verificati nel codice dell'app e del sistema di aggiornamento Velopack 1.2.158.
 - Verifiche mancanti: esecuzione dei due pacchetti per Windows, installazione di AppImage e Flatpak, firmatari remoti, dispositivi collegati, recupero completo, integrazione delle notifiche del desktop e consegna dei messaggi tra client diversi.
 
+### macOS
+
+Serve un Mac con chip Apple e macOS 15.6 o successivo. Scarica l’immagine disco notarizzata con Developer ID (`White-Noise-macOS-arm64.dmg`) da [Download](/download) o da [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), oppure compilala dal [repository del codice sorgente](https://github.com/marmot-protocol/whitenoise-mac); vedi [Installare e configurare White Noise](/docs/get-started/install/macos).
+
+- Versione: `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, controllata il 21 dicembre 2026. Le build DMG dirette includono gli aggiornamenti automatici tramite Sparkle 2 (**White Noise > Verifica aggiornamenti…**).
+- Screenshot: sedici schermate in inglese catturate da una build Debug locale non modificata di `v2026.12.21` (build 34) su macOS 27.2.1, con profili sintetici e un gruppo fittizio di due membri con la condivisione della diagnostica disattivata. I dati di sviluppo isolati sono stati rimossi dopo la cattura.
+- Verifiche mancanti: consegna end-to-end tra dispositivi separati, azioni delle notifiche desktop, collegamento dei dispositivi e ripristino.
+
 ### Computer del connettore per agenti
 
 La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per Windows non è noto.
@@ -45,11 +53,12 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 ## Cosa significa
 
 - Le istruzioni per iOS e Android usano i sorgenti esaminati indicati sopra. Il sorgente iOS esaminato è più recente della versione dell'App Store. Gli screenshot di iOS coprono tre build locali identificate separatamente, comprese quattordici catture della build esaminata 2026.12.18 (61). Se un controllo è diverso, confronta la versione della tua app con quella di riferimento della piattaforma e aggiorna l'app quando è disponibile una versione più recente.
+- Le istruzioni per macOS fanno riferimento alla versione esaminata qui sopra. Se un controllo è diverso, confronta la versione della tua app con quella di riferimento per macOS e scegli **White Noise > Verifica aggiornamenti…** (oppure installa il DMG più recente da GitHub Releases).
 - Le istruzioni per Linux e Windows seguono l'ultima versione stabile. L'app desktop usa una cassaforte cifrata da una password e ha una procedura di backup dedicata. Le istruzioni di recupero per il telefono non si applicano alla cassaforte.
 - Le schermate del dispositivo usano dati di prova sintetici e mostrano come muoversi nell’app. La consegna dei messaggi tra dispositivi reali non rientrava nelle prove. Altre illustrazioni usano i rendering di riferimento dell’interfaccia salvati nel repository del progetto Android per la versione 2026.11.17. Mostrano i comandi senza attestare che le funzionalità siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- Su Android e nel sorgente iOS esaminato puoi collegare i dispositivi per usare lo stesso account su tutti; nelle chat compatibili i dispositivi possono entrare e condividere i messaggi precedenti (vedi [Dispositivi collegati](/docs/using/devices/android) su Android e [Dispositivi](/docs/settings/ios#devices) su iOS). I dispositivi collegati sono una funzione nuova anche nell'app per Linux e Windows e non sono stati verificati per queste guide; senza il collegamento, una seconda installazione non sincronizza la tua cronologia.
+- Su Android, nel sorgente iOS esaminato e su macOS puoi collegare i dispositivi per usare lo stesso account su tutti; nelle chat compatibili i dispositivi possono entrare e condividere i messaggi precedenti (vedi [Dispositivi collegati](/docs/using/devices/android) su Android, [Dispositivi](/docs/settings/ios#devices) su iOS e [Collegare questo Mac a un altro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device) su macOS). I dispositivi collegati sono una funzione nuova anche nell'app per Linux e Windows e non sono stati verificati per queste guide; senza il collegamento, una seconda installazione non sincronizza la tua cronologia.
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).
@@ -59,6 +68,8 @@ Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, v
 Su iPhone apri Impostazioni, poi Generali, poi Spazio iPhone e seleziona White Noise per vedere la versione installata. Su Android apri **Impostazioni > Aiuto e supporto > Aiuto > Informazioni e licenze**. **Versione** e **Numero build** mostrano ciò che è installato. Confrontali con i nomi delle versioni su GitHub Releases, come `android-v2026.11.17`. Anche le informazioni su White Noise nelle impostazioni di Android mostrano la versione.
 
 Su Windows e Linux, apri **Impostazioni > Aiuto e informazioni** e confronta la versione con il tag dell'app desktop su GitHub.
+
+Su macOS, apri le impostazioni. La versione e la build sono in fondo alla barra laterale, dopo **White Noise ·**.
 
 ## Segnala un problema
 

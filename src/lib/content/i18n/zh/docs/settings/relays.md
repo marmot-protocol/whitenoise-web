@@ -9,7 +9,7 @@
 | 发布 | 我发布到哪里（个人资料） | 帐户中继 | 发布你的个人资料和连接信息。修改会作为你的 NIP-65 中继列表发布。 |
 | 接收 | 我在哪里接收（收件箱） | 收件箱中继 | 别人向你发送聊天和群组邀请的地方。修改会作为你的收件箱中继列表发布。 |
 
-下面的 Android 和 iOS 中继控件要求使用 wss:// URL。Windows 和 Linux 的中继控件请参阅 [Linux 和 Windows 设置](/docs/settings/linux)。
+下面的 Android 和 iOS 中继控件要求使用 wss:// URL。Windows 和 Linux 的中继控件请参阅 [Linux 和 Windows 设置](/docs/settings/linux)。在 macOS 上，请参阅 [macOS 设置](/docs/settings/macos#relays)。
 
 ## Android
 
@@ -68,4 +68,4 @@
 
 ## 邀请密钥
 
-邀请密钥也称为密钥包，会发布到中继，以便其他人把你添加到群组。参见[身份和密钥](/docs/settings/identity)，以及群组的 [Android](/docs/using/groups/android)、[iOS](/docs/using/groups/ios) 或 [Windows 和 Linux](/docs/using/groups/linux) 说明。
+邀请密钥也称为密钥包，会发布到中继，以便其他人把你添加到群组。参见[身份和密钥](/docs/settings/identity)，以及群组的 [Android](/docs/using/groups/android)、[iOS](/docs/using/groups/ios)、[macOS](/docs/using/groups/macos) 或 [Windows 和 Linux](/docs/using/groups/linux) 说明。

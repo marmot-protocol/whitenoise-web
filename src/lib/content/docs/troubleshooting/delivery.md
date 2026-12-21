@@ -23,4 +23,4 @@ The recipient confirms receipt, or you have identified the participant or relay 
 
 Collect your version and platform. Add timestamps and error labels, then follow [Report a problem](/docs/troubleshooting/report-problem).
 
-**Before sharing logs:** group diagnostic logs are opt-in and include group and message identifiers. On iOS and Android, turning on log sharing automatically uploads eligible logs to the Internet Privacy Foundation. On Android the switch is **Share group diagnostic logs**. It covers every profile on the device, and logs already stored may upload too. Ask other participants for consent before sharing logs or screenshots that reveal them.
+**Before sharing logs:** group diagnostic logs are opt-in and include group and message identifiers. On iOS, Android and macOS, turning on log sharing automatically uploads eligible logs to the Internet Privacy Foundation. On Android and macOS the switch is **Share group diagnostic logs**. It covers every profile on the device, and logs already stored may upload too. Ask other participants for consent before sharing logs or screenshots that reveal them.

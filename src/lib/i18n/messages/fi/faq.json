@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Millä laitteilla voin käyttää White Noisea?",
-                    "answer": "White Noise toimii iPhonessa, Androidissa, Windowsissa ja Linuxissa. iPhonelle sen saa App Storesta. Androidille suosittelemme Zapstorea; sovelluksen voi ladata myös Google Playsta ja GitHubista. Windows- ja Linux-sovellus ladataan GitHubista.",
+                    "answer": "White Noise toimii iPhonessa, Androidissa, Macissa, Windowsissa ja Linuxissa. iPhonelle sen saa App Storesta. Androidille suosittelemme Zapstorea; sovelluksen voi ladata myös Google Playsta ja GitHubista. Applen sirulla varustetun Macin, Windowsin ja Linuxin lataukset löytyvät GitHubista.",
                     "link": "Katso latausvaihtoehdot"
                 },
                 "startChat": {

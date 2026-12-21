@@ -24,7 +24,7 @@ export function pageTitle(title: string, site: string = SITE_NAME): string {
     return site ? `${title}${TITLE_SEPARATOR}${site}` : title;
 }
 
-const platformNames = { android: "Android", ios: "iOS" } as const;
+const platformNames = { android: "Android", ios: "iOS", macos: "macOS", linux: "Linux" } as const;
 
 /**
  * Platform guides share their visible heading with their counterpart, so the document title

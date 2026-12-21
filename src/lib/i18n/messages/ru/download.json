@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Скачать",
-        "description": "Скачайте White Noise бесплатно: для iPhone в App Store, для Android в Zapstore, Google Play или на GitHub, для Windows и Linux на GitHub. Номер телефона и электронная почта не нужны."
+        "description": "Скачайте White Noise бесплатно для iPhone, Android, Mac, Windows и Linux. Номер телефона и электронная почта не нужны."
     },
     "schema": {
-        "description": "Скачайте White Noise, мессенджер для приватного общения на iPhone, Android, Windows и Linux."
+        "description": "Скачайте White Noise, мессенджер для приватного общения на iPhone, Android, Mac, Windows и Linux."
     },
     "intro": {
         "title": "Скачать White Noise",
@@ -19,13 +19,17 @@
             "name": "Android",
             "requires": "Требуется Android 11 или новее."
         },
-        "windows": {
-            "name": "Windows",
-            "requires": "Требуется Windows 10+ (x86-64)."
+        "mac": {
+            "name": "Mac",
+            "requires": "Требуется macOS 15.6+ (только для Apple Silicon)."
         },
         "linux": {
             "name": "Linux",
             "requires": "AppImage, Flatpak и архивы tar."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Требуется Windows 10+ (x86-64)."
         }
     },
     "stores": {
@@ -47,6 +51,7 @@
         },
         "iphone": "Первый чат на iPhone",
         "android": "Первый чат на Android",
+        "mac": "Первый чат на Mac",
         "desktop": "Первый чат в Windows или Linux",
         "faq": "Все вопросы"
     }

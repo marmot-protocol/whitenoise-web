@@ -69,5 +69,17 @@
     "/docs/using/media/linux",
     "/docs/using/notifications/linux",
     "/docs/using/recovery/linux",
-    "/docs/using/privacy/linux"
+    "/docs/using/privacy/linux",
+    "/docs/settings/macos",
+    "/docs/settings/macos/diagnostics",
+    "/docs/get-started/install/macos",
+    "/docs/get-started/first-message/macos",
+    "/docs/using/profiles/macos",
+    "/docs/using/contacts/macos",
+    "/docs/using/groups/macos",
+    "/docs/using/messages/macos",
+    "/docs/using/media/macos",
+    "/docs/using/notifications/macos",
+    "/docs/using/recovery/macos",
+    "/docs/using/privacy/macos"
 ]

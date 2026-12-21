@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Descargar",
-        "description": "Descarga gratis White Noise para iPhone desde App Store, para Android desde Zapstore, Google Play o GitHub, y para Windows y Linux desde GitHub. No necesitas número de teléfono ni correo electrónico."
+        "description": "Consigue White Noise gratis para iPhone, Android, Mac, Windows y Linux. No necesitas número de teléfono ni correo electrónico."
     },
     "schema": {
-        "description": "Descarga White Noise, la app de mensajería privada para iPhone, Android, Windows y Linux."
+        "description": "Descarga White Noise, la app de mensajería privada para iPhone, Android, Mac, Windows y Linux."
     },
     "intro": {
         "title": "Descarga White Noise",
@@ -19,13 +19,17 @@
             "name": "Android",
             "requires": "Requiere Android 11 o posterior."
         },
-        "windows": {
-            "name": "Windows",
-            "requires": "Requiere Windows 10+ (x86-64)."
+        "mac": {
+            "name": "Mac",
+            "requires": "Requiere macOS 15.6+ (solo para Apple Silicon)."
         },
         "linux": {
             "name": "Linux",
             "requires": "AppImage, Flatpak y tarballs."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Requiere Windows 10+ (x86-64)."
         }
     },
     "stores": {
@@ -47,6 +51,7 @@
         },
         "iphone": "Primer chat en iPhone",
         "android": "Primer chat en Android",
+        "mac": "Primer chat en Mac",
         "desktop": "Primer chat en Windows o Linux",
         "faq": "Ver todas las preguntas"
     }
