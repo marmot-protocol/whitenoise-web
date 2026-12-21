@@ -102,7 +102,7 @@ Profiilipäätös (**Lisätäänkö profiili?**) tarjoaa vaihtoehdot **Lisää p
 
 Seuraavaksi avautuu **Keskustelut tällä laitteella**. Siitä näet, löysikö White Noise merkkejä siitä, että olet aiemmin kirjautunut tilille toisella laitteella tai toisessa sovelluksessa. Jos merkkejä löytyi, voit linkittää tämän laitteen kirjautumisen jälkeen ja saada keskusteluja muilta laitteiltasi. Katso [Linkitetyt laitteet](/docs/using/devices/android). Jos tarkistus jäi kesken, White Noise varoittaa, etteivät toisen sovelluksen keskustelut tule automaattisesti näkyviin tässä sovelluksessa. Vahvista, että ymmärrät ilmoituksen, niin voit jatkaa.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Tilin käyttöönoton vaihe 5/6, Keskustelut tällä laitteella, jossa kerrotaan, että toisen sovelluksen keskustelut jäävät sinne, sekä painikkeet vahvistamiseen ja jatkamiseen tai Tietojen katsomiseen." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Käyttöönotossa kerrotaan, että tämä laite pitää omat keskustelunsa, kun tilillä on jo viestiavaimia toisesta sovelluksesta tai laitteesta. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Tilin käyttöönoton vaihe 5/6, Keskustelut tällä laitteella, jossa kerrotaan, että toisen sovelluksen keskustelut jäävät sinne, sekä painikkeet vahvistamiseen ja jatkamiseen tai Tietojen katsomiseen." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17: käyttöönotto kertoo, etteivät toisen sovelluksen keskustelut tule näkyviin automaattisesti; versiossa 2026.12.18 voit linkittää tämän laitteen jälkikäteen. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Jos releeseen ei saada yhteyttä tai allekirjoittaja tarvitaan, valitse **Kokeile toista hakurelettä** tai **Yhdistä allekirjoittaja uudelleen**. Jos käyttöönotto pysähtyy, napauta **Jatka tarkistuksia**. Voit lopettaa valitsemalla **Peruuta käyttöönotto**.
 
@@ -119,7 +119,7 @@ Kun olet alkanut käyttää White Noisea, keskusteluluetteloon tulee ilmoitus **
 - **Jaa käyttötiedot** kertoo, mitä ominaisuuksia käytetään ja kuinka nopeasti ne toimivat.
 - **Jaa diagnostiikkalokit** jakaa tietoja viestien lähetyksestä, vastaanotosta ja synkronoinnista. Ne auttavat korjaamaan toimitusvirheitä.
 
-Vahvistuspainiketta ei ole. Valinta tallentuu, kun suljet näkymän, ja jos suljet sen valitsematta mitään, molemmat tallentuvat pois päältä. Voit muuttaa tätä myöhemmin kohdassa **Asetukset** > **Yksityisyys ja suojaus** > **Diagnostiikka ja parannukset**; katso [Yksityisyys](/docs/using/privacy/android#diagnostics).
+Vahvistuspainiketta ei ole. Valinta tallentuu, kun suljet näkymän, ja jos suljet sen valitsematta mitään, molemmat tallentuvat pois päältä. Uudessa asennuksessa White Noise säilyttää paikallisia diagnostiikkalokeja enintään 24 tuntia lähettämättä niitä, kunnes vastaat, ja valinnan **Jaa diagnostiikkalokit** ottaminen käyttöön voi lähettää laitteella jo olevia kelvollisia lokeja (katso [Milloin White Noise kysyy ensimmäisen kerran](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Voit muuttaa tätä myöhemmin kohdassa **Asetukset** > **Yksityisyys ja suojaus** > **Diagnostiikka ja parannukset**; katso [Yksityisyys](/docs/using/privacy/android#diagnostics).
 
 ## Palauta keskeneräinen käyttöönotto
 

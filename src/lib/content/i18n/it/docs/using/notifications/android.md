@@ -11,7 +11,7 @@ White Noise può mostrarti prima **Scopri quando qualcuno risponde**, per esempi
 
 Se rifiuti, White Noise mostra **Autorizzazione di notifica negata**. La schermata mostra poi **Le notifiche sono disattivate**. Tocca quell'avviso per aprire le impostazioni di Android, attiva le notifiche per White Noise, poi torna indietro.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Impostazioni delle notifiche con le scelte Nome e messaggio, Solo nome e Nascosto evidenziate." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Anteprima notifiche controlla se gli avvisi includono i nomi e il testo dei messaggi. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Impostazioni delle notifiche con le scelte Nome e messaggio, Solo nome e Nascosto evidenziate." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Mostrato dalla versione 2026.11.17 (prima dell'aggiunta di Profili di notifica): Anteprima notifiche controlla se gli avvisi includono i nomi e il testo dei messaggi. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Scegli cosa mostrano le notifiche
 

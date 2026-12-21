@@ -52,7 +52,7 @@ Em **Configurações**, toque em **Adicionar perfil** se houver um perfil nesse 
 
 Se a criação da identidade ou a entrada com o Amber falhar, comece a etapa de novo. Quando o Amber pedir aprovação, aprove a solicitação para que a entrada possa terminar.
 
-**Sair** fica na parte inferior de **Configurações** e em **Configurações** > **Perfil** > **Chaves do perfil**. Sair mantém seus grupos, histórico e rascunhos neste dispositivo. Para saber sobre as chaves, sobre sair da conta e sobre os dados que **Sair & apagar** remove, veja [Recupere e faça backup das suas chaves](/docs/using/recovery/android) e [Configurações de identidade](/docs/settings/identity).
+**Sair** fica na parte inferior de **Configurações** e em **Configurações** > **Perfil** > **Chaves do perfil**. Sair mantém seus grupos, histórico e rascunhos de texto neste dispositivo; mensagens de voz não enviadas são excluídas. Para saber sobre as chaves, sobre sair da conta e sobre os dados que **Sair & apagar** remove, veja [Recupere e faça backup das suas chaves](/docs/using/recovery/android) e [Configurações de identidade](/docs/settings/identity).
 
 ## Resolver problemas comuns
 

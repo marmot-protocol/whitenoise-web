@@ -94,7 +94,7 @@ La transcripción aparece debajo del mensaje de voz con la etiqueta **Transcripc
 
 Abre los detalles de un chat y busca **Compartido en el chat**. Solo aparecen las categorías que se compartieron en ese chat: **Fotos y vídeos**, **Enlaces**, **Documentos** y **Voz**. Para filtrar las fotos y videos, elige **Todos**, **Imágenes** o **Vídeos**.
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Categorías de Compartido en el chat para fotos y vídeos, enlaces, documentos y voz." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Abre una categoría de contenido compartido desde los detalles de la conversación. Los enlaces aparecen cuando están disponibles. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Categorías de Compartido en el chat para fotos y vídeos, enlaces, documentos y voz." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Abre una categoría de contenido compartido desde los detalles de la conversación. Solo aparecen las categorías que se compartieron en este chat. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Solo se muestran los mensajes que ya están cargados en este chat. Usa **Cargar más** para explorar adjuntos más antiguos cuando se ofrezca, o **Reintentar** después de un fallo de carga. Un resultado parcial o en carga significa que puede quedar más historial, y **Fin del historial local de adjuntos** significa que no hay nada más en este dispositivo. Abre un elemento para verlo o reproducirlo, o toca **Ir al mensaje** para saltar a él. Abrir un enlace externo contacta con ese sitio.
 

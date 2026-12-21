@@ -22,7 +22,7 @@ Ajoutez le raccourci **Traduire** au champ de saisie ou activez-y **Traduire** p
 
 ### Dépannage
 
-- **Installez Offline Translator pour traduire sur cet appareil :** Installez-le depuis le lien ci-dessus.
+- **Installez Offline Translator pour traduire sur cet appareil :** Installez-le en suivant les étapes ci-dessus.
 - **Ce moteur n’est pas vérifié ou compatible. Aucun texte n’a été envoyé.** Installez Offline Translator depuis la source de son développeur en suivant les étapes ci-dessus.
 - **Cette version d’Offline Translator n’est pas prise en charge. Mettez-la à jour, puis réessayez.** Mettez Offline Translator à jour vers la version 0.8.3 ou une version ultérieure.
 - **Impossible de joindre Offline Translator. Ouvrez-le une fois, puis réessayez.** Ouvrez Offline Translator, puis revenez et réessayez.
@@ -37,7 +37,7 @@ Ajoutez le raccourci **Traduire** au champ de saisie ou activez-y **Traduire** p
 
 ## Paramètres globaux
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Paramètres de traduction avec l’avis Offline Translator, Traduire automatiquement les messages désactivé, Langue cible et Installer depuis GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Les paramètres de traduction nomment le moteur recommandé et expliquent où le texte est traité avant que vous activiez la traduction automatique. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Paramètres de traduction avec l’avis Offline Translator, Traduire automatiquement les messages désactivé, Langue cible et Installer depuis GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Capture de la version 2026.11.17 (où le bouton d’installation affichait Installer depuis GitHub ; la version 2026.12.18 affiche Installer Offline Translator). Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 Ouvrez **Paramètres > Voix et langue > Traduire**. L’écran répète l’avis de confidentialité ci-dessus. Ces réglages s’appliquent à l’appareil. Chaque profil peut les modifier dans **Paramètres > Profil > Valeurs par défaut des discussions**, et chaque discussion dans ses **Paramètres de la discussion**.
 

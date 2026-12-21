@@ -24,11 +24,11 @@ On builds installed outside an app store, the **App updates** row shows **Up to 
 
 ### Sign out
 
-Signing out keeps your groups, message history and drafts on this device. **Sign out & wipe** is different. It permanently deletes this profile's messages and group encryption data and removes its key from this device. It also removes its invitation keys from relays. Back up your private key first. See [Identity and keys](/docs/settings/identity).
+Signing out keeps your groups, message history and text drafts on this device. Unsent voice messages are deleted. **Sign out & wipe** is different. It permanently deletes this profile's messages and group encryption data and removes its key from this device. It also removes its invitation keys from relays. Back up your private key first. See [Identity and keys](/docs/settings/identity).
 
 ## Account
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Account settings with Profile, Profile Keys and Relays." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Account contains Profile, Profile Keys and Relays. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Account settings with Profile, Profile Keys and Relays." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Shown from version 2026.11.17: Account shows Profile, Profile Keys and Relays; version 2026.12.18 adds Devices and Chat defaults. Select the image to enlarge.</figcaption></figure>
 
 **Account** contains **Profile**, **Profile keys**, **Relays**, **Devices** and **Chat defaults**.
 
@@ -51,7 +51,7 @@ Edit your name, picture and other profile details. See [Profiles](/docs/using/pr
 
 ### Profile keys
 
-**Profile keys** shows your public and private keys together with the account session status. The private key rows below appear only for a profile that signs with its own key. A profile signed in with Amber keeps its key in Amber.
+**Profile keys** shows your public and private keys together with the account session status. The private key rows below appear only for a profile that signs with its own key; viewing, copying or exporting the key asks for your device screen lock or biometric confirmation when one is set. A profile signed in with Amber or a remote signer keeps its key in that signer.
 
 - **Copy private key** puts the key on the clipboard. Any app that reads the clipboard can see it, and the app clears the clipboard after about 60 seconds, though Android may run the clear late.
 - **Export encrypted private key** and **Export private key** save a backup. The plain-text export shows a warning first, because anyone who has the key controls your account.
@@ -96,7 +96,7 @@ This screen controls where your profile publishes information and receives invit
 
 **Chat header shortcuts** adds buttons beside the chat name at the top of every chat. None are on at first. Check any of **Search in chat**, **Mute / unmute**, **Read messages aloud**, **Disappearing messages**, **Members** and **Add members**. The header shows as many as fit beside the chat name, in the order you check them.
 
-A button appears only in chats where it applies. **Members** shows in groups, **Disappearing messages** and **Add members** show where you're allowed to change them, and **Read messages aloud** needs a speech engine on the device. Muting asks for how long, while unmuting applies right away. The choice applies to this device only.
+A button appears only in chats where it applies. **Members** shows in groups, **Disappearing messages** and **Add members** show where you're allowed to change them, and **Read messages aloud** needs a speech engine on the device. Muting asks for how long, while unmuting applies right away. Set the device default here, or customize per profile under **Chat defaults** and per chat in **Chat settings**.
 
 ### Custom emoji
 
@@ -113,7 +113,7 @@ Emoji sets can add many emoji at once. Loading a set preview or installing a set
 
 The **Messages** and **Chats** sections each have a **Swipe left** and a **Swipe right** row. Left and right describe the direction your finger moves, so an explicit choice stays the same when you change the app language. **Default** follows the reply direction for your language, and the row shows the action it currently resolves to, such as Default: Reply. Chat swipes are off by default.
 
-Choices are Default, Off, Reply, React, Forward, Mute / unmute, Pin / unpin and Read / unread. Each message or chat row still decides whether the chosen action applies to it. **Pull down to show unread chats** is on by default. When it is on, pulling down on the chat list shows only unread chats, and **Show all** returns to the full list. **Reset to default** restores the defaults.
+Choices are Default, Off, Reply, React, Forward, Mute / unmute, Pin / unpin and Read / unread. Each message or chat row still decides whether the chosen action applies to it. **Pull down to show unread chats** is on by default. When it is on, pulling down on the chat list shows only unread chats, and **Show all** returns to the full list. **Flip to show QR code** lets you tip the top edge of your phone away from you to display your profile QR code without leaving a chat. **Reset to default** restores the defaults.
 
 ### Folders
 
@@ -194,7 +194,7 @@ The readability preview shows sample text. Its switches for right-to-left layout
 | Engine | The installed speech engine, labeled **On-device engine** or **May use network speech**. |
 | Voice | **Automatic offline voice** uses the best installed offline voice for the message language. You can select a voice when it is installed and works offline. If your saved voice is unavailable, the app tells you which voice it is using instead. |
 | Speech rate | **System** follows your device setting. You can also pick a preset, or choose **Custom** and enter a rate from 0.1× to 10.0×. |
-| Read messages aloud by default | When a chat opens, unread messages are read aloud unless that chat has its own setting. |
+| Read messages aloud by default | When a chat opens, unread messages are read aloud unless your profile's **Chat defaults** or that chat's **Chat settings** overrides it. |
 | Speak over playing media | Speech plays over other audio that is playing. |
 | Speech-over-media volume | Available only while **Speak over playing media** is on. Quiet, Medium or Loud: 35, 60 or 85 percent of the speech engine volume. |
 | Refresh | Looks for engines and voices again. |
@@ -256,7 +256,8 @@ The device that turned backups on saves a backup about once a day while it is ch
 - **Largest attachments** lists the biggest files so you can remove them.
 - **Remove older attachments** removes attachments older than 1 week, 1 month, 3 months, 6 months or 1 year.
 - **Clear pictures and temporary files** removes cached copies.
-- **Keep media** is **Forever**, **1 year**, **6 months** or **30 days**. Choosing a shorter period asks you to confirm first.
+- **Keep media** (under **Automatic cleanup**) is **Forever**, **1 year**, **6 months** or **30 days**. Choosing a shorter period asks you to confirm first.
+- **Save documents to** chooses where saved documents go: **Downloads**, **Choose folder…** or **Ask each time**.
 - Each chat has **Remove all attachments**. An attachment shared in several chats counts in each.
 
 Removed attachments stay in their messages, and you can download them again while the sender's copy is still available.
@@ -270,7 +271,7 @@ Removed attachments stay in their messages, and you can download them again whil
 - **Reset download settings** restores the default rule for every media type.
 - **Inline image previews** is off by default. When on, direct Blossom JPEG links in a chat show an image preview. Loading a preview may reveal your IP address to the image host. When off, the link stays an ordinary link.
 - **Automatically load remote GIFs** is off by default. Loading a GIF shares your IP address and the requested GIF with GIPHY. When off, tap a GIF to load it.
-- **Media quality** for sent media: Low (about 150 KB per photo), Standard (about 500 KB), High (about 1.5 MB) or Original. Quality applies to new photos and voice messages.
+- **Media quality** for sent media: Low (about 150 KB per photo), Standard (about 500 KB), High (about 1.5 MB) or Original. Quality applies to new photos, voice messages and videos recorded with the White Noise camera.
 
 Photos always have location and device details removed, even at Original. Videos lose file tags, and imported audio is sent unchanged. See [Media](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ Photos always have location and device details removed, even at Original. Videos
 
 ### Erase all app data
 
-> **Warning:** This permanently deletes every profile on this device with its chats, messages, media and stored keys. It also removes their invitation keys from relays and clears White Noise's settings, drafts, notifications, shortcuts and widget content. Files you saved to your phone stay. Back up your private keys first if you want to sign in again.
+> **Warning:** This permanently deletes every profile on this device with its chats, messages, media and stored keys. It also removes their invitation keys from relays and clears White Noise's settings, drafts, notifications, shortcuts and widget content. Files you saved to your phone stay. Back up the private key of every profile and confirm a working local decryption method for any encrypted `ncryptsec1` backup first; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import). If erasure doesn't finish completely, some local data may remain on the device.
 
 Tap **Erase all app data**, review the list, then type **ERASE** to confirm. If device authentication is on, the app asks for your screen lock first. White Noise closes when it finishes and opens to the welcome screen next time.
 

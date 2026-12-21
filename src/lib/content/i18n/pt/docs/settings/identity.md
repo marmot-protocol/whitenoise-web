@@ -12,15 +12,15 @@ O White Noise exporta backups de identidade como strings NIP-49 `ncryptsec1` pro
 
 ## Chaves de convite
 
-As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos seus relays para que outras pessoas possam adicionar você a grupos. É preciso publicar pelo menos uma para receber novos convites. No iOS, ative **Ferramentas de desenvolvedor** primeiro, depois abra **Ferramentas de desenvolvedor > Pacotes de chaves** e toque em **Publicar novo pacote de chaves**. No Android, abra **Configurações** > **Ajuda e suporte** > **Ferramentas de desenvolvedor** > **Gerenciamento de pacotes de chaves** e toque em **Publicar novo pacote de chaves**. **Atualizar Pacotes de Chaves** republica o pacote atual sem substituí-lo, e **Excluir pacote de chaves** publica um evento de exclusão e remove o pacote do cache local. O Android lista os pacotes em **Este dispositivo** e **Outros pacotes de chaves**. Cada pacote aparece como **Publicado** ou **Não publicado**, e **Segurança quântica** ou **Clássico**. Quando há um pacote de chaves pós-quântico publicado para este dispositivo, a linha do perfil no topo de **Configurações** do Android mostra **Pronto para segurança quântica**. Veja a página de grupos para [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
+As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos seus relays para que outras pessoas possam adicionar você a grupos. É preciso publicar pelo menos uma para receber novos convites. No iOS, ative **Ferramentas de desenvolvedor** primeiro, depois abra **Ferramentas de desenvolvedor > Pacotes de chaves** e toque em **Publicar novo pacote de chaves**. No Android, abra **Configurações** > **Ajuda e suporte** > **Ferramentas de desenvolvedor** > **Gerenciamento de pacotes de chaves** e use **Publicar novo pacote de chaves**; **Atualizar Pacotes de Chaves** republica o pacote atual sem substituí-lo, e **Excluir pacote de chaves** publica um evento de exclusão e remove o pacote do cache local. O Android lista os pacotes em **Este dispositivo** e **Outros pacotes de chaves**. Cada pacote aparece como **Publicado** ou **Não publicado**, e **Segurança quântica** ou **Clássico**. Quando há um pacote de chaves pós-quântico publicado para este dispositivo, a linha do perfil no topo de **Configurações** do Android mostra **Pronto para segurança quântica**. Veja a página de grupos para [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
 
 ## Android: chaves do perfil
 
 Abra **Configurações** > **Perfil** > **Chaves do perfil**. O cabeçalho mostra se o perfil usa **Assinatura local** ou um **Assinante externo**. Ele também mostra se a sessão da conta está em execução, junto com o status da conexão.
 
 - **Chave pública**: **Copiar chave pública** copia sua chave pública.
-- **Chave privada** (somente com assinatura local): **Mostrar chave privada** revela a chave sem copiá-la, e **Copiar chave privada** a copia. O White Noise limpa essa cópia da área de transferência após cerca de 60 segundos, a menos que você copie outra coisa antes, e o Android pode executar a limpeza com atraso.
-- Se você entrou com o Amber, o Amber guarda a chave privada, então gerencie os backups no Amber.
+- **Chave privada** (somente com assinatura local): **Mostrar chave privada** revela a chave sem copiá-la, e **Copiar chave privada** a copia. Acessar ou exportar a chave privada pede o bloqueio de tela ou a confirmação biométrica do dispositivo quando houver um configurado. O White Noise limpa essa cópia da área de transferência após cerca de 60 segundos, a menos que você copie outra coisa antes, e o Android pode executar a limpeza com atraso.
+- Se você entrou com o Amber ou com um assinador remoto, esse assinador guarda a chave privada, então gerencie os backups lá.
 
 ### Exportar a chave privada
 
@@ -35,7 +35,7 @@ Abra **Configurações** > **Perfil** > **Chaves do perfil**. O cabeçalho mostr
 **Sair** fica na parte inferior de **Configurações** e em **Sessão da conta**, em Chaves do perfil.
 
 
-- **Permanece neste dispositivo:** Seus grupos e o histórico de mensagens são mantidos, assim como seus rascunhos. O perfil continua disponível neste dispositivo, então você pode entrar de novo pelo seletor de contas.
+- **Permanece neste dispositivo:** Seus grupos, o histórico de mensagens e os rascunhos de texto são mantidos. Mensagens de voz não enviadas são excluídas. O perfil continua disponível neste dispositivo, então você pode entrar de novo pelo seletor de contas.
 - **O que muda:** As notificações desta conta param e os dados temporários do app são apagados.
 - **Remover as chaves de convite dos relays**: Ativado por padrão. Tenta removê-las para que você não receba novos convites de grupo enquanto estiver fora da conta. Desative para deixá-las publicadas.
 

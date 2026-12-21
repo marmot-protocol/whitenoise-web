@@ -4,7 +4,7 @@ Diese Einstellungen begrenzen, was andere Personen und Apps auf deinem Telefon s
 
 ## Geräteschutz
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Einstellungen für Datenschutz &amp; Sicherheit mit Geräteschutz, blockierten Personen und Standard für verschwindende Nachrichten." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Der Geräteschutz umfasst Bildschirmsicherheit, die Inkognito-Tastatur und die Geräteauthentifizierung, die zuerst eine Bildschirmsperre braucht. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Einstellungen für Datenschutz &amp; Sicherheit mit Geräteschutz, blockierten Personen und Standard für verschwindende Nachrichten." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Gezeigt aus Version 2026.11.17: Der Geräteschutz umfasst Bildschirmsicherheit, die Inkognito-Tastatur und die Geräteauthentifizierung; Version 2026.12.18 ergänzt Bei Trennung löschen und blendet Blockierte Personen aus, wenn die Liste leer ist. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 - **Bildschirmsicherheit** blockiert Screenshots und blendet White Noise in der Vorschau der zuletzt verwendeten Apps von Android aus. Schalte sie aus, wenn du Screenshots erlauben möchtest. Das ist eine Geräteeinstellung.
 - **Inkognito-Tastatur** bittet deine Tastatur, aus deinen Eingaben in White Noise nicht zu lernen. Tastaturen können diese Bitte ignorieren, daher gibt es keine Garantie. Die Einstellung gilt für das Gerät.

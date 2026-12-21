@@ -52,7 +52,7 @@ Cihazda tek profil varsa **Ayarlar** ekranında **Profil ekle**, birden fazla pr
 
 Kimlik oluşturma veya Amber ile giriş başarısız olursa adımı yeniden başlatın. Amber onay istediğinde, girişin tamamlanabilmesi için isteği onaylayın.
 
-**Oturumu kapat**, **Ayarlar**'ın altında ve **Ayarlar** > **Profil** > **Profil anahtarları** altında yer alır. Oturumu kapatmak gruplarınızı, geçmişinizi ve taslaklarınızı bu cihazda tutar. Anahtarlar, oturumu kapatma ve **Oturumu kapat & sil**'in neyi kaldırdığı için [Anahtarlarınızı kurtarın ve yedekleyin](/docs/using/recovery/android) ve [Kimlik ayarları](/docs/settings/identity) sayfalarına bakın.
+**Oturumu kapat**, **Ayarlar**'ın altında ve **Ayarlar** > **Profil** > **Profil anahtarları** altında yer alır. Oturumu kapatmak gruplarınızı, geçmişinizi ve metin taslaklarınızı bu cihazda tutar; gönderilmemiş sesli mesajlar silinir. Anahtarlar, oturumu kapatma ve **Oturumu kapat & sil**'in neyi kaldırdığı için [Anahtarlarınızı kurtarın ve yedekleyin](/docs/using/recovery/android) ve [Kimlik ayarları](/docs/settings/identity) sayfalarına bakın.
 
 ## Sık karşılaşılan sorunları giderin
 

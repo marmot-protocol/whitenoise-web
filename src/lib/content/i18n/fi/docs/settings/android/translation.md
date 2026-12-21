@@ -22,7 +22,7 @@ Lisää **Käännä**-pikavalinta viestikenttään tai ota siellä käyttöön *
 
 ### Vianmääritys
 
-- **Asenna Offline Translator, jotta voit kääntää tällä laitteella:** Asenna se yllä olevasta linkistä.
+- **Asenna Offline Translator, jotta voit kääntää tällä laitteella:** Asenna se yllä olevien ohjeiden mukaan.
 - **Tämä käännösohjelma on varmentamaton tai sitä ei tueta. Tekstiä ei lähetetty.** Asenna Offline Translator alkuperäiseltä kehittäjältä yllä olevien ohjeiden mukaan.
 - **Tätä Offline Translatorin versiota ei tueta. Päivitä se ja yritä uudelleen.** Päivitä Offline Translator versioon 0.8.3 tai uudempaan.
 - **Offline Translatoriin ei saatu yhteyttä. Avaa se kerran ja yritä uudelleen.** Avaa Offline Translator, palaa White Noiseen ja yritä uudelleen.
@@ -37,7 +37,7 @@ Lisää **Käännä**-pikavalinta viestikenttään tai ota siellä käyttöön *
 
 ## Yleiset asetukset
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Käännöksen asetukset: Offline Translator -ilmoitus, Käännä viestit automaattisesti pois päältä, Kohdekieli ja Asenna GitHubista." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Käännösnäkymä nimeää suositellun käännösohjelman ja kertoo, missä teksti käsitellään, ennen kuin otat automaattisen käännöksen käyttöön. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Käännöksen asetukset: Offline Translator -ilmoitus, Käännä viestit automaattisesti pois päältä, Kohdekieli ja Asenna GitHubista." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17 (jossa asennuspainikkeessa luki Asenna GitHubista; versiossa 2026.12.18 teksti on Asenna Offline Translator). Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Avaa **Asetukset > Ääni ja kieli > Käännä**. Näytössä toistetaan yllä oleva tietosuojavaroitus. Nämä ovat laitekohtaisia asetuksia. Voit muuttaa niitä profiilikohtaisesti kohdassa **Asetukset > Tili > Keskustelujen oletukset** ja keskustelukohtaisesti kohdassa **Keskustelun asetukset**.
 

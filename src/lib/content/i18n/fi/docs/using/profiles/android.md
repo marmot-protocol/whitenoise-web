@@ -52,7 +52,7 @@ Napauta kohdassa **Asetukset** **Lisää profiili**, jos laitteella on yksi prof
 
 Jos identiteetin luominen tai Amber-kirjautuminen epäonnistuu, aloita vaihe alusta. Kun Amber pyytää hyväksyntää, hyväksy pyyntö, jotta kirjautuminen voi valmistua.
 
-**Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja kohdassa **Asetukset** > **Tili** > **Profiilin avaimet**. Uloskirjautuminen säilyttää ryhmäsi, historiasi ja luonnoksesi tällä laitteella. Avaimista, uloskirjautumisesta ja siitä, mitä **Kirjaudu ulos ja tyhjennä** poistaa, kerrotaan sivuilla [Palauta ja varmuuskopioi avaimesi](/docs/using/recovery/android) ja [Identiteettiasetukset](/docs/settings/identity).
+**Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja kohdassa **Asetukset** > **Tili** > **Profiilin avaimet**. Uloskirjautuminen säilyttää ryhmäsi, historiasi ja tekstiluonnoksesi tällä laitteella; lähettämättömät ääniviestit poistetaan. Avaimista, uloskirjautumisesta ja siitä, mitä **Kirjaudu ulos ja tyhjennä** poistaa, kerrotaan sivuilla [Palauta ja varmuuskopioi avaimesi](/docs/using/recovery/android) ja [Identiteettiasetukset](/docs/settings/identity).
 
 ## Korjaa yleisiä ongelmia
 

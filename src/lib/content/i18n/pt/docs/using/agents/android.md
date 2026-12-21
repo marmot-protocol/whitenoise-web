@@ -56,4 +56,7 @@ Se um agente não puder ler um arquivo que você anexar, antes do envio o campo 
 
 As mensagens de agentes usam a categoria **Respostas de agentes**. Em uma conversa direta com um agente, a resposta final a uma solicitação sua usa **Tarefas concluídas por agentes**. Assim, você pode receber alertas quando o trabalho acabar e manter as outras mensagens silenciosas. Uma mensagem que menciona você usa **Menções**. Veja [Notificações](/docs/using/notifications/android).
 
-[Configurações do Android](/docs/settings/android)
+## Relacionados
+
+- [Configurações do Android](/docs/settings/android)
+- [Parar um agente](/docs/agents/stop)

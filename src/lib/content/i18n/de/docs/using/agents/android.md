@@ -56,4 +56,7 @@ Wenn ein Agent einen Anhang nicht lesen kann, nennt White Noise den Agenten vor 
 
 Nachrichten von Agenten nutzen die Benachrichtigungskategorie **Agent-Antworten**. In einem direkten Chat mit einem Agenten nutzt dessen letzte Antwort auf eine Anfrage von dir stattdessen **Abgeschlossene Agentenaufträge**. So kannst du dich über abgeschlossene Aufträge benachrichtigen lassen, während andere Agentennachrichten stumm bleiben. Nachrichten, die dich erwähnen, nutzen **Erwähnungen**. Siehe [Benachrichtigungen](/docs/using/notifications/android).
 
-[Android-Einstellungen](/docs/settings/android)
+## Siehe auch
+
+- [Android-Einstellungen](/docs/settings/android)
+- [Agenten stoppen](/docs/agents/stop)

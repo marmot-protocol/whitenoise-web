@@ -56,4 +56,7 @@ Si un agente no puede leer un archivo que adjuntas, el cuadro de mensaje te indi
 
 Los mensajes de agentes usan la categoría **Respuestas de agentes**. En un chat directo con un agente, su respuesta final a una solicitud tuya usa **Tareas de agentes completadas**. Así puedes recibir alertas cuando termina el trabajo y mantener en silencio sus otros mensajes. Si un mensaje te menciona, usa **Menciones**. Consulta [Notificaciones](/docs/using/notifications/android).
 
-[Configuración de Android](/docs/settings/android)
+## Relacionado
+
+- [Configuración de Android](/docs/settings/android)
+- [Detén un agente](/docs/agents/stop)

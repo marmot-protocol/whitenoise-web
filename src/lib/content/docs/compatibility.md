@@ -19,7 +19,8 @@ Requires iOS 18 or newer. Get it from the App Store; see [Download](/download).
 
 Requires Android 11 or newer. Get it from Zapstore (recommended), Google Play or GitHub; see [Download](/download).
 
-- Reviewed source: version 2026.12.18, build 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
+- Latest public release: `android-v2026.11.17`.
+- Reviewed source: version 2026.12.18, build 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Controls documented from the reviewed source may be newer than the latest public release until 2026.12.18 is published.
 - Evidence: source review. English device screenshots from the CI preview build of [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), source `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37, synthetic test data, navigated on a device. That build predates version 2026.11.17. Some screens have changed since then; where a screenshot differs from the app, the guide text follows the reviewed source.
 - Missing checks: full delivery testing.
 
@@ -48,7 +49,7 @@ The current website setup guide lists Mac and Linux. Windows support is unknown.
 - Device screenshots use synthetic test data and show how to move through the app. Message delivery between real devices was outside their scope. Additional app illustrations use the Android project's checked-in UI reference renders from version 2026.11.17. They illustrate controls without claiming that those features ran on a device.
 - The guides were checked against these sources and remain untested end to end on each release.
 - Mixed app versions and mixed clients remain untested together as a whole.
-- On Android, link your devices to use the same account across them. Compatible chats can join and share earlier messages. See [Linked devices](/docs/using/devices/android).
+- On Android, link your devices to use the same account across them; compatible chats can join and share earlier messages (see [Linked devices](/docs/using/devices/android)). Multi-device syncing on other platforms depends on each platform's release baseline.
 - Agent connectors run on your Mac or Linux computer, separately from the phone app.
 
 For the pinned MDK source, Rust toolchain and focused test result, see [Build quickstart](/docs/build/quickstart).

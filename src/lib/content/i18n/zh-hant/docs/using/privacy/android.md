@@ -4,7 +4,7 @@
 
 ## 裝置保護
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="「隱私與安全」設定，包含裝置保護、已封鎖的使用者和預設閱後即焚訊息。" loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">裝置保護涵蓋螢幕安全、無痕鍵盤和裝置身分驗證，而裝置身分驗證需要先設定螢幕鎖定。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="「隱私與安全」設定，包含裝置保護、已封鎖的使用者和預設閱後即焚訊息。" loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">圖示為 2026.11.17 版本：裝置保護涵蓋螢幕安全、無痕鍵盤和裝置身分驗證；2026.12.18 版本新增了「取消連結時清除」，並在「已封鎖的使用者」為空時隱藏該列。選取圖片可放大檢視。</figcaption></figure>
 
 - **螢幕安全**會封鎖螢幕截圖，並在 Android 的最近使用應用程式清單中隱藏 White Noise 的預覽。如果你想允許螢幕截圖，請將它關閉。這是裝置設定。
 - **無痕鍵盤**會要求鍵盤不要從你在 White Noise 中輸入的內容學習。這項設定適用於這部裝置。鍵盤可能會忽略這項要求。

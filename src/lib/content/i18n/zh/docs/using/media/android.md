@@ -94,7 +94,7 @@ GIF 搜索通过 GIPHY 进行。请先阅读[分享前须知](#before-you-share)
 
 打开对话详情，找到**聊天中的共享内容**。这里仅显示此聊天分享过的类别，包括**照片和视频**、**链接**、**文档**和**语音**。照片和视频可以按**全部**、**图片**或**视频**筛选。
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="聊天中的共享内容分类：照片和视频、链接、文档和语音。" loading="lazy" width="360" height="355" /></a><figcaption class="type-small">从对话详情中打开某个共享内容分类。有链接时才会显示链接。点按图片可放大。</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="聊天中的共享内容分类：照片和视频、链接、文档和语音。" loading="lazy" width="360" height="355" /></a><figcaption class="type-small">从对话详情中打开某个共享内容分类。这里仅显示此聊天分享过的类别。点按图片可放大。</figcaption></figure>
 
 这里只显示此聊天中已加载的消息。如果提供了 **加载更多**，可用它浏览更早的附件；加载失败后请点按 **重试**。结果不完整或仍在加载，表示可能还有更多历史；**已到本地附件历史末尾** 表示这台设备上没有更多内容了。打开某个项目即可查看或播放，或点按 **转到消息** 跳转到它所在的位置。打开外部链接会联系该网站。
 

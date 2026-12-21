@@ -12,15 +12,15 @@ White Noise, kimlik yedeklerini parolanızla korunan NIP-49 `ncryptsec1` dizeler
 
 ## Davet anahtarları
 
-Anahtar paketleri olarak da bilinen davet anahtarları, başkalarının sizi gruplara ekleyebilmesi için rölelerinizde yayımlanır. Yeni grup davetleri almak için en az bir davet anahtarı yayımlanmış olmalıdır. iOS’ta önce **Geliştirici araçları** seçeneğini açın, ardından **Geliştirici araçları > Anahtar paketleri** bölümünü açıp **Yeni Anahtar Paketi Yayınla**'ya dokunun. Android’de **Ayarlar** > **Yardım ve destek** > **Geliştirici araçları** > **Anahtar paketi yönetimi** yolunu açıp **Yeni anahtar paketini yayınla**'ya dokunun. **Anahtar Paketlerini Yenile** mevcut anahtar paketini değiştirmeden yeniden yayımlar. **Anahtar paketini sil** bir silme olayı yayımlar ve paketi yerel önbellekten kaldırır. Android, anahtar paketlerini **Bu cihaz** ve **Diğer anahtar paketleri** altında listeler. Her pakette **Yayınlandı** veya **Yayınlanmadı** ve **Kuantum güvenli** veya **Klasik** etiketi bulunur. Bu cihazın yayımlanmış kuantuma dayanıklı bir anahtar paketi varsa Android’de **Ayarlar** ekranının üst kısmındaki profil satırında **Kuantum güvenliğine hazır** görünür. [Android](/docs/using/groups/android) veya [iOS](/docs/using/groups/ios) için Gruplar kılavuzuna bakın.
+Anahtar paketleri olarak da bilinen davet anahtarları, başkalarının sizi gruplara ekleyebilmesi için rölelerinizde yayımlanır. Yeni grup davetleri almak için en az bir davet anahtarı yayımlanmış olmalıdır. iOS’ta önce **Geliştirici Araçları** seçeneğini açın, ardından **Geliştirici Araçları > Anahtar Paketleri** bölümünü açıp **Yeni Anahtar Paketi Yayımla** seçeneğine dokunun. Android’de **Ayarlar** > **Yardım ve destek** > **Geliştirici araçları** > **Anahtar paketi yönetimi** yolunu açın ve **Yeni anahtar paketini yayınla** seçeneğini kullanın; **Anahtar Paketlerini Yenile** mevcut anahtar paketini değiştirmeden yeniden yayımlar ve **Anahtar paketini sil** bir silme olayı yayımlar ve paketi yerel önbellekten kaldırır. Android, anahtar paketlerini **Bu cihaz** ve **Diğer anahtar paketleri** altında listeler. Her pakette **Yayınlandı** veya **Yayınlanmadı** ve **Kuantum güvenli** veya **Klasik** etiketi bulunur. Bu cihazın yayımlanmış kuantuma dayanıklı bir anahtar paketi varsa Android’de **Ayarlar** ekranının üst kısmındaki profil satırında **Kuantum güvenliğine hazır** görünür. [Android](/docs/using/groups/android) veya [iOS](/docs/using/groups/ios) için Gruplar kılavuzuna bakın.
 
 ## Android: profil anahtarları
 
 **Ayarlar** > **Profil** > **Profil anahtarları** yolunu açın. Üstbilgi, profilin **Yerel imzalama** mı yoksa **Harici imzalayıcı** mı kullandığını gösterir. Ayrıca hesap oturumunun çalışıp çalışmadığını, bağlantı durumuyla birlikte gösterir.
 
 - **Açık anahtar**: **Genel anahtarı kopyala** açık anahtarınızı kopyalar.
-- **Özel anahtar** (yalnızca yerel imzalama): **Özel anahtarı göster** anahtarı kopyalamadan gösterir, **Özel anahtarı kopyala** ise kopyalar. White Noise, önce başka bir şey kopyalamadığınız sürece bu kopyayı yaklaşık 60 saniye sonra panodan temizler; Android temizlemeyi geç yapabilir.
-- Amber ile oturum açtıysanız özel anahtarı Amber tutar; bu yüzden yedekleri Amber'da yönetin.
+- **Özel anahtar** (yalnızca yerel imzalama): **Özel anahtarı göster** anahtarı kopyalamadan gösterir, **Özel anahtarı kopyala** ise kopyalar. Özel anahtara erişmek veya onu dışa aktarmak, ayarlıysa cihaz ekran kilidinizi veya biyometrik onay ister. White Noise, önce başka bir şey kopyalamadığınız sürece bu kopyayı yaklaşık 60 saniye sonra panodan temizler; Android temizlemeyi geç yapabilir.
+- Amber veya uzak imzalama uygulamasıyla oturum açtıysanız özel anahtarı o imzalama uygulaması tutar; bu yüzden yedekleri orada yönetin.
 
 ### Özel anahtarı dışa aktarma
 
@@ -34,7 +34,7 @@ Anahtar paketleri olarak da bilinen davet anahtarları, başkalarının sizi gru
 
 **Oturumu kapat**, **Ayarlar**'ın altında ve Profil anahtarları'ndaki **Hesap oturumu** altında yer alır.
 
-- **Bu cihazda kalır:** Gruplarınız ve mesaj geçmişiniz korunur, taslaklarınız da öyle. Profil bu cihazda kullanılabilir kalır; böylece hesap seçicisinden yeniden oturum açabilirsiniz.
+- **Bu cihazda kalır:** Gruplarınız, mesaj geçmişiniz ve metin taslaklarınız korunur. Gönderilmemiş sesli mesajlar silinir. Profil bu cihazda kullanılabilir kalır; böylece hesap seçicisinden yeniden oturum açabilirsiniz.
 - **Neler değişir:** Bu hesabın bildirimleri durur ve geçici uygulama verileri temizlenir.
 - **Davet anahtarlarını rölelerden kaldır**: Varsayılan olarak açıktır. Oturum kapalıyken yeni grup davetleri almamanız için onları kaldırmayı dener. Yayımlanmış kalmaları için kapatın.
 
@@ -44,8 +44,7 @@ Uygulama bazı davet anahtarlarının hâlâ rölelerde olabileceğini söylerse
 
 > **Uyarı:** Bu işlem bu hesabın mesajlarını ve grup şifreleme verilerini kalıcı olarak siler ve oturum açma anahtarını bu cihazdan kaldırır. Yayımlanmış davet anahtarları da rölelerden kaldırılır. Aynı anahtarla yeniden oturum açabilirsiniz, ancak geçmiş gruplar, mesajlar ve medya bu cihazdan gitmiştir. Önce özel anahtarınızı yedekleyin.
 
-1. Özel anahtarınız güvenle yedeklendikten sonra **Profil anahtarları** içinde **Hesap oturumu** altında **Oturumu
- kapat & sil**'e dokunun.
+1. Özel anahtarınız güvenle yedeklendikten sonra **Profil anahtarları** içinde **Hesap oturumu** altında **Oturumu kapat & sil**'e dokunun.
 2. Onay alanına WIPE yazın, ardından **Sil**'e dokunun.
 3. Uygulama gruplarınızdan ayrılır ve davet anahtarlarınızı kaldırır. Ardından yerel verileri siler ve kaç gruptan ayrıldığını ve kaç anahtarın kaldırıldığını bildirir.
 

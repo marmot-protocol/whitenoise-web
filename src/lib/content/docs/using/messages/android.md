@@ -18,7 +18,7 @@ If the person is new to White Noise, tap **Invite a friend** and share the invit
 2. For a long message, tap **Expand message composer** or drag the composer to resize it, and tap **Collapse message composer** to make it small again.
 3. In groups, mention someone by choosing them from the mention picker, where each entry reads **Mention** *name*.
 
-To add something other than text, tap **Add attachment**. The menu offers **Camera**, **Photos and videos**, **Files**, **Location**, **Contact**, **Device contact**, and **Create poll**. For media, see [Media and downloads](/docs/using/media/android). Location and contact items share those details with everyone in the chat, so check them before you send. **Location** sends the spot pinned on the map once, as a map link. The pin starts at your current location, and you can move it before sending. Sharing then stops.
+To add something other than text, tap **Add attachment**. The menu offers **Camera**, **Photos and videos**, **Files**, **Search GIFs**, **Voice note**, **Dictate text**, **Location**, **Contact**, **Device contact**, and **Create poll**. For media, see [Media and downloads](/docs/using/media/android). Location and contact items share those details with everyone in the chat, so check them before you send. **Location** sends the spot pinned on the map once, as a map link. The pin starts at your current location, and you can move it before sending. Sharing then stops.
 
 **Dictate text** turns your speech into text that you can review and then **Paste** or **Send**. Only the text goes into the chat, and the speech service you pick handles the audio. To send audio, hold the voice control instead, as described in Media and downloads. See [Dictate text](/docs/settings/android/dictation) for provider setup and dictation options.
 
@@ -78,9 +78,9 @@ The first time you translate, White Noise warns that Offline Translator can writ
 2. Wait while **Translating on device…** shows, and the translation then replaces the original text.
 3. Tap **Translate** again to switch back to the original.
 
-If Offline Translator is missing, the chat shows **Install Offline Translator to translate on this device.** To install it, tap **Install Offline Translator** as described in [Translate messages](/docs/settings/android/translation) in the Settings guide. That guide also covers the target language, **Automatically translate messages** and the per-chat choices **Default**, **On** and **Off**.
+If Offline Translator is missing, the message says to install it; open **Settings > Voice & language > Translate** and tap **Install Offline Translator**. For the target language, **Automatically translate messages** and the per-chat choices **Default**, **On** and **Off** under **Chat settings**, see [Translate messages](/docs/settings/android/translation) in the Settings guide.
 
-To translate what you write, add the **Translate** shortcut to the composer. A **Will send** line shows the translation as it is prepared, and the placeholder reads "Translation appears here". Nothing is sent until the translation is ready, and **Send** delivers the translation. Translation is off while you dictate. If the app can't detect the language, type a bit more.
+To translate what you write, add the **Translate** shortcut to the composer. A **Will send** line shows the translation as it is prepared, and the placeholder reads "Translation appears here". Nothing is sent until the translation is ready, and **Send** delivers the translation. If you dictate while **Translate** is on, the dictated text is translated when dictation ends. If the app can't detect the language, type a bit more.
 
 ## Create and vote in a poll
 
@@ -115,7 +115,7 @@ Touch and hold some buttons and rows, such as composer shortcuts, **Add attachme
 
 ### Long messages
 
-Long messages show **Read more**. Tap it to show the whole message in the chat. To shorten it again, touch and hold the message and tap **Show less**. In chat details, the **Collapse long messages** switch ("Show a preview of long messages in this chat.") controls this per chat. It is on by default.
+Long messages show **Read more**. Tap it to show the whole message in the chat. To shorten it again, touch and hold the message and tap **Show less**. In chat details, **Chat settings > Collapse long messages** ("Show a preview of long messages in this chat.") controls this per chat, defaulting to your profile's **Chat defaults** and device setting (on by default).
 
 ### Nostr links
 
@@ -135,7 +135,7 @@ In **Configure reactions**, choose one of your quick reactions under **Double-ta
 
 You can edit your own text messages. You can't edit deleted messages, stickers, other people's messages, or messages in a chat where actions are read-only.
 
-1. Touch and hold your message and choose **Edit**, or double-tap the text of your own message (not a link in it). While Read Aloud is active on that message, double-tap is unavailable.
+1. Touch and hold your message and choose **Edit**, or double-tap the text of your own message (not a link in it). While Read aloud is active on that message, double-tap is unavailable.
 2. The composer shows **Edit message**. Change the text and tap **Send**, or tap **Cancel edit** to stop.
 
 Edited messages show **edited**, or **edited · N** after several edits. **Edit history** lists the **Original** and each **Revision**.

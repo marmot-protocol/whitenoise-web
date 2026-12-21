@@ -94,7 +94,7 @@ The transcript appears under the voice message, labeled **Generated transcript Â
 
 Open a conversation's details and find **Shared in chat**. Only the categories this chat has shared appear: **Photos and videos**, **Links**, **Documents** and **Voice**. Photos and videos can be filtered by **All**, **Images** or **Videos**.
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Shared in Chat categories for photos and videos, links, documents and voice." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Open a shared-content category from the conversation details. Links appear when available. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Shared in Chat categories for photos and videos, links, documents and voice." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Open a shared-content category from the conversation details. Only the categories this chat has shared appear. Select the image to enlarge.</figcaption></figure>
 
 Only messages already loaded in this chat are shown. Use **Load more** to browse older attachments when offered, or **Retry** after a loading failure. A partial or loading result means more history may remain, and **End of local attachment history** means there is nothing further on this device. Open an item to view or play it, or tap **Go to message** to jump to it. Opening an external link contacts that site.
 

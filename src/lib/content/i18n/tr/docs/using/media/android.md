@@ -93,7 +93,7 @@ Metin dökümü sesli mesajın altında **Oluşturulan döküm · gönderenin ya
 
 Sohbetin ayrıntılarını açın ve **Sohbette paylaşılanlar** bölümünü bulun. Yalnızca bu sohbette paylaşılan kategoriler görünür: **Fotoğraflar ve videolar**, **Bağlantılar**, **Belgeler** ve **Ses**. Fotoğraf ve videoları **Tümü**, **Görseller** veya **Videolar** seçenekleriyle filtreleyebilirsiniz.
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Fotoğraflar ve videolar, bağlantılar, belgeler ve ses için Sohbette paylaşılanlar kategorileri." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Sohbet ayrıntılarından bir paylaşılan içerik kategorisini açın. Bağlantılar mevcut olduğunda görünür. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Fotoğraflar ve videolar, bağlantılar, belgeler ve ses için Sohbette paylaşılanlar kategorileri." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Sohbet ayrıntılarından bir paylaşılan içerik kategorisini açın. Yalnızca bu sohbette paylaşılan kategoriler görünür. Büyütmek için görsele dokunun.</figcaption></figure>
 
 Yalnızca bu sohbette zaten yüklenmiş mesajlar gösterilir. Sunulduğunda daha eski ekleri görmek için **Daha fazla yükle**'yi, yükleme hatasından sonra ise **Tekrar dene**'yi kullanın. Kısmi veya yüklenmekte olan bir sonuç, daha fazla geçmişin kalmış olabileceği anlamına gelir; **Yerel ek geçmişinin sonu** ise bu cihazda başka bir şey olmadığı anlamına gelir. Görüntülemek veya oynatmak için bir öğeyi açın ya da ona atlamak için **Mesaja git**'e dokunun. Harici bir bağlantıyı açmak o siteyle iletişim kurar.
 

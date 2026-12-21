@@ -19,7 +19,8 @@ Erfordert iOS 18 oder neuer. Du bekommst die App im App Store; siehe [Download](
 
 Erfordert Android 11 oder neuer. Du bekommst die App bei Zapstore (empfohlen), Google Play oder GitHub; siehe [Download](/download).
 
-- Geprüfter Quellcode: Version 2026.12.18, Build 31, Commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
+- Neuestes öffentliches Release: `android-v2026.11.17`.
+- Geprüfter Quellcode: Version 2026.12.18, Build 31, Commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Bedienelemente, die aus dem geprüften Quellcode dokumentiert sind, können bis zur Veröffentlichung von 2026.12.18 neuer sein als das neueste öffentliche Release.
 - Nachweis: Prüfung des Quellcodes. Die englischen Geräte-Screenshots stammen aus dem CI-Vorschau-Build von [Pull Request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), Quellcode `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Dafür wurde die App mit synthetischen Testdaten auf einem Gerät bedient. Der Build stammt aus der Zeit vor Version 2026.11.17. Einige Bildschirme haben sich seither geändert. Weicht ein Screenshot von der App ab, folgt der Anleitungstext dem geprüften Quellcode.
 - Fehlende Prüfungen: vollständige Zustellungstests.
 
@@ -48,7 +49,7 @@ Die aktuelle Einrichtungsanleitung auf der Website nennt Mac und Linux. Ob Windo
 - Die Geräte-Screenshots verwenden synthetische Testdaten und zeigen die Navigation in der App. Die Zustellung zwischen echten Geräten war nicht Teil der Prüfung. Weitere App-Abbildungen stammen aus den im Android-Projekt hinterlegten UI-Referenzbildern der Version 2026.11.17. Sie zeigen Bedienelemente, ohne die Funktion auf einem Gerät nachzuweisen.
 - Die Anleitungen wurden gegen diese Quellen geprüft und wurden bei keinem Release durchgängig von Anfang bis Ende getestet.
 - Gemischte App-Versionen und gemischte Clients wurden weiterhin nicht als Ganzes zusammen getestet.
-- Verknüpfe unter Android deine Geräte, um auf allen dasselbe Konto zu verwenden. In kompatiblen Chats können die Geräte beitreten und frühere Nachrichten erhalten. Siehe [Verknüpfte Geräte](/docs/using/devices/android).
+- Verknüpfe unter Android deine Geräte, um auf allen dasselbe Konto zu verwenden; in kompatiblen Chats können deine Geräte beitreten und frühere Nachrichten teilen (siehe [Verknüpfte Geräte](/docs/using/devices/android)). Die Synchronisierung über mehrere Geräte auf anderen Plattformen hängt vom Release-Stand der jeweiligen Plattform ab.
 - Agent-Connectors laufen auf deinem Mac oder Linux-Computer, getrennt von der Handy-App.
 
 Den festgelegten MDK-Quellstand, die Rust-Toolchain und das Ergebnis des gezielten Tests findest du unter [Build-Schnellstart](/docs/build/quickstart).

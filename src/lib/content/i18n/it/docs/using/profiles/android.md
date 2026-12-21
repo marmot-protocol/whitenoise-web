@@ -52,7 +52,7 @@ In **Impostazioni**, tocca **Aggiungi profilo** se il dispositivo ha un solo pro
 
 Se la creazione dell'identità o l'accesso con Amber non riesce, ricomincia il passaggio. Quando Amber chiede l'approvazione, approva la richiesta così l'accesso può concludersi.
 
-**Esci** è in fondo a **Impostazioni** e in **Impostazioni** > **Profilo** > **Chiavi del profilo**. Uscire mantiene su questo dispositivo i tuoi gruppi, la cronologia e le bozze. Per le chiavi, l'uscita e ciò che rimuove **Esci & cancella**, consulta [Recupera ed esegui il backup delle tue chiavi](/docs/using/recovery/android) e [Impostazioni dell'identità](/docs/settings/identity).
+**Esci** è in fondo a **Impostazioni** e in **Impostazioni** > **Profilo** > **Chiavi del profilo**. Uscire mantiene su questo dispositivo i tuoi gruppi, la cronologia e le bozze di testo; i messaggi vocali non inviati vengono eliminati. Per le chiavi, l'uscita e ciò che rimuove **Esci & cancella**, consulta [Recupera ed esegui il backup delle tue chiavi](/docs/using/recovery/android) e [Impostazioni dell'identità](/docs/settings/identity).
 
 ## Risolvi i problemi comuni
 

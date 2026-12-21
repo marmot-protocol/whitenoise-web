@@ -11,7 +11,7 @@ White Noise peut d’abord afficher **Sachez quand quelqu’un répond**, par ex
 
 Si vous refusez, White Noise affiche **Autorisation de notification refusée**. L’écran affiche alors **Les notifications sont désactivées**. Touchez-le pour ouvrir les paramètres d’Android, activez les notifications pour White Noise, puis revenez.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Paramètres de notifications avec les choix d’aperçu Nom et message, Nom uniquement et Masqué entourés." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">L’aperçu des notifications détermine si les alertes incluent les noms et le texte des messages. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Paramètres de notifications avec les choix d’aperçu Nom et message, Nom uniquement et Masqué entourés." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Capture de la version 2026.11.17 (avant l’ajout de Profils de notification) : l’aperçu des notifications détermine si les alertes incluent les noms et le texte des messages. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Choisir ce que les notifications affichent
 

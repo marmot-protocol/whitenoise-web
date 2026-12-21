@@ -19,8 +19,9 @@ Vaatii iOS 18:n tai uudemman. Sovellus on saatavilla App Storesta; katso [Lataa]
 
 Vaatii Android 11:n tai uudemman. Sovelluksen saa Zapstoresta (suositus), Google Playsta tai GitHubista; katso [Lataa](/download).
 
-- Tarkistettu lähde: versio 2026.12.18, koontiversio 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
-- Todisteet: lähdekoodin tarkistus. Englanninkieliset laitekuvakaappaukset ovat [pull requestin 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879) CI-esikatselukoontiversiosta, lähde `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Kuvat otettiin selaamalla sovellusta laitteella synteettisellä testidatalla. Koontiversio on versiota 2026.11.17 vanhempi. Osa näkymistä on muuttunut sen jälkeen. Jos kuvakaappaus eroaa sovelluksesta, oppaan teksti noudattaa tarkistettua lähdekoodia.
+- Uusin julkinen julkaisu: `android-v2026.11.17`.
+- Tarkistettu lähde: versio 2026.12.18, koontiversio 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Tarkistetusta lähteestä dokumentoidut hallintalaitteet voivat olla uusinta julkista julkaisua uudempia, kunnes versio 2026.12.18 julkaistaan.
+- Näyttö: lähdekoodin tarkistus. Englanninkieliset laitekuvakaappaukset ovat [pull requestin 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879) CI-esikatselukoontiversiosta, lähde `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Kuvat otettiin selaamalla sovellusta laitteella synteettisellä testidatalla. Koontiversio on versiota 2026.11.17 vanhempi. Osa näkymistä on muuttunut sen jälkeen. Jos kuvakaappaus eroaa sovelluksesta, oppaan teksti noudattaa tarkistettua lähdekoodia.
 - Puuttuvat tarkistukset: täysi toimitustestaus.
 
 Muunkieliset Android-laitekuvat otettiin [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) CI-esikatselukoontiversiolla ja synteettisellä testidatalla.
@@ -50,7 +51,7 @@ Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Wind
 - Laitteilta otetuissa kuvakaappauksissa on synteettistä testidataa, ja ne näyttävät, miten sovelluksessa liikutaan. Viestien toimitus oikeiden laitteiden välillä ei kuulunut niiden tarkoitukseen. Muut sovelluskuvitukset ovat Android-projektin versionhallintaan tallennettuja käyttöliittymän viitekuvia versiosta 2026.11.17. Ne havainnollistavat hallintalaitteita väittämättä, että kyseiset toiminnot olisi ajettu laitteella.
 - Oppaat on tarkistettu näitä lähteitä vastaan, mutta niitä ei ole testattu kokonaisuudessaan päästä päähän jokaisella julkaisulla.
 - Sekaversioita ja eri asiakasohjelmien yhdistelmiä ei ole testattu yhdessä kokonaisuutena.
-- Androidissa voit linkittää laitteesi ja käyttää niillä samaa tiliä. Yhteensopivat keskustelut voivat ottaa linkitetyt laitteet mukaan ja jakaa aiempia viestejä. Katso [Linkitetyt laitteet](/docs/using/devices/android).
+- Androidissa voit linkittää laitteesi ja käyttää niillä samaa tiliä; yhteensopivat keskustelut voivat ottaa linkitetyt laitteet mukaan ja jakaa aiempia viestejä (katso [Linkitetyt laitteet](/docs/using/devices/android)). Monilaitesynkronointi muilla alustoilla riippuu kunkin alustan julkaisuversiosta.
 - Agenttiliittimet toimivat Macissa tai Linux-tietokoneessa erillään puhelinsovelluksesta.
 
 Kiinnitetystä MDK-lähteestä, Rust-työkaluketjusta ja kohdennetusta testituloksesta kerrotaan oppaassa [Pikaopas koontiin](/docs/build/quickstart).

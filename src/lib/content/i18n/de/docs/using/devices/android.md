@@ -29,7 +29,7 @@ Entferne alle verknüpften Geräte, die du nicht erkennst. Wenn du eine Signier-
 
 ## Gerät entfernen
 
-Wähle unter **Einstellungen** > **Profil** > **Geräte** das Gerät aus und tippe auf **Gerät entfernen**. White Noise trennt die Verknüpfung und meldet das Konto dort ab. Deine anderen Geräte versuchen, es aus den Chats zu entfernen. Wenn in der Liste weiterhin Chats mit dem entfernten Gerät angezeigt werden, bitte deren Admins, es zu entfernen.
+Wähle unter **Einstellungen** > **Profil** > **Geräte** das Gerät aus und tippe auf **Gerät entfernen**. White Noise trennt die Verknüpfung und meldet das Konto dort ab. Wenn auf diesem Gerät **Bei Trennung löschen** aktiviert ist, löscht es die Chats, Medien und Schlüssel dieses Kontos, sobald es von der Trennung erfährt. Deine anderen Geräte versuchen, es aus den Chats zu entfernen. Wenn in der Liste weiterhin Chats mit dem entfernten Gerät angezeigt werden, bitte deren Admins, es zu entfernen.
 
 Wenn das Gerät verloren gegangen ist oder gestohlen wurde, kann die Person, die es hat, noch eine Kopie deines privaten Schlüssels besitzen.
 
@@ -39,4 +39,10 @@ Wenn du **Dieses Gerät wurde getrennt** siehst, entferne das betroffene Konto v
 
 Wenn unter **Einstellungen** > **Datenschutz & Sicherheit** die Option **Bei Trennung löschen** aktiviert ist, beginnt das Gerät mit dem Löschen der Kontodaten, sobald es von der Trennung erfährt. Ist das Gerät offline, erhält es die Änderung bei der nächsten Verbindung. Wenn die Bereinigung unvollständig bleibt, wird das Konto weiterhin angezeigt, damit du es vollständig entfernen kannst.
 
-Wenn unter **Geräte** steht, dass dieses Gerät bei der Synchronisierung nicht mehr mithalten kann, wähle **Verknüpfung dieses Geräts reparieren**. Die Reparatur entfernt die aktuelle Verknüpfung und behält deine lokalen Chats, Nachrichten, Entwürfe und Einstellungen. Die alte Verknüpfung lässt sich auch bei einem Abbruch nicht wiederherstellen. Folge den Anweisungen, um das Gerät erneut zu verknüpfen.
+Wenn unter **Geräte** steht, dass dieses Gerät bei der Synchronisierung nicht mehr mithalten kann, beachte, dass die Reparatur die aktuelle Verknüpfung entfernt und sich die alte Verknüpfung auch bei einem Abbruch nicht wiederherstellen lässt; deine lokalen Chats, Nachrichten, Entwürfe und Einstellungen bleiben auf diesem Gerät erhalten. Wähle **Verknüpfung dieses Geräts reparieren** und folge dann den Anweisungen, um das Gerät erneut zu verknüpfen.
+
+## Siehe auch
+
+- [Dein Konto sichern und wiederherstellen](/docs/using/recovery/android)
+- [Datenschutz- und Sicherheitseinstellungen](/docs/using/privacy/android)
+- [Android-Einstellungen](/docs/settings/android)

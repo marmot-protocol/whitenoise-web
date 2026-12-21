@@ -310,7 +310,7 @@
             "platform": "android",
             "id": "LanguageScreen",
             "source": "https://github.com/marmot-protocol/whitenoise-android/blob/a9e483251263dc3d31e32530527958b93eb4e98f/app/src/main/java/dev/ipf/whitenoise/android/ui/settings/LanguageScreen.kt",
-            "guide": "/docs/settings/android#appearance",
+            "guide": "/docs/settings/android#language",
             "visual": "text",
             "reason": "This reference is sufficient without another image."
         },
@@ -944,7 +944,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-android/blob/a9e483251263dc3d31e32530527958b93eb4e98f/app/src/main/java/dev/ipf/whitenoise/android/ui/settings/SettingsHubScreens.kt",
             "guide": "/docs/settings/android#account",
             "visual": "settings-account",
-            "reason": "The figure shows the Account rows that lead to profile, keys and relays."
+            "reason": "The figure shows the 2026.11.17 Account rows (Profile, Profile Keys and Relays); 2026.12.18 adds Devices and Chat defaults."
         },
         {
             "platform": "android",

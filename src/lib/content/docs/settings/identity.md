@@ -12,15 +12,15 @@ White Noise exports identity backups as NIP-49 `ncryptsec1` strings protected by
 
 ## Invitation keys
 
-Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On iOS, turn on **Developer Tools** first, then open **Developer Tools > Key Packages** and tap **Publish New Key Package**. On Android, open **Settings** > **Help & support** > **Developer tools** > **Key packages** and tap **Publish new key package**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. Android lists key packages under **This device** and **Other key packages**, each marked **Published** or **Not published** and **Quantum-Safe** or **Classical**. When this device has a published quantum-safe key package, the profile row at the top of Android **Settings** shows **Quantum-safe ready**. See Groups for [Android](/docs/using/groups/android) or [iOS](/docs/using/groups/ios).
+Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On iOS, turn on **Developer Tools** first, then open **Developer Tools > Key Packages** and tap **Publish New Key Package**. On Android, open **Settings** > **Help & support** > **Developer tools** > **Key packages** and use **Publish new key package**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. Android lists key packages under **This device** and **Other key packages**, each marked **Published** or **Not published** and **Quantum-Safe** or **Classical**. When this device has a published quantum-safe key package, the profile row at the top of Android **Settings** shows **Quantum-safe ready**. See Groups for [Android](/docs/using/groups/android) or [iOS](/docs/using/groups/ios).
 
 ## Android: profile keys
 
 Open **Settings** > **Account** > **Profile keys**. The header shows whether the profile uses **Local signing** or an **External signer**. It also shows whether the account session is running, along with the connection status.
 
 - **Public key**: **Copy public key** copies your public key.
-- **Private key** (local signing only): **Show private key** reveals the key without copying it, and **Copy private key** copies it. White Noise clears that copy from the clipboard after about 60 seconds unless you copy something else first, and Android may run the clear late.
-- If you signed in with Amber, Amber holds the private key, so manage backups in Amber.
+- **Private key** (local signing only): **Show private key** reveals the key without copying it, and **Copy private key** copies it. Accessing or exporting the private key asks for your device screen lock or biometric confirmation when one is set. White Noise clears that copy from the clipboard after about 60 seconds unless you copy something else first, and Android may run the clear late.
+- If you signed in with Amber or a remote signer, that signer holds the private key, so manage backups there.
 
 ### Export the private key
 
@@ -35,7 +35,7 @@ Open **Settings** > **Account** > **Profile keys**. The header shows whether the
 **Sign out** is at the bottom of **Settings** and under **Account session** in Profile keys.
 
 
-- **Stays on this device:** Your groups and message history are kept, and so are your drafts. The profile stays available on this device, so you can sign back in from the account picker.
+- **Stays on this device:** Your groups, message history and text drafts are kept. Unsent voice messages are deleted. The profile stays available on this device, so you can sign back in from the account picker.
 - **What changes:** Notifications for this account stop and temporary app data is cleared.
 - **Remove invitation keys from relays**: On by default. Tries to remove them so you don't receive new group invitations while you are signed out. Turn it off to leave them published.
 

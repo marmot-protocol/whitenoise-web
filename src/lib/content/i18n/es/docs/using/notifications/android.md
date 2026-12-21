@@ -11,7 +11,7 @@ White Noise puede mostrar primero **Entérate cuando alguien responda**, por eje
 
 Si lo rechazas, White Noise muestra **Permiso de notificación denegado**. Después la pantalla muestra **Las notificaciones están desactivadas**. Tócalo para abrir los ajustes de Android, activa las notificaciones para White Noise y vuelve.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ajustes de notificaciones con las opciones de vista previa Nombre y mensaje, Solo el nombre y Oculto resaltadas." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">La vista previa de notificaciones controla si las alertas incluyen nombres y texto de los mensajes. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ajustes de notificaciones con las opciones de vista previa Nombre y mensaje, Solo el nombre y Oculto resaltadas." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Mostrado de la versión 2026.11.17 (antes de añadir Perfiles de notificación): la vista previa de notificaciones controla si las alertas incluyen nombres y texto de los mensajes. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Elige qué muestran las notificaciones
 

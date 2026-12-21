@@ -22,7 +22,7 @@ Kendi metninizi çevirmek için mesaj yazma alanına **Çevir** kısayolunu ekle
 
 ### Sorun giderme
 
-- **Bu cihazda çeviri için Offline Translator yükleyin:** Yukarıdaki bağlantıdan yükleyin.
+- **Bu cihazda çeviri için Offline Translator yükleyin:** Yukarıdaki adımları izleyerek yükleyin.
 - **Bu çeviri uygulaması doğrulanmamış veya desteklenmiyor. Metin gönderilmedi:** Offline Translator’ı yukarıdaki adımları izleyerek asıl geliştiricisinden yükleyin.
 - **Bu Offline Translator sürümü desteklenmiyor. Güncelleyip tekrar deneyin:** Offline Translator’ı 0.8.3 veya daha yeni bir sürüme güncelleyin.
 - **Offline Translator’a ulaşılamadı. Bir kez açıp tekrar deneyin:** Offline Translator’ı açın, ardından geri dönüp yeniden deneyin.
@@ -37,7 +37,7 @@ Kendi metninizi çevirmek için mesaj yazma alanına **Çevir** kısayolunu ekle
 
 ## Genel ayarlar
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Offline Translator bildirimi, kapalı olan Mesajları otomatik çevir, Hedef dil ve GitHub’dan yükle içeren çeviri ayarları." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Çeviri ayarları, önerilen motorunu adlandırır ve otomatik çeviriyi açmadan önce metnin nerede işlendiğini açıklar. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Offline Translator bildirimi, kapalı olan Mesajları otomatik çevir, Hedef dil ve GitHub’dan yükle içeren çeviri ayarları." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">2026.11.17 sürümünden görünüm (yükleme düğmesi GitHub’dan yükle yazıyordu; 2026.12.18 sürümü Offline Translator’ı yükle kullanır). Büyütmek için görsele dokunun.</figcaption></figure>
 
 **Ayarlar > Ses ve dil > Çevir** bölümünü açın. Ekran yukarıdaki gizlilik uyarısını tekrar gösterir. Bunlar cihaz ayarlarıdır. Her profil ayarları **Ayarlar > Profil > Sohbet varsayılanları** bölümünden, her sohbet ise kendi **Sohbet ayarları** ekranından değiştirebilir.
 

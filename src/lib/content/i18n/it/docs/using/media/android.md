@@ -94,7 +94,7 @@ La trascrizione compare sotto il messaggio vocale con l’etichetta **Trascrizio
 
 Apri i dettagli della conversazione e cerca **Condivisi nella chat**. Compaiono solo le categorie di elementi condivisi nella chat: **Foto e video**, **Link**, **Documenti** e **Voce**. Puoi filtrare foto e video per **Tutti**, **Immagini** o **Video**.
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Categorie di Condivisi nella chat per foto e video, link, documenti e voce." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Apri una categoria di contenuti condivisi dai dettagli della conversazione. I link compaiono quando sono disponibili. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Categorie di Condivisi nella chat per foto e video, link, documenti e voce." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Apri una categoria di contenuti condivisi dai dettagli della conversazione. Compaiono solo le categorie condivise in questa chat. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 Vengono mostrati solo i messaggi già caricati in questa chat. Usa **Carica altro** per sfogliare gli allegati meno recenti quando il pulsante è disponibile, oppure **Riprova** dopo un errore di caricamento. Un risultato parziale o in caricamento significa che potrebbe restare altra cronologia, e **Fine della cronologia locale degli allegati** significa che su questo dispositivo non c'è altro. Apri un elemento per vederlo o riprodurlo, oppure tocca **Vai al messaggio** per raggiungerlo. Aprire un link esterno contatta quel sito.
 

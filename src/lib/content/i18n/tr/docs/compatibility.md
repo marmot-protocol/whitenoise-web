@@ -19,7 +19,8 @@ iOS 18 veya daha yenisi gerekir. App Store'dan edinin; bkz. [İndir](/download).
 
 Android 11 veya daha yenisi gerekir. Zapstore (önerilir), Google Play veya GitHub'dan edinin; bkz. [İndir](/download).
 
-- İncelenen kaynak: 2026.12.18 sürümü, 31 numaralı derleme, `a9e483251263dc3d31e32530527958b93eb4e98f` commit’i.
+- Son herkese açık sürüm: `android-v2026.11.17`.
+- İncelenen kaynak: 2026.12.18 sürümü, 31 numaralı derleme, `a9e483251263dc3d31e32530527958b93eb4e98f` commit’i. İncelenen kaynaktan belgelenen denetimler, 2026.12.18 yayımlanana kadar son herkese açık sürümden daha yeni olabilir.
 - Kanıt: kaynak kod incelemesi. İngilizce ekran görüntüleri, [3879 numaralı pull request](https://github.com/marmot-protocol/whitenoise-android/pull/3879) için hazırlanan CI önizleme derlemesinde, `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221` kaynağı, Android SDK 37 ve sentetik test verileriyle bir cihazda gezinilerek alındı. Bu derleme 2026.11.17 sürümünden öncedir. O zamandan beri bazı ekranlar değişti. Ekran görüntüsü uygulamadan farklıysa kılavuzun metni incelenen kaynak kodu esas alır.
 - Eksik denetimler: tam teslim testi.
 
@@ -48,7 +49,7 @@ Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows deste
 - Cihaz ekran görüntüleri sentetik test verileri kullanır ve uygulamada nasıl gezinileceğini gösterir. Gerçek cihazlar arasında mesaj teslimi bu çalışmanın kapsamı dışındaydı. Diğer uygulama görselleri, Android projesinin kaynak deposundaki 2026.11.17 sürümüne ait arayüz çizimlerini kullanır. Bu görseller denetimleri gösterir ancak özelliklerin cihazda çalıştırıldığını belgelemez.
 - Kılavuzlar bu kaynaklara göre denetlendi ve her sürümde uçtan uca test edilmiş değildir.
 - Karışık uygulama sürümleri ve karışık istemciler bir bütün olarak birlikte test edilmemiştir.
-- Android’de aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayın. Cihazlar uyumlu sohbetlere katılabilir ve önceki mesajları alabilir. [Bağlı cihazlar](/docs/using/devices/android) sayfasına bakın.
+- Android’de aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayın; uyumlu sohbetler katılabilir ve önceki mesajları paylaşabilir (bkz. [Bağlı cihazlar](/docs/using/devices/android)). Diğer platformlarda çoklu cihaz eşitlemesi her platformun sürüm temeline bağlıdır.
 - Ajan bağlayıcıları Mac veya Linux bilgisayarınızda, telefon uygulamasından ayrı çalışır.
 
 Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Derleme hızlı başlangıcı](/docs/build/quickstart) sayfasına bakın.

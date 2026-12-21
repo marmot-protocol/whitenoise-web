@@ -24,11 +24,11 @@ Sur les versions installées en dehors d’une boutique d’applications, la lig
 
 ### Se déconnecter
 
-Se déconnecter conserve vos groupes, votre historique de messages et vos brouillons sur cet appareil. **Se déconnecter & effacer** est différent. Cette action supprime définitivement les messages de ce profil et ses données de chiffrement de groupe, et retire sa clé de cet appareil. Elle retire aussi ses clés d’invitation des relais. Sauvegardez d’abord votre clé privée. Voir [Identité et clés](/docs/settings/identity).
+Se déconnecter conserve vos groupes, votre historique de messages et vos brouillons de texte sur cet appareil. Les messages vocaux non envoyés sont supprimés. **Se déconnecter & effacer** est différent. Cette action supprime définitivement les messages de ce profil et ses données de chiffrement de groupe, et retire sa clé de cet appareil. Elle retire aussi ses clés d’invitation des relais. Sauvegardez d’abord votre clé privée. Voir [Identité et clés](/docs/settings/identity).
 
 ## Profil
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Paramètres du profil avec Profil, Clés du profil et Relais réseau." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Profil contient Profil, Clés du profil et Relais réseau. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Paramètres du profil avec Profil, Clés du profil et Relais réseau." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Capture de la version 2026.11.17 : Profil affiche Profil, Clés du profil et Relais réseau ; la version 2026.12.18 ajoute Appareils et Valeurs par défaut des discussions. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 **Profil** contient **Profil**, **Clés du profil**, **Relais réseau**, **Appareils** et **Valeurs par défaut des discussions**.
 
@@ -51,7 +51,7 @@ Modifiez votre nom, votre photo et les autres informations de votre profil. Voir
 
 ### Clés du profil
 
-**Clés du profil** affiche vos clés publique et privée, ainsi que l’état de la session du compte. Les lignes de clé privée ci-dessous n’apparaissent que pour un profil qui signe avec sa propre clé. Un profil connecté avec Amber garde sa clé dans Amber.
+**Clés du profil** affiche vos clés publique et privée, ainsi que l’état de la session du compte. Les lignes de clé privée ci-dessous n’apparaissent que pour un profil qui signe avec sa propre clé ; afficher, copier ou exporter la clé demande le verrouillage d’écran ou une confirmation biométrique de votre appareil lorsqu’il y en a un de configuré. Un profil connecté avec Amber ou une application de signature à distance garde sa clé dans cette application de signature.
 
 - **Copier la clé privée** place la clé dans le presse-papiers. Toute application qui lit le presse-papiers peut la voir ; l’application vide le presse-papiers après environ 60 secondes, mais Android peut effectuer cet effacement en retard.
 - **Exporter la clé privée chiffrée** et **Exporter le nsec** enregistrent une sauvegarde. L’export en clair affiche d’abord un avertissement, car toute personne qui possède la clé contrôle votre compte.
@@ -96,7 +96,7 @@ Sous **Valeurs par défaut des discussions**, définissez les valeurs de départ
 
 **Raccourcis dans l'en-tête de discussion** ajoute des boutons à côté du nom de la discussion, en haut de chaque discussion. Aucun n’est activé au départ. Cochez ceux que vous voulez parmi **Rechercher dans la discussion**, **Couper / activer le son**, **Lire les messages à voix haute**, **Messages éphémères**, **Membres** et **Ajouter des membres**. L’en-tête en affiche autant qu’il peut en contenir à côté du nom de la discussion, dans l’ordre où vous les cochez.
 
-Un bouton n’apparaît que dans les discussions où il s’applique. **Membres** s’affiche dans les groupes, **Messages éphémères** et **Ajouter des membres** s’affichent là où vous avez le droit de les modifier, et **Lire les messages à voix haute** nécessite un moteur vocal sur l’appareil. Couper le son demande pour combien de temps, tandis que réactiver le son s’applique tout de suite. Ce choix s’applique uniquement à cet appareil.
+Un bouton n’apparaît que dans les discussions où il s’applique. **Membres** s’affiche dans les groupes, **Messages éphémères** et **Ajouter des membres** s’affichent là où vous avez le droit de les modifier, et **Lire les messages à voix haute** nécessite un moteur vocal sur l’appareil. Couper le son demande pour combien de temps, tandis que réactiver le son s’applique tout de suite. Définissez la valeur par défaut de l’appareil ici, ou personnalisez-la par profil sous **Valeurs par défaut des discussions** et par discussion dans **Paramètres de la discussion**.
 
 ### Emoji personnalisés
 
@@ -113,7 +113,7 @@ Les ensembles d’emojis peuvent ajouter beaucoup d’emojis d’un coup. Charge
 
 Les sections **Messages** et **Discussions** ont chacune une ligne **Balayer à gauche** et une ligne **Balayer à droite**. Gauche et droite décrivent la direction que suit votre doigt ; un choix explicite reste donc le même lorsque vous changez la langue de l’application. **Par défaut** suit le sens de réponse de votre langue, et la ligne affiche l’action à laquelle il correspond actuellement, par exemple Par défaut : Répondre. Les balayages sur les discussions sont désactivés par défaut.
 
-Les choix sont Par défaut, Désactivé, Répondre, Réagir, Transférer, Couper / activer le son, Épingler / désépingler et Lu / non lu. Chaque message ou ligne de discussion décide encore si l’action choisie s’applique à lui. **Tirer vers le bas pour afficher les discussions non lues** est activé par défaut. Lorsqu’il est activé, tirer vers le bas sur la liste des discussions n’affiche que les discussions non lues, et **Tout afficher** revient à la liste complète. **Rétablir les valeurs par défaut** restaure les valeurs par défaut.
+Les choix sont Par défaut, Désactivé, Répondre, Réagir, Transférer, Couper / activer le son, Épingler / désépingler et Lu / non lu. Chaque message ou ligne de discussion décide encore si l’action choisie s’applique à lui. **Tirer vers le bas pour afficher les discussions non lues** est activé par défaut. Lorsqu’il est activé, tirer vers le bas sur la liste des discussions n’affiche que les discussions non lues, et **Tout afficher** revient à la liste complète. **Retourner pour afficher le code QR** vous permet d’incliner le bord supérieur de votre téléphone vers l’avant pour afficher le code QR de votre profil sans quitter une discussion. **Rétablir les valeurs par défaut** restaure les valeurs par défaut.
 
 ### Dossiers
 
@@ -194,7 +194,7 @@ L’aperçu de lisibilité montre un exemple de texte. Ses commutateurs pour la 
 | Moteur | Le moteur vocal installé, étiqueté **Moteur sur l'appareil** ou **Peut utiliser la voix en réseau**. |
 | Voix | **Voix hors ligne automatique** utilise la meilleure voix hors ligne installée pour la langue du message. Vous pouvez sélectionner une voix lorsqu’elle est installée et fonctionne hors ligne. Si votre voix enregistrée n’est pas disponible, l’application vous indique quelle voix elle utilise à la place. |
 | Débit de parole | **Système** suit le réglage de votre appareil. Vous pouvez aussi choisir un préréglage, ou choisir **Personnalisée** et saisir un débit de 0,1× à 10,0×. |
-| Lire les messages à voix haute par défaut | À l’ouverture d’une discussion, les messages non lus sont lus à voix haute, sauf si cette discussion a son propre réglage. |
+| Lire les messages à voix haute par défaut | À l’ouverture d’une discussion, les messages non lus sont lus à voix haute, sauf si **Valeurs par défaut des discussions** de votre profil ou **Paramètres de la discussion** de cette discussion remplace ce réglage. |
 | Parler par-dessus un contenu audio en cours de lecture | La voix se superpose aux autres sons en cours de lecture. |
 | Volume de la voix sur le média | Disponible uniquement lorsque **Parler par-dessus un contenu audio en cours de lecture** est activé. Faible, Moyen ou Fort : 35, 60 ou 85 pour cent du volume du moteur vocal. |
 | Actualiser | Recherche de nouveau les moteurs et les voix. |
@@ -256,7 +256,8 @@ L’appareil sur lequel vous avez activé les sauvegardes en crée environ une p
 - **Pièces jointes les plus volumineuses** liste les fichiers les plus gros pour que vous puissiez les supprimer.
 - **Supprimer les anciennes pièces jointes** supprime les pièces jointes de plus de 1 semaine, 1 mois, 3 mois, 6 mois ou 1 an.
 - **Effacer les photos et les fichiers temporaires** supprime les copies en cache.
-- **Conserver les médias** propose **Toujours**, **1 an**, **6 mois** ou **30 jours**. Choisir une période plus courte vous demande d’abord de confirmer.
+- **Conserver les médias** (sous **Nettoyage automatique**) propose **Toujours**, **1 an**, **6 mois** ou **30 jours**. Choisir une période plus courte vous demande d’abord de confirmer.
+- **Enregistrer les documents dans** choisit l’emplacement des documents enregistrés : **Téléchargements**, **Choisir un dossier…** ou **Demander à chaque fois**.
 - Chaque discussion propose **Supprimer toutes les pièces jointes**. Une pièce jointe partagée dans plusieurs discussions compte dans chacune.
 
 Les pièces jointes restent visibles dans les messages après la suppression des fichiers téléchargés. Vous pouvez les télécharger de nouveau tant que la copie de l’expéditeur est encore disponible.
@@ -270,7 +271,7 @@ Les **Téléchargements automatiques** vous permettent de définir une règle di
 - **Réinitialiser les paramètres de téléchargement** restaure la règle par défaut pour chaque type de média.
 - **Aperçus des images dans la discussion** est désactivé par défaut. Lorsqu’il est activé, les liens Blossom JPEG directs dans une discussion affichent un aperçu de l’image. Charger un aperçu peut révéler votre adresse IP à l’hébergeur de l’image. Lorsqu’il est désactivé, le lien reste un lien ordinaire.
 - **Charger automatiquement les GIF distants** est désactivé par défaut. Le chargement d’un GIF communique votre adresse IP et le GIF demandé à GIPHY. Si l’option est désactivée, touchez un GIF pour le charger.
-- **Qualité des médias** pour les médias envoyés : Faible (environ 150 Ko par photo), Normale (environ 500 Ko), Élevée (environ 1,5 Mo) ou Originale. La qualité s’applique aux nouvelles photos et aux messages vocaux.
+- **Qualité des médias** pour les médias envoyés : Faible (environ 150 Ko par photo), Normale (environ 500 Ko), Élevée (environ 1,5 Mo) ou Originale. La qualité s’applique aux nouvelles photos, aux messages vocaux et aux vidéos enregistrées avec l’appareil photo de White Noise.
 
 Les photos perdent toujours leurs informations de localisation et d’appareil, même avec **Originale**. Les vidéos perdent leurs balises de fichier, et l’audio importé est envoyé tel quel. Voir [Médias](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ Les photos perdent toujours leurs informations de localisation et d’appareil, 
 
 ### Effacer toutes les données de l’app
 
-> **Avertissement :** cette action supprime définitivement tous les profils de cet appareil, avec leurs discussions, messages, médias et clés enregistrées. Elle retire aussi leurs clés d’invitation des relais et efface les réglages, brouillons, notifications, raccourcis et contenus de widgets de White Noise. Les fichiers que vous avez enregistrés sur le téléphone sont conservés. Sauvegardez vos clés privées au préalable si vous souhaitez vous reconnecter.
+> **Avertissement :** cette action supprime définitivement tous les profils de cet appareil, avec leurs discussions, messages, médias et clés enregistrées. Elle retire aussi leurs clés d’invitation des relais et efface les réglages, brouillons, notifications, raccourcis et contenus de widgets de White Noise. Les fichiers que vous avez enregistrés sur le téléphone sont conservés. Sauvegardez d’abord la clé privée de chaque profil et confirmez une méthode de déchiffrement locale fonctionnelle pour toute sauvegarde chiffrée `ncryptsec1` ; voir [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import). Si l’effacement ne se termine pas complètement, certaines données locales peuvent rester sur l’appareil.
 
 Touchez **Effacer toutes les données de l’app**, vérifiez la liste puis saisissez **Effacer** pour confirmer. Si l’authentification de l’appareil est activée, l’application vous demande d’abord de vous authentifier avec le verrouillage de l’écran. White Noise se ferme à la fin de l’effacement et affiche l’écran de bienvenue au prochain lancement.
 

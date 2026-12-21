@@ -102,7 +102,7 @@ Una decisión sobre el perfil (**¿Agregar un perfil?**) ofrece **Editar perfil*
 
 A continuación aparece **Chats en este dispositivo**. Indica si White Noise encontró señales de que ya iniciaste sesión en esta cuenta desde otro dispositivo o aplicación. Si es así, puedes vincular este dispositivo después de iniciar sesión para recibir los chats de tus otros dispositivos. Consulta [Dispositivos vinculados](/docs/using/devices/android). Si no pudo completar la comprobación, advierte que los chats de otra aplicación no aparecerán aquí automáticamente. Confirma que lo entiendes para continuar.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuración de la cuenta, etapa 5 de 6, Chats en este dispositivo, que explica que los chats de la otra aplicación se quedan allí, con botones para confirmar y continuar o ver Detalles." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">La configuración explica que este dispositivo conserva sus propios chats cuando la cuenta ya tiene claves de mensajería de otra aplicación o dispositivo. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuración de la cuenta, etapa 5 de 6, Chats en este dispositivo, que explica que los chats de la otra aplicación se quedan allí, con botones para confirmar y continuar o ver Detalles." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Mostrado de la versión 2026.11.17: la configuración indica que los chats de otra aplicación no aparecen automáticamente; en 2026.12.18 puedes vincular este dispositivo después. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Si no se puede conectar con un relé o se necesita una aplicación de firma, elige **Probar otro relé de descubrimiento** o **Reconectar la aplicación de firma**. Si la configuración se detiene, toca **Reanudar comprobaciones**. Para detenerla, elige **Cancelar configuración**.
 
@@ -119,7 +119,7 @@ Cuando empieces a usar White Noise, aparece **Ayúdanos a corregir errores más 
 - **Compartir uso**: qué funciones se usan y con qué rapidez responden.
 - **Compartir registros de diagnóstico**: registros de envío, recepción y sincronización que ayudan a corregir fallos de entrega.
 
-No hay botón de confirmar. Al cerrar la hoja se guarda tu elección, y si la cierras sin elegir, ambos se guardan como desactivados. Puedes cambiarlo más tarde en **Configuración** > **Privacidad y seguridad** > **Diagnóstico y mejoras**; consulta [Privacidad](/docs/using/privacy/android#diagnostics).
+No hay botón de confirmar. Al cerrar la hoja se guarda tu elección, y si la cierras sin elegir, ambos se guardan como desactivados. En una instalación nueva, White Noise guarda registros de diagnóstico locales hasta por 24 horas sin subirlos hasta que respondas, y activar **Compartir registros de diagnóstico** puede subir registros válidos que ya estén en el dispositivo (consulta [Cuándo lo pregunta White Noise por primera vez](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Puedes cambiarlo más tarde en **Configuración** > **Privacidad y seguridad** > **Diagnóstico y mejoras**; consulta [Privacidad](/docs/using/privacy/android#diagnostics).
 
 ## Recupera una configuración sin terminar
 

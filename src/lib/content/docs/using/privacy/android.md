@@ -4,7 +4,7 @@ These controls limit what other people and apps can see on your phone. Open Sett
 
 ## Device protection
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Privacy &amp; Security settings with device protection, blocked users and default disappearing messages." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Device protection covers screen security, the incognito keyboard and device authentication, which needs a screen lock first. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Privacy &amp; Security settings with device protection, blocked users and default disappearing messages." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Shown from version 2026.11.17: Device protection covers screen security, the incognito keyboard and device authentication; version 2026.12.18 adds Wipe when unlinked and hides Blocked users when empty. Select the image to enlarge.</figcaption></figure>
 
 - **Screen security** blocks screenshots and hides White Noise from the preview in Android’s recent apps list. Turn it off if you want to allow screenshots. This is a device setting.
 - **Incognito keyboard** asks your keyboard to skip learning from what you type in White Noise. Keyboards may ignore this request, so treat it as best effort. This is a device setting.

@@ -29,7 +29,7 @@ Tanımadığınız bağlı cihazları kaldırın. Bir imzalama uygulaması kulla
 
 ## Bir cihazı kaldırın
 
-**Ayarlar** > **Profil** > **Cihazlar** bölümünde cihazı seçin, ardından **Cihazı kaldır** seçeneğini belirleyin. White Noise cihazın bağlantısını kaldırır ve orada hesabın oturumunu kapatır. Diğer cihazlarınız bu cihazı sohbetlerden çıkarmayı dener. Listede kaldırılan cihazın hâlâ yer aldığı sohbetler varsa bu sohbetlerin yöneticilerinden cihazı çıkarmalarını isteyin.
+**Ayarlar** > **Profil** > **Cihazlar** bölümünde cihazı seçin, ardından **Cihazı kaldır** seçeneğini belirleyin. White Noise cihazın bağlantısını kaldırır ve orada hesabın oturumunu kapatır. O cihazda **Bağlantı kaldırılınca sil** açıksa, bağlantının kaldırıldığını öğrendiği anda o hesabın sohbetlerini, medyasını ve anahtarlarını siler. Diğer cihazlarınız bu cihazı sohbetlerden çıkarmayı dener. Listede kaldırılan cihazın hâlâ yer aldığı sohbetler varsa bu sohbetlerin yöneticilerinden cihazı çıkarmalarını isteyin.
 
 Cihaz kaybolduysa veya çalındıysa cihazı elinde bulunduran kişide özel anahtarınızın bir kopyası hâlâ bulunabilir.
 
@@ -39,4 +39,10 @@ Cihaz kaybolduysa veya çalındıysa cihazı elinde bulunduran kişide özel ana
 
 **Ayarlar** > **Gizlilik ve güvenlik** bölümünde **Bağlantı kaldırılınca sil** açıksa bu cihaz, bağlantısının kaldırıldığını öğrendiğinde hesabın verilerini silmeye başlar. Çevrimdışı bir cihaz bu değişikliği yeniden bağlandığında alır. Silme tamamlanmazsa kaldırma işlemini bitirebilmeniz için hesap listede kalır.
 
-**Cihazlar** bölümü artık bu cihazın eşitlemeye ayak uyduramadığını bildirirse **Bu cihazın bağlantısını onar** seçeneğini belirleyin. Onarım mevcut bağlantıyı kaldırır ve yerel sohbetleri, mesajları, taslakları ve ayarları korur. İşlemi iptal etseniz bile eski bağlantı geri yüklenemez. Cihazı yeniden bağlamak için ekrandaki istemleri izleyin.
+**Cihazlar** bölümü artık bu cihazın eşitlemeye ayak uyduramadığını bildirirse, onarımın mevcut bağlantıyı kaldırdığını ve işlemi iptal etseniz bile eski bağlantının geri yüklenemeyeceğini unutmayın; yerel sohbetleriniz, mesajlarınız, taslaklarınız ve ayarlarınız bu cihazda kalır. **Bu cihazın bağlantısını onar** seçeneğini belirleyin, ardından yeniden bağlamak için ekrandaki istemleri izleyin.
+
+## İlgili
+
+- [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/android)
+- [Gizlilik ve güvenlik ayarları](/docs/using/privacy/android)
+- [Android ayarları](/docs/settings/android)

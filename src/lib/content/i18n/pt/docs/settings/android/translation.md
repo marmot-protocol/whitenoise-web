@@ -22,7 +22,7 @@ Adicione o atalho **Traduzir** ao campo de mensagem ou ative **Traduzir** ali pa
 
 ### Solução de problemas
 
-- **Instala Offline Translator para traduzir neste dispositivo:** Instale-o pelo link acima.
+- **Instala Offline Translator para traduzir neste dispositivo:** Instale-o seguindo as etapas acima.
 - **Este motor não está verificado ou não é compatível. Nenhum texto foi enviado**: instale o Offline Translator do desenvolvedor original seguindo as etapas acima.
 - **Esta versão do Offline Translator não é suportada. Atualize-a e tente novamente**: atualize o Offline Translator para a versão 0.8.3 ou mais recente.
 - **Não foi possível contactar o Offline Translator. Abra-o uma vez e tente novamente**: abra o Offline Translator, volte e tente novamente.
@@ -37,7 +37,7 @@ Adicione o atalho **Traduzir** ao campo de mensagem ou ative **Traduzir** ali pa
 
 ## Configurações globais
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Configurações de tradução com o aviso do Offline Translator, Traduzir mensagens automaticamente desativado, Idioma de destino e Instalar a partir do GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">A tradução indica o motor recomendado e explica onde o texto é processado antes de você ativar a tradução automática. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Configurações de tradução com o aviso do Offline Translator, Traduzir mensagens automaticamente desativado, Idioma de destino e Instalar a partir do GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Mostrado a partir da versão 2026.11.17 (em que o botão de instalação dizia Instalar a partir do GitHub; a versão 2026.12.18 usa Instalar Offline Translator). Selecione a imagem para ampliar.</figcaption></figure>
 
 Abra **Configurações** > **Voz e idioma** > **Traduzir**. A tela repete o aviso de privacidade acima. Essas configurações valem para o dispositivo. Você pode personalizá-las por perfil em **Configurações** > **Perfil** > **Padrões das conversas** e por conversa em **Configurações da conversa**.
 

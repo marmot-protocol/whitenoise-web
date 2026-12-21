@@ -35,12 +35,12 @@ Un relay contrassegnato come **Richiede attenzione** è stato importato con un i
 
 Un relay .onion importato è contrassegnato come **Richiede Tor**. White Noise non si connette tramite Tor, quindi salta quel relay. Se modifichi gli elenchi qui, White Noise li ripubblica senza quel relay.
 
-
 ### Consegna degli inviti
 
 **Consegna degli inviti** controlla i relay nell’elenco **Dove ricevo**. **Verifica i relay in arrivo** chiede a ciascun relay i tuoi inviti, come farebbe chi vuole inviartene uno, e non cambia nulla. Ogni relay mostra quindi **Posta in arrivo verificata**, **Posta in arrivo non verificata** o **Ha rifiutato la tua posta in arrivo**.
 
 Se c’è il rischio che gli inviti non ti raggiungano, compare un avviso come **Un solo relay in arrivo** o **Alcuni relay in arrivo hanno rifiutato la tua posta**. **Aggiungi un relay in arrivo di riserva**, **Aggiungi un relay in arrivo** e **Rimuovi dall’elenco in arrivo** modificano l’elenco dei relay di ricezione per risolvere il problema. La pubblicazione avviene solo dopo la tua conferma. Se rimuovi dall’elenco di ricezione un relay che compare anche in **Dove pubblico**, lì rimane.
+
 ### Ripristinare i predefiniti
 
 > **Attenzione:** **Ripristina i relay predefiniti** sostituisce l'elenco dei relay e le assegnazioni di ruolo di questo profilo con quelli predefiniti, e i tuoi relay personalizzati vengono rimossi.

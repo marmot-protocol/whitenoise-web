@@ -24,11 +24,11 @@ Bei Builds, die außerhalb eines App-Stores installiert wurden, zeigt die Zeile 
 
 ### Abmelden
 
-Beim Abmelden bleiben deine Gruppen, dein Nachrichtenverlauf und deine Entwürfe auf diesem Gerät erhalten. **Abmelden & löschen** ist anders. Es löscht die Nachrichten und die Gruppenverschlüsselungsdaten dieses Profils dauerhaft und entfernt seinen Schlüssel von diesem Gerät. Es entfernt auch seine Einladungsschlüssel von Relays. Sichere zuerst deinen privaten Schlüssel. Siehe [Identität und Schlüssel](/docs/settings/identity).
+Beim Abmelden bleiben deine Gruppen, dein Nachrichtenverlauf und deine Textentwürfe auf diesem Gerät erhalten. Ungesendete Sprachnachrichten werden gelöscht. **Abmelden & löschen** ist anders. Es löscht die Nachrichten und die Gruppenverschlüsselungsdaten dieses Profils dauerhaft und entfernt seinen Schlüssel von diesem Gerät. Es entfernt auch seine Einladungsschlüssel von Relays. Sichere zuerst deinen privaten Schlüssel. Siehe [Identität und Schlüssel](/docs/settings/identity).
 
 ## Profil
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Profileinstellungen mit Profil, Profilschlüsseln und Netzwerk-Relays." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Profil enthält Profil, Profilschlüssel und Netzwerk-Relays. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Profileinstellungen mit Profil, Profilschlüsseln und Netzwerk-Relays." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Gezeigt aus Version 2026.11.17: Profil zeigt Profil, Profilschlüssel und Netzwerk-Relays; Version 2026.12.18 ergänzt Geräte und Chat-Standards. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 **Profil** enthält **Profil**, **Profilschlüssel**, **Netzwerk-Relays**, **Geräte** und **Chat-Standards**.
 
@@ -51,7 +51,7 @@ Bearbeite deinen Namen, dein Bild und weitere Profildetails. Siehe [Profile](/do
 
 ### Profilschlüssel
 
-**Profilschlüssel** zeigt deinen öffentlichen und deinen privaten Schlüssel zusammen mit dem Status der Kontositzung. Die folgenden Zeilen zum privaten Schlüssel erscheinen nur bei einem Profil, das mit einem eigenen Schlüssel signiert. Ein Profil, das mit Amber angemeldet ist, behält seinen Schlüssel in Amber.
+**Profilschlüssel** zeigt deinen öffentlichen und deinen privaten Schlüssel zusammen mit dem Status der Kontositzung. Die folgenden Zeilen zum privaten Schlüssel erscheinen nur bei einem Profil, das mit einem eigenen Schlüssel signiert; beim Anzeigen, Kopieren oder Exportieren des Schlüssels fragt die App nach deiner Geräte-Bildschirmsperre oder biometrischen Bestätigung, sofern eine eingerichtet ist. Ein Profil, das mit Amber oder einer externen Signier-App angemeldet ist, behält seinen Schlüssel in dieser Signier-App.
 
 - **Privaten Schlüssel kopieren** legt den Schlüssel in die Zwischenablage. Jede App, die die Zwischenablage liest, kann ihn sehen, und die App leert die Zwischenablage nach etwa 60 Sekunden, auch wenn Android das Leeren verspätet ausführen kann.
 - **Verschlüsselten privaten Schlüssel exportieren** und **nsec exportieren** speichern ein Backup. Beim Export im Klartext erscheint zuerst eine Warnung, denn wer den Schlüssel hat, kontrolliert dein Konto.
@@ -96,7 +96,7 @@ Unter **Chat-Standards** legst du die Ausgangswerte für **Breite Gruppennachric
 
 **Schnellzugriffe in der Chat-Kopfzeile** fügt oben in jedem Chat Schaltflächen neben dem Chat-Namen hinzu. Zu Beginn ist keine aktiv. Hake beliebige davon an: **Im Chat suchen**, **Stumm / Ton an**, **Nachrichten vorlesen**, **Verschwindende Nachrichten**, **Mitglieder** und **Mitglieder hinzufügen**. Die Kopfzeile zeigt so viele, wie neben den Chat-Namen passen, in der Reihenfolge, in der du sie angehakt hast.
 
-Eine Schaltfläche erscheint nur in Chats, in denen sie zutrifft. **Mitglieder** erscheint in Gruppen, **Verschwindende Nachrichten** und **Mitglieder hinzufügen** erscheinen dort, wo du sie ändern darfst, und **Nachrichten vorlesen** braucht eine Sprachausgabe auf dem Gerät. Beim Stummschalten wirst du gefragt, für wie lange, während das Aufheben sofort wirkt. Die Auswahl gilt nur für dieses Gerät.
+Eine Schaltfläche erscheint nur in Chats, in denen sie zutrifft. **Mitglieder** erscheint in Gruppen, **Verschwindende Nachrichten** und **Mitglieder hinzufügen** erscheinen dort, wo du sie ändern darfst, und **Nachrichten vorlesen** braucht eine Sprachausgabe auf dem Gerät. Beim Stummschalten wirst du gefragt, für wie lange, während das Aufheben sofort wirkt. Lege hier den Gerätestandard fest oder passe ihn pro Profil unter **Chat-Standards** und pro Chat in den **Chat-Einstellungen** an.
 
 ### Eigene Emoji
 
@@ -113,7 +113,7 @@ Emoji-Sets können viele Emoji auf einmal hinzufügen. Beim Laden einer Set-Vors
 
 Die Bereiche **Nachrichten** und **Unterhaltungen** haben jeweils eine Zeile **Nach links wischen** und **Nach rechts wischen**. Links und rechts beschreiben die Richtung, in die sich dein Finger bewegt, sodass eine ausdrückliche Auswahl gleich bleibt, wenn du die App-Sprache änderst. **Standard** folgt der Antwortrichtung für deine Sprache, und die Zeile zeigt, welche Aktion damit gerade gilt, etwa Standard: Antworten. Wischaktionen für Chats sind standardmäßig aus.
 
-Zur Auswahl stehen Standard, Aus, Antworten, Reagieren, Weiterleiten, Stumm / Ton an, Anheften / lösen und Gelesen / ungelesen. Jede Nachricht und jede Chat-Zeile entscheidet weiterhin selbst, ob die gewählte Aktion für sie gilt. **Nach unten ziehen, um ungelesene Unterhaltungen anzuzeigen** ist standardmäßig an. Wenn es an ist, zeigt das Herunterziehen der Chatliste nur ungelesene Chats, und **Alle anzeigen** kehrt zur vollständigen Liste zurück. **Auf Standard zurücksetzen** stellt die Standardwerte wieder her.
+Zur Auswahl stehen Standard, Aus, Antworten, Reagieren, Weiterleiten, Stumm / Ton an, Anheften / lösen und Gelesen / ungelesen. Jede Nachricht und jede Chat-Zeile entscheidet weiterhin selbst, ob die gewählte Aktion für sie gilt. **Nach unten ziehen, um ungelesene Unterhaltungen anzuzeigen** ist standardmäßig an. Wenn es an ist, zeigt das Herunterziehen der Chatliste nur ungelesene Chats, und **Alle anzeigen** kehrt zur vollständigen Liste zurück. Mit **Zum Anzeigen des QR-Codes kippen** kannst du die Oberkante deines Telefons von dir weg kippen, um deinen Profil-QR-Code anzuzeigen, ohne einen Chat zu verlassen. **Auf Standard zurücksetzen** stellt die Standardwerte wieder her.
 
 ### Ordner
 
@@ -194,7 +194,7 @@ Die Lesbarkeitsvorschau zeigt Beispieltext. Ihre Schalter für Rechts-nach-links
 | Sprachausgabe | Die installierte Sprachausgabe, beschriftet mit **Sprachausgabe auf dem Gerät** oder **Kann Netzwerk-Sprache nutzen**. |
 | Stimme | **Automatische Offline-Stimme** verwendet die beste installierte Offline-Stimme für die Sprache der Nachricht. Du kannst eine Stimme auswählen, wenn sie installiert ist und offline funktioniert. Wenn deine gespeicherte Stimme nicht verfügbar ist, sagt dir die App, welche Stimme sie stattdessen verwendet. |
 | Sprechgeschwindigkeit | **System** folgt der Einstellung deines Geräts. Du kannst auch eine Voreinstellung wählen oder **Benutzerdefiniert** wählen und eine Geschwindigkeit von 0,1× bis 10,0× eingeben. |
-| Nachrichten standardmäßig vorlesen | Wenn ein Chat geöffnet wird, werden ungelesene Nachrichten vorgelesen, sofern dieser Chat keine eigene Einstellung hat. |
+| Nachrichten standardmäßig vorlesen | Wenn ein Chat geöffnet wird, werden ungelesene Nachrichten vorgelesen, sofern die **Chat-Standards** deines Profils oder die **Chat-Einstellungen** dieses Chats dies nicht überschreiben. |
 | Über wiedergegebenen Medien sprechen | Die Sprache wird über anderem Audio abgespielt, das gerade läuft. |
 | Lautstärke über Medien | Nur verfügbar, solange **Über wiedergegebenen Medien sprechen** an ist. Leise, Mittel oder Laut: 35, 60 oder 85 Prozent der Lautstärke der Sprachausgabe. |
 | Aktualisieren | Sucht erneut nach Sprachausgaben und Stimmen. |
@@ -256,7 +256,8 @@ Das Gerät, auf dem du die Sicherungen eingeschaltet hast, erstellt etwa einmal 
 - **Größte Anhänge** listet die größten Dateien auf, damit du sie entfernen kannst.
 - **Ältere Anhänge entfernen** entfernt Anhänge, die älter sind als 1 Woche, 1 Monat, 3 Monate, 6 Monate oder 1 Jahr.
 - **Bilder und temporäre Dateien löschen** entfernt zwischengespeicherte Kopien.
-- **Medien behalten** ist **Für immer**, **1 Jahr**, **6 Monate** oder **30 Tage**. Bei der Wahl eines kürzeren Zeitraums wirst du zuerst um Bestätigung gebeten.
+- **Medien behalten** (unter **Automatische Bereinigung**) ist **Für immer**, **1 Jahr**, **6 Monate** oder **30 Tage**. Bei der Wahl eines kürzeren Zeitraums wirst du zuerst um Bestätigung gebeten.
+- **Dokumente speichern unter** legt fest, wo gespeicherte Dokumente landen: **Downloads**, **Ordner auswählen…** oder **Jedes Mal fragen**.
 - Jeder Chat hat **Alle Anhänge entfernen**. Ein Anhang, der in mehreren Chats geteilt wurde, zählt in jedem.
 
 Entfernte Anhänge bleiben in ihren Nachrichten, und du kannst sie erneut herunterladen, solange die Kopie des Absenders noch verfügbar ist.
@@ -270,7 +271,7 @@ Mit **Automatische Downloads** legst du für jede Medienart eine eigene Regel fe
 - **Download-Einstellungen zurücksetzen** stellt die Standardregel für jede Medienart wieder her.
 - **Bildvorschauen im Chat** ist standardmäßig aus. Wenn es an ist, zeigen direkte Blossom-JPEG-Links in einem Chat eine Bildvorschau. Das Laden einer Vorschau kann deine IP-Adresse gegenüber dem Bild-Host preisgeben. Wenn es aus ist, bleibt der Link ein gewöhnlicher Link.
 - **Externe GIFs automatisch laden** ist standardmäßig ausgeschaltet. Beim Laden eines GIFs erhält GIPHY deine IP-Adresse und erfährt, welches GIF du abrufst. Wenn die Option aus ist, tippe auf das GIF, um es zu laden.
-- **Medienqualität** für gesendete Medien: Niedrig (etwa 150 KB pro Foto), Normal (etwa 500 KB), Hoch (etwa 1,5 MB) oder Original. Die Qualität gilt für neue Fotos und Sprachnachrichten.
+- **Medienqualität** für gesendete Medien: Niedrig (etwa 150 KB pro Foto), Normal (etwa 500 KB), Hoch (etwa 1,5 MB) oder Original. Die Qualität gilt für neue Fotos, Sprachnachrichten und mit der White-Noise-Kamera aufgenommene Videos.
 
 Bei Fotos werden Standort- und Geräteangaben immer entfernt, auch bei Original. Videos verlieren ihre Datei-Tags, und importiertes Audio wird unverändert gesendet. Siehe [Medien](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ Bei Fotos werden Standort- und Geräteangaben immer entfernt, auch bei Original.
 
 ### Alle App-Daten löschen
 
-> **Warnung:** Dadurch werden alle Profile auf diesem Gerät mit ihren Chats, Nachrichten, Medien und gespeicherten Schlüsseln dauerhaft gelöscht. Auch Einladungsschlüssel auf den Relays sowie die Einstellungen, Entwürfe, Benachrichtigungen, Verknüpfungen und Widget-Inhalte von White Noise werden entfernt. Dateien, die du auf dem Telefon gespeichert hast, bleiben erhalten. Sichere vorher deine privaten Schlüssel, wenn du dich erneut anmelden möchtest.
+> **Warnung:** Dadurch werden alle Profile auf diesem Gerät mit ihren Chats, Nachrichten, Medien und gespeicherten Schlüsseln dauerhaft gelöscht. Auch Einladungsschlüssel auf den Relays sowie die Einstellungen, Entwürfe, Benachrichtigungen, Verknüpfungen und Widget-Inhalte von White Noise werden entfernt. Dateien, die du auf dem Telefon gespeichert hast, bleiben erhalten. Sichere vorher den privaten Schlüssel jedes Profils und bestätige für jedes verschlüsselte `ncryptsec1`-Backup eine funktionierende lokale Entschlüsselungsmethode; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import). Wenn das Löschen nicht vollständig abgeschlossen wird, können einige lokale Daten auf dem Gerät verbleiben.
 
 Tippe auf **Alle App-Daten löschen**, prüfe die Liste und gib zur Bestätigung **ERASE** ein. Bei aktiver Geräteauthentifizierung fragt die App zuerst nach der Bildschirmsperre. White Noise schließt sich am Ende und öffnet beim nächsten Start den Begrüßungsbildschirm.
 

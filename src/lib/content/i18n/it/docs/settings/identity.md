@@ -12,15 +12,15 @@ White Noise esporta i backup dell'identità come stringhe NIP-49 `ncryptsec1` pr
 
 ## Chiavi di invito
 
-Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui tuoi relay per consentire agli altri di aggiungerti ai gruppi. Per ricevere nuovi inviti ne serve almeno una pubblicata. Su iOS attiva prima **Strumenti di sviluppo**, poi apri **Strumenti di sviluppo > Pacchetti chiavi** e tocca **Pubblica nuovo pacchetto di chiavi**. Su Android apri **Impostazioni** > **Aiuto e supporto** > **Strumenti per sviluppatori** > **Gestione pacchetti chiavi** e tocca **Pubblica nuovo pacchetto di chiavi**. **Aggiorna Pacchetti Chiavi** pubblica di nuovo il pacchetto corrente senza sostituirlo. **Elimina pacchetto di chiavi** pubblica un evento di eliminazione e rimuove quel pacchetto dalla cache locale. Android elenca i pacchetti di chiavi in **Questo dispositivo** e **Altri pacchetti chiavi**, ciascuno con le indicazioni **Pubblicato** o **Non pubblicato** e **Sicurezza quantistica** o **Classico**. Quando questo dispositivo dispone di un pacchetto di chiavi post-quantistico pubblicato, la riga del profilo in alto nelle **Impostazioni** di Android mostra **Pronto per la sicurezza quantistica**. Vedi Gruppi per [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
+Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui tuoi relay per consentire agli altri di aggiungerti ai gruppi. Per ricevere nuovi inviti ne serve almeno una pubblicata. Su iOS devi prima attivare **Strumenti per sviluppatori**, poi aprire **Strumenti per sviluppatori > Pacchetti di chiavi** e toccare **Pubblica nuovo pacchetto di chiavi**. Su Android apri **Impostazioni** > **Aiuto e supporto** > **Strumenti per sviluppatori** > **Gestione pacchetti chiavi** e usa **Pubblica nuovo pacchetto di chiavi**; **Aggiorna Pacchetti Chiavi** pubblica di nuovo il pacchetto corrente senza sostituirlo, ed **Elimina pacchetto di chiavi** pubblica un evento di eliminazione e rimuove quel pacchetto dalla cache locale. Android elenca i pacchetti di chiavi in **Questo dispositivo** e **Altri pacchetti chiavi**, ciascuno con le indicazioni **Pubblicato** o **Non pubblicato** e **Sicurezza quantistica** o **Classico**. Quando questo dispositivo dispone di un pacchetto di chiavi post-quantistico pubblicato, la riga del profilo in alto nelle **Impostazioni** di Android mostra **Pronto per la sicurezza quantistica**. Vedi Gruppi per [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
 
 ## Android: chiavi del profilo
 
 Apri **Impostazioni** > **Profilo** > **Chiavi del profilo**. L'intestazione mostra se il profilo usa **Firma locale** o un **Firmatario esterno**. Mostra anche se la sessione dell'account è in esecuzione, insieme allo stato della connessione.
 
 - **Chiave pubblica**: **Copia chiave pubblica** copia la tua chiave pubblica.
-- **Chiave privata** (solo con firma locale): **Mostra chiave privata** rivela la chiave senza copiarla, e **Copia chiave privata** la copia. White Noise rimuove quella copia dagli appunti dopo circa 60 secondi, a meno che tu non copi prima qualcos'altro, e Android può eseguire la rimozione in ritardo.
-- Se hai effettuato l'accesso con Amber, è Amber a tenere la chiave privata, quindi gestisci i backup in Amber.
+- **Chiave privata** (solo con firma locale): **Mostra chiave privata** rivela la chiave senza copiarla, e **Copia chiave privata** la copia. Accedere alla chiave privata o esportarla richiede la conferma tramite blocco schermo o dati biometrici del dispositivo, se impostati. White Noise rimuove quella copia dagli appunti dopo circa 60 secondi, a meno che tu non copi prima qualcos'altro, e Android può eseguire la rimozione in ritardo.
+- Se hai effettuato l'accesso con Amber o con un'app di firma remota, è quell'app di firma a tenere la chiave privata, quindi gestisci i backup lì.
 
 ### Esportare la chiave privata
 
@@ -34,7 +34,7 @@ Apri **Impostazioni** > **Profilo** > **Chiavi del profilo**. L'intestazione mos
 
 **Esci** si trova in fondo a **Impostazioni** e sotto **Sessione account** in Chiavi del profilo.
 
-- **Resta su questo dispositivo:** i tuoi gruppi e la cronologia dei messaggi vengono mantenuti, e così le bozze. Il profilo resta disponibile su questo dispositivo, quindi puoi accedere di nuovo dal selettore degli account.
+- **Resta su questo dispositivo:** i tuoi gruppi, la cronologia dei messaggi e le bozze di testo vengono mantenuti. I messaggi vocali non inviati vengono eliminati. Il profilo resta disponibile su questo dispositivo, quindi puoi accedere di nuovo dal selettore degli account.
 - **Cosa cambia:** le notifiche per questo account si interrompono e i dati temporanei dell'app vengono cancellati.
 - **Rimuovi le chiavi di invito dai relay**: attiva per impostazione predefinita. Prova a rimuoverle così non ricevi nuovi inviti ai gruppi mentre sei disconnesso. Disattivala per lasciarle pubblicate.
 

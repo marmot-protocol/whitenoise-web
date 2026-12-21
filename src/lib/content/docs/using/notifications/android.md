@@ -11,7 +11,7 @@ White Noise may ask first with **Know when someone replies**, for example after 
 
 If you decline, White Noise shows **Notification permission denied**. The screen then shows **Notifications are off**. Tap it to open Android Settings, turn notifications on for White Noise, then return.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Notifications settings with the Name and message, Name only and Hidden preview choices outlined." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Notification previews control whether alerts include names and message text. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Notifications settings with the Name and message, Name only and Hidden preview choices outlined." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Shown from version 2026.11.17 (before Notification profiles was added): Notification previews control whether alerts include names and message text. Select the image to enlarge.</figcaption></figure>
 
 ## Choose what notifications show
 

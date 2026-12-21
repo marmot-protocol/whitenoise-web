@@ -4,7 +4,7 @@ Estos controles limitan lo que otras personas y aplicaciones pueden ver en tu te
 
 ## Protección del dispositivo
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Ajustes de Privacidad y seguridad con protección del dispositivo, personas bloqueadas y mensajes temporales predeterminados." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">La protección del dispositivo abarca la seguridad de pantalla, el teclado de incógnito y la autenticación del dispositivo, que necesita primero un bloqueo de pantalla. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Ajustes de Privacidad y seguridad con protección del dispositivo, personas bloqueadas y mensajes temporales predeterminados." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Mostrado de la versión 2026.11.17: la protección del dispositivo abarca la seguridad de pantalla, el teclado de incógnito y la autenticación del dispositivo; la versión 2026.12.18 añade Borrar al desvincular y oculta Personas bloqueadas cuando está vacío. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 - **Seguridad de pantalla** bloquea las capturas de pantalla y oculta White Noise de la vista previa en la lista de aplicaciones recientes de Android. Desactívala si quieres permitir capturas de pantalla. Es un ajuste del dispositivo.
 - **Teclado de incógnito** le pide al teclado que no aprenda de lo que escribes en White Noise. Algunos teclados pueden ignorar la solicitud. Este ajuste se aplica al dispositivo.

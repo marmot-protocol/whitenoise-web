@@ -56,4 +56,7 @@ Se un agente non può leggere un allegato, prima dell’invio il campo del messa
 
 I messaggi degli agenti usano la categoria di notifica **Risposte degli agenti**. In una chat diretta con un agente, la risposta finale a una tua richiesta usa **Attività completate dagli agenti**, così puoi ricevere un avviso quando il lavoro è finito e lasciare silenziosi gli altri messaggi dell’agente. Un messaggio che ti menziona usa **Menzioni**. Vedi [Notifiche](/docs/using/notifications/android).
 
-[Impostazioni di Android](/docs/settings/android)
+## Correlati
+
+- [Impostazioni di Android](/docs/settings/android)
+- [Ferma un agente](/docs/agents/stop)

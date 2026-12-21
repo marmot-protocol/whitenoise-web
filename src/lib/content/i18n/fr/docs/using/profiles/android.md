@@ -52,7 +52,7 @@ Dans **Paramètres**, touchez **Ajouter un profil** si cet appareil a un seul pr
 
 Si la création de l’identité ou la connexion avec Amber échoue, recommencez l’étape. Lorsqu’Amber demande une approbation, approuvez la demande pour que la connexion puisse se terminer.
 
-**Se déconnecter** se trouve en bas de **Paramètres** et sous **Paramètres** > **Profil** > **Clés du profil**. Se déconnecter conserve vos groupes, votre historique et vos brouillons sur cet appareil. Pour les clés, la déconnexion et ce que **Se déconnecter & effacer** supprime, consultez [Récupérer et sauvegarder vos clés](/docs/using/recovery/android) et [Réglages d’identité](/docs/settings/identity).
+**Se déconnecter** se trouve en bas de **Paramètres** et sous **Paramètres** > **Profil** > **Clés du profil**. Se déconnecter conserve vos groupes, votre historique et vos brouillons de texte sur cet appareil ; les messages vocaux non envoyés sont supprimés. Pour les clés, la déconnexion et ce que **Se déconnecter & effacer** supprime, consultez [Récupérer et sauvegarder vos clés](/docs/using/recovery/android) et [Réglages d’identité](/docs/settings/identity).
 
 ## Résoudre les problèmes courants
 

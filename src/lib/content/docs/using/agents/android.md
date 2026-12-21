@@ -56,4 +56,7 @@ If an agent can't read a file you attach, the composer names the agent and says 
 
 Messages from agents use the **Agent replies** notification category. In a direct chat with an agent, its final answer to a request you sent uses **Agent completions** instead, so you can let finished work alert you while other agent messages stay quiet. A message that mentions you uses **Mentions**. See [Notifications](/docs/using/notifications/android).
 
-[Android settings](/docs/settings/android)
+## Related
+
+- [Android settings](/docs/settings/android)
+- [Stop an agent](/docs/agents/stop)

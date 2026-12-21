@@ -4,7 +4,7 @@ Estes controles limitam o que outras pessoas e outros apps podem ver no seu celu
 
 ## Proteção do dispositivo
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Configurações de Privacidade e segurança com proteção do dispositivo, pessoas bloqueadas e mensagens temporárias predefinidas." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">A proteção do dispositivo abrange a segurança da tela, o teclado anônimo e a autenticação do dispositivo, que exige antes um bloqueio de tela. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Configurações de Privacidade e segurança com proteção do dispositivo, pessoas bloqueadas e mensagens temporárias predefinidas." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Mostrado a partir da versão 2026.11.17: a proteção do dispositivo abrange a segurança da tela, o teclado anônimo e a autenticação do dispositivo; a versão 2026.12.18 adiciona Apagar ao desvincular e oculta Pessoas bloqueadas quando a lista está vazia. Selecione a imagem para ampliar.</figcaption></figure>
 
 - **Segurança da tela** bloqueia capturas de tela e oculta o White Noise da prévia na lista de apps recentes do Android. Desative-a se quiser permitir capturas de tela. Esta é uma configuração do dispositivo.
 - **Teclado anônimo** pede ao teclado que não aprenda com o que você digita no White Noise. Alguns teclados podem ignorar esse pedido. Essa configuração vale para o dispositivo.

@@ -29,7 +29,7 @@ Supprimez tout appareil associé que vous ne reconnaissez pas. Si vous utilisez 
 
 ## Supprimer un appareil
 
-Dans **Paramètres** > **Profil** > **Appareils**, sélectionnez l’appareil, puis choisissez **Supprimer l’appareil**. White Noise dissocie l’appareil et y déconnecte le compte. Vos autres appareils essaient de le retirer des discussions. Si la liste contient encore des discussions auxquelles l’appareil supprimé participe, demandez à leurs administrateurs de l’en retirer.
+Dans **Paramètres** > **Profil** > **Appareils**, sélectionnez l’appareil, puis choisissez **Supprimer l’appareil**. White Noise dissocie l’appareil et y déconnecte le compte. Si **Effacer en cas de dissociation** est activé sur cet appareil, il supprime les discussions, les médias et les clés de ce compte dès qu’il apprend la dissociation. Vos autres appareils essaient de le retirer des discussions. Si la liste contient encore des discussions auxquelles l’appareil supprimé participe, demandez à leurs administrateurs de l’en retirer.
 
 Si l’appareil a été perdu ou volé, la personne qui le détient peut encore avoir une copie de votre clé privée.
 
@@ -39,4 +39,10 @@ Si vous voyez **Cet appareil a été dissocié**, supprimez le compte concerné 
 
 Si **Effacer en cas de dissociation** est activé dans **Paramètres** > **Confidentialité et sécurité**, cet appareil commence à effacer les données du compte dès qu’il apprend sa dissociation. Un appareil hors ligne reçoit la modification lorsqu’il se reconnecte. Si l’effacement reste incomplet, le compte reste dans la liste pour que vous puissiez terminer sa suppression.
 
-Si **Appareils** indique que cet appareil ne parvient plus à se synchroniser, choisissez **Réparer l’association de cet appareil**. La réparation supprime l’association actuelle et conserve vos discussions, messages, brouillons et paramètres locaux. Vous ne pouvez pas rétablir l’ancienne association, même si vous annulez. Suivez les instructions pour associer à nouveau l’appareil.
+Si **Appareils** indique que cet appareil ne parvient plus à se synchroniser, notez que la réparation supprime l’association actuelle et que l’ancienne association ne peut pas être rétablie, même si vous annulez ; vos discussions, messages, brouillons et paramètres locaux restent sur cet appareil. Choisissez **Réparer l’association de cet appareil**, puis suivez les instructions pour associer à nouveau l’appareil.
+
+## Voir aussi
+
+- [Sauvegarder et récupérer votre compte](/docs/using/recovery/android)
+- [Paramètres de confidentialité et de sécurité](/docs/using/privacy/android)
+- [Paramètres Android](/docs/settings/android)

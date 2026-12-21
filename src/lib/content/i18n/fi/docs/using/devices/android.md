@@ -29,7 +29,7 @@ Poista kaikki linkitetyt laitteet, joita et tunnista. Jos käytät allekirjoitta
 
 ## Poista laite
 
-Valitse laite kohdasta **Asetukset** > **Tili** > **Laitteet** ja valitse sitten **Poista laite**. White Noise poistaa laitteen linkityksen ja kirjaa tilin ulos kyseiseltä laitteelta. Muut laitteesi yrittävät poistaa laitteen keskusteluista. Jos luettelossa näkyy yhä keskusteluja, joissa poistettu laite on mukana, pyydä niiden ylläpitäjiä poistamaan laite.
+Valitse laite kohdasta **Asetukset** > **Tili** > **Laitteet** ja valitse sitten **Poista laite**. White Noise poistaa laitteen linkityksen ja kirjaa tilin ulos kyseiseltä laitteelta. Jos **Tyhjennä, kun linkitys poistetaan** on käytössä kyseisellä laitteella, se poistaa tilin keskustelut, median ja avaimet heti saatuaan tiedon linkityksen poistosta. Muut laitteesi yrittävät poistaa laitteen keskusteluista. Jos luettelossa näkyy yhä keskusteluja, joissa poistettu laite on mukana, pyydä niiden ylläpitäjiä poistamaan laite.
 
 Jos laite katoaa tai varastetaan, sen haltijalla voi yhä olla kopio yksityisestä avaimestasi.
 
@@ -39,4 +39,10 @@ Jos näet ilmoituksen **Tämän laitteen linkitys poistettiin**, poista kyseinen
 
 Kun **Tyhjennä, kun linkitys poistetaan** on käytössä kohdassa **Asetukset** > **Yksityisyys ja suojaus**, laite alkaa poistaa kyseisen tilin tietoja saatuaan tiedon linkityksen poistamisesta. Verkkoyhteyttä vailla oleva laite saa tiedon, kun se muodostaa yhteyden uudelleen. Jos tietojen poisto jää kesken, tili näkyy edelleen luettelossa, jotta voit viimeistellä poiston.
 
-Jos **Laitteet** ilmoittaa, ettei tämä laite enää pysy ajan tasalla, valitse **Korjaa tämän laitteen linkitys**. Korjaus poistaa nykyisen linkityksen ja säilyttää paikalliset keskustelut, viestit, luonnokset ja asetukset. Aiemman linkityksen palauttaminen ei onnistu, vaikka peruuttaisit. Linkitä laite uudelleen näytön ohjeiden mukaan.
+Jos **Laitteet** ilmoittaa, ettei tämä laite enää pysy ajan tasalla, huomaa, että korjaaminen poistaa nykyisen linkityksen eikä aiempaa linkitystä voi palauttaa, vaikka peruuttaisit; paikalliset keskustelut, viestit, luonnokset ja asetukset pysyvät tällä laitteella. Valitse **Korjaa tämän laitteen linkitys** ja linkitä laite uudelleen näytön ohjeiden mukaan.
+
+## Aiheeseen liittyvää
+
+- [Tilin varmuuskopiointi ja palautus](/docs/using/recovery/android)
+- [Yksityisyys- ja suojausasetukset](/docs/using/privacy/android)
+- [Androidin asetukset](/docs/settings/android)

@@ -18,7 +18,7 @@ Si la persona es nueva en White Noise, toca **Invitar a un amigo** y comparte la
 2. Para un mensaje largo, toca **Expandir el campo de mensaje** o arrastra el campo para cambiar su tamaño, y toca **Contraer el campo de mensaje** para hacerlo pequeño de nuevo.
 3. En los grupos, menciona a alguien eligiéndolo en el selector de menciones, donde cada entrada dice **Mencionar a** *nombre*.
 
-Para añadir algo distinto de texto, toca **Añadir adjunto**. El menú ofrece **Cámara**, **Fotos y vídeos**, **Archivos**, **Ubicación**, **Contacto**, **Contacto del dispositivo** y **Crear encuesta**. Para el contenido multimedia, consulta [Contenido multimedia y descargas](/docs/using/media/android). Los elementos de ubicación y de contacto comparten esos datos con todos los del chat, así que revísalos antes de enviar. **Ubicación** envía una sola vez el punto marcado en el mapa, como un enlace de mapa. El marcador empieza en tu ubicación actual y puedes moverlo antes de enviar. Después, se deja de compartir.
+Para añadir algo distinto de texto, toca **Añadir adjunto**. El menú ofrece **Cámara**, **Fotos y vídeos**, **Archivos**, **Buscar GIF**, **Nota de voz**, **Dictar texto**, **Ubicación**, **Contacto**, **Contacto del dispositivo** y **Crear encuesta**. Para el contenido multimedia, consulta [Contenido multimedia y descargas](/docs/using/media/android). Los elementos de ubicación y de contacto comparten esos datos con todos los del chat, así que revísalos antes de enviar. **Ubicación** envía una sola vez el punto marcado en el mapa, como un enlace de mapa. El marcador empieza en tu ubicación actual y puedes moverlo antes de enviar. Después, se deja de compartir.
 
 **Dictar texto** convierte tu voz en texto que puedes revisar y luego **Pegar** o **Enviar mensaje**. Solo el texto llega al chat, y el servicio de voz que elijas se encarga del audio. Para enviar audio, mantén pulsado el control de voz, como se describe en Contenido multimedia y descargas. Consulta [Dictar texto](/docs/settings/android/dictation) para configurar el proveedor y ver las opciones de dictado.
 
@@ -78,9 +78,9 @@ La primera vez que traduces, White Noise te avisa de que Offline Translator pued
 2. Espera mientras se muestra **Traduciendo en el dispositivo…**, y la traducción reemplaza entonces el texto original.
 3. Toca **Traducir** de nuevo para volver al original.
 
-Si falta Offline Translator, el chat muestra **Instala Offline Translator para traducir en este dispositivo.** Para instalarlo, toca **Instalar Offline Translator** como se explica en [Traducir mensajes](/docs/settings/android/translation) en la guía de Configuración. Esa guía también trata el idioma de destino, **Traducir mensajes automáticamente** y las opciones por chat **Predeterminado**, **Activado** y **Desactivado**.
+Si falta Offline Translator, el mensaje indica que debes instalarlo; abre **Configuración > Voz e idioma > Traducir** y toca **Instalar Offline Translator**. Para el idioma de destino, **Traducir mensajes automáticamente** y las opciones por chat **Predeterminado**, **Activado** y **Desactivado** en **Configuración del chat**, consulta [Traducir mensajes](/docs/settings/android/translation) en la guía de Configuración.
 
-Para traducir lo que escribes, añade el acceso directo **Traducir** al campo de mensaje. Una línea **Se enviará** muestra la traducción mientras se prepara, y el texto de marcador dice «Aquí aparece la traducción». No se envía nada hasta que la traducción esté lista, y **Enviar mensaje** entrega la traducción. La traducción está desactivada mientras dictas. Si la app no puede detectar el idioma, escribe un poco más.
+Para traducir lo que escribes, añade el acceso directo **Traducir** al campo de mensaje. Una línea **Se enviará** muestra la traducción mientras se prepara, y el texto de marcador dice «Aquí aparece la traducción». No se envía nada hasta que la traducción esté lista, y **Enviar mensaje** entrega la traducción. Si dictas mientras **Traducir** está activado, el texto dictado se traduce cuando termina el dictado. Si la app no puede detectar el idioma, escribe un poco más.
 
 ## Crear una encuesta y votar en ella
 
@@ -115,7 +115,7 @@ Mantén pulsados algunos botones y filas, como los accesos directos del campo de
 
 ### Mensajes largos
 
-Los mensajes largos muestran **Leer más**. Tócalo para mostrar el mensaje completo en el chat. Para acortarlo de nuevo, mantén pulsado el mensaje y toca **Mostrar menos**. En los detalles del chat, el interruptor **Contraer mensajes largos** («Muestra una vista previa de los mensajes largos en este chat.») controla esto por chat. Está activado de forma predeterminada.
+Los mensajes largos muestran **Leer más**. Tócalo para mostrar el mensaje completo en el chat. Para acortarlo de nuevo, mantén pulsado el mensaje y toca **Mostrar menos**. En los detalles del chat, **Configuración del chat > Contraer mensajes largos** («Muestra una vista previa de los mensajes largos en este chat.») controla esto por chat y toma de forma predeterminada los **Valores predeterminados de chats** de tu perfil y el ajuste del dispositivo (activado de forma predeterminada).
 
 ### Enlaces de Nostr
 

@@ -24,11 +24,11 @@ En las compilaciones instaladas fuera de una tienda de aplicaciones, la fila **A
 
 ### Cerrar sesión
 
-Al cerrar sesión se conservan tus grupos, tu historial de mensajes y tus borradores en este dispositivo. **Cerrar sesión y borrar** es distinto. Elimina de forma permanente los mensajes y los datos de cifrado de grupo de este perfil y quita su clave de este dispositivo. También elimina de los relés sus claves de invitación. Haz antes una copia de seguridad de tu clave privada. Consulta [Identidad y claves](/docs/settings/identity).
+Al cerrar sesión se conservan tus grupos, tu historial de mensajes y tus borradores de texto en este dispositivo. Los mensajes de voz sin enviar se eliminan. **Cerrar sesión y borrar** es distinto. Elimina de forma permanente los mensajes y los datos de cifrado de grupo de este perfil y quita su clave de este dispositivo. También elimina de los relés sus claves de invitación. Haz antes una copia de seguridad de tu clave privada. Consulta [Identidad y claves](/docs/settings/identity).
 
 ## Perfil
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Ajustes de Perfil con Perfil, Claves del perfil y Relés de red." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Perfil contiene Perfil, Claves del perfil y Relés de red. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Ajustes de Perfil con Perfil, Claves del perfil y Relés de red." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Mostrado de la versión 2026.11.17: Perfil muestra Perfil, Claves del perfil y Relés de red; la versión 2026.12.18 añade Dispositivos y Valores predeterminados de chats. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 **Perfil** contiene **Perfil**, **Claves del perfil**, **Relés de red**, **Dispositivos** y **Valores predeterminados de chats**.
 
@@ -51,7 +51,7 @@ Edita tu nombre, tu foto y otros datos del perfil. Consulta [Perfiles](/docs/usi
 
 ### Claves del perfil
 
-**Claves del perfil** muestra tus claves pública y privada junto con el estado de la sesión de la cuenta. Las filas de la clave privada que aparecen debajo solo se muestran en un perfil que firma con su propia clave. Un perfil que inició sesión con Amber guarda su clave en Amber.
+**Claves del perfil** muestra tus claves pública y privada junto con el estado de la sesión de la cuenta. Las filas de la clave privada que aparecen debajo solo se muestran en un perfil que firma con su propia clave; al ver, copiar o exportar la clave se solicita el bloqueo de pantalla o una confirmación biométrica del dispositivo si hay uno configurado. Un perfil que inició sesión con Amber o con una aplicación de firma remota guarda su clave en esa aplicación de firma.
 
 - **Copiar clave privada** coloca la clave en el portapapeles. Cualquier app que lea el portapapeles puede verla; la app borra el portapapeles pasados unos 60 segundos, aunque Android puede ejecutar el borrado con retraso.
 - **Exportar clave privada cifrada** y **Exportar nsec** guardan una copia de seguridad. La exportación en texto sin cifrar muestra primero una advertencia, porque quien tenga la clave controla tu cuenta.
@@ -96,7 +96,7 @@ Esta pantalla controla dónde publica información tu perfil y dónde recibe inv
 
 **Accesos directos en la cabecera del chat** añade botones junto al nombre del chat, en la parte superior de cada chat. Al principio no hay ninguno activado. Marca cualquiera de **Buscar en el chat**, **Silenciar / activar sonido**, **Leer mensajes en voz alta**, **Mensajes temporales**, **Miembros** y **Añadir miembros**. La cabecera muestra tantos como quepan junto al nombre del chat, en el orden en que los marques.
 
-Un botón aparece solo en los chats donde se aplica. **Miembros** se muestra en los grupos, **Mensajes temporales** y **Añadir miembros** se muestran donde tienes permiso para cambiarlos, y **Leer mensajes en voz alta** necesita un motor de voz en el dispositivo. Al silenciar, la app pregunta por cuánto tiempo, mientras que al activar el sonido se aplica de inmediato. La elección se aplica solo a este dispositivo.
+Un botón aparece solo en los chats donde se aplica. **Miembros** se muestra en los grupos, **Mensajes temporales** y **Añadir miembros** se muestran donde tienes permiso para cambiarlos, y **Leer mensajes en voz alta** necesita un motor de voz en el dispositivo. Al silenciar, la app pregunta por cuánto tiempo, mientras que al activar el sonido se aplica de inmediato. Define aquí el valor predeterminado del dispositivo, o personalízalo por perfil en **Valores predeterminados de chats** y por chat en **Configuración del chat**.
 
 ### Emoji personalizados
 
@@ -113,7 +113,7 @@ Los conjuntos de emojis pueden añadir muchos emojis a la vez. Cargar la vista p
 
 Las secciones **Mensajes** y **Conversaciones** tienen cada una una fila **Deslizar a la izquierda** y una fila **Deslizar a la derecha**. Izquierda y derecha describen la dirección en que se mueve el dedo, de modo que una elección explícita no cambia al cambiar el idioma de la app. **Predeterminado** sigue la dirección de respuesta de tu idioma, y la fila muestra la acción a la que equivale en ese momento, por ejemplo Predeterminado: Responder. Los deslizamientos en los chats están desactivados de forma predeterminada.
 
-Las opciones son Predeterminado, Desactivado, Responder, Reaccionar, Reenviar, Silenciar / activar sonido, Fijar / desfijar y Leído / no leído. Cada fila de mensaje o de chat sigue decidiendo si la acción elegida se aplica a ella. **Desliza hacia abajo para mostrar las conversaciones sin leer** está activado de forma predeterminada. Cuando está activado, al deslizar hacia abajo en la lista de chats solo se muestran los chats sin leer, y **Mostrar todas** vuelve a la lista completa. **Restablecer valores predeterminados** restaura los valores predeterminados.
+Las opciones son Predeterminado, Desactivado, Responder, Reaccionar, Reenviar, Silenciar / activar sonido, Fijar / desfijar y Leído / no leído. Cada fila de mensaje o de chat sigue decidiendo si la acción elegida se aplica a ella. **Desliza hacia abajo para mostrar las conversaciones sin leer** está activado de forma predeterminada. Cuando está activado, al deslizar hacia abajo en la lista de chats solo se muestran los chats sin leer, y **Mostrar todas** vuelve a la lista completa. **Voltear para mostrar el código QR** te permite inclinar el borde superior del teléfono hacia delante para mostrar tu código QR de perfil sin salir de un chat. **Restablecer valores predeterminados** restaura los valores predeterminados.
 
 ### Carpetas
 
@@ -194,7 +194,7 @@ La vista previa de legibilidad muestra un texto de ejemplo. Sus interruptores de
 | Motor | El motor de voz instalado, con la etiqueta **Motor en el dispositivo** o **Puede usar voz en red**. |
 | Voz | **Voz sin conexión automática** usa la mejor voz sin conexión instalada para el idioma del mensaje. Puedes seleccionar una voz cuando está instalada y funciona sin conexión. Si tu voz guardada no está disponible, la app te indica qué voz usa en su lugar. |
 | Velocidad de voz | **Sistema** sigue el ajuste de tu dispositivo. También puedes elegir un valor predefinido o elegir **Personalizada** e introducir una velocidad de 0,1× a 10,0×. |
-| Leer mensajes en voz alta por defecto | Cuando se abre un chat, los mensajes sin leer se leen en voz alta, salvo que ese chat tenga su propio ajuste. |
+| Leer mensajes en voz alta por defecto | Cuando se abre un chat, los mensajes sin leer se leen en voz alta, salvo que los **Valores predeterminados de chats** de tu perfil o la **Configuración del chat** de ese chat lo sobrescriban. |
 | Hablar sobre contenido multimedia en reproducción | La voz se reproduce sobre otro audio que esté sonando. |
 | Volumen de voz sobre contenido multimedia | Disponible solo mientras **Hablar sobre contenido multimedia en reproducción** está activado. Bajo, Medio o Alto: 35, 60 u 85 por ciento del volumen del motor de voz. |
 | Actualizar | Vuelve a buscar motores y voces. |
@@ -256,7 +256,8 @@ El dispositivo que activó las copias guarda una aproximadamente una vez al día
 - **Adjuntos más grandes** enumera los archivos más grandes para que puedas eliminarlos.
 - **Eliminar adjuntos antiguos** elimina los adjuntos con más de 1 semana, 1 mes, 3 meses, 6 meses o 1 año.
 - **Borrar fotos y archivos temporales** elimina las copias en caché.
-- **Conservar multimedia** es **Siempre**, **1 año**, **6 meses** o **30 días**. Si eliges un periodo más corto, antes se te pide que lo confirmes.
+- **Conservar multimedia** (en **Limpieza automática**) es **Siempre**, **1 año**, **6 meses** o **30 días**. Si eliges un periodo más corto, antes se te pide que lo confirmes.
+- **Guardar documentos en** elige dónde se guardan los documentos: **Descargas**, **Elegir carpeta…** o **Preguntar cada vez**.
 - Cada chat tiene **Eliminar todos los adjuntos**. Un adjunto compartido en varios chats cuenta en cada uno.
 
 Los adjuntos eliminados siguen en sus mensajes, y puedes volver a descargarlos mientras la copia del remitente siga disponible.
@@ -270,7 +271,7 @@ Las **Descargas automáticas** te permiten definir una regla distinta para cada 
 - **Restablecer ajustes de descarga** restaura la regla predeterminada de cada tipo de contenido.
 - **Vistas previas de imágenes en el chat** está desactivado de forma predeterminada. Cuando está activado, los enlaces JPEG directos de Blossom en un chat muestran una vista previa de la imagen. Cargar una vista previa puede revelar tu dirección IP al servidor de la imagen. Cuando está desactivado, el enlace sigue siendo un enlace normal.
 - **Cargar GIFs remotos automáticamente** está desactivado inicialmente. Cargar un GIF comparte tu dirección IP y el GIF solicitado con GIPHY. Si la opción está desactivada, toca un GIF para cargarlo.
-- **Calidad del contenido** del contenido enviado: Baja (unos 150 KB por foto), Estándar (unos 500 KB), Alta (unos 1,5 MB) o **Sin modificar**. La calidad se aplica a las fotos y los mensajes de voz nuevos.
+- **Calidad del contenido** del contenido enviado: Baja (unos 150 KB por foto), Estándar (unos 500 KB), Alta (unos 1,5 MB) o **Sin modificar**. La calidad se aplica a las fotos, los mensajes de voz nuevos y los videos grabados con la cámara de White Noise.
 
 A las fotos siempre se les quitan los datos de ubicación y del dispositivo, incluso con **Sin modificar**. A los vídeos se les quitan las etiquetas del archivo, y el audio importado se envía sin cambios. Consulta [Multimedia](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ A las fotos siempre se les quitan los datos de ubicación y del dispositivo, inc
 
 ### Borra todos los datos de la aplicación
 
-> **Advertencia:** esta acción elimina de forma permanente todos los perfiles de este dispositivo junto con sus chats, mensajes, archivos multimedia y claves guardadas. También elimina de los relés sus claves de invitación y borra los ajustes, borradores, notificaciones, accesos directos y contenido de los widgets de White Noise. Los archivos que guardaste en el teléfono se conservan. Haz primero una copia de seguridad de tus claves privadas si quieres volver a iniciar sesión.
+> **Advertencia:** esta acción elimina de forma permanente todos los perfiles de este dispositivo junto con sus chats, mensajes, archivos multimedia y claves guardadas. También elimina de los relés sus claves de invitación y borra los ajustes, borradores, notificaciones, accesos directos y contenido de los widgets de White Noise. Los archivos que guardaste en el teléfono se conservan. Haz primero una copia de seguridad de la clave privada de cada perfil y confirma un método de descifrado local que funcione para cualquier copia de seguridad cifrada `ncryptsec1`; consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import). Si el borrado no termina por completo, pueden quedar algunos datos locales en el dispositivo.
 
 Toca **Borrar todos los datos de la app**, revisa la lista y escribe **ERASE** para confirmar. Si la autenticación del dispositivo está activada, la aplicación te pide primero que desbloquees la pantalla. White Noise se cierra al terminar y la próxima vez que lo abras mostrará la pantalla de bienvenida.
 

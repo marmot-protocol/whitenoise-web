@@ -56,4 +56,7 @@ AI 代理是在你控制的电脑或服务器上运行的程序，有自己的 W
 
 代理发来的消息使用**代理回复**通知类别。在你与代理的私聊中，代理对你的请求给出最终回答时，会改用**代理完成通知**。这样你可以接收工作完成的提醒，同时将其他代理消息静音。提及你的消息使用**提及**类别。参阅[通知](/docs/using/notifications/android)。
 
-[Android 设置](/docs/settings/android)
+## 相关内容
+
+- [Android 设置](/docs/settings/android)
+- [停止代理](/docs/agents/stop)

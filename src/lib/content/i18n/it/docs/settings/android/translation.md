@@ -22,22 +22,22 @@ Per tradurre il tuo testo, aggiungi la scorciatoia **Traduci** al campo del mess
 
 ### Risoluzione dei problemi
 
-- **Installa Offline Translator per tradurre su questo dispositivo:** installalo dal link qui sopra.
-- **Questo motore non è verificato o supportato. Nessun testo è stato inviato:** installa Offline Translator dal suo sviluppatore originale seguendo i passaggi sopra.
-- **Questa versione di Offline Translator non è supportata. Aggiornala e riprova:** aggiorna Offline Translator alla versione 0.8.3 o successiva.
-- **Impossibile raggiungere Offline Translator. Aprilo una volta e riprova:** apri Offline Translator, poi torna indietro e riprova.
-- **Offline Translator si è fermato o ha impiegato troppo tempo. Riprova:** riprova. I messaggi lunghi richiedono più tempo per essere tradotti.
+- **Installa Offline Translator per tradurre su questo dispositivo:** installalo seguendo i passaggi sopra.
+- **Questo motore non è verificato o supportato. Nessun testo è stato inviato.** Installa Offline Translator dal suo sviluppatore originale seguendo i passaggi sopra.
+- **Questa versione di Offline Translator non è supportata. Aggiornala e riprova.** Aggiorna Offline Translator alla versione 0.8.3 o successiva.
+- **Impossibile raggiungere Offline Translator. Aprilo una volta e riprova.** Apri Offline Translator, poi torna indietro e riprova.
+- **Offline Translator si è fermato o ha impiegato troppo tempo. Riprova.** Riprova. I messaggi lunghi richiedono più tempo per essere tradotti.
 - **Scegli una lingua di origine e riprova:** l'app non è riuscita a rilevare la lingua. Sceglila nel motore, poi riprova.
 - **Installa il pacchetto della lingua di origine nel motore:** apri Offline Translator, installa il pacchetto per quella lingua, poi riprova.
-- **Questa lingua richiede una versione più recente di Offline Translator:** aggiorna Offline Translator e poi riprova.
+- **Questa lingua richiede una versione più recente di Offline Translator.** Aggiorna Offline Translator e poi riprova.
 - **Traduzione non riuscita. Controlla i pacchetti linguistici e riprova:** apri Offline Translator e controlla che i pacchetti che ti servono siano installati.
 - **Traduzione non disponibile. Tocca Traduci per riprovare:** tocca di nuovo **Traduci**.
 - **Nessuna app è riuscita ad aprire Offline Translator o la sua pagina di download:** installa un browser web, poi riprova.
-- **La lingua di destinazione salvata non è disponibile in Offline Translator:** scegli un’altra **Lingua di destinazione**.
+- **La lingua di destinazione salvata non è disponibile in Offline Translator.** Scegli un’altra **Lingua di destinazione**.
 
 ## Impostazioni globali
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Impostazioni di traduzione con l'avviso su Offline Translator, Traduci automaticamente i messaggi disattivato, Lingua di destinazione e Installa da GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">La traduzione indica il motore consigliato e spiega dove viene elaborato il testo prima che tu attivi la traduzione automatica. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Impostazioni di traduzione con l'avviso su Offline Translator, Traduci automaticamente i messaggi disattivato, Lingua di destinazione e Installa da GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Mostrato dalla versione 2026.11.17 (dove il pulsante di installazione diceva Installa da GitHub; la versione 2026.12.18 usa Installa Offline Translator). Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 Apri **Impostazioni > Voce e lingua > Traduci**. La schermata ripete l’avviso sulla privacy riportato sopra. Queste impostazioni si applicano al dispositivo. Ogni profilo può modificarle in **Impostazioni > Profilo > Impostazioni predefinite delle chat**, e ogni chat nelle proprie **Impostazioni chat**.
 

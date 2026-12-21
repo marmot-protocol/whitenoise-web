@@ -24,11 +24,11 @@ Sovelluskaupan ulkopuolelta asennetuissa koontiversioissa **Sovelluspäivitykset
 
 ### Kirjaudu ulos
 
-Uloskirjautuminen säilyttää ryhmäsi, viestihistoriasi ja luonnoksesi tällä laitteella. **Kirjaudu ulos ja tyhjennä** on eri asia. Se poistaa pysyvästi tämän profiilin viestit ja ryhmien salaustiedot ja poistaa sen avaimen tältä laitteelta. Se poistaa myös profiilin kutsuavaimet releistä. Varmuuskopioi ensin yksityinen avaimesi. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity).
+Uloskirjautuminen säilyttää ryhmäsi, viestihistoriasi ja tekstiluonnoksesi tällä laitteella. Lähettämättömät ääniviestit poistetaan. **Kirjaudu ulos ja tyhjennä** on eri asia. Se poistaa pysyvästi tämän profiilin viestit ja ryhmien salaustiedot ja poistaa sen avaimen tältä laitteelta. Se poistaa myös profiilin kutsuavaimet releistä. Varmuuskopioi ensin yksityinen avaimesi. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity).
 
 ## Tili
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Tilin asetukset: Profiili, Profiilin avaimet ja Releet." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Tili sisältää kohdat Profiili, Profiilin avaimet ja Releet. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Tilin asetukset: Profiili, Profiilin avaimet ja Releet." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17: Tili näyttää kohdat Profiili, Profiilin avaimet ja Releet; versio 2026.12.18 lisää kohdat Laitteet ja Keskustelujen oletukset. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Kohdassa **Tili** on **Profiili**, **Profiilin avaimet**, **Releet**, **Laitteet** ja **Keskustelujen oletukset**.
 
@@ -51,7 +51,7 @@ Muokkaa nimeäsi, kuvaasi ja muita profiilin tietoja. Katso [Profiilit](/docs/us
 
 ### Profiilin avaimet
 
-**Profiilin avaimet** näyttää julkisen ja yksityisen avaimesi sekä tilin istunnon tilan. Alla olevat yksityisen avaimen rivit näkyvät vain profiilille, joka allekirjoittaa omalla avaimellaan. Amberilla sisään kirjautuneen profiilin avain pysyy Amberissa.
+**Profiilin avaimet** näyttää julkisen ja yksityisen avaimesi sekä tilin istunnon tilan. Alla olevat yksityisen avaimen rivit näkyvät vain profiilille, joka allekirjoittaa omalla avaimellaan; avaimen näyttäminen, kopioiminen tai vieminen pyytää laitteen näytön lukitusta tai biometristä vahvistusta, kun sellainen on asetettu. Amberilla tai etäallekirjoittajalla sisään kirjautuneen profiilin avain pysyy kyseisessä allekirjoittajassa.
 
 - **Kopioi yksityinen avain** vie avaimen leikepöydälle. Mikä tahansa leikepöytää lukeva sovellus voi nähdä sen, ja sovellus tyhjentää leikepöydän noin 60 sekunnin kuluttua, vaikka Android saattaa suorittaa tyhjennyksen myöhässä.
 - **Vie salattu yksityinen avain** ja **Vie yksityinen avain** tallentavat varmuuskopion. Selväkielinen vienti näyttää ensin varoituksen, koska jokainen, jolla on avain, hallitsee tiliäsi.
@@ -96,7 +96,7 @@ Kohdan **Kirjoituskenttä** kuvauksena on ”Pikatoiminnot, järjestys ja asette
 
 **Keskustelun yläpalkin pikatoiminnot** lisää painikkeita jokaisen keskustelun yläreunaan keskustelun nimen viereen. Aluksi mitään ei ole käytössä. Valitse mitä tahansa kohdista **Hae keskustelusta**, **Mykistä / poista mykistys**, **Lue viestit ääneen**, **Katoavat viestit**, **Jäsenet** ja **Lisää jäseniä**. Yläpalkissa näkyy niin monta kuin keskustelun nimen viereen mahtuu, siinä järjestyksessä, jossa valitsit ne.
 
-Painike näkyy vain keskusteluissa, joissa se on käytettävissä. **Jäsenet** näkyy ryhmissä, **Katoavat viestit** ja **Lisää jäseniä** näkyvät, kun saat muuttaa niitä, ja **Lue viestit ääneen** vaatii laitteella puhemoottorin. Mykistäminen kysyy, kuinka pitkäksi aikaa, kun taas mykistyksen poisto tulee voimaan heti. Valinta koskee vain tätä laitetta.
+Painike näkyy vain keskusteluissa, joissa se on käytettävissä. **Jäsenet** näkyy ryhmissä, **Katoavat viestit** ja **Lisää jäseniä** näkyvät, kun saat muuttaa niitä, ja **Lue viestit ääneen** vaatii laitteella puhemoottorin. Mykistäminen kysyy, kuinka pitkäksi aikaa, kun taas mykistyksen poisto tulee voimaan heti. Määritä laitteen oletus täällä tai mukauta sitä profiilikohtaisesti kohdassa **Keskustelujen oletukset** ja keskustelukohtaisesti kohdassa **Keskustelun asetukset**.
 
 ### Mukautettu emoji
 
@@ -113,7 +113,7 @@ Emojisarjat voivat lisätä monta emojia kerralla. Sarjan esikatselun lataaminen
 
 **Viestit**- ja **Keskustelut**-osioissa kummassakin on rivit **Pyyhkäise vasemmalle** ja **Pyyhkäise oikealle**. Vasen ja oikea kuvaavat sormesi liikesuuntaa, joten nimenomainen valinta pysyy samana, kun vaihdat sovelluksen kieltä. **Oletus** seuraa kielesi vastaussuuntaa, ja rivillä näkyy toiminto, jota oletus tällä hetkellä käyttää, esimerkiksi Oletus: Vastaa. Keskustelujen pyyhkäisyt ovat oletuksena pois päältä.
 
-Vaihtoehdot ovat Oletus, Pois, Vastaa, Reagoi, Välitä, Mykistä / poista mykistys, Kiinnitä / poista kiinnitys ja Luettu / lukematon. Jokainen viesti- tai keskustelurivi päättää edelleen itse, koskeeko valittu toiminto sitä. **Näytä lukemattomat keskustelut vetämällä alas** on oletuksena päällä. Kun se on päällä, keskustelulistan vetäminen alas näyttää vain lukemattomat keskustelut, ja **Näytä kaikki** palauttaa koko listan. **Palauta oletus** palauttaa oletukset.
+Vaihtoehdot ovat Oletus, Pois, Vastaa, Reagoi, Välitä, Mykistä / poista mykistys, Kiinnitä / poista kiinnitys ja Luettu / lukematon. Jokainen viesti- tai keskustelurivi päättää edelleen itse, koskeeko valittu toiminto sitä. **Näytä lukemattomat keskustelut vetämällä alas** on oletuksena päällä. Kun se on päällä, keskustelulistan vetäminen alas näyttää vain lukemattomat keskustelut, ja **Näytä kaikki** palauttaa koko listan. **Näytä QR-koodi kääntämällä** antaa sinun kallistaa puhelimen yläreunaa poispäin itsestäsi, jolloin profiilisi QR-koodi näytetään poistumatta keskustelusta. **Palauta oletus** palauttaa oletukset.
 
 ### Kansiot
 
@@ -194,7 +194,7 @@ Kohdassa **Ääni ja kieli** on **Kieli**, **Ääniviestit**, **Lue ääneen**, 
 | Moottori | Asennettu puhemoottori, jonka tunnisteena on **Laitteella toimiva moottori** tai **Voi käyttää verkkopohjaista puhetta**. |
 | Ääni | **Automaattinen offline-ääni** käyttää parasta asennettua offline-ääntä viestin kielelle. Voit valita äänen, kun se on asennettu ja toimii offline-tilassa. Jos tallentamasi ääni ei ole käytettävissä, sovellus kertoo, mitä ääntä se käyttää sen sijaan. |
 | Puhenopeus | **Järjestelmä** seuraa laitteesi asetusta. Voit myös valita esiasetuksen tai valita **Mukautettu** ja antaa nopeuden väliltä 0,1×–10,0×. |
-| Lue viestit oletuksena ääneen | Kun keskustelu avataan, lukemattomat viestit luetaan ääneen, ellei kyseisellä keskustelulla ole omaa asetusta. |
+| Lue viestit oletuksena ääneen | Kun keskustelu avataan, lukemattomat viestit luetaan ääneen, ellei profiilisi **Keskustelujen oletukset** tai kyseisen keskustelun **Keskustelun asetukset** ohita sitä. |
 | Puhu toistettavan median päälle | Puhe soi muun toistettavan äänen päällä. |
 | Median päällä puhumisen äänenvoimakkuus | Käytettävissä vain, kun **Puhu toistettavan median päälle** on päällä. Hiljainen, Keskitaso tai Kova: 35, 60 tai 85 prosenttia puhemoottorin äänenvoimakkuudesta. |
 | Päivitä | Etsii moottorit ja äänet uudelleen. |
@@ -256,7 +256,8 @@ Laite, jolla varmuuskopiointi otettiin käyttöön, tallentaa varmuuskopion noin
 - **Suurimmat liitteet** luettelee suurimmat tiedostot, jotta voit poistaa ne.
 - **Poista vanhemmat liitteet** poistaa liitteet, jotka ovat yli 1 viikon, 1 kuukauden, 3 kuukauden, 6 kuukauden tai 1 vuoden ikäisiä.
 - **Tyhjennä kuvat ja väliaikaiset tiedostot** poistaa välimuistissa olevat kopiot.
-- **Säilytä media** on **Ikuisesti**, **1 vuosi**, **6 kuukautta** tai **30 päivää**. Lyhyemmän ajan valitseminen pyytää ensin vahvistuksen.
+- **Säilytä media** (kohdassa **Automaattinen siivous**) on **Ikuisesti**, **1 vuosi**, **6 kuukautta** tai **30 päivää**. Lyhyemmän ajan valitseminen pyytää ensin vahvistuksen.
+- **Tallenna asiakirjat kansioon** valitsee, minne tallennetut asiakirjat menevät: **Lataukset**, **Valitse kansio…** tai **Kysy joka kerta**.
 - Jokaisella keskustelulla on **Poista kaikki liitteet**. Useissa keskusteluissa jaettu liite lasketaan jokaisessa.
 
 Liitteet näkyvät yhä viesteissä, vaikka ladatut tiedostot poistetaan laitteelta. Voit ladata ne uudelleen, kunhan lähettäjän kopio on yhä saatavilla.
@@ -270,7 +271,7 @@ Liitteet näkyvät yhä viesteissä, vaikka ladatut tiedostot poistetaan laittee
 - **Nollaa latausasetukset** palauttaa jokaisen mediatyypin oletussäännön.
 - **Kuvien esikatselu keskustelussa** on oletuksena pois päältä. Kun se on päällä, suorat Blossom-JPEG-linkit keskustelussa näyttävät kuvan esikatselun. Esikatselun lataaminen voi paljastaa IP-osoitteesi kuvan isännälle. Kun se on pois päältä, linkki pysyy tavallisena linkkinä.
 - **Lataa ulkoiset GIFit automaattisesti** on oletusarvoisesti pois käytöstä. GIFin lataaminen jakaa IP-osoitteesi ja pyydetyn GIFin GIPHYlle. Kun asetus on pois käytöstä, napauta GIFiä ladataksesi sen.
-- **Median laatu** lähetetylle medialle: Heikko (noin 150 kt kuvaa kohti), Normaali (noin 500 kt), Korkea (noin 1,5 Mt) tai Alkuperäinen. Laatu koskee uusia kuvia ja ääniviestejä.
+- **Median laatu** lähetetylle medialle: Heikko (noin 150 kt kuvaa kohti), Normaali (noin 500 kt), Korkea (noin 1,5 Mt) tai Alkuperäinen. Laatu koskee uusia kuvia, ääniviestejä ja White Noisen kameralla tallennettuja videoita.
 
 Kuvista poistetaan aina sijainti- ja laitetiedot, myös Alkuperäinen-laadulla. Videoista poistetaan tiedostotunnisteet, ja tuotu ääni lähetetään muuttumattomana. Katso [Media](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ Kuvista poistetaan aina sijainti- ja laitetiedot, myös Alkuperäinen-laadulla. 
 
 ### Tyhjennä kaikki sovelluksen tiedot
 
-> **Varoitus:** toiminto poistaa tältä laitteelta pysyvästi kaikki profiilit ja niiden keskustelut, viestit, median ja tallennetut avaimet. Se poistaa myös profiilien kutsuavaimet releistä ja tyhjentää White Noisen asetukset, luonnokset, ilmoitukset, pikakuvakkeet ja pienoissovellusten sisällön. Puhelimeen tallentamasi tiedostot säilyvät. Varmuuskopioi yksityiset avaimesi ensin, jos haluat kirjautua uudelleen.
+> **Varoitus:** toiminto poistaa tältä laitteelta pysyvästi kaikki profiilit ja niiden keskustelut, viestit, median ja tallennetut avaimet. Se poistaa myös profiilien kutsuavaimet releistä ja tyhjentää White Noisen asetukset, luonnokset, ilmoitukset, pikakuvakkeet ja pienoissovellusten sisällön. Puhelimeen tallentamasi tiedostot säilyvät. Varmuuskopioi ensin jokaisen profiilin yksityinen avain ja varmista toimiva paikallinen purkutapa mahdolliselle salatulle `ncryptsec1`-varmuuskopiolle; katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import). Jos tyhjennys ei valmistu kokonaan, laitteelle voi jäädä paikallisia tietoja.
 
 Napauta **Tyhjennä kaikki sovelluksen tiedot**, tarkista luettelo ja vahvista kirjoittamalla **ERASE**. Jos laitetunnistautuminen on käytössä, sovellus pyytää ensin avaamaan näytön lukituksen. White Noise sulkeutuu, kun toiminto päättyy, ja avaa seuraavalla käynnistyskerralla tervetulonäkymän.
 

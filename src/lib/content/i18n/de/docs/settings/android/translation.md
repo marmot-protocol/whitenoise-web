@@ -22,7 +22,7 @@ Füge die Schnellaktion **Übersetzen** zum Nachrichtenfeld hinzu oder aktiviere
 
 ### Fehlerbehebung
 
-- **Installiere Offline Translator für lokale Übersetzungen:** Installiere es über den Link oben.
+- **Installiere Offline Translator für lokale Übersetzungen:** Installiere es anhand der Schritte oben.
 - **Diese Übersetzungs-App ist ungeprüft oder nicht unterstützt. Es wurde kein Text gesendet.** Installiere Offline Translator vom ursprünglichen Entwickler wie oben beschrieben.
 - **Diese Version von Offline Translator wird nicht unterstützt. Aktualisiere sie und versuche es erneut.** Aktualisiere Offline Translator auf Version 0.8.3 oder neuer.
 - **Offline Translator ist nicht erreichbar. Öffne die App einmal und versuche es dann erneut.** Öffne Offline Translator, kehre dann zurück und versuche es erneut.
@@ -37,7 +37,7 @@ Füge die Schnellaktion **Übersetzen** zum Nachrichtenfeld hinzu oder aktiviere
 
 ## Globale Einstellungen
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Übersetzungseinstellungen mit dem Hinweis zu Offline Translator, ausgeschaltetem Nachrichten automatisch übersetzen, Zielsprache und Über GitHub installieren." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Der Bildschirm Übersetzen nennt die empfohlene Übersetzungs-App und erklärt, wo Text verarbeitet wird, bevor du die automatische Übersetzung einschaltest. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Übersetzungseinstellungen mit dem Hinweis zu Offline Translator, ausgeschaltetem Nachrichten automatisch übersetzen, Zielsprache und Über GitHub installieren." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Gezeigt aus Version 2026.11.17 (dort hieß die Installationsschaltfläche Über GitHub installieren; Version 2026.12.18 verwendet Offline Translator installieren). Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 Öffne **Einstellungen > Sprache & Stimme > Übersetzen**. Dort erscheint erneut der Datenschutzhinweis von oben. Diese Einstellungen gelten für das Gerät. Jedes Profil kann sie unter **Einstellungen > Profil > Chat-Standards** ändern. Jeder Chat kann sie in seinen **Chat-Einstellungen** ändern.
 

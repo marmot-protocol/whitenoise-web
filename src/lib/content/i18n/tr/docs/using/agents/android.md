@@ -57,4 +57,7 @@ Bir ajan eklediğiniz dosyayı okuyamıyorsa mesaj yazma alanında, daha gönder
 
 Ajanlardan gelen mesajlar **Ajan yanıtları** bildirim kategorisini kullanır. Bir ajanla doğrudan sohbette, gönderdiğiniz isteğe verdiği son yanıt **Tamamlanan ajan görevleri** kategorisini kullanır. Böylece ajanın diğer mesajları sessiz kalırken tamamlanan işler için bildirim alabilirsiniz. Sizden bahseden bir mesaj **Bahsetmeler** kategorisini kullanır. [Bildirimler](/docs/using/notifications/android) sayfasına bakın.
 
-[Android ayarları](/docs/settings/android)
+## İlgili
+
+- [Android ayarları](/docs/settings/android)
+- [Ajanı durdurma](/docs/agents/stop)

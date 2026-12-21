@@ -102,7 +102,7 @@ White Noise for Android 可在 Android 11 或更新版本上執行。安裝後�
 
 接下來是**此裝置上的聊天**。這個畫面會說明 White Noise 是否找到你曾在其他裝置或應用程式登入這個帳號的跡象。如果有，你可以在登入後連結此裝置，取得其他裝置上的聊天。請參閱[已連結裝置](/docs/using/devices/android)。如果無法完成檢查，White Noise 會提醒你，其他應用程式中的聊天不會自動出現在這裡。確認你已瞭解這項資訊，即可繼續。
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="帳號設定第 5 階段（共 6 階段）「此裝置上的聊天」，說明另一個應用程式中的聊天會留在那裡，並有確認並繼續或查看「詳細資訊」的按鈕。" loading="lazy" width="360" height="500" /></a><figcaption class="type-small">設定會說明，當帳號已有來自其他應用程式或裝置的訊息金鑰時，這個裝置會保有自己的聊天。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="帳號設定第 5 階段（共 6 階段）「此裝置上的聊天」，說明另一個應用程式中的聊天會留在那裡，並有確認並繼續或查看「詳細資訊」的按鈕。" loading="lazy" width="360" height="500" /></a><figcaption class="type-small">圖示為 2026.11.17 版本：設定會說明來自其他應用程式的聊天不會自動出現；在 2026.12.18 中，你可以在之後連結此裝置。選取圖片可放大檢視。</figcaption></figure>
 
 如果無法連到某個中繼，或需要簽署工具，請選擇**嘗試其他探索中繼站**或**重新連接簽名應用程式**。如果設定停止，請點一下**繼續檢查**。若要停止，請選擇**取消設定**。
 
@@ -119,7 +119,7 @@ White Noise for Android 可在 Android 11 或更新版本上執行。安裝後�
 - **分享使用情況**：使用了哪些功能，以及這些功能的回應速度。
 - **分享診斷日誌**：傳送、接收及同步的記錄，有助於修正傳遞問題。
 
-沒有確認按鈕。關閉該面板就會儲存你的選擇，若未選擇就關閉，兩者都會儲存為關閉。你之後可以在**設定** > **隱私與安全** > **診斷與改進**中變更；請參閱[隱私](/docs/using/privacy/android#diagnostics)。
+沒有確認按鈕。關閉該面板就會儲存你的選擇，若未選擇就關閉，兩者都會儲存為關閉。新安裝的 White Noise 最多會在本機保留診斷日誌 24 小時，在你回應之前不會上傳；開啟**分享診斷日誌**可能會上傳裝置上符合條件的既有日誌（請參閱[White Noise 何時首次詢問](/docs/settings/android/diagnostics#when-white-noise-first-asks)）。你之後可以在**設定** > **隱私與安全** > **診斷與改進**中變更；請參閱[隱私](/docs/using/privacy/android#diagnostics)。
 
 ## 復原未完成的設定
 

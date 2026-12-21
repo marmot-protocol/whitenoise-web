@@ -52,7 +52,7 @@ In **Settings**, tap **Add profile** if this device has one profile, or **Switch
 
 If creating the identity or the Amber sign-in fails, start the step again. When Amber asks for approval, approve the request so sign-in can finish.
 
-**Sign out** is at the bottom of **Settings** and under **Settings** > **Account** > **Profile keys**. Signing out keeps your groups, history and drafts on this device. For keys, signing out, and what **Sign out & wipe** removes, see [Recover and back up your keys](/docs/using/recovery/android) and [Identity settings](/docs/settings/identity).
+**Sign out** is at the bottom of **Settings** and under **Settings** > **Account** > **Profile keys**. Signing out keeps your groups, history and text drafts on this device; unsent voice messages are deleted. For keys, signing out, and what **Sign out & wipe** removes, see [Recover and back up your keys](/docs/using/recovery/android) and [Identity settings](/docs/settings/identity).
 
 ## Fix common problems
 

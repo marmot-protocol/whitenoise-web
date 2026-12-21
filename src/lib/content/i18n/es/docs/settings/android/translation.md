@@ -22,7 +22,7 @@ Añade el atajo **Traducir** al cuadro de mensaje o activa **Traducir** allí pa
 
 ### Resolución de problemas
 
-- **Instala Offline Translator para traducir en este dispositivo:** Instálalo desde el enlace de arriba.
+- **Instala Offline Translator para traducir en este dispositivo:** Instálalo siguiendo los pasos anteriores.
 - **Este motor no está verificado o no es compatible. No se envió texto**: instala Offline Translator del desarrollador original siguiendo los pasos anteriores.
 - **Esta versión de Offline Translator no es compatible. Actualízala y vuelve a intentarlo**: actualiza Offline Translator a la versión 0.8.3 o posterior.
 - **No se pudo conectar con Offline Translator. Ábrelo una vez y vuelve a intentarlo**: abre Offline Translator, vuelve e inténtalo de nuevo.
@@ -37,7 +37,7 @@ Añade el atajo **Traducir** al cuadro de mensaje o activa **Traducir** allí pa
 
 ## Ajustes globales
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Ajustes de traducción con el aviso de Offline Translator, Traducir mensajes automáticamente desactivado, Idioma de destino e Instalar desde GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">La pantalla Traducir indica cuál es el motor recomendado y explica dónde se procesa el texto antes de que actives la traducción automática. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Ajustes de traducción con el aviso de Offline Translator, Traducir mensajes automáticamente desactivado, Idioma de destino e Instalar desde GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Mostrado de la versión 2026.11.17 (donde el botón de instalación decía Instalar desde GitHub; la versión 2026.12.18 usa Instalar Offline Translator). Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Abre **Configuración** > **Voz e idioma** > **Traducir**. La pantalla repite el aviso de privacidad anterior. Estos ajustes se aplican al dispositivo. Puedes cambiarlos para cada perfil en **Configuración** > **Perfil** > **Valores predeterminados de chats**, y para cada chat en **Configuración del chat**.
 

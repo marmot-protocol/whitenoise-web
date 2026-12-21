@@ -94,7 +94,7 @@ Litterointi näkyy ääniviestin alla merkinnällä **Luotu litterointi · ei l�
 
 Avaa keskustelun tiedot ja etsi **Jaettu keskustelussa**. Näet vain luokat, joissa tässä keskustelussa on jaettu sisältöä: **Kuvat ja videot**, **Linkit**, **Dokumentit** ja **Ääni**. Kuvia ja videoita voi suodattaa valinnoilla **Kaikki**, **Kuvat** ja **Videot**.
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Jaettu keskustelussa -luokat kuville ja videoille, linkeille, dokumenteille ja äänelle." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Avaa jaetun sisällön luokka keskustelun tiedoista. Linkit näkyvät, kun niitä on saatavilla. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="Jaettu keskustelussa -luokat kuville ja videoille, linkeille, dokumenteille ja äänelle." loading="lazy" width="360" height="355" /></a><figcaption class="type-small">Avaa jaetun sisällön luokka keskustelun tiedoista. Vain luokat, joissa tässä keskustelussa on jaettu sisältöä, näkyvät. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Näkyvissä ovat vain viestit, jotka tähän keskusteluun on jo ladattu. Käytä **Lataa lisää** selataksesi vanhempia liitteitä, kun se on tarjolla, tai **Yritä uudelleen** latausvirheen jälkeen. Osittainen tai latautuva tulos tarkoittaa, että historiaa voi olla vielä jäljellä, ja **Paikallisen liitehistorian loppu** tarkoittaa, ettei tällä laitteella ole enempää. Avaa kohde katsoaksesi tai toistaaksesi sen tai napauta **Siirry viestiin** siirtyäksesi siihen. Ulkoisen linkin avaaminen ottaa yhteyden kyseiselle sivustolle.
 

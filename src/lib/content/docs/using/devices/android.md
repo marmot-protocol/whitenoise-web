@@ -29,7 +29,7 @@ Remove any linked device you do not recognize. If you use a signer, review its c
 
 ## Remove a device
 
-Under **Settings** > **Account** > **Devices**, select the device, then choose **Remove device**. White Noise unlinks the device and signs the account out there. Your other devices try to remove it from chats. If the list still shows chats that include the removed device, ask their admins to remove it.
+Under **Settings** > **Account** > **Devices**, select the device, then choose **Remove device**. White Noise unlinks the device and signs the account out there. If **Wipe when unlinked** is enabled on that device, it deletes that account's chats, media and keys as soon as it learns of the unlink. Your other devices try to remove it from chats. If the list still shows chats that include the removed device, ask their admins to remove it.
 
 If the device is lost or stolen, whoever has it may still have a copy of your private key.
 
@@ -39,4 +39,10 @@ If you see **This device was unlinked**, remove the affected account from this d
 
 With **Wipe when unlinked** enabled under **Settings** > **Privacy & security**, this device starts deleting that account's data when it learns it has been unlinked. An offline device receives the change when it reconnects. If cleanup is incomplete, the account remains listed so you can finish removing it.
 
-If **Devices** says this device can no longer keep up, choose **Repair this device's link**. Repair removes the current link and keeps your local chats, messages, drafts and settings. The old link cannot be restored, even if you cancel. Follow the prompts to link again.
+If **Devices** says this device can no longer keep up, note that repairing removes the current link and the old link cannot be restored, even if you cancel; your local chats, messages, drafts and settings stay on this device. Choose **Repair this device's link**, then follow the prompts to link again.
+
+## Related
+
+- [Back up and recover your account](/docs/using/recovery/android)
+- [Privacy and security settings](/docs/using/privacy/android)
+- [Android settings](/docs/settings/android)

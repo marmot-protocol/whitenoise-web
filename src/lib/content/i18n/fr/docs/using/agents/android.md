@@ -56,4 +56,7 @@ Si un agent ne peut pas lire un fichier joint, White Noise affiche le nom de l�
 
 Les messages des agents utilisent la catégorie de notifications **Réponses des agents**. Dans une discussion directe avec un agent, sa réponse finale à une demande que vous avez envoyée utilise **Tâches terminées par les agents**. Vous pouvez ainsi être averti de la fin d’une tâche tout en gardant les autres messages des agents en mode silencieux. Un message qui vous mentionne utilise **Mentions**. Voir [Notifications](/docs/using/notifications/android).
 
-[Paramètres Android](/docs/settings/android)
+## Voir aussi
+
+- [Paramètres Android](/docs/settings/android)
+- [Arrêter un agent](/docs/agents/stop)

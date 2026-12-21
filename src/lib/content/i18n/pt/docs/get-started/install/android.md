@@ -102,7 +102,7 @@ Ao ver **Adicionar um perfil?**, escolha **Editar perfil** ou **Continuar sem pe
 
 Em seguida, aparece **Conversas neste dispositivo**. A tela informa se o White Noise encontrou sinais de que você já entrou nessa conta em outro dispositivo ou app. Nesse caso, você pode vincular este dispositivo depois de entrar para receber conversas dos outros dispositivos. Veja [Dispositivos vinculados](/docs/using/devices/android). Se o White Noise não conseguiu terminar a verificação, ele avisa que as conversas em outro app não aparecem aqui automaticamente. Confirme que entendeu para continuar.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuração da conta, etapa 5 de 6, Conversas neste dispositivo, explicando que as conversas do outro app continuam lá, com botões para confirmar e continuar ou ver Detalhes." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">A configuração explica que este dispositivo mantém suas próprias conversas quando a conta já tem chaves de mensagens de outro app ou dispositivo. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuração da conta, etapa 5 de 6, Conversas neste dispositivo, explicando que as conversas do outro app continuam lá, com botões para confirmar e continuar ou ver Detalhes." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Mostrado a partir da versão 2026.11.17: a configuração informa que as conversas de outro app não aparecem automaticamente; na versão 2026.12.18, você pode vincular este dispositivo depois. Selecione a imagem para ampliar.</figcaption></figure>
 
 Se não for possível alcançar um relay ou se for necessário um assinador, escolha **Tentar outro relay de descoberta** ou **Reconectar o app de assinatura**. Se a configuração parar, toque em **Retomar verificações**. Para parar, escolha **Cancelar configuração**.
 
@@ -119,7 +119,7 @@ Depois que você começa a usar o White Noise, aparece **Ajude a corrigir bugs m
 - **Compartilhar dados de uso**: quais recursos são usados e com que rapidez respondem.
 - **Compartilhar registros de diagnóstico**: registros de envio, recebimento e sincronização que ajudam a corrigir falhas na entrega.
 
-Não há botão de confirmação. Ao fechar o painel, o app salva suas escolhas. Sem nenhuma escolha, as duas opções ficam desativadas. Você pode mudar isso depois em **Configurações** > **Privacidade e segurança** > **Diagnóstico e melhorias**; veja [Privacidade](/docs/using/privacy/android#diagnostics).
+Não há botão de confirmação. Ao fechar o painel, o app salva suas escolhas. Sem nenhuma escolha, as duas opções ficam desativadas. Em uma instalação nova, o White Noise mantém os registros de diagnóstico locais por até 24 horas sem enviá-los até você responder, e ativar **Compartilhar registros de diagnóstico** pode enviar registros qualificados que já estejam no dispositivo (veja [Quando o White Noise pergunta pela primeira vez](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Você pode mudar isso depois em **Configurações** > **Privacidade e segurança** > **Diagnóstico e melhorias**; veja [Privacidade](/docs/using/privacy/android#diagnostics).
 
 ## Recuperar uma configuração inacabada
 

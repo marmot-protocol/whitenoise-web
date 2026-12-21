@@ -18,7 +18,7 @@ Se a pessoa for nova no White Noise, toque em **Convidar um amigo** e compartilh
 2. Para uma mensagem longa, toque em **Expandir campo de mensagem** ou arraste o campo para redimensioná-lo, e toque em **Recolher campo de mensagem** para deixá-lo pequeno de novo.
 3. Em grupos, mencione alguém escolhendo a pessoa no seletor de menções, onde cada entrada diz **Mencionar** *nome*.
 
-Para adicionar algo além de texto, toque em **Adicionar anexo**. O menu oferece **Câmara**, **Fotos e vídeos**, **Arquivos**, **Localização**, **Contato**, **Contacto do dispositivo** e **Criar enquete**. Para mídia, veja [Mídia e downloads](/docs/using/media/android). Os itens de localização e de contato compartilham esses dados com todos na conversa, então confira-os antes de enviar. **Localização** envia uma única vez o ponto marcado no mapa, como um link de mapa. O marcador começa na sua localização atual, e você pode movê-lo antes de enviar. Depois disso, o compartilhamento termina.
+Para adicionar algo além de texto, toque em **Adicionar anexo**. O menu oferece **Câmara**, **Fotos e vídeos**, **Arquivos**, **Pesquisar GIFs**, **Nota de voz**, **Ditar texto**, **Localização**, **Contato**, **Contacto do dispositivo** e **Criar enquete**. Para mídia, veja [Mídia e downloads](/docs/using/media/android). Os itens de localização e de contato compartilham esses dados com todos na conversa, então confira-os antes de enviar. **Localização** envia uma única vez o ponto marcado no mapa, como um link de mapa. O marcador começa na sua localização atual, e você pode movê-lo antes de enviar. Depois disso, o compartilhamento termina.
 
 **Ditar texto** transforma sua fala em texto que você pode revisar e depois **Colar** ou **Enviar**. Somente o texto vai para a conversa, e o serviço de fala que você escolher cuida do áudio. Para enviar áudio, mantenha pressionado o controle de voz, como descrito em Mídia e downloads. Veja [Ditar texto](/docs/settings/android/dictation) para a configuração do provedor e as opções de ditado.
 
@@ -78,9 +78,9 @@ Na primeira vez que você traduz, o White Noise avisa que o Offline Translator p
 2. Aguarde enquanto **A traduzir no dispositivo…** aparece; a tradução então substitui o texto original.
 3. Toque em **Traduzir** de novo para voltar ao original.
 
-Se o Offline Translator não estiver instalado, a conversa mostra **Instala Offline Translator para traduzir neste dispositivo.** Para instalá-lo, toque em **Instalar Offline Translator**, como descrito em [Traduzir mensagens](/docs/settings/android/translation) no guia de Configurações. Esse guia também explica o idioma de destino, **Traduzir mensagens automaticamente** e as opções por conversa **Padrão**, **Ativado** e **Desativado**.
+Se o Offline Translator não estiver instalado, a mensagem diz para instalá-lo; abra **Configurações > Voz e idioma > Traduzir** e toque em **Instalar Offline Translator**. Para o idioma de destino, **Traduzir mensagens automaticamente** e as opções por conversa **Padrão**, **Ativado** e **Desativado** em **Configurações da conversa**, veja [Traduzir mensagens](/docs/settings/android/translation) no guia de Configurações.
 
-Para traduzir o que você escreve, adicione o atalho **Traduzir** ao campo de mensagem. Uma linha **Será enviado** mostra a tradução à medida que ela é preparada, e o texto de apoio diz "A tradução aparece aqui". Nada é enviado até a tradução ficar pronta, e **Enviar** entrega a tradução. A tradução fica desativada enquanto você dita. Se o app não conseguir detectar o idioma, digite um pouco mais.
+Para traduzir o que você escreve, adicione o atalho **Traduzir** ao campo de mensagem. Uma linha **Será enviado** mostra a tradução à medida que ela é preparada, e o texto de apoio diz "A tradução aparece aqui". Nada é enviado até a tradução ficar pronta, e **Enviar** entrega a tradução. Se você ditar enquanto **Traduzir** estiver ativado, o texto ditado é traduzido quando o ditado termina. Se o app não conseguir detectar o idioma, digite um pouco mais.
 
 ## Criar uma enquete e votar nela
 
@@ -115,7 +115,7 @@ Mantenha pressionados alguns botões e linhas, como atalhos do campo de mensagem
 
 ### Mensagens longas
 
-As mensagens longas mostram **Ler mais**. Toque nele para mostrar a mensagem inteira na conversa. Para encurtá-la de novo, mantenha a mensagem pressionada e toque em **Mostrar menos**. Nos detalhes da conversa, a chave **Recolher mensagens longas** ("Mostrar uma prévia de mensagens longas nesta conversa.") controla isso por conversa. Ela vem ativada por padrão.
+As mensagens longas mostram **Ler mais**. Toque nele para mostrar a mensagem inteira na conversa. Para encurtá-la de novo, mantenha a mensagem pressionada e toque em **Mostrar menos**. Nos detalhes da conversa, **Configurações da conversa > Recolher mensagens longas** ("Mostrar uma prévia de mensagens longas nesta conversa.") controla isso por conversa, usando como padrão os **Padrões das conversas** do seu perfil e a configuração do dispositivo (ativada por padrão).
 
 ### Links Nostr
 

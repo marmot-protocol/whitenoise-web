@@ -18,7 +18,7 @@ Si la personne n’utilise pas encore White Noise, touchez **Inviter un ami** et
 2. Pour un long message, touchez **Agrandir le champ de message** ou faites glisser la zone de saisie pour la redimensionner, et touchez **Réduire le champ de message** pour la rétrécir de nouveau.
 3. Dans les groupes, mentionnez quelqu’un en le choisissant dans le sélecteur de mentions, où chaque entrée indique **Mentionner** *nom*.
 
-Pour ajouter autre chose que du texte, touchez **Ajouter une pièce jointe**. Le menu propose **Appareil photo**, **Photos et vidéos**, **Fichiers**, **Localisation**, **Contact**, **Contact de l’appareil** et **Créer un sondage**. Pour les médias, voir [Médias et téléchargements](/docs/using/media/android). Les éléments de localisation et de contact partagent ces informations avec tout le monde dans la discussion ; vérifiez-les donc avant d’envoyer. **Localisation** envoie une seule fois l’emplacement épinglé sur la carte, sous forme de lien cartographique. Le repère part de votre position actuelle, et vous pouvez le déplacer avant l’envoi. Le partage s’arrête ensuite.
+Pour ajouter autre chose que du texte, touchez **Ajouter une pièce jointe**. Le menu propose **Appareil photo**, **Photos et vidéos**, **Fichiers**, **Rechercher des GIF**, **Note vocale**, **Dicter du texte**, **Localisation**, **Contact**, **Contact de l’appareil** et **Créer un sondage**. Pour les médias, voir [Médias et téléchargements](/docs/using/media/android). Les éléments de localisation et de contact partagent ces informations avec tout le monde dans la discussion ; vérifiez-les donc avant d’envoyer. **Localisation** envoie une seule fois l’emplacement épinglé sur la carte, sous forme de lien cartographique. Le repère part de votre position actuelle, et vous pouvez le déplacer avant l’envoi. Le partage s’arrête ensuite.
 
 **Dicter du texte** transforme votre voix en texte que vous pouvez relire puis **Coller** ou **Envoyer**. Seul le texte arrive dans la discussion, et le service vocal que vous choisissez traite l’audio. Pour envoyer de l’audio, maintenez plutôt la commande vocale, comme décrit dans Médias et téléchargements. Voir [Dicter du texte](/docs/settings/android/dictation) pour la configuration du fournisseur et les options de dictée.
 
@@ -78,9 +78,9 @@ La première fois que vous traduisez, White Noise vous avertit qu’Offline Tran
 2. Patientez pendant que **Traduction sur l’appareil…** s’affiche ; la traduction remplace ensuite le texte d’origine.
 3. Touchez de nouveau **Traduire** pour revenir à l’original.
 
-Si Offline Translator est absent, la discussion affiche **Installez Offline Translator pour traduire sur cet appareil.** Pour l’installer, touchez **Installer Offline Translator** comme indiqué dans [Traduire les messages](/docs/settings/android/translation) dans le guide des paramètres. Ce guide présente aussi la langue cible, **Traduire automatiquement les messages** et les choix par discussion **Par défaut**, **Activé** et **Désactivé**.
+Si Offline Translator est absent, le message indique de l’installer ; ouvrez **Paramètres > Voix et langue > Traduire** et touchez **Installer Offline Translator**. Pour la langue cible, **Traduire automatiquement les messages** et les choix par discussion **Par défaut**, **Activé** et **Désactivé** sous **Paramètres de la discussion**, voir [Traduire les messages](/docs/settings/android/translation) dans le guide des paramètres.
 
-Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone de saisie. Une ligne **Sera envoyé** montre la traduction au fur et à mesure de sa préparation, et l’indication de champ affiche « La traduction s'affiche ici ». Rien n’est envoyé tant que la traduction n’est pas prête, et **Envoyer** envoie la traduction. La traduction est désactivée pendant la dictée. Si l’application ne détecte pas la langue, écrivez un peu plus.
+Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone de saisie. Une ligne **Sera envoyé** montre la traduction au fur et à mesure de sa préparation, et l’indication de champ affiche « La traduction s'affiche ici ». Rien n’est envoyé tant que la traduction n’est pas prête, et **Envoyer** envoie la traduction. Si vous dictez pendant que **Traduire** est activé, le texte dicté est traduit à la fin de la dictée. Si l’application ne détecte pas la langue, écrivez un peu plus.
 
 ## Créer un sondage et y voter
 
@@ -115,7 +115,7 @@ Maintenez appuyés certains boutons et lignes, comme les raccourcis de la zone d
 
 ### Longs messages
 
-Les longs messages affichent **Lire plus**. Touchez-le pour afficher le message entier dans la discussion. Pour n’en afficher de nouveau qu’un aperçu, maintenez appuyé le message et touchez **Afficher moins**. Dans les détails de la discussion, l’interrupteur **Réduire les longs messages** (« Afficher un aperçu des longs messages dans cette discussion. ») contrôle cela pour chaque discussion. Il est activé par défaut.
+Les longs messages affichent **Lire plus**. Touchez-le pour afficher le message entier dans la discussion. Pour n’en afficher de nouveau qu’un aperçu, maintenez appuyé le message et touchez **Afficher moins**. Dans les détails de la discussion, **Paramètres de la discussion > Réduire les longs messages** (« Afficher un aperçu des longs messages dans cette discussion. ») contrôle cela pour chaque discussion, en suivant par défaut **Valeurs par défaut des discussions** de votre profil et le réglage de l’appareil (activé par défaut).
 
 ### Liens Nostr
 

@@ -103,7 +103,7 @@ Bir profil kararı (**Profil eklensin mi?**) **Profili düzenle** veya **Profil 
 Sırada **Bu cihazdaki sohbetler** gelir. White Noise, bu hesapta daha önce başka bir cihazda veya başka bir uygulamada oturum açtığınıza dair bir iz bulup bulmadığını bildirir. Böyle bir iz bulduysa oturum açtıktan sonra diğer cihazlarınızdaki sohbetleri almak için bu cihazı bağlayabilirsiniz. [Bağlı cihazlar](/docs/using/devices/android) sayfasına bakın. Denetimi tamamlayamadıysa başka bir uygulamadaki sohbetlerin burada kendiliğinden görünmeyeceğini bildirir. Devam etmek için anladığınızı onaylayın.
 
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Hesap kurulumu 6 aşamanın 5.si, Bu cihazdaki sohbetler, diğer uygulamadaki sohbetlerin orada kaldığını açıklıyor; onaylayıp devam etmek veya Ayrıntılar'ı görmek için düğmeler var." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Kurulum, hesapta başka bir uygulamadan veya cihazdan mesajlaşma anahtarları zaten varsa bu cihazın kendi sohbetlerini tuttuğunu açıklar. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Hesap kurulumu 6 aşamanın 5.si, Bu cihazdaki sohbetler, diğer uygulamadaki sohbetlerin orada kaldığını açıklıyor; onaylayıp devam etmek veya Ayrıntılar'ı görmek için düğmeler var." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">2026.11.17 sürümünden görünüm: kurulum başka bir uygulamadaki sohbetlerin kendiliğinden görünmeyeceğini belirtir; 2026.12.18 sürümünde bu cihazı daha sonra bağlayabilirsiniz. Büyütmek için görsele dokunun.</figcaption></figure>
 
 Bir röleye ulaşılamıyorsa veya bir imzalayıcı gerekiyorsa **Başka bir keşif rölesi dene**'yi veya **İmza uygulamasını yeniden bağla**'yı seçin. Kurulum durursa **Kontrollere devam et**'e dokunun. Durdurmak için **Kurulumu iptal et**'i seçin.
 
@@ -120,7 +120,7 @@ White Noise’u kullanmaya başladıktan sonra sohbet listesinde **Hataları dah
 - **Kullanım verilerini paylaş**: hangi özelliklerin kullanıldığı ve ne kadar hızlı yanıt verdiği.
 - **Tanılama günlüklerini paylaş**: teslim sorunlarını gidermeye yardımcı olan gönderme, alma ve eşitleme kayıtları.
 
-Onay düğmesi yoktur. Sayfayı kapatmak seçiminizi kaydeder; seçim yapmadan kapatırsanız ikisi de kapalı olarak kaydedilir. Bunu daha sonra **Ayarlar** > **Gizlilik ve güvenlik** > **Tanılama ve iyileştirmeler** bölümünden değiştirebilirsiniz; [Gizlilik](/docs/using/privacy/android#diagnostics) sayfasına bakın.
+Onay düğmesi yoktur. Sayfayı kapatmak seçiminizi kaydeder; seçim yapmadan kapatırsanız ikisi de kapalı olarak kaydedilir. Yeni bir kurulumda White Noise, siz yanıtlayana kadar yerel tanılama günlüklerini yüklemeden en fazla 24 saat saklar ve **Tanılama günlüklerini paylaş** seçeneğini açmak cihazda zaten bulunan uygun günlükleri yükleyebilir (bkz. [White Noise ilk kez sorduğunda](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Bunu daha sonra **Ayarlar** > **Gizlilik ve güvenlik** > **Tanılama ve iyileştirmeler** bölümünden değiştirebilirsiniz; [Gizlilik](/docs/using/privacy/android#diagnostics) sayfasına bakın.
 
 ## Yarım kalmış bir kurulumu kurtarın
 

@@ -52,7 +52,7 @@ Tippe in **Einstellungen** auf **Profil hinzufügen**, wenn auf diesem Gerät ei
 
 Wenn das Erstellen der Identität oder die Anmeldung mit Amber fehlschlägt, beginne den Schritt erneut. Wenn Amber um Genehmigung bittet, genehmige die Anfrage, damit die Anmeldung abgeschlossen werden kann.
 
-**Abmelden** findest du unten in den **Einstellungen** und unter **Einstellungen** > **Profil** > **Profilschlüssel**. Beim Abmelden bleiben deine Gruppen, dein Verlauf und deine Entwürfe auf diesem Gerät. Zu Schlüsseln, zum Abmelden und dazu, was **Abmelden & löschen** entfernt, siehe [Schlüssel wiederherstellen und sichern](/docs/using/recovery/android) und [Identitätseinstellungen](/docs/settings/identity).
+**Abmelden** findest du unten in den **Einstellungen** und unter **Einstellungen** > **Profil** > **Profilschlüssel**. Beim Abmelden bleiben deine Gruppen, dein Verlauf und deine Textentwürfe auf diesem Gerät; ungesendete Sprachnachrichten werden gelöscht. Zu Schlüsseln, zum Abmelden und dazu, was **Abmelden & löschen** entfernt, siehe [Schlüssel wiederherstellen und sichern](/docs/using/recovery/android) und [Identitätseinstellungen](/docs/settings/identity).
 
 ## Häufige Probleme beheben
 

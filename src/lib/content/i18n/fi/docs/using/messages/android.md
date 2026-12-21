@@ -4,7 +4,7 @@ Tällä sivulla aloitat keskusteluja ja lähetät viestejä sekä käsittelet mi
 
 ## Aloita keskustelu
 
-<figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Uusi viesti -näkymä, jossa Nimi tai npub on korostettu Uusi ryhmä, Yhdistä QR-koodilla, Kutsu ystävä ja Puhu agentillesi -toimintojen yläpuolella." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Hae kentässä Nimi tai npub tai aloita ryhmä, yhdistä QR-koodilla, kutsu ystävä tai puhu agentillesi. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Uusi viesti -näkymä, jossa Nimi tai npub on korostettu Uusi ryhmä, Yhdistä QR-koodilla, Kutsu ystävä ja Keskustele agenttisi kanssa -toimintojen yläpuolella." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Hae kentässä Nimi tai npub tai aloita ryhmä, yhdistä QR-koodilla, kutsu ystävä tai keskustele agenttisi kanssa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 1. Napauta **Uusi viesti** avataksesi näkymän, jossa valitset, kenelle haluat puhua.
 2. Hae kentässä **Nimi tai npub**, joka hyväksyy npubin, profiililinkin tai heksadesimaalisen julkisen avaimen, tai napauta **Yhdistä QR-koodilla** skannataksesi jonkun koodin.
@@ -18,7 +18,7 @@ Jos henkilö on uusi White Noisessa, napauta **Kutsu ystävä** ja jaa kutsu, jo
 2. Pitkää viestiä varten napauta **Laajenna viestikenttä** tai vedä viestikenttää muuttaaksesi sen kokoa, ja napauta **Pienennä viestikenttä** pienentääksesi sen takaisin.
 3. Ryhmissä voit mainita jonkun valitsemalla hänet mainintavalitsimesta, jossa jokainen kohta on muotoa **Mainitse** *nimi*.
 
-Jos haluat lisätä jotakin muuta kuin tekstiä, napauta **Lisää liite**. Valikossa on **Kamera**, **Kuvat ja videot**, **Tiedostot**, **Sijainti**, **Yhteystieto**, **Laitteen yhteystieto** ja **Luo kysely**. Mediasta katso [Media ja lataukset](/docs/using/media/android). Sijainti- ja yhteystietokohteet jakavat nämä tiedot kaikille keskustelun jäsenille, joten tarkista ne ennen lähettämistä. **Sijainti** lähettää kartalle asetetun kohdan kerran karttalinkkinä. Merkki on aluksi nykyisen sijaintisi kohdalla, ja voit siirtää sitä ennen lähettämistä. Sen jälkeen jakaminen päättyy.
+Jos haluat lisätä jotakin muuta kuin tekstiä, napauta **Lisää liite**. Valikossa on **Kamera**, **Kuvat ja videot**, **Tiedostot**, **Hae GIFejä**, **Ääniviesti**, **Sanele tekstiä**, **Sijainti**, **Yhteystieto**, **Laitteen yhteystieto** ja **Luo kysely**. Mediasta katso [Media ja lataukset](/docs/using/media/android). Sijainti- ja yhteystietokohteet jakavat nämä tiedot kaikille keskustelun jäsenille, joten tarkista ne ennen lähettämistä. **Sijainti** lähettää kartalle asetetun kohdan kerran karttalinkkinä. Merkki on aluksi nykyisen sijaintisi kohdalla, ja voit siirtää sitä ennen lähettämistä. Sen jälkeen jakaminen päättyy.
 
 **Sanele tekstiä** muuttaa puheesi tekstiksi, jonka voit tarkistaa ja sitten joko liittää painikkeella **Liitä** tai lähettää painikkeella **Lähetä**. Keskusteluun menee vain teksti, ja valitsemasi puhepalvelu käsittelee äänen. Jos haluat lähettää ääntä, pidä sen sijaan painettuna äänisäädintä, kuten kohdassa Media ja lataukset kuvataan. Palveluntarjoajan määrityksistä ja sanelun asetuksista katso [Sanele tekstiä](/docs/settings/android/dictation).
 
@@ -78,9 +78,9 @@ Ensimmäisellä käännöskerralla White Noise varoittaa, että Offline Translat
 2. Odota, kun **Käännetään laitteella…** näkyy, ja käännös korvaa sitten alkuperäisen tekstin.
 3. Napauta **Käännä** uudelleen palataksesi alkuperäiseen.
 
-Jos Offline Translator puuttuu, keskustelussa näkyy **Asenna Offline Translator, jotta voit kääntää tällä laitteella.** Asenna se napauttamalla **Asenna Offline Translator** Asetukset-oppaan kohdan [Käännä viestejä](/docs/settings/android/translation) ohjeiden mukaisesti. Sama opas kertoo myös kohdekielestä, **Käännä viestit automaattisesti** -asetuksesta ja keskustelukohtaisista valinnoista **Oletus**, **Päällä** ja **Pois**.
+Jos Offline Translator puuttuu, viesti kehottaa asentamaan sen; avaa **Asetukset > Ääni ja kieli > Käännä** ja napauta **Asenna Offline Translator**. Kohdekieltä, **Käännä viestit automaattisesti** -asetusta ja kohdan **Keskustelun asetukset** keskustelukohtaisia valintoja **Oletus**, **Päällä** ja **Pois** koskevat tiedot löytyvät Asetukset-oppaan kohdasta [Viestien kääntäminen](/docs/settings/android/translation).
 
-Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto viestikenttään. **Lähetetään**-rivi näyttää käännöksen sitä valmisteltaessa, ja paikkamerkki on ”Käännös näkyy tässä”. Mitään ei lähetetä, ennen kuin käännös on valmis, ja **Lähetä** toimittaa käännöksen. Käännös on pois päältä sanelun aikana. Jos sovellus ei tunnista kieltä, kirjoita hieman lisää.
+Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto viestikenttään. **Lähetetään**-rivi näyttää käännöksen sitä valmisteltaessa, ja paikkamerkki on ”Käännös näkyy tässä”. Mitään ei lähetetä, ennen kuin käännös on valmis, ja **Lähetä** toimittaa käännöksen. Jos sanelet, kun **Käännä** on käytössä, saneltu teksti käännetään sanelun päätyttyä. Jos sovellus ei tunnista kieltä, kirjoita hieman lisää.
 
 ## Luo kysely ja äänestä siinä
 
@@ -115,7 +115,7 @@ Kosketa joitakin painikkeita ja rivejä pitkään, kuten viestikentän pikatoimi
 
 ### Pitkät viestit
 
-Pitkissä viesteissä näkyy **Lue lisää**. Napauta sitä näyttääksesi koko viestin keskustelussa. Voit lyhentää sen uudelleen koskettamalla viestiä pitkään ja napauttamalla **Näytä vähemmän**. Keskustelun tiedoissa **Tiivistä pitkät viestit** -kytkin (”Näytä pitkistä viesteistä esikatselu tässä keskustelussa.”) ohjaa tätä keskustelukohtaisesti. Se on oletuksena päällä.
+Pitkissä viesteissä näkyy **Lue lisää**. Napauta sitä näyttääksesi koko viestin keskustelussa. Voit lyhentää sen uudelleen koskettamalla viestiä pitkään ja napauttamalla **Näytä vähemmän**. Keskustelun tiedoissa **Keskustelun asetukset > Tiivistä pitkät viestit** (”Näytä pitkistä viesteistä esikatselu tässä keskustelussa.”) ohjaa tätä keskustelukohtaisesti noudattaen oletuksena profiilisi kohtaa **Keskustelujen oletukset** ja laitteen asetusta (oletuksena päällä).
 
 ### Nostr-linkit
 

@@ -19,7 +19,8 @@ Requer iOS 18 ou mais recente. Baixe na App Store; veja [Download](/download).
 
 Requer Android 11 ou mais recente. Baixe na Zapstore (recomendado), no Google Play ou no GitHub; veja [Download](/download).
 
-- Código-fonte revisado: versão 2026.12.18, compilação 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
+- Última versão pública: `android-v2026.11.17`.
+- Código-fonte revisado: versão 2026.12.18, compilação 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Os controles documentados a partir do código-fonte revisado podem ser mais recentes do que a última versão pública até a publicação da versão 2026.12.18.
 - Evidência: revisão do código-fonte. As capturas em inglês foram feitas ao percorrer o app em um dispositivo com a compilação de prévia da CI do [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), código-fonte `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37 e dados de teste sintéticos. Essa compilação é anterior à versão 2026.11.17. Algumas telas mudaram desde então. Quando uma captura difere do app, o texto do guia segue o código-fonte revisado.
 - Verificações pendentes: testes completos de entrega.
 
@@ -48,7 +49,7 @@ O guia de configuração atual no site lista Mac e Linux. O suporte ao Windows �
 - As capturas de um dispositivo usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo desse teste. As demais ilustrações usam imagens de referência da interface registradas no repositório do projeto Android na versão 2026.11.17. Elas mostram os controles sem afirmar que os recursos foram usados em um dispositivo.
 - Os guias foram verificados com essas fontes e continuam sem teste de ponta a ponta em cada versão.
 - Versões diferentes do app e clientes diferentes continuam sem teste em conjunto como um todo.
-- No Android, vincule seus dispositivos para usar a mesma conta em todos eles. Os dispositivos podem entrar em conversas compatíveis e compartilhar mensagens anteriores. Veja [Dispositivos vinculados](/docs/using/devices/android).
+- No Android, vincule seus dispositivos para usar a mesma conta em todos eles; em conversas compatíveis, os dispositivos podem entrar e compartilhar mensagens anteriores (veja [Dispositivos vinculados](/docs/using/devices/android)). A sincronização entre vários dispositivos em outras plataformas depende da versão de referência de cada plataforma.
 - Os conectores de agentes rodam no seu computador Mac ou Linux, separados do app de celular.
 
 Para o código-fonte do MDK fixado, a toolchain do Rust e o resultado do teste focado, veja [Início rápido da compilação](/docs/build/quickstart).

@@ -94,7 +94,7 @@ GIF 搜尋會透過 GIPHY 進行。請先閱讀[分享前須知](#before-you-sha
 
 開啟對話詳情，找到**聊天中的共享內容**。這裡只會顯示這個聊天分享過的類別，包括**照片與影片**、**連結**、**文件**和**語音**。照片和影片可以用**全部**、**圖片**或**影片**篩選。
 
-<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="聊天中的共享內容分類：照片與影片、連結、文件和語音。" loading="lazy" width="360" height="355" /></a><figcaption class="type-small">從對話詳細資料開啟共享內容分類。有連結時才會顯示連結。點按圖片可放大。</figcaption></figure>
+<figure><a href="/docs/android/shared-media-entry.svg"><img src="/docs/android/shared-media-entry.svg" alt="聊天中的共享內容分類：照片與影片、連結、文件和語音。" loading="lazy" width="360" height="355" /></a><figcaption class="type-small">從對話詳細資料開啟共享內容分類。這裡只會顯示這個聊天分享過的類別。點按圖片可放大。</figcaption></figure>
 
 只會顯示此聊天中已載入的訊息。需要時請使用 **載入更多** 瀏覽較舊的附件，載入失敗後請使用 **重試**。部分結果或載入中的結果表示可能還有更多歷史記錄，而 **已到本機附件記錄結尾** 表示這台裝置上沒有更多內容了。開啟項目即可檢視或播放，或點按 **前往訊息** 跳到該則訊息。開啟外部連結會連線到該網站。
 

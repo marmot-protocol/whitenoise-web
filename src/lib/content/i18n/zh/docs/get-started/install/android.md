@@ -102,7 +102,7 @@ White Noise for Android 需要 Android 11 或更高版本。安装之后，你�
 
 接下来是**此设备上的聊天**。这里会说明 White Noise 是否发现你曾在其他设备或应用中登录此账号的迹象。如果发现了，你可以在登录后关联此设备，获取其他设备上的聊天。参阅[已关联设备](/docs/using/devices/android)。如果无法完成检查，White Noise 会提示你，其他应用中的聊天不会自动出现在这里。请确认了解此信息，然后继续。
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="账号设置第 5 阶段（共 6 阶段）：此设备上的聊天，说明其他应用中的聊天会留在原处，并提供用于确认并继续或查看“详情”的按钮。" loading="lazy" width="360" height="500" /></a><figcaption class="type-small">当账号已有来自其他应用或设备的消息密钥时，设置会说明此设备保留自己独立的聊天。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="账号设置第 5 阶段（共 6 阶段）：此设备上的聊天，说明其他应用中的聊天会留在原处，并提供用于确认并继续或查看“详情”的按钮。" loading="lazy" width="360" height="500" /></a><figcaption class="type-small">图示为 2026.11.17 版本：设置会说明来自其他应用的聊天不会自动出现；在 2026.12.18 中，你可以在之后关联此设备。点选图片可放大。</figcaption></figure>
 
 如果无法连接某个中继器，或需要签名应用，请选择**尝试其他发现中继器**或**重新连接签名应用**。如果设置中途停止，请点按**继续检查**。如需停止，请选择**取消设置**。
 
@@ -119,7 +119,7 @@ White Noise for Android 需要 Android 11 或更高版本。安装之后，你�
 - **分享使用情况**：使用了哪些功能，以及这些功能的响应速度。
 - **分享诊断日志**：发送、接收和同步记录，有助于修复消息传递问题。
 
-这里没有确认按钮。关闭该面板即保存你的选择；如果没有做出选择就关闭，两项都会保存为关闭。你之后可以在**设置** > **隐私与安全** > **诊断与改进**中更改；参阅[隐私](/docs/using/privacy/android#diagnostics)。
+这里没有确认按钮。关闭该面板即保存你的选择；如果没有做出选择就关闭，两项都会保存为关闭。新安装的 White Noise 会在本地保留诊断日志最长 24 小时，在你回应前不会上传；开启**分享诊断日志**可能会上传设备上符合条件的已有日志（参阅[White Noise 何时首次询问](/docs/settings/android/diagnostics#when-white-noise-first-asks)）。你之后可以在**设置** > **隐私与安全** > **诊断与改进**中更改；参阅[隐私](/docs/using/privacy/android#diagnostics)。
 
 ## 恢复未完成的设置
 

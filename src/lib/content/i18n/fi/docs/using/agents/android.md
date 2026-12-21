@@ -56,4 +56,7 @@ Jos agentti ei pysty lukemaan liittämääsi tiedostoa, viestikenttä kertoo enn
 
 Agenttien viestit kuuluvat ilmoitusluokkaan **Agenttien vastaukset**. Kahdenkeskisessä keskustelussa agentin lopullinen vastaus lähettämääsi pyyntöön kuuluu luokkaan **Agenttien valmistuneet tehtävät**. Voit siis saada ilmoituksen valmistuneesta työstä ja pitää muut agentin viestit hiljaisina. Viesti, jossa sinut mainitaan, kuuluu luokkaan **Maininnat**. Katso [Ilmoitukset](/docs/using/notifications/android).
 
-[Androidin asetukset](/docs/settings/android)
+## Aiheeseen liittyvää
+
+- [Androidin asetukset](/docs/settings/android)
+- [Pysäytä agentti](/docs/agents/stop)

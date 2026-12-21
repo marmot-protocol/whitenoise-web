@@ -29,7 +29,7 @@ Quita los dispositivos vinculados que no reconozcas. Si usas una aplicación de 
 
 ## Quita un dispositivo
 
-En **Configuración** > **Perfil** > **Dispositivos**, selecciona el dispositivo y elige **Eliminar dispositivo**. White Noise desvincula el dispositivo y cierra allí la sesión de la cuenta. Tus otros dispositivos intentan quitarlo de los chats. Si la lista aún muestra chats en los que sigue el dispositivo que quitaste, pide a quienes los administran que lo quiten.
+En **Configuración** > **Perfil** > **Dispositivos**, selecciona el dispositivo y elige **Eliminar dispositivo**. White Noise desvincula el dispositivo y cierra allí la sesión de la cuenta. Si **Borrar al desvincular** está activado en ese dispositivo, elimina los chats, los archivos multimedia y las claves de esa cuenta en cuanto recibe el aviso de desvinculación. Tus otros dispositivos intentan quitarlo de los chats. Si la lista aún muestra chats en los que sigue el dispositivo que quitaste, pide a quienes los administran que lo quiten.
 
 Si pierdes el dispositivo o te lo roban, quien lo tenga aún podría tener una copia de tu clave privada.
 
@@ -39,4 +39,10 @@ Si ves **Este dispositivo fue desvinculado**, quita la cuenta afectada de este d
 
 Con **Borrar al desvincular** activado en **Configuración** > **Privacidad y seguridad**, este dispositivo empieza a borrar los datos de esa cuenta al recibir el aviso de desvinculación. Si está sin conexión, recibe el cambio cuando se vuelve a conectar. Si el borrado queda incompleto, la cuenta sigue en la lista para que puedas terminar de quitarla.
 
-Si **Dispositivos** indica que este dispositivo ya no puede mantenerse al día, elige **Reparar el vínculo de este dispositivo**. La reparación quita el vínculo actual y conserva los chats, los mensajes, los borradores y los ajustes locales. No se puede restaurar el vínculo anterior, aunque canceles. Sigue las instrucciones para volver a vincularlo.
+Si **Dispositivos** indica que este dispositivo ya no puede mantenerse al día, ten en cuenta que la reparación quita el vínculo actual y no se puede restaurar el vínculo anterior, aunque canceles; tus chats, mensajes, borradores y ajustes locales permanecen en este dispositivo. Elige **Reparar el vínculo de este dispositivo** y luego sigue las instrucciones para volver a vincularlo.
+
+## Relacionado
+
+- [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/android)
+- [Ajustes de privacidad y seguridad](/docs/using/privacy/android)
+- [Configuración de Android](/docs/settings/android)

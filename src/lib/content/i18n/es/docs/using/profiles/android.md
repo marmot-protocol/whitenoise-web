@@ -52,7 +52,7 @@ En **Configuración**, toca **Añadir perfil** si el dispositivo tiene un perfil
 
 Si falla la creación de la identidad o el inicio de sesión con Amber, empieza el paso de nuevo. Cuando Amber pida aprobación, aprueba la solicitud para que el inicio de sesión pueda terminar.
 
-**Cerrar sesión** está en la parte inferior de **Configuración** y en **Configuración** > **Perfil** > **Claves del perfil**. Cerrar sesión conserva tus grupos, el historial y los borradores en este dispositivo. Para saber más sobre las claves, el cierre de sesión y lo que elimina **Cerrar sesión y borrar**, consulta [Recupera y respalda tus claves](/docs/using/recovery/android) y [Ajustes de identidad](/docs/settings/identity).
+**Cerrar sesión** está en la parte inferior de **Configuración** y en **Configuración** > **Perfil** > **Claves del perfil**. Cerrar sesión conserva tus grupos, el historial y los borradores de texto en este dispositivo; los mensajes de voz sin enviar se eliminan. Para saber más sobre las claves, el cierre de sesión y lo que elimina **Cerrar sesión y borrar**, consulta [Recupera y respalda tus claves](/docs/using/recovery/android) y [Ajustes de identidad](/docs/settings/identity).
 
 ## Soluciona problemas comunes
 

@@ -4,7 +4,7 @@ Questi controlli limitano ciò che altre persone e altre app possono vedere sul 
 
 ## Protezione del dispositivo
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Impostazioni di Privacy e sicurezza con protezione del dispositivo, persone bloccate e messaggi effimeri predefiniti." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">La protezione del dispositivo comprende la sicurezza dello schermo, la tastiera in incognito e l'autenticazione del dispositivo, che richiede prima un blocco schermo. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Impostazioni di Privacy e sicurezza con protezione del dispositivo, persone bloccate e messaggi effimeri predefiniti." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Mostrato dalla versione 2026.11.17: La protezione del dispositivo comprende la sicurezza dello schermo, la tastiera in incognito e l'autenticazione del dispositivo; la versione 2026.12.18 aggiunge Cancella quando scollegato e nasconde Persone bloccate quando l'elenco è vuoto. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 - **Sicurezza dello schermo** blocca gli screenshot e nasconde White Noise dall'anteprima nell'elenco delle app recenti di Android. Disattivala se vuoi consentire gli screenshot. È un'impostazione del dispositivo.
 - **Tastiera in incognito** chiede alla tastiera di non apprendere da ciò che scrivi in White Noise. La tastiera potrebbe ignorare la richiesta. L’impostazione vale per il dispositivo.

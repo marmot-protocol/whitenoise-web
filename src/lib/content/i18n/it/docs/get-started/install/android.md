@@ -102,7 +102,7 @@ Alla domanda **Aggiungere un profilo?** puoi scegliere **Aggiungi profilo** o **
 
 Poi viene **Chat su questo dispositivo**. Qui White Noise indica se ha trovato tracce di un accesso precedente all’account su un altro dispositivo o in un’altra app. Se le ha trovate, dopo l’accesso puoi collegare questo dispositivo per ricevere le chat dagli altri dispositivi. Vedi [Dispositivi collegati](/docs/using/devices/android). Se non ha potuto completare la verifica, ti avvisa che le chat di un’altra app non compariranno qui automaticamente. Conferma di aver capito per continuare.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configurazione dell'account, fase 5 di 6, Chat su questo dispositivo, che spiega che le chat nell'altra app restano lì, con pulsanti per confermare e continuare o vedere i Dettagli." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">La configurazione spiega che questo dispositivo mantiene le proprie chat quando l'account ha già chiavi di messaggistica di un'altra app o di un altro dispositivo. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configurazione dell'account, fase 5 di 6, Chat su questo dispositivo, che spiega che le chat nell'altra app restano lì, con pulsanti per confermare e continuare o vedere i Dettagli." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Mostrato dalla versione 2026.11.17: la configurazione avvisa che le chat di un'altra app non compaiono automaticamente; nella versione 2026.12.18 puoi collegare questo dispositivo subito dopo. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 Se un relay non è raggiungibile o serve un’app di firma, scegli **Prova un altro relay di ricerca** o **Riconnetti Amber**. Se la configurazione si ferma, tocca **Riprendi le verifiche**. Per fermarla, scegli **Annulla la configurazione**.
 
@@ -119,7 +119,7 @@ Dopo che inizi a usare White Noise, nell’elenco delle chat compare **Aiutaci a
 - **Condividi dati di utilizzo**: quali funzioni vengono usate e quanto rapidamente rispondono.
 - **Condividi log diagnostici**: registri di invio, ricezione e sincronizzazione che aiutano a risolvere i problemi di consegna.
 
-Non c'è un pulsante di conferma. Quando chiudi il pannello, l'app salva le tue scelte. Se non hai scelto nulla, entrambe le opzioni restano disattivate. Puoi cambiare questa scelta più tardi in **Impostazioni** > **Privacy e sicurezza** > **Diagnostica e miglioramenti**; consulta [Privacy](/docs/using/privacy/android#diagnostics).
+Non c'è un pulsante di conferma. Quando chiudi il pannello, l'app salva le tue scelte. Se non hai scelto nulla, entrambe le opzioni restano disattivate. Dopo una nuova installazione, White Noise conserva i log diagnostici locali per un massimo di 24 ore senza caricarli finché non rispondi, e attivare **Condividi log diagnostici** può caricare anche i log idonei già presenti sul dispositivo (vedi [Quando White Noise te lo chiede per la prima volta](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Puoi cambiare questa scelta più tardi in **Impostazioni** > **Privacy e sicurezza** > **Diagnostica e miglioramenti**; consulta [Privacy](/docs/using/privacy/android#diagnostics).
 
 ## Recupera una configurazione non terminata
 

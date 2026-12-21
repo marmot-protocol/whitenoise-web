@@ -24,11 +24,11 @@ Bir uygulama mağazası dışında yüklenen yapılarda **Uygulama güncellemele
 
 ### Oturumu kapatın
 
-Oturumu kapatmak; gruplarınızı, mesaj geçmişinizi ve taslaklarınızı bu cihazda tutar. **Oturumu kapat & sil** farklıdır. Bu profilin mesajlarını ve grup şifreleme verilerini kalıcı olarak siler ve anahtarını bu cihazdan kaldırır. Ayrıca davet anahtarlarını rölelerden kaldırır. Önce özel anahtarınızı yedekleyin. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity).
+Oturumu kapatmak; gruplarınızı, mesaj geçmişinizi ve metin taslaklarınızı bu cihazda tutar. Gönderilmemiş sesli mesajlar silinir. **Oturumu kapat & sil** farklıdır. Bu profilin mesajlarını ve grup şifreleme verilerini kalıcı olarak siler ve anahtarını bu cihazdan kaldırır. Ayrıca davet anahtarlarını rölelerden kaldırır. Önce özel anahtarınızı yedekleyin. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity).
 
 ## Profil
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Profil, Profil Anahtarları ve Ağ röleleri içeren Profil ayarları." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Profil; Profil, Profil Anahtarları ve Ağ röleleri içerir. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Profil, Profil Anahtarları ve Ağ röleleri içeren Profil ayarları." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">2026.11.17 sürümünden görünüm: Profil; Profil, Profil Anahtarları ve Ağ röleleri içerir; 2026.12.18 sürümü Cihazlar ve Sohbet varsayılanları öğelerini ekler. Büyütmek için görsele dokunun.</figcaption></figure>
 
 **Profil** bölümünde **Profil**, **Profil anahtarları**, **Ağ röleleri**, **Cihazlar** ve **Sohbet varsayılanları** bulunur.
 
@@ -51,7 +51,7 @@ Adınızı, resminizi ve diğer profil ayrıntılarını düzenleyin. Bkz. [Prof
 
 ### Profil anahtarları
 
-**Profil anahtarları**, açık ve özel anahtarlarınızı hesap oturumu durumuyla birlikte gösterir. Aşağıdaki özel anahtar satırları yalnızca kendi anahtarıyla imza atan bir profil için görünür. Amber ile oturum açmış bir profil, anahtarını Amber'da tutar.
+**Profil anahtarları**, açık ve özel anahtarlarınızı hesap oturumu durumuyla birlikte gösterir. Aşağıdaki özel anahtar satırları yalnızca kendi anahtarıyla imza atan bir profil için görünür; anahtarı görüntülemek, kopyalamak veya dışa aktarmak, ayarlıysa cihaz ekran kilidinizi veya biyometrik onay ister. Amber veya uzak imzalama uygulamasıyla oturum açmış bir profil, anahtarını o imzalama uygulamasında tutar.
 
 - **Özel anahtarı kopyala** anahtarı panoya kopyalar. Panoyu okuyabilen her uygulama anahtarı görebilir. White Noise anahtarı yaklaşık 60 saniye sonra panodan temizler. Android temizlemeyi geciktirebilir.
 - **Şifrelenmiş özel anahtarı dışa aktar** ve **nsec dışa aktar** bir yedek kaydeder. Düz metin dışa aktarma önce bir uyarı gösterir; çünkü anahtara sahip olan herkes hesabınızı denetler.
@@ -97,7 +97,7 @@ Bu ekran, profilinizin bilgileri nerede yayımladığını ve davetleri nerede a
 
 **Sohbet başlığı kısayolları**, her sohbetin üst kısmında sohbet adının yanına düğmeler ekler. Başlangıçta hiçbiri açık değildir. **Sohbette ara**, **Sessize al / sesi aç**, **Mesajları sesli oku**, **Kaybolan mesajlar**, **Üyeler** ve **Üyeler ekle** arasından istediklerinizi işaretleyin. Başlıkta sohbet adının yanına sığan düğmeler, işaretlediğiniz sırayla görünür.
 
-Bir düğme yalnızca kullanılabildiği sohbetlerde görünür. **Üyeler** gruplarda, **Kaybolan mesajlar** ve **Üyeler ekle** bu değişikliklere yetkinizin olduğu sohbetlerde görünür. **Mesajları sesli oku** için cihazda konuşma motoru gerekir. Sohbeti sessize alırken süre seçilir. Sesi açma işlemi hemen uygulanır. Seçim yalnızca bu cihaz için geçerlidir.
+Bir düğme yalnızca kullanılabildiği sohbetlerde görünür. **Üyeler** gruplarda, **Kaybolan mesajlar** ve **Üye ekle** bu değişikliklere yetkinizin olduğu sohbetlerde görünür. **Mesajları sesli oku** için cihazda konuşma motoru gerekir. Sohbeti sessize alırken süre seçilir. Sesi açma işlemi hemen uygulanır. Cihaz varsayılanını burada ayarlayın ya da profil başına **Sohbet varsayılanları**, sohbet başına ise **Sohbet ayarları** bölümünden özelleştirin.
 
 ### Özel emoji
 
@@ -114,7 +114,7 @@ Emoji setleri çok sayıda emojiyi bir kerede ekleyebilir. Bir set önizlemesini
 
 **Mesajlar** ve **Sohbetler** bölümlerinin her birinde bir **Sola kaydır** ve bir **Sağa kaydır** satırı vardır. Sol ve sağ, parmağınızın hareket ettiği yönü tarif eder; bu yüzden açık bir seçim, uygulama dilini değiştirdiğinizde aynı kalır. **Varsayılan**, dilinizin yanıt yönünü izler ve satır, o anda çözümlendiği eylemi gösterir; örneğin Varsayılan: Yanıtla. Sohbet kaydırmaları varsayılan olarak kapalıdır.
 
-Seçenekler: Varsayılan, Kapalı, Yanıtla, Tepki ver, İlet, Sessize al / sesi aç, Sabitle / sabitlemeyi kaldır ve Okundu / okunmadı. Seçilen eylemin geçerli olup olmadığına her mesaj veya sohbet satırı yine kendisi karar verir. **Okunmamış sohbetleri göstermek için aşağı çek** varsayılan olarak açıktır. Açıkken sohbet listesini aşağı çekmek yalnızca okunmamış sohbetleri gösterir ve **Tümünü göster** tam listeye döner. **Varsayılana sıfırla** varsayılanları geri yükler.
+Seçenekler: Varsayılan, Kapalı, Yanıtla, Tepki ver, İlet, Sessize al / sesi aç, Sabitle / sabitlemeyi kaldır ve Okundu / okunmadı. Seçilen eylemin geçerli olup olmadığına her mesaj veya sohbet satırı yine kendisi karar verir. **Okunmamış sohbetleri göstermek için aşağı çek** varsayılan olarak açıktır. Açıkken sohbet listesini aşağı çekmek yalnızca okunmamış sohbetleri gösterir ve **Tümünü göster** tam listeye döner. **QR kodu göstermek için çevir**, bir sohbetten ayrılmadan profil QR kodunuzu göstermek için telefonunuzun üst kenarını kendinizden uzağa eğmenizi sağlar. **Varsayılana sıfırla** varsayılanları geri yükler.
 
 ### Klasörler
 
@@ -195,7 +195,7 @@ Okunabilirlik önizlemesi örnek metin gösterir. Sağdan sola düzen ve daha b�
 | Motor | Yüklü konuşma motoru; **Cihaz üzerindeki motor** veya **Ağ konuşması kullanabilir** olarak etiketlenir. |
 | Ses | **Otomatik çevrimdışı ses**, mesaj dili için yüklü en iyi çevrimdışı sesi kullanır. Yüklü ve çevrimdışı çalışan bir ses seçebilirsiniz. Kayıtlı sesiniz kullanılamıyorsa uygulama, onun yerine hangi sesi kullandığını bildirir. |
 | Konuşma hızı | **Sistem**, cihaz ayarınızı izler. Ayrıca hazır bir değer seçebilir veya **Özel**'i seçip 0,1× ile 10,0× arasında bir hız girebilirsiniz. |
-| Mesajları varsayılan olarak sesli oku | Bir sohbet açıldığında, o sohbetin kendi ayarı yoksa okunmamış mesajlar sesli okunur. |
+| Mesajları varsayılan olarak sesli oku | Bir sohbet açıldığında, profilinizin **Sohbet varsayılanları** veya o sohbetin **Sohbet ayarları** bunu geçersiz kılmadığı sürece okunmamış mesajlar sesli okunur. |
 | Çalan medyanın üzerinden konuş | Konuşma, çalmakta olan diğer sesin üzerinden oynatılır. |
 | Medya üzeri konuşma ses düzeyi | Yalnızca **Çalan medyanın üzerinden konuş** açıkken kullanılabilir. Düşük, Orta veya Yüksek: konuşma motoru ses düzeyinin yüzde 35'i, 60'ı veya 85'i. |
 | Yenile | Motorları ve sesleri yeniden arar. |
@@ -257,7 +257,8 @@ Yedeklemeyi açtığınız cihaz, şarj olurken ve Wi-Fi’ye bağlıyken yakla�
 - **En büyük ekler**, kaldırabilmeniz için en büyük dosyaları listeler.
 - **Eski ekleri kaldır**, 1 haftadan, 1 aydan, 3 aydan, 6 aydan veya 1 yıldan eski ekleri kaldırır.
 - **Fotoğrafları ve geçici dosyaları temizle**, önbellek kopyalarını kaldırır.
-- **Medyayı sakla**, **Süresiz**, **1 yıl**, **6 ay** veya **30 gün**'dür. Daha kısa bir süre seçmek, önce onaylamanızı ister.
+- **Medyayı sakla** (**Otomatik temizlik** altında), **Süresiz**, **1 yıl**, **6 ay** veya **30 gün**'dür. Daha kısa bir süre seçmek, önce onaylamanızı ister.
+- **Belgeleri şuraya kaydet**, kaydedilen belgelerin nereye gideceğini seçer: **İndirilenler**, **Klasör seç…** veya **Her seferinde sor**.
 - Her sohbette **Tüm ekleri kaldır** vardır. Birkaç sohbette paylaşılan bir ek her birinde sayılır.
 
 Kaldırılan ekler mesajlarında kalır ve göndericinin kopyası hâlâ mevcutken onları yeniden indirebilirsiniz.
@@ -271,7 +272,7 @@ Kaldırılan ekler mesajlarında kalır ve göndericinin kopyası hâlâ mevcutk
 - **İndirme ayarlarını sıfırla**, her medya türü için varsayılan kuralı geri yükler.
 - **Sohbet içi görsel önizlemeleri** varsayılan olarak kapalıdır. Açıkken, bir sohbetteki doğrudan Blossom JPEG bağlantıları bir görsel önizlemesi gösterir. Bir önizlemeyi yüklemek IP adresinizi görsel barındırıcısına ifşa edebilir. Kapalıyken bağlantı sıradan bir bağlantı olarak kalır.
 - **Uzak GIF’leri otomatik yükle** varsayılan olarak kapalıdır. GIF yüklemek, IP adresinizi ve istenen GIF’i GIPHY ile paylaşır. Seçenek kapalıyken GIF’i yüklemek için üzerine dokunun.
-- Gönderilen medya için **Medya kalitesi**: Düşük (fotoğraf başına yaklaşık 150 KB), Standart (yaklaşık 500 KB), Yüksek (yaklaşık 1,5 MB) veya Orijinal. Kalite yeni fotoğraflara ve sesli mesajlara uygulanır.
+- Gönderilen medya için **Medya kalitesi**: Düşük (fotoğraf başına yaklaşık 150 KB), Standart (yaklaşık 500 KB), Yüksek (yaklaşık 1,5 MB) veya Orijinal. Kalite yeni fotoğraflara, sesli mesajlara ve White Noise kamerasıyla kaydedilen videolara uygulanır.
 
 Fotoğraflardan konum ve cihaz bilgileri, Orijinal'de bile her zaman kaldırılır. Videolar dosya etiketlerini kaybeder ve içe aktarılan ses değiştirilmeden gönderilir. Bkz. [Medya](/docs/using/media/android).
 
@@ -279,7 +280,7 @@ Fotoğraflardan konum ve cihaz bilgileri, Orijinal'de bile her zaman kaldırıl�
 
 ### Tüm uygulama verilerini silin
 
-> **Uyarı:** Bu işlem cihazdaki tüm profilleri, sohbetleri, mesajları, medyayı ve kayıtlı anahtarları kalıcı olarak siler. Profillerin davet anahtarlarını rölelerden kaldırır. White Noise’un ayarları, taslakları, bildirimleri, kısayolları ve widget içeriği de silinir. Telefonunuza kaydettiğiniz dosyalar kalır. Yeniden oturum açmak istiyorsanız önce özel anahtarlarınızı yedekleyin.
+> **Uyarı:** Bu işlem cihazdaki tüm profilleri, sohbetleri, mesajları, medyayı ve kayıtlı anahtarları kalıcı olarak siler. Profillerin davet anahtarlarını rölelerden kaldırır. White Noise’un ayarları, taslakları, bildirimleri, kısayolları ve widget içeriği de silinir. Telefonunuza kaydettiğiniz dosyalar kalır. Önce her profilin özel anahtarını yedekleyin ve herhangi bir şifreli `ncryptsec1` yedeği için çalışan bir yerel şifre çözme yöntemini doğrulayın; bkz. [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import). Silme işlemi tamamen bitmezse bazı yerel veriler cihazda kalabilir.
 
 **Tüm uygulama verilerini sil** düğmesine dokunun, listeyi inceleyin ve onaylamak için **ERASE** yazın. Cihaz kimlik doğrulaması açıksa uygulama önce ekran kilidinizi ister. İşlem bitince White Noise kapanır ve bir sonraki açılışta karşılama ekranı görünür.
 

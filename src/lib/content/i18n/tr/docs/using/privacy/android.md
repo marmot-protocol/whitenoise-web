@@ -4,7 +4,7 @@ Bu denetimler, başkalarının ve uygulamaların telefonunuzda neleri görebilec
 
 ## Cihaz koruması
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Cihaz koruması, engellenen kişiler ve varsayılan kaybolan mesajlar içeren Gizlilik &amp; Güvenlik ayarları." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Cihaz koruması; ekran güvenliğini, gizli klavyeyi ve önce bir ekran kilidi gerektiren cihaz kimlik doğrulamasını kapsar. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Cihaz koruması, engellenen kişiler ve varsayılan kaybolan mesajlar içeren Gizlilik &amp; Güvenlik ayarları." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">2026.11.17 sürümünden görünüm: Cihaz koruması ekran güvenliğini, gizli klavyeyi ve cihaz kimlik doğrulamasını kapsar; 2026.12.18 sürümü Bağlantı kaldırılınca sil seçeneğini ekler ve boşken Engellenen kişiler satırını gizler. Büyütmek için görsele dokunun.</figcaption></figure>
 
 - **Ekran güvenliği**, ekran görüntülerini engeller ve White Noise'u Android'in son uygulamalar listesindeki önizlemeden gizler. Ekran görüntülerine izin vermek istiyorsanız kapatın. Bu bir cihaz ayarıdır.
 - **Gizli klavye**, klavyenizden White Noise’da yazdıklarınızdan öğrenmemesini ister. Klavyeniz bu isteği yok sayabilir. Bu ayar cihaz genelinde geçerlidir.

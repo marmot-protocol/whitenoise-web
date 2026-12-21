@@ -19,7 +19,8 @@ Nécessite iOS 18 ou une version plus récente. Obtenez-la depuis l’App Store�
 
 Nécessite Android 11 ou une version plus récente. Obtenez-la depuis Zapstore (recommandé), Google Play ou GitHub ; voir [Télécharger](/download).
 
-- Source examinée : version 2026.12.18, build 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
+- Dernière version publique : `android-v2026.11.17`.
+- Source examinée : version 2026.12.18, build 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Les commandes documentées à partir de la source examinée peuvent être plus récentes que la dernière version publique jusqu’à la publication de la version 2026.12.18.
 - Éléments de vérification : examen du code source. Les captures d’écran en anglais ont été réalisées sur un appareil avec des données de test synthétiques à partir de la version de prévisualisation CI de la [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), source `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Cette version est antérieure à la version 2026.11.17. Certains écrans ont changé depuis. Lorsque la capture diffère de l’application, le texte du guide suit le code source examiné.
 - Vérifications manquantes : tests complets de distribution.
 
@@ -48,7 +49,7 @@ Le guide de configuration actuel du site liste Mac et Linux. La prise en charge 
 - Les captures d’écran réalisées sur un appareil utilisent des données de test synthétiques et montrent comment naviguer dans l’application. Elles ne couvrent pas la remise de messages entre appareils réels. D’autres illustrations reprennent les rendus de référence intégrés au projet Android pour la version 2026.11.17. Elles montrent les commandes disponibles sans attester que ces fonctions ont été utilisées sur un appareil.
 - Les guides ont été vérifiés par rapport à ces sources et n’ont pas été testés de bout en bout sur chaque version.
 - Les essais n’ont pas couvert l’ensemble des combinaisons de versions et de clients.
-- Sur Android, associez vos appareils pour utiliser le même compte sur chacun. Les appareils peuvent rejoindre les discussions compatibles et y recevoir les messages précédents. Consultez [Appareils associés](/docs/using/devices/android).
+- Sur Android, associez vos appareils pour utiliser le même compte sur chacun ; les discussions compatibles peuvent les ajouter et partager les messages précédents (voir [Appareils associés](/docs/using/devices/android)). La synchronisation multi-appareils sur les autres plateformes dépend de la version de référence de chaque plateforme.
 - Les connecteurs d’agent s’exécutent sur votre ordinateur Mac ou Linux, séparément de l’application du téléphone.
 
 Pour la source MDK épinglée, la chaîne d’outils Rust et le résultat du test ciblé, voir [Démarrage rapide de la compilation](/docs/build/quickstart).

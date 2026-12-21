@@ -92,7 +92,7 @@ With no connection, White Noise says **No internet connection** and asks you to 
 
 If **Account setup** opens after you sign in, White Noise is checking your account in stages. The progress bar shows the current stage, and the page shows one decision at a time. Checks cover your profile, follow list, read and write relays, inbox relays, device use and messaging keys. You see **Connecting your account…**, the current stage (**Stage X of Y**) and how many stages are complete. Some checks take longer. Tap **Details** to see each check under **Setup checks**, with a status such as **Waiting**, **Checking**, **Ready**, **Needs attention**, **Try again**, **Waiting for signer** or **Skipped**. **Other options** lists more actions.
 
-If a relay decision appears, tap **Review suggested changes** or **Edit relays**, then inspect the proposed read and write lists. Recommendations keep existing relay entries, while a custom list removes entries you leave out. Changes can affect your other Nostr apps, so review the lists before choosing **Save**. Choose **Discard changes** if you don’t want to publish them. If some relays can’t be used, **Remove relays that can't be used** takes them off the list; nothing is published until you save.
+If a relay decision appears, tap **Review suggested changes** or **Edit relays**, then inspect the proposed read and write lists. Recommendations keep existing relay entries, while a custom list removes entries you leave out. Changes can affect your other Nostr apps, so review the lists before choosing **Save**. Choose **Discard changes** if you don't want to publish them. If some relays can't be used, **Remove relays that can't be used** takes them off the list; nothing is published until you save.
 
 <figure><a href="/docs/android/setup-relays.svg"><img src="/docs/android/setup-relays.svg" alt="Account setup stage 3 of 6, Read and write relays, with example relay lists, Save and Discard changes." loading="lazy" width="360" height="665" /></a><figcaption class="type-small">Review the proposed read and write relays, then save them or discard your changes. Select the image to enlarge.</figcaption></figure>
 
@@ -102,7 +102,7 @@ A profile decision (**Add a profile?**) offers **Add profile** or **Continue wit
 
 **Chats on this device** comes next. It says whether White Noise found signs that you signed in to this account before, on another device or in another app. If it did, you can link this device after sign-in to get chats from your other devices; see [Linked devices](/docs/using/devices/android). If it couldn’t finish the check, it warns that chats in another app won’t appear here automatically. Confirm that you understand to continue.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Account setup stage 5 of 6, Chats on this device, explaining that chats in the other app stay there, with buttons to confirm and continue or see Details." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Setup explains that this device keeps its own chats when the account already has messaging keys from another app or device. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Account setup stage 5 of 6, Chats on this device, explaining that chats in the other app stay there, with buttons to confirm and continue or see Details." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Shown from version 2026.11.17: setup notes that chats from another app do not appear automatically; in 2026.12.18 you can link this device afterwards. Select the image to enlarge.</figcaption></figure>
 
 If a relay can’t be reached or a signer is needed, choose **Try another discovery relay** or **Reconnect signer**. If setup stops, tap **Resume checks**. To stop, choose **Cancel setup**.
 
@@ -119,7 +119,7 @@ After you start using White Noise, **Help us fix bugs faster** appears in the ch
 - **Share usage**: which features get used and how fast they respond.
 - **Share diagnostic logs**: records of sending, receiving and syncing that help fix delivery bugs.
 
-There is no confirm button. Closing the sheet saves your choice, and closing it without choosing saves both as off. You can change this later in **Settings** > **Privacy & security** > **Diagnostics & improvements**; see [Privacy](/docs/using/privacy/android#diagnostics).
+There is no confirm button. Closing the sheet saves your choice, and closing it without choosing saves both as off. On a new install, White Noise keeps local diagnostic logs for up to 24 hours without uploading them until you answer, and turning on **Share diagnostic logs** can upload eligible logs already on the device (see [When White Noise first asks](/docs/settings/android/diagnostics#when-white-noise-first-asks)). You can change this later in **Settings** > **Privacy & security** > **Diagnostics & improvements**; see [Privacy](/docs/using/privacy/android#diagnostics).
 
 ## Recover an unfinished setup
 

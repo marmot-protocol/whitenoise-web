@@ -12,15 +12,15 @@ White Noise exporte les sauvegardes d’identité sous forme de chaînes NIP-49 
 
 ## Clés d’invitation
 
-Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour permettre à d’autres personnes de vous ajouter à des groupes. Au moins une clé doit être publiée pour que vous receviez de nouvelles invitations. Sur iOS, activez d’abord **Outils de développement**, puis ouvrez **Outils de développement > Paquets de clés** et touchez **Publier un nouveau paquet de clés**. Sur Android, ouvrez **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés** et touchez **Publier un nouveau paquet de clés**. **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer. **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Android liste les paquets de clés sous **Cet appareil** et **Autres paquets de clés**. Chaque paquet porte la mention **Publié** ou **Non publié**, ainsi que **Sécurité quantique** ou **Classique**. Lorsque cet appareil dispose d’un paquet de clés publié et résistant aux attaques quantiques, la ligne du profil en haut des **Paramètres** Android affiche **Prêt pour la sécurité quantique**. Consultez le guide des groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
+Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour permettre à d’autres personnes de vous ajouter à des groupes. Au moins une clé doit être publiée pour que vous receviez de nouvelles invitations. Sur iOS, activez d’abord **Outils de développement**, puis ouvrez **Outils de développement > Paquets de clés** et touchez **Publier un nouveau paquet de clés**. Sur Android, ouvrez **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés** et utilisez **Publier un nouveau paquet de clés** ; **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer. **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Android liste les paquets de clés sous **Cet appareil** et **Autres paquets de clés**. Chaque paquet porte la mention **Publié** ou **Non publié**, ainsi que **Sécurité quantique** ou **Classique**. Lorsque cet appareil dispose d’un paquet de clés publié et résistant aux attaques quantiques, la ligne du profil en haut des **Paramètres** Android affiche **Prêt pour la sécurité quantique**. Consultez le guide des groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
 
 ## Android : clés du profil
 
 Ouvrez **Paramètres** > **Profil** > **Clés du profil**. L’en-tête indique si le profil utilise la **Signature locale** ou un **Signataire externe**. Il indique aussi si la session du compte est en cours d’exécution, ainsi que l’état de la connexion.
 
 - **Clé publique** : **Copier la clé publique** copie votre clé publique.
-- **Clé privée** (signature locale uniquement) : **Afficher la clé privée** révèle la clé sans la copier, et **Copier la clé privée** la copie. White Noise efface cette copie du presse-papiers après environ 60 secondes, sauf si vous copiez autre chose avant, et Android peut effectuer cet effacement en retard.
-- Si vous vous êtes connecté avec Amber, c’est Amber qui détient la clé privée ; gérez donc les sauvegardes dans Amber.
+- **Clé privée** (signature locale uniquement) : **Afficher la clé privée** révèle la clé sans la copier, et **Copier la clé privée** la copie. Accéder à la clé privée ou l’exporter demande le verrouillage d’écran ou une confirmation biométrique de votre appareil lorsqu’il y en a un de configuré. White Noise efface cette copie du presse-papiers après environ 60 secondes, sauf si vous copiez autre chose avant, et Android peut effectuer cet effacement en retard.
+- Si vous vous êtes connecté avec Amber ou une application de signature à distance, c’est cette application de signature qui détient la clé privée ; gérez donc les sauvegardes à cet endroit.
 
 ### Exporter la clé privée
 
@@ -35,7 +35,7 @@ Ouvrez **Paramètres** > **Profil** > **Clés du profil**. L’en-tête indique 
 **Se déconnecter** se trouve en bas de **Paramètres** et sous **Session du compte** dans Clés du profil.
 
 
-- **Ce qui reste sur cet appareil :** Vos groupes et votre historique de messages sont conservés, ainsi que vos brouillons. Le profil reste disponible sur cet appareil, et vous pouvez donc vous reconnecter depuis le sélecteur de compte.
+- **Ce qui reste sur cet appareil :** Vos groupes, votre historique de messages et vos brouillons de texte sont conservés. Les messages vocaux non envoyés sont supprimés. Le profil reste disponible sur cet appareil, et vous pouvez donc vous reconnecter depuis le sélecteur de compte.
 - **Ce qui change :** Les notifications de ce compte s’arrêtent et les données temporaires de l’application sont effacées.
 - **Retirer les clés d’invitation des relais** : Activé par défaut. Tente de les retirer pour que vous ne receviez pas de nouvelles invitations à des groupes pendant que vous êtes déconnecté. Désactivez-le pour les laisser publiées.
 

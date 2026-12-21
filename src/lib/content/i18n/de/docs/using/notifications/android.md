@@ -11,7 +11,7 @@ White Noise kann zunächst **Erfahren Sie, wenn jemand antwortet** anzeigen, zum
 
 Wenn du ablehnst, zeigt White Noise **Benachrichtigungsberechtigung verweigert**. Der Bildschirm zeigt dann **Benachrichtigungen sind aus**. Tippe darauf, um die Android-Einstellungen zu öffnen, schalte Benachrichtigungen für White Noise ein und kehre dann zurück.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Benachrichtigungseinstellungen mit den umrandeten Auswahlmöglichkeiten „Name und Nachricht“, „Nur Name“ und „Ausgeblendet“." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Die Benachrichtigungsvorschau legt fest, ob Hinweise Namen und Nachrichtentext enthalten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Benachrichtigungseinstellungen mit den umrandeten Auswahlmöglichkeiten „Name und Nachricht“, „Nur Name“ und „Ausgeblendet“." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Gezeigt aus Version 2026.11.17 (bevor Benachrichtigungsprofile hinzugefügt wurden): Die Benachrichtigungsvorschau legt fest, ob Hinweise Namen und Nachrichtentext enthalten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Festlegen, was Benachrichtigungen anzeigen
 

@@ -22,7 +22,7 @@ White Noise 只支持由原开发者签名的 Offline Translator 0.8.3 或更高
 
 ### 疑难解答
 
-- **请安装 Offline Translator 以在此设备上翻译。** 请通过上面的链接安装。
+- **请安装 Offline Translator 以在此设备上翻译。** 请按上述步骤安装。
 - **此引擎未经验证或不受支持。未发送任何文本。** 请按上述步骤安装原开发者发布的 Offline Translator。
 - **不支持此版本的 Offline Translator。请更新后重试。** 请将 Offline Translator 更新到 0.8.3 或更高版本。
 - **无法连接 Offline Translator。请先打开一次，然后重试。** 打开 Offline Translator，再回来重试。
@@ -37,7 +37,7 @@ White Noise 只支持由原开发者签名的 Offline Translator 0.8.3 或更高
 
 ## 全局设置
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻译设置，包含 Offline Translator 说明、已关闭的“自动翻译消息”、“目标语言”和“从 GitHub 安装”。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">翻译页面会在你开启自动翻译之前，说明推荐的引擎以及文本在哪里处理。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻译设置，包含 Offline Translator 说明、已关闭的“自动翻译消息”、“目标语言”和“从 GitHub 安装”。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">图示为 2026.11.17 版本（当时的安装按钮文字为“从 GitHub 安装”；2026.12.18 版本改为“安装 Offline Translator”）。点选图片可放大。</figcaption></figure>
 
 打开**设置 > 语音和语言 > 翻译**。界面会再次显示上面的隐私警告。这些设置适用于此设备。你可以在**设置 > 个人资料 > 聊天默认设置**中为各个人资料另行设置，也可以在各聊天的**聊天设置**中分别设置。
 

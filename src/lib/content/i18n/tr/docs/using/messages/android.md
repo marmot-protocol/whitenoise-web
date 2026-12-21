@@ -18,7 +18,7 @@ Kişi White Noise'a yeniyse **Bir arkadaşını davet et**'e dokunun ve White No
 2. Uzun bir mesaj için **Mesaj alanını genişlet**'e dokunun veya mesaj alanını sürükleyerek boyutlandırın; yeniden küçültmek için **Mesaj alanını daralt**'a dokunun.
 3. Gruplarda, bahsetme seçicisinden birini seçerek ondan bahsedin; her girişte *ad* **adlı üyeden bahset** yazar.
 
-Metin dışında bir şey eklemek için **Ek ekle**'ye dokunun. Menü **Kamera**, **Fotoğraflar ve videolar**, **Dosyalar**, **Konum**, **Kişi**, **Cihaz kişisi** ve **Anket oluştur** seçeneklerini sunar. Medya için [Medya ve indirmeler](/docs/using/media/android) sayfasına bakın. Konum ve kişi öğeleri bu bilgileri sohbetteki herkesle paylaşır; bu yüzden göndermeden önce kontrol edin. **Konum**, haritada işaretlenen noktayı harita bağlantısı olarak bir kez gönderir. İşaret mevcut konumunuzda başlar ve göndermeden önce onu taşıyabilirsiniz. Ardından paylaşım durur.
+Metin dışında bir şey eklemek için **Ek ekle**'ye dokunun. Menü **Kamera**, **Fotoğraflar ve videolar**, **Dosyalar**, **GIF ara**, **Sesli not**, **Metni dikte et**, **Konum**, **Kişi**, **Cihaz kişisi** ve **Anket oluştur** seçeneklerini sunar. Medya için [Medya ve indirmeler](/docs/using/media/android) sayfasına bakın. Konum ve kişi öğeleri bu bilgileri sohbetteki herkesle paylaşır; bu yüzden göndermeden önce kontrol edin. **Konum**, haritada işaretlenen noktayı harita bağlantısı olarak bir kez gönderir. İşaret mevcut konumunuzda başlar ve göndermeden önce onu taşıyabilirsiniz. Ardından paylaşım durur.
 
 **Metni dikte et**, konuşmanızı gözden geçirip sonra **Yapıştır** veya **Gönder** yapabileceğiniz metne dönüştürür. Sohbete yalnızca metin girer; sesi, seçtiğiniz konuşma hizmeti işler. Ses göndermek için bunun yerine Medya ve indirmeler sayfasında anlatıldığı gibi ses denetimine basılı tutun. Sağlayıcı kurulumu ve dikte seçenekleri için [Metni dikte et](/docs/settings/android/dictation) sayfasına bakın.
 
@@ -78,9 +78,9 @@ Duraklatmak veya sürdürmek için **Okumayı duraklat** ve **Okumaya devam et**
 2. **Cihazda çevriliyor…** görünürken bekleyin; çeviri ardından özgün metnin yerini alır.
 3. Özgün metne dönmek için **Çevir**'e yeniden dokunun.
 
-Offline Translator yüklü değilse sohbette **Bu cihazda çeviri için Offline Translator yükleyin.** mesajı görünür. Yüklemek için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasında açıklandığı gibi **Offline Translator’ı yükle**'ye dokunun. Hedef dil, **Mesajları otomatik çevir** ve sohbet başına **Varsayılan**, **Açık** ile **Kapalı** seçenekleri de aynı sayfada anlatılır.
+Offline Translator yoksa mesaj onu yüklemenizi söyler; **Ayarlar > Ses ve dil > Çevir** bölümünü açın ve **Offline Translator’ı yükle** düğmesine dokunun. Hedef dil, **Mesajları otomatik çevir** ve **Sohbet ayarları** altındaki sohbet başına **Varsayılan**, **Açık** ile **Kapalı** seçenekleri için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasına bakın.
 
-Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin. **Gönderilecek** satırı, çeviriyi hazırlanırken gösterir ve yer tutucuda "Çeviri burada görünür" yazar. Çeviri hazır olana kadar hiçbir şey gönderilmez ve **Gönder** çeviriyi iletir. Dikte ederken çeviri kapalıdır. Uygulama dili algılayamazsa biraz daha yazın.
+Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin. **Gönderilecek** satırı, çeviriyi hazırlanırken gösterir ve yer tutucuda "Çeviri burada görünür" yazar. Çeviri hazır olana kadar hiçbir şey gönderilmez ve **Gönder** çeviriyi iletir. **Çevir** açıkken dikte kullanırsanız dikte edilen metin dikte bittiğinde çevrilir. Uygulama dili algılayamazsa biraz daha yazın.
 
 ## Anket oluşturma ve oy verme
 
@@ -108,15 +108,14 @@ Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** 
 - **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Tekrar dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
 - **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
 - **Daha az göster**: genişlettiğiniz uzun bir mesajı daraltır.
-- **Bilgi**: **Durum**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı
-, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
+- **Bilgi**: **Durum**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
 - **Bildir**: bkz. [Bir mesajı bildirme](#report-a-message).
 
 Mesaj alanı kısayolları, **Ek ekle** menü satırları, mesaj eylemleri, sohbet eylemleri ve Ayarlar satırları gibi bazı düğmelere ve satırlara basılı tutarak ne yaptıklarının kısa bir açıklamasını okuyun. Basılı tuttuğunuzda denetim çalışmaz.
 
 ### Uzun mesajlar
 
-Uzun mesajlarda **Daha fazla oku** görünür. Mesajın tamamını sohbette göstermek için ona dokunun. Yeniden kısaltmak için mesaja basılı tutun ve **Daha az göster**'e dokunun. Sohbet ayrıntılarında **Uzun mesajları daralt** anahtarı ("Bu sohbetteki uzun mesajların önizlemesini gösterir.") bunu sohbet başına denetler. Varsayılan olarak açıktır.
+Uzun mesajlarda **Daha fazla oku** görünür. Mesajın tamamını sohbette göstermek için ona dokunun. Yeniden kısaltmak için mesaja basılı tutun ve **Daha az göster**'e dokunun. Sohbet ayrıntılarında **Sohbet ayarları > Uzun mesajları daralt** ("Bu sohbetteki uzun mesajların önizlemesini gösterir.") bunu sohbet başına denetler; varsayılan olarak profilinizin **Sohbet varsayılanları** değerini ve cihaz ayarını izler (varsayılan olarak açıktır).
 
 ### Nostr bağlantıları
 

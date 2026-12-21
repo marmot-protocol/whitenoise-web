@@ -29,7 +29,7 @@ Rimuovi i dispositivi collegati che non riconosci. Se usi un’app di firma, con
 
 ## Rimuovi un dispositivo
 
-In **Impostazioni** > **Profilo** > **Dispositivi**, seleziona il dispositivo e scegli **Rimuovi dispositivo**. White Noise scollega il dispositivo e disconnette l’account da quel dispositivo. Gli altri tuoi dispositivi tentano di rimuoverlo dalle chat. Se l’elenco mostra ancora chat a cui partecipa il dispositivo rimosso, chiedi ai rispettivi amministratori di rimuoverlo.
+In **Impostazioni** > **Profilo** > **Dispositivi**, seleziona il dispositivo e scegli **Rimuovi dispositivo**. White Noise scollega il dispositivo e disconnette l’account da quel dispositivo. Se **Cancella quando scollegato** è attivo su quel dispositivo, questo elimina chat, media e chiavi dell’account non appena riceve la notifica di scollegamento. Gli altri tuoi dispositivi tentano di rimuoverlo dalle chat. Se l’elenco mostra ancora chat a cui partecipa il dispositivo rimosso, chiedi ai rispettivi amministratori di rimuoverlo.
 
 Se il dispositivo è stato smarrito o rubato, chi lo ha potrebbe ancora avere una copia della tua chiave privata.
 
@@ -39,4 +39,10 @@ Se vedi **Questo dispositivo è stato scollegato**, rimuovi l’account interess
 
 Se **Cancella quando scollegato** è attivo in **Impostazioni** > **Privacy e sicurezza**, il dispositivo comincia a eliminare i dati dell’account quando riceve la notifica di scollegamento. Se è offline, riceve la modifica quando si riconnette. Se l’eliminazione non è completa, l’account rimane nell’elenco così puoi terminarne la rimozione.
 
-Se in **Dispositivi** vedi che questo dispositivo non riesce più a sincronizzarsi, scegli **Ripara il collegamento di questo dispositivo**. La riparazione rimuove il collegamento attuale e conserva chat, messaggi, bozze e impostazioni locali. Il collegamento precedente non si può ripristinare, anche se annulli l’operazione. Segui le istruzioni per collegare di nuovo il dispositivo.
+Se in **Dispositivi** vedi che questo dispositivo non riesce più a sincronizzarsi, tieni presente che la riparazione rimuove il collegamento attuale e il collegamento precedente non si può ripristinare, anche se annulli l’operazione; chat, messaggi, bozze e impostazioni locali restano su questo dispositivo. Scegli **Ripara il collegamento di questo dispositivo**, poi segui le istruzioni per collegarlo di nuovo.
+
+## Correlati
+
+- [Esegui il backup e recupera il tuo account](/docs/using/recovery/android)
+- [Impostazioni di privacy e sicurezza](/docs/using/privacy/android)
+- [Impostazioni di Android](/docs/settings/android)

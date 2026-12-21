@@ -4,7 +4,7 @@
 
 ## 设备保护
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="“隐私与安全”设置，包含设备保护、已屏蔽的用户和默认阅后即焚消息。" loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">设备保护涵盖屏幕安全、无痕键盘和设备身份验证，其中设备身份验证需要先设置屏幕锁。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="“隐私与安全”设置，包含设备保护、已屏蔽的用户和默认阅后即焚消息。" loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">图示为 2026.11.17 版本：设备保护涵盖屏幕安全、无痕键盘和设备身份验证；2026.12.18 版本新增了“取消关联时清除”，并在“已屏蔽的用户”为空时隐藏该行。点选图片可放大。</figcaption></figure>
 
 - **屏幕安全**会阻止截屏，并在 Android 的最近使用应用列表中隐藏 White Noise 的预览。如果你想允许截屏，请将其关闭。这是一项设备设置。
 - **无痕键盘**会请求键盘不要从你在 White Noise 中输入的内容里学习。这个设置适用于此设备。键盘可能会忽略请求。

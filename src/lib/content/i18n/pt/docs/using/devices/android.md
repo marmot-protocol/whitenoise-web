@@ -29,7 +29,7 @@ Remova qualquer dispositivo vinculado que você não reconheça. Se usar um assi
 
 ## Remover um dispositivo
 
-Em **Configurações** > **Perfil** > **Dispositivos**, selecione o dispositivo e escolha **Remover dispositivo**. O White Noise desvincula o dispositivo e encerra a sessão da conta nele. Seus outros dispositivos tentam removê-lo das conversas. Se a lista ainda mostrar conversas das quais o dispositivo removido participa, peça a quem as administra para removê-lo.
+Em **Configurações** > **Perfil** > **Dispositivos**, selecione o dispositivo e escolha **Remover dispositivo**. O White Noise desvincula o dispositivo e encerra a sessão da conta nele. Se **Apagar ao desvincular** estiver ativado naquele dispositivo, ele exclui as conversas, as mídias e as chaves dessa conta assim que recebe o aviso de desvinculação. Seus outros dispositivos tentam removê-lo das conversas. Se a lista ainda mostrar conversas das quais o dispositivo removido participa, peça a quem as administra para removê-lo.
 
 Se você perdeu o dispositivo ou ele foi roubado, quem estiver com ele ainda pode ter uma cópia da sua chave privada.
 
@@ -39,4 +39,10 @@ Se aparecer **Este dispositivo foi desvinculado**, remova a conta afetada deste 
 
 Com **Apagar ao desvincular** ativado em **Configurações** > **Privacidade e segurança**, este dispositivo começa a apagar os dados da conta quando recebe o aviso de que foi desvinculado. Se estiver offline, ele recebe a alteração ao se reconectar. Se a exclusão ficar incompleta, a conta permanece na lista para que você possa terminar de removê-la.
 
-Se **Dispositivos** indicar que este dispositivo não consegue mais se manter atualizado, escolha **Reparar o vínculo deste dispositivo**. O reparo remove o vínculo atual e mantém suas conversas, mensagens, rascunhos e configurações locais. O vínculo anterior não pode ser restaurado, mesmo se você cancelar. Siga as instruções para vincular o dispositivo novamente.
+Se **Dispositivos** indicar que este dispositivo não consegue mais se manter atualizado, saiba que o reparo remove o vínculo atual e o vínculo anterior não pode ser restaurado, mesmo se você cancelar; suas conversas, mensagens, rascunhos e configurações locais permanecem neste dispositivo. Escolha **Reparar o vínculo deste dispositivo** e siga as instruções para vincular o dispositivo novamente.
+
+## Relacionados
+
+- [Faça backup e recupere sua conta](/docs/using/recovery/android)
+- [Configurações de privacidade e segurança](/docs/using/privacy/android)
+- [Configurações do Android](/docs/settings/android)

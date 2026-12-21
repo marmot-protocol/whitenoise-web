@@ -4,7 +4,7 @@ Ces réglages limitent ce que les autres personnes et applications peuvent voir 
 
 ## Protection de l’appareil
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Paramètres de confidentialité et de sécurité avec la protection de l’appareil, les personnes bloquées et les messages éphémères par défaut." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">La protection de l’appareil couvre la sécurité de l’écran, le clavier incognito et l’authentification de l’appareil, qui nécessite d’abord un verrouillage d’écran. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Paramètres de confidentialité et de sécurité avec la protection de l’appareil, les personnes bloquées et les messages éphémères par défaut." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Capture de la version 2026.11.17 : la protection de l’appareil couvre la sécurité de l’écran, le clavier incognito et l’authentification de l’appareil ; la version 2026.12.18 ajoute Effacer en cas de dissociation et masque Personnes bloquées lorsque la liste est vide. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 - **Sécurité de l'écran** bloque les captures d’écran et masque White Noise dans l’aperçu de la liste des applications récentes d’Android. Désactivez-la si vous voulez autoriser les captures d’écran. Il s’agit d’un réglage de l’appareil.
 - **Clavier incognito** demande à votre clavier de ne pas apprendre à partir de ce que vous saisissez dans White Noise. Le clavier peut ignorer cette demande. Ce réglage s’applique à l’appareil.

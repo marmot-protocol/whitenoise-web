@@ -24,11 +24,11 @@ Nelle build installate fuori da un app store, la riga **Aggiornamenti dell'app**
 
 ### Esci
 
-Uscendo, i tuoi gruppi, la cronologia dei messaggi e le bozze restano su questo dispositivo. **Esci & cancella** è diverso. Elimina in modo permanente i messaggi di questo profilo e i dati di cifratura dei gruppi e rimuove la sua chiave da questo dispositivo. Rimuove dai relay anche le sue chiavi di invito. Esegui prima il backup della tua chiave privata. Vedi [Identità e chiavi](/docs/settings/identity).
+Uscendo, i tuoi gruppi, la cronologia dei messaggi e le bozze di testo restano su questo dispositivo. I messaggi vocali non inviati vengono eliminati. **Esci & cancella** è diverso. Elimina in modo permanente i messaggi di questo profilo e i dati di cifratura dei gruppi e rimuove la sua chiave da questo dispositivo. Rimuove dai relay anche le sue chiavi di invito. Esegui prima il backup della tua chiave privata. Vedi [Identità e chiavi](/docs/settings/identity).
 
 ## Profilo
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Impostazioni del profilo con Profilo, Chiavi del profilo e Relay di rete." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Profilo contiene Profilo, Chiavi del profilo e Relay di rete. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Impostazioni del profilo con Profilo, Chiavi del profilo e Relay di rete." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Mostrato dalla versione 2026.11.17: Profilo mostra Profilo, Chiavi del profilo e Relay di rete; la versione 2026.12.18 aggiunge Dispositivi e Impostazioni predefinite delle chat. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 **Profilo** contiene **Profilo**, **Chiavi del profilo**, **Relay di rete**, **Dispositivi** e **Impostazioni predefinite delle chat**.
 
@@ -51,7 +51,7 @@ Modifica il tuo nome, la tua immagine e gli altri dettagli del profilo. Vedi [Pr
 
 ### Chiavi del profilo
 
-**Chiavi del profilo** mostra le tue chiavi pubblica e privata insieme allo stato della sessione dell'account. Le righe della chiave privata qui sotto compaiono solo per un profilo che firma con una chiave propria. Un profilo che ha effettuato l'accesso con Amber tiene la sua chiave in Amber.
+**Chiavi del profilo** mostra le tue chiavi pubblica e privata insieme allo stato della sessione dell'account. Le righe della chiave privata qui sotto compaiono solo per un profilo che firma con una chiave propria; per visualizzare, copiare o esportare la chiave viene richiesta la conferma tramite blocco schermo o dati biometrici del dispositivo, se impostati. Un profilo che ha effettuato l'accesso con Amber o con un'app di firma remota conserva la chiave in quell'app di firma.
 
 - **Copia chiave privata** mette la chiave negli appunti. Qualsiasi app che legge gli appunti può vederla. White Noise la cancella dopo circa 60 secondi, anche se Android può ritardare la cancellazione.
 - **Esporta chiave privata cifrata** e **Esporta nsec** salvano un backup. L'esportazione in testo semplice mostra prima un avviso, perché chiunque abbia la chiave controlla il tuo account.
@@ -96,7 +96,7 @@ Questa schermata controlla dove il tuo profilo pubblica informazioni e riceve in
 
 **Scorciatoie nell'intestazione della chat** aggiunge pulsanti accanto al nome, in alto in ogni chat. All’inizio sono tutti disattivati. Seleziona le voci che vuoi tra **Cerca nella chat**, **Silenzia / riattiva**, **Leggi i messaggi ad alta voce**, **Messaggi effimeri**, **Membri** e **Aggiungi membri**. Nell’intestazione compaiono, nell’ordine in cui li selezioni, tutti quelli che trovano spazio accanto al nome.
 
-I pulsanti compaiono solo nelle chat in cui si possono usare. **Membri** compare nei gruppi, **Messaggi effimeri** e **Aggiungi membri** compaiono dove puoi apportare quelle modifiche, e **Leggi i messaggi ad alta voce** richiede un motore vocale sul dispositivo. Per silenziare la chat, scegli per quanto tempo. Riattivare l’audio ha effetto immediato. La scelta vale solo per questo dispositivo.
+I pulsanti compaiono solo nelle chat in cui si possono usare. **Membri** compare nei gruppi, **Messaggi effimeri** e **Aggiungi membri** compaiono dove puoi apportare quelle modifiche, e **Leggi i messaggi ad alta voce** richiede un motore vocale sul dispositivo. Per silenziare la chat, scegli per quanto tempo. Riattivare l’audio ha effetto immediato. Imposta qui il valore predefinito del dispositivo, oppure personalizzalo per profilo in **Impostazioni predefinite delle chat** e per singola chat in **Impostazioni chat**.
 
 ### Emoji personalizzate
 
@@ -113,7 +113,7 @@ I set di emoji possono aggiungere molte emoji in una volta. Caricare l'anteprima
 
 Le sezioni **Messaggi** e **Conversazioni** hanno ciascuna una riga **Scorri a sinistra** e una riga **Scorri a destra**. Sinistra e destra indicano la direzione in cui si muove il dito, quindi una scelta esplicita resta la stessa quando cambi la lingua dell'app. **Predefinito** segue la direzione di risposta della tua lingua, e la riga mostra l'azione a cui corrisponde in quel momento, ad esempio Predefinito: Rispondi. Gli scorrimenti sulle chat sono disattivati per impostazione predefinita.
 
-Le scelte sono Predefinito, Disattivato, Rispondi, Reagisci, Inoltra, Silenzia / riattiva, Fissa / rimuovi e Letto / non letto. L’azione scelta resta disponibile solo per i messaggi o le chat a cui può essere applicata. **Trascina verso il basso per mostrare le conversazioni non lette** è attiva per impostazione predefinita. Quando è attiva, trascinando verso il basso l'elenco delle chat si mostrano solo quelle non lette, e **Mostra tutte** riporta all'elenco completo. **Ripristina valori predefiniti** ripristina le impostazioni predefinite.
+Le scelte sono Predefinito, Disattivato, Rispondi, Reagisci, Inoltra, Silenzia / riattiva, Fissa / rimuovi e Letto / non letto. L’azione scelta resta disponibile solo per i messaggi o le chat a cui può essere applicata. **Trascina verso il basso per mostrare le conversazioni non lette** è attiva per impostazione predefinita. Quando è attiva, trascinando verso il basso l'elenco delle chat si mostrano solo quelle non lette, e **Mostra tutte** riporta all'elenco completo. **Capovolgi per mostrare il codice QR** ti permette di inclinare il bordo superiore del telefono lontano da te per mostrare il codice QR del tuo profilo senza uscire da una chat. **Ripristina valori predefiniti** ripristina le impostazioni predefinite.
 
 ### Cartelle
 
@@ -194,7 +194,7 @@ L'anteprima di leggibilità mostra un testo di esempio. I suoi interruttori per 
 | Motore | Il motore vocale installato, indicato come **Motore sul dispositivo** oppure **Può usare la voce in rete**. |
 | Voce | **Voce offline automatica** usa la migliore voce offline installata per la lingua del messaggio. Puoi selezionare una voce quando è installata e funziona offline. Se la voce salvata non è disponibile, l'app ti dice quale voce sta usando al suo posto. |
 | Velocità del parlato | **Sistema** segue l'impostazione del tuo dispositivo. Puoi anche scegliere un preset, oppure scegliere **Personalizzata** e inserire una velocità da 0,1× a 10,0×. |
-| Leggi i messaggi ad alta voce per impostazione predefinita | Quando si apre una chat, i messaggi non letti vengono letti ad alta voce, a meno che quella chat abbia una propria impostazione. |
+| Leggi i messaggi ad alta voce per impostazione predefinita | Quando si apre una chat, i messaggi non letti vengono letti ad alta voce, a meno che le **Impostazioni predefinite delle chat** del tuo profilo o le **Impostazioni chat** di quella chat non sostituiscano l'impostazione. |
 | Parla sopra i contenuti multimediali in riproduzione | La voce viene riprodotta sopra gli altri audio in corso. |
 | Volume della voce sui contenuti multimediali | Disponibile solo quando **Parla sopra i contenuti multimediali in riproduzione** è attivo. Basso, Medio o Alto: 35, 60 o 85 percento del volume del motore vocale. |
 | Aggiorna | Cerca di nuovo motori e voci. |
@@ -256,7 +256,8 @@ Il dispositivo che ha attivato i backup ne salva uno circa una volta al giorno m
 - **Allegati più grandi** elenca i file più grandi così puoi rimuoverli.
 - **Rimuovi allegati meno recenti** rimuove gli allegati più vecchi di 1 settimana, 1 mese, 3 mesi, 6 mesi o 1 anno.
 - **Cancella immagini e file temporanei** rimuove le copie in cache.
-- **Conserva contenuti multimediali** può essere **Per sempre**, **1 anno**, **6 mesi** o **30 giorni**. Scegliendo un periodo più breve, ti viene chiesto prima di confermare.
+- **Conserva contenuti multimediali** (in **Pulizia automatica**) può essere **Per sempre**, **1 anno**, **6 mesi** o **30 giorni**. Scegliendo un periodo più breve, ti viene chiesto prima di confermare.
+- **Salva i documenti in** sceglie dove vanno i documenti salvati: **Download**, **Scegli cartella…** o **Chiedi ogni volta**.
 - Ogni chat ha **Rimuovi tutti gli allegati**. Un allegato condiviso in più chat viene conteggiato in ciascuna.
 
 I messaggi continuano a mostrare gli allegati rimossi dal dispositivo, e puoi scaricarli di nuovo finché la copia del mittente è ancora disponibile.
@@ -270,7 +271,7 @@ I **Download automatici** ti permettono di impostare una regola separata per ogn
 - **Ripristina impostazioni di download** ripristina la regola predefinita per ogni tipo di contenuto.
 - **Anteprime delle immagini in chat** è disattivata per impostazione predefinita. Quando è attiva, i link JPEG Blossom diretti in una chat mostrano un'anteprima dell'immagine. Caricare un'anteprima può rivelare il tuo indirizzo IP a chi ospita l'immagine. Quando è disattivata, il link resta un normale link.
 - **Carica automaticamente le GIF remote** è disattivata per impostazione predefinita. Caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. Quando l’opzione è disattivata, tocca una GIF per caricarla.
-- **Qualità dei contenuti** per i contenuti inviati: Bassa (circa 150 KB per foto), Standard (circa 500 KB), Alta (circa 1,5 MB) oppure Originale. La qualità si applica alle nuove foto e ai nuovi messaggi vocali.
+- **Qualità dei contenuti** per i contenuti inviati: Bassa (circa 150 KB per foto), Standard (circa 500 KB), Alta (circa 1,5 MB) oppure Originale. La qualità si applica alle nuove foto, ai nuovi messaggi vocali e ai video registrati con la fotocamera di White Noise.
 
 Dalle foto vengono sempre rimossi la posizione e i dettagli del dispositivo, anche con Originale. I video perdono i tag del file, e l'audio importato viene inviato invariato. Vedi [Contenuti multimediali](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ Dalle foto vengono sempre rimossi la posizione e i dettagli del dispositivo, anc
 
 ### Cancella tutti i dati dell’app
 
-> **Attenzione:** questa operazione elimina definitivamente tutti i profili da questo dispositivo con chat, messaggi, media e chiavi salvate. Rimuove dai relay anche le chiavi di invito ed elimina impostazioni, bozze, notifiche, scorciatoie e contenuti del widget di White Noise. I file che hai salvato sul telefono rimangono. Se vuoi accedere di nuovo, esegui prima il backup delle chiavi private.
+> **Attenzione:** questa operazione elimina definitivamente tutti i profili da questo dispositivo con chat, messaggi, media e chiavi salvate. Rimuove dai relay anche le chiavi di invito ed elimina impostazioni, bozze, notifiche, scorciatoie e contenuti del widget di White Noise. I file che hai salvato sul telefono rimangono. Esegui prima il backup della chiave privata di ogni profilo e verifica un metodo locale funzionante per decifrare eventuali backup cifrati `ncryptsec1`; vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import). Se la cancellazione non termina del tutto, alcuni dati locali potrebbero restare sul dispositivo.
 
 Tocca **Cancella tutti i dati dell’app**, controlla l’elenco, poi digita **ERASE** per confermare. Se l’autenticazione del dispositivo è attiva, l’app chiede prima il blocco schermo. White Noise si chiude al termine dell’operazione e la prossima volta si apre sulla schermata di benvenuto.
 

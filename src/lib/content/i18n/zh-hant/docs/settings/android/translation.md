@@ -22,7 +22,7 @@ White Noise 只支援由原開發者簽署的 Offline Translator 0.8.3 或更新
 
 ### 疑難排解
 
-- **請安裝 Offline Translator 以在此裝置上翻譯。** 從上方的連結安裝。
+- **請安裝 Offline Translator 以在此裝置上翻譯。** 請依照上述步驟安裝。
 - **此引擎未經驗證或不受支援。未傳送任何文字。** 請依照上述步驟安裝原開發者發布的 Offline Translator。
 - **不支援此版本的 Offline Translator。請更新後重試。** 請將 Offline Translator 更新至 0.8.3 或更新版本。
 - **無法連線 Offline Translator。請先開啟一次，然後重試。** 開啟 Offline Translator，再回來重試。
@@ -37,7 +37,7 @@ White Noise 只支援由原開發者簽署的 Offline Translator 0.8.3 或更新
 
 ## 全域設定
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻譯設定，包含 Offline Translator 聲明、已關閉的自動翻譯訊息、目標語言和從 GitHub 安裝。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">翻譯設定會指出它推薦的引擎，並在你開啟自動翻譯之前說明文字在哪裡處理。選取圖片即可放大。</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻譯設定，包含 Offline Translator 聲明、已關閉的自動翻譯訊息、目標語言和從 GitHub 安裝。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">圖示為 2026.11.17 版本（當時的安裝按鈕文字為「從 GitHub 安裝」；2026.12.18 版本改為「安裝 Offline Translator」）。選取圖片即可放大。</figcaption></figure>
 
 開啟**設定 > 語音與語言 > 翻譯**。畫面會再次顯示上述隱私權警告。這些設定適用於這部裝置。你可以在**設定 > 個人檔案 > 聊天預設設定**中為各個人檔案另行設定，也可在各聊天的**聊天設定**中個別設定。
 

@@ -12,15 +12,15 @@ White Noise exporta las copias de seguridad de identidad como cadenas NIP-49 `nc
 
 ## Claves de invitación
 
-Las claves de invitación, también llamadas paquetes de claves, se publican en tus relés para que otros puedan añadirte a grupos. Necesitas al menos una clave publicada para recibir nuevas invitaciones. En iOS, activa primero **Herramientas de desarrollo**, luego abre **Herramientas de desarrollo > Paquetes de llaves** y toca **Publicar nuevo paquete de llaves**. En Android, abre **Configuración** > **Ayuda y soporte** > **Herramientas de desarrollo** > **Gestión de paquetes de llaves** y toca **Publicar nuevo paquete de claves**. **Actualizar paquetes de llaves** vuelve a publicar el paquete actual sin reemplazarlo, y **Eliminar paquete de claves** publica un evento de eliminación y borra el paquete de la caché local. Android agrupa los paquetes en **Este dispositivo** y **Otros paquetes de llaves**. Cada paquete aparece como **Publicado** o **Sin publicar**, y **Seguridad cuántica** o **Clásico**. Cuando este dispositivo tiene un paquete poscuántico publicado, el perfil, en la parte superior de **Configuración** de Android, muestra **Listo con seguridad cuántica**. Consulta la guía de grupos para [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
+Las claves de invitación, también llamadas paquetes de claves, se publican en tus relés para que otros puedan añadirte a grupos. Necesitas al menos una clave publicada para recibir nuevas invitaciones. En iOS, activa primero **Herramientas de desarrollo**, luego abre **Herramientas de desarrollo > Paquetes de claves** y toca **Publicar nuevo paquete de claves**. En Android, abre **Configuración** > **Ayuda y soporte** > **Herramientas de desarrollo** > **Gestión de paquetes de llaves** y usa **Publicar nuevo paquete de claves**; **Actualizar paquetes de llaves** vuelve a publicar el paquete actual sin reemplazarlo, y **Eliminar paquete de claves** publica un evento de eliminación y borra el paquete de la caché local. Android agrupa los paquetes en **Este dispositivo** y **Otros paquetes de llaves**. Cada paquete aparece como **Publicado** o **Sin publicar**, y **Seguridad cuántica** o **Clásico**. Cuando este dispositivo tiene un paquete poscuántico publicado, el perfil, en la parte superior de **Configuración** de Android, muestra **Listo con seguridad cuántica**. Consulta la guía de grupos para [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
 
 ## Android: claves del perfil
 
 Abre **Configuración** > **Perfil** > **Claves del perfil**. El encabezado muestra si el perfil usa **Firma local** o un **Firmante externo**. También muestra si la sesión de la cuenta está en ejecución, junto con el estado de la conexión.
 
 - **Llave pública**: **Copiar clave pública** copia tu clave pública.
-- **Clave privada** (solo con firma local): **Mostrar clave privada** revela la clave sin copiarla, y **Copiar clave privada** la copia. White Noise borra esa copia del portapapeles pasados unos 60 segundos, salvo que copies otra cosa antes, y Android puede ejecutar el borrado con retraso.
-- Si iniciaste sesión con Amber, Amber guarda la clave privada, así que administra las copias de seguridad en Amber.
+- **Clave privada** (solo con firma local): **Mostrar clave privada** revela la clave sin copiarla, y **Copiar clave privada** la copia. Acceder a la clave privada o exportarla solicita el bloqueo de pantalla o una confirmación biométrica del dispositivo cuando hay uno configurado. White Noise borra esa copia del portapapeles pasados unos 60 segundos, salvo que copies otra cosa antes, y Android puede ejecutar el borrado con retraso.
+- Si iniciaste sesión con Amber o con una aplicación de firma remota, esa aplicación de firma guarda la clave privada, así que administra las copias de seguridad allí.
 
 ### Exportar la clave privada
 
@@ -35,7 +35,7 @@ Abre **Configuración** > **Perfil** > **Claves del perfil**. El encabezado mues
 **Cerrar sesión** está al final de **Configuración** y en **Sesión de cuenta**, dentro de Claves del perfil.
 
 
-- **Permanece en este dispositivo:** Se conservan tus grupos y tu historial de mensajes, y también tus borradores. El perfil sigue disponible en este dispositivo, así que puedes volver a iniciar sesión desde el selector de cuentas.
+- **Permanece en este dispositivo:** Se conservan tus grupos, tu historial de mensajes y tus borradores de texto. Los mensajes de voz sin enviar se eliminan. El perfil sigue disponible en este dispositivo, así que puedes volver a iniciar sesión desde el selector de cuentas.
 - **Qué cambia:** Las notificaciones de esta cuenta se detienen y se borran los datos temporales de la app.
 - **Eliminar las claves de invitación de los relays**: Activado de forma predeterminada. Intenta eliminarlas para que no recibas invitaciones de grupo nuevas mientras tienes la sesión cerrada. Desactívalo para dejarlas publicadas.
 

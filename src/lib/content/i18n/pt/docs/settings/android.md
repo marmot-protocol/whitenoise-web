@@ -24,11 +24,11 @@ Em versões instaladas fora de uma loja de apps, a linha **Atualizações do app
 
 ### Sair
 
-Sair da conta mantém seus grupos, o histórico de mensagens e os rascunhos neste dispositivo. **Sair & apagar** é diferente. Ele exclui permanentemente as mensagens e os dados de criptografia de grupo deste perfil e remove a chave dele deste dispositivo. Também remove as chaves de convite dele dos relays. Faça backup da sua chave privada antes. Veja [Identidade e chaves](/docs/settings/identity).
+Sair da conta mantém seus grupos, o histórico de mensagens e os rascunhos de texto neste dispositivo. Mensagens de voz não enviadas são excluídas. **Sair & apagar** é diferente. Ele exclui permanentemente as mensagens e os dados de criptografia de grupo deste perfil e remove a chave dele deste dispositivo. Também remove as chaves de convite dele dos relays. Faça backup da sua chave privada antes. Veja [Identidade e chaves](/docs/settings/identity).
 
 ## Perfil
 
-<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Configurações do perfil com Perfil, Chaves do perfil e Relays de rede." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Perfil contém Perfil, Chaves do perfil e Relays de rede. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Configurações do perfil com Perfil, Chaves do perfil e Relays de rede." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Mostrado a partir da versão 2026.11.17: Perfil exibe Perfil, Chaves do perfil e Relays de rede; a versão 2026.12.18 adiciona Dispositivos e Padrões das conversas. Selecione a imagem para ampliar.</figcaption></figure>
 
 **Perfil** contém **Perfil**, **Chaves do perfil**, **Relays de rede**, **Dispositivos** e **Padrões das conversas**.
 
@@ -51,7 +51,7 @@ Edite seu nome, sua foto e outros detalhes do perfil. Veja [Perfis](/docs/using/
 
 ### Chaves do perfil
 
-**Chaves do perfil** mostra suas chaves pública e privada junto com o status da sessão da conta. As linhas da chave privada abaixo só aparecem para um perfil que assina com a própria chave. Um perfil conectado com o Amber mantém a chave no Amber.
+**Chaves do perfil** mostra suas chaves pública e privada junto com o status da sessão da conta. As linhas da chave privada abaixo só aparecem para um perfil que assina com a própria chave; visualizar, copiar ou exportar a chave pede o bloqueio de tela ou a confirmação biométrica do dispositivo quando houver um configurado. Um perfil conectado com o Amber ou com um assinador remoto mantém a chave nesse assinador.
 
 - **Copiar chave privada** coloca a chave na área de transferência. Qualquer app que leia a área de transferência pode vê-la, e o app a limpa após cerca de 60 segundos, embora o Android possa executar a limpeza com atraso.
 - **Exportar chave privada criptografada** e **Exportar nsec** salvam um backup. A exportação em texto simples mostra primeiro um aviso, porque quem tiver a chave controla sua conta.
@@ -96,7 +96,7 @@ Esta tela controla onde seu perfil publica informações e recebe convites. Veja
 
 **Atalhos no cabeçalho da conversa** adiciona botões ao lado do nome da conversa, no topo de cada chat. Nenhum vem ativado no início. Marque qualquer um entre **Pesquisar na conversa**, **Silenciar / ativar som**, **Ler mensagens em voz alta**, **Mensagens temporárias**, **Membros** e **Adicionar membros**. O cabeçalho mostra quantos couberem ao lado do nome da conversa, na ordem em que você os marcar.
 
-Um botão só aparece nas conversas em que se aplica. **Membros** aparece em grupos, **Mensagens temporárias** e **Adicionar membros** aparecem onde você tem permissão para alterá-los, e **Ler mensagens em voz alta** precisa de um motor de fala no dispositivo. Silenciar pergunta por quanto tempo, enquanto reativar o som vale na hora. A escolha vale somente neste dispositivo.
+Um botão só aparece nas conversas em que se aplica. **Membros** aparece em grupos, **Mensagens temporárias** e **Adicionar membros** aparecem onde você tem permissão para alterá-los, e **Ler mensagens em voz alta** precisa de um motor de fala no dispositivo. Silenciar pergunta por quanto tempo, enquanto reativar o som vale na hora. Defina aqui o padrão do dispositivo ou personalize por perfil em **Padrões das conversas** e por conversa em **Configurações da conversa**.
 
 ### Emoji personalizados
 
@@ -113,7 +113,7 @@ Os conjuntos de emojis podem adicionar muitos emojis de uma vez. Carregar a pré
 
 As seções **Mensagens** e **Conversas** têm, cada uma, uma linha **Deslizar à esquerda** e uma **Deslizar à direita**. Esquerda e direita descrevem a direção em que seu dedo se move, então uma escolha explícita continua igual quando você muda o idioma do app. **Padrão** segue a direção de resposta do seu idioma, e a linha mostra a ação para a qual ele se resolve no momento, como Padrão: Responder. Os deslizes em conversas vêm desativados.
 
-As opções são Padrão, Desativado, Responder, Reagir, Encaminhar, Silenciar / ativar som, Fixar / desafixar e Lida / não lida. A ação escolhida só fica disponível para as mensagens ou conversas a que ela se aplica. **Puxe para baixo para mostrar conversas não lidas** vem ativado. Quando está ativado, puxar a lista de conversas para baixo mostra só as não lidas, e **Mostrar todas** volta à lista completa. **Redefinir padrões** restaura os padrões.
+As opções são Padrão, Desativado, Responder, Reagir, Encaminhar, Silenciar / ativar som, Fixar / desafixar e Lida / não lida. A ação escolhida só fica disponível para as mensagens ou conversas a que ela se aplica. **Puxe para baixo para mostrar conversas não lidas** vem ativado. Quando está ativado, puxar a lista de conversas para baixo mostra só as não lidas, e **Mostrar todas** volta à lista completa. **Virar para mostrar o código QR** permite inclinar a borda superior do celular para longe de você para exibir o código QR do seu perfil sem sair de uma conversa. **Redefinir padrões** restaura os padrões.
 
 ### Pastas
 
@@ -194,7 +194,7 @@ A pré-visualização da legibilidade mostra um texto de exemplo. Os botões del
 | Motor | O motor de fala instalado, identificado como **Motor no dispositivo** ou **Pode usar fala em rede**. |
 | Voz | **Voz off-line automática** usa a melhor voz off-line instalada para o idioma da mensagem. Você pode selecionar uma voz quando ela estiver instalada e funcionar off-line. Se a voz que você salvou não estiver disponível, o app informa qual voz está usando no lugar. |
 | Velocidade da fala | **Sistema** segue a configuração do seu dispositivo. Você também pode escolher uma predefinição, ou escolher **Personalizada** e digitar uma velocidade de 0,1× a 10,0×. |
-| Ler mensagens em voz alta por padrão | Quando um chat abre, as mensagens não lidas são lidas em voz alta, a menos que esse chat tenha uma configuração própria. |
+| Ler mensagens em voz alta por padrão | Quando um chat abre, as mensagens não lidas são lidas em voz alta, a menos que os **Padrões das conversas** do seu perfil ou as **Configurações da conversa** desse chat substituam essa opção. |
 | Falar sobre mídia em reprodução | A fala toca por cima de outro áudio que esteja tocando. |
 | Volume da fala sobre a mídia | Disponível só enquanto **Falar sobre mídia em reprodução** está ativado. Baixo, Médio ou Alto: 35, 60 ou 85 por cento do volume do motor de fala. |
 | Atualizar | Procura motores e vozes de novo. |
@@ -256,7 +256,8 @@ O dispositivo em que você ativou os backups salva um backup mais ou menos uma v
 - **Maiores anexos** lista os maiores arquivos para você removê-los.
 - **Remover anexos antigos** remove anexos com mais de 1 semana, 1 mês, 3 meses, 6 meses ou 1 ano.
 - **Limpar fotos e arquivos temporários** remove cópias em cache.
-- **Manter mídia** é **Para sempre**, **1 ano**, **6 meses** ou **30 dias**. Escolher um período mais curto pede que você confirme antes.
+- **Manter mídia** (em **Limpeza automática**) é **Para sempre**, **1 ano**, **6 meses** ou **30 dias**. Escolher um período mais curto pede que você confirme antes.
+- **Salvar documentos em** escolhe onde os documentos salvos vão parar: **Downloads**, **Escolher pasta…** ou **Perguntar sempre**.
 - Cada chat tem **Remover todos os anexos**. Um anexo compartilhado em vários chats conta em cada um.
 
 As mensagens continuam mostrando os anexos removidos do dispositivo, e você pode baixá-los de novo enquanto a cópia de quem enviou ainda estiver disponível.
@@ -270,7 +271,7 @@ Os **Downloads automáticos** permitem definir uma regra separada para cada tipo
 - **Redefinir configurações de download** restaura a regra padrão de cada tipo de mídia.
 - **Prévias de imagens na conversa** vem desativado. Quando ativado, links diretos JPEG do Blossom em um chat mostram uma prévia da imagem. Carregar uma prévia pode revelar seu endereço IP ao host da imagem. Quando desativado, o link continua sendo um link comum.
 - **Carregar GIFs remotos automaticamente** vem desativado. Carregar um GIF compartilha seu endereço IP e o GIF solicitado com o GIPHY. Com a opção desativada, toque em um GIF para carregá-lo.
-- **Qualidade da mídia** da mídia enviada: Baixa (cerca de 150 KB por foto), Padrão (cerca de 500 KB), Alta (cerca de 1,5 MB) ou **Sem alterações**. A qualidade vale para novas fotos e mensagens de voz.
+- **Qualidade da mídia** da mídia enviada: Baixa (cerca de 150 KB por foto), Padrão (cerca de 500 KB), Alta (cerca de 1,5 MB) ou **Sem alterações**. A qualidade vale para novas fotos, mensagens de voz e vídeos gravados com a câmera do White Noise.
 
 As fotos sempre têm a localização e os detalhes do dispositivo removidos, mesmo com **Sem alterações**. Os vídeos perdem as etiquetas do arquivo, e o áudio importado é enviado sem alterações. Veja [Mídia](/docs/using/media/android).
 
@@ -278,7 +279,7 @@ As fotos sempre têm a localização e os detalhes do dispositivo removidos, mes
 
 ### Apagar todos os dados do app
 
-> **Atenção:** isso apaga permanentemente todos os perfis neste dispositivo, junto com as conversas, mensagens, mídias e chaves armazenadas. Também remove as chaves de convite dos relays e apaga as configurações, os rascunhos, as notificações, os atalhos e o conteúdo dos widgets do White Noise. Arquivos que você salvou no celular são mantidos. Faça backup das suas chaves privadas primeiro se quiser entrar novamente.
+> **Atenção:** isso apaga permanentemente todos os perfis neste dispositivo, junto com as conversas, mensagens, mídias e chaves armazenadas. Também remove as chaves de convite dos relays e apaga as configurações, os rascunhos, as notificações, os atalhos e o conteúdo dos widgets do White Noise. Arquivos que você salvou no celular são mantidos. Faça primeiro o backup da chave privada de cada perfil e confirme um método local que funcione para descriptografar qualquer backup criptografado `ncryptsec1`; veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import). Se a exclusão não terminar completamente, alguns dados locais podem permanecer no dispositivo.
 
 Toque em **Apagar todos os dados do app**, revise a lista e digite **ERASE** para confirmar. Se a autenticação do dispositivo estiver ativa, o app pede para você desbloquear a tela primeiro. O White Noise fecha ao terminar e volta à tela de boas-vindas na próxima vez que for aberto.
 

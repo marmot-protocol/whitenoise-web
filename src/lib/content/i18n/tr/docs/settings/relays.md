@@ -17,7 +17,6 @@ Aşağıdaki Android ve iOS röle denetimleri wss:// URL'leri gerektirir. Linux 
 
 **Ayarlar > Profil > Ağ röleleri** yolunu açın. **Röle listeleri**, listelerinizin yayımlanıp yayımlanmadığını gösterir; **Profil röleleri** ise bu profilin kullandığı her röleyi listeler. Bir röleye dokunarak onun adresini ve **Kullanım Amacı** rollerini gösteren **Röle** ekranını açın.
 
-
 ### Röle ekleme
 
 1. **Röle Ekle**'ye dokunun.
@@ -36,12 +35,12 @@ Durum Yayınlandı, Eksik veya Durum kullanılamıyor gösterir. **Yayımlanan l
 
 İçe aktarılan bir .onion rölesi **Tor gerekli** olarak işaretlenir. White Noise Tor üzerinden bağlanmaz; bu yüzden o röleyi atlar. Listeleri burada düzenlerseniz bu röle olmadan yeniden yayımlanırlar.
 
-
 ### Davet teslimi
 
 **Davet teslimi**, **Nerede alırım** listenizdeki röleleri denetler. **Gelen kutusu rölelerini denetle**, tıpkı size davet gönderecek birinin yapacağı gibi her rölede davetlerinizi sorgular ve hiçbir şeyi değiştirmez. Ardından her röle için **Gelen kutusu doğrulandı**, **Gelen kutusu doğrulanamadı** veya **Gelen kutunu reddetti** görünür.
 
 Davetlerin size ulaşmama ihtimali varsa **Tek bir gelen kutusu rölesi** veya **Bazı röleler gelen kutunu reddetti** gibi bir uyarı görünür. **Yedek gelen kutusu rölesi ekle**, **Gelen kutusu rölesi ekle** ve **Gelen kutusu listesinden kaldır** sorunu gidermek için gelen kutusu listenizi değiştirir. Siz onaylayana kadar hiçbir şey yayımlanmaz. Gelen kutusu listesinden kaldırdığınız röle **Nerede paylaşırım** listesinde de varsa o listede kalır.
+
 ### Varsayılanları geri yükleme
 
 > **Uyarı:** **Varsayılan röleleri geri yükle**, bu profilin röle listesini ve rol atamalarını varsayılanlarla değiştirir ve özel röleleriniz kaldırılır.

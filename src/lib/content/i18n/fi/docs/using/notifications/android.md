@@ -11,7 +11,7 @@ White Noise voi näyttää ensin ilmoituksen **Tiedä, kun joku vastaa** esimerk
 
 Jos kieltäydyt, White Noise näyttää tekstin **Ilmoituslupa evätty**. Näkymässä lukee silloin **Ilmoitukset ovat pois päältä**. Napauta sitä avataksesi Androidin asetukset, kytke ilmoitukset päälle White Noiselle ja palaa takaisin.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ilmoitusasetukset, joissa esikatseluvaihtoehdot Nimi ja viesti, Vain nimi ja Piilotettu on korostettu." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Ilmoitusten esikatselu määrää, sisältävätkö ilmoitukset nimet ja viestitekstin. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ilmoitusasetukset, joissa esikatseluvaihtoehdot Nimi ja viesti, Vain nimi ja Piilotettu on korostettu." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17 (ennen kuin Ilmoitusprofiilit lisättiin): Ilmoitusten esikatselu määrää, sisältävätkö ilmoitukset nimet ja viestitekstin. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Valitse, mitä ilmoituksissa näkyy
 

@@ -11,7 +11,7 @@ White Noise 可能會先顯示**有人回覆時立即得知**，例如在你開�
 
 如果你拒絕，White Noise 會顯示**通知權限被拒絕**。畫面接著會顯示**通知已關閉**。點一下它以開啟 Android 設定，為 White Noise 開啟通知，然後返回。
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="通知設定，以外框標出「名稱和訊息」、「僅名稱」和「隱藏」預覽選項。" loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">通知預覽可控制提醒是否包含名稱和訊息文字。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="通知設定，以外框標出「名稱和訊息」、「僅名稱」和「隱藏」預覽選項。" loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">圖示為 2026.11.17 版本（在新增「通知模式」之前）：通知預覽可控制提醒是否包含名稱和訊息文字。選取圖片可放大檢視。</figcaption></figure>
 
 ## 選擇通知顯示的內容
 

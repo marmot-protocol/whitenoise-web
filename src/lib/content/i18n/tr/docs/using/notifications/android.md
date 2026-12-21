@@ -10,7 +10,7 @@ Bildirimlerin ne göstereceğini, White Noise’un bildirimleri arka planda nas�
 White Noise önce **Biri yanıt verdiğinde haberin olsun** mesajıyla izin isteyebilir. Örneğin bu mesaj bir sohbeti açtıktan sonra görünebilir. Android’in izin istemini görmek için **Bildirimleri aç** düğmesine dokunun. **Şimdi değil** seçeneğine dokunursanız White Noise kendiliğinden tekrar sormaz. Daha sonra **Bildirimlere izin ver** seçeneğine dokunabilirsiniz.
 Reddederseniz White Noise **Bildirim izni reddedildi** gösterir. Ekran ardından **Bildirimler kapalı** gösterir. Android Ayarları'nı açmak için ona dokunun, White Noise için bildirimleri açın, sonra geri dönün.
 
-<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ad ve mesaj, Yalnızca ad ve Gizli önizleme seçenekleri çerçeve içine alınmış Bildirimler ayarları." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Bildirim önizlemesi, uyarıların adları ve mesaj metnini içerip içermeyeceğini belirler. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Ad ve mesaj, Yalnızca ad ve Gizli önizleme seçenekleri çerçeve içine alınmış Bildirimler ayarları." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">2026.11.17 sürümünden görünüm (Bildirim profilleri eklenmeden önce): Bildirim önizlemesi, uyarıların adları ve mesaj metnini içerip içermeyeceğini belirler. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Bildirimlerin neyi göstereceğini seçin
 

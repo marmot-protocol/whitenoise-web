@@ -43,7 +43,7 @@ Bir görsel yüklenemezse PNG veya JPEG deneyin.
 
 > Gruptan çıkarılan üyeler sohbete erişimini kaybeder ve bilgilendirilmez. Çıkarma, onların zaten aldığı mesajları silemez.
 
-- **Ekleme:** **Üyeler ekle** seçeneğine dokunun ve kişileri seçin. İnceleme ekranı kişileri eklediğiniz grubu, seçtiğiniz kişileri ve işlemi yaptığınız hesabı gösterir. Davetleri göndermek için **Üye ekle** düğmesine, vazgeçmek için **İptal** düğmesine dokunun. 1.000 veya daha fazla üyesi olan gruplarda White Noise, ek davetlerin güvenilir biçimde teslim edilemeyebileceği konusunda uyarır. Yine de devam edebilirsiniz.
+- **Ekleme:** **Üye ekle** seçeneğine dokunun ve kişileri seçin. İnceleme ekranı kişileri eklediğiniz grubu, seçtiğiniz kişileri ve işlemi yaptığınız hesabı gösterir. Davet göndermek için **Üye ekle**, vazgeçmek için **İptal** düğmesine dokunun. 1.000 veya daha fazla üyesi olan gruplarda White Noise, ek davetlerin güvenilir biçimde teslim edilemeyebileceği konusunda uyarır. Yine de devam edebilirsiniz.
 - **Çıkarma:** Bir üyede **Gruptan çıkar**'ı seçin ve onaylayın.
 - **Yönetici yapma veya yöneticiliği geri alma:** Bir üyede **Yönetici yetkisi ver** veya **Yöneticiliği geri al**'ı seçin.
 - **Yöneticiliği devretme:** **Yönetimi devret**'e dokunun ve bir üye seçin. Hemen yöneticilikten çekilirsiniz.

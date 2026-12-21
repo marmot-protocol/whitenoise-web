@@ -4,7 +4,7 @@ Nämä asetukset rajoittavat, mitä muut ihmiset ja sovellukset näkevät puheli
 
 ## Laitteen suojaus
 
-<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Yksityisyys- ja suojausasetukset, joissa laitteen suojaus, estetyt käyttäjät ja katoavien viestien oletus." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Laitteen suojaus kattaa näytön suojauksen, Incognito-näppäimistön ja laitteen tunnistautumisen, joka vaatii ensin näytön lukituksen. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Yksityisyys- ja suojausasetukset, joissa laitteen suojaus, estetyt käyttäjät ja katoavien viestien oletus." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17: Laitteen suojaus kattaa näytön suojauksen, Incognito-näppäimistön ja laitteen tunnistautumisen; versio 2026.12.18 lisää valinnan Tyhjennä, kun linkitys poistetaan ja piilottaa kohdan Estetyt käyttäjät, kun se on tyhjä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 - **Näytön suojaus** estää kuvakaappaukset ja piilottaa White Noisen Androidin viimeisimpien sovellusten esikatselusta. Kytke se pois päältä, jos haluat sallia kuvakaappaukset. Tämä on laitteen asetus.
 - **Incognito-näppäimistö** pyytää näppäimistöä olemaan oppimatta siitä, mitä kirjoitat White Noisessa. Näppäimistö ei välttämättä noudata pyyntöä. Tämä asetus koskee laitetta.

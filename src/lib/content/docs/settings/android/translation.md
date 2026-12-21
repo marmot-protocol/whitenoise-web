@@ -22,7 +22,7 @@ Add the **Translate** shortcut to the composer, or turn on **Translate** there, 
 
 ### Troubleshooting
 
-- **Install Offline Translator to translate on this device:** Install it from the link above.
+- **Install Offline Translator to translate on this device:** Install it using the steps above.
 - **This engine is unverified or unsupported. No text was sent:** Install Offline Translator from its original developer using the steps above.
 - **This Offline Translator version isn’t supported. Update it, then retry:** Update Offline Translator to version 0.8.3 or newer.
 - **Couldn’t reach Offline Translator. Open it once, then retry:** Open Offline Translator, then return and try again.
@@ -37,7 +37,7 @@ Add the **Translate** shortcut to the composer, or turn on **Translate** there, 
 
 ## Global settings
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Translation settings with the Offline Translator notice, Automatically translate messages switched off, Target language and Install from GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Translation names its recommended engine and explains where text is processed before you turn on automatic translation. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="Translation settings with the Offline Translator notice, Automatically translate messages switched off, Target language and Install from GitHub." loading="lazy" width="360" height="440" /></a><figcaption class="type-small">Shown from version 2026.11.17 (where the install button said Install from GitHub; version 2026.12.18 uses Install Offline Translator). Select the image to enlarge.</figcaption></figure>
 
 Open **Settings > Voice & language > Translate**. The screen repeats the privacy warning above. These are the device settings. Each profile can change them under **Settings > Account > Chat defaults**, and each chat in its **Chat settings**.
 
