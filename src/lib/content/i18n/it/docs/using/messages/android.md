@@ -78,7 +78,7 @@ La prima volta che traduci, White Noise ti avvisa che Offline Translator può sc
 2. Attendi mentre compare **Traduzione sul dispositivo…**, e la traduzione sostituisce poi il testo originale.
 3. Tocca di nuovo **Traduci** per tornare all'originale.
 
-Se Offline Translator manca, il messaggio ti dice di installarlo. Usa **Installa da Zapstore** o **Installa da GitHub**. Per la lingua di destinazione, **Traduci automaticamente i messaggi** e le scelte per singola chat **Usa impostazione globale**, **Attivo** e **Disattivato**, vedi [Traduci i messaggi](/docs/settings/android/translation) nella guida alle Impostazioni.
+Se Offline Translator manca, la chat mostra **Installa Offline Translator per tradurre su questo dispositivo.** Per installarlo, tocca **Installa Offline Translator** come descritto in [Traduci i messaggi](/docs/settings/android/translation) nella guida alle Impostazioni. La stessa guida spiega anche la lingua di destinazione, **Traduci automaticamente i messaggi** e le scelte per singola chat **Predefinito**, **Attivato** e **Disattivato**.
 
 Per tradurre ciò che scrivi, aggiungi la scorciatoia **Traduci** al campo messaggio. Una riga **Verrà inviato** mostra la traduzione mentre viene preparata, e il segnaposto dice "La traduzione appare qui". Non viene inviato nulla finché la traduzione non è pronta, e **Invia** consegna la traduzione. La traduzione è disattivata mentre detti. Se l'app non riesce a rilevare la lingua, scrivi un po' di più.
 

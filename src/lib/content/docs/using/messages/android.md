@@ -78,7 +78,7 @@ The first time you translate, White Noise warns that Offline Translator can writ
 2. Wait while **Translating on device…** shows, and the translation then replaces the original text.
 3. Tap **Translate** again to switch back to the original.
 
-If Offline Translator is missing, the message says to install it. Use **Install from Zapstore** or **Install from GitHub**. For the target language, **Automatically translate messages** and the per-chat choices **Use global setting**, **On** and **Off**, see [Translate messages](/docs/settings/android/translation) in the Settings guide.
+If Offline Translator is missing, the chat shows **Install Offline Translator to translate on this device.** To install it, tap **Install Offline Translator** as described in [Translate messages](/docs/settings/android/translation) in the Settings guide. That guide also covers the target language, **Automatically translate messages** and the per-chat choices **Default**, **On** and **Off**.
 
 To translate what you write, add the **Translate** shortcut to the composer. A **Will send** line shows the translation as it is prepared, and the placeholder reads "Translation appears here". Nothing is sent until the translation is ready, and **Send** delivers the translation. Translation is off while you dictate. If the app can't detect the language, type a bit more.
 

@@ -78,7 +78,7 @@ Ensimmäisellä käännöskerralla White Noise varoittaa, että Offline Translat
 2. Odota, kun **Käännetään laitteella…** näkyy, ja käännös korvaa sitten alkuperäisen tekstin.
 3. Napauta **Käännä** uudelleen palataksesi alkuperäiseen.
 
-Jos Offline Translator puuttuu, viesti kehottaa asentamaan sen. Käytä **Asenna Zapstoresta** tai **Asenna GitHubista**. Kohdekieltä, **Käännä viestit automaattisesti** -asetusta ja keskustelukohtaisia valintoja **Käytä yleistä asetusta**, **Päällä** ja **Pois** koskevat tiedot löytyvät Asetukset-oppaan kohdasta [Käännä viestejä](/docs/settings/android/translation).
+Jos Offline Translator puuttuu, keskustelussa näkyy **Asenna Offline Translator, jotta voit kääntää tällä laitteella.** Asenna se napauttamalla **Asenna Offline Translator** Asetukset-oppaan kohdan [Käännä viestejä](/docs/settings/android/translation) ohjeiden mukaisesti. Sama opas kertoo myös kohdekielestä, **Käännä viestit automaattisesti** -asetuksesta ja keskustelukohtaisista valinnoista **Oletus**, **Päällä** ja **Pois**.
 
 Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto viestikenttään. **Lähetetään**-rivi näyttää käännöksen sitä valmisteltaessa, ja paikkamerkki on ”Käännös näkyy tässä”. Mitään ei lähetetä, ennen kuin käännös on valmis, ja **Lähetä** toimittaa käännöksen. Käännös on pois päältä sanelun aikana. Jos sovellus ei tunnista kieltä, kirjoita hieman lisää.
 

@@ -78,7 +78,7 @@ Duraklatmak veya sürdürmek için **Okumayı duraklat** ve **Okumaya devam et**
 2. **Cihazda çevriliyor…** görünürken bekleyin; çeviri ardından özgün metnin yerini alır.
 3. Özgün metne dönmek için **Çevir**'e yeniden dokunun.
 
-Offline Translator yoksa mesaj onu yüklemenizi söyler. **Zapstore’dan yükle** veya **GitHub’dan yükle**'yi kullanın. Hedef dil, **Mesajları otomatik çevir** ve sohbet başına **Genel ayarı kullan**, **Açık** ile **Kapalı** seçenekleri için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasına bakın.
+Offline Translator yüklü değilse sohbette **Bu cihazda çeviri için Offline Translator yükleyin.** mesajı görünür. Yüklemek için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasında açıklandığı gibi **Offline Translator’ı yükle**'ye dokunun. Hedef dil, **Mesajları otomatik çevir** ve sohbet başına **Varsayılan**, **Açık** ile **Kapalı** seçenekleri de aynı sayfada anlatılır.
 
 Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin. **Gönderilecek** satırı, çeviriyi hazırlanırken gösterir ve yer tutucuda "Çeviri burada görünür" yazar. Çeviri hazır olana kadar hiçbir şey gönderilmez ve **Gönder** çeviriyi iletir. Dikte ederken çeviri kapalıdır. Uygulama dili algılayamazsa biraz daha yazın.
 

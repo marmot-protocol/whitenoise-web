@@ -78,7 +78,7 @@ Beim ersten Übersetzen warnt White Noise, dass Offline Translator Nachrichtente
 2. Warte, während **Übersetzung auf dem Gerät…** angezeigt wird; die Übersetzung ersetzt dann den Originaltext.
 3. Tippe erneut auf **Übersetzen**, um zum Original zurückzukehren.
 
-Wenn Offline Translator fehlt, weist dich eine Meldung darauf hin, dass du es installieren musst. Nutze **Über Zapstore installieren** oder **Über GitHub installieren**. Zur Zielsprache, zu **Nachrichten automatisch übersetzen** und zu den Auswahlmöglichkeiten pro Chat **Globale Einstellung verwenden**, **An** und **Aus** siehe [Nachrichten übersetzen](/docs/settings/android/translation) im Leitfaden zu den Einstellungen.
+Wenn Offline Translator fehlt, zeigt der Chat **Installiere Offline Translator für lokale Übersetzungen.** an. Installiere es mit **Offline Translator installieren**, wie unter [Nachrichten übersetzen](/docs/settings/android/translation) im Leitfaden zu den Einstellungen beschrieben. Dort findest du auch die Zielsprache, **Nachrichten automatisch übersetzen** und die Auswahlmöglichkeiten pro Chat **Standard**, **Ein** und **Aus**.
 
 Um zu übersetzen, was du schreibst, füge dem Nachrichtenfeld die Schnellaktion **Übersetzen** hinzu. Eine Zeile **Wird gesendet** zeigt die Übersetzung, während sie vorbereitet wird, und der Platzhalter lautet „Hier erscheint die Übersetzung“. Es wird nichts gesendet, bis die Übersetzung bereit ist, und mit **Nachricht senden** wird die Übersetzung gesendet. Die Übersetzung ist ausgeschaltet, während du diktierst. Wenn die App die Sprache nicht erkennen kann, schreibe etwas mehr.
 
