@@ -44,7 +44,7 @@ Both devices need an up-to-date version of White Noise and must be online. The d
 6. Check that both devices show the same emoji, in the same order. On the new device, tap **They Match**.
 7. On the device that has your chats, you can change the new device's name and the **Add to All My Chats** and **Bring Chat History** switches. Both are on by default. Then tap **They Match — Link Device**.
 
-The new device then shows **Device Linked**, and you can name it there with **Save Name**. Chats appear on it as your other device adds it. Older chats turn on once everyone in them updates White Noise. See [Linked devices in a chat](/docs/using/groups/ios#linked-devices-in-a-chat).
+The new device then shows **Device Linked**, and you can name it there with **Save Name**. Chats appear on it as your other device adds it. Chats that need an app update turn on once everyone in them updates White Noise. See [Linked devices in a chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 **Add a New Device** in **Settings > Devices** shows these steps on the device that has your chats and waits for the request. If this device is already linked to others, linking it to another device moves it to that device's list.
 
