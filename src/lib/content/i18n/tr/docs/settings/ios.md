@@ -44,7 +44,7 @@ Her iki cihazda da White Noise güncel olmalı ve cihazlar çevrimiçi olmalıd�
 6. İki cihazın aynı emojileri aynı sırayla gösterdiğini kontrol edin. Yeni cihazda **Eşleşiyor** seçeneğine dokunun.
 7. Sohbetlerin bulunduğu cihazda yeni cihazın adını ve **Tüm Sohbetlerime Ekle** ile **Sohbet Geçmişini Getir** ayarlarını değiştirebilirsiniz. İkisi de varsayılan olarak açıktır. Ardından **Eşleşiyor — Cihazı Bağla** seçeneğine dokunun.
 
-Yeni cihazda **Cihaz Bağlandı** görünür. O cihazda bir ad verip **Adı Kaydet** seçeneğine dokunabilirsiniz. Diğer cihaz yeni cihazı sohbetlere ekledikçe sohbetler görünür. Eski sohbetler tüm üyeler White Noise'u güncellediğinde açılır. Bkz. [Sohbette bağlı cihazlar](/docs/using/groups/ios#linked-devices-in-a-chat).
+Yeni cihazda **Cihaz Bağlandı** görünür. O cihazda bir ad verip **Adı Kaydet** seçeneğine dokunabilirsiniz. Diğer cihaz yeni cihazı sohbetlere ekledikçe sohbetler görünür. Güncelleme gerektiren sohbetler tüm üyeler White Noise'u güncellediğinde açılır. Bkz. [Sohbette bağlı cihazlar](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 **Ayarlar > Cihazlar** bölümündeki **Yeni Cihaz Ekle**, sohbetlerin bulunduğu cihazda bu adımları gösterir ve isteği bekler. Bu cihaz zaten diğer cihazlara bağlıysa başka bir cihaza bağlandığında o cihazın listesine taşınır.
 

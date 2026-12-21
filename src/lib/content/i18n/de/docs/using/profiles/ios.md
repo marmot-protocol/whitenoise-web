@@ -38,7 +38,7 @@ Eine Fortschrittsanzeige erscheint, während White Noise das Profilbild vorberei
 
 Erwartetes Ergebnis: Du bist abgemeldet, und dieses Profil und seine Chats bleiben auf diesem Gerät. Wenn andere Profile angemeldet sind, wähle eines aus, um fortzufahren, oder tippe auf **Profil hinzufügen**. Wenn du später auf dem Begrüßungsbildschirm **Anmelden** öffnest, erscheint dieses Profil unter **Bereit zum Anmelden**. Der Button **Anmelden** dort verlangt weiterhin den privaten Schlüssel des Profils. Tippe auf **Mit einem anderen Konto anmelden**, um einen anderen Schlüssel zu verwenden.
 
-Um auch die Chats, Medien und den geheimen Schlüssel dieses Profils von diesem Gerät zu löschen, schalte **Lokale Daten löschen** ein, gib den Profilnamen unter **Profilname** ein und tippe auf **Abmelden und Daten löschen**. Ohne weitere verknüpfte Geräte verlässt du deine Gruppen und brauchst neue Einladungen, um wieder beizutreten. Wenn dieses Profil weitere verknüpfte Geräte hat, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab; du verlässt nur die übrigen Chats. Das Verlassen deiner Chats kann bis zu einer Minute dauern, mit verknüpften Geräten etwa 30 Sekunden; lass White Noise daher geöffnet, bis es fertig ist. Wenn ein Teil der Bereinigung fehlschlägt, listet **Bereinigungsdetails** auf, was entfernt wurde und was möglicherweise noch vorhanden ist.
+Um auch die Chats, Medien und den geheimen Schlüssel dieses Profils von diesem Gerät zu löschen, schalte **Lokale Daten löschen** ein, gib den Profilnamen unter **Profilname** ein und tippe auf **Abmelden und Daten löschen**. Ohne weitere verknüpfte Geräte verlässt du deine Gruppen und brauchst neue Einladungen, um wieder beizutreten. Wenn dieses Profil weitere verknüpfte Geräte hat, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab; du verlässt nur die übrigen Chats. Das Verlassen von Chats kann bis zu einer Minute dauern. Deine anderen verknüpften Geräte brauchen etwa 30 Sekunden, um dieses Gerät aus ihren Chats zu entfernen. Lass White Noise geöffnet, bis die Bereinigung abgeschlossen ist. Wenn ein Teil der Bereinigung fehlschlägt, listet **Bereinigungsdetails** auf, was entfernt wurde und was möglicherweise noch vorhanden ist.
 
 ## Profil löschen
 
@@ -48,7 +48,7 @@ Um auch die Chats, Medien und den geheimen Schlüssel dieses Profils von diesem 
 2. Öffne die **Einstellungen** und tippe auf **Profil löschen**.
 3. Lies die Zusammenfassung dessen, was gelöscht wird.
 4. Gib unter **Profilname** den Profilnamen genau wie angezeigt ein.
-5. Tippe auf **Profil löschen** und lass White Noise geöffnet. Das Verlassen deiner Chats kann bis zu einer Minute dauern, oder etwa 30 Sekunden, wenn deine anderen verknüpften Geräte das Entfernen dieses Geräts abschließen.
+5. Tippe auf **Profil löschen** und lass White Noise geöffnet. Das Verlassen von Chats kann bis zu einer Minute dauern. Deine anderen verknüpften Geräte brauchen etwa 30 Sekunden, um dieses Gerät aus ihren Chats zu entfernen.
 
 Erwartetes Ergebnis: Das Profil wurde von diesem Gerät entfernt. Wenn die Bereinigung unvollständig ist, zeigt **Bereinigungsdetails**, was möglicherweise noch vorhanden ist.
 

@@ -43,7 +43,7 @@ Nach der Anmeldung prüft eine Checkliste **Alles fürs Chatten vorbereiten** de
 
 **Relais.** Posteingangs-Relays erhalten Einladungen zu neuen Chats und Gruppen. Wenn White Noise keine brauchbare Relay-Liste findet, bietet es Standard-Relays an oder die Suche in einem Relay, das du mit diesem Profil verwendet hast. Die Suche liest nur von diesem Relay. Wenn du **Durch Standard-Relays ersetzen** wählst, musst du das zuerst bestätigen. Wenn du bereits eine Liste von Posteingangs-Relays hast, ersetzen die Standard-Relays sie, und Relays, die du weglässt, erhalten deine Einladungen nicht mehr. Du prüfst die Änderung, bevor etwas veröffentlicht wird.
 
-**Chats auf diesem Gerät.** Jede Anmeldung beginnt mit ihrem eigenen Chatverlauf. Chats in einer anderen App oder auf einem anderen Gerät bleiben dort und erscheinen hier nicht. Wenn jemand einen neuen Chat mit dir beginnt, kann er in jeder der beiden Apps ankommen. Bei der Anmeldung akzeptiert White Noise diesen Schritt meist für dich und zeigt ihn nur an, wenn etwas geprüft werden muss. Tippe dann auf **Fortfahren** oder auf **Trotzdem fortfahren**, wenn White Noise Nachrichtenschlüssel aus einer anderen App gefunden hat oder die Prüfung nicht möglich war. Nach der Einrichtung kannst du [dieses iPhone verknüpfen](#link-this-iphone), und zwar mit einem anderen Gerät, auf dem du bei demselben Profil angemeldet bist.
+**Chats auf diesem Gerät.** Jede Anmeldung beginnt mit ihrem eigenen Chatverlauf. Chats in einer anderen App oder auf einem anderen Gerät bleiben dort und erscheinen hier nicht. Wenn jemand einen neuen Chat mit dir beginnt, kann er in jeder der beiden Apps ankommen. Bei der Anmeldung akzeptiert White Noise diesen Schritt meist für dich und zeigt ihn nur an, wenn etwas geprüft werden muss. Tippe dann auf **Fortfahren** oder auf **Trotzdem fortfahren**, wenn White Noise Nachrichtenschlüssel aus einer anderen App gefunden hat oder die Prüfung nicht möglich war. Nach der Einrichtung kannst du [dieses iPhone mit einem anderen Gerät verknüpfen](#link-this-iphone), auf dem du bei demselben Profil angemeldet bist.
 
 Die Einrichtung kann an einigen Stellen anhalten:
 
@@ -52,7 +52,7 @@ Die Einrichtung kann an einigen Stellen anhalten:
 - **Diese Anmeldung kann nicht fortgesetzt werden:** Tippe auf **Anmeldung abbrechen** und bestätige dann. Danach meldest du dich erneut an; bereits veröffentlichte Änderungen bleiben erhalten.
 - **Dein Schlüssel wird abgelehnt:** Prüfe ihn auf fehlende oder überzählige Zeichen.
 - **Ein gescannter Code enthält etwas anderes als einen privaten Schlüssel:** Tippe auf **Erneut versuchen** und scanne den richtigen Code.
-- **Ein anderes deiner Geräte hat die Verknüpfung mit diesem aufgehoben:** White Noise fragt **Nicht mehr verknüpftes Profil entfernen?** Beim Entfernen wird die Kopie der Chats dieses Profils auf diesem Gerät gelöscht. Tippe auf **Entfernen und anmelden**, um sie zu entfernen und dich erneut anzumelden, und verknüpfe dieses Gerät dann neu. Tippe auf **Abbrechen**, um sie zu behalten.
+- **Ein anderes deiner Geräte hat die Verknüpfung mit diesem aufgehoben:** White Noise fragt **Nicht mehr verknüpftes Profil entfernen?** Beim Entfernen wird die Kopie der Chats dieses Profils auf diesem Gerät gelöscht. Tippe auf **Entfernen und anmelden**, um das Profil zu entfernen und dich erneut anzumelden, und verknüpfe dieses Gerät dann neu. Tippe auf **Abbrechen**, um es zu behalten.
 
 ## Dieses iPhone verknüpfen
 
@@ -63,14 +63,14 @@ Wenn White Noise erkennt, dass dieses Profil vor diesem Gerät auf einem anderen
 1. Tippe auf dem Bildschirm **Dieses Gerät verknüpfen** auf **Verknüpfung starten**, falls es angezeigt wird. Wenn du aus der Chatliste heraus verknüpfst, geht es sofort los.
 2. Öffne White Noise auf deinem anderen Gerät. Es muss online sein. Die Anfrage erscheint dort und läuft nach 10 Minuten ab.
 3. Prüfe, ob beide Geräte dieselben sieben Emojis in derselben Reihenfolge zeigen. Tippe nur dann auf **Stimmen überein**.
-4. Bestätige auf deinem anderen Gerät. Lass White Noise auf beiden Geräten geöffnet, während es dieses hinzufügt.
+4. Bestätige auf deinem anderen Gerät. Lass White Noise auf beiden Geräten geöffnet, während das andere Gerät dieses hinzufügt.
 5. Wenn **Gerät verknüpft** erscheint, kannst du unter **Dieses iPhone benennen** einen Namen eingeben und auf **Namen sichern** tippen. Tippe auf **Fertig**.
 
 Wenn die Emojis nicht übereinstimmen, tippe auf **Stimmen nicht überein**. Die Geräte werden nicht verknüpft. Wenn du keine abweichenden Emojis erwartet hast, hat möglicherweise jemand anderes deinen privaten Schlüssel. Dieselbe Warnung erscheint, wenn sich die Geräte nicht gegenseitig verifizieren können.
 
 Wenn das Verknüpfen abbricht, erklärt der Bildschirm den Grund, zum Beispiel wenn es zu lange gedauert hat oder das andere Gerät ein Update braucht. Tippe auf **Erneut versuchen**, während beide Geräte geöffnet sind, oder auf **Schließen**.
 
-Chats, die bereit sind, erscheinen, während dein anderes Gerät dieses hinzufügt. Ältere Chats bleiben auf deinem anderen Gerät, bis alle White Noise aktualisiert haben, und werden dann automatisch aktiviert. Tippe bei einer leeren Chatliste auf **Warum sind meine Chats nicht hier?** oder im Banner **Fehlen ältere Chats?** auf **Mehr Infos**, um mehr zu erfahren.
+Chats, die bereit sind, erscheinen, während dein anderes Gerät dieses hinzufügt. Ältere Chats, die ein App-Update brauchen, bleiben auf deinem anderen Gerät, bis alle White Noise aktualisiert haben, und werden dann automatisch aktiviert. Tippe bei einer leeren Chatliste auf **Warum sind meine Chats nicht hier?** oder im Banner **Fehlen ältere Chats?** auf **Mehr Infos**, um mehr zu erfahren.
 
 Wenn du lieber nicht verknüpfen möchtest, kannst du neu beginnen. White Noise fragt dann nicht mehr nach deinen früheren Anmeldungen, und hier erscheinen nur Chats, zu denen du ab jetzt eingeladen wirst. Du kannst dieses Gerät trotzdem später verknüpfen. Öffne **Einstellungen** → **Geräte**, tippe unter **Zu prüfende Anmeldungen** auf **Nein, neu beginnen** und bestätige dann.
 

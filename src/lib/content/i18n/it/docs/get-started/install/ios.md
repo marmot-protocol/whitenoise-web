@@ -39,7 +39,7 @@ La tua chiave pubblica (npub) è l'indirizzo che condividi con le persone, mentr
 
 Dopo l'accesso, un elenco **Preparazione per la chat** controlla il tuo profilo, le persone che segui, i relay, la casella dei messaggi, le chat su questo dispositivo e la messaggistica sicura. Tocca **Controlla e continua** per ogni voce che richiede la tua attenzione e controlla ogni proposta prima di approvarla. Quando tutto è pronto, tocca **Apri le chat**.
 
-**Il tuo profilo.** Se White Noise non trova alcun profilo, o ne trova uno che ti chiede di rivedere, il modulo del profilo si apre da solo. Se non c'è alcun profilo, il titolo è **Aggiungi il tuo profilo**, e puoi aggiungere un nome e una foto ora o più tardi in Impostazioni. Tocca **Salva** per pubblicarlo, oppure **Non ora** per saltare. Se il passaggio non riesce, tocca **Riprova**. Quando non può continuare, qui compare anche **Annulla accesso**.
+**Il tuo profilo.** Se White Noise non trova alcun profilo, o ne trova uno che ti chiede di rivedere, il modulo del profilo si apre da solo. Se non c'è alcun profilo, il titolo è **Aggiungi il tuo profilo** e puoi aggiungere un nome e una foto ora o più tardi in Impostazioni. Tocca **Salva** per pubblicarlo, oppure **Non ora** per saltare. Se il passaggio non riesce, tocca **Riprova**. Quando non può continuare, qui compare anche **Annulla accesso**.
 
 **Relay.** I relay di ricezione ricevono gli inviti a nuove chat e gruppi. Se White Noise non trova una lista di relay utilizzabile, offre i relay predefiniti o la ricerca su un relay che hai usato con questo profilo. La ricerca legge soltanto da quel relay. Se scegli **Sostituisci con i relay predefiniti**, l'app ti chiede prima di confermare. Se hai già una lista di relay di ricezione, quelli predefiniti la sostituiscono e i relay che lasci fuori smettono di ricevere i tuoi inviti. Puoi controllare la modifica prima della pubblicazione.
 
@@ -52,7 +52,7 @@ La configurazione può fermarsi in alcuni punti:
 - **Questo accesso non può continuare:** tocca **Annulla accesso**, poi conferma. Dopo accedi di nuovo; le modifiche già pubblicate vengono mantenute.
 - **La tua chiave viene rifiutata:** controlla che non ci siano caratteri mancanti o in più.
 - **Un codice scansionato contiene qualcosa di diverso da una chiave privata:** tocca **Riprova** e scansiona il codice giusto.
-- **Un altro dei tuoi dispositivi ha scollegato questo:** White Noise chiede **Rimuovere il profilo scollegato?** Rimuoverlo elimina la copia delle chat di quel profilo presente su questo dispositivo. Tocca **Rimuovi e accedi** per rimuoverla e accedere di nuovo, poi collega di nuovo questo dispositivo. Tocca **Annulla** per conservarla.
+- **Un altro dei tuoi dispositivi ha scollegato questo:** White Noise chiede **Rimuovere il profilo scollegato?** Rimuoverlo elimina la copia delle chat di quel profilo presente su questo dispositivo. Tocca **Rimuovi e accedi** per rimuoverlo e accedere di nuovo, poi collega di nuovo questo dispositivo. Tocca **Annulla** per conservarlo.
 
 ## Collega questo iPhone
 
@@ -70,7 +70,7 @@ Se le emoji non corrispondono, tocca **Non corrispondono**. I dispositivi non ve
 
 Se il collegamento si interrompe, la schermata spiega il motivo, per esempio quando ha richiesto troppo tempo o l'altro dispositivo deve essere aggiornato. Tocca **Riprova** con entrambi i dispositivi aperti, oppure **Chiudi**.
 
-Le chat pronte compaiono man mano che l'altro dispositivo aggiunge questo. Le chat più vecchie restano sull'altro dispositivo finché tutti non aggiornano White Noise, poi si attivano automaticamente. Per saperne di più, tocca **Perché le mie chat non sono qui?** in un elenco delle chat vuoto, oppure **Altre informazioni** nel banner **Mancano chat precedenti?**.
+Le chat pronte compaiono man mano che l'altro dispositivo aggiunge questo. Le chat più vecchie che richiedono un aggiornamento restano sull’altro dispositivo finché tutti non aggiornano White Noise, poi si attivano automaticamente. Per saperne di più, tocca **Perché le mie chat non sono qui?** in un elenco delle chat vuoto, oppure **Altre informazioni** nel banner **Mancano chat precedenti?**.
 
 Se preferisci non collegare, puoi ricominciare da zero. White Noise smette allora di chiederti dei tuoi accessi precedenti, e qui compaiono solo le chat a cui verrai invitato da ora in poi. Puoi comunque collegare questo dispositivo più tardi. Apri **Impostazioni** → **Dispositivi**, tocca **No, ricomincia da zero** sotto **Accessi da controllare**, poi conferma.
 

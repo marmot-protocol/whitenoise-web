@@ -38,7 +38,7 @@ White Noise profil resmini hazırlarken bir ilerleme göstergesi görünür. Pay
 
 Beklenen sonuç: oturumunuz kapanır ve bu profil ile sohbetleri bu cihazda kalır. Başka profillerin oturumu açıksa devam etmek için birini seçin veya **Profil ekle**'ye dokunun. Daha sonra karşılama ekranında **Oturum Aç**'ı açtığınızda bu profil **Giriş yapmaya hazır** altında görünür. **Oturum Aç** düğmesi yine de profilin özel anahtarını ister. Farklı bir anahtar kullanmak için **Başka Bir Hesapla Giriş Yap**'a dokunun.
 
-Bu profilin sohbetlerini, medyasını ve özel anahtarını da bu cihazdan silmek için **Yerel Verileri Sil**'i açın, **Profil adı** altına profil adını yazın ve **Çıkış Yap ve Verileri Sil**'e dokunun. Başka bağlı cihazınız yoksa gruplarınızdan ayrılırsınız ve tekrar katılmak için yeni davet almanız gerekir. Profilin başka bağlı cihazları varsa bu cihazı kendi sohbetlerinden çıkarır ve o sohbetleri korurlar. Geri kalan sohbetlerden ayrılırsınız. Çıkış bir dakikaya kadar, bağlı cihazlar varsa yaklaşık 30 saniye sürer. İşlem tamamlanana kadar White Noise’u açık tutun. Bazı temizleme işlemleri başarısız olursa **Temizleme Ayrıntıları** nelerin kaldırıldığını ve nelerin kalmış olabileceğini listeler.
+Bu profilin sohbetlerini, medyasını ve özel anahtarını da bu cihazdan silmek için **Yerel Verileri Sil**'i açın, **Profil adı** altına profil adını yazın ve **Çıkış Yap ve Verileri Sil**'e dokunun. Başka bağlı cihazınız yoksa gruplarınızdan ayrılırsınız ve tekrar katılmak için yeni davet almanız gerekir. Profilin başka bağlı cihazları varsa bu cihazı kendi sohbetlerinden çıkarır ve o sohbetleri korurlar. Geri kalan sohbetlerden ayrılırsınız. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Diğer bağlı cihazlarınızın bu cihazı kendi sohbetlerinden çıkarması yaklaşık 30 saniye sürer. Temizleme bitene kadar White Noise’u açık tutun. Bazı temizleme işlemleri başarısız olursa **Temizleme Ayrıntıları** nelerin kaldırıldığını ve nelerin kalmış olabileceğini listeler.
 
 ## Bir profili silin
 
@@ -48,7 +48,7 @@ Bu profilin sohbetlerini, medyasını ve özel anahtarını da bu cihazdan silme
 2. **Ayarlar**'ı açın ve **Profili Sil**'e dokunun.
 3. Nelerin silindiğinin özetini okuyun.
 4. **Profil adı** altına profil adını tam olarak gösterildiği gibi yazın.
-5. **Profili Sil**'e dokunun ve White Noise'u açık tutun. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Diğer bağlı cihazlarınız bu cihazı çıkarıyorsa işlem yaklaşık 30 saniye sürer.
+5. **Profili Sil**'e dokunun ve White Noise'u açık tutun. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Diğer bağlı cihazlarınızın bu cihazı kendi sohbetlerinden çıkarması yaklaşık 30 saniye sürer.
 
 Beklenen sonuç: profil bu cihazdan kalkar. Temizleme tamamlanmazsa **Temizleme Ayrıntıları** nelerin kalmış olabileceğini gösterir.
 

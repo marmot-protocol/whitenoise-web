@@ -21,7 +21,7 @@ Risultato atteso: il nuovo gruppo compare tra le tue chat. Toccalo per aprirlo. 
 
 Apri la conversazione e tocca la sua intestazione. **Info gruppo** mostra **Gruppo · N membri** e azioni rapide per **Silenzia**, **Effimeri** e **Cerca**. Sotto ci sono lo [stato della cifratura](#quantum-safe-encryption) della chat e lo stato dei suoi [dispositivi collegati](#linked-devices-in-a-chat). Chi non è admin vede **Solo gli amministratori possono aggiungere o gestire i membri.**
 
-**Media condivisi** mostra un'anteprima delle foto e dei video recenti; tocca **Vedi media condivisi** per vedere tutto. Se la chat non ha foto o video, la riga può mostrare invece un conteggio come **3 files**, **2 links** o **4 voice messages** (file, link, messaggi vocali). La sezione è nascosta quando non è stato condiviso nulla.
+**Media condivisi** mostra un'anteprima delle foto e dei video recenti; tocca **Vedi media condivisi** per vedere tutto. Se la chat non ha foto o video, la riga può mostrare invece un conteggio come **3 file**, **2 link** o **4 messaggi vocali**. La sezione è nascosta quando non è stato condiviso nulla.
 
 Con **Strumenti di sviluppo** attivo, Info gruppo offre anche **Strumenti di sviluppo della chat**. Il suo **Copia elenco membri** copia negli appunti, in formato CSV, l'npub, i nomi e lo stato di amministratore di ogni membro.
 

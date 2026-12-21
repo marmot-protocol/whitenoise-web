@@ -5,11 +5,11 @@ White Noise for iOS toimii iOS 18:ssa tai uudemmassa. Asennuksen jälkeen voit l
 ## Hanki sovellus
 
 1. Siirry sivulle [Lataa](/download) ja noudata kyseisellä sivulla listattua iOS-vaihtoehtoa.
-2. Avaa White Noise. Ensimmäisellä kerralla tervetulonäkymässä on painikkeiden yläpuolella linkit käyttöehtoihin ja hyväksyttävän käytön käytäntöön. Lue ne ensin, koska **Kirjaudu sisään**- tai **Rekisteröidy**-painikkeen napauttaminen hyväksyy ne.
+2. Avaa White Noise. Ensimmäisellä kerralla tervetulonäkymässä on painikkeiden yläpuolella linkit käyttöehtoihin ja hyväksyttävän käytön käytäntöön. Lue ne ensin, koska painikkeen **Kirjaudu sisään** tai **Rekisteröidy** napauttaminen hyväksyy ne.
 
 **Odotettu tulos:** tervetulonäkymässä on **Rekisteröidy** ja **Kirjaudu sisään**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Tervetuloa White Noiseen ja Hyväksy ja jatka." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), jossa oli Hyväksy ja jatka -painike. Nykyään Kirjaudu sisään- tai Rekisteröidy-painikkeen napauttaminen hyväksyy linkitetyt ehdot. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Tervetuloa White Noiseen ja Hyväksy ja jatka." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), jossa oli Hyväksy ja jatka -painike. Nykyään painikkeen Kirjaudu sisään tai Rekisteröidy napauttaminen hyväksyy linkitetyt ehdot. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Luo uusi profiili
 
@@ -52,7 +52,7 @@ Käyttöönotto voi pysähtyä muutamassa kohdassa:
 - **Tämä kirjautuminen ei voi jatkua:** napauta **Peruuta kirjautuminen** ja vahvista. Kirjaudut sen jälkeen uudelleen sisään; jo julkaistut muutokset säilyvät.
 - **Avaimesi hylätään:** tarkista, ettei siitä puutu merkkejä eikä siinä ole ylimääräisiä.
 - **Skannattu koodi sisältää jotain muuta kuin yksityisen avaimen:** napauta **Yritä uudelleen** ja skannaa oikea koodi.
-- **Toinen laitteistasi irrotti tämän laitteen:** White Noise kysyy **Poistetaanko irrotettu profiili?** Poistaminen poistaa tämän laitteen kopion kyseisen profiilin keskusteluista. Napauta **Poista ja kirjaudu sisään** poistaaksesi sen ja kirjautuaksesi uudelleen sisään, ja yhdistä sitten tämä laite uudelleen. Säilytä se napauttamalla **Peruuta**.
+- **Toinen laitteistasi irrotti tämän laitteen:** White Noise kysyy **Poistetaanko irrotettu profiili?** Poistaminen poistaa kyseisen profiilin keskustelut tältä laitteelta. Napauta **Poista ja kirjaudu sisään** poistaaksesi sen ja kirjautuaksesi uudelleen sisään, ja yhdistä sitten tämä laite uudelleen. Säilytä se napauttamalla **Peruuta**.
 
 ## Yhdistä tämä iPhone
 
@@ -70,9 +70,9 @@ Jos emojit eivät täsmää, napauta **Ne eivät täsmää**. Laitteita ei yhdis
 
 Jos yhdistäminen keskeytyy, näkymä kertoo syyn, esimerkiksi kun se kesti liian kauan tai toinen laite tarvitsee päivityksen. Napauta **Yritä uudelleen**, kun molemmat laitteet ovat auki, tai **Sulje**.
 
-Valmiit keskustelut ilmestyvät sitä mukaa, kun toinen laitteesi lisää tämän laitteen niihin. Vanhemmat keskustelut pysyvät toisella laitteellasi, kunnes kaikki päivittävät White Noisen, ja tulevat sitten käyttöön automaattisesti. Lisätietoja saat napauttamalla tyhjässä keskusteluluettelossa **Miksi keskusteluni eivät ole täällä?** tai **Puuttuuko vanhempia keskusteluja?** -bannerissa **Lisätietoja**.
+Valmiit keskustelut ilmestyvät sitä mukaa, kun toinen laitteesi lisää tämän laitteen. Päivitystä tarvitsevat vanhemmat keskustelut pysyvät toisella laitteellasi, kunnes kaikki päivittävät White Noisen, ja tulevat sitten käyttöön automaattisesti. Lisätietoja saat napauttamalla tyhjässä keskusteluluettelossa **Miksi keskusteluni eivät ole täällä?** tai **Puuttuuko vanhempia keskusteluja?** -bannerissa **Lisätietoja**.
 
-Jos et halua yhdistää, voit aloittaa alusta. White Noise lakkaa silloin kysymästä aiemmista kirjautumisistasi, ja tänne tulevat vain keskustelut, joihin sinut kutsutaan tästä eteenpäin. Voit silti yhdistää tämän laitteen myöhemmin. Avaa **Asetukset** → **Laitteet**, napauta kohdassa **Tarkistettavat kirjautumiset** **Ei, aloita alusta** ja vahvista.
+Jos et halua yhdistää, voit aloittaa alusta. White Noise lakkaa silloin kysymästä aiemmista kirjautumisistasi, ja tänne tulevat vain keskustelut, joihin sinut kutsutaan tästä eteenpäin. Voit silti yhdistää tämän laitteen myöhemmin. Avaa **Asetukset** → **Laitteet**, napauta kohdassa **Tarkistettavat kirjautumiset** painiketta **Ei, aloita alusta** ja vahvista.
 
 iPadilla samat vaiheet käyttävät painiketta **Yhdistä tämä iPad**. Jos haluat hyväksyä yhdistämisen toisella laitteellasi, poistaa laitteen tai tarkistaa kirjautumisia, katso [Laitteet](/docs/settings/ios#devices).
 

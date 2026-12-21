@@ -48,7 +48,7 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 - Gli screenshot dei dispositivi usano dati di prova sintetici e mostrano come muoversi nell'app. La consegna dei messaggi tra dispositivi reali era fuori dal loro ambito. Altre illustrazioni dell'app usano le immagini di riferimento dell'interfaccia del progetto Android, presenti nel repository, al sorgente esaminato. Illustrano i controlli senza sostenere che quelle funzioni siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- Il sorgente iOS esaminato può collegare un nuovo dispositivo a uno che ha già le tue chat; vedi [Dispositivi](/docs/settings/ios#devices). Altrove i dispositivi collegati sono ancora in sviluppo e una seconda installazione non sincronizza la tua cronologia.
+- Il sorgente iOS esaminato può collegare un nuovo dispositivo a uno che ha già le tue chat; vedi [Dispositivi](/docs/settings/ios#devices). Sulle altre piattaforme i dispositivi collegati sono ancora in sviluppo. Lì una seconda installazione mantiene una propria cronologia.
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).

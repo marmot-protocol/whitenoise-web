@@ -48,7 +48,7 @@ O guia de configuração atual no site lista Mac e Linux. O suporte ao Windows �
 - As capturas de tela de dispositivos usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo delas. As ilustrações adicionais do app usam as renderizações de referência da interface registradas no projeto Android, no código-fonte revisado. Elas ilustram os controles sem afirmar que esses recursos foram executados em um dispositivo.
 - Os guias foram verificados com essas fontes e continuam sem teste de ponta a ponta em cada versão.
 - Versões diferentes do app e clientes diferentes continuam sem teste em conjunto como um todo.
-- O código-fonte revisado do iOS pode vincular um novo dispositivo a um que já tem seus chats; veja [Dispositivos](/docs/settings/ios#devices). Nas outras plataformas, os dispositivos vinculados ainda estão em desenvolvimento, e uma segunda instalação não sincroniza seu histórico.
+- O código-fonte revisado do iOS pode vincular um novo dispositivo a um que já tem seus chats; veja [Dispositivos](/docs/settings/ios#devices). Os dispositivos vinculados ainda estão em desenvolvimento nas outras plataformas. Nelas, uma segunda instalação mantém seu próprio histórico.
 - Os conectores de agentes rodam no seu computador Mac ou Linux, separados do app de celular.
 
 Para o código-fonte do MDK fixado, a toolchain do Rust e o resultado do teste focado, veja [Início rápido da compilação](/docs/build/quickstart).

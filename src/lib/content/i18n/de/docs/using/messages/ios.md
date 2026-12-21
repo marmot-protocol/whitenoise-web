@@ -114,7 +114,7 @@ Wenn du auf einen Link in einer Nachricht tippst, öffnet sich ein Menü mit Opt
 
 Tippe doppelt auf eine Nachricht, um mit deiner Standardreaktion zu reagieren; das ist 👍, sofern du sie nicht änderst. Tippe erneut doppelt, um sie zu entfernen. Wenn du dieser Nachricht auch andere Reaktionen hinzugefügt hast, öffnet der zweite Doppeltipp stattdessen die Reaktionsdetails. Um ein anderes Standard-Emoji zu wählen, öffne **Einstellungen > Erscheinungsbild > Doppeltipp-Reaktion**; siehe [Einstellungen](/docs/settings/ios).
 
-Reaktionen erscheinen als kleine Pillen unter der Nachricht. Tippe auf eine Pille, um zu sehen, wer reagiert hat. Halte eine Pille gedrückt, um die Reaktionsauswahl zu öffnen. In den Reaktionsdetails entfernt **Alle meine Reaktionen entfernen** jede Reaktion, die du dieser Nachricht hinzugefügt hast.
+Reaktionen erscheinen als kleine Blasen unter der Nachricht. Tippe auf eine Blase, um zu sehen, wer reagiert hat. Halte eine Blase gedrückt, um die Reaktionsauswahl zu öffnen. In den Reaktionsdetails entfernt **Alle meine Reaktionen entfernen** jede Reaktion, die du dieser Nachricht hinzugefügt hast.
 
 ## Ungelesene Nachrichten und Erwähnungen
 

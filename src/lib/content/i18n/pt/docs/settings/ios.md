@@ -42,9 +42,9 @@ Os dois dispositivos precisam de uma versão atualizada do White Noise e precisa
 4. **Você iniciou isso?** pede que você confirme que iniciou a vinculação e que o novo dispositivo está na sua frente. Se as duas coisas forem verdade, toque em **O novo dispositivo está comigo**. Esse botão fica disponível depois de alguns segundos, ou depois de uma espera maior se você estiver em uma ligação.
 5. Toque em **Desbloquear para mostrar emojis** e use o Face ID, o Touch ID ou seu código de acesso.
 6. Confira se os dois dispositivos mostram os mesmos emojis, na mesma ordem. No novo dispositivo, toque em **Correspondem**.
-7. No dispositivo que tem suas conversas, você pode alterar o nome do novo dispositivo e as chaves **Adicionar a todas as minhas conversas** e **Trazer histórico de conversas**. As duas vêm ativadas. Depois toque em **Correspondem — Vincular dispositivo**.
+7. No dispositivo que tem suas conversas, você pode alterar o nome do novo dispositivo e as opções **Adicionar a todas as minhas conversas** e **Trazer histórico de conversas**. As duas vêm ativadas. Depois toque em **Correspondem — Vincular dispositivo**.
 
-O novo dispositivo então mostra **Dispositivo vinculado**, e você pode dar um nome a ele ali com **Salvar nome**. As conversas aparecem nele à medida que seu outro dispositivo o adiciona. As conversas mais antigas são ativadas quando todos que participam delas atualizam o White Noise. Veja [Dispositivos vinculados em uma conversa](/docs/using/groups/ios#linked-devices-in-a-chat).
+O novo dispositivo então mostra **Dispositivo vinculado**, e você pode dar um nome a ele ali com **Salvar nome**. As conversas aparecem nele à medida que seu outro dispositivo o adiciona. As conversas que precisam de uma atualização são ativadas quando todos que participam delas atualizam o White Noise. Veja [Dispositivos vinculados em uma conversa](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 **Adicionar um novo dispositivo**, em **Configurações > Dispositivos**, mostra estes passos no dispositivo que tem suas conversas e aguarda a solicitação. Se este dispositivo já estiver vinculado a outros, vinculá-lo a outro dispositivo o move para a lista desse dispositivo.
 
@@ -61,7 +61,7 @@ Toque em um dispositivo em **Configurações > Dispositivos** para abrir os deta
 - **Nome**: Seus dispositivos veem este nome. Edite-o e toque em **Salvar**.
 - **Adicionar a todas as minhas conversas**: Permite que seus dispositivos adicionem este às conversas de que ele ainda não participa. Desativar não o remove de nenhuma conversa.
 - **Trazer histórico de conversas**: Envia a ele as mensagens anteriores quando ele é adicionado a uma conversa.
-- **Manter mesmo inativo**: Impede que seus dispositivos o removam depois de muito tempo sem atividade. Esta chave não aparece para o dispositivo que você está usando.
+- **Manter mesmo inativo**: Impede que seus dispositivos o removam depois de muito tempo sem atividade. Esta opção não aparece para o dispositivo que você está usando.
 
 Seus dispositivos marcam um dispositivo como **Inativo** quando não têm notícias dele há cerca de um mês. A menos que você toque em **Manter este dispositivo**, ele é removido depois de cerca de três meses.
 
@@ -73,7 +73,7 @@ Abra **Configurações > Dispositivos**, toque no dispositivo, toque em **Remove
 
 Para o dispositivo que você está usando, saia com **Apagar dados locais** ativado. Veja [Sair e eliminar o perfil](#sign-out-and-delete-profile).
 
-Se outro dos seus dispositivos remover este, **Dispositivo desvinculado** aparece, e este dispositivo deixa de receber as mensagens desse perfil. Toque em **Remover deste dispositivo** para excluir os dados deste perfil aqui, ou em **Mais tarde**.
+Se um dos seus outros dispositivos remover este, **Dispositivo desvinculado** aparece, e este dispositivo deixa de receber as mensagens desse perfil. Toque em **Remover deste dispositivo** para excluir os dados deste perfil aqui, ou em **Mais tarde**.
 
 ### Revisar logins
 
@@ -198,7 +198,7 @@ As **Ferramentas de desenvolvedor** servem apenas para desenvolvimento e testes.
 
 As duas ações ficam na parte inferior da tela principal das Configurações e se aplicam ao perfil ativo.
 
-- **Sair** abre uma janela. Com **Apagar dados locais** desativado, seu perfil e seus chats permanecem neste dispositivo; toque em **Sair**. Com ele ativado, os chats, a mídia e a chave secreta deste perfil são apagados deste dispositivo. Se você tiver dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. Sem dispositivos vinculados, você sai dos seus grupos. Digite o nome do perfil em **Nome do perfil** e toque em **Terminar sessão e eliminar dados**. Se a saída falhar, a janela diz Não foi possível sair. Tente novamente.
+- **Sair** abre uma janela. Com **Apagar dados locais** desativado, seu perfil e suas conversas permanecem neste dispositivo; toque em **Sair**. Com ele ativado, as conversas, a mídia e a chave secreta deste perfil são apagadas deste dispositivo. Se você tiver dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. Sem dispositivos vinculados, você sai dos seus grupos. Digite o nome do perfil em **Nome do perfil** e toque em **Terminar sessão e eliminar dados**. Se a saída falhar, a janela diz Não foi possível sair. Tente novamente.
 - **Eliminar perfil** desconecta você e remove permanentemente deste dispositivo os chats, a mídia, os rascunhos, a chave secreta e as configurações locais deste perfil. Você sai dos seus grupos, e seus outros perfis não são afetados. Digite o nome do perfil em **Nome do perfil** para ativar o botão. Se falhar, a tela diz Não foi possível apagar o perfil.
 
 Cópias de mensagens e de informações de perfil mantidas por outras pessoas ou por relays independentes podem permanecer. Mantenha o White Noise aberto até a limpeza terminar. Sair das conversas pode levar até um minuto; com dispositivos vinculados, seus outros dispositivos terminam de remover este em cerca de 30 segundos. Confira **Detalhes da limpeza** se alguma etapa da limpeza não puder terminar. A tela também pode dizer que não foi possível alcançar seus outros dispositivos; nesse caso, eles podem continuar listando este dispositivo até que você o remova em um deles. Se houver outros perfis conectados, escolha um para continuar; caso contrário, use **Entrar**. Um perfil salvo em **Pronto para iniciar sessão** ainda precisa da chave privada dele.

@@ -58,7 +58,7 @@ Per rimuovere un relay, scorrilo verso sinistra ed eliminalo, oppure tocca **Mod
 
 **Elenchi di relay pubblicati** ha righe espandibili **NIP-65** e **In arrivo** con i relay pubblicati in ciascun elenco e un conteggio. Il piè di pagina dice **Tutti gli elenchi di relay sono pubblicati.**, oppure nomina gli elenchi mancanti e ti chiede di aggiungere un relay per pubblicarli. Se la schermata non si carica, tocca **Riprova**.
 
-Quando accedi, White Noise controlla gli elenchi di relay di questo profilo e può proporre modifiche prima che tu prosegua. Un relay proposto per la rimozione può mostrarne il motivo: Questo relay è a pagamento., Questo relay richiede un accesso che White Noise non può fornirgli. oppure Questo relay non è più attivo. Se il controllo è stato incompleto, salvare la proposta chiede **Salvare senza un controllo completo?**. **Salva comunque** pubblica la modifica, e i relay non funzionanti al suo interno potrebbero impedire agli altri di trovarti o di raggiungere la tua casella in arrivo. Se un relay limita il controllo, attendi un momento e riprova.
+Quando accedi, White Noise controlla gli elenchi di relay di questo profilo e può proporre modifiche prima che tu prosegua. Un relay proposto per la rimozione può mostrarne il motivo: Questo relay è a pagamento., Questo relay richiede un accesso che White Noise non può fornirgli. oppure Questo relay non è più attivo. Se il controllo è stato incompleto, salvare la proposta chiede **Salvare senza un controllo completo?**. **Salva comunque** pubblica la modifica, e i relay non funzionanti al suo interno potrebbero impedire agli altri di trovarti o di raggiungere la tua posta in arrivo. Se un relay limita il controllo, attendi un momento e riprova.
 
 ## Chiavi di invito
 

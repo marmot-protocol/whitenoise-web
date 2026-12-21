@@ -90,7 +90,7 @@ Personen ohne Adminrechte sehen den aktuellen Timer schreibgeschützt, mit einem
 
 - **Beenden (Admins):** Tippe auf **Gruppe beenden** und bestätige bei **Diese Gruppe beenden?**. Während der Verarbeitung wird **Gruppe wird beendet…** angezeigt, danach **Gruppe beendet**. Der Chat zeigt **Du hast die Gruppe beendet**, und die anderen Mitglieder sehen, dass du sie beendet hast.
 
-**Gruppe beenden** bleibt nicht verfügbar, solange einige Mitglieder eine ältere Version von White Noise nutzen, zum Beispiel mit **Mitglieder, die White Noise aktualisieren müssen, bevor Sie diese Gruppe beenden können: 2**. **Waiting on:** (Wartet auf:) nennt sie. Wenn **Eines deiner Geräte muss White Noise aktualisieren.** erscheint, aktualisiere zuerst White Noise auf deinem anderen Gerät.
+**Gruppe beenden** bleibt nicht verfügbar, solange einige Mitglieder eine ältere Version von White Noise nutzen, zum Beispiel mit **Mitglieder, die White Noise aktualisieren müssen, bevor Sie diese Gruppe beenden können: 2**. **Wartet auf:** nennt sie. Wenn **Eines deiner Geräte muss White Noise aktualisieren.** erscheint, aktualisiere zuerst White Noise auf deinem anderen Gerät.
 
 ## Quantensichere Verschlüsselung
 

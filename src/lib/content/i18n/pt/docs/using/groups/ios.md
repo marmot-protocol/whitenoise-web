@@ -99,15 +99,15 @@ Os dados do grupo e, em uma conversa individual, os dados da conversa mostram o 
 - **Seguro contra quântica**: a conversa usa criptografia resistente à computação quântica ou foi atualizada para usá-la.
 - **Criptografia padrão**: a conversa ainda não foi atualizada. Ela é atualizada automaticamente quando todos atualizam o White Noise.
 - **Atualizando para seguro contra quântica…**: a conversa aguarda a chegada da versão atualizada.
-- **Atualizado para criptografia resistente à computação quântica**: esta conversa foi substituída pela conversa atualizada ou a conversa atualizada ainda não chegou.
+- **Atualizado para criptografia resistente à computação quântica**: esta conversa foi substituída pela conversa atualizada ou a conversa atualizada não chegou.
 
 Após a atualização, a linha do tempo mostra **Esta conversa foi atualizada para criptografia resistente à computação quântica**. A conversa antiga fica disponível apenas para leitura e exibe **Esta conversa foi atualizada para criptografia resistente à computação quântica. Novas mensagens estão desativadas aqui.** Se a conversa atualizada não chegar, aparece **Upgraded chat didn’t arrive** (a conversa atualizada não chegou) e seu histórico salvo fica disponível apenas para leitura. Toque em **Dispensar** para ocultar o aviso.
 
 ### Avisos sobre chaves de segurança
 
-Quando a chave resistente à computação quântica de um contato some ou muda, a conversa e o perfil exibem **A chave resistente à computação quântica de Nome está ausente** ou **Name’s security key changed** (a chave de segurança de Nome mudou). Uma chave diferente pode indicar que outra pessoa tem a chave do contato ou que ele redefiniu o dispositivo. Os convites recebidos desse contato ou enviados a ele ficam suspensos até sua confirmação.
+Quando a chave resistente à computação quântica de um contato está ausente ou mudou, a conversa e o perfil exibem **A chave resistente à computação quântica de Nome está ausente** ou **Name’s security key changed** (a chave de segurança de Nome mudou). Uma chave diferente pode indicar que outra pessoa tem a chave do contato ou que ele redefiniu o dispositivo. Os convites recebidos desse contato ou enviados a ele ficam pausados até você confirmar.
 
-> Antes de confirmar, verifique com o contato por outro canal em que você confie.
+> Só confirme depois de verificar com o contato por outro canal em que você confie.
 
 1. Pergunte se o contato redefiniu o dispositivo ou perdeu a chave.
 2. Toque em **Confirm Without Key** (confirmar sem chave) ou **Confirm New Key** (confirmar nova chave) e confirme.
@@ -131,7 +131,7 @@ Se o problema for do seu lado, a seção mostra o motivo, por exemplo **Um dos s
 
 Enquanto o status for **Ativando automaticamente**, um administrador pode tocar em **Ativar agora** e depois em **Ativar agora** novamente em **Ativar dispositivos vinculados agora?** **Dispositivos vinculados pendentes** indica que a alteração foi salva e ainda aguarda confirmação.
 
-Para ver todas as conversas que seus dispositivos vinculados ainda não podem acessar, abra **Configurações > Dispositivos > Conversas não prontas para dispositivos vinculados**. A tela **Conversas sem sincronização** indica o motivo de cada grupo, como **Formato de conversa antigo** ou **Limite de 20 dispositivos atingido**. Toque em uma conversa para abri-la. Toque no botão de informações para ver **Como funcionam conversas em vários dispositivos**.
+Para ver todas as conversas que seus dispositivos vinculados ainda não podem acessar, abra **Configurações > Dispositivos > Conversas não prontas para dispositivos vinculados**. A tela **Conversas sem sincronização** agrupa as conversas por motivo, como **Formato de conversa antigo** ou **Limite de 20 dispositivos atingido**. Toque em uma conversa para abri-la. Toque no botão de informações para ver **Como funcionam conversas em vários dispositivos**.
 
 Quando chegam mensagens anteriores de outro dispositivo seu, a conversa mostra **Trazendo mensagens anteriores do seu outro dispositivo…** e depois um separador, como **As mensagens acima vieram de outro dispositivo**.
 

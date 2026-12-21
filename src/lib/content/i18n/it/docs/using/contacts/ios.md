@@ -28,7 +28,7 @@ Un gruppo che inizia solo con te ha bisogno di un nome. I gruppi senza nome most
 
 **Quando scegli una persona, il suo profilo viene inviato subito.** Il messaggio contiene il suo nome pubblico e il suo npub, mai un soprannome privato che le hai dato.
 
-1. In una chat, tocca **+** nel campo di composizione, poi tocca **User** (utente).
+1. In una chat, tocca **+** nel campo del messaggio, poi tocca **User** (utente).
 2. In **Persone**, scegli qualcuno oppure cerca per nome, npub o indirizzo NIP-05.
 
 Risultato atteso: White Noise mostra il messaggio come una scheda del profilo che apre il profilo quando la tocchi. Altre app possono mostrarlo come nome e npub in testo semplice.

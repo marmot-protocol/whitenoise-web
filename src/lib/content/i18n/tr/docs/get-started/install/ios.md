@@ -70,7 +70,7 @@ Emojiler eşleşmiyorsa **Eşleşmiyor** seçeneğine dokunun. Cihazlar bağlanm
 
 Bağlama durursa ekran, örneğin süre dolduğunda veya diğer cihazın güncellenmesi gerektiğinde sebebini gösterir. İki cihazda da uygulama açıkken **Tekrar dene** ya da **Kapat** seçeneğine dokunun.
 
-Hazır sohbetler, diğer cihazınız bu iPhone’u ekledikçe görünür. Eski sohbetler herkes White Noise’u güncelleyene kadar diğer cihazda kalır, sonra otomatik olarak açılır. Ayrıntılar için boş sohbet listesinde **Sohbetlerim Neden Burada Değil?** veya **Eski sohbetler eksik mi?** bildiriminde **Daha fazla bilgi** seçeneğine dokunun.
+Hazır sohbetler, diğer cihazınız bu iPhone’u ekledikçe görünür. Güncelleme gerektiren eski sohbetler, herkes White Noise’u güncelleyene kadar diğer cihazda kalır, sonra otomatik olarak açılır. Ayrıntılar için boş sohbet listesinde **Sohbetlerim Neden Burada Değil?** veya **Eski sohbetler eksik mi?** bildiriminde **Daha fazla bilgi** seçeneğine dokunun.
 
 Bağlamak yerine sıfırdan başlayabilirsiniz. White Noise daha önceki oturumları sormayı bırakır ve burada yalnızca bundan sonra davet edildiğiniz sohbetler görünür. Bu cihazı daha sonra bağlayabilirsiniz. **Ayarlar** → **Cihazlar** yolunu açın, **İncelenecek Girişler** altında **Hayır, Sıfırdan Başla** seçeneğine dokunun ve onaylayın.
 

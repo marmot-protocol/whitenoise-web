@@ -30,7 +30,7 @@ Die übrigen Zeilen sind in vier Gruppen angeordnet:
 
 Ein verknüpftes Gerät bekommt deine Chats und kann in deinem Namen Nachrichten lesen und senden. Verknüpfe nur ein Gerät, das du selbst einrichtest und vor dir hast. White Noise kontaktiert dich nie, um dich zu bitten, ein Gerät zu verknüpfen oder Emojis zu vergleichen. Wenn dich also jemand um eines davon bittet, ist es Betrug.
 
-Öffne **Einstellungen > Geräte**. **Dieses Gerät** steht ganz oben, danach **Deine anderen Geräte**. Jede Zeile zeigt den Gerätenamen, die App, wann das Gerät zuletzt aktiv war, und einen eventuellen Status wie **Inaktiv** oder Not seen for 30 days (seit 30 Tagen nicht gesehen). Wenn dieses Gerät noch nicht verknüpft ist, steht auf dem Bildschirm This device isn’t linked to any other devices (Dieses Gerät ist mit keinem anderen Gerät verknüpft).
+Öffne **Einstellungen > Geräte**. **Dieses Gerät** steht ganz oben, danach **Deine anderen Geräte**. Jede Zeile zeigt den Gerätenamen, die App, wann das Gerät zuletzt aktiv war, und einen eventuellen Status wie **Inaktiv** oder „Seit 30 Tagen nicht gesehen“. Wenn dieses Gerät noch nicht verknüpft ist, steht auf dem Bildschirm „Dieses Gerät ist mit keinen anderen Geräten verknüpft.“
 
 ### Neues Gerät verknüpfen
 
@@ -38,13 +38,13 @@ Beide Geräte brauchen eine aktuelle Version von White Noise und müssen online 
 
 1. Installiere White Noise auf dem neuen Gerät und melde dich mit dem privaten Schlüssel dieses Profils an. Wenn sich das neue Gerät noch in der Ersteinrichtung befindet, bietet es das Verknüpfen sofort an; siehe [Dieses iPhone verknüpfen](/docs/get-started/install/ios#link-this-iphone), und mach bei Schritt 3 weiter.
 2. Öffne auf dem neuen Gerät **Einstellungen > Geräte**, tippe auf **Mit anderem Gerät verknüpfen** und dann auf **Verknüpfung starten**. Die Anfrage läuft nach 10 Minuten ab.
-3. Tippe auf dem Gerät mit deinen Chats auf das Banner A device wants to link (Ein Gerät möchte sich verknüpfen) in der Chatliste oder auf die Anfrage unter **Verknüpfungsanfragen** in **Einstellungen > Geräte**.
+3. Tippe auf dem Gerät mit deinen Chats auf das Banner „Ein Gerät möchte sich verknüpfen“ in der Chatliste oder auf die Anfrage unter **Verknüpfungsanfragen** in **Einstellungen > Geräte**.
 4. **Hast du das gestartet?** bittet dich zu bestätigen, dass du die Verknüpfung gestartet hast und das neue Gerät vor dir liegt. Wenn beides zutrifft, tippe auf **Das neue Gerät ist bei mir**. Diese Schaltfläche wird nach ein paar Sekunden verfügbar, während eines Telefonats erst nach längerer Wartezeit.
 5. Tippe auf **Zum Anzeigen der Emojis entsperren** und nutze Face ID, Touch ID oder deinen Code.
 6. Prüfe, ob beide Geräte dieselben Emojis in derselben Reihenfolge zeigen. Tippe auf dem neuen Gerät auf **Stimmen überein**.
 7. Auf dem Gerät mit deinen Chats kannst du den Namen des neuen Geräts und die Schalter **Zu allen meinen Chats hinzufügen** und **Chatverlauf übertragen** ändern. Beide sind standardmäßig an. Tippe dann auf **Stimmen überein – Gerät verknüpfen**.
 
-Das neue Gerät zeigt dann **Gerät verknüpft**, und du kannst es dort mit **Namen sichern** benennen. Chats erscheinen darauf, während dein anderes Gerät es hinzufügt. Ältere Chats werden aktiviert, sobald alle darin White Noise aktualisiert haben. Siehe [Verknüpfte Geräte in einem Chat](/docs/using/groups/ios#linked-devices-in-a-chat).
+Das neue Gerät zeigt dann **Gerät verknüpft**, und du kannst es dort mit **Namen sichern** benennen. Chats erscheinen darauf, während dein anderes Gerät es hinzufügt. Chats, die ein App-Update brauchen, werden aktiviert, sobald alle darin White Noise aktualisiert haben. Siehe [Verknüpfte Geräte in einem Chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 **Neues Gerät hinzufügen** in **Einstellungen > Geräte** zeigt diese Schritte auf dem Gerät mit deinen Chats an und wartet auf die Anfrage. Wenn dieses Gerät bereits mit anderen verknüpft ist, wechselt es durch das Verknüpfen mit einem weiteren Gerät in dessen Liste.
 
@@ -67,7 +67,7 @@ Deine Geräte markieren ein Gerät als **Inaktiv**, wenn sie etwa einen Monat la
 
 ### Gerät entfernen
 
-Wenn du ein Gerät entfernst, verschwindet es aus deiner Geräteliste und aus jedem Chat, aus dem es entfernt werden kann, und es bekommt in diesen Chats keine Nachrichten mehr. Ein Chat-Admin kann es aus jedem Chat entfernen, in dem es noch ist. Um dieses Gerät wieder zu nutzen, musst du dich darauf anmelden und es erneut verknüpfen.
+Wenn du ein Gerät entfernst, verschwindet es aus deiner Geräteliste und aus jedem Chat, aus dem es entfernt werden kann, und es bekommt in diesen Chats keine Nachrichten mehr. Ein Chat-Admin kann es aus jedem Chat entfernen, in dem es noch ist. Um das Gerät wieder zu nutzen, musst du dich darauf anmelden und es erneut verknüpfen.
 
 Öffne **Einstellungen > Geräte**, tippe auf das Gerät, tippe auf **Gerät entfernen** und bestätige mit **Entfernen**.
 
@@ -103,7 +103,7 @@ Wenn **Möglicherweise hat jemand anderes deinen privaten Schlüssel** erscheint
 
 Die Eingabetaste fügt eine neue Zeile ein; in diesem Build gibt es keinen Schalter, mit dem die Eingabetaste sendet. Linkvorschauen sind nach **Datenschutz & Sicherheit** umgezogen; siehe [Datenschutz & Sicherheit](#privacy--security). Das Diktat transkribiert Sprache auf diesem Gerät, ohne ihr Audio zu speichern oder zu senden, aber iOS lädt möglicherweise ein Sprachmodell von Apple herunter. Zu Abbrechen, Sperren, unterstützten Sprachen und dem Verhalten beim Loslassen zum Senden siehe [Zum Diktieren halten](/docs/using/messages/ios#hold-to-dictate).
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Darstellungseinstellungen mit Design System, Dichte Standard, Sprache und ausgeschalteten Linkvorschauen." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Früherer Build 2026.11.16 (52), in dem Linkvorschauen anzeigen noch hier stand. Darunter folgt der Abschnitt Diktat. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Darstellungseinstellungen mit Design System, Dichte Standard, Sprache und ausgeschalteten Linkvorschauen." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Früherer Build 2026.11.16 (52), in dem „Linkvorschauen anzeigen“ noch hier stand. Darunter folgt der Abschnitt Diktat. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Diktateinstellungen mit eingeschaltetem Zum Diktieren halten, Sprachmodell Bereit und der Anleitung: zum Senden loslassen, nach oben wischen zum Sperren oder nach links zum Abbrechen." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Die Darstellung enthält Zum Diktieren halten und Sprachmodell ab iOS 26. Bereit ist der vom Simulator gemeldete Modellstatus, keine verifizierte Sprachtranskription. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 

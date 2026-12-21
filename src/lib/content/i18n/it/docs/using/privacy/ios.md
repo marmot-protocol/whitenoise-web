@@ -17,11 +17,11 @@ Caricare un'immagine, un'anteprima di un link o una GIF dal server di qualcun al
 | Riga | Cosa controlla |
 |---|---|
 | Chat Avatars (avatar delle chat) | Le foto del profilo, e quando le immagini dei profili e dei gruppi compaiono senza un tocco. I profili bloccati e gli inviti non accettati restano nascosti. |
-| Chat Attachments (allegati delle chat) | Di chi sono le foto, gli audio, i video e i file che seguono le tue impostazioni di **Download automatico** in **Data & Storage** (dati e archiviazione). |
-| Link Previews (anteprime dei link) | Di chi sono le anteprime dei link che si caricano automaticamente nelle chat. Un'anteprima condivide il tuo indirizzo IP con il sito collegato e con chi ospita l'immagine. |
-| Remote GIFs (GIF remote) | Di chi sono le GIF che si caricano automaticamente. Caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. |
+| Chat Attachments (allegati delle chat) | Le persone le cui foto, audio, video e file seguono le tue impostazioni di Download automatico in **Data & Storage** (dati e archiviazione). |
+| Link Previews (anteprime dei link) | Le persone le cui anteprime dei link si caricano automaticamente nelle chat. Un'anteprima condivide il tuo indirizzo IP con il sito collegato e con chi ospita l'immagine. |
+| Remote GIFs (GIF remote) | Le persone le cui GIF si caricano automaticamente. Caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. |
 
-Ogni riga offre **Disattivato** (tocca per caricare manualmente), **Contacts** (contatti: le persone che segui e le chat dirette accettate) o **Accepted Chats** (chat accettate: i contatti, più tutte le chat e i gruppi accettati). Gli inviti in sospeso aspettano sempre un tocco. Una modifica si applica subito. **Reset to Defaults** (ripristina i valori predefiniti) compare dopo che modifichi una riga e le ripristina tutte e quattro. Se avevi attivato o disattivato la vecchia impostazione delle anteprime dei link o delle GIF remote, quella scelta viene mantenuta come **Accepted Chats** o **Disattivato**.
+Ogni riga offre **Disattivato** (tocca per caricare manualmente), **Contacts** (contatti: le persone che segui e le chat dirette accettate) o **Accepted Chats** (chat accettate: i contatti, più tutte le chat e i gruppi accettati). Negli inviti in sospeso, i contenuti si caricano solo quando li tocchi. Una modifica si applica subito. **Reset to Defaults** (ripristina i valori predefiniti) compare dopo che modifichi una riga e le ripristina tutte e quattro. Se avevi attivato o disattivato la vecchia impostazione delle anteprime dei link o delle GIF remote, quella scelta viene mantenuta come **Accepted Chats** o **Disattivato**.
 
 ## Modalità di isolamento
 

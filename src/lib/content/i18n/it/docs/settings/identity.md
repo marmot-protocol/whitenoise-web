@@ -57,7 +57,7 @@ Apri **Impostazioni > Chiavi del profilo**. **Chiave pubblica** mostra solo il t
 
 Sotto **Esegui il backup della chiave privata**:
 
-- **Backup con password** apre la finestra **Chiave privata crittografata**. Inserisci in **Password** una password di almeno 12 caratteri e ripetila in **Conferma password**, poi tocca **Esporta** per condividere un backup ncryptsec1. Ti serve questa password per aprire il backup, e White Noise non la memorizza mai. Un indicatore valuta la password **Debole**, **Discreta** o **Forte** come guida approssimativa. **Esporta** resta non disponibile finché la password non è abbastanza lunga e i due campi non coincidono.
+- **Backup con password** apre la finestra **Chiave privata crittografata**. Inserisci in **Password** una password di almeno 12 caratteri e ripetila in **Conferma password**, poi tocca **Esporta** per condividere un backup ncryptsec1. Ti serve questa password per aprire il backup, e White Noise non la memorizza mai. Un indicatore valuta la password **Debole**, **Discreta** o **Forte** come guida approssimativa. **Esporta** è disponibile solo se la password contiene almeno 12 caratteri e i due campi coincidono.
 - **Backup senza password** chiede **Esportare senza password?**. Tocca **Esporta chiave** per condividere la chiave in chiaro e contrassegnarla in modo permanente come gestita in modo non sicuro.
 
 ## iOS: esci ed elimina il profilo

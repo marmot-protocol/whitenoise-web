@@ -11,7 +11,7 @@ Invia foto, video, messaggi vocali, GIF e sticker, guarda ciò che ricevi e cont
 
 ## Scattare una foto o girare un video
 
-1. Apri la fotocamera dal campo messaggio nella conversazione in cui vuoi condividere lo scatto.
+1. Apri la fotocamera dal campo del messaggio nella conversazione in cui vuoi condividere lo scatto.
 2. Tocca per una foto, oppure tieni premuto per un video. Il video include l'audio quando l'accesso al microfono è consentito. In caso contrario, tocca **I video vengono registrati senza audio** per aprire Impostazioni e consentire l'accesso al microfono. **Cambia fotocamera** cambia fotocamera, e **Chiudi fotocamera** esce dalla fotocamera.
 3. Il contenuto catturato compare nella tua bozza. Toccalo per vederne l'anteprima, oppure tocca **Rimuovi allegato** per eliminarlo. Poi invia.
 
@@ -19,7 +19,7 @@ Se vedi **L’accesso alla fotocamera è disattivato**, tocca **Apri Impostazion
 
 ## Aggiungere una GIF o un altro allegato
 
-Tocca **+** accanto al campo messaggio e scegli **Foto e video**, **File** o **GIF**. Nelle versioni che offrono la ricerca di GIF (**Con tecnologia** GIPHY), l'informativa sulla privacy qui sopra compare prima della ricerca. **Annulla** chiude la ricerca. Questi allegati restano nella bozza finché non invii; tocca **Rimuovi allegato** per eliminarne uno. Video e file devono essere ciascuno inferiori a 512 MiB.
+Tocca **+** accanto al campo del messaggio e scegli **Foto e video**, **File** o **GIF**. Nelle versioni che offrono la ricerca di GIF (**Con tecnologia** GIPHY), l'informativa sulla privacy qui sopra compare prima della ricerca. **Annulla** chiude la ricerca. Questi allegati restano nella bozza finché non invii; tocca **Rimuovi allegato** per eliminarne uno. Video e file devono essere ciascuno inferiori a 512 MiB.
 
 Puoi anche incollare foto o file copiati nel campo del messaggio. Vengono aggiunti alla bozza come allegati. Un messaggio può contenere fino a 10 allegati e un file audio; se incolli altro audio, White Noise tiene solo il primo.
 
@@ -29,13 +29,13 @@ Per inviare un file da un'altra app, apri il foglio di condivisione di iOS o il 
 
 ## Registrare un messaggio vocale
 
-**Lasciare il pulsante invia la registrazione**, insieme a tutto ciò che è già nel campo messaggio. Questo invia audio, a differenza della [pressione prolungata per dettare](/docs/using/messages/ios#hold-to-dictate), che invia testo.
+**Lasciare il pulsante invia la registrazione**, insieme a tutto ciò che è già nel campo del messaggio. Questo invia audio, a differenza della [pressione prolungata per dettare](/docs/using/messages/ios#hold-to-dictate), che invia testo.
 
 1. Tocca e tieni premuto **Messaggio vocale**, il pulsante a forma d'onda, finché non inizia la registrazione; un tocco rapido lascia il registratore inattivo.
 2. Rilascia per inviare. Per una registrazione più lunga, scorri verso l’alto per continuare a registrare anche dopo aver rilasciato il pulsante. Tocca **Invia**, la freccia rivolta verso l'alto, per inviarla, oppure tocca **Interrompi** per riascoltarla prima dalla bozza.
 3. Scorri a sinistra durante la pressione per annullare, oppure usa **Annulla registrazione** dopo aver attivato il blocco.
 
-Le registrazioni si fermano a 10 minuti e restano nella bozza. Se stai modificando o il campo messaggio cambia durante la registrazione, anche la registrazione terminata resta nella bozza. **Rimuovi allegato** scarta quella registrazione nella bozza. Per riprodurre, trascrivere o ascoltare più messaggi vocali di seguito, vedi [Ascoltare i messaggi vocali](/docs/using/messages/ios#listen-to-voice-messages).
+Le registrazioni si fermano a 10 minuti e restano nella bozza. Se stai modificando o il campo del messaggio cambia durante la registrazione, anche la registrazione terminata resta nella bozza. **Rimuovi allegato** scarta quella registrazione nella bozza. Per riprodurre, trascrivere o ascoltare più messaggi vocali di seguito, vedi [Ascoltare i messaggi vocali](/docs/using/messages/ios#listen-to-voice-messages).
 
 ## Vedere, riprodurre e salvare i contenuti
 
@@ -69,7 +69,7 @@ Se White Noise mostra **Spazio insufficiente**, libera spazio su questo disposit
 
 La schermata **Utilizzo dati** ora si chiama **Data & Storage** (dati e archiviazione). Apri **Impostazioni**, poi **Data & Storage**. Per tutte le impostazioni, vedi [Impostazioni](/docs/settings/ios).
 
-- **Chat Attachments** (allegati delle chat): scegli di chi sono i contenuti multimediali che si scaricano automaticamente. **Disattivato** non scarica nulla automaticamente. **Contacts** (contatti) comprende le persone che segui e le chat dirette accettate. **Accepted Chats** (chat accettate), il valore predefinito, aggiunge tutte le chat e i gruppi accettati. I contenuti di chiunque altro si scaricano quando li tocchi.
+- **Chat Attachments** (allegati delle chat): scegli le persone i cui contenuti multimediali si scaricano automaticamente. **Disattivato** non scarica nulla automaticamente. **Contacts** (contatti) comprende le persone che segui e le chat dirette accettate. **Accepted Chats** (chat accettate), il valore predefinito, aggiunge tutte le chat e i gruppi accettati. I contenuti di chiunque altro si scaricano quando li tocchi.
 - **Download automatico**: scegli **Mai**, **Solo Wi-Fi** o **Wi-Fi e cellulare** separatamente per **Foto**, **Audio**, **Video** e **File**. Solo Wi-Fi esclude gli hotspot personali e la modalità Dati ridotti. **Ripristina le impostazioni di download automatico** compare quando le tue scelte differiscono da quelle predefinite.
 - **Qualità dei media inviati**: scegli **Standard** o **Alta** per **Foto e messaggi vocali**. I metadati identificativi delle foto, compresa la posizione, vengono rimossi a entrambi i livelli. I video vengono inviati alla qualità originale, senza i metadati di posizione, dispositivo e data.
 - **Gestisci spazio**: vedi [Gestire lo spazio](#manage-storage).
@@ -85,7 +85,7 @@ Apri **Impostazioni > Privacy e sicurezza**. Sotto **Media & External Content** 
 - **Chat Avatars** (avatar delle chat): le immagini dei profili e dei gruppi.
 - **Chat Attachments**: la stessa scelta presente in Data & Storage.
 - **Link Previews** (anteprime dei link): caricare un'anteprima condivide il tuo indirizzo IP con il sito collegato e con chi ospita l'immagine.
-- **Remote GIFs** (GIF remote): caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. Quando è disattivato, tocca una GIF per caricarla.
+- **Remote GIFs** (GIF remote): caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. Se la riga è su Disattivato, tocca una GIF per caricarla.
 
 Ciascuna parte da **Accepted Chats**, oppure da **Disattivato** mentre la modalità di isolamento è attiva. Le scelte fatte nelle versioni precedenti vengono mantenute. **Reset to Defaults** (ripristina i valori predefiniti) ripristina i valori predefiniti.
 

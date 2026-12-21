@@ -69,7 +69,7 @@ As duas ações ficam na parte inferior da tela principal de Configurações e s
 
 Sair dos chats pode levar até um minuto, então mantenha o White Noise aberto até terminar. Com dispositivos vinculados, seus outros dispositivos terminam de remover este em cerca de 30 segundos. Se **Detalhes da limpeza** aparecer, alguma etapa da limpeza não terminou e a tela lista o que foi removido e o que pode ter ficado. Quando não for possível alcançar seus outros dispositivos, eles podem continuar listando este dispositivo até que você o remova em um deles.
 
-Outro dos seus dispositivos pode desvincular este, e então este dispositivo deixa de receber as mensagens do perfil; veja [Dispositivos](/docs/settings/ios#devices). Ao entrar de novo nesse perfil neste dispositivo, o app pergunta **Remover o perfil desvinculado?**. **Remover e entrar** exclui a cópia das conversas do perfil neste dispositivo e faz você entrar de novo, e depois você pode vincular este dispositivo outra vez.
+Um dos seus outros dispositivos pode desvincular este, e então este dispositivo deixa de receber as mensagens do perfil; veja [Dispositivos](/docs/settings/ios#devices). Ao entrar de novo nesse perfil neste dispositivo, o app pergunta **Remover o perfil desvinculado?**. **Remover e entrar** exclui a cópia das conversas do perfil neste dispositivo e faz você entrar de novo. Depois, você pode vincular este dispositivo outra vez.
 
 > **Atenção:** Depois de excluir um perfil ou apagar os dados locais dele, entrar de novo com a mesma chave mantém sua identidade, mas não restaura os grupos, as mensagens nem a mídia anteriores. Você precisará de novos convites de grupo. As mensagens criptografadas já entregues a outros membros e as cópias mantidas por relays independentes continuam onde estão.
 

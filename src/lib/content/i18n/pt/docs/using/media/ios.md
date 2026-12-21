@@ -69,7 +69,7 @@ Se o White Noise mostrar **Espaço insuficiente**, libere espaço neste disposit
 
 A tela **Uso de dados** agora se chama **Data & Storage** (dados e armazenamento). Abra **Configurações** e depois **Data & Storage**. Veja todas as opções em [Configurações](/docs/settings/ios).
 
-- **Chat Attachments** (anexos nas conversas): escolha de quem a mídia é baixada automaticamente. **Desativado** impede downloads automáticos. **Contacts** (contatos) inclui as pessoas que você segue e as conversas individuais aceitas. **Accepted Chats** (conversas aceitas), a opção padrão, inclui também todas as conversas e grupos aceitos. A mídia das demais pessoas só é baixada quando você toca nela.
+- **Chat Attachments** (anexos nas conversas): escolha as pessoas cuja mídia é baixada automaticamente. **Desativado** impede downloads automáticos. **Contacts** (contatos) inclui as pessoas que você segue e as conversas individuais aceitas. **Accepted Chats** (conversas aceitas), a opção padrão, inclui também todas as conversas e grupos aceitos. A mídia das demais pessoas só é baixada quando você toca nela.
 - **Download automático**: escolha entre **Nunca**, **Somente Wi-Fi** ou **Wi-Fi e dados móveis** separadamente para **Fotos**, **Áudio**, **Vídeos** e **Arquivos**. Somente Wi-Fi exclui pontos de acesso pessoais e o Modo de Dados Reduzidos. **Redefinir as configurações de download automático** aparece quando suas escolhas diferem dos padrões.
 - **Qualidade da mídia enviada**: escolha **Padrão** ou **Alta** para **Fotos e mensagens de voz**. Metadados que podem identificar você, como a localização, são removidos das fotos nos dois níveis. Vídeos são enviados com a qualidade original e sem metadados de localização, dispositivo ou data.
 - **Gerenciar armazenamento**: veja [Gerenciar armazenamento](#manage-storage).
@@ -85,7 +85,7 @@ Abra **Configurações > Privacidade e segurança**. Em **Media & External Conte
 - **Chat Avatars** (avatares nas conversas): fotos de perfil e de grupo.
 - **Chat Attachments**: a mesma opção de Data & Storage.
 - **Link Previews** (prévias de links): carregar uma prévia informa seu endereço IP ao site vinculado e ao servidor da imagem.
-- **Remote GIFs** (GIFs remotos): carregar um GIF informa ao GIPHY seu endereço IP e qual GIF foi solicitado. Quando a opção está desativada, toque em um GIF para carregá-lo.
+- **Remote GIFs** (GIFs remotos): carregar um GIF informa ao GIPHY seu endereço IP e qual GIF foi solicitado. Com a opção em Desativado, toque em um GIF para carregá-lo.
 
 Cada opção começa em **Accepted Chats**, ou **Desativado** enquanto o Modo de Isolamento estiver ativo. As escolhas feitas em versões anteriores são mantidas. **Reset to Defaults** (restaurar padrões) restaura os valores padrão.
 

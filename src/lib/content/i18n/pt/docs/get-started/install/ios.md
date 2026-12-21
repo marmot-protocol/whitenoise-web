@@ -52,13 +52,13 @@ A configuração pode parar em alguns pontos:
 - **Este início de sessão não pode continuar:** toque em **Cancelar início de sessão** e confirme. Depois você entra de novo; as alterações já publicadas são mantidas.
 - **Sua chave é rejeitada:** verifique se há caracteres faltando ou sobrando.
 - **Um código escaneado contém algo diferente de uma chave privada:** toque em **Tentar novamente** e escaneie o código certo.
-- **Outro dos seus dispositivos desvinculou este:** o White Noise pergunta **Remover o perfil desvinculado?** Remover exclui a cópia das conversas desse perfil neste dispositivo. Toque em **Remover e entrar** para removê-lo e entrar de novo e, em seguida, vincule este dispositivo outra vez. Toque em **Cancelar** para mantê-lo.
+- **Um dos seus outros dispositivos desvinculou este:** o White Noise pergunta **Remover o perfil desvinculado?** Remover exclui a cópia das conversas desse perfil neste dispositivo. Toque em **Remover e entrar** para removê-lo e entrar de novo e, em seguida, vincule este dispositivo outra vez. Toque em **Cancelar** para mantê-lo.
 
 ## Vincular este iPhone
 
 A vinculação traz para este iPhone as conversas de um dispositivo em que você já entrou com o mesmo perfil. Primeiro, entre neste iPhone com a chave privada do perfil. Os dois dispositivos precisam de uma versão atualizada do White Noise.
 
-Se o White Noise perceber que este perfil já tinha entrado em outro dispositivo antes deste, a lista de conversas pergunta **Já entrou em outro dispositivo?** uma vez depois da configuração. Toque em **Vincular este iPhone** para começar ou em **Agora não** para pular. Para vincular mais tarde, abra **Configurações**, toque em **Dispositivos** e depois em **Vincular a outro dispositivo**.
+Se o White Noise perceber que você já tinha entrado com este perfil em outro dispositivo antes deste, a lista de conversas pergunta **Já entrou em outro dispositivo?** uma vez depois da configuração. Toque em **Vincular este iPhone** para começar ou em **Agora não** para pular. Para vincular mais tarde, abra **Configurações**, toque em **Dispositivos** e depois em **Vincular a outro dispositivo**.
 
 1. Na tela **Vincular este dispositivo**, toque em **Iniciar vinculação** se essa opção aparecer. Ao vincular a partir da lista de conversas, o processo começa na hora.
 2. Abra o White Noise no seu outro dispositivo. Ele precisa estar online. A solicitação aparece lá e expira depois de 10 minutos.
@@ -70,7 +70,7 @@ Se os emojis não corresponderem, toque em **Não correspondem**. Os dispositivo
 
 Se a vinculação parar, a tela explica o motivo, por exemplo quando ela demorou demais ou o outro dispositivo precisa de uma atualização. Toque em **Tentar novamente** com os dois dispositivos abertos, ou em **Fechar**.
 
-As conversas que estiverem prontas aparecem à medida que seu outro dispositivo adiciona este. As conversas mais antigas ficam no seu outro dispositivo até que todos atualizem o White Noise e, então, são ativadas automaticamente. Toque em **Por que minhas conversas não estão aqui?** em uma lista de conversas vazia, ou em **Mais informações** no aviso **Faltando conversas antigas?**, para saber mais.
+As conversas que estiverem prontas aparecem à medida que seu outro dispositivo adiciona este. As conversas mais antigas que precisam de uma atualização ficam no outro dispositivo até todos atualizarem o White Noise. Depois, são ativadas automaticamente. Toque em **Por que minhas conversas não estão aqui?** em uma lista de conversas vazia, ou em **Mais informações** no aviso **Faltando conversas antigas?**, para saber mais.
 
 Se preferir não vincular, você pode começar do zero. Nesse caso, o White Noise deixa de perguntar sobre seus logins anteriores, e só as conversas para as quais você for convidado daqui em diante aparecem aqui. Você ainda pode vincular este dispositivo mais tarde. Abra **Configurações** → **Dispositivos**, toque em **Não, começar do zero** em **Logins para revisar** e confirme.
 
