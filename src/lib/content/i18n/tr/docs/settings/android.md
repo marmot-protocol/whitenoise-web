@@ -69,7 +69,8 @@ Bu ekran, profilinizin bilgileri nerede yayımladığını ve davetleri nerede a
 
 ### Sohbet varsayılanları
 
-**Sohbet varsayılanları**, bu profil için **Geniş grup mesajları**, **Uzun mesajları daralt**, **Sohbet başlığı kısayolları**, **Mesajları otomatik çevir**, **Hedef dil**, **Mesaj alanı**, **Mesajları sesli oku** ve **Sohbet balonu renkleri** seçeneklerinin başlangıç değerlerini belirler. Her satırda değerin yanındaki telefon simgesi cihaz ayarının, kişi simgesi ise bu profilin kendi değerinin kullanıldığını gösterir. Bir satıra dokunup tekrar cihaz ayarını kullanmak için **Varsayılan** seçeneğini veya profil için bir değer belirleyin. **2 sohbette özelleştirildi** gibi bir sayaç, kendi **Sohbet ayarları** ekranında ayrı değer belirlemiş sohbetlerin sayısını gösterir.
+**Sohbet varsayılanları**, bu profil için **Geniş grup mesajları**, **Uzun mesajları daralt**, **Sohbet başlığı kısayolları**, **Mesajları otomatik çevir**, **Hedef dil**, **Mesaj alanı**, **Mesajları sesli oku** ve **Sohbet balonu renkleri** seçeneklerinin başlangıç değerlerini belirler. Her satırda değerin yanındaki telefon simgesi cihaz ayarının, kişi simgesi ise bu profilin kendi değerinin kullanıldığını gösterir. Bir satıra dokunun; yeniden cihaz ayarını kullanmak için **Varsayılan** seçeneğini seçin veya bu profil için bir değer belirleyin.
+ **2 sohbette özelleştirildi** gibi bir sayaç, kendi **Sohbet ayarları** ekranında ayrı değer belirlemiş sohbetlerin sayısını gösterir.
 
 ## Sohbetler
 
@@ -94,9 +95,9 @@ Bu ekran, profilinizin bilgileri nerede yayımladığını ve davetleri nerede a
 
 ### Sohbet başlığı kısayolları
 
-**Sohbet başlığı kısayolları**, her sohbetin üst kısmında sohbet adının yanına düğmeler ekler. Başlangıçta hiçbiri açık değildir. **Sohbette ara**, **Sessize al / sesi aç**, **Mesajları sesli oku**, **Kaybolan mesajlar**, **Üyeler** ve **Üye ekle** arasından istediklerinizi işaretleyin. Başlıkta sohbet adının yanına sığan düğmeler, işaretlediğiniz sırayla görünür.
+**Sohbet başlığı kısayolları**, her sohbetin üst kısmında sohbet adının yanına düğmeler ekler. Başlangıçta hiçbiri açık değildir. **Sohbette ara**, **Sessize al / sesi aç**, **Mesajları sesli oku**, **Kaybolan mesajlar**, **Üyeler** ve **Üyeler ekle** arasından istediklerinizi işaretleyin. Başlıkta sohbet adının yanına sığan düğmeler, işaretlediğiniz sırayla görünür.
 
-Bir düğme yalnızca kullanılabildiği sohbetlerde görünür. **Üyeler** gruplarda, **Kaybolan mesajlar** ve **Üye ekle** bu değişikliklere yetkinizin olduğu sohbetlerde görünür. **Mesajları sesli oku** için cihazda konuşma motoru gerekir. Sohbeti sessize alırken süre seçilir. Sesi açma işlemi hemen uygulanır. Seçim yalnızca bu cihaz için geçerlidir.
+Bir düğme yalnızca kullanılabildiği sohbetlerde görünür. **Üyeler** gruplarda, **Kaybolan mesajlar** ve **Üyeler ekle** bu değişikliklere yetkinizin olduğu sohbetlerde görünür. **Mesajları sesli oku** için cihazda konuşma motoru gerekir. Sohbeti sessize alırken süre seçilir. Sesi açma işlemi hemen uygulanır. Seçim yalnızca bu cihaz için geçerlidir.
 
 ### Özel emoji
 
@@ -139,7 +140,7 @@ Klasörler sohbet listenizi sohbet gruplarına ayırır; bir klasörü silmek so
 | Önizleme | Kaydetmeden önce hangi sohbetlerin eşleştiğini gösterir. |
 | Klasörü sil | Klasörü kaldırır ve sohbetlerinizi korur. |
 
-Kaydedilmemiş değişikliklerle ayrılırsanız uygulama **Öneriyi kaldır** mi yoksa **Düzenlemeye devam et** mi seçeceğinizi sorar. Kaydetme başarısız olursa düzenlemeleriniz ekranda kalır; böylece yeniden deneyebilirsiniz.
+Kaydedilmemiş değişikliklerle ayrılırsanız uygulama **Değişiklikleri iptal et** mi yoksa **Düzenlemeye devam et** mi seçeceğinizi sorar. Kaydetme başarısız olursa düzenlemeleriniz ekranda kalır; böylece yeniden deneyebilirsiniz.
 
 **Filtreler**, okunma durumuna, okunmamış bahsetmelere, kişilere (herhangi biri, tümü veya hariç tutulanlar), taslağa, bekleyen giden mesajlara, sessize alınma ve arşiv durumuna, kabul edilen sohbetlere, sohbet türüne, başlıktaki metne ve sabitlenmiş olmasına göre çalışabilir. Açık anahtarları npub veya onaltılık biçimde de ekleyebilirsiniz. Koşulları **Tümünü eşleştir** veya **Herhangi birini eşleştir** ile gruplayabilirsiniz. **Eşleşmeleri hariç tut (DEĞİL)**, bir koşula veya gruba uyan sohbetleri dışarıda bırakır. Bir kural kümesinde en fazla 4 düzey ve 64 koşul veya grup bulunabilir. Hazır seçenekler arasında **Tümü okundu** ve **Okunmamış bahsetmeler** yer alır. Tümü okundu durumu her mesajın okunduğunu gösterir ve ajanın çalışmasını tamamlayıp tamamlamadığı hakkında bilgi vermez.
 
@@ -172,10 +173,10 @@ Okunabilirlik önizlemesi örnek metin gösterir. Sağdan sola düzen ve daha b�
 
 **Dil**, bu cihazda White Noise’ın dilini değiştirir ve değişiklik hemen uygulanır. **Sistem**, Android ayarlarınızdaki dili izler.
 
-### Sesli notlar
+### Sesli mesajlar
 
-- **Basılı tutarak kaydedilen sesli mesajı bırakınca gönder** varsayılan olarak kapalıdır. Bu seçenek açıkken düğmeyi basılı tutarak kaydettiğiniz sesli not, düğmeyi bıraktığınız anda gönderilir.
-- **Alınan sesli mesajları otomatik olarak yazıya dök**, sohbeti görüntülerken indirilmiş sesli mesajların metin dökümünü gösterir. Dökümü bu cihazda oluşturan Offline Speech to Text gerekir.
+- **Basılı tutarak kaydedilen sesli mesajı bırakınca gönder** varsayılan olarak kapalıdır. Bu seçenek açıkken düğmeyi basılı tutarak kaydettiğiniz sesli mesaj, düğmeyi bıraktığınız anda gönderilir.
+- **Alınan sesli mesajları otomatik olarak yaz**, sohbeti görüntülerken indirilmiş sesli mesajların metin dökümünü gösterir. Dökümü bu cihazda oluşturan Offline Speech to Text gerekir.
 
 ### Sesli okuma
 
@@ -214,7 +215,7 @@ Bildirim izni kapalıysa **Bildirimlere izin ver**'e dokunun. Bildirimleri Andro
 - **Teslimat ve pil**, **Push bildirimleri** veya **Bildirimler** arasında seçim yapar. Push, White Noise'ı kısaca uyandırmak için Google sunucularını (Firebase Cloud Messaging) kullanır; White Noise de ardından mesajları güvenli biçimde kontrol eder. Yerel bildirimler, açıkken kalıcı bir bağlantıyı açık tutar. Pil politikası (Optimize edildi, Kısıtlanmadı, Kısıtlandı veya Kullanılamıyor) her iki seçenekte de teslimi geciktirebilir. Push; yapıda push sunucusu yoksa, Firebase yapılandırılmamışsa veya başlatılamıyorsa ve uyumlu Google Play hizmetleri olmayan cihazlarda kullanılamaz.
 - **Sesler ve titreşim**, **White Noise Ding** ve **White Noise Pulse** seslerini önizler ve **Android seslerine ekle** seçeneğine sahiptir. Her kategori için sesi Android'de seçin. **Podcast sırasında sessiz** yeni kurulumlarda kapalı başlar ve kayıtlı seçiminiz korunur. Açıkken, bir podcast veya sesli kitap çalarken mesajlar sessizce gelir. Bahsetmeler yine de sizi uyarır.
 - **Bildirim profilleri**, seçtiğiniz sohbetler, kişiler ve istisnalar dışında bildirimleri programlı olarak veya bir süreliğine duraklatır. [Bildirimler](/docs/using/notifications/android#notification-profiles) sayfasına bakın.
-- **Bildirim kategorileri**, doğrudan mesajlar, grup mesajları, bahsetmeler, tepkiler, ajan yanıtları, tamamlanan ajan görevleri, davetler, grup üyeliği değişiklikleri, uygulama güncellemeleri, incelenecek oturum açmalar ve hesap güvenliğidir. Android her birinin sesini, titreşimini ve önemini yönetir. **Android bildirim ayarları** bu ayarları açar.
+- **Bildirim kategorileri**, doğrudan mesajlar, grup mesajları, bahsetmeler, tepkiler, ajan yanıtları, tamamlanan ajan görevleri, davetler, grup üyeliği değişiklikleri, uygulama güncellemeleri, incelenecek oturum açma ve hesap güvenliğidir. Android her birinin sesini, titreşimini ve önemini yönetir. **Android bildirim ayarları** bu ayarları açar.
 
 Mesaj önizlemeleri ve diğer bildirim seçenekleri [Bildirimler](/docs/using/notifications/android) bölümünde ele alınır.
 
@@ -247,7 +248,7 @@ Ekran güvenliği, gizli klavye, bağlantı kaldırılınca silme ve cihaz kimli
 2. Ekranınızı kimsenin göremediğinden emin olun, **Göster** düğmesine dokunun ve kurtarma sözcüklerinizi yazın. Yedeği geri yüklemek için bu sözcükler gerekir. Güvenli bir yerde saklayın. Ardından **Kaydettim** seçeneğine dokunun.
 3. Onaylamak için uygulamanın sorduğu iki sözcüğü yazın.
 
-Yedeklemeyi açtığınız cihaz, şarj olurken ve Wi-Fi’ye bağlıyken yaklaşık günde bir kez yedek kaydeder. Geri yüklemek için önce yeni cihazdan sohbetlerinize katılın, ardından tüm kurtarma sözcüklerini girip **Geçmişi geri yükle** düğmesine dokunun. **Yeni kurtarma kelimeleri al**, sonraki yedekler için yeni sözcükler oluşturur. Eski yedekler için eski sözcükler gerekir. **Yedeklemeyi kapat**, yeni yedek almayı durdurur. Daha önce kaydedilen yedekler çevrimiçi kalır. Ekranda **This version of White Noise can't make or restore history backups yet.** yazıyorsa profiliniz henüz yedeklemeyi kullanamaz.
+Yedeklemeyi açtığınız cihaz, şarj olurken ve Wi-Fi’ye bağlıyken yaklaşık günde bir kez yedek kaydeder. Geri yüklemek için önce yeni cihazdan sohbetlerinize katılın, ardından tüm kurtarma sözcüklerini girip **Geçmişi geri yükle** düğmesine dokunun. **Yeni kurtarma kelimeleri al**, sonraki yedekler için yeni sözcükler oluşturur. Eski yedekler için eski sözcükler gerekir. **Yedeklemeyi kapat**, yeni yedek almayı durdurur. Daha önce kaydedilen yedekler çevrimiçi kalır. Ekranda **White Noise’un bu sürümü henüz geçmiş yedeği oluşturamıyor veya geri yükleyemiyor.** yazıyorsa profiliniz henüz yedeklemeyi kullanamaz.
 
 ### Depolamayı yönetme
 
@@ -274,7 +275,7 @@ Kaldırılan ekler mesajlarında kalır ve göndericinin kopyası hâlâ mevcutk
 
 Fotoğraflardan konum ve cihaz bilgileri, Orijinal'de bile her zaman kaldırılır. Videolar dosya etiketlerini kaybeder ve içe aktarılan ses değiştirilmeden gönderilir. Bkz. [Medya](/docs/using/media/android).
 
-**Düşük veri modu** otomatik medya indirmelerini duraklatır, gönderilen fotoğrafların, sesli notların ve kamerayla çekilen videoların kalitesini Düşük ile sınırlar, profil resimlerinin arka planda yüklenmesini durdurur ve otomatik güncelleme denetimlerini erteler. Bu modu kapattığınızda kayıtlı indirme ve kalite ayarlarınız geri gelir.
+**Düşük veri modu** otomatik medya indirmelerini duraklatır, gönderilen fotoğrafların, sesli mesajların ve kamerayla çekilen videoların kalitesini Düşük ile sınırlar, profil resimlerinin arka planda yüklenmesini durdurur ve otomatik güncelleme denetimlerini erteler. Bu modu kapattığınızda kayıtlı indirme ve kalite ayarlarınız geri gelir.
 
 ### Tüm uygulama verilerini silin
 
@@ -307,9 +308,10 @@ Denetiminizdeki bir bilgisayarda veya sunucuda çalışan bir asistanı bağlama
 
 **Geliştirici araçları** yalnızca geliştirme ve test içindir; çünkü teknik bilgileri açığa çıkarabilir ve uygulamanın davranışını değiştirebilir. **Ayarlar > Yardım ve destek > Geliştirici araçları** yolunu açın. **Hakkında ve lisanslar** içinde **Geliştirici** satırını göstermek için **Sürüm**'e yedi kez dokunun. Uygulama araçların kilidinin açıldığını onaylar.
 
-- **Geliştirici modu** bir anahtardır. Açtığınızda **Karantinadaki gruplar**, **Akış hata ayıklaması**, **Teşhis** ve **Review environment** görünür.
+- **Geliştirici modu** bir anahtardır. Açtığınızda **Karantinadaki gruplar**, **Streaming debug** (akış hata ayıklama), **Teşhis** ve **Review environment** görünür.
 - **Anahtar paketi yönetimi** her zaman görünür. Yayımlanmış davet anahtarlarınızı listeler. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity).
 - **Karantinadaki gruplar**, güvenli biçimde yüklenemeyen grupları listeler. **Kurtarmayı yeniden dene** geçmişinizi korur ve grup üyeliğinizi değiştirmez.
-- **Akış hata ayıklama**, sohbetlerin içinde ajan akışı ve MLS sinyal olaylarını gösterir.
+- **Streaming debug**, sohbetlerin
+ içinde ajan akışı ve MLS sinyal olaylarını gösterir.
 - **Teşhis**, rölelerin durumunu ve MLS’nin iç işleyişini gösterir. [Android tanılama](/docs/settings/android/diagnostics) sayfasına bakın.
 - **Review environment**, test için ikinci bir profille örnek bir sohbet oluşturur. Bu işlem ikinci profili ekler ve rölelerinizde gerçek profil, anahtar paketi, grup ve mesaj olayları yayımlar. **Clear saved demo setup** yalnızca kayıtlı kurulumu kaldırır. Profil, sohbet ve yayımlanmış olaylar olduğu gibi kalır.

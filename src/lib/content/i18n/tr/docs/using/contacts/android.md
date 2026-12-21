@@ -8,7 +8,7 @@ Kişiler, insanları bulmanıza ve onlarla görüşme başlatmanıza yardımcı 
 2. Bunun yerine bir kod kullanmak için **QR koduyla bağlan**'a dokunun ve kişinin profil QR kodunu tarayın.
 3. Sonuçlardan kişiyi seçin.
 
-Sonuçlar dört grupta görünür: **Sohbetlerdeki kişiler**, **Takip ediliyor**, **Ağ sonuçları** ve **Bu cihazda**. Zaten takip ettiğiniz kişileri **Takip ediyorsunuz** etiketi işaretler. **Adres doğrulanmadı** etiketli bir adres, White Noise'un onu doğrulamasını hâlâ bekliyor demektir; bu denetim başarısız olursa yeniden çalıştırmak için **Yeniden dene**'ye dokunun.
+Sonuçlar dört grupta görünür: **Sohbetlerdeki kişiler**, **Takip ediliyor**, **Ağ sonuçları** ve **Bu cihazda**. Zaten takip ettiğiniz kişileri **Takip ediyorsunuz** etiketi işaretler. **Adres doğrulanmadı** etiketli bir adres, White Noise'un onu doğrulamasını hâlâ bekliyor demektir; bu denetim başarısız olursa yeniden çalıştırmak için **Tekrar dene**'ye dokunun.
 
 White Noise’a yeni birini davet etmek için **Bir arkadaşını davet et**'e dokunun ve daveti paylaşın. Davet, indirme bağlantısını içerir. **Ajanınla konuş**, bir kişi gibi mesaj gönderebileceğiniz bir ajanı kurduğunuz yapay zekâ ajanları ayarlarını açar.
 
@@ -38,11 +38,11 @@ Takma adlar ve notlar bu cihazda kalır ve yalnızca siz görürsünüz. Özel r
 
 ## Sık karşılaşılan sorunları giderin
 
-- Ağ araması başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
+- Ağ araması başarısız olursa bağlantınızı kontrol edin ve **Tekrar dene**'ye dokunun.
 - White Noise bir alıcıyı geçersiz diye reddederse bunun yerine bir npub, bir profil bağlantısı veya onaltılık bir açık anahtar girin.
 - Bir engelleme, ağ onaylamadan önce cihazınıza kaydedilebilir. Tamamlamak için aynı engelleme veya engeli kaldırma işlemini tekrarlayın.
 - Takip etme veya takibi bırakma güncellenmezse yeniden bağlanın ve tekrar deneyin.
-- **Ortak gruplar** bazı üyeliklerin kullanılamadığını bildirdiğinde o ekranda **Yeniden dene**'ye dokunun.
+- **Ortak gruplar** bazı üyeliklerin kullanılamadığını bildirdiğinde o ekranda **Tekrar dene**'ye dokunun.
 
 ## İlgili
 

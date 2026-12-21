@@ -15,7 +15,8 @@ Aşağıdaki Android ve iOS röle denetimleri wss:// URL'leri gerektirir. Linux 
 
 <figure><a href="/docs/android/relays.svg"><img src="/docs/android/relays.svg" alt="Yayımlanmış Nerede paylaşırım ve Nerede alırım listeleri çerçeveyle vurgulanmış, beş profil rölesi ve Röle Ekle içeren Ağ röleleri ekranı." loading="lazy" width="1080" height="2160" /></a><figcaption class="type-small">Röle listeleri, Nerede paylaşırım ve Nerede alırım listelerinin yayımlanıp yayımlanmadığını gösterir. Profil röleleri, bu profilin kullandığı her röleyi listeler. Büyütmek için görsele dokunun.</figcaption></figure>
 
-**Ayarlar > Profil > Ağ röleleri** yolunu açın. **Röle listeleri**, listelerinizin yayımlanıp yayımlanmadığını gösterir; **Profil röleleri** ise bu profilin kullandığı her röleyi listeler. Bir röleye dokunarak onun adresini ve **Kullanım Amacı** rollerini gösteren **Kullanım Amacı** ekranını açın.
+**Ayarlar > Profil > Ağ röleleri** yolunu açın. **Röle listeleri**, listelerinizin yayımlanıp yayımlanmadığını gösterir; **Profil röleleri** ise bu profilin kullandığı her röleyi listeler. Bir röleye dokunarak onun adresini ve **Kullanım Amacı** rollerini gösteren **Röle** ekranını açın.
+
 
 ### Röle ekleme
 

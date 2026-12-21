@@ -38,7 +38,8 @@ Bir ajan işlem yapmadan önce onayınızı isteyebilir veya size bir soru sorab
 
 Onay verdiğinizde ajan kendi bilgisayarında işleme devam edebilir. Önce ne yapmak istediğini okuyun. Karttaki seçenekleri ajan belirler. Bir seçimi oturumun geri kalanı için geçerli kılma seçeneği, yalnızca ajan bunu sunarsa görünür. Kartta kimin beklendiği **[kişi] bekleniyor** biçiminde gösterilir veya **Burada kimse onaylayamaz** görünür. Daha sonra **Yanıtlandı**, **Reddedildi** veya **Artık gerekmiyor** görünür.
 
-Bir soruyu yanıtlamak için **Birini seç** veya **İstediğin kadarını seç** seçeneklerini kullanın ya da **Yanıtın** alanına yazın. Tüm soruları yanıtlayana kadar **Yanıtı gönder** düğmesi kapalı kalır. Bazı sorularda **Yanıtlamak için sohbete yaz.** der. Grupta ajanın yanıtınızı görmesi için ondan bahsedin ya da mesajını yanıtlayın.
+Bir soruyu yanıtlamak için **Birini seç** veya **İstediğin kadarını seç** seçeneklerini kullanın ya da **Yanıtın** alanına yazın. Tüm soruları yanıtlayana kadar **Yanıtı gönder** düğmesi kapalı kalır. Bazı sorularda **Yanıtlamak için sohbete yaz.** yazar.
+ Grupta ajanın yanıtınızı görmesi için ondan bahsedin ya da mesajını yanıtlayın.
 
 Bazı sorular parola gibi özel bilgiler ister:
 

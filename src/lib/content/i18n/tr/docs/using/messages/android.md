@@ -105,10 +105,11 @@ Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** 
 - **Kaydet**, mesajın eklerini cihazınıza kaydeder.
 - **Yüksek sesle oku** ve hemen ardından listelenen bir kod okuma seçeneği.
 - **Çevir**: bkz. [Bir mesajı çevirme](#translate-a-message).
-- **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Yeniden dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
+- **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Tekrar dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
 - **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
 - **Daha az göster**: genişlettiğiniz uzun bir mesajı daraltır.
-- **Bilgi**: **Mesaj ayrıntıları**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
+- **Bilgi**: **Durum**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı
+, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
 - **Bildir**: bkz. [Bir mesajı bildirme](#report-a-message).
 
 Mesaj alanı kısayolları, **Ek ekle** menü satırları, mesaj eylemleri, sohbet eylemleri ve Ayarlar satırları gibi bazı düğmelere ve satırlara basılı tutarak ne yaptıklarının kısa bir açıklamasını okuyun. Basılı tuttuğunuzda denetim çalışmaz.
@@ -123,7 +124,7 @@ Bir mesaj herkese açık bir gönderiye giden bir `nostr:` bağlantısı ya da o
 
 Kart; türünü, örneğin **Not**, **Makale**, **Video dosyası**, **Görsel**, **Dosya** veya **Yazılım sürümü**, yazarı ve bir önizlemeyi gösterir. Türüne bağlı olarak **Notun tamamını oku**, **Makaleyi oku**, **Videoyu oynat** veya **Görseli görüntüle**'ye dokunun ya da her şeyi görmek için **Etkinliğin tamamını göster**'e dokunun. **Etkinlik referansını kopyala** bağlantıyı kopyalar, **Etkinliği aç** ise onu başka bir uygulamada açar.
 
-Bir kart **Etkinlik bulunamadı**, **Bu etkinlik doğrulanamadı.** veya **Bu etkinlik yüklenemedi** gösteriyorsa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
+Bir kart **Etkinlik bulunamadı**, **Bu etkinlik doğrulanamadı.** veya **Bu etkinlik yüklenemedi** gösteriyorsa bağlantınızı kontrol edin ve **Tekrar dene**'ye dokunun.
 
 ### Bir mesaja tepki verme
 
@@ -192,7 +193,7 @@ Birkaç sohbetle işlem yapmak için **Seç**'i seçin. **Sohbetleri seç** çub
 
 Ana ekranınızda en fazla sekiz son sohbeti görmek için başlatıcınızın widget listesinden **Konuşma widget’ı**'nı ekleyin. Yerleştirdiğinizde, izleyeceği profili seçin; bu başlangıçta etkin profilinizdir. Her profili dahil etmek için **Tüm hesapları dahil et ve her satırı etiketle**'yi veya yalnızca okunmamış sohbetleri listelemek için **Yalnızca okunmamış**'ı açın, ardından **Kaydet**'e dokunun.
 
-Her satır bir sohbetin adını ve **Okunmamış mesajlar** veya **Son konuşma** gösterir. Mesaj metni gizli kalır. **Tüm hesapları dahil et ve her satırı etiketle** açıkken profil adı her sohbet adından önce gelir. O sohbeti açmak için bir satıra dokunun, uygulamayı açmak için **White Noise**'a dokunun veya listeyi yenilemek için **Yeniden dene**'ye dokunun.
+Her satır bir sohbetin adını ve **Okunmamış mesajlar** veya **Son konuşma** gösterir. Mesaj metni gizli kalır. **Tüm hesapları dahil et ve her satırı etiketle** açıkken profil adı her sohbet adından önce gelir. O sohbeti açmak için bir satıra dokunun, uygulamayı açmak için **White Noise**'a dokunun veya listeyi yenilemek için **Tekrar dene**'ye dokunun.
 
 Telefonunuz kilitliyken veya White Noise cihaz kimlik doğrulamasını beklerken widget, sohbetlerinizin yerine **Konuşmalar kullanılamıyor** gösterir. Kilit ekranını ve White Noise kimlik doğrulamasını geçtikten sonra sohbetleriniz geri gelir.
 
@@ -218,8 +219,8 @@ Bildirilen bir mesaj **Bildirildi** gösterir. Yöneticiler, *ad* **tarafından 
 
 ## Sorun giderme
 
-- **Mesaj gönderilemedi. Lütfen tekrar deneyin.** veya **Bu mesaj gruba ulaşmadı**: **Yeniden dene**'ye dokunun ya da **Başarısız mesajı sil**'e dokunun.
-- Arama: **Eşleşme yok**, yazımı kontrol etmeniz gerektiği anlamına gelir; **Bu adres doğrulanamadı.** sonrasında **Yeniden dene**'ye dokunabilirsiniz. **Bazı ağ sonuçları eksik olabilir.**, listenin tam olmayabileceği anlamına gelir.
+- **Mesaj gönderilemedi. Lütfen tekrar deneyin.** veya **Bu mesaj gruba ulaşmadı**: **Tekrar dene**'ye dokunun ya da **Başarısız mesajı sil**'e dokunun.
+- Arama: **Eşleşme yok**, yazımı kontrol etmeniz gerektiği anlamına gelir; **Bu adres doğrulanamadı.** sonrasında **Tekrar dene**'ye dokunabilirsiniz. **Bazı ağ sonuçları eksik olabilir.**, listenin tam olmayabileceği anlamına gelir.
 - **Sohbet başlatılamadı**: bağlantınızı kontrol edip yeniden deneyin; **Kopyala** hata ayrıntılarını kopyalar.
 - Kişiyi engellediyseniz yeniden mesaj göndermek için **Engeli kaldır**'a dokunun.
 - Artık üye olmadığınızda veya grup dağıtıldığında mesaj alanının yerine bir bildirim görünebilir. White Noise bir grubu onarırken grup geçici olarak donduğunda da görünür.

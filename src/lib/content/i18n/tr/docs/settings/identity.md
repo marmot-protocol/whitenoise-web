@@ -24,15 +24,15 @@ Anahtar paketleri olarak da bilinen davet anahtarları, başkalarının sizi gru
 
 ### Özel anahtarı dışa aktarma
 
-1. **Profil Anahtarları** ekranında **Profil anahtarları** altında **Şifrelenmiş özel anahtarı dışa aktar**'a dokunun.
+1. **Profil anahtarları** ekranında **Dışa aktar** altında **Şifrelenmiş özel anahtarı dışa aktar**'a dokunun.
 2. Uzun, benzersiz bir şifreyi iki kez girin. Uygulama gücünü gösterir ve şifreli dosyayı açmak için bu şifreye ihtiyacınız olur.
-3. Bir dosya kaydetmek için **İhracat**'a ya da kopyalamak veya dışa aktarmak için **Yedeği görüntüle**'ye dokunun. Önizleme 30 saniye sonra veya ekrandan ayrıldığınızda gizlenir.
+3. Bir dosya kaydetmek için **Dışa aktar**'a ya da kopyalamak veya dışa aktarmak için **Yedeği görüntüle**'ye dokunun. Önizleme 30 saniye sonra veya ekrandan ayrıldığınızda gizlenir.
 
-**nsec dışa aktar**, ham anahtarı korumasız bir düz metin dosyası olarak paylaştığınız veya kaydettiğiniz **Özel Anahtarınızı Güvende Tutun** ekranını açar. Anahtarı seçtiğiniz uygulamaya açar. Şifreli bir yedek veya güvenilir bir parola yöneticisi daha güvenlidir. Dışa aktarma süresi dolarsa Profil Anahtarları'na dönün ve baştan başlayın; hiçbir anahtar verisi yazılmamıştır. Bkz. [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/android).
+**nsec dışa aktar**, ham anahtarı korumasız bir düz metin dosyası olarak paylaştığınız veya kaydettiğiniz **Özel anahtarınızı güvende tutun** ekranını açar. Anahtarı seçtiğiniz uygulamaya açar. Şifreli bir yedek veya güvenilir bir parola yöneticisi daha güvenlidir. Dışa aktarma süresi dolarsa Profil anahtarları'na dönün ve baştan başlayın; hiçbir anahtar verisi yazılmamıştır. Bkz. [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/android).
 
 ### Oturumu kapatma
 
-**Oturumu kapat**, **Ayarlar**'ın altında ve Profil Anahtarları'ndaki **Hesap oturumu** altında yer alır.
+**Oturumu kapat**, **Ayarlar**'ın altında ve Profil anahtarları'ndaki **Hesap oturumu** altında yer alır.
 
 - **Bu cihazda kalır:** Gruplarınız ve mesaj geçmişiniz korunur, taslaklarınız da öyle. Profil bu cihazda kullanılabilir kalır; böylece hesap seçicisinden yeniden oturum açabilirsiniz.
 - **Neler değişir:** Bu hesabın bildirimleri durur ve geçici uygulama verileri temizlenir.
@@ -44,7 +44,8 @@ Uygulama bazı davet anahtarlarının hâlâ rölelerde olabileceğini söylerse
 
 > **Uyarı:** Bu işlem bu hesabın mesajlarını ve grup şifreleme verilerini kalıcı olarak siler ve oturum açma anahtarını bu cihazdan kaldırır. Yayımlanmış davet anahtarları da rölelerden kaldırılır. Aynı anahtarla yeniden oturum açabilirsiniz, ancak geçmiş gruplar, mesajlar ve medya bu cihazdan gitmiştir. Önce özel anahtarınızı yedekleyin.
 
-1. Özel anahtarınız güvenle yedeklendikten sonra **Profil Anahtarları** içinde **Profil anahtarları** altında **Oturumu kapat & sil**'e dokunun.
+1. Özel anahtarınız güvenle yedeklendikten sonra **Profil anahtarları** içinde **Hesap oturumu** altında **Oturumu
+ kapat & sil**'e dokunun.
 2. Onay alanına WIPE yazın, ardından **Sil**'e dokunun.
 3. Uygulama gruplarınızdan ayrılır ve davet anahtarlarınızı kaldırır. Ardından yerel verileri siler ve kaç gruptan ayrıldığını ve kaç anahtarın kaldırıldığını bildirir.
 

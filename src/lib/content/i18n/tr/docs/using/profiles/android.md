@@ -34,7 +34,7 @@ White Noise, siz bir ad ekleyene kadar **Profilinizi oluşturun** gösterir. Son
 
 <figure><a href="/docs/android/share-qr.svg"><img src="/docs/android/share-qr.svg" alt="Profil URL’sini paylaş, Profil resmini paylaş ve Galeriye kaydet seçeneklerinin altında örnek bir profil QR kodu ve QR kodu tara bulunan Paylaş ve bağlan ekranı." loading="lazy" width="360" height="780" /></a><figcaption class="type-small">Paylaş ve bağlan, profil QR kodunuzu gösterir. Paylaşım menüsü bir profil bağlantısını veya kartını paylaşabilir ya da kartı galerinize kaydedebilir. Büyütmek için görsele dokunun.</figcaption></figure>
 
-**Paylaş ve bağlan**'ın en üstündeki profil satırınıza dokunarak **Paylaş ve bağlan**'ı açın:
+**Ayarlar**'ın en üstündeki profil satırınıza dokunarak **Paylaş ve bağlan**'ı açın:
 
 - Birinin **Profil QR kodu**'nu taramasına izin verin.
 - Kısaltılmış açık anahtarınıza dokunarak kopyalayın veya **Genel anahtarı kopyala**'ya dokunun. White Noise **Kopyalandı** gösterir.

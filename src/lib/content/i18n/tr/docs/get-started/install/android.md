@@ -9,7 +9,7 @@ Android için White Noise, Android 11 ve üzerinde çalışır. Kurduktan sonra 
 3. Google Play'i kullanmak veya GitHub'dan indirmek isterseniz bu seçenekler için [İndir](/download) sayfasına bakın.
 4. White Noise’u açın.
 
-**Beklenen sonuç:** yeni kurulumda önerilen bir adla birlikte karşılama mesajı görünür. [Yeni kurulumdan sonra başlayın](#start-on-a-new-install) bölümüne bakın. Diğer durumlarda karşılama ekranında **Kayıt ol** ve **Giriş yap** görünür. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Yeniden dene**'ye dokunun.
+**Beklenen sonuç:** yeni kurulumda önerilen bir adla birlikte karşılama mesajı görünür. [Yeni kurulumdan sonra başlayın](#start-on-a-new-install) bölümüne bakın. Diğer durumlarda karşılama ekranında **Kayıt ol** ve **Giriş yap** görünür. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Tekrar dene**'ye dokunun.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Giriş Yap ve Kayıt Ol seçeneklerini içeren karşılama ekranı." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Yeni bir profil için Kayıt Ol'u, var olan bir kimlik için Giriş Yap'ı seçin. Büyütmek için görsele dokunun.</figcaption></figure>
 
@@ -29,7 +29,7 @@ Bu seçenekler hesabınızı oluşturur, adı yayımlar ve ardından dokunduğun
 
 **Kişileri bul**, **Kısa bir tura çık**, ayarlar düğmesi ve **Mevcut hesabı kullan** hiçbir şey oluşturmaz. **Kişileri bul** ekranında **Kişi bağlantısı veya açık anahtar** alanına bir npub veya kişi bağlantısı girin ya da **QR kodu tara** düğmesine dokunun. Alan özel anahtar kabul etmez ve **Giriş bilgilerinizi gizli tutun. Açık anahtar veya kişi bağlantısı kullanın.** mesajını gösterir.
 
-Hesap oluşturulurken White Noise **Hesabınız hazırlanıyor…** mesajını gösterir. Hesap oluşturulamazsa **Hesabınız oluşturulamadı. Tekrar deneyin veya zaten sahip olduğunuz bir hesapla oturum açın.** mesajı görünür. Seçtiğiniz işlemi tamamlamak için **Yeniden dene** düğmesine dokunun veya oturum açın.
+Hesap oluşturulurken White Noise **Hesabınız hazırlanıyor…** mesajını gösterir. Hesap oluşturulamazsa **Hesabınız oluşturulamadı. Tekrar deneyin veya zaten sahip olduğunuz bir hesapla oturum açın.** mesajı görünür. Seçtiğiniz işlemi tamamlamak için **Tekrar dene** düğmesine dokunun veya oturum açın.
 
 Mevcut hesabınızı kullanmak için **Mevcut hesabı kullan** düğmesine dokunun. [Var olan bir kimlikle giriş yapın](#sign-in-with-an-existing-identity) bölümüne bakın.
 
@@ -44,7 +44,7 @@ Mevcut hesabınızı kullanmak için **Mevcut hesabı kullan** düğmesine dokun
 
 <figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Fotoğraf Ekle ve boş bir Ad alanı bulunan Kayıt Ol formu." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">İsterseniz bir profil fotoğrafı ekleyin, ardından insanların göreceği adı girin. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Kimlik oluşturma durursa bağlantınızı kontrol edin ve **Kayıt ol**'a yeniden dokunun. Kimliğiniz oluşturulduysa ancak fotoğraf yükleme veya profil yayımlama yarıda kaldıysa aynı kimliği koruyan **Yeniden dene**'ye dokunun. Kimliği koruyan **Bu değişiklikler olmadan devam et**'i de seçebilirsiniz; profilinizi daha sonra [Profiller](/docs/using/profiles/android) bölümünden düzenleyin.
+Kimlik oluşturma durursa bağlantınızı kontrol edin ve **Kayıt ol**'a yeniden dokunun. Kimliğiniz oluşturulduysa ancak fotoğraf yükleme veya profil yayımlama yarıda kaldıysa aynı kimliği koruyan **Tekrar dene**'ye dokunun. Kimliği koruyan **Bu değişiklikler olmadan devam et**'i de seçebilirsiniz; profilinizi daha sonra [Profiller](/docs/using/profiles/android) bölümünden düzenleyin.
 
 ## Var olan bir kimlikle giriş yapın
 
@@ -54,7 +54,7 @@ Bir Nostr kimliğinin iki anahtarı vardır: açık anahtarınız (npub) insanla
 
 1. Özel anahtar formunu açmak için karşılama ekranında **Giriş yap**, yeni kurulumda ise **Mevcut hesabı kullan** düğmesine dokunun.
 2. nsec'inizi **Özel anahtarı girin** alanına yapıştırın veya yazın. Bunun yerine taramak için **QR kodu tara**'ya dokunun ve kamera erişimine izin verin.
-3. **Giriş yap**'a dokunun ve **Oturum açılıyor…** görünürken bekleyin. White Noise ardından hesabınızın kurulumunu tamamlar. Giriş başarılı olduğunda anahtar alanını ve panoyu temizler.
+3. **Giriş yap**'a dokunun ve **Giriş yapılıyor…** görünürken bekleyin. White Noise ardından hesabınızın kurulumunu tamamlar. Giriş başarılı olduğunda anahtar alanını ve panoyu temizler.
 
 <figure><a href="/docs/android/sign-in.svg"><img src="/docs/android/sign-in.svg" alt="Boş bir özel anahtar alanı ve QR tarayıcı düğmesi bulunan giriş formu." loading="lazy" width="360" height="235" /></a><figcaption class="type-small">Özel anahtar alanı nsec'inizi kabul eder. QR düğmesi tarayıcıyı açar. Büyütmek için görsele dokunun.</figcaption></figure>
 
@@ -90,21 +90,22 @@ Bağlantı yoksa White Noise **İnternet bağlantısı yok** der ve yeniden bağ
 
 ## Hesap kurulumunu tamamlayın
 
-Giriş yaptıktan sonra **Hesap kurulumu** açılırsa White Noise hesabınızı aşamalar hâlinde kontrol ediyordur. İlerleme çubuğu geçerli aşamayı gösterir, sayfa ise her seferinde tek bir karar gösterir. Kontroller profilinizi, takip listenizi, okuma ve yazma rölelerini, gelen kutusu rölelerini, cihaz kullanımını ve mesajlaşma anahtarlarını kapsar. **Hesabınız kontrol ediliyor…**, geçerli aşamayı (**Aşama X / Y**) ve kaç aşamanın tamamlandığını görürsünüz. Bazı kontroller daha uzun sürer. Her kontrolü **Kurulum kontrolleri** altında görmek için **Ayrıntılar**'a dokunun; durum olarak **Bekleniyor**, **Kontrol ediliyor**, **Hazır**, **İlgilenmeniz gerekiyor**, **Tekrar dene**, **Amber bekleniyor** veya **Atlandı** gibi bir ifade görünür. **Diğer seçenekler** daha fazla eylemi listeler.
+Giriş yaptıktan sonra **Hesap kurulumu** açılırsa White Noise hesabınızı aşamalar hâlinde kontrol ediyordur. İlerleme çubuğu geçerli aşamayı gösterir, sayfa ise her seferinde tek bir karar gösterir. Kontroller profilinizi, takip listenizi, okuma ve yazma rölelerini, gelen kutusu rölelerini, cihaz kullanımını ve mesajlaşma anahtarlarını kapsar. **Hesabınız kontrol ediliyor…**, geçerli aşamayı (**Aşama X / Y**) ve kaç aşamanın tamamlandığını görürsünüz. Bazı kontroller daha uzun sürer. Her kontrolü **Kurulum kontrolleri** altında görmek için **Ayrıntılar**'a dokunun; durum olarak **Bekleniyor**, **Kontrol ediliyor**, **Hazır**, **İlgilenmeniz gerekiyor**, **Tekrar dene**, **İmza uygulaması bekleniyor** veya **Atlandı** gibi bir ifade görünür. **Diğer seçenekler** daha fazla eylemi listeler.
 
-Bir röle kararı görünürse **Aktarıcı kurulumunu düzelt**'e veya **Röleleri düzenle**'ye dokunun, ardından önerilen okuma ve yazma listelerini inceleyin. Öneriler mevcut röle kayıtlarını korur; özel bir liste ise dışarıda bıraktığınız kayıtları kaldırır. Değişiklikler diğer Nostr uygulamalarınızı etkileyebilir; bu yüzden **Kaydet**'i seçmeden önce listeleri gözden geçirin. Yayımlamak istemiyorsanız **Öneriyi kaldır**'ı seçin. Bazı röleler kullanılamıyorsa **Kullanılamayan röleleri kaldır** seçeneği bunları listeden çıkarır. Kaydedene kadar hiçbir şey yayımlanmaz.
+Bir röle kararı görünürse **Önerilen değişiklikleri inceleyin**'e veya **Röleleri düzenle**'ye dokunun, ardından önerilen okuma ve yazma listelerini inceleyin. Öneriler mevcut röle kayıtlarını korur; özel bir liste ise dışarıda bıraktığınız kayıtları kaldırır. Değişiklikler diğer Nostr uygulamalarınızı etkileyebilir; bu yüzden **Değişiklikleri kaydet**'i seçmeden önce listeleri gözden geçirin. Yayımlamak istemiyorsanız **Öneriyi kaldır**'ı seçin. Bazı röleler kullanılamıyorsa **Kullanılamayan röleleri kaldır** seçeneği bunları listeden çıkarır. Kaydedene kadar hiçbir şey yayımlanmaz.
 
 <figure><a href="/docs/android/setup-relays.svg"><img src="/docs/android/setup-relays.svg" alt="Hesap kurulumu 6 aşamanın 3.sü, Okuma ve yazma röleleri, örnek röle listeleri, Kaydet ve Öneriyi kaldır ile." loading="lazy" width="360" height="665" /></a><figcaption class="type-small">Önerilen okuma ve yazma rölelerini inceleyin, ardından kaydedin veya değişikliklerinizi kaldırın. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Bir profil kararı (**Profil eklensin mi?**) **Profil ekle** veya **Şimdi değil** seçeneğini sunar. Profil eklemek, profilinizi diğer Nostr uygulamalarında da günceller.
+Bir profil kararı (**Profil eklensin mi?**) **Profili düzenle** veya **Profil olmadan devam et** seçeneğini sunar. Profil eklemek, profilinizi diğer Nostr uygulamalarında da günceller.
 
 <figure><a href="/docs/android/setup-checklist.svg"><img src="/docs/android/setup-checklist.svg" alt="Hesap kurulumu 6 aşamanın 1.si, Profil, Profil olmadan devam et ve Profili düzenle ile." loading="lazy" width="360" height="380" /></a><figcaption class="type-small">Hesap kurulumu bir profil eklemek isteyip istemediğinizi sorar. Eklemeden devam edebilir, sonra ekleyebilirsiniz. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Sırada **Bu cihazdaki sohbetler** gelir. White Noise, bu hesapta daha önce başka bir cihazda veya başka bir uygulamada oturum açtığınıza dair bir iz bulup bulmadığını bildirir. Böyle bir iz bulduysa oturum açtıktan sonra diğer cihazlarınızdaki sohbetleri almak için bu cihazı bağlayabilirsiniz. [Bağlı cihazlar](/docs/using/devices/android) sayfasına bakın. Denetimi tamamlayamadıysa başka bir uygulamadaki sohbetlerin burada kendiliğinden görünmeyeceğini bildirir. İlerlemek için **Bu cihazı kullan** düğmesine dokunun.
+Sırada **Bu cihazdaki sohbetler** gelir. White Noise, bu hesapta daha önce başka bir cihazda veya başka bir uygulamada oturum açtığınıza dair bir iz bulup bulmadığını bildirir. Böyle bir iz bulduysa oturum açtıktan sonra diğer cihazlarınızdaki sohbetleri almak için bu cihazı bağlayabilirsiniz. [Bağlı cihazlar](/docs/using/devices/android) sayfasına bakın. Denetimi tamamlayamadıysa başka bir uygulamadaki sohbetlerin burada kendiliğinden görünmeyeceğini bildirir. Devam etmek için anladığınızı onaylayın.
+
 
 <figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Hesap kurulumu 6 aşamanın 5.si, Bu cihazdaki sohbetler, diğer uygulamadaki sohbetlerin orada kaldığını açıklıyor; onaylayıp devam etmek veya Ayrıntılar'ı görmek için düğmeler var." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Kurulum, hesapta başka bir uygulamadan veya cihazdan mesajlaşma anahtarları zaten varsa bu cihazın kendi sohbetlerini tuttuğunu açıklar. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Bir röleye ulaşılamıyorsa veya bir imzalayıcı gerekiyorsa **Başka bir keşif rölesi dene**'yi veya **Amber’a yeniden bağlan**'yı seçin. Kurulum durursa **Kontrollere devam et**'e dokunun. Durdurmak için **Kurulumu iptal et**'i seçin.
+Bir röleye ulaşılamıyorsa veya bir imzalayıcı gerekiyorsa **Başka bir keşif rölesi dene**'yi veya **İmza uygulamasını yeniden bağla**'yı seçin. Kurulum durursa **Kontrollere devam et**'e dokunun. Durdurmak için **Kurulumu iptal et**'i seçin.
 
 Tüm kontroller hazır olduğunda White Noise **Sohbetleriniz açılıyor…** gösterir; bekliyorsa **Sohbetleri aç**'a dokunun. Erken ayrılmak için **Daha sonra tamamla**'yı seçin: ilerlemeniz kaydedilir ve bitirmek için bu hesabı yeniden seçersiniz. Daha önce yayımlanan her şey rölelerde kalır.
 

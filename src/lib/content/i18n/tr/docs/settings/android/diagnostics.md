@@ -7,7 +7,7 @@ Android için White Noise'ın isteğe bağlı iki paylaşım anahtarı vardır v
 1. **Ayarlar > Gizlilik ve güvenlik** yolunu açın.
 2. **Tanılama ve iyileştirmeler**'e dokunun. Satır değeri Açık, Kullanım, Günlükler veya Kapalı gösterir. Ekranın başında **Kullanım ve telemetri verilerini paylaş** ve **Grup tanılama günlüklerini paylaş** bulunur, ardından **Denetim günlüğü gönderimi** ve **Saklanan tanılama günlükleri** gelir.
 
-Ekran **Ayarlar yüklenemedi veya kaydedilemedi.** gösteriyorsa **Yeniden dene**'ye dokunun. **Kullanım paylaşımı artık özellik etkinliğini de içeriyor. İnceleyip yeniden seçin.** gösteriyorsa açıklamayı inceleyin ve yeniden seçin.
+Ekran **Ayarlar yüklenemedi veya kaydedilemedi.** gösteriyorsa **Tekrar dene**'ye dokunun. **Kullanım paylaşımı artık özellik etkinliğini de içeriyor. İnceleyip yeniden seçin.** gösteriyorsa açıklamayı inceleyin ve yeniden seçin.
 
 ## White Noise ilk kez sorduğunda
 
@@ -46,7 +46,7 @@ White Noise sunucuları grup tanılama günlüklerini 30 gün, telemetriyi 90 g�
 | Yapılandırılmadı, Bu sürümde kullanılamıyor | Paylaşım bu sürümde devre dışı. |
 | Yapılandırma reddedildi | Yapılandırma reddedildi. |
 | Yüklenmedi | Durum henüz yüklenmedi. |
-| Ayarlar yüklenemedi veya kaydedilemedi. | **Yeniden dene**'ye dokunun. |
+| Ayarlar yüklenemedi veya kaydedilemedi. | **Tekrar dene**'ye dokunun. |
 
 ## Denetim günlüğü gönderimi
 

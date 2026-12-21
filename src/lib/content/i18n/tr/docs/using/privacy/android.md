@@ -52,7 +52,7 @@ Siz seçene kadar paylaşım kapalıdır. **Gizlilik ve güvenlik** ekranını a
 
 Sunucular grup günlüklerini 30 gün, telemetriyi 90 gün ve analitiği 180 gün sonra siler.
 
-Bir anahtarı kapatmak yeni kaydı ve yüklemeleri durdurur; ancak devam etmekte olan bir yükleme tamamlanabilir. Bu cihazdaki veya sunuculardaki mevcut günlükleri silmez. Bu cihazdaki kopyaları kaldırmak için **Tanılama günlüklerini temizle** altındaki **Saklanan tanılama günlükleri**'ye dokunun, ardından **Günlükleri temizle** ile onaylayın. Bu, her profilin tanılama günlüklerini cihazdan kalıcı olarak siler ve paylaşım seçimlerinizi değiştirmez.
+Bir anahtarı kapatmak yeni kaydı ve yüklemeleri durdurur; ancak devam etmekte olan bir yükleme tamamlanabilir. Bu cihazdaki veya sunuculardaki mevcut günlükleri silmez. Bu cihazdaki kopyaları kaldırmak için **Saklanan tanılama günlükleri** altındaki **Tanılama günlüklerini temizle**'ye dokunun, ardından **Günlükleri temizle** ile onaylayın. Bu, her profilin tanılama günlüklerini cihazdan kalıcı olarak siler ve paylaşım seçimlerinizi değiştirmez.
 
 Yeni kurulumda White Noise, sohbet listesindeki **Hataları daha hızlı düzeltmemize yardım edin** istemini yanıtlayana kadar tanılama günlüklerini yüklemeden bu cihazda en fazla bir gün tutar. [White Noise ilk kez sorduğunda](/docs/settings/android/diagnostics#when-white-noise-first-asks) bölümüne bakın.
 

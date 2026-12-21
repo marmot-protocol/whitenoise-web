@@ -20,8 +20,8 @@ White Noise, kimlik yedeklerini parolanızla korunan NIP-49 `ncryptsec1` dizeler
 
 Bu profili bu telefonda **Kayıt ol** ile oluşturduysanız ilk sohbetinizden sonra sohbet listesinde **Özel anahtarınızı kaydedin** görünür. **Anahtarı kaydet**, **Profil anahtarları** ekranını açar. **Şimdi değil** hatırlatmayı kalıcı olarak gizler. Anahtarı kopyaladığınızda veya dışa aktardığınızda da hatırlatma sona erer.
 
-1. **Ayarlar** > **Profil** > **Profil Anahtarları** yolunu izleyin.
-2. **İhracat** altında **Şifrelenmiş Özel Anahtarı Dışa Aktar**'a dokunun.
+1. **Ayarlar** > **Profil** > **Profil anahtarları** yolunu izleyin.
+2. **Dışa aktar** altında **Şifrelenmiş özel anahtarı dışa aktar**'a dokunun.
 3. Bir **Şifre** girin ve **Şifreyi onayla** alanına tekrarlayın. Uzun, benzersiz bir şifre seçin; **Güç** göstergesi onu **Çok kısa**'dan **Güçlü parola**'ya kadar derecelendirir. Dosyayı açmak için bu şifreye ihtiyacınız olacak.
 4. Yedeği seçtiğiniz bir dosyaya kaydetmek için **Dışa aktar**'a dokunun veya önce görmek için **Yedeği görüntüle**'ye dokunun.
 5. Seçtiğiniz dosya konumunda kaydı tamamlayın.
@@ -44,7 +44,8 @@ Aynı özel anahtarı, aynı genel anahtarla aynı kimlik olarak diğer Nostr uy
 
 ### Bir dışa aktarma durursa
 
-- **Dışa aktarmanın süresi doldu**: **Profil Anahtarları**'na dönün ve yeniden başlayın. Hiçbir anahtar verisi yazılmadı.
+- **Dışa aktarmanın süresi doldu**: **Profil anahtarları**'na dönün
+ ve yeniden başlayın. Hiçbir anahtar verisi yazılmadı.
 - **Dosya kaydedilemedi**: başka bir konum seçin ve yeniden deneyin.
 - **Paylaşım açılamadı**: başka bir uygulama seçin veya anahtarı bunun yerine bir dosyaya kaydedin.
 

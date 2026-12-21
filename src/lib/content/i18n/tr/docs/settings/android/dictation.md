@@ -14,7 +14,8 @@ Görünen hizmetler cihazınızda yüklü olanlara bağlıdır. Uygulama bir hiz
 
 Offline Speech to Text ile ses bu cihazda işlenir. Cihazınızın konuşma hizmeti sesi sağlayıcısına gönderebilir; bu yüzden özel metin dikte etmeden önce hangi hizmeti kullandığınızı kontrol edin.
 
-Bir sohbette mesaj alanındaki **Metni dikte et** düğmesine dokunun. Araç çubuğunda yoksa **Ek ekle** menüsünde bulabilirsiniz. Uygulama konuşmanızı inceleyip **Yapıştır** veya **Gönder** seçeneğini kullanabileceğiniz bir metne dönüştürür. Ses kaydı gönderilmez. Önceki konuşmanız hâlâ metne dönüştürülürken **Sonraki bölümü dikte et** seçeneğine dokunursanız kayıt hemen yeniden başlar ve önceki metin başa eklenir. Ses göndermek için [Sesli mesajlar](/docs/using/media/android#voice-messages) bölümünde açıklandığı gibi ses düğmesini basılı tutun.
+Bir sohbette mesaj alanındaki **Metni dikte et** düğmesine dokunun. Araç çubuğunda yoksa **Ek ekle** menüsünde bulabilirsiniz. Uygulama konuşmanızı inceleyip **Yapıştır** veya **Mesaj gönder** seçeneğini
+ kullanabileceğiniz bir metne dönüştürür. Ses kaydı gönderilmez. Önceki konuşmanız hâlâ metne dönüştürülürken **Sonraki bölümü dikte et** seçeneğine dokunursanız kayıt hemen yeniden başlar ve önceki metin başa eklenir. Ses göndermek için [Sesli mesajlar](/docs/using/media/android#voice-messages) bölümünde açıklandığı gibi ses düğmesini basılı tutun.
 
 ## Dikte denetimleri
 

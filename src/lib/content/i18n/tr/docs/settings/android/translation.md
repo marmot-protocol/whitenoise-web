@@ -23,17 +23,17 @@ Kendi metninizi çevirmek için mesaj yazma alanına **Çevir** kısayolunu ekle
 ### Sorun giderme
 
 - **Bu cihazda çeviri için Offline Translator yükleyin:** Yukarıdaki bağlantıdan yükleyin.
-- **This engine is unverified or unsupported. No text was sent**: Offline Translator’ı yukarıdaki adımları izleyerek asıl geliştiricisinden yükleyin.
-- **This Offline Translator version isn’t supported. Update it, then retry**: Offline Translator’ı 0.8.3 veya daha yeni bir sürüme güncelleyin.
-- **Couldn’t reach Offline Translator. Open it once, then retry**: Offline Translator’ı açın, ardından geri dönüp yeniden deneyin.
-- **Offline Translator stopped or took too long. Retry**: yeniden deneyin. Uzun mesajların çevrilmesi daha uzun sürer.
+- **Bu çeviri uygulaması doğrulanmamış veya desteklenmiyor. Metin gönderilmedi:** Offline Translator’ı yukarıdaki adımları izleyerek asıl geliştiricisinden yükleyin.
+- **Bu Offline Translator sürümü desteklenmiyor. Güncelleyip tekrar deneyin:** Offline Translator’ı 0.8.3 veya daha yeni bir sürüme güncelleyin.
+- **Offline Translator’a ulaşılamadı. Bir kez açıp tekrar deneyin:** Offline Translator’ı açın, ardından geri dönüp yeniden deneyin.
+- **Offline Translator durdu veya çok uzun sürdü. Tekrar deneyin:** Yeniden deneyin. Uzun mesajların çevrilmesi daha uzun sürer.
 - **Bir kaynak dil seçip tekrar deneyin:** Uygulama dili algılayamadı. Dili motorda seçin, ardından yeniden deneyin.
 - **Kaynak dil paketini çeviri uygulamasında yükleyin:** Offline Translator'ı açın, o dil için paketi yükleyin, ardından yeniden deneyin.
-- **This language needs a newer Offline Translator**: Offline Translator’ı güncelleyip yeniden deneyin.
+- **Bu dil için daha yeni bir Offline Translator sürümü gerekiyor:** Offline Translator’ı güncelleyip yeniden deneyin.
 - **Çeviri başarısız. Dil paketlerini kontrol edip tekrar deneyin:** Offline Translator'ı açın ve ihtiyaç duyduğunuz paketlerin yüklü olduğunu kontrol edin.
 - **Çeviri kullanılamıyor. Tekrar denemek için Çevir’e dokunun:** **Çevir**'e yeniden dokunun.
 - **Hiçbir uygulama Offline Translator’ı veya indirme sayfasını açamadı:** Bir web tarayıcısı yükleyin, ardından yeniden deneyin.
-- **The saved target language is not available in Offline Translator**: başka bir **Hedef dil** seçin.
+- **Kayıtlı hedef dil Offline Translator içinde kullanılamıyor:** Başka bir **Hedef dil** seçin.
 
 ## Genel ayarlar
 
@@ -43,9 +43,10 @@ Kendi metninizi çevirmek için mesaj yazma alanına **Çevir** kısayolunu ekle
 
 | Denetim | Etki |
 |---|---|
-| **Mesajları otomatik çevir** | Kendi değerini belirlemeyen her sohbet için otomatik çeviriyi açar veya kapatır. Başlangıçta kapalıdır. |
-| **Hedef dil** | Mesajların çevrileceği dil. Offline Translator destekliyorsa başlangıçta cihazın dili, desteklemiyorsa İngilizcedir. Listeden dil seçmek dil paketini yüklemez. Paketi Offline Translator’a ekleyin. |
-| **Offline Translator’ı aç** | Dil paketlerini yükleyip yönetebileceğiniz Offline Translator’ı açar. Uygulama yüklü değilse burada **Offline Translator’ı yükle** görünür. |
+| Mesajları otomatik çevir | Kendi değerini belirlemeyen her sohbet için otomatik çeviriyi açar veya kapatır. Başlangıçta kapalıdır. |
+| Hedef dil | Mesajların çevrileceği dil. Offline Translator destekliyorsa başlangıçta cihazın dili, desteklemiyorsa İngilizcedir. Listeden dil seçmek dil paketini yüklemez. Paketi Offline Translator’a ekleyin. |
+| Offline Translator’ı aç |
+ Dil paketlerini yükleyip yönetebileceğiniz Offline Translator’ı açar. Uygulama yüklü değilse burada **Offline Translator’ı yükle** görünür. |
 
 Mesajdaki **Çevir** bu ayar ne derse desin her zaman çalışır. Otomatik çeviri yalnızca sohbetin geçerli ayarının açık olduğu yerlerde çalışır.
 
