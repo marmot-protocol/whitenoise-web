@@ -1,0 +1,62 @@
+# Installa e configura White Noise
+
+White Noise per macOS richiede un Mac con chip Apple e macOS 15.6 o versione successiva. Puoi creare un profilo o accedere con un’identità Nostr che usi già.
+
+Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Le guide di questa app non includono ancora schermate.
+
+## Procurati l’app
+
+Per usare l’app per Mac, segui le [istruzioni di compilazione su GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Per la prima compilazione servono Xcode con gli strumenti Swift 6 e una connessione a Internet. Per le nuove modalità di distribuzione, controlla la pagina [Scarica](/download).
+
+> **Prima di compilare:** avviando il progetto da Xcode ottieni un’app di sviluppo chiamata **White Noise Dev**. I suoi dati sono separati da quelli dell’app White Noise normale. I profili e le chat che crei in una non compaiono nell’altra. Se provi ad accedere con un’identità che usi davvero, fai prima un backup della sua chiave privata.
+
+**Risultato atteso:** White Noise apre una schermata di benvenuto con i pulsanti **Accedi** e **Registrati**.
+
+## Crea un profilo
+
+**Il tuo profilo è pubblico.** Chiunque può vedere nome, foto e informazioni del profilo, anche usando un’altra app sulla stessa rete. Come nome puoi usare un soprannome. Le foto potrebbero restare online anche dopo averle rimosse dal profilo.
+
+1. Fai clic su **Registrati** nella schermata di benvenuto.
+2. In **Crea il tuo profilo**, inserisci un **Nome**. Il campo **Informazioni** e la foto sono facoltativi.
+3. Per aggiungere una foto, fai clic su **Aggiungi foto**, poi scegli **Scegli file…** o **Trova un'immagine sul web…**. La ricerca sul web invia i termini di ricerca a Openverse. L’immagine che scegli viene copiata su un server multimediale pubblico prima di essere usata.
+4. Fai clic su **Crea profilo**.
+
+Se esci prima di finire, White Noise chiede **Scartare questo profilo?** Fai clic su **Scarta** per eliminare i dati inseriti oppure su **Annulla** per continuare a modificarli.
+
+## Accedi con una chiave privata
+
+La chiave pubblica (npub) è l’indirizzo che condividi. Con la chiave privata (nsec) accedi al profilo. Chiunque abbia il tuo nsec può usare il tuo profilo. Se lo perdi, White Noise non può recuperarlo.
+
+1. Fai clic su **Accedi** nella schermata di benvenuto.
+2. Incolla la chiave nel campo **Chiave privata**. Inizia con nsec.
+3. Fai clic su **Accedi**.
+
+Se White Noise mostra **Questa chiave privata non è valida. Controllala e riprova.**, verifica di aver copiato tutta la chiave. La schermata di accesso richiede un nsec. Per un backup cifrato `ncryptsec1`, segui [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
+
+## Accedi con un firmatario remoto
+
+Con un firmatario remoto, la chiave privata resta nell’app del firmatario e White Noise le chiede di firmare. Ti serve un link bunker NIP-46 fornito dal firmatario.
+
+1. Nella schermata **Accedi**, fai clic su **Usa un firmatario remoto**.
+2. Incolla il link nel campo **Link bunker**. Inizia con bunker://. Fai clic su **Continua**.
+3. In **Consenti questo firmatario**, controlla le autorizzazioni richieste da White Noise. La connessione parte solo dopo che le hai approvate. Fai clic su **Approva e connetti**.
+4. Approva la richiesta di connessione nell’app del firmatario. Se compare **Approvazione del firmatario richiesta**, fai clic su **Apri pagina di approvazione**, completa la procedura nel browser e fai clic su **Ho finito**.
+
+## Completa la configurazione
+
+Dopo l’accesso, White Noise esegue questi controlli: **Il tuo profilo**, **Persone che segui**, **I tuoi relay**, **Posta in arrivo**, **Chat su questo Mac** e **Messaggi sicuri**. Accanto a ogni voce vedi **In attesa**, **Controllo…**, **Fine** o **Saltato**. Le voci con **Controlla o salta** o **Risolvi per continuare** richiedono un intervento. Per aprirle, fai clic su **Controlla e continua**.
+
+**Prima di salvare un elenco di relay:** quando lo salvi, l’elenco viene pubblicato e sostituisce quello precedente. Le voci che hai omesso vengono rimosse. Controlla ogni indirizzo prima di confermare.
+
+- **Il tuo profilo**. Se White Noise non trova un profilo, ti chiede di crearne uno. Fai clic su **Salva** per pubblicarlo o su **Non ora** per saltare il passaggio.
+- **I tuoi relay** e **Posta in arrivo**. I relay della posta in arrivo ricevono gli inviti a nuove chat e gruppi. Se non viene trovato un elenco utilizzabile, scegli **Usa i relay predefiniti** o **Trova i miei relay** per cercare un relay che hai già usato con questo profilo. La ricerca non pubblica nulla. Le funzioni di lettura e scrittura si impostano per ogni relay. Mantieni almeno un relay di scrittura. Fai clic su **Rivedi modifiche** per controllare l’elenco prima della pubblicazione.
+- **Chat su questo Mac**. Accedere non basta per recuperare chat e messaggi esistenti. Se usi un altro dispositivo, conserva l’app e i dati finché non hai controllato le chat sul Mac. Per trasferirle, vedi [Collega questo Mac a un altro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
+- **Messaggi sicuri**. Questa voce deve essere pronta prima di poter aprire le chat.
+
+Quando compare **Puoi iniziare a chattare**, fai clic su **Apri le chat**. Se un passaggio non riesce, fai clic su **Riprova**. Per interrompere la procedura, fai clic su **Annulla accesso**. L’accesso del profilo su questo Mac viene annullato. Le modifiche già apportate al profilo vengono conservate.
+
+## Scegli cosa condividere
+
+La prima volta che apri le chat, la finestra **Aiutaci a migliorare White Noise** ti propone due opzioni di condivisione. Entrambe sono disattivate. Se chiudi la finestra senza attivarne una, White Noise registra il rifiuto. Vedi [Diagnostica di macOS e log locali](/docs/settings/macos/diagnostics).
+
+Prima di rimuovere l’app o passare a un altro Mac, [fai un backup della tua chiave privata](/docs/using/recovery/macos). Poi segui [Invia un messaggio](/docs/get-started/first-message/macos).

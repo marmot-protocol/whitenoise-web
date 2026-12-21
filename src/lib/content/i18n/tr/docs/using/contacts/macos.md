@@ -1,0 +1,54 @@
+# Kişiler
+
+Mac’te takip ettiğiniz kişiler, kişi listenizi oluşturur. Yeni bir sohbet başlattığınızda **Kişiler** altında görünürler. Her kişinin bilgi panelinden kendisine mesaj gönderebilir, onu takip edebilir, ona bir takma ad verebilir veya onu engelleyebilirsiniz.
+
+Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
+
+## Birini bulun
+
+1. **Dosya > Yeni Sohbet…** komutunu seçin veya Komut-N tuşlarına basın.
+2. **Ad veya npub** alanına bir ad yazın ya da bir Nostr adresi, npub veya profil bağlantısı yapıştırın.
+3. Kişiyi **Kişiler** başlıklı iki listeden birinde seçin. **Doğrulandı** işareti, White Noise’un kişinin Nostr adresini doğruladığını belirtir.
+
+Kişi henüz White Noise kullanmıyorsa uygulamayı indirme davetini paylaşmak için **Davet etmek** seçeneğini tıklayın.
+
+## Kişinin bilgilerini açın
+
+- Bire bir sohbette **Görüntü > Denetçiyi Göster** komutunu seçin veya Kontrol-Komut-I tuşlarına basın.
+- Bir grupta aynı şekilde grup bilgilerini açın, ardından **Üyeler** altında bir adı tıklayın. Bir kişinin mesajlarının yanındaki fotoğrafını da tıklayabilirsiniz.
+
+Panel kişinin adını ve açık anahtarını gösterir. **npub’u kopyala** anahtarı kopyalar. **Mesaj** kişiyle bire bir sohbetinizi açar veya başlatır. **Takip Et** ve **Takibi Bırak**, kişinin listenizde yer alıp almayacağını belirler.
+
+## Takma ad belirleyin
+
+Takma ad, kişinin profil adının yerine sohbetlerinizde görünür. Bu Mac’te takma adı yalnızca siz görürsünüz.
+
+1. Kişinin bilgi panelinde **Takma ad** satırını tıklayın.
+2. Bir takma ad yazın ve **Kaydet** düğmesini tıklayın.
+
+Profil adını yeniden kullanmak için satırı tekrar açın ve **Kaldır** düğmesini tıklayın.
+
+## Ortak gruplar
+
+**Ortak gruplar** bölümü, bu kişiyle ortak gruplarınızı listeler. Kişiyi başka bir gruba eklemek için **Gruba ekle…** düğmesini tıklayın ve bir grup seçin. Yalnızca yöneticisi olduğunuz gruplara kişi ekleyebilirsiniz.
+
+## Birini engelleyin
+
+Engellediğiniz kişinin mesajları gizlenir ve bire bir sohbetlerde o kişiye mesaj gönderemezsiniz. Mevcut geçmiş korunur.
+
+1. Kişinin bilgi panelinde **Kullanıcıyı Engelle…** düğmesini tıklayın.
+2. **Bu kullanıcı engellensin mi?** sorusu göründüğünde **Kullanıcıyı Engelle** düğmesini tıklayın. **Engelle ve Bildir** seçeneği White Noise ekibine de bildirim gönderir.
+
+Kişinin mesajları gizlenir. O kişiyle bire bir sohbette mesaj alanının yerine **Bu kullanıcıyı engellediniz** yazısı görünür.
+
+Engeli kaldırmak için kişinin bilgi panelini açıp **Kullanıcının Engelini Kaldır…** düğmesini tıklayın veya [Gizlilik ve güvenlik ayarları](/docs/using/privacy/macos#blocked-users) bölümündeki **Engellenen Kullanıcılar** listesini kullanın.
+
+## Değişen anahtarı doğrulayın
+
+Bir kişinin güvenlik anahtarı değiştiğinde White Noise sohbette ve kişinin bilgi panelinde uyarı gösterir. **Yeni Anahtarı Onayla** düğmesini tıklamadan önce anahtarı o kişiyle başka bir kanaldan doğrulayın. Onaylayana kadar kişinin davetini kabul edemez veya kişiyi yeni sohbetlere davet edemezsiniz.
+
+## İlgili konular
+
+- [Profiliniz](/docs/using/profiles/macos)
+- [Gruplar](/docs/using/groups/macos)
+- [Mesaj gönderin](/docs/get-started/first-message/macos)
