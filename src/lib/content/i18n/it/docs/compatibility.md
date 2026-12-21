@@ -25,6 +25,8 @@ Richiede Android 11 o successivo. Scaricala da Zapstore (consigliato), Google Pl
 
 Gli screenshot Android nelle altre lingue provengono dalla build di anteprima CI di [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289), con dati di prova sintetici.
 
+<a id="linux"></a>
+
 ### Linux
 
 I pacchetti sono disponibili per x86-64, con un tarball portatile per ARM64. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) offre AppImage, Flatpak e tarball portatili. I tarball portatili richiedono glibc 2.39 o successiva.

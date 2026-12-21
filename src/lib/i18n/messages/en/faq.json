@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Can I use the same identity on multiple devices?",
-                    "answer": "You can sign in with the same private key on another phone or computer, and your profile comes with you. Chats and group membership stay on the device where they started, so members need to invite you again on the new one. Linked devices that sync your chats are in development in the Marmot protocol.",
-                    "link": "Read about multi-device development"
+                    "answer": "You can sign in with the same private key on another phone or computer to use your profile there. Signing in by itself leaves chats and group memberships on the original device. The Windows and Linux app can link devices for chats that support it.",
+                    "link": "Read about linked devices"
                 }
             }
         },

@@ -14,6 +14,8 @@ A local account's secret key, as an nsec or encrypted `ncryptsec` export, lets y
 
 The remote signer's own backup protects the identity managed by that signer, according to its recovery procedure. It does not restore White Noise's device-local conversation state.
 
+<a id="storage-settings-backup"></a>
+
 ### Settings backup
 
 The `.wnbk` settings backup includes:
@@ -68,9 +70,12 @@ White Noise cannot reveal or export a remote signer's identity secret key. Back 
 
 ## Link another device
 
-**Settings > Account & devices > Linked devices** links another device to the same account, so you can keep your old computer while you set up the new one. Under **Link a device**, choose **Add a new device** ("Approve from the device with your chats.") or **Link to another device** ("Bring chats to this device."), then **Start linking**. Both screens then show seven emoji. Choose **They match** only if both show the same emoji in the same order.
+Keep your original computer and identity backup until your new computer shows the chats you need. Linking has not been tested for these guides. Some chats need an admin to enable linked devices, and older messages may take time to arrive.
 
-Some chats can't add linked devices until an admin turns this on, and earlier messages can take time to arrive. Linking has not been tested for these guides, so keep your identity backup and the old device until the new one shows what you need.
+1. Sign in with the same account on both computers. On the new one, open **Settings > Account & devices > Linked devices**, choose **Link to another device**, then **Start linking**.
+2. On the computer with your chats, open the request above **Your devices**. If it has not appeared, choose **Add a new device**, then **Check now**.
+3. Compare the seven numbered emoji on both computers. Choose **They match** only if every emoji matches in order.
+4. On the computer with your chats, **Add to all chats** and **Bring chat history** are on by default. Review both options before approving the link. Then choose **Open chats** on the new computer to see which chats are available.
 
 ## Create a settings backup
 

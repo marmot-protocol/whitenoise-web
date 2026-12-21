@@ -32,6 +32,8 @@ The link-opening confirmation leaves automatic preview requests running; turn pr
 
 <figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Privacy tab from an earlier release, showing Link previews enabled and Share usage and diagnostics disabled." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Link previews and diagnostics sharing in an earlier release. The current release puts Link previews under Settings > Connection and diagnostics sharing under Settings > Privacy &amp; storage. Select the image to enlarge.</figcaption></figure>
 
+<a id="location-cards"></a>
+
 ## Locations
 
 The first location card asks before loading map data. **Settings > Connection > Location maps** changes that choice later. Map images come from OpenStreetMap, which sees your IP address and the area you view, and Nominatim receives the location rounded to about 100 m for place names. Turning off **Link previews** also hides these cards.

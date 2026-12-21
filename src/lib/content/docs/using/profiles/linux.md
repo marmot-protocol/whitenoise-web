@@ -50,6 +50,8 @@ Check the active account before editing a profile or sending a message. Switchin
 
 [Install and set up White Noise](/docs/get-started/install/linux#add-an-account) covers account creation and sign-in. A remote signer's private key stays in that signer and cannot be revealed or exported from White Noise.
 
+<a id="sign-out-or-remove-an-account"></a>
+
 ## Sign out or wipe an account
 
 > **Before signing out:** **Sign out** deletes this account's private contact notes and photos from this device.

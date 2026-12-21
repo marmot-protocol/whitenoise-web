@@ -25,6 +25,8 @@ Erfordert Android 11 oder neuer. Du bekommst die App bei Zapstore (empfohlen), G
 
 Die übersetzten Android-Geräteansichten stammen aus dem CI-Vorschaubuild von [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) mit synthetischen Testdaten.
 
+<a id="linux"></a>
+
 ### Linux
 
 Pakete sind für x86-64 verfügbar, für ARM64 gibt es einen portablen Tarball. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) bietet AppImage, Flatpak und portable Tarballs an. Portable Tarballs erfordern glibc 2.39 oder neuer.

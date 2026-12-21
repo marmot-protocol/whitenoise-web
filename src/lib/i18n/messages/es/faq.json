@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "¿Puedo usar la misma identidad en varios dispositivos?",
-                    "answer": "Puedes iniciar sesión con la misma clave privada en otro móvil u ordenador y conservar tu perfil. Los chats y la pertenencia a grupos se mantienen en el dispositivo donde se establecieron. Los miembros del grupo deben volver a invitarte en el nuevo dispositivo. La vinculación de dispositivos para sincronizar los chats está en desarrollo en el protocolo Marmot.",
-                    "link": "Más sobre el desarrollo para varios dispositivos"
+                    "answer": "Puedes iniciar sesión con la misma clave privada en otro teléfono u ordenador para usar tu perfil allí. Si solo inicias sesión, los chats y la pertenencia a grupos se quedan en el dispositivo original. La aplicación para Windows y Linux puede vincular dispositivos en los chats que admiten esta función.",
+                    "link": "Más sobre los dispositivos vinculados"
                 }
             }
         },

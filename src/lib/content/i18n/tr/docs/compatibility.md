@@ -25,6 +25,8 @@ Android 11 veya daha yenisi gerekir. Zapstore (önerilir), Google Play veya GitH
 
 Diğer dillerdeki Android ekran görüntüleri, [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) için hazırlanan CI önizleme yapısında yapay test verileriyle alındı.
 
+<a id="linux"></a>
+
 ### Linux
 
 Paketler x86-64 için sunulur, ARM64 için taşınabilir bir tarball vardır. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) AppImage, Flatpak ve taşınabilir tarball'lar sağlar. Taşınabilir tarball'lar glibc 2.39 veya daha yenisini gerektirir.

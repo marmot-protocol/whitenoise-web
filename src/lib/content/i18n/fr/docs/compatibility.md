@@ -25,6 +25,8 @@ Nécessite Android 11 ou une version plus récente. Obtenez-la depuis Zapstore (
 
 Les captures Android dans les autres langues proviennent de la version d’aperçu CI de [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289), avec des données de test synthétiques.
 
+<a id="linux"></a>
+
 ### Linux
 
 Des paquets sont disponibles pour x86-64, avec une archive portable pour ARM64. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) propose AppImage, Flatpak et des archives portables. Les archives portables nécessitent glibc 2.39 ou une version plus récente.

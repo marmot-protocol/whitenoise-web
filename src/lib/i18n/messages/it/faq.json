@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Posso usare la stessa identità su più dispositivi?",
-                    "answer": "Puoi accedere con la stessa chiave privata su un altro telefono o computer e ritrovare il tuo profilo. Le chat e l’appartenenza ai gruppi restano sul dispositivo su cui hanno avuto inizio. Sul nuovo dispositivo, i membri dei gruppi dovranno invitarti di nuovo. Il protocollo Marmot sta sviluppando il supporto per dispositivi collegati che sincronizzano le chat.",
-                    "link": "Leggi dello sviluppo del supporto per più dispositivi"
+                    "answer": "Puoi accedere con la stessa chiave privata su un altro telefono o computer e usare il tuo profilo anche lì. Con il solo accesso, le chat e le partecipazioni ai gruppi restano sul dispositivo originale. L’app per Windows e Linux può collegare i dispositivi per le chat che supportano questa funzione.",
+                    "link": "Scopri di più sui dispositivi collegati"
                 }
             }
         },

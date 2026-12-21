@@ -25,6 +25,8 @@ Requires Android 11 or newer. Get it from Zapstore (recommended), Google Play or
 
 Localized Android device captures use the CI preview of [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) with synthetic test data.
 
+<a id="linux"></a>
+
 ### Linux and Windows
 
 The desktop app runs on Windows 10 or newer and on Linux. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) provides a Windows installer and portable zip for x86-64, an AppImage and Flatpak for x86-64, and portable tarballs for x86-64 and ARM64. Portable tarballs require glibc 2.39 or newer. See [Install and set up White Noise](/docs/get-started/install/linux).

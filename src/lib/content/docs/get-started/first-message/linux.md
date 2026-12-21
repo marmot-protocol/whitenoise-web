@@ -10,6 +10,8 @@ Until you start your first chat, Chats shows a short checklist. Check **Connect 
 
 Keep a remote signer open and approve requests there if your account uses one. A disconnected signer can delay operations even when relays are connected.
 
+<a id="start-with-a-nostr-address-instead"></a>
+
 ## Start a direct chat
 
 1. Choose **New chat** from Chats or the checklist.

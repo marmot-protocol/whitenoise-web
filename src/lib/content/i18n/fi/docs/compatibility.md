@@ -25,6 +25,8 @@ Vaatii Android 11:n tai uudemman. Sovelluksen saa Zapstoresta (suositus), Google
 
 Muunkieliset Android-laitekuvat otettiin [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) CI-esikatselukoontiversiolla ja synteettisellä testidatalla.
 
+<a id="linux"></a>
+
 ### Linux
 
 Paketteja on saatavilla x86-64-arkkitehtuurille, ja ARM64:lle on siirrettävä tarball. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) tarjoaa AppImage-, Flatpak- ja siirrettävät tarball-paketit. Siirrettävät tarball-paketit vaativat glibc 2.39:n tai uudemman.

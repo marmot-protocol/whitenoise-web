@@ -25,6 +25,8 @@
 
 其他語言的 Android 裝置擷圖使用 [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) 的 CI 預覽組建與合成測試資料。
 
+<a id="linux"></a>
+
 ### Linux
 
 提供 x86-64 套件，另有適用於 ARM64 的可攜式 tarball。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供 AppImage、Flatpak 和可攜式 tarball。可攜式 tarball 需要 glibc 2.39 或更新版本。

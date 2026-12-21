@@ -14,16 +14,16 @@ The release also lists `SHA256SUMS.txt`. To check a download, compare its SHA-25
 
 White Noise needs Windows 10 or newer on a 64-bit x86-64 PC. There is no Windows package for ARM processors.
 
+> **Before you uninstall or run Setup again:** Uninstalling White Noise deletes the device vault, local account keys, chats and settings on this computer. If Setup asks to replace an installation, confirming also deletes that data, even if you previously used the portable zip. Windows treats the install folder `%LOCALAPPDATA%\WhiteNoise` and the data folder `%LOCALAPPDATA%\whitenoise` as the same folder. First [export each local account's encrypted identity](/docs/using/recovery/linux#export-a-local-identity) and, if you want, [a settings backup](/docs/using/recovery/linux#create-a-settings-backup). Store them elsewhere. To update, use White Noise's own updater.
+
 Choose one package:
 
-- [`WhiteNoise-win-Setup.exe`](https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe) installs White Noise for your Windows user account. It needs no administrator rights. It adds Desktop and Start menu shortcuts and an entry in Windows' list of installed apps, then opens White Noise. If White Noise has run on this PC before, read the warning below before you run Setup.
+- [`WhiteNoise-win-Setup.exe`](https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe) installs White Noise for your Windows user account. It needs no administrator rights. It adds Desktop and Start menu shortcuts and an entry in Windows' list of installed apps, then opens White Noise.
 - [`WhiteNoise-win-Portable.zip`](https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Portable.zip) runs without installing. Extract the whole archive to a folder you can write to and keep its files together, then run `White Noise.exe` at the top of the extracted folder.
 
 The Windows packages are not code-signed. When you open one, Microsoft Defender SmartScreen may show **Windows protected your PC** and an unknown publisher. Download only from the project's GitHub release. To check the file in PowerShell, run `Get-FileHash .\WhiteNoise-win-Setup.exe` (or the zip's name) and compare the hash with `SHA256SUMS.txt`. Then choose **More info**, then **Run anyway**.
 
 Both packages keep your data in `%LOCALAPPDATA%\whitenoise`: the device vault, local account keys, messages, media and settings. The portable zip does not keep data beside the app. **Settings > Privacy & storage > Data folder** shows the folder in use.
-
-> **Before you uninstall or run Setup again:** Uninstalling White Noise deletes the device vault, local account keys, chats and settings on this computer. Running Setup over an existing copy deletes them too, after it asks whether to replace that installation, even if you used the portable zip before. Windows ignores letter case in folder names, so the installer's folder `%LOCALAPPDATA%\WhiteNoise` and the data folder `%LOCALAPPDATA%\whitenoise` are the same folder. First [export each local account's encrypted identity](/docs/using/recovery/linux#export-a-local-identity) and, if you want, [a settings backup](/docs/using/recovery/linux#create-a-settings-backup), and store them outside that folder. To update, use White Noise's own updater instead of running Setup again.
 
 To remove White Noise after making those backups, uninstall it from Windows' list of installed apps. For the portable zip, delete the extracted folder; your data stays in `%LOCALAPPDATA%\whitenoise` until you delete it.
 

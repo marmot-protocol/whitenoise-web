@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Kann ich dieselbe Identität auf mehreren Geräten nutzen?",
-                    "answer": "Mit demselben privaten Schlüssel kannst du dich auf einem anderen Handy oder Computer anmelden und dein Profil mitnehmen. Chats und Gruppenmitgliedschaften bleiben auf dem Gerät, auf dem sie entstanden sind. Die Mitglieder müssen dich deshalb auf dem neuen Gerät erneut einladen. Die Verknüpfung von Geräten zur Synchronisierung von Chats wird im Marmot-Protokoll derzeit entwickelt.",
-                    "link": "Mehr zur Entwicklung für mehrere Geräte"
+                    "answer": "Mit demselben privaten Schlüssel kannst du dich auf einem anderen Handy oder Computer anmelden und dort dein Profil nutzen. Bei einer bloßen Anmeldung bleiben Chats und Gruppenmitgliedschaften auf dem bisherigen Gerät. Die App für Windows und Linux kann Geräte für Chats verknüpfen, die diese Funktion unterstützen.",
+                    "link": "Mehr über verknüpfte Geräte"
                 }
             }
         },

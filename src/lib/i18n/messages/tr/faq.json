@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Aynı kimliği birden fazla cihazda kullanabilir miyim?",
-                    "answer": "Başka bir telefonda veya bilgisayarda aynı özel anahtarla giriş yaptığınızda profilinizi kullanabilirsiniz. Sohbetler ve grup üyelikleri ilk kullanıldıkları cihazda kalır. Bu nedenle grup üyelerinin sizi yeni cihazda tekrar davet etmesi gerekir. Sohbetlerinizi eşitleyecek şekilde cihazları bağlama özelliği Marmot protokolünde geliştiriliyor.",
-                    "link": "Çoklu cihaz desteği hakkında bilgi alın"
+                    "answer": "Başka bir telefonda veya bilgisayarda aynı özel anahtarla giriş yapıp profilinizi orada da kullanabilirsiniz. Yalnızca giriş yaptığınızda sohbetler ve grup üyelikleri ilk cihazda kalır. Windows ve Linux uygulamasında, bu özelliği destekleyen sohbetler için cihazları bağlayabilirsiniz.",
+                    "link": "Bağlı cihazlar hakkında bilgi alın"
                 }
             }
         },

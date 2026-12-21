@@ -6,6 +6,9 @@ Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibil
 
 <figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Settings categories in an earlier release, including Appearance, General, Notifications, Keys and identity, Storage and Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Settings in an earlier release. The current release names its categories Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced and Help &amp; about. Select the image to enlarge.</figcaption></figure>
 
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
+
 ## Account & devices
 
 - **Profile & devices**: **Edit profile** and **Linked devices**. See [Your profile](/docs/using/profiles/linux).
@@ -15,6 +18,11 @@ Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibil
 - **Security actions**: **Rotate key package now** invalidates the current package and uploads a new one; it is not an account backup. **Reveal secret key (nsec)** shows a local account's secret key.
 
 Remote-signer secret keys cannot be revealed or exported here. Read [Back up and recover your account](/docs/using/recovery/linux) before changing passwords, linking devices or removing accounts. Switching accounts, **Sign out** and **Sign out and wipe** are on your profile.
+
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
 ## Appearance
 
@@ -30,6 +38,8 @@ Remote-signer secret keys cannot be revealed or exported here. Read [Back up and
 
 **Desktop alerts** has **Desktop notifications**, **Desktop alert sound**, **Message previews** and **Send a test notification**. The sound, preview and test controls need **Desktop notifications** on. **In-app sounds** has **Message tones**. See [Notifications](/docs/using/notifications/linux).
 
+<a id="general--messaging"></a>
+
 ## Chats
 
 - **Customize composer** chooses which shortcuts appear beside your draft.
@@ -40,11 +50,16 @@ Remote-signer secret keys cannot be revealed or exported here. Read [Back up and
 
 Enter sends messages and Shift+Enter inserts a new line.
 
+<a id="general--language"></a>
+<a id="speech"></a>
+
 ## Language & speech
 
 - **Language and formats**: **Interface language**, **Time format** and **Date format**. The app's own text is available in English, Italian, German, Japanese and Korean.
 - **Message translation** translates received messages on your device after a download of about 2.5 GB. Turning on **Enable local translation** accepts the Gemma terms and prohibited use policy. It is only in native Linux builds such as the AppImage and Flatpak. On Windows and in the portable tarballs, the page says **Message translation is available in native Linux builds.**
 - **Speech**: **Speech to text** and **Read aloud**. Both run on your device after you download their models. See [Photos, files and voice messages](/docs/using/media/linux).
+
+<a id="storage"></a>
 
 ## Privacy & storage
 
@@ -65,6 +80,9 @@ The data folder is not a complete inventory of app files on Linux; settings can 
 This page also holds **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** and **Open git patches in**. See [Privacy controls](/docs/using/privacy/linux).
 
 **SOCKS5 proxy**: turn on **Use a SOCKS5 proxy**, enter a numeric IP address and port, choose **Save**, then restart White Noise. **Use username and password** stores the credentials in your vault. Relay names are resolved by the proxy, but media-host checks still use local DNS. External browsers and other apps do not use this setting. On Windows, update checks do not use it either. On Linux, AppImage update checks are turned off while a proxy is configured.
+
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
 ## Advanced
 

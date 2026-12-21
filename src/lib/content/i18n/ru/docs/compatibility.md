@@ -25,6 +25,8 @@
 
 Снимки Android на других языках сделаны с синтетическими тестовыми данными в предварительной CI-сборке [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289).
 
+<a id="linux"></a>
+
 ### Linux
 
 Пакеты доступны для x86-64, а для ARM64 есть переносимый архив tarball. На [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) опубликованы AppImage, Flatpak и переносимые архивы tarball. Переносимым архивам нужна glibc 2.39 или новее.

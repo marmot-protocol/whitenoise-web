@@ -1,5 +1,7 @@
 # Linux and Windows diagnostics and local logs
 
+<a id="linux-diagnostics-and-local-logs"></a>
+
 White Noise on Linux and Windows has a diagnostics-sharing switch and a separate audit-log recorder. Both are off until you enable them. Turning on one is not the same as turning on the other.
 
 Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified. These controls and the retention information differ from the Android and iOS guides.

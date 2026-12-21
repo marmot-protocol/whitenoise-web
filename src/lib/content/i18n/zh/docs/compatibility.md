@@ -25,6 +25,8 @@
 
 其他语言的 Android 设备截图使用 [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) 的 CI 预览构建和合成测试数据。
 
+<a id="linux"></a>
+
 ### Linux
 
 提供 x86-64 软件包，以及适用于 ARM64 的便携压缩包。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供 AppImage、Flatpak 和便携压缩包。便携压缩包需要 glibc 2.39 或更高版本。
