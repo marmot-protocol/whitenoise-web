@@ -1,88 +1,83 @@
-# Linux settings
+# Linux and Windows settings
 
-Open **Settings** from the navigation rail. The home page offers tasks and categories; a category can have several pages. The paths below use the English labels.
+Open **Settings** from the navigation rail. Settings groups its pages into categories, and **Search settings** finds a control by name. The paths below use the English labels.
 
-Text follows the [reviewed Linux source](/docs/compatibility#linux). Screenshots show `v2026.10.6-build.1` with synthetic offline data. Controls can differ; cross-client messaging and full recovery have not been verified.
+Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux)) and applies on Windows and Linux unless a section says otherwise. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Linux settings categories including Appearance, General, Notifications, Keys and identity, Storage and Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Choose a settings category, then a task or page. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Settings categories in an earlier release, including Appearance, General, Notifications, Keys and identity, Storage and Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Settings in an earlier release. The current release names its categories Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced and Help &amp; about. Select the image to enlarge.</figcaption></figure>
 
-## General and appearance
+## Account & devices
 
-### General > Startup
+- **Profile & devices**: **Edit profile** and **Linked devices**. See [Your profile](/docs/using/profiles/linux).
+- **Keys & identity**: copy or show your **Public key (npub)**.
+- **Device vault**: **Change vault password**, and **Export encrypted key (ncryptsec)** for local-key accounts.
+- **Key packages**: **Publish** and **Refresh** the invitation keys that let people add you to chats.
+- **Security actions**: **Rotate key package now** invalidates the current package and uploads a new one; it is not an account backup. **Reveal secret key (nsec)** shows a local account's secret key.
 
-Choose **Launch at login**, **Start minimized to tray**, **Close to tray**, and **Restore last selected chat on launch**. Starting minimized takes effect on the next launch. Closing to tray hides the window instead of quitting.
+Remote-signer secret keys cannot be revealed or exported here. Read [Back up and recover your account](/docs/using/recovery/linux) before changing passwords, linking devices or removing accounts. Switching accounts, **Sign out** and **Sign out and wipe** are on your profile.
 
-### General > Language
+## Appearance
 
-Set **Interface language**, **Time format**, and **Date format**. English, Italian, German and Japanese are available.
-
-### General > Messaging
-
-Configure **One-tap reactions** and **Custom emoji**, including importing Nostr emoji sets. Previewing and importing sets contacts their image hosts.
-
-### Appearance > Theme
-
-Browse **Dark** and **Light** themes. Hover previews a theme; leaving it or pressing Escape restores your saved choice. Click to keep a theme.
-
-### Appearance > Interface
-
-Adjust the reading and conversation controls:
-
-- **Interface zoom** and **Message text size**.
-- **Emoji style** and **Scroll speed**.
-- **Reduce motion** and **Centred conversation**.
-- **Message line limit**. A line limit of 0 keeps messages expanded.
-
-### Appearance > Avatars
-
-Change avatar appearance.
-
-**Folders** organizes chats and their automatic filing rules. See [Messages](/docs/using/messages/linux) for everyday chat controls. Enter sends messages and Shift+Enter inserts a new line; these guides do not assume the mobile Enter-key preference exists on Linux.
+- **Theme**: choose **System**, **Light** or **Dark**, or **Browse themes**. Hovering over a theme previews it; leaving it or pressing Escape restores your saved choice.
+- **Text & size**: **Message text size** and **Interface zoom**.
+- **Accent color**.
+- **Interface**: **Hand-drawn filter**, **Theme font**, **Emoji style** and **Scroll speed**.
+- **Layout**: **Center the conversation**, **Message line limit** and avatar shapes. **Never** keeps messages expanded.
+- **Sharing**: **Share this theme** sends a custom theme to a chat.
+- **Accessibility**: **Reduce motion** and **Increase contrast**.
 
 ## Notifications
 
-Open **Settings > Notifications**:
+**Desktop alerts** has **Desktop notifications**, **Desktop alert sound**, **Message previews** and **Send a test notification**. The sound, preview and test controls need **Desktop notifications** on. **In-app sounds** has **Message tones**. See [Notifications](/docs/using/notifications/linux).
 
-- **Desktop notifications** alerts you to new messages outside the conversation you are actively viewing.
-- **Play a sound** controls notification sound.
-- **Interface sounds** plays short tones when a message leaves, arrives, or fails to send.
-- **Show message preview** controls the notification body. Off replaces it with **New message**; it does not remove the notification title.
-- **Send test** sends a test using the current sound and preview choices, even if Desktop notifications is off.
+## Chats
 
-The app needs to remain running and unlocked to receive messages. **Close to tray** keeps it running; locking closes connections until you unlock. Desktop notification display also depends on your Linux notification service. See [Notifications](/docs/using/notifications/linux).
+- **Customize composer** chooses which shortcuts appear beside your draft.
+- **Quick reactions** sets up to 16 **One-tap reactions**.
+- **Custom emoji** manages uploaded emoji and **Browse emoji sets**. Previewing and importing sets contacts their image hosts.
+- **GM button** sets what the GM button sends.
+- **Folders** organizes chats and their automatic filing rules. See [Messages](/docs/using/messages/linux).
 
-## Speech
+Enter sends messages and Shift+Enter inserts a new line.
 
-**Speech > Dictation** contains speech-to-text controls, and **Speech > Read aloud** contains reading controls. Speech-to-text processes audio locally after you enable it; required speech models may need downloading. See [Photos, files and voice messages](/docs/using/media/linux).
+## Language & speech
 
-## Network and identity
+- **Language and formats**: **Interface language**, **Time format** and **Date format**. The app's own text is available in English, Italian, German, Japanese and Korean.
+- **Message translation** translates received messages on your device after a download of about 2.5 GB. Turning on **Enable local translation** accepts the Gemma terms and prohibited use policy. It is only in native Linux builds such as the AppImage and Flatpak. On Windows and in the portable tarballs, the page says **Message translation is available in native Linux builds.**
+- **Speech**: **Speech to text** and **Read aloud**. Both run on your device after you download their models. See [Photos, files and voice messages](/docs/using/media/linux).
 
-**Network & relays > Relays** shows connectivity and your published outbox and inbox lists. **Linked events** sets event-fetch relays and the web client used to open Nostr events. These are different lists: event-fetch relays are not your chat relay settings. See [Relays](/docs/settings/relays).
+## Privacy & storage
 
-The **SOCKS5 proxy** controls require **Save** and an app restart. Use a numeric IP address and port, not a URL or hostname. Credentials, when enabled, are stored in the vault. Relay names are resolved by the proxy, but media-host checks still use local DNS, and external browsers and other apps do not use this setting.
+- **Disappearing messages**: **Default disappearing messages** sets the timer for new chats you create with the current account. Existing chats keep their timers.
+- **Usage reporting**: **Share usage and diagnostics** starts off. See [diagnostics](/docs/settings/linux/diagnostics).
+- **Media cache**: **Cached attachments** with **Clear cache**.
+- **Data folder**: **Location** with **Copy** and **Open folder**. On Windows this is `%LOCALAPPDATA%\whitenoise`.
+- **Encrypted backups**: **Back up local data**, **Import a backup** and **Last backup**.
 
-**Keys & identity** has three pages:
+> **Before clearing or importing:** Clearing the cache removes locally cached attachments. Importing a backup replaces the settings, drafts, custom emoji and themes on this device. Backups do not contain account keys, group encryption state or message history. Keep a separate identity backup and read the [recovery guide](/docs/using/recovery/linux) first.
 
-- **Identity**: view and copy your **Public key (npub)**.
-- **Key packages**: **Publish**, **Refresh**, and **Rotate** invitation keys. Rotation invalidates the current package; it is not an account backup.
-- **Security**: **Change vault password**, plus **Export encrypted key (ncryptsec)** and **Reveal private key (nsec)** for local-key accounts. Remote-signer private keys cannot be revealed or exported here.
+The data folder is not a complete inventory of app files on Linux; settings can live in a separate configuration folder.
 
-Read [Back up and recover your account](/docs/using/recovery/linux) before changing passwords or removing accounts. Account switching and **Sign out** are on the account/profile screens, rather than a mobile Profile Keys page.
+## Connection
 
-## Storage
+**Relay status** shows connectivity. **Published outbox relays** and **Published inbox relays** are your published relay lists, with **Republish relay lists**. **Event fetch relays** are used to open linked Nostr events; they are not your chat relays. See [Relays](/docs/settings/relays).
 
-**Settings > Storage** shows **Cached attachments** and a **Clear cache** action, plus **Location**, **Create backup...**, **Import...**, and **Last backup**.
+This page also holds **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** and **Open git patches in**. See [Privacy controls](/docs/using/privacy/linux).
 
-> **Before clearing or importing:** Clearing the cache removes locally cached attachments. A backup import replaces saved settings and other included files. The Storage backup does not contain account keys, group encryption state or message history, despite the row's **Back up everything** label. Keep a separate identity backup and read the [recovery guide](/docs/using/recovery/linux) first.
+**SOCKS5 proxy**: turn on **Use a SOCKS5 proxy**, enter a numeric IP address and port, choose **Save**, then restart White Noise. **Use username and password** stores the credentials in your vault. Relay names are resolved by the proxy, but media-host checks still use local DNS. External browsers and other apps do not use this setting. On Windows, update checks do not use it either. On Linux, AppImage update checks are turned off while a proxy is configured.
 
-Use **Location > Copy** or **Open folder** to find the app's data directory. The settings directory is separate, so this location is not a complete inventory of app files.
+## Advanced
 
-## Advanced, AI agents and About
+- **Audit logs** records group audit log files on this device and starts off; see [diagnostics](/docs/settings/linux/diagnostics).
+- **Graphics**: **Renderer**. Try OpenGL or CPU if the window draws incorrectly, then restart White Noise.
+- **Startup**: **Launch at login**, **Start minimized to tray**, **Close to tray** and **Restore last selected chat on launch**. Starting minimized takes effect on the next launch. With **Close to tray**, closing the window keeps White Noise running in the tray.
+- **AI agents** offers setup prompts for agent connectors. Review a prompt before pasting it into an agent you run and trust. It includes the active account's public npub, not its secret key; White Noise does not install the connector for you.
+- **Developer**: **Developer mode** adds **Debug** and the **KP inspector**. It is not needed for ordinary messaging.
 
-**Advanced > Privacy** contains **Link previews**, **Location maps**, **Open locations in**, **Share usage and diagnostics**, and **Trusted link sites**. **Advanced > Audit logs** manages recorded log files. Both diagnostics sharing and audit logging start off. See [Privacy controls](/docs/using/privacy/linux) and [Linux diagnostics and local logs](/docs/settings/linux/diagnostics).
+On Windows, **Launch at login** adds a `WhiteNoise` entry to your user account's startup programs. If you move the portable folder, turn the setting off and on again so it points to the new location.
 
-**Advanced > Developer > Developer mode** exposes **Debug** and technical key-package tools. It is not needed for ordinary messaging.
+## Help & about
 
-**AI agents** offers setup prompts for connectors. Review a prompt before copying it into an agent you run and trust. It includes the active account's public npub, not its private key; White Noise does not install the connector for you.
-
-**About** shows the app version and session information. Do not assume the Windows automatic-update controls are available on Linux; use the Linux release/package instructions for your installation.
+- **Support**: **Reach out to support** opens a private chat with White Noise support. **Keyboard shortcuts** lists shortcuts.
+- **Troubleshooting** links to help for common problems.
+- The app version and **Updates**. On Windows and in the AppImage, **Updates** shows the update state and **Check now**. The AppImage also has **Automatically download updates**. Other Linux packages show no update controls. See [Keep White Noise up to date](/docs/get-started/install/linux#keep-white-noise-up-to-date).
