@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "x86-64 提供 AppImage 與 Flatpak；x86-64 與 ARM64 提供 tarball。"
+            "requires": "提供 AppImage、Flatpak 與 tarball。"
         }
     },
     "stores": {

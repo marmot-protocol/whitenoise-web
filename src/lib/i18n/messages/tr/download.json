@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "x86-64 için AppImage ve Flatpak. x86-64 ve ARM64 için tarball paketleri."
+            "requires": "AppImage, Flatpak ve tarball paketleri."
         }
     },
     "stores": {

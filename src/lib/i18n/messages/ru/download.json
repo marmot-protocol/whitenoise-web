@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage и Flatpak для x86-64. Архивы tar для x86-64 и ARM64."
+            "requires": "AppImage, Flatpak и архивы tar."
         }
     },
     "stores": {
