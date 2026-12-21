@@ -57,7 +57,7 @@ Invio spedisce il messaggio. Maiusc+Invio va a capo.
 
 - **Lingua e formati**: **Lingua interfaccia**, **Formato ora** e **Formato data**. Il testo dell'app è disponibile in inglese, italiano, tedesco, giapponese e coreano.
 - **Traduzione dei messaggi** traduce i messaggi ricevuti sul tuo dispositivo dopo un download di circa 2,5 GB. Attivando **Abilita la traduzione locale** accetti i termini e le norme sugli usi vietati di Gemma. L'opzione è presente solo nelle build native di Linux come AppImage e Flatpak. Su Windows e negli archivi portatili, la pagina indica **La traduzione dei messaggi è disponibile nelle versioni native per Linux.**
-- **Da voce a testo** e **Leggi ad alta voce** funzionano sul dispositivo dopo aver scaricato i relativi modelli. Vedi [Foto, file e messaggi vocali](/docs/using/media/linux).
+- **Su questo dispositivo**: **Da voce a testo** e **Leggi ad alta voce**. Attivando **Da voce a testo** compare **Modello di trascrizione**, e attivando **Leggi ad alta voce** compare **Modello vocale**. Ciascuna funzione gira sul tuo dispositivo dopo che ne hai scaricato il modello lì. Vedi [Foto, file e messaggi vocali](/docs/using/media/linux).
 
 <a id="storage"></a>
 
