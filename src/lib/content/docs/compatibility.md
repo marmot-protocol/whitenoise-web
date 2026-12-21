@@ -48,7 +48,7 @@ The current website setup guide lists Mac and Linux. Windows support is unknown.
 - Device screenshots use synthetic test data and show how to move through the app. Message delivery between real devices was outside their scope. Additional app illustrations use the Android project’s checked-in UI reference renders at the reviewed source. They illustrate controls without claiming that those features ran on a device.
 - The guides were checked against these sources and remain untested end to end on each release.
 - Mixed app versions and mixed clients remain untested together as a whole.
-- The reviewed iOS source can link a new device to one that already has your chats; see [Devices](/docs/settings/ios#devices). Elsewhere, linked devices are still in development, and a second installation does not sync your history.
+- The reviewed iOS source can link a new device to one that already has your chats; see [Devices](/docs/settings/ios#devices). Linked devices are still in development on other platforms. A second installation there keeps its own history.
 - Agent connectors run on your Mac or Linux computer, separately from the phone app.
 
 For the pinned MDK source, Rust toolchain and focused test result, see [Build quickstart](/docs/build/quickstart).

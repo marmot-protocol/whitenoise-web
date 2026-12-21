@@ -84,7 +84,7 @@ If another of your devices removes this one, **Device Unlinked** appears, and th
 - **This Wasn’t Me** asks **Mark Sign-In as Not You?**. Your devices will then refuse to link that sign-in and warn you about it. This is hard to undo, so use it only if you didn't sign in there.
 - **No, Start Fresh** stops asking about earlier sign-ins. After that, only chats you're invited to from then on appear on this device. You can still link it to one of your other devices later.
 
-If **Someone else may have your private key** appears, someone published from your profile where your devices didn't. Anyone with your private key can read and send messages as you. See [Identity and keys](/docs/settings/identity).
+If **Someone else may have your private key** appears, White Noise detected activity from your profile that it couldn't attribute to your devices. Someone with your private key can use your profile. See [Identity and keys](/docs/settings/identity).
 
 ### Fix linking problems
 
