@@ -19,7 +19,7 @@ Ensimmäisellä käynnistyskerralla White Noise ehdottaa nimeä ja näyttää vi
 
 **Nimi tulee osaksi julkista profiiliasi heti, kun White Noise luo tilisi.** Jos haluat vaihtaa nimen ennen tilin luomista, avaa **Vaihda nimi** napauttamalla tervehdystä. Muokkaa kenttää **Nimi** tai pyydä uutta ehdotusta ja napauta **Tallenna**. Nimi tallennetaan vain tälle laitteelle siihen asti, kunnes tili luodaan.
 
-Seuraavat valinnat luovat tilin ja julkaisevat nimen. White Noise jatkaa sen jälkeen valitsemaasi toimintoon.
+Seuraavat valinnat luovat tilin, julkaisevat nimen ja jatkavat sitten valitsemaasi toimintoon:
 
 - **Jaa yhteystietosi**
 - **Uusi ryhmä**

@@ -4,7 +4,7 @@ Avaa päänäkymästä **Asetukset**. Rivit on jaettu kolmeen nimettömään ryh
 
 ## Asetusten asettelu
 
-Profiilisi ja avatarisi näkyvät ylhäällä, ja niiden vieressä ovat **Muokkaa profiilikuvaa** ja **Avaa Jaa ja yhdistä**. Samassa ryhmässä ovat **Tili** ja **Lisää profiili**, joka muuttuu muotoon **Vaihda profiilia**, kun profiileja on kaksi tai useampia. Muut asetukset seuraavat ryhmissä, ja niiden jälkeen tulevat **Kirjaudu ulos** ja sovelluksen versio. Haku on työkalupalkin **Hae asetuksista** -kuvake.
+Profiilisi ja avatarisi näkyvät ylhäällä, ja niiden vieressä ovat **Muokkaa profiilikuvaa** ja **Avaa ”Jaa ja yhdistä”**. Samassa ryhmässä ovat **Tili** ja **Lisää profiili**, joka muuttuu muotoon **Vaihda profiilia**, kun profiileja on kaksi tai useampia. Muut asetukset seuraavat ryhmissä, ja niiden jälkeen tulevat **Kirjaudu ulos** ja sovelluksen versio. Haku on työkalupalkin **Hae asetuksista** -kuvake.
 
 <figure><a href="/docs/android/settings.svg"><img src="/docs/android/settings.svg" alt="Asetusrivit Tilistä ja Vaihda profiilia -rivistä Ohjeisiin ja tukeen, Tili korostettuna." loading="lazy" width="1080" height="1600" /></a><figcaption class="type-small">Asetukset avautuvat Tili-rivistä, ja sen jälkeen jokaiselle osa-alueelle on oma rivinsä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
@@ -166,7 +166,7 @@ Luettavuuden esikatselu näyttää esimerkkitekstiä. Sen oikealta vasemmalle -a
 
 ## Ääni ja kieli
 
-Kohdassa **Ääni ja kieli** on **Kieli**, **Ääniviestit**, **Ääneen lukeminen**, **Sanelu** ja **Käännä**.
+Kohdassa **Ääni ja kieli** on **Kieli**, **Ääniviestit**, **Lue ääneen**, **Sanelu** ja **Käännä**.
 
 ### Kieli
 

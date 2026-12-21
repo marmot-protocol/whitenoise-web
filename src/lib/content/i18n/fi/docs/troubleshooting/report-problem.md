@@ -6,7 +6,7 @@ Hyvä ilmoitus kuvaa, mitä tapahtui ja missä, ja vertaa sitä siihen, mitä od
 
 ## Mihin ilmoittaa
 
-Avaa Androidissa **Asetukset > Ohjeet ja tuki > Keskustele White Noisen tiimin kanssa**, joka näkyy, kun profiili on aktiivinen. Avaa iOS:ssä **Asetukset > Keskustele tuen kanssa**. Kumpikin avaa tuen White Noisessa. Jos virheen voi toistaa, valitse projekti, jota virhe koskee.
+Avaa Androidissa **Asetukset > Ohjeet ja tuki > Keskustele White Noisen tiimin kanssa**, joka näkyy, kun profiili on aktiivinen. Avaa iOS:ssä **Asetukset > Keskustele tuen kanssa**. Kumpikin avaa tuen White Noisessa. Jos virheen voi toistaa, valitse projekti, jota virhe koskee:
 
 - [Androidin tiketit](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS:n tiketit](https://github.com/marmot-protocol/whitenoise-ios/issues)

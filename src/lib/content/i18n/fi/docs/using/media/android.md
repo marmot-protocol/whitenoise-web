@@ -10,7 +10,7 @@ Lähetä kuvia, videoita, tiedostoja ja ääniviestejä, katso vastaanottamasi s
 - White Noise poistaa ennen lähettämistä PDF-tiedoston metatiedot, kuten tekijän, päivämäärät ja luomiseen käytetyt sovellukset. Allekirjoitetun, salasanasuojatun tai sellaisen PDF:n metatiedot säilyvät, jonka tietoja White Noise ei voi poistaa turvallisesti. White Noise kysyy vahvistusta ennen lähettämistä. Katso [PDF-metatiedot](#pdf-metadata).
 - Muut tiedostot, myös tuodut äänitiedostot, lähetetään muuttamattomina, joten niihin mahdollisesti tallennetut sijainti- ja laitetiedot lähtevät mukana.
 - **Jaa** ja **Avaa toisessa sovelluksessa** antavat valitsemasi sisällön kyseiselle sovellukselle.
-- Merkinnällä **GIF GIPHYn kautta** varustetut GIFit ladataan GIPHYstä, joka näkee IP-osoitteesi. Ne latautuvat, kun napautat niitä, tai automaattisesti, jos **Lataa ulkoiset GIFit automaattisesti** on käytössä.
+- Merkinnällä **via GIPHY** varustetut GIFit ladataan GIPHYstä, joka näkee IP-osoitteesi. Ne latautuvat, kun napautat niitä, tai automaattisesti, jos **Lataa ulkoiset GIFit automaattisesti** on käytössä.
 - **Hae GIFejä** lähettää hakusi, kieliasetuksesi ja IP-osoitteesi GIPHYlle. Vastaanottajien puhelimet voivat ladata lähettämäsi GIFin automaattisesti GIPHYstä ja jakaa IP-osoitteensa.
 
 ## Lähetä liitteitä viestikentästä
@@ -31,7 +31,7 @@ Yhdessä lähetyksessä voi olla enintään 100 kohdetta. Sadan ylittävät koht
 
 ### PDF-metatiedot
 
-Viestikentässä näkyy PDF:n ensimmäinen sivu, sivumäärä ja tieto metatietojen käsittelystä.
+Viestikentässä näkyy PDF:n ensimmäinen sivu, sivumäärä ja tieto metatietojen käsittelystä:
 
 - **Metatiedot poistettu** tai **Metatiedot poistetaan lähetettäessä** tarkoittaa, että tiedot poistetaan ennen lähettämistä.
 - **Lähetetään metatietoineen** tarkoittaa, että olet valinnut metatietojen säilyttämisen.

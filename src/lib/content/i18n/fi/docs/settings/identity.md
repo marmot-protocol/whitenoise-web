@@ -24,7 +24,7 @@ Avaa **Asetukset** > **Tili** > **Profiilin avaimet**. Yläosassa näkyy, käytt
 
 ### Vie yksityinen avain
 
-1. Napauta **Profiilin avaimet** -näkymässä kohdan **Profiilin avaimet** alla **Vie salattu yksityinen avain**.
+1. Napauta **Profiilin avaimet** -näkymässä kohdan **Vie** alla **Vie salattu yksityinen avain**.
 2. Anna pitkä, yksilöllinen salasana kahdesti. Sovellus näyttää sen vahvuuden, ja tarvitset tätä salasanaa salatun tiedoston avaamiseen.
 3. Napauta **Vie** tallentaaksesi tiedoston tai **Näytä varmuuskopio** kopioidaksesi tai viedäksesi sen. Esikatselu piilotetaan 30 sekunnin kuluttua tai kun poistut näkymästä.
 

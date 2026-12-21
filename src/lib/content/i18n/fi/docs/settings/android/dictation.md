@@ -14,7 +14,7 @@ Näkyvät palvelut riippuvat siitä, mitä laitteellesi on asennettu. Jos palvel
 
 Offline Speech to Textin kanssa ääni käsitellään tällä laitteella. Laitteesi puhepalvelu voi lähettää ääntä palveluntarjoajalleen, joten tarkista käyttämäsi palvelu, ennen kuin sanelet yksityistä tekstiä.
 
-Napauta keskustelun viestikentässä **Sanele tekstiä**. Jos toimintoa ei näy työkalurivillä, avaa **Lisää liite**. Sovellus muuntaa puheen tekstiksi, jonka voit tarkistaa ja sitten valita **Liitä** tai **Lähetä**. Äänitettä ei lähetetä. Kun edellisen osan muuntaminen on vielä kesken, **Sanele seuraava osa** aloittaa uuden tallennuksen heti ja sijoittaa aiemman tekstin ensin. Jos haluat lähettää ääntä, pidä äänipainiketta painettuna [Ääniviestit](/docs/using/media/android#voice-messages)-ohjeen mukaan.
+Napauta keskustelun viestikentässä **Sanele tekstiä**. Jos toimintoa ei näy työkalurivillä, avaa **Lisää liite**. Sovellus muuntaa puheen tekstiksi, jonka voit tarkistaa ja sitten valita **Liitä** tai **Lähetä**. Äänitettä ei lähetetä. Kun edellisen osan muuntaminen on vielä kesken, **Sanele seuraava osa** aloittaa uuden tallennuksen heti, ja aiempi teksti sijoittuu uuden edelle. Jos haluat lähettää ääntä, pidä äänipainiketta painettuna [Ääniviestit](/docs/using/media/android#voice-messages)-ohjeen mukaan.
 
 ## Sanelun hallintalaitteet
 

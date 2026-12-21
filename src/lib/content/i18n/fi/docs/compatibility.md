@@ -20,7 +20,7 @@ Vaatii iOS 18:n tai uudemman. Sovellus on saatavilla App Storesta; katso [Lataa]
 Vaatii Android 11:n tai uudemman. Sovelluksen saa Zapstoresta (suositus), Google Playsta tai GitHubista; katso [Lataa](/download).
 
 - Tarkistettu lähde: versio 2026.12.18, koontiversio 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
-- Näyttö: lähdekoodin tarkistus. Englanninkieliset laitekuvakaappaukset ovat [pull requestin 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879) CI-esikatselukoontiversiosta, lähde `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Kuvat otettiin selaamalla sovellusta laitteella synteettisellä testidatalla. Koontiversio on versiota 2026.11.17 vanhempi. Osa näkymistä on muuttunut sen jälkeen. Jos kuvakaappaus eroaa sovelluksesta, oppaan teksti noudattaa tarkistettua lähdekoodia.
+- Todisteet: lähdekoodin tarkistus. Englanninkieliset laitekuvakaappaukset ovat [pull requestin 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879) CI-esikatselukoontiversiosta, lähde `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37. Kuvat otettiin selaamalla sovellusta laitteella synteettisellä testidatalla. Koontiversio on versiota 2026.11.17 vanhempi. Osa näkymistä on muuttunut sen jälkeen. Jos kuvakaappaus eroaa sovelluksesta, oppaan teksti noudattaa tarkistettua lähdekoodia.
 - Puuttuvat tarkistukset: täysi toimitustestaus.
 
 Muunkieliset Android-laitekuvat otettiin [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) CI-esikatselukoontiversiolla ja synteettisellä testidatalla.

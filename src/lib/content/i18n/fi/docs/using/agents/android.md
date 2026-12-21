@@ -50,7 +50,7 @@ Joissakin kysymyksissä pyydetään yksityistä tietoa, kuten salasanaa.
 
 Agentit voivat jakaa komentoja. Viestikentän kohdassa **Agenttien komennot** näkyy niiden luettelo. Napauttamalla komentoa lisäät sen luonnokseen, jota voit muokata ennen lähettämistä.
 
-Jos agentti ei pysty lukemaan liittämääsi tiedostoa, viestikenttä kertoo agentin nimen ja lukemisen esteen ennen lähettämistä. Katso [Agenttien tiedostot](/docs/agents/files), mitä agentit vastaanottavat.
+Jos agentti ei pysty lukemaan liittämääsi tiedostoa, viestikenttä kertoo ennen lähettämistä agentin nimen ja sen, ettei agentti pysty lukemaan tiedostoa. Agenttien vastaanottamista tiedoista kerrotaan oppaassa [Agentin tiedostot](/docs/agents/files).
 
 ## Ilmoitukset
 

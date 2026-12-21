@@ -44,7 +44,7 @@ Jos kohdassa **Profiilin avaimet** lukee **Kirjauduttu Amberilla**, Amber säily
 
 ### Jos vienti pysähtyy
 
-- **Vienti vanheni.** Palaa kohtaan **Profiilin avaimet** ja aloita alusta. Avaimen tietoja ei kirjoitettu.
+- **Vienti vanheni**: palaa kohtaan **Profiilin avaimet** ja aloita alusta. Avaimen tietoja ei kirjoitettu.
 - **Tiedostoa ei voitu tallentaa**: valitse toinen sijainti ja yritä uudelleen.
 - **Jakamista ei voitu avata**: valitse toinen sovellus tai tallenna avain tiedostoon.
 
