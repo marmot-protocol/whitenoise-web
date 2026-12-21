@@ -1,6 +1,6 @@
 # 备份并恢复你的账号
 
-移除账号、删除密钥库、卸载 White Noise 或换电脑前，请先备份每个身份。密钥库密码、导出的身份和设置备份各自保护不同的数据。
+移除账号、删除保险库、卸载 White Noise 或换电脑前，请先备份每个身份。保险库密码、导出的身份和设置备份各自保护不同的数据。
 
 文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
@@ -25,7 +25,7 @@
 - 隐藏消息的 ID。
 - 自定义表情符号和用户主题。
 
-它无法恢复账号私钥、MLS 状态、消息历史记录、离线发送队列、私有的联系人备注和照片，以及与密钥库绑定的媒体、贴纸和 GIF。仅保存 `.wnbk` 文件后，请勿删除原先安装的应用。
+它无法恢复账号私钥、MLS 状态、消息历史记录、离线发送队列、私有的联系人备注和照片，以及与保险库绑定的媒体、贴纸和 GIF。仅保存 `.wnbk` 文件后，请勿删除原先安装的应用。
 
 ### 保险库密码
 
@@ -35,7 +35,7 @@
 
 ## 在 Windows 上卸载或重新安装前
 
-> **在 Windows 上卸载或重新运行安装程序前：** 两种操作都会删除这台电脑上的设备密钥库、本地账号密钥、聊天和设置。Windows 将安装程序文件夹 `%LOCALAPPDATA%\WhiteNoise` 和数据文件夹 `%LOCALAPPDATA%\whitenoise` 视为同一个文件夹，两种操作都会清空它。之前用过便携版 zip 也一样。请先导出每个本地账号的身份，如有需要，也可备份设置，然后将备份保存在其他文件夹中。
+> **在 Windows 上卸载或重新运行安装程序前：** 两种操作都会删除这台电脑上的设备保险库、本地账号密钥、聊天和设置。Windows 将安装程序文件夹 `%LOCALAPPDATA%\WhiteNoise` 和数据文件夹 `%LOCALAPPDATA%\whitenoise` 视为同一个文件夹，两种操作都会清空它。之前用过便携版 zip 也一样。请先导出每个本地账号的身份，如有需要，也可备份设置，然后将备份保存在其他文件夹中。
 
 在 Windows 上，请使用 White Noise 内置的更新程序，方法见[更新 White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date)。请勿通过重新运行安装程序更新。
 
@@ -46,7 +46,7 @@
 1. 切换到你要备份的账号。
 2. 打开 **Settings > Account & devices**。
 3. 在 **Device vault** 下找到 **Export encrypted key (ncryptsec)**，然后选择 **Export**。
-4. 在 **Back up your key** 中，分别在 **PASSWORD** 和 **CONFIRM PASSWORD** 输入此导出文件专用的密码。它可以与设备密钥库的密码不同。
+4. 在 **Back up your key** 中，分别在 **PASSWORD** 和 **CONFIRM PASSWORD** 输入此导出文件专用的密码。它可以与设备保险库的密码不同。
 5. 选择 **Export key**（导出密钥）。
 6. 使用 **Save file**（保存文件）或 **Copy**（复制）来保存得到的加密密钥，然后用 **Done**（完成）关闭对话框。
 
@@ -54,7 +54,7 @@
 
 在 **Security actions** 下，**Reveal secret key (nsec)** 会先提供 **Reveal**，然后是 **Confirm reveal**，之后会出现 **Show/Hide** 和 **Copy**。只有在需要原始私钥时才使用这项操作，并直接将私钥保存到可信的密码管理器中。请勿截图、用聊天消息发送私钥或使用在线密钥转换工具。
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="较早版本的控件，包括修改密钥库密码、导出加密密钥和显示私钥，界面中没有显示私钥。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">较早版本的密钥控件。当前版本可在 Settings &gt; Account &amp; devices 下找到这些控件。图中没有显示私钥。选择图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="较早版本的控件，包括修改保险库密码、导出加密密钥和显示私钥，界面中没有显示私钥。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">较早版本的密钥控件。当前版本可在 Settings &gt; Account &amp; devices 下找到这些控件。图中没有显示私钥。选择图片可放大。</figcaption></figure>
 
 ### 导入加密的身份导出文件
 
@@ -100,16 +100,16 @@ White Noise 无法显示或导出远程签名器的身份私钥。请在签名�
 
 ## 密码丢失、退出登录和移除账号
 
-如果知道当前的密钥库密码，可在 **Settings > Account & devices > Device vault** 下更改。选择 **Change vault password** 旁的 **Change...**，输入当前密码、新密码，再确认新密码，然后选择 **Change password**。这不会更改先前导出的密钥或 `.wnbk` 文件的密码。
+如果知道当前的保险库密码，可在 **Settings > Account & devices > Device vault** 下更改。选择 **Change vault password** 旁的 **Change...**，输入当前密码、新密码，再确认新密码，然后选择 **Change password**。这不会更改先前导出的密钥或 `.wnbk` 文件的密码。
 
 > **退出登录前：** 退出后，此账号的私有联系人备注和照片会从此设备删除。
 
-在个人资料中选择 **Sign out** 会将此账号的密钥和聊天保留在设备密钥库中，因此再次登录时无需输入私钥。如果使用远程签名器，重新登录时需要再次连接签名器。
+在个人资料中选择 **Sign out** 会将此账号的密钥和聊天保留在设备保险库中，因此再次登录时无需输入私钥。如果使用远程签名器，重新登录时需要再次连接签名器。
 
 > **清除账号前：** 在个人资料中选择 **Sign out and wipe** 会删除此设备上该账号的密钥和聊天，且无法撤销。如果没有已关联的设备，此设备会先尝试退出聊天。已关联的设备会保留各自的聊天。请先备份身份，密钥备份无法恢复此设备上的对话。
 
 清除时会询问 **Sign out and wipe your profile?**，请选择 **Sign out and wipe** 确认。如果希望在此设备上保留该账号的聊天，请选择 **Sign out**。
 
-> **删除密钥库前：** 在密码界面删除密钥库会重置数据，无法找回密码。它会删除此电脑的密钥库中的所有账号、账号访问权限、待发送消息、缓存媒体和已保存的贴纸与 GIF。`.wnbk` 备份无法恢复这些内容。其他设备、公开个人资料和群组成员资格不会受影响。
+> **删除保险库前：** 在密码界面删除保险库是会删除数据的重置，而不是找回密码。它会删除此电脑的保险库中的所有账号、账号访问权限、待发送消息、缓存媒体和已保存的贴纸与 GIF。`.wnbk` 备份无法恢复这些内容。其他设备、公开个人资料和群组成员资格不会受影响。
 
-如果忘记密码，**Forgot password?** 会说明可用选项。**Review local data deletion** 会列出删除密钥库时移除的内容。**Keep vault** 会保留密钥库，**Delete vault** 则会删除它。请勿为了排查密码错误而删除密钥库。重置前，请先保留现有的应用数据，并检查单独保存的身份或签名器备份。请参阅[账号访问问题](/docs/troubleshooting/access)，了解如何说明遇到的问题。
+如果忘记密码，**Forgot password?** 会说明可用选项。**Review local data deletion** 会列出删除保险库时移除的内容。**Keep vault** 会保留保险库，**Delete vault** 则会删除它。请勿为了排查密码错误而删除保险库。重置前，请先保留现有的应用数据，并检查单独保存的身份或签名器备份。请参阅[账号访问问题](/docs/troubleshooting/access)，了解如何说明遇到的问题。

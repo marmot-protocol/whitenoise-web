@@ -31,11 +31,11 @@
 3. 在 **Private note** 中输入备注，再用 **Choose photo** 或 **Change photo** 设置只有你能看到的图片。**Remove private photo** 可清除图片。
 4. 选择 **Save**。
 
-备注和照片会在设备密钥库中加密，不会发布。联系人导出文件也不包含它们。
+备注和照片会在设备保险库中加密，不会发布。联系人导出文件也不包含它们。
 
 ## 复制或显示联系人的公钥
 
-在 **IDENTITY** 下点按 `npub` 旁的 **Copy**，或让对方扫描显示的二维码。若要分享你自己的账号，请打开[你的个人资料](/docs/using/profiles/linux#share-your-public-key)。
+在 **IDENTITY** 下点击 `npub` 旁的 **Copy**，或让对方扫描显示的二维码。若要分享你自己的账号，请打开[你的个人资料](/docs/using/profiles/linux#share-your-public-key)。
 
 ## 导出联系人
 
@@ -53,7 +53,7 @@
 
 > 导入会通过关注操作把人员添加到你的 Nostr 联系人列表。你发布的联系人列表并不是私人通讯录。新添加的记录会在本地恢复昵称和屏蔽状态。
 
-1. 打开 **People**，然后点按栏底部的 **Import contacts**。
+1. 打开 **People**，然后点击栏底部的 **Import contacts**。
 2. 选择联系人的 `.csv` 或 `.json` 导出文件。
 3. 等待界面显示 **Contacts imported:**，以及添加、跳过和失败的数量。
 

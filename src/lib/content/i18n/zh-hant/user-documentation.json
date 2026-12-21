@@ -201,7 +201,7 @@
     },
     "using/media/linux": {
         "title": "照片、檔案和語音訊息",
-        "description": "在 Windows 或 Linux 上傳送檔案、錄音和位置，預覽和儲存附件，在本機將語音轉換為文字，以及控制鏈接預覽。"
+        "description": "在 Windows 或 Linux 上傳送檔案、錄音和位置，預覽和儲存附件，在本機將語音轉換為文字，以及控制連結預覽。"
     },
     "using/notifications/linux": {
         "title": "通知",
@@ -229,6 +229,6 @@
     },
     "using/privacy/linux": {
         "title": "隱私控制",
-        "description": "在 Windows 或 Linux 上使用保管庫鎖、鏈接和位置控制項、通知預覽、聯絡人封鎖和代理設定，瞭解哪些檔案不在加密範圍內。"
+        "description": "在 Windows 或 Linux 上使用保管庫鎖、連結和位置控制項、通知預覽、聯絡人封鎖和代理設定，瞭解哪些檔案不在加密範圍內。"
     }
 }

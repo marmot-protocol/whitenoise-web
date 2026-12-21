@@ -21,7 +21,7 @@
 
 ## 打开群组设置或成员列表
 
-点按对话名称、头像或标题栏中的设置控件，即可打开 **Group settings**。点按独立的 **Members** 控件可打开成员列表。Group settings 中的 **Group relays** 会显示群组使用的中继器。
+点击对话名称、头像或标题栏中的设置控件，即可打开 **Group settings**。点击独立的 **Members** 控件可打开成员列表。Group settings 中的 **Group relays** 会显示群组使用的中继器。
 
 成员可以查看群组名称、描述、照片和阅后即焚计时器。只有管理员能看到用于更改群组详情、管理成员及管理员权限的控件。
 
@@ -67,7 +67,7 @@
 
 > 退出后你将不再收到新消息。要重新加入，需要新的邀请。如果需要由其他人管理群组，请在退出或卸任之前先提升对方为管理员。
 
-打开 Group settings，点按 **Leave group**。查看 **Leave this group?** 提示，再选择 **Leave** 确认。
+打开 Group settings，点击 **Leave group**。查看 **Leave this group?** 提示，再选择 **Leave** 确认。
 
 > **删除群组前：** 如果群组里只剩你一人，Group settings 会显示 **Delete group**，取代 **Leave group**。删除后，对话及消息会从此设备中移除，且无法撤销。请先导出需要保留的内容。
 

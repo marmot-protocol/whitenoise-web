@@ -35,9 +35,9 @@
 
 ## 在 Windows 上解除安裝或重新安裝前
 
-> **在 Windows 上解除安裝或重新執行安裝程式前：** 兩種操作都會刪除這台電腦上的裝置保管庫、本機帳號金鑰、聊天和設定。Windows 將安裝程式資料夾 `%LOCALAPPDATA%\WhiteNoise` 和資料夾 `%LOCALAPPDATA%\whitenoise` 視為同一個資料夾，兩種操作都會清空它。之前用過可攜式 ZIP 也一樣。請先匯出每個本機帳號的身分，如有需要，也可備份設定，然後將備份儲存在其他資料夾中。
+> **在 Windows 上解除安裝或重新執行安裝程式前：** 兩種操作都會刪除這台電腦上的裝置保管庫、本機帳號金鑰、聊天和設定。Windows 將安裝程式資料夾 `%LOCALAPPDATA%\WhiteNoise` 和資料存放資料夾 `%LOCALAPPDATA%\whitenoise` 視為同一個資料夾，兩種操作都會清空它。之前用過可攜版 zip 也一樣。請先匯出每個本機帳號的身分，如有需要，也可備份設定，然後將備份儲存在其他資料夾中。
 
-在 Windows 上，請使用 White Noise 內建的更新程式，方式見[更新 White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date)。請勿通過重新執行安裝程式更新。
+在 Windows 上，請使用 White Noise 內建的更新程式，方式見[更新 White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date)。請勿透過重新執行安裝程式更新。
 
 ## 匯出本機身分
 
@@ -52,7 +52,7 @@
 
 請檢查你選擇的目的地已儲存完整的內容。請對每個本機帳號重複此操作；匯出目前使用的帳號並不會備份其他帳號。
 
-在 **Security actions** 下，**Reveal secret key (nsec)** 會先提供 **Reveal**，然後是 **Confirm reveal**，之後會出現 **Show/Hide** 和 **Copy**。只有在需要原始私鑰時才使用這項操作，並直接將私鑰儲存到可信的密碼管理器中。請勿擷圖、用聊天訊息傳送私鑰或使用在線金鑰轉換工具。
+在 **Security actions** 下，**Reveal secret key (nsec)** 會先提供 **Reveal**，然後是 **Confirm reveal**，之後會出現 **Show/Hide** 和 **Copy**。只有在需要原始私鑰時才使用這項操作，並直接將私鑰儲存到可信的密碼管理器中。請勿擷圖、用聊天訊息傳送私鑰或使用線上金鑰轉換工具。
 
 <figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="較早版本的控制項，包括修改保管庫密碼、匯出加密金鑰和顯示私鑰，介面中沒有顯示私鑰。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">較早版本的金鑰控制項。當前版本可在 Settings &gt; Account &amp; devices 下找到這些控制項。圖中沒有顯示私鑰。選擇圖片可放大。</figcaption></figure>
 
@@ -102,7 +102,7 @@ White Noise 無法顯示或匯出遠端簽署工具的身分私鑰。請在簽�
 
 如果知道當前的保管庫密碼，可在 **Settings > Account & devices > Device vault** 下變更。選擇 **Change vault password** 旁的 **Change...**，輸入當前密碼、新密碼，再確認新密碼，然後選擇 **Change password**。這不會變更先前匯出的金鑰或 `.wnbk` 檔案的密碼。
 
-> **登出前：** 退出後，此帳號的私人聯絡人備註和照片會從此裝置刪除。
+> **登出前：** 登出後，此帳號的私人聯絡人備註和照片會從此裝置刪除。
 
 在個人檔案中選擇 **Sign out** 會將此帳號的金鑰和聊天保留在裝置保管庫中，因此再次登入時無需輸入私鑰。如果使用遠端簽署工具，重新登入時需要再次連線簽署工具。
 
@@ -110,6 +110,6 @@ White Noise 無法顯示或匯出遠端簽署工具的身分私鑰。請在簽�
 
 清除時會詢問 **Sign out and wipe your profile?**，請選擇 **Sign out and wipe** 確認。如果希望在此裝置上保留該帳號的聊天，請選擇 **Sign out**。
 
-> **刪除保管庫前：** 在密碼介面刪除保管庫會重設資料，無法找回密碼。它會刪除此電腦的保管庫中的所有帳號及其存取權限、待傳送訊息、快取媒體和已儲存的貼紙與 GIF。`.wnbk` 備份無法還原這些內容。其他裝置、公開個人檔案和群組成員資格不會受影響。
+> **刪除保管庫前：** 在密碼介面刪除保管庫是會刪除資料的重設，而不是找回密碼。它會刪除此電腦的保管庫中的所有帳號及其存取權限、待傳送訊息、快取媒體和已儲存的貼紙與 GIF。`.wnbk` 備份無法還原這些內容。其他裝置、公開個人檔案和群組成員資格不會受影響。
 
 如果忘記密碼，**Forgot password?** 會說明可用選項。**Review local data deletion** 會列出刪除保管庫時移除的內容。**Keep vault** 會保留保管庫，**Delete vault** 則會刪除它。請勿為了排查密碼錯誤而刪除保管庫。重設前，請先保留現有的應用程式資料，並檢查單獨儲存的身分或簽署工具備份。請參閱[帳號存取問題](/docs/troubleshooting/access)，瞭解如何說明遇到的問題。

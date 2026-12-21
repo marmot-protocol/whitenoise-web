@@ -46,7 +46,7 @@
 - 在 **Quick reactions** 中可设置最多 16 个 **One-tap reactions**。
 - **Custom emoji** 可管理已上传的表情符号，并提供 **Browse emoji sets**。预览和导入表情包时，应用会联系图片服务器。
 - **GM button** 可设置 GM 按钮发送的内容。
-- **Folders** 可整理聊天并设置自动归档规则。请参阅[消息](/docs/using/messages/linux)。
+- **Folders** 可整理聊天并设置自动归类规则。请参阅[消息](/docs/using/messages/linux)。
 
 按 Enter 发送消息，按 Shift+Enter 换行。
 
@@ -57,7 +57,7 @@
 
 - **Language and formats** 提供 **Interface language**、**Time format** 和 **Date format**。应用界面支持英语、意大利语、德语、日语和韩语。
 - **Message translation** 下载约 2.5 GB 的内容后，可在此设备上翻译收到的消息。开启 **Enable local translation** 即表示你接受 Gemma 条款及禁止使用政策。此功能只在 AppImage 和 Flatpak 等原生 Linux 构建中提供。在 Windows 和便携版 tar 包中，页面会显示 **Message translation is available in native Linux builds.**。
-- 下载各自的模型后，**Speech to text** 和 **Read aloud** 都在设备上运行。参阅[照片、文件和语音消息](/docs/using/media/linux)。
+- **On this device** 提供 **Speech to text** 和 **Read aloud**。开启 **Speech to text** 后会出现 **Transcription model**，开启 **Read aloud** 后会出现 **Speech model**。在那里下载对应的模型后，这两项功能都会在你的设备上运行。参阅[照片、文件和语音消息](/docs/using/media/linux)。
 
 <a id="storage"></a>
 
@@ -79,7 +79,7 @@
 
 此页面还提供 **Link previews**、**Trusted link sites**、**Location maps**、**Open locations in**、**Open events in** 和 **Open git patches in**。参阅[隐私控件](/docs/using/privacy/linux)。
 
-在 **SOCKS5 proxy** 下开启 **Use a SOCKS5 proxy**，输入数字格式的 IP 地址和端口，选择 **Save**，再重启 White Noise。**Use username and password** 会将凭据保存在密钥库中。中继器名称由代理解析，检查媒体托管服务器时仍使用本地 DNS。外部浏览器和其他应用不会使用此设置。在 Windows 上，应用检查更新时也不使用代理。在 Linux 上，配置代理后，AppImage 会关闭更新检查。
+在 **SOCKS5 proxy** 下开启 **Use a SOCKS5 proxy**，输入数字格式的 IP 地址和端口，选择 **Save**，再重启 White Noise。**Use username and password** 会将凭据保存在保险库中。中继器名称由代理解析，检查媒体托管服务器时仍使用本地 DNS。外部浏览器和其他应用不会使用此设置。在 Windows 上，应用检查更新时也不使用代理。在 Linux 上，配置代理后，AppImage 会关闭更新检查。
 
 <a id="general--startup"></a>
 <a id="advanced-ai-agents-and-about"></a>

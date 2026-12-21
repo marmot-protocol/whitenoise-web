@@ -217,7 +217,7 @@
     },
     "get-started/install/linux": {
         "title": "安装并设置 White Noise",
-        "description": "在 Windows 或 Linux 上安装和更新 White Noise，创建设备密钥库，并添加新账号或已有账号。"
+        "description": "在 Windows 或 Linux 上安装和更新 White Noise，创建设备保险库，并添加新账号或已有账号。"
     },
     "get-started/first-message/linux": {
         "title": "发送消息",
@@ -229,6 +229,6 @@
     },
     "using/privacy/linux": {
         "title": "隐私控制",
-        "description": "在 Windows 或 Linux 上使用密钥库锁、链接和位置控件、通知预览、联系人屏蔽和代理设置，了解哪些文件不在加密范围内。"
+        "description": "在 Windows 或 Linux 上使用保险库锁、链接和位置控件、通知预览、联系人屏蔽和代理设置，了解哪些文件不在加密范围内。"
     }
 }

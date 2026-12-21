@@ -6,7 +6,7 @@
 
 ## 檢查你的設定
 
-開始第一次聊天前，Chats 會顯示簡短的核對清單。先檢查 **Connect to relays** 和 **Publish your key package**。用 **Check now** 重試連線到中繼站，用 **Check for a key package** 查找已有的金鑰套件。如果還沒有發布，請點一下 **Publish**。完成後，該行會顯示 **Key package published**。
+開始第一次聊天前，Chats 會顯示簡短的核對清單。先檢查 **Connect to relays** 和 **Publish your key package**。用 **Check now** 重試連線到中繼站，用 **Check for a key package** 查找已有的金鑰套件。如果還沒有發布，請選擇 **Publish**。完成後，該行會顯示 **Key package published**。
 
 如果你的帳號使用遠端簽署工具，請保持它開啟，並在那裡核准請求。即使中繼已連線，簽署工具中斷連線仍可能延誤操作。
 
@@ -20,7 +20,7 @@
 
 如果搜尋顯示 **This key has a typo.**，請逐一對照原公開金鑰的字元。也可以開啟對方的聯絡人頁面，選擇 **Start chat**。有關儲存聯絡人的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
 
-在使用公開金鑰開始聊天前，請通過可信渠道覈實公開金鑰。任何人都可以用你熟悉的姓名和照片發布個人檔案。
+在使用公開金鑰開始聊天前，請透過可信管道核實公開金鑰。任何人都可以用你熟悉的姓名和照片發布個人檔案。
 
 ## 建立群組
 
@@ -29,7 +29,7 @@
 3. 在 **Members** 中搜尋聯絡人，或貼上一個或多個公開金鑰，再選擇 **Add**。如果輸入的是 Nostr 位址，請選擇 **Look up**，並核對找到的人。
 4. 選擇 **Create group**。
 
-群組里至少還要有一位其他成員。有關管理方式，請參閱[群組](/docs/using/groups/linux)。
+群組裡至少還要有一位其他成員。有關管理方式，請參閱[群組](/docs/using/groups/linux)。
 
 如果建立失敗是因為對方沒有邀請金鑰，請讓對方開啟相容的用戶端，連線到中繼站並發布金鑰套件。
 
@@ -41,7 +41,7 @@
 
 預期結果：你的文字出現在對話中。本機顯示傳送成功，並不能證明對方已收到或讀過訊息。離線時編寫的訊息會留在此裝置的傳送佇列中，等待重新連線。刪除保管庫或移除帳號無法解決連線問題，只會捨棄仍在等待傳送的訊息。
 
-如果看到 **You can't send messages to someone you blocked.**，請覈實此人的身分。只有在你想還原私聊時才選擇 **Unblock**。遇到其他故障，請保留錯誤詳細資訊，參閱[訊息送達問題](/docs/troubleshooting/delivery)和[診斷](/docs/settings/linux/diagnostics)。
+如果看到 **You can't send messages to someone you blocked.**，請核實此人的身分。只有在你想恢復私訊時才選擇 **Unblock**。遇到其他故障，請保留錯誤詳細資訊，參閱[訊息送達問題](/docs/troubleshooting/delivery)和[診斷](/docs/settings/linux/diagnostics)。
 
 <figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入欄內有虛構的草稿「松鼠借走了會議議程」，還顯示了附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">較早版本中的一條虛構草稿。迴紋針用於新增附件，麥克風用於開始錄音。沒有傳送任何內容。選擇圖片可放大。</figcaption></figure>
 

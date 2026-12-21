@@ -26,7 +26,7 @@
 3. 点击 **Send**（发送）或按 Enter 键，即可停止并把录音作为 WAV 附件发送。
 4. 如果想改为丢弃，请点击 **Cancel**（取消）或按 Escape 键。
 
-选择 **Send** 后会立即发送录音，草稿中不会显示预览。如果 White Noise 无法打开麦克风，请在系统设置中检查输入设备和麦克风权限，再重试。在 Windows 上，请在设置的 **Privacy & security > Microphone**（隐私和安全性 > 麦克风，Windows 10 为 **Privacy > Microphone**）中确认 **Let desktop apps access your microphone**（允许桌面应用访问麦克风）已开启。
+选择 **Send** 后会立即发送录音，草稿中不会显示预览。如果 White Noise 无法打开麦克风，请在系统设置中检查输入设备和麦克风权限，再重试。在 Windows 上，请在设置的 **Privacy & security > Microphone**（隐私和安全性 > 麦克风；Windows 10 为 **Privacy > Microphone**，即隐私 > 麦克风）中确认 **Let desktop apps access your microphone**（允许桌面应用访问你的麦克风）已开启。
 
 ## 播放和预览附件
 
@@ -68,7 +68,7 @@ M4A 附件使用音频卡片及其 Transcribe 控件，包括其他客户端标�
 
 ## 如果文件没有到达或无法打开
 
-点按加载失败的图片或媒体重试提示条，可重新下载。对于标记为 **Failed** 的待发消息，请选择 **Retry**。再次发送之前，请检查连接并查看状态消息。
+点击加载失败的图片或媒体重试提示条，可重新下载。对于标记为 **Failed** 的待发消息，请选择 **Retry**。再次发送之前，请检查连接并查看状态消息。
 
 如果反复遇到下载问题，请参阅[诊断和本地日志](/docs/settings/linux/diagnostics)。请勿在公开的错误报告中包含私有附件或解密后的消息正文。
 

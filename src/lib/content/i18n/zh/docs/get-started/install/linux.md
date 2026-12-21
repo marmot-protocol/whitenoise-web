@@ -1,6 +1,6 @@
 # 安装并设置 White Noise
 
-White Noise 的桌面应用可在 Windows 和 Linux 上运行。Windows 提供安装程序和便携版 zip。Linux 提供适用于 x86-64 的 AppImage 和 Flatpak，以及适用于 x86-64 和 ARM64 的便携版 tar 包。请选择与你的系统匹配的软件包，然后创建一个受密码保护的设备密钥库，并添加 Nostr 账号。
+White Noise 在 Windows 和 Linux 上是同一款桌面应用。Windows 提供安装程序和便携版 zip。Linux 提供适用于 x86-64 的 AppImage 和 Flatpak，以及适用于 x86-64 和 ARM64 的便携版 tar 包。请选择与你的系统匹配的软件包，然后创建一个受密码保护的设备保险库，并添加 Nostr 账号。
 
 文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)）。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据，因此部分界面已有变化。编写本指南时未运行 Windows 软件包。跨客户端消息传递及完整恢复尚未验证。
 
@@ -14,7 +14,7 @@ White Noise 的桌面应用可在 Windows 和 Linux 上运行。Windows 提供�
 
 White Noise 需要运行 Windows 10 或更高版本的 64 位 x86-64 电脑。Windows 暂无适用于 ARM 处理器的软件包。
 
-> **卸载或重新运行安装程序前：** 卸载 White Noise 会删除此电脑上的设备密钥库、本地账号的密钥、聊天和设置。如果安装程序询问是否替换现有安装，确认后也会删除这些数据，即使先前使用的是便携版 zip。Windows 会把安装文件夹 `%LOCALAPPDATA%\WhiteNoise` 和数据文件夹 `%LOCALAPPDATA%\whitenoise` 视为同一个文件夹。请先[导出每个本地账号的加密身份](/docs/using/recovery/linux#export-a-local-identity)，如有需要，也可[备份设置](/docs/using/recovery/linux#create-a-settings-backup)。请将备份保存在其他位置。更新时，请使用 White Noise 内置的更新程序。
+> **卸载或重新运行安装程序前：** 卸载 White Noise 会删除此电脑上的设备保险库、本地账号的密钥、聊天和设置。如果安装程序询问是否替换现有安装，确认后也会删除这些数据，即使先前使用的是便携版 zip。Windows 会把安装文件夹 `%LOCALAPPDATA%\WhiteNoise` 和数据文件夹 `%LOCALAPPDATA%\whitenoise` 视为同一个文件夹。请先[导出每个本地账号的加密身份](/docs/using/recovery/linux#export-a-local-identity)，如有需要，也可[备份设置](/docs/using/recovery/linux#create-a-settings-backup)。请将备份保存在其他位置。更新时，请使用 White Noise 内置的更新程序。
 
 请选择以下任一软件包。
 
@@ -23,7 +23,7 @@ White Noise 需要运行 Windows 10 或更高版本的 64 位 x86-64 电脑。Wi
 
 Windows 软件包没有代码签名。打开时，Microsoft Defender SmartScreen 可能会显示 **Windows protected your PC**（Windows 已保护你的电脑）和未知发布者。请只从项目的 GitHub 发布页面下载。要用 PowerShell 检查文件，请运行 `Get-FileHash .\WhiteNoise-win-Setup.exe`（或改用 zip 文件名），然后将哈希值与 `SHA256SUMS.txt` 核对。接着选择 **More info**（更多信息），再选择 **Run anyway**（仍要运行）。
 
-两种软件包都会将设备密钥库、本地账号的密钥、消息、媒体和设置保存在 `%LOCALAPPDATA%\whitenoise`。便携版 zip 不会把数据保存在应用旁边。**Settings > Privacy & storage > Data folder** 会显示实际使用的文件夹。
+两种软件包都会将设备保险库、本地账号的密钥、消息、媒体和设置保存在 `%LOCALAPPDATA%\whitenoise`。便携版 zip 不会把数据保存在应用旁边。**Settings > Privacy & storage > Data folder** 会显示实际使用的文件夹。
 
 备份完成后，如果要移除 White Noise，请在 Windows 已安装的应用列表中卸载。若使用便携版 zip，请删除解压后的文件夹。你的数据仍会留在 `%LOCALAPPDATA%\whitenoise`，直到你自行删除。
 
@@ -54,7 +54,7 @@ flatpak run dev.ipf.whitenoise
 
 Flatpak 会把应用数据保存在 `~/.var/app/dev.ipf.whitenoise/` 下。**Launch at login**（登录时启动）设置在沙盒之外运行。
 
-### 便携式 tarball
+### 便携版 tar 包
 
 便携版 tar 包需要 glibc 2.39 或更高版本。x86-64 下载以 `-linux-amd64.tar.gz` 结尾的文件，ARM64 下载以 `-linux-arm64.tar.gz` 结尾的文件。ARM64 用户请选用对应的 tar 包。x86-64 AppImage 或 Flatpak 无法用于 ARM64。此版本没有 32 位 Linux 软件包，也不保证与 musl/Alpine 兼容。
 
@@ -75,7 +75,7 @@ White Noise 的更新方式取决于软件包。
 
 ## 创建设备保险库
 
-> **继续前请注意：** White Noise 无法重置该密码来解锁已有的密钥库。请将密码保存在安全的地方。如果忘记密码，要继续在此设备上使用应用，只能删除密钥库。这样会删除其中的密钥、聊天和待发送消息。备份设置也无法恢复这些内容。
+> **继续前请注意：** White Noise 无法重置该密码来解锁已有的保险库。请将密码保存在安全的地方。如果忘记密码，要继续在此设备上使用应用，只能删除保险库。这样会删除其中的密钥、聊天和待发送消息。备份设置也无法恢复这些内容。
 
 1. 打开 White Noise。刚安装的应用会显示 **First, protect your saved keys.**，请选择 **Continue**。
 2. 在 **Choose a vault password** 下输入一个专用密码，然后选择 **Continue**。
@@ -83,21 +83,21 @@ White Noise 的更新方式取决于软件包。
 
 密码强度检查在离线状态下进行，不要求混用特定字符类型。如果提示密码太弱，请换一个更长的密码，例如拼接几个互不相关的词，或使用密码管理器生成的密码。选择 **Use this password anyway** 会保留弱密码。
 
-此后每次启动，应用都会先询问这个密码，再打开密钥库。密钥库密码与你的 Nostr 私钥及导出备份时设置的密码各自独立。
+此后每次启动，应用都会先询问这个密码，再打开保险库。保险库密码与你的 Nostr 私钥及导出备份时设置的密码各自独立。
 
-<figure><a href="/docs/linux/vault-setup.svg"><img src="/docs/linux/vault-setup.svg" alt="较早版本的密钥库密码设置，两个密码栏均为空。" loading="lazy" width="990" height="625" /></a><figcaption class="type-small">较早版本的密钥库设置在同一界面显示两个密码栏。当前版本会先要求输入密码，然后再确认。部分设置文件未加密，详情参阅<a href="/docs/using/privacy/linux#understand-what-is-stored-locally">隐私指南</a>。选择图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/vault-setup.svg"><img src="/docs/linux/vault-setup.svg" alt="较早版本的保险库密码设置，两个密码栏均为空。" loading="lazy" width="990" height="625" /></a><figcaption class="type-small">较早版本的保险库设置在同一界面显示两个密码栏。当前版本会先要求输入密码，然后再确认。部分设置文件未加密，详情参阅<a href="/docs/using/privacy/linux#understand-what-is-stored-locally">隐私指南</a>。选择图片可放大。</figcaption></figure>
 
 ## 添加账号
 
-设置密钥库后，White Noise 会请你选择账号。
+设置保险库后，White Noise 会请你选择账号。
 
 - **Create an account** 会创建一个新的 Nostr 身份，与原先使用的账号相互独立。随后，White Noise 会显示 **Review your public profile**，其中已有初始名称和图片。如有需要，请更改 **DISPLAY NAME**，然后选择 **Create and publish**。你的名称和图片链接会发给公共 Nostr 中继器，图片则会上传到界面上所示的公共图片服务器。聊天内容不会发布。日后可以参阅[你的个人资料](/docs/using/profiles/linux)来编辑。
 - **Use an existing account** 会打开登录方式列表。
-  - **Import a secret key (nsec)** 会把已有的私钥保存在此设备的密钥库中。粘贴 `nsec1...` 格式的值，再选择 **Continue**。`npub` 是公钥，不能用于登录。
+  - **Import a secret key (nsec)** 会把已有的私钥保存在此设备的保险库中。粘贴 `nsec1...` 格式的值，再选择 **Continue**。`npub` 是公钥，不能用于登录。
   - **Connect with a bunker link** 接受你的 NIP-46 远程签名器提供的 `bunker://` 链接。选择 **Continue**，保持签名器打开，并在其中批准请求。
   - **Pair with a remote signer** 会要求输入签名器使用的中继器，例如 `wss://...`。选择 **Create pairing link**，再用签名器扫描显示的二维码，或用 **Copy pairing link** 复制 `nostrconnect://` 链接。在签名器中批准连接及签名请求。
 
-本地账号将私钥保存在此设备的加密密钥库中。使用远程签名器的账号会把身份私钥保存在签名器中，White Noise 则在密钥库中保存客户端会话密钥和设备本地密钥。此设备无法显示或导出远程签名器的密钥。请在签名器中单独备份。
+本地账号将私钥保存在此设备的加密保险库中。使用远程签名器的账号会把身份私钥保存在签名器中，White Noise 则在保险库中保存客户端会话密钥和设备本地密钥。此设备无法显示或导出远程签名器的密钥。请在签名器中单独备份。
 
 账号界面上的 **Import settings backup** 只恢复设置，无法恢复账号、私钥或聊天。若要使用加密的 `ncryptsec` 身份备份，请在移除旧安装前阅读[备份并恢复你的账号](/docs/using/recovery/linux)。
 

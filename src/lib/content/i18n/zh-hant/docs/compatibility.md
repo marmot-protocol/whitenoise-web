@@ -1,6 +1,6 @@
 # 相容性
 
-這裡列出了用於核對指南的版本和原始碼。其他指南會鏈接到本頁的版本說明。要獲取手機應用程式，請前往[下載](/download)。有關 Windows 和 Linux 套件，請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
+這裡列出了用於核對指南的版本和原始碼。其他指南會連結到本頁的版本說明。要取得手機應用程式，請前往[下載](/download)。有關 Windows 和 Linux 套件，請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
 
 ## 平台基準
 
@@ -10,7 +10,7 @@
 
 - App Store 版本：2026.11.16，於 2026 年 11 月 18 日發布。App Store 頁面不會顯示組建編號。最新的 2026.11.16 標籤是組建 52，`v2026.11.16-build.52`。
 - 已審查的原始碼：版本 2026.11.16，組建 52，提交 `c2ee45e980f71f175abba1948022163a9bc11cf1`，於 2026 年 11 月 17 日核對。在組建 52 標籤之後，它新增了一項針對置頂對話捲動的修正以及測試變更；這些都不會改變指南內容。
-- 目前組建的圖片：訊息輸入框、自訂表情符號、貼圖、聽寫控制項、外觀、數據使用和診斷畫面，擷取自該原始碼未經修改的本機 Debug-Production 組建。它們顯示的是合成的個人檔案和虛構的單一成員群組，並非個人對話。
+- 目前組建的圖片：訊息輸入框、自訂表情符號、貼圖、聽寫控制項、外觀、資料使用和診斷畫面，擷取自該原始碼未經修改的本機 Debug-Production 組建。它們顯示的是合成的個人檔案和虛構的單一成員群組，並非個人對話。
 - 較早的圖片：其他部分畫面使用版本 2026.11.10 (48)，原始碼為 `9e8e60372b2cbedfd77062342b9bc6c3821b55a7`。較舊的 **下載儲存空間** 圖片已標示為歷史資料：該畫面已從審查的原始碼中移除。每張擷圖在圖片清單中都保留各自的原始碼和組建資訊。
 - 擷取環境：iPhone 17，iOS 27.2 模擬器，時間為 2026 年 11 月 17 日。這些並非 App Store 的二進位檔，也不是實體 iPhone 的擷圖。按住聽寫需要 iOS 26 或更新版本以及支援的語音模型；應用程式本身仍支援 iOS 18。
 - 缺少的檢查：即時語音轉寫、實體裝置和 App Store 組建測試、跨裝置訊息送達、推播通知、復原和管理。擷取期間，通知和診斷分享是關閉的。合成的個人檔案和單一成員群組仍留在本機的正式版應用程式中；清理尚未經過驗證。先前已安裝的預備環境版應用程式則未動過。其餘的圖片涵蓋範圍記錄在 [issue14](https://github.com/marmot-protocol/whitenoise-web/issues/14)。
@@ -29,13 +29,13 @@
 
 ### Linux 和 Windows
 
-桌面應用程式支援 Windows 10 或更高版本以及 Linux。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供適用於 x86-64 的 Windows 安裝程式和可攜式 ZIP、適用於 x86-64 的 AppImage 和 Flatpak，以及適用於 x86-64 和 ARM64 的可攜式 tarball。可攜式 tarball 需要 glibc 2.39 或更高版本。請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
+桌面應用程式支援 Windows 10 或更高版本以及 Linux。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供適用於 x86-64 的 Windows 安裝程式和可攜版 zip、適用於 x86-64 的 AppImage 和 Flatpak，以及適用於 x86-64 和 ARM64 的可攜版 tar 封存檔。可攜版 tar 封存檔需要 glibc 2.39 或更高版本。請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
 
 - 最新穩定版：`v2026.11.27-build.2`，於 2026 年 11 月 27 日發布。
 - 核對使用的原始碼：發布提交 `084ac37092f613167f255546fb26e331540aeb98`。
-- 擷圖來源：較早的 `v2026.10.6-build.1` 版本，組建 `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`。我們核對了 x86-64 可攜式 tarball的總和檢查碼，用 SDL 的虛擬影片驅動啟動並瀏覽了應用程式，使用模擬帳號，並關閉網路。圖說標出了與當前版本的差別。
-- Windows 核對依據：發布檔案清單、`SHA256SUMS.txt`、無程式碼簽章的安裝程式檔頭和可攜式 ZIP 的檔案清單。安裝位置、資料夾、更新和解除安裝行為以應用程式原始碼及其 Velopack 1.2.158 更新程式為準。
-- 尚未驗證：執行任一 Windows 套件、安裝 AppImage 和 Flatpak、遠端簽署工具、連結裝置、完整還原、桌面通知集成、跨用戶端訊息送達。
+- 擷圖來源：較早的 `v2026.10.6-build.1` 版本，組建 `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`。我們核對了 x86-64 可攜版 tar 封存檔的總和檢查碼，用 SDL 的虛擬視訊驅動程式啟動並瀏覽了應用程式，使用模擬帳號，並關閉網路。圖說標出了與當前版本的差別。
+- Windows 核對依據：發布檔案清單、`SHA256SUMS.txt`、無程式碼簽章的安裝程式檔頭和可攜版 zip 的檔案清單。安裝位置、資料存放資料夾、更新和解除安裝行為以應用程式原始碼及其 Velopack 1.2.158 更新程式為準。
+- 尚未驗證：執行任一 Windows 套件、安裝 AppImage 和 Flatpak、遠端簽署工具、連結裝置、完整還原、桌面通知整合、跨用戶端訊息送達。
 
 ### 代理程式連接器電腦
 

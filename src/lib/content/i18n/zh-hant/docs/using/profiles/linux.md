@@ -4,7 +4,7 @@
 
 文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
-> 你的個人檔案詳情和照片都是公開的。個人檔案照片會上傳到公開的 Blossom 圖片伺服器，與聊天中的加密附件分開。請只發布你願意讓別人看到的資訊。
+> 你的個人檔案詳情和照片都是公開的。個人檔案照片會上傳到公開的 Blossom 圖片伺服器，不像聊天附件那樣經過加密。請只發布你願意讓別人看到的資訊。
 
 ## 編輯你的詳細資料
 
@@ -18,13 +18,13 @@
 
 可以按 Tab 在欄位之間移動。選擇 **Cancel text edit** 會捨棄文字草稿，不會發布。
 
-<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="較早版本的虛構個人檔案 Tame Badger，顯示 Edit profile 和公開金鑰二維碼。" loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">較早版本的虛構離線帳號，展示如何編輯個人檔案和分享公開金鑰。圖中沒有演示資料發布。選擇圖片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="較早版本的虛構個人檔案 Tame Badger，顯示 Edit profile 和公開金鑰 QR 碼。" loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">較早版本的虛構離線帳號，展示如何編輯個人檔案和分享公開金鑰。圖中沒有演示資料發布。選擇圖片可放大。</figcaption></figure>
 
 ## 變更你的圖片
 
-> **變更照片前：** 一旦選中新的照片，應用程式會立即上傳並發布，無需提交文字表單。**Cancel text edit** 無法復原上傳。
+> **變更照片前：** 一旦選中新的照片，應用程式會立即上傳並發布，與文字表單分開處理。**Cancel text edit** 無法復原上傳。
 
-編輯個人檔案時，點一下 **Change picture** 或個人檔案頭像，然後從電腦中選擇圖片。等待 **Uploading and publishing your picture…** 完成。
+編輯個人檔案時，點選 **Change picture** 或個人檔案頭像，然後從電腦中選擇圖片。等待 **Uploading and publishing your picture…** 完成。
 
 如果檔案無法讀取或解碼，請選擇另一張圖片。即使你已變更，已發布圖片的副本仍可能留在其他伺服器上。
 

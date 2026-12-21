@@ -21,7 +21,7 @@
 
 ## 開啟群組設定或成員清單
 
-點一下對話名稱、頭像或標題欄中的設定控制項，即可開啟 **Group settings**。點一下獨立的 **Members** 控制項可開啟成員清單。Group settings 中的 **Group relays** 會顯示群組使用的中繼站。
+點選對話名稱、頭像或標題列中的設定控制項，即可開啟 **Group settings**。點選獨立的 **Members** 控制項可開啟成員清單。Group settings 中的 **Group relays** 會顯示群組使用的中繼站。
 
 成員可以查看群組名稱、描述、照片和閱後即焚計時器。只有管理員能看到用於變更群組詳情、管理成員及管理員權限的控制項。
 
@@ -67,15 +67,15 @@
 
 > 離開後你就不會再收到新訊息。若要重新加入，需要新的邀請。如果需要由其他人管理群組，請在離開或卸任之前先將對方升為管理員。
 
-開啟 Group settings，點一下 **Leave group**。查看 **Leave this group?** 提示，再選擇 **Leave** 確認。
+開啟 Group settings，點選 **Leave group**。查看 **Leave this group?** 提示，再選擇 **Leave** 確認。
 
-> **刪除群組前：** 如果群組里只剩你一人，Group settings 會顯示 **Delete group**，取代 **Leave group**。刪除後，對話及訊息會從此裝置中移除，且無法復原。請先匯出需要保留的內容。
+> **刪除群組前：** 如果群組裡只剩你一人，Group settings 會顯示 **Delete group**，取代 **Leave group**。刪除後，對話及訊息會從此裝置中移除，且無法復原。請先匯出需要保留的內容。
 
 要刪除群組，請選擇 **Delete group**，查看 **Delete this group?** 提示，然後選擇 **Delete**。
 
 ## 儲存對話記錄
 
-在 Group settings 中，**Export chat** 提供 **HTML** 和 **Markdown** 兩種格式。應用程式會將已加載的歷史記錄匯出為可以閱讀的檔案，無法將該檔案用作還原帳號的備份。請在[訊息](/docs/using/messages/linux#export-a-conversation)中查看匯出前的警告和操作步驟。
+在 Group settings 中，**Export chat** 提供 **HTML** 和 **Markdown** 兩種格式。應用程式會將已載入的歷史記錄匯出為可以閱讀的檔案，無法將該檔案用作還原帳號的備份。請在[訊息](/docs/using/messages/linux#export-a-conversation)中查看匯出前的警告和操作步驟。
 
 ## 相關內容
 

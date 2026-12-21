@@ -1,6 +1,6 @@
 # 聯絡人
 
-導航欄中的 **People** 會列出你的聯絡人。你可以從這裡開啟與某人的聊天，也可以在用戶端之間遷移聯絡人清單。
+導覽列中的 **People** 會列出你的聯絡人。你可以從這裡開啟與某人的聊天，也可以在用戶端之間遷移聯絡人清單。
 
 文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
@@ -24,7 +24,7 @@
 
 ## 新增私人備註和照片
 
-> **登出前：** 退出帳號時，私人備註和照片會從此裝置刪除。設定備份不包含這些內容。
+> **登出前：** 登出帳號時，私人備註和照片會從此裝置刪除。設定備份不包含這些內容。
 
 1. 開啟此聯絡人，找到 **PRIVATE NOTE AND PHOTO**。
 2. 選擇 **Edit private note and photo**。
@@ -35,7 +35,7 @@
 
 ## 複製或顯示聯絡人的公鑰
 
-在 **IDENTITY** 下點一下 `npub` 旁的 **Copy**，或讓對方掃描顯示的二維碼。若要分享你自己的帳號，請開啟[你的個人檔案](/docs/using/profiles/linux#share-your-public-key)。
+在 **IDENTITY** 下點選 `npub` 旁的 **Copy**，或讓對方掃描顯示的 QR 碼。若要分享你自己的帳號，請開啟[你的個人檔案](/docs/using/profiles/linux#share-your-public-key)。
 
 ## 匯出聯絡人
 
@@ -53,13 +53,13 @@
 
 > 匯入會透過追蹤操作，將人員新增到你的 Nostr 聯絡人清單。你已發布的聯絡人清單不是私人通訊錄。對於新加入的記錄，暱稱和封鎖狀態會在本機還原。
 
-1. 開啟 **People**，然後點一下欄底部的 **Import contacts**。
+1. 開啟 **People**，然後點選欄底部的 **Import contacts**。
 2. 選擇聯絡人的 `.csv` 或 `.json` 匯出檔。
 3. 等待介面顯示 **Contacts imported:**，以及新增、跳過和失敗的數量。
 
-現有聯絡人和重複的公開金鑰會被跳過，並保持原樣。應用程式會從 Nostr 獲取聯絡人的公開名稱，匯入的名稱不會替換它。
+現有聯絡人和重複的公開金鑰會被跳過，並保持原樣。應用程式會從 Nostr 取得聯絡人的公開名稱，匯入的名稱不會替換它。
 
-請以 White Noise 桌面應用程式匯出的檔案為格式範例。CSV 檔案的標頭必須為 `name,npub,nickname,blocked`，其中 blocked 列填入 `true` 或 `false`。JSON 檔案必須是由記錄組成的數組，每條記錄必須正好包含 `name`、`npub`、`nickname`（字元串）和 `blocked`（布林值）。每個公開金鑰都必須是有效的 `npub`。
+請以 White Noise 桌面應用程式匯出的檔案為格式範例。CSV 檔案的標頭必須為 `name,npub,nickname,blocked`，其中 blocked 欄填入 `true` 或 `false`。JSON 檔案必須是由記錄組成的陣列，每條記錄必須正好包含 `name`、`npub`、`nickname`（字串）和 `blocked`（布林值）。每個公開金鑰都必須是有效的 `npub`。
 
 如果匯入失敗，請修正提示所指的記錄後重試。遇到中繼站錯誤時，請先參閱 [Linux 和 Windows 設定](/docs/settings/linux#connection)中的 **Settings > Connection**，再重試。已新增的聯絡人會自動跳過。
 

@@ -64,7 +64,7 @@
 > 导出的 HTML 和 Markdown 文件不会被 White Noise 加密。它们会暴露对话文字和标识符，HTML 还可以嵌入图片。任何能打开该文件的人都可以阅读它。请谨慎选择保存位置和接收者。
 
 1. 打开对话，并加载你需要的那一部分历史记录。
-2. 点按对话名称或标题栏的设置控件，打开 **Group settings**。如果是私聊，则打开 **Chat details**。
+2. 点击对话名称或标题栏的设置控件，打开 **Group settings**。如果是私聊，则打开 **Chat details**。
 3. 在 **Export chat**（导出聊天）下，选择 **HTML** 或 **Markdown**。你也可以右键点击聊天列表中的对应行，并选择 **Export as HTML**（导出为 HTML）或 **Export as Markdown**（导出为 Markdown）。
 4. 等待准备完成，然后在保存对话框中选择保存位置。
 

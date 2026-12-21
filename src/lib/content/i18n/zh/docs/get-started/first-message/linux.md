@@ -6,7 +6,7 @@
 
 ## 检查你的设置
 
-开始第一次聊天前，Chats 会显示简短的核对清单。先检查 **Connect to relays** 和 **Publish your key package**。用 **Check now** 重试连接中继器，用 **Check for a key package** 查找已有的密钥包。如果还没有发布，请点按 **Publish**。完成后，该行会显示 **Key package published**。
+开始第一次聊天前，Chats 会显示简短的核对清单。先检查 **Connect to relays** 和 **Publish your key package**。用 **Check now** 重试连接中继器，用 **Check for a key package** 查找已有的密钥包。如果还没有发布，请选择 **Publish**。完成后，该行会显示 **Key package published**。
 
 如果你的账号使用远程签名器，请保持它处于打开状态，并在其中批准请求。即使已连接中继器，签名器断开也可能延迟操作。
 
@@ -39,7 +39,7 @@
 2. 在 **Send a message...**（发送消息）中输入内容。
 3. 按 **Enter** 发送。按 **Shift+Enter** 换行。
 
-预期结果：你的文字出现在对话中。本地显示发送成功，并不能证明对方已收到或读过消息。离线时编写的消息会留在此设备的发送队列中，等待重新连接。删除密钥库或移除账号无法解决连接问题，只会丢弃仍在等待发送的消息。
+预期结果：你的文字出现在对话中。本地显示发送成功，并不能证明对方已收到或读过消息。离线时编写的消息会留在此设备的发送队列中，等待重新连接。删除保险库或移除账号无法解决连接问题，只会丢弃仍在等待发送的消息。
 
 如果看到 **You can't send messages to someone you blocked.**，请核实此人的身份。只有在你想恢复私聊时才选择 **Unblock**。遇到其他故障，请保留错误详情，参阅[消息送达问题](/docs/troubleshooting/delivery)和[诊断](/docs/settings/linux/diagnostics)。
 
