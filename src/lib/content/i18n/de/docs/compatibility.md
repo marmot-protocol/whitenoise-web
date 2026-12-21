@@ -1,6 +1,6 @@
 # Kompatibilität
 
-Diese Seite listet die Release- und Quellstände auf, gegen die diese Anleitungen geprüft wurden. Andere Anleitungen verweisen hierher, damit die Versionsangaben an einer Stelle stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Linux-Paketen siehe [White Noise installieren und einrichten](/docs/get-started/install/linux). Für die Mac-App siehe [macOS](/docs/get-started/install/macos).
+Diese Seite listet die Release- und Quellstände auf, gegen die diese Anleitungen geprüft wurden. Andere Anleitungen verweisen hierher, damit die Versionsangaben an einer Stelle stehen. Downloads für iPhone, Android und Mac findest du unter [Download](/download). Für Linux-Pakete und die Mac-App gibt es außerdem Einrichtungsanleitungen: [Linux](/docs/get-started/install/linux) und [macOS](/docs/get-started/install/macos).
 
 ## Prüfstände der Plattformen
 
@@ -39,11 +39,11 @@ Die Steuerung für neue Chats unterscheidet sich zwischen diesen Ständen. Der v
 
 ### macOS
 
-Du brauchst einen Mac mit Apple-Chip und macOS 15.6 oder neuer. Ein öffentlicher Download steht noch aus. Baue die App aus dem [Quellcode](https://github.com/marmot-protocol/whitenoise-mac), wie in [White Noise installieren und einrichten](/docs/get-started/install/macos) beschrieben.
+Du brauchst einen Mac mit Apple-Chip und macOS 15.6 oder neuer. Lade das mit einer Developer-ID notarisierte Disk-Image (`White-Noise-macOS-arm64.dmg`) über [Download](/download) oder [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) herunter oder baue die App aus dem [Quellcode-Repository](https://github.com/marmot-protocol/whitenoise-mac); siehe [White Noise installieren und einrichten](/docs/get-started/install/macos).
 
-- Geprüfter Quellstand: Version 2026.12.18, Build 33, Commit `7add87eeaed2ef90578428bcef78194185271e70`, geprüft am 20. Dezember 2026.
-- Nachweis: Der Quellcode wurde geprüft. Für diese Anleitungen wurde die App weder gebaut noch ausgeführt. Die macOS-Anleitungen enthalten keine Bildschirmfotos.
-- Ausstehende Prüfungen: App-Ausführung, Nachrichtenzustellung, Mitteilungen, Geräteverknüpfung und Wiederherstellung.
+- Release: `v2026.12.21`, Build 34, Commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, geprüft am 21. Dezember 2026. Direkte DMG-Builds enthalten automatische Updates über Sparkle 2 (**White Noise > Nach Updates suchen …**).
+- Belege: Quellcode-Prüfung von `v2026.12.21` (Build 34). Die macOS-Anleitungen haben noch keine Screenshots.
+- Fehlende Prüfungen: vollständige Ende-zu-Ende-Nachrichtenzustellung, Benachrichtigungen, Geräteverknüpfung und Wiederherstellung.
 
 ### Computer für den Agent-Connector
 
@@ -52,7 +52,7 @@ Die aktuelle Einrichtungsanleitung auf der Website nennt Mac und Linux. Ob Windo
 ## Was das bedeutet
 
 - Die Anleitungen für iOS und Android beruhen auf den oben genannten geprüften Quellständen. Die iOS-Screenshots stammen aus zwei getrennt gekennzeichneten lokalen Builds. Wenn ein Bedienelement abweicht, vergleiche deine App-Version mit dem Stand ihrer Plattform und aktualisiere die App, sobald ein neueres Release verfügbar ist.
-- Die macOS-Anleitungen beziehen sich auf den oben genannten Quellstand. Ein öffentlicher Mac-Build stand zum Vergleich nicht zur Verfügung.
+- Die macOS-Anleitungen beruhen auf dem oben genannten geprüften Release. Wenn ein Bedienelement abweicht, vergleiche deine App-Version mit dem macOS-Stand und wähle **White Noise > Nach Updates suchen …** (oder installiere das neueste DMG von GitHub Releases).
 - Die Linux-Anleitungen beruhen auf dem oben genannten geprüften Quellstand, der neuere Bedienelemente enthalten kann als das öffentliche Release. Die Linux-App verwendet einen passwortverschlüsselten Tresor und hat ein eigenes Backup-Verfahren; die Anleitungen zur Wiederherstellung auf dem Handy gelten nicht für diesen Tresor.
 - Die Screenshots von Geräten verwenden synthetische Testdaten und zeigen, wie du dich durch die App bewegst. Die Nachrichtenzustellung zwischen echten Geräten lag außerhalb ihres Umfangs. Zusätzliche App-Illustrationen verwenden die im Android-Projekt eingecheckten UI-Referenzbilder im geprüften Quellstand. Sie veranschaulichen Bedienelemente, ohne zu behaupten, dass diese Funktionen auf einem Gerät gelaufen sind.
 - Die Anleitungen wurden gegen diese Quellen geprüft und wurden bei keinem Release durchgängig von Anfang bis Ende getestet.

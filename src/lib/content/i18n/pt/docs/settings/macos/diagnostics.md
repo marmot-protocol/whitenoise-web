@@ -41,7 +41,7 @@ Os logs podem incluir identificadores de grupos e mensagens. Revise o arquivo ex
 
 ## Outras ferramentas
 
-Com **Modo de desenvolvedor** ativado, **Ferramentas de desenvolvedor** também mostra onde o White Noise guarda dados neste Mac, com **Mostrar no Finder**, e as páginas **Pacotes de chaves** e **Grupos em quarentena**. Um grupo entra em quarentena quando o White Noise não consegue carregar com segurança o estado de criptografia guardado neste Mac. **Tentar recuperação novamente** tenta de novo sem apagar o histórico ou entrar novamente no grupo.
+Com **Modo de desenvolvedor** ativado, **Ferramentas de desenvolvedor** também mostra onde o White Noise guarda dados neste Mac, com **Mostrar no Finder**, e as páginas **Pacotes de chaves** e **Grupos em quarentena**. **Pacotes de chaves** mostra os pacotes de chaves ativos em **Atual neste Mac**, **Outros KeyPackages nos relays** (identificados como **Quanticamente seguro** ou **Clássico**) e **Histórico de eventos dos relays**, com **Atualizar** para consultar seus relays. Um grupo entra em quarentena quando o White Noise não consegue carregar com segurança o estado de criptografia guardado neste Mac. **Tentar recuperação novamente** tenta de novo sem apagar o histórico ou entrar novamente no grupo.
 
 ## Relatar um problema
 

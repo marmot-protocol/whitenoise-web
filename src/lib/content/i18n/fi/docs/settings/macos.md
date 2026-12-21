@@ -29,13 +29,13 @@ Ensimmäinen sivuryhmä koskee tiliäsi. Siihen kuuluvat **Profiili**, **Profiil
 
 **Pikareaktiot** määrittää viestin toimintojen yhteydessä näkyvät emojit. Vaihda reaktio napsauttamalla sitä tai siirrä sitä napsauttamalla ctrl-näppäin painettuna. **Palauta oletukset** palauttaa alkuperäiset reaktiot.
 
-## Käännös
+### Käännös
 
 Valitse kohdassa **Yleiset > Käännös** kieli kentästä **Kohdekieli**. **Sama kuin sovelluksen kieli** noudattaa **Kieli**-asetustasi.
 
 Käännä saapunut viesti valitsemalla sen valikosta **Käännä**. Apple Translation kääntää viestin tällä Macilla ja lataa tarvittavan kielen ensimmäisellä käyttökerralla. Jos käännöstoiminto ei ole käytettävissä Macillasi, siitä kerrotaan tässä kohdassa.
 
-## Sanelu
+### Sanelu
 
 macOS 26:ssa ja uudemmissa versioissa **Yleiset** sisältää myös kohdan **Sanelu**. Ota **Sanele viestejä** käyttöön, napsauta viestikentän aaltomuotopainiketta ja puhu. Sanasi tulevat kenttään, jossa voit tarkistaa ne ennen lähettämistä. macOS muuntaa puheen tekstiksi tällä Macilla ja lataa puhemallin Applelta. Ääntä ei tallenneta eikä lähetetä. Jos kohdassa **Puhemalli** näkyy **Lataa**, valitse se ensin.
 
@@ -66,6 +66,8 @@ Valitse kohdassa **Connectorit** **Esikatsele kehotetta**, niin voit lukea asenn
 
 Ota **Kehittäjätila** käyttöön, jos tarvitset vianetsintätyökaluja, kuten tarkastuslokien vientiä tai sivuja **Avainpaketit** ja **Karanteenissa olevat ryhmät**. Katso [macOS:n diagnostiikka ja paikalliset lokit](/docs/settings/macos/diagnostics#other-tools).
 
-## Version tarkistaminen
+## Version tarkistaminen ja päivitykset
 
 Versio näkyy asetusten sivupalkin alaosassa tekstin **White Noise ·** perässä. Koontinumero näkyy sulkeissa. Ilmoita molemmat, kun ilmoitat ongelmasta.
+
+Suorat DMG-koontiversiot tarkistavat päivitykset automaattisesti Sparkle 2:n kautta, ja sovellusvalikossa on **White Noise > Tarkista päivitykset…**. Lähdekoodista kootuissa versioissa tätä valikkokohtaa ei ole.

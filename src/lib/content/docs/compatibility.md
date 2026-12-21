@@ -1,6 +1,6 @@
 # Compatibility
 
-This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. For mobile apps, go to [Download](/download). Linux packages and the Mac app each have a setup guide: [Linux](/docs/get-started/install/linux) and [macOS](/docs/get-started/install/macos).
+This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. For iPhone, Android and Mac downloads, go to [Download](/download). Linux packages and the Mac app also have setup guides: [Linux](/docs/get-started/install/linux) and [macOS](/docs/get-started/install/macos).
 
 ## Platform baselines
 
@@ -39,11 +39,11 @@ New-chat controls differ between these baselines. The released build opens an ad
 
 ### macOS
 
-Requires macOS 15.6 or newer on a Mac with Apple silicon. There is no public download yet. To use the app now, build it from the [source repository](https://github.com/marmot-protocol/whitenoise-mac); see [Install and set up White Noise](/docs/get-started/install/macos).
+Requires macOS 15.6 or newer on a Mac with Apple silicon. Get the Developer ID notarized disk image (`White-Noise-macOS-arm64.dmg`) from [Download](/download) or [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), or build it from the [source repository](https://github.com/marmot-protocol/whitenoise-mac); see [Install and set up White Noise](/docs/get-started/install/macos).
 
-- Reviewed source: version 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, checked on December 20, 2026.
-- Evidence: source review only. The app was not built or run for these guides, and the macOS guides have no screenshots.
-- Missing checks: running the app, message delivery, notifications, device linking and recovery.
+- Release: `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, checked on December 21, 2026. Direct DMG builds include automatic updates via Sparkle 2 (**White Noise > Check for Updates…**).
+- Evidence: source review of `v2026.12.21` (build 34). The macOS guides do not have screenshots yet.
+- Missing checks: full end-to-end message delivery, notifications, device linking and recovery.
 
 ### Agent connector computer
 
@@ -52,7 +52,7 @@ The current website setup guide lists Mac and Linux. Windows support is unknown.
 ## What this means
 
 - iOS and Android instructions use the reviewed sources above. iOS screenshots span two separately identified local builds. If a control differs, compare your app version with its platform baseline and update the app when a newer release is available.
-- macOS instructions use the reviewed source above. No public Mac build was available to compare them with.
+- macOS instructions use the reviewed release above. If a control differs, compare your app version with the macOS baseline and choose **White Noise > Check for Updates…** (or install the latest DMG from GitHub Releases).
 - Linux instructions use the reviewed source above, which may include controls newer than the public release. The Linux app uses a password-encrypted vault and has its own backup procedure; phone recovery instructions do not apply to that vault.
 - Device screenshots use synthetic test data and show how to move through the app. Message delivery between real devices was outside their scope. Additional app illustrations use the Android project’s checked-in UI reference renders at the reviewed source. They illustrate controls without claiming that those features ran on a device.
 - The guides were checked against these sources and remain untested end to end on each release.

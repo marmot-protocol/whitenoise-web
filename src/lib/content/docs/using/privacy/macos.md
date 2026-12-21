@@ -18,7 +18,7 @@ Some content loads from servers outside your chats, and loading it reveals your 
 
 - **Automatically load remote GIFs**: when on, opening a conversation can tell GIPHY your IP address and which GIF was requested. When off, received GIFs load only when you click them.
 - **Automatically load stickers**: when on, opening a conversation can tell a sticker pack's server your IP address and which sticker was requested. When off, stickers from packs you haven't installed load only when you click them.
-- **Show link previews**: shows the title and image of links in chats, and the Nostr posts they point to. Loading a preview tells your IP address to the linked website, the sites hosting its images, and the relays and lookup services a post is fetched from.
+- **Show link previews**: shows the title and image of links in chats, and the Nostr posts they point to. Loading a preview tells your IP address to the linked website, the sites hosting its images, and the relays and lookup services a post is fetched from. Fetched previews are cached encrypted on this Mac and evicted along with shared media caches when you sign out, unlink or remove an account.
 
 Searching GIPHY for a GIF to send, and searching the web for a profile picture, also send your search to those services.
 
@@ -33,7 +33,7 @@ Expected result: their messages appear again and you can send to them. To block 
 
 ## Erase app data
 
-> **Warning:** **Erase App Data…** signs out every account and permanently removes all White Noise data from this Mac, including chats and messages. White Noise returns to a newly installed state. This cannot be undone. Back up each profile's private key first and confirm each backup is saved.
+> **Warning:** **Erase App Data…** signs out every account and permanently removes all White Noise data from this Mac, including chats and messages. White Noise returns to a newly installed state. This cannot be undone. Back up each profile's private key first and confirm you have a working copy or a trusted local decryption method before erasing; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
 
 1. In **Privacy & Security**, under **Device Data**, click **Erase App Data…**.
 2. Under **Erase app data?**, click **Erase App Data**.

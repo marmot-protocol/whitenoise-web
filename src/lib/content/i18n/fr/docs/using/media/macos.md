@@ -29,11 +29,11 @@ Pour voir tout ce qui a été partagé dans une discussion, ouvrez ses informati
 
 Cliquez sur **Message vocal** à côté du champ **Message** pour enregistrer. Cliquez sur **Terminer l’enregistrement**, réécoutez le message si vous le souhaitez, puis cliquez sur **Envoyer**. Pour effacer l’enregistrement, cliquez sur **Supprimer l’enregistrement**.
 
-Pour accélérer l’écoute d’un message vocal reçu, utilisez **Vitesse de lecture**. Cliquez sur **Transcrire** pour le convertir en texte sur ce Mac. La première fois, vous devrez peut-être cliquer sur **Télécharger le modèle vocal**. Les boutons **Afficher la transcription** et **Masquer la transcription** permettent d’afficher ou de masquer le texte.
+Pour accélérer l’écoute d’un message vocal reçu, utilisez **Vitesse de lecture**. Lorsqu’un message vocal se termine, White Noise lit automatiquement le message vocal consécutif suivant dans la conversation. Cliquez sur **Transcrire** pour le convertir en texte sur ce Mac. La première fois, vous devrez peut-être cliquer sur **Télécharger le modèle vocal**. Les boutons **Afficher la transcription** et **Masquer la transcription** permettent d’afficher ou de masquer le texte.
 
 ## GIF
 
-La recherche de GIF nécessite une clé d’API GIPHY lorsque vous compilez l’application. Suivez l’étape de configuration facultative dans les [instructions de compilation pour Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
+Les versions DMG directes incluent la recherche de GIF. Si vous compilez l’application à partir du code source, la recherche de GIF nécessite une clé d’API GIPHY issue de l’étape de configuration facultative dans les [instructions de compilation pour Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Avant de faire une recherche :** votre recherche et votre adresse IP sont envoyées à GIPHY. Ouvrir un GIF reçu établit également une connexion avec GIPHY.
 
@@ -51,7 +51,7 @@ Vos packs apparaissent sous **Installés**. Cliquez sur **Supprimer** pour dési
 
 ## Émojis personnalisés
 
-Choisissez **Ajouter une pièce jointe > Emoji personnalisés** pour accéder aux ensembles d’émojis. Dans **Jeux d’emojis**, installez un ensemble depuis **Découvrir** ou **De votre liste d’emojis**, ou collez son adresse dans **Ajouter par lien**. **Supprimer** retire les émojis de cet ensemble du sélecteur. Les messages déjà envoyés les conservent.
+Choisissez **Ajouter une pièce jointe > Emoji personnalisés** pour accéder aux ensembles d’émojis. Dans **Jeux d’emojis**, installez un ensemble depuis **Découvrir**, sous **De votre liste d’emojis**, ou collez son adresse dans **Ajouter par lien**. **Supprimer** retire les émojis de cet ensemble du sélecteur. Les messages déjà envoyés les conservent.
 
 ## Emplacement des téléchargements et stockage
 
@@ -60,7 +60,7 @@ Ces réglages s’appliquent au profil actuel. Ouvrez les paramètres, puis **Ut
 - **Enregistrer les téléchargements dans** affiche le dossier. Cliquez sur **Changer de dossier…** pour en choisir un autre, ou activez **Toujours demander où enregistrer**.
 - **Limite de stockage des téléchargements**, **Conserver de l’espace libre** et **Taille maximale des téléchargements automatiques** définissent la quantité de fichiers que White Noise conserve. Si l’espace est plein, les téléchargements sont suspendus et les fichiers existants sont conservés.
 - **Gérer le stockage** répertorie les **Pièces jointes les plus volumineuses** et propose **Supprimer les anciennes pièces jointes**. Pour une discussion en particulier, utilisez **Supprimer toutes les pièces jointes…**. Les pièces jointes supprimées restent dans leurs messages et peuvent être téléchargées à nouveau tant qu’elles sont disponibles.
-- **Cache des médias** conserve des copies chiffrées des pièces jointes sur ce Mac. **Vider le cache…** les supprime sans effacer les comptes, messages, brouillons ni réglages.
+- **Cache des médias** conserve des copies chiffrées des pièces jointes sur ce Mac. **Vider le cache…** les supprime sans effacer les comptes, messages, brouillons ni réglages. Les caches des médias partagés et des aperçus de liens chiffrés sont également vidés lorsque vous vous déconnectez, dissociez ou supprimez un compte.
 
 ## Voir aussi
 

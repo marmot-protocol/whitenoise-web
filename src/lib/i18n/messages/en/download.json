@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Download",
-        "description": "Get White Noise for iPhone or Android, or build the Mac app from source. No phone number or email required."
+        "description": "Get White Noise for iPhone, Android or Mac. No phone number or email required."
     },
     "schema": {
-        "description": "Get White Noise for iPhone or Android, or build the Mac app from source."
+        "description": "Get White Noise for iPhone, Android or Mac."
     },
     "intro": {
         "title": "Download White Noise",
@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Build from source on a Mac with Apple silicon and macOS 15.6 or newer."
+            "requires": "Requires a Mac with Apple silicon and macOS 15.6 or newer. Notarized download with automatic updates."
         }
     },
     "stores": {
         "githubRelease": "GitHub Release",
-        "macSource": "Source code on GitHub"
+        "macDmg": "Download (.dmg)"
     },
     "setUp": "Set up on {platform}",
     "firstMessage": {

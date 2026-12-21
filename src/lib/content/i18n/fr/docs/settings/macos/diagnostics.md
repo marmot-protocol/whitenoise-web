@@ -41,7 +41,7 @@ Les journaux peuvent inclure des identifiants de groupe et de message. Vérifiez
 
 ## Autres outils
 
-Lorsque le **Mode développeur** est activé, **Outils de développement** indique aussi où White Noise conserve ses données sur ce Mac, avec **Afficher dans le Finder**, et propose les pages **Paquets de clés** et **Groupes en quarantaine**. Un groupe est mis en quarantaine lorsque White Noise ne peut pas charger en toute sécurité son état de chiffrement enregistré sur ce Mac. **Réessayer la récupération** fait une nouvelle tentative sans supprimer l’historique ni rejoindre à nouveau le groupe.
+Lorsque le **Mode développeur** est activé, **Outils de développement** indique aussi où White Noise conserve ses données sur ce Mac, avec **Afficher dans le Finder**, et propose les pages **Paquets de clés** et **Groupes en quarantaine**. **Paquets de clés** affiche les paquets de clés actifs dans **Actuel sur ce Mac**, **Autres KeyPackages sur les relais** (indiqués comme **Résistant au quantique** ou **Classique**) et **Historique des événements des relais**, avec **Actualiser** pour interroger vos relais. Un groupe est mis en quarantaine lorsque White Noise ne peut pas charger en toute sécurité son état de chiffrement enregistré sur ce Mac. **Réessayer la récupération** fait une nouvelle tentative sans supprimer l’historique ni rejoindre à nouveau le groupe.
 
 ## Signaler un problème
 

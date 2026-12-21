@@ -6,9 +6,13 @@ O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compati
 
 ## Obter o app
 
-Para usar o app para Mac, siga as [instruções de compilação no GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Você precisa do Xcode com o conjunto de ferramentas do Swift 6 e de uma conexão à internet para a primeira compilação. Veja [Download](/download) para conferir novas opções de distribuição.
+1. Baixe a imagem de disco notarizada (`White-Noise-macOS-arm64.dmg`) em [Download](/download) ou no [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest).
+2. Abra o arquivo `.dmg` e arraste o **White Noise** para a pasta **Aplicativos**.
+3. Abra o **White Noise** em **Aplicativos**. As compilações DMG diretas verificam se há atualizações automaticamente, e você pode verificar manualmente em **White Noise > Buscar Atualizações…**.
 
-> **Antes de compilar:** Ao executar o projeto pelo Xcode, você compila um app de desenvolvimento chamado **White Noise Dev**. Ele guarda os dados separados dos dados do White Noise normal. Perfis e conversas que você cria em um app ficam nele. Se for testar o login com uma identidade real, faça antes um backup da chave privada.
+Se preferir compilar o app por conta própria, siga as [instruções de compilação no GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Você precisa do Xcode com o conjunto de ferramentas do Swift 6 e de uma conexão à internet para a primeira compilação.
+
+> **Antes de compilar a partir do código-fonte:** Ao executar o projeto pelo Xcode, você compila um app de desenvolvimento chamado **White Noise Dev**. Ele guarda os dados separados dos dados do White Noise normal. Perfis e conversas que você cria em um app ficam nele. Se for testar o login com uma identidade real, faça antes um backup da chave privada.
 
 **Resultado esperado:** O White Noise abre na tela de boas-vindas com **Entrar** e **Cadastrar**.
 
@@ -25,20 +29,20 @@ Se você sair antes de concluir, o White Noise pergunta **Descartar este perfil?
 
 ## Entrar com uma chave privada
 
-Sua chave pública (npub) é o endereço que você compartilha com outras pessoas. Para entrar, use sua chave privada (nsec). Qualquer pessoa que tenha seu nsec pode usar seu perfil. Se perder a chave, o White Noise não pode recuperá-la.
+Sua chave pública (`npub`) é o endereço que você compartilha com outras pessoas. Para entrar, use sua chave privada (`nsec`). Qualquer pessoa que tenha seu `nsec` pode usar seu perfil. Se perder a chave, o White Noise não pode recuperá-la.
 
 1. Clique em **Entrar** na tela de boas-vindas.
-2. Cole a chave em **Chave privada**. Ela começa com nsec.
+2. Cole a chave em **Chave privada**. Ela começa com `nsec`.
 3. Clique em **Entrar**.
 
-Se o White Noise mostrar **Essa chave privada não é válida. Verifique-a e tente novamente.**, confira se você copiou toda a chave. A tela de login aceita um nsec. Para usar um backup criptografado `ncryptsec1`, veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
+Se o White Noise mostrar **Essa chave privada não é válida. Verifique-a e tente novamente.**, confira se você copiou toda a chave. A tela de login aceita um `nsec`, e não um backup criptografado `ncryptsec1`; veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
 
 ## Entrar com um assinador remoto
 
 Com um assinador remoto, a chave privada fica no assinador e o White Noise pede que ele assine. Você precisa de um link bunker NIP-46 gerado pelo assinador.
 
 1. Na tela **Entrar**, clique em **Usar um assinador remoto**.
-2. Cole o link em **Link bunker**. Ele começa com bunker://. Clique em **Continuar**.
+2. Cole o link em **Link bunker**. Ele começa com `bunker://`. Clique em **Continuar**.
 3. Em **Permitir este assinador**, revise as permissões que o White Noise solicita. A conexão só acontece depois da sua aprovação. Clique em **Aprovar e conectar**.
 4. Aprove o pedido de conexão no app do assinador. Se aparecer **Aprovação do assinador necessária**, clique em **Abrir página de aprovação**, conclua a etapa no navegador e clique em **Concluí**.
 
@@ -53,7 +57,7 @@ Depois que você entra, o White Noise passa por **Seu perfil**, **Pessoas que vo
 - Em **Conversas neste Mac**, entrar com o perfil por si só não restaura suas conversas ou mensagens. Se usar outro dispositivo, mantenha o app e os dados nele até conferir as conversas neste Mac. Para trazer conversas de outro dispositivo, veja [Vincular este Mac a outro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - O item **Mensagens seguras** precisa estar pronto para você abrir a lista de conversas.
 
-Quando aparecer **Tudo pronto para conversar**, clique em **Abrir conversas**. Se uma etapa falhar, clique em **Tentar novamente**. Para interromper o processo, clique em **Cancelar início de sessão**. O perfil fica desconectado neste Mac e mantém as alterações já feitas.
+Quando aparecer **Tudo pronto para conversar**, clique em **Abrir conversas**. Se uma etapa falhar, clique em **Tentar novamente**. Se a configuração não conseguir restaurar uma sessão de login salva, use **Recuperar configuração de início de sessão**, conforme descrito em [Entrar com sua chave](/docs/using/recovery/macos#sign-in-with-your-key). Para interromper o processo, clique em **Cancelar início de sessão**. O perfil fica desconectado neste Mac e mantém as alterações já feitas.
 
 ## Escolher o que compartilhar
 

@@ -31,15 +31,15 @@ White Noisessa voi olla useita profiileja kirjautuneina samalla Macilla. Jokaise
 
 Olet nyt kirjautunut ulos. Tili ja sen paikalliset tiedot säilyvät tässä Macissa, joten voit kirjautua myöhemmin uudelleen yksityisellä avaimellasi.
 
-> **Varoitus.** **Tyhjennä tiedot tältä Macilta** poistaa tilin ja kaikki sen paikalliset tiedot tältä Macilta. Toimintoa ei voi perua. Varmuuskopioi ensin yksityinen avaimesi.
+> **Varoitus.** **Tyhjennä tiedot tältä Macilta** poistaa tilin ja kaikki sen paikalliset tiedot tältä Macilta. Toimintoa ei voi perua. Varmuuskopioi ensin yksityinen avaimesi ja varmista, että pystyt palauttamaan sen. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
 
 Jos haluat tyhjentää tiedot uloskirjautumisen yhteydessä, ota **Tyhjennä tiedot tältä Macilta** käyttöön, kirjoita profiilin nimi kenttään **Profiilin nimi** ja valitse **Kirjaudu ulos ja tyhjennä tiedot**. Jos tämä Mac on linkitetty muihin laitteisiisi, ne säilyttävät keskustelut, joissa ne ovat, ja poistavat tämän Macin keskusteluista. Se voi kestää noin 30 sekuntia.
 
 ## Profiilin poistaminen
 
-> **Varoitus.** Profiilin poistaminen poistaa tältä Macilta sen keskustelut, median, luonnokset ja yksityisen avaimen. Uudelleen kirjautuminen ei palauta niitä. Poistut ryhmistäsi, ja tarvitset uudet kutsut, jos haluat liittyä uudelleen. Muiden ihmisten tai riippumattomien releiden hallussa olevat viestit ja profiilitiedot saattavat säilyä.
+> **Varoitus.** Profiilin poistaminen poistaa tältä Macilta sen keskustelut, median, luonnokset ja yksityisen avaimen. Uudelleen kirjautuminen ei palauta niitä. Jos tämä Mac on profiilin ainoa laite, poistut ryhmistäsi ja tarvitset uudet kutsut, jos haluat liittyä uudelleen; jos muita linkitettyjä laitteita jää jäljelle, ne säilyttävät kyseiset keskustelut ja poistavat tämän Macin niistä. Muiden ihmisten tai riippumattomien releiden hallussa olevat viestit ja profiilitiedot saattavat säilyä.
 
-1. Varmuuskopioi yksityinen avaimesi ja varmista, että kopio on tallennettu. Katso [Tilin varmuuskopiointi ja palautus](/docs/using/recovery/macos).
+1. Varmuuskopioi yksityinen avaimesi ja varmista, että sinulla on käyttökelpoinen kopio tai luotettava paikallinen salauksenpurkutapa. Katso [Tilin varmuuskopiointi ja palautus](/docs/using/recovery/macos) ja [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
 2. Valitse asetusten sivupalkista **Poista profiili** ja sitten **Poista profiili…**.
 3. Lue poistettavien tietojen luettelo.
 4. Kirjoita profiilin nimi täsmälleen siinä muodossa kuin se näkyy ja valitse **Poista profiili**.

@@ -29,6 +29,10 @@ En **Vista previa**, elige una de estas opciones.
 - **Solo el remitente** muestra quién lo envió y oculta el texto.
 - **Ocultar todo** muestra un aviso genérico sin remitente ni texto.
 
+## Actúa desde una notificación
+
+Las notificaciones de mensajes incluyen **Responder** (escribe el texto en **Mensaje** y haz clic en **Enviar**) y **Marcar como leído** para que puedas responder sin traer White Noise al frente. Ambas acciones requieren desbloquear el Mac antes de ejecutarse.
+
 ## Qué queda fuera de las notificaciones
 
 - Los mensajes del chat que tienes abierto y a la vista.

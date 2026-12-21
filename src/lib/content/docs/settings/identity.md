@@ -12,7 +12,7 @@ White Noise exports identity backups as NIP-49 `ncryptsec1` strings protected by
 
 ## Invitation keys
 
-Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On both platforms, **Developer Tools > Key Packages** has **Publish New Key Package**. On iOS, turn on **Developer Tools** first. On Android, it is under **Settings** > **Help & support** > **Developer Tools** > **Key Packages**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. See Groups for [Android](/docs/using/groups/android) or [iOS](/docs/using/groups/ios).
+Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On Android and iOS, **Developer Tools > Key Packages** has **Publish New Key Package**. On iOS, turn on **Developer Tools** first. On Android, it is under **Settings** > **Help & support** > **Developer Tools** > **Key Packages**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. On macOS, **Developer Tools > Key Packages** shows active slots and relay event history and lets you **Refresh** from relays. See Groups for [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) or [macOS](/docs/using/groups/macos).
 
 ## Android: profile keys
 

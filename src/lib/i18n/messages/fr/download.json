@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Télécharger",
-        "description": "Téléchargez White Noise sur iPhone ou Android, ou compilez l’application Mac à partir du code source. Aucun numéro de téléphone ni aucune adresse e-mail ne sont nécessaires."
+        "description": "Téléchargez White Noise sur iPhone, Android ou Mac. Aucun numéro de téléphone ni aucune adresse e-mail ne sont nécessaires."
     },
     "schema": {
-        "description": "Téléchargez White Noise sur iPhone ou Android, ou compilez l’application Mac à partir du code source."
+        "description": "Téléchargez White Noise sur iPhone, Android ou Mac."
     },
     "intro": {
         "title": "Télécharger White Noise",
@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Compilez le code source sur un Mac doté d’une puce Apple sous macOS 15.6 ou une version plus récente."
+            "requires": "Nécessite un Mac doté d’une puce Apple sous macOS 15.6 ou une version plus récente. Téléchargement notarié avec mises à jour automatiques."
         }
     },
     "stores": {
         "githubRelease": "Version GitHub",
-        "macSource": "Code source sur GitHub"
+        "macDmg": "Télécharger (.dmg)"
     },
     "setUp": "Installation sur {platform}",
     "firstMessage": {

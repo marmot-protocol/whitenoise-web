@@ -29,6 +29,10 @@ Wähle unter **Vorschau**:
 - **Nur Absender**: von wem die Nachricht kommt, ohne den Text.
 - **Alles ausblenden**: ein allgemeiner Hinweis ohne Absender und Text.
 
+## Direkt aus einer Benachrichtigung handeln
+
+Nachrichtenbenachrichtigungen enthalten **Antworten** (gib Text in **Nachricht** ein und klicke auf **Senden**) und **Als gelesen markieren**, damit du reagieren kannst, ohne White Noise in den Vordergrund zu holen. Beide Aktionen erfordern, dass dein Mac entsperrt ist, bevor sie ausgeführt werden.
+
 ## Was keine Benachrichtigung auslöst
 
 - Der Chat, den du geöffnet und im Blick hast.

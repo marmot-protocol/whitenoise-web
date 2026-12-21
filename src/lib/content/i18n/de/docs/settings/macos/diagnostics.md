@@ -41,7 +41,7 @@ Protokolle können Gruppen- und Nachrichtenkennungen enthalten. Prüfe einen Exp
 
 ## Weitere Werkzeuge
 
-Bei eingeschaltetem **Entwicklermodus** zeigt **Entwicklerwerkzeuge** außerdem, wo White Noise seine Daten auf diesem Mac ablegt, mit **Im Finder anzeigen**, sowie Seiten für **Schlüsselpakete** und **Gruppen in Quarantäne**. Eine Gruppe kommt in Quarantäne, wenn White Noise ihren gespeicherten Verschlüsselungszustand auf diesem Mac nicht sicher laden kann. **Wiederherstellung erneut versuchen** versucht es noch einmal, ohne Verlauf zu löschen oder der Gruppe neu beizutreten.
+Bei eingeschaltetem **Entwicklermodus** zeigt **Entwicklerwerkzeuge** außerdem, wo White Noise seine Daten auf diesem Mac ablegt, mit **Im Finder anzeigen**, sowie Seiten für **Schlüsselpakete** und **Gruppen in Quarantäne**. **Schlüsselpakete** zeigt die aktiven Schlüsselpakete unter **Aktuell auf diesem Mac**, **Weitere KeyPackages auf Relays** (gekennzeichnet als **Quantensicher** oder **Klassisch**) und **Relay-Ereignisverlauf** mit **Aktualisieren**, um deine Relays abzufragen. Eine Gruppe kommt in Quarantäne, wenn White Noise ihren gespeicherten Verschlüsselungszustand auf diesem Mac nicht sicher laden kann. **Wiederherstellung erneut versuchen** versucht es noch einmal, ohne Verlauf zu löschen oder der Gruppe neu beizutreten.
 
 ## Ein Problem melden
 

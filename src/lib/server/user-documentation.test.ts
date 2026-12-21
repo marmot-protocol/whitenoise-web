@@ -91,6 +91,7 @@ describe("user documentation registry", () => {
         for (const [slug, destructiveSection] of [
             ["using/recovery/android", "## Sign out and wipe"],
             ["using/recovery/ios", "## Delete a profile"],
+            ["using/recovery/macos", "## Sign out or delete"],
         ]) {
             const document = await documentationPage(slug);
             const markdown = pageMarkdown(
@@ -107,29 +108,38 @@ describe("user documentation registry", () => {
         }
     });
 
-    it("keeps a usable-key requirement before iOS erasure in text exports", async () => {
-        const document = await documentationPage("using/privacy/ios");
-        const markdown = pageMarkdown(
-            `<main><h1>${document.title}</h1>${document.html}</main>`,
-            new URL("https://www.whitenoise.chat/docs/using/privacy/ios")
-        );
-        if (markdown === null) throw new Error("Guide export is missing");
-        expect(markdown).toContain("trusted local decryption method");
-        expect(markdown).toContain("/docs/settings/identity#encrypted-backup-import");
-        expect(markdown.indexOf("trusted local decryption method")).toBeLessThan(
-            markdown.indexOf("tap **Erase App Data**")
-        );
+    it("keeps a usable-key requirement before iOS and macOS erasure in text exports", async () => {
+        for (const [slug, action] of [
+            ["using/privacy/ios", "tap **Erase App Data**"],
+            ["using/privacy/macos", "click **Erase App Data…**"],
+        ]) {
+            const document = await documentationPage(slug);
+            const markdown = pageMarkdown(
+                `<main><h1>${document.title}</h1>${document.html}</main>`,
+                new URL(`https://www.whitenoise.chat/docs/${slug}`)
+            );
+            if (markdown === null) throw new Error("Guide export is missing");
+            expect(markdown).toContain("trusted local decryption method");
+            expect(markdown).toContain("/docs/settings/identity#encrypted-backup-import");
+            expect(markdown.indexOf("trusted local decryption method")).toBeLessThan(
+                markdown.indexOf(action)
+            );
+        }
     });
 
     it("keeps backup checks before profile deletion and qualifies incomplete erasure", () => {
-        const profile =
-            documentationPages.find((page) => page.slug === "using/profiles/ios")?.markdown ?? "";
-        expect(profile).toContain("Back up your private key");
-        const deletion = profile.slice(profile.indexOf("## Delete a profile"));
-        expect(deletion.indexOf("Back up your private key")).toBeLessThan(
-            deletion.indexOf("tap **Delete Profile**")
-        );
-        expect(deletion).toContain("/docs/settings/identity#encrypted-backup-import");
+        for (const [slug, action] of [
+            ["using/profiles/ios", "tap **Delete Profile**"],
+            ["using/profiles/macos", "click **Delete Profile**"],
+        ]) {
+            const profile = documentationPages.find((page) => page.slug === slug)?.markdown ?? "";
+            expect(profile).toContain("Back up your private key");
+            const deletion = profile.slice(profile.indexOf("## Delete a profile"));
+            expect(deletion.indexOf("Back up your private key")).toBeLessThan(
+                deletion.indexOf(action)
+            );
+            expect(deletion).toContain("/docs/settings/identity#encrypted-backup-import");
+        }
         const settings =
             documentationPages.find((page) => page.slug === "settings/ios")?.markdown ?? "";
         expect(settings).toContain("Use a retry or recovery action only if the app offers one");
@@ -223,7 +233,7 @@ describe("user documentation registry", () => {
             for (const match of page.markdown.matchAll(/\]\((\/docs\/[^)\s]+)\)/g)) {
                 const [path, hash] = match[1].split("#");
                 if (path === "/docs/marmot/README.md") continue;
-                if (/^\/docs\/(?:android|ios)\/[a-z-]+\.(?:png|svg)$/.test(path)) {
+                if (/^\/docs\/(?:android|ios|linux|macos)\/[a-z-]+\.(?:png|svg)$/.test(path)) {
                     expect(
                         readFileSync(new URL(`../../../static${path}`, import.meta.url)).length
                     ).toBeGreaterThan(0);

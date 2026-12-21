@@ -41,7 +41,7 @@ I log possono includere identificativi di gruppi e messaggi. Controlla il file e
 
 ## Altri strumenti
 
-Con **Modalità sviluppatore** attiva, **Strumenti sviluppatore** mostra anche dove White Noise conserva i dati su questo Mac, con il pulsante **Mostra nel Finder**, e le pagine **Pacchetti chiavi** e **Gruppi in quarantena**. White Noise mette un gruppo in quarantena quando non riesce a caricare in sicurezza lo stato di cifratura del gruppo salvato su questo Mac. **Riprova ripristino** ripete il tentativo senza cancellare la cronologia né rientrare nel gruppo.
+Con **Modalità sviluppatore** attiva, **Strumenti sviluppatore** mostra anche dove White Noise conserva i dati su questo Mac, con il pulsante **Mostra nel Finder**, e le pagine **Pacchetti chiavi** e **Gruppi in quarantena**. **Pacchetti chiavi** mostra i pacchetti di chiavi attivi **Attuale su questo Mac**, **Altri KeyPackage sui relay** (etichettati **Quantum-safe** o **Classico**) e **Cronologia eventi dei relay**, con **Aggiorna** per interrogare i tuoi relay. White Noise mette un gruppo in quarantena quando non riesce a caricare in sicurezza lo stato di cifratura del gruppo salvato su questo Mac. **Riprova ripristino** ripete il tentativo senza cancellare la cronologia né rientrare nel gruppo.
 
 ## Segnala un problema
 

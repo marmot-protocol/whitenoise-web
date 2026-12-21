@@ -31,12 +31,18 @@ describe("pageTitle", () => {
 });
 
 describe("guideTitle", () => {
-    it("names the platform so Android and iOS guides have distinct titles", () => {
+    it("names the platform so Android, iOS, macOS and Linux guides have distinct titles", () => {
         expect(guideTitle({ title: "Send a message", platform: "android" })).toBe(
             "Send a message on Android"
         );
         expect(guideTitle({ title: "Send a message", platform: "ios" })).toBe(
             "Send a message on iOS"
+        );
+        expect(guideTitle({ title: "Send a message", platform: "macos" })).toBe(
+            "Send a message on macOS"
+        );
+        expect(guideTitle({ title: "Send a message", platform: "linux" })).toBe(
+            "Send a message on Linux"
         );
     });
 

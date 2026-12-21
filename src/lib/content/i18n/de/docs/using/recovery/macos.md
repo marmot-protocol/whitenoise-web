@@ -40,7 +40,7 @@ Wenn der gespeicherte Anmeldefortschritt eines Profils nicht wiederhergestellt w
 
 ## Diesen Mac mit einem anderen Gerät verknüpfen
 
-Beim Verknüpfen fügst du deinem Profil ein Gerät hinzu. Wenn du die Anfrage genehmigst, kannst du dem Gerät Zugriff auf deine vorhandenen Chats und ihren Verlauf geben. Auf beiden Geräten muss White Noise mit aktivierter Geräteverknüpfung laufen, und beide Geräte müssen online sein. Öffne die Einstellungen und dann **Geräte**. Wähle **Gerät hinzufügen …**, um eine Anfrage von deinem anderen Gerät zu genehmigen, oder **Diesen Mac verknüpfen …**, wenn dieser Mac das neue Gerät ist.
+Beim Verknüpfen fügst du deinem Profil ein Gerät hinzu. Wenn du die Anfrage genehmigst, kannst du dem Gerät Zugriff auf deine vorhandenen Chats und ihren Verlauf geben. Auf beiden Geräten muss White Noise mit aktivierter Geräteverknüpfung laufen (**Geräte** erscheint in den Einstellungen nur, wenn die Geräteverknüpfung in deinem Build verfügbar ist), und beide Geräte müssen online sein. Öffne die Einstellungen und dann **Geräte**. Wähle **Gerät hinzufügen …**, um eine Anfrage von deinem anderen Gerät zu genehmigen, oder **Diesen Mac verknüpfen …**, wenn dieser Mac das neue Gerät ist.
 
 **Wenn dieser Mac das neue Gerät ist**
 
@@ -62,6 +62,10 @@ Beim Verknüpfen fügst du deinem Profil ein Gerät hinzu. Wenn du die Anfrage g
 Du kannst bis zu 20 Geräte verknüpfen. Unter **Deine Geräte** entfernt **Gerät entfernen …** ein Gerät aus deinen Chats, sodass es deren Nachrichten nicht mehr empfängt. Um diesen Mac zu entfernen, melde dich auf ihm ab.
 
 **Prüfe deine Anmeldungen.** Unter **Anmeldungen** listet White Noise die Anmeldungen bei deinem Profil auf, die keines deiner Geräte erkennt. Wenn eine davon nicht von dir stammt, klicke auf **Das war ich nicht …**. Jemand anderes könnte deinen privaten Schlüssel haben. Entferne alle Geräte, die du nicht kennst, und erwäge den Wechsel zu einem neuen Konto.
+
+## Import eines verschlüsselten Backups
+
+White Noise exportiert passwortgeschützte Identitäts-Backups als NIP-49-Zeichenketten `ncryptsec1`. Die aktuellen Anmeldebildschirme verlangen einen entschlüsselten privaten Schlüssel (`nsec`). Bevor du ein Profil löschst oder App-Daten entfernst, lass eine bestehende Installation angemeldet und vergewissere dich, dass du eine vertrauenswürdige lokale Methode zum Entschlüsseln deines `ncryptsec1`-Backups hast. Siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
 
 ## Abmelden oder löschen
 

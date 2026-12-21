@@ -1,6 +1,6 @@
 # Compatibilité
 
-Cette page liste les versions publiées et les sources de référence avec lesquelles ces guides ont été vérifiés. Les autres guides renvoient ici pour regrouper les détails de version en un seul endroit. Pour les applications mobiles, rendez-vous sur [Télécharger](/download). Les paquets Linux et l’application Mac ont chacun un guide d’installation : [Linux](/docs/get-started/install/linux) et [macOS](/docs/get-started/install/macos).
+Cette page liste les versions publiées et les sources de référence avec lesquelles ces guides ont été vérifiés. Les autres guides renvoient ici pour regrouper les détails de version en un seul endroit. Pour les téléchargements sur iPhone, Android et Mac, rendez-vous sur [Télécharger](/download). Les paquets Linux et l’application Mac disposent également de guides d’installation : [Linux](/docs/get-started/install/linux) et [macOS](/docs/get-started/install/macos).
 
 ## Versions de référence par plateforme
 
@@ -39,11 +39,11 @@ Les commandes de nouvelle discussion diffèrent entre ces versions de référenc
 
 ### macOS
 
-Nécessite macOS 15.6 ou une version plus récente sur un Mac avec puce Apple. Aucun téléchargement public n’est encore disponible. Pour utiliser l’application dès maintenant, compilez-la depuis le [dépôt source](https://github.com/marmot-protocol/whitenoise-mac) ; voir [Installer et configurer White Noise](/docs/get-started/install/macos).
+Nécessite macOS 15.6 ou une version plus récente sur un Mac avec puce Apple. Obtenez l’image disque notariée avec Developer ID (`White-Noise-macOS-arm64.dmg`) depuis [Télécharger](/download) ou [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), ou compilez-la depuis le [dépôt source](https://github.com/marmot-protocol/whitenoise-mac) ; voir [Installer et configurer White Noise](/docs/get-started/install/macos).
 
-- Source examinée : version 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, vérifiée le 20 décembre 2026.
-- Éléments de vérification : examen de la source uniquement. L’application n’a été ni compilée ni exécutée pour ces guides, et les guides macOS n’ont pas de captures d’écran.
-- Vérifications manquantes : exécution de l’application, distribution des messages, notifications, association d’appareils et récupération.
+- Version : `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, vérifiée le 21 décembre 2026. Les versions DMG directes incluent les mises à jour automatiques via Sparkle 2 (**White Noise > Rechercher des mises à jour…**).
+- Éléments de vérification : examen de la source de `v2026.12.21` (build 34). Les guides macOS n’ont pas encore de captures d’écran.
+- Vérifications manquantes : distribution complète des messages de bout en bout, notifications, association d’appareils et récupération.
 
 ### Ordinateur du connecteur d’agent
 
@@ -52,7 +52,7 @@ Le guide de configuration actuel du site liste Mac et Linux. La prise en charge 
 ## Ce que cela signifie
 
 - Les instructions iOS et Android reposent sur les sources examinées ci-dessus. Les captures d’écran iOS couvrent deux versions locales identifiées séparément. Si une commande diffère, comparez la version de votre application avec la version de référence de sa plateforme et mettez l’application à jour lorsqu’une version plus récente est disponible.
-- Les instructions macOS reposent sur la source examinée ci-dessus. Aucune version publique pour Mac n’était disponible pour les comparer.
+- Les instructions macOS reposent sur la version examinée ci-dessus. Si une commande diffère, comparez la version de votre application avec la version de référence macOS et choisissez **White Noise > Rechercher des mises à jour…** (ou installez le dernier fichier DMG depuis GitHub Releases).
 - Les instructions Linux reposent sur la source examinée ci-dessus, qui peut inclure des commandes plus récentes que la version publique. L’application Linux utilise un coffre chiffré par mot de passe et possède sa propre procédure de sauvegarde ; les instructions de récupération sur téléphone ne s’appliquent pas à ce coffre.
 - Les captures d’écran d’appareil utilisent des données de test synthétiques et montrent comment naviguer dans l’application. La distribution des messages entre de vrais appareils sortait de leur périmètre. Les illustrations supplémentaires de l’application utilisent les rendus de référence de l’interface enregistrés dans le projet Android, à la source examinée. Elles illustrent les commandes sans prétendre que ces fonctionnalités ont été exécutées sur un appareil.
 - Les guides ont été vérifiés par rapport à ces sources et n’ont pas été testés de bout en bout sur chaque version.

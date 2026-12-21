@@ -31,15 +31,15 @@ White Noise can keep several profiles signed in on this Mac. Each has its own ch
 
 Expected result: you are signed out. The account and its local data stay on this Mac, so you can sign in again later with your private key.
 
-> **Warning:** turning on **Erase data from this Mac** removes this account and all of its local data from this Mac. This can't be undone. Back up your private key first.
+> **Warning:** turning on **Erase data from this Mac** removes this account and all of its local data from this Mac. This can't be undone. Back up your private key first and confirm you can recover it; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
 
 To erase while signing out, turn on **Erase data from this Mac**, type the profile name in **Profile name**, then click **Sign Out and Erase Data**. If this Mac is linked to your other devices, they keep the chats they're in and finish removing this Mac from them, which can take about 30 seconds.
 
 ## Delete a profile
 
-> **Warning:** deleting a profile removes this Mac's chats, media and drafts for it, and its private key. Signing in again won't restore them. You leave your groups and need new invitations to rejoin. Messages and profile information held by other people or independent relays may remain.
+> **Warning:** deleting a profile removes this Mac's chats, media and drafts for it, and its private key. Signing in again won't restore them. If this Mac is your only device for the profile, you leave your groups and need new invitations to rejoin; if other linked devices remain, they keep those chats and remove this Mac from them. Messages and profile information held by other people or independent relays may remain.
 
-1. Back up your private key and confirm the backup is saved. See [Back up and recover your account](/docs/using/recovery/macos).
+1. Back up your private key and confirm you have a usable copy or a trusted local decryption method. See [Back up and recover your account](/docs/using/recovery/macos) and [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
 2. In Settings, click **Delete Profile** in the sidebar, then **Delete Profile…**.
 3. Read the list of what is removed.
 4. Type the profile name exactly as shown, then click **Delete Profile**.

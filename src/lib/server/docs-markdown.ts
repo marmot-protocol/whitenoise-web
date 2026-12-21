@@ -14,7 +14,7 @@ export type RenderOptions = {
 
 const ENGLISH_LABELS = { code: "Code example", table: "Scrollable documentation table" };
 const CAPTURE_URL =
-    /^\/docs\/(?:android|ios|linux)\/(?:[a-z]{2}(?:-[a-z]+)?\/)?[a-z-]+\.(?:svg|png)$/;
+    /^\/docs\/(?:android|ios|linux|macos)\/(?:[a-z]{2}(?:-[a-z]+)?\/)?[a-z-]+\.(?:svg|png)$/;
 
 export function renderDocumentation(markdown: string, options: RenderOptions = {}) {
     const {

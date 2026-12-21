@@ -6,9 +6,13 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 ## Uygulamayı edinin
 
-Mac uygulamasını kullanmak için [GitHub’daki derleme talimatlarını](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) izleyin. Swift 6 araç zincirini içeren Xcode’a, ilk derleme için de bir ağ bağlantısına ihtiyacınız var. Yeni dağıtım seçenekleri için [İndir](/download) sayfasına bakın.
+1. Noter onaylı disk görüntüsünü (`White-Noise-macOS-arm64.dmg`) [İndir](/download) sayfasından veya [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) üzerinden indirin.
+2. `.dmg` dosyasını açın ve **White Noise** uygulamasını **Uygulamalar** klasörünüze sürükleyin.
+3. **Uygulamalar** klasöründen **White Noise**’u açın. Doğrudan DMG derlemeleri güncellemeleri otomatik olarak denetler; ayrıca **White Noise > Güncellemeleri Denetle…** seçeneğiyle elle de denetleyebilirsiniz.
 
-> **Derlemeye başlamadan önce**, projeyi Xcode’dan çalıştırdığınızda **White Noise Dev** adlı bir geliştirme uygulamasının derlendiğini unutmayın. Bu uygulama verilerini normal White Noise uygulamasından ayrı tutar. Birinde oluşturduğunuz profiller ve sohbetler diğerinde görünmez. Gerçek bir kimlikle oturum açmayı deneyecekseniz önce kimliğin özel anahtarını yedekleyin.
+Uygulamayı kendiniz derlemek isterseniz [GitHub’daki derleme talimatlarını](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) izleyin. Swift 6 araç zincirini içeren Xcode’a, ilk derleme için de bir ağ bağlantısına ihtiyacınız var.
+
+> **Kaynak koddan derlemeye başlamadan önce**, projeyi Xcode’dan çalıştırdığınızda **White Noise Dev** adlı bir geliştirme uygulamasının derlendiğini unutmayın. Bu uygulama verilerini normal White Noise uygulamasından ayrı tutar. Birinde oluşturduğunuz profiller ve sohbetler diğerinde görünmez. Gerçek bir kimlikle oturum açmayı deneyecekseniz önce kimliğin özel anahtarını yedekleyin.
 
 White Noise açıldığında karşılama ekranında **Oturum aç** ve **Kayıt Ol** seçenekleri görünür.
 
@@ -25,20 +29,20 @@ White Noise açıldığında karşılama ekranında **Oturum aç** ve **Kayıt O
 
 ## Özel anahtarla oturum açın
 
-Açık anahtarınız (npub), başkalarıyla paylaştığınız adrestir. Özel anahtarınız (nsec) oturum açmanızı sağlar. nsec anahtarınıza sahip olan herkes profilinizi kullanabilir. White Noise kaybettiğiniz bir anahtarı kurtaramaz.
+Açık anahtarınız (`npub`), başkalarıyla paylaştığınız adrestir. Özel anahtarınız (`nsec`) oturum açmanızı sağlar. `nsec` anahtarınıza sahip olan herkes profilinizi kullanabilir. White Noise kaybettiğiniz bir anahtarı kurtaramaz.
 
 1. Karşılama ekranında **Oturum aç** düğmesini tıklayın.
-2. Anahtarınızı **Özel anahtar** alanına yapıştırın. Anahtar nsec ile başlar.
+2. Anahtarınızı **Özel anahtar** alanına yapıştırın. Anahtar `nsec` ile başlar.
 3. **Oturum aç** düğmesini tıklayın.
 
-White Noise **Bu özel anahtar geçerli değil. Kontrol edip tekrar deneyin.** uyarısını gösterirse anahtarın tamamını kopyaladığınızı kontrol edin. Oturum açma ekranına nsec girmeniz gerekir. Elinizde şifreli bir `ncryptsec1` yedeği varsa [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import) bölümüne bakın.
+White Noise **Bu özel anahtar geçerli değil. Kontrol edip tekrar deneyin.** uyarısını gösterirse anahtarın tamamını kopyaladığınızı kontrol edin. Oturum açma ekranı şifreli bir `ncryptsec1` yedeği değil, bir `nsec` kabul eder; [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import) bölümüne bakın.
 
 ## Uzak imzalayıcıyla oturum açın
 
 Uzak imzalayıcı kullanırsanız özel anahtarınız imzalayıcı uygulamasında kalır. White Noise imzalama işlemini bu uygulamadan ister. İmzalayıcıdan bir NIP-46 bunker bağlantısı almanız gerekir.
 
 1. **Oturum aç** ekranında **Uzak İmzalayıcı Kullan** seçeneğini tıklayın.
-2. Bağlantıyı **Bunker Bağlantısı** alanına yapıştırın. Bağlantı bunker:// ile başlar. **Devam et** düğmesini tıklayın.
+2. Bağlantıyı **Bunker Bağlantısı** alanına yapıştırın. Bağlantı `bunker://` ile başlar. **Devam et** düğmesini tıklayın.
 3. **Bu İmzalayıcıya İzin Ver** bölümünde White Noise’un istediği izinleri inceleyin. Bağlantı ancak izinleri onayladığınızda kurulur. **Onayla ve Bağlan** düğmesini tıklayın.
 4. İmzalayıcı uygulamanızda bağlantı isteğini onaylayın. **İmzalayıcı Onayı Gerekiyor** uyarısını görürseniz **Onay Sayfasını Aç** düğmesini tıklayın, işlemi tarayıcınızda tamamlayın ve ardından **Tamamladım** düğmesini tıklayın.
 
@@ -53,7 +57,7 @@ Oturum açtıktan sonra White Noise **Profilin**, **Takip Ettiğin Kişiler**, *
 - **Bu Mac’teki Sohbetler** adımında, yalnızca oturum açmak mevcut sohbetlerinizi ve mesajlarınızı geri getirmez. Başka bir cihaz kullanıyorsanız bu Mac’te sohbetlerinizi kontrol edene kadar o cihazdaki uygulamayı ve verilerini saklayın. Başka bir cihazdan sohbetleri aktarmak için [Bu Mac’i başka bir cihaza bağlayın](/docs/using/recovery/macos#link-this-mac-to-another-device) bölümüne bakın.
 - Sohbetleri açabilmeniz için **Güvenli Mesajlaşma** adımının tamamlanması gerekir.
 
-Listede **Sohbete Hazırsınız** yazdığında **Sohbetleri aç** düğmesini tıklayın. Bir adım başarısız olursa **Tekrar dene** düğmesini tıklayın. Durdurmak için **Oturum Açmayı İptal Et** düğmesini tıklayın. Bu Mac’te o profille oturum açılmaz. Profilde daha önce yaptığınız değişiklikler korunur.
+Listede **Sohbete Hazırsınız** yazdığında **Sohbetleri aç** düğmesini tıklayın. Bir adım başarısız olursa **Tekrar dene** düğmesini tıklayın. Kurulum kayıtlı bir oturum açma oturumunu geri yükleyemezse [Anahtarınızla oturum açın](/docs/using/recovery/macos#sign-in-with-your-key) bölümünde açıklandığı gibi **Giriş kurulumunu kurtar** seçeneğini kullanın. Durdurmak için **Oturum Açmayı İptal Et** düğmesini tıklayın. Bu Mac’te o profille oturum açılmaz. Profilde daha önce yaptığınız değişiklikler korunur.
 
 ## Neleri paylaşacağınızı seçin
 

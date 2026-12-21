@@ -22,10 +22,11 @@ Passe o cursor sobre uma mensagem para ver **Reagir**, **Responder** e **Mais**.
 
 - **Responder** cita a mensagem acima do campo de texto. Clique em **Cancelar resposta** para deixar de citá-la.
 - **Reagir** mostra as reações rápidas. **Mais emojis** abre toda a lista de emojis. Ao clicar duas vezes em uma mensagem, você adiciona a reação que escolheu em [Aparência](/docs/settings/macos#appearance). Para tirar uma reação que você enviou, clique nela abaixo da mensagem.
-- **Copiar texto** copia o texto da mensagem.
+- **Copiar texto** copia o texto da mensagem. Blocos de código delimitados também incluem um botão de copiar.
 - **Encaminhar…** abre **Encaminhar para**. Escolha uma ou mais conversas. Use **Pesquisar chats** para filtrar a lista.
 - **Informações da mensagem…** mostra quem enviou a mensagem, quando ela foi enviada, seu status e quando expira.
-- **Traduzir** mostra a mensagem no idioma escolhido. A tradução acontece neste Mac. Veja [Configurações do macOS](/docs/settings/macos#translation). Clique em **Mostrar original** para voltar ao original.
+- **Traduzir** mostra a mensagem no idioma escolhido. A tradução acontece neste Mac. Veja [Configurações do macOS](/docs/settings/macos#translation). Clique em **Mostrar original** para voltar ao original; **Mostrar tradução** permanece abaixo para que você possa ver a tradução de novo sem traduzir novamente.
+- **Ler em voz alta** lê uma mensagem de texto entregue neste Mac usando as vozes instaladas no macOS (funciona off-line). Escolha **Parar leitura** na mensagem ativa ou use a barra **Lendo em voz alta** na parte inferior da conversa (**Frase anterior**, **Pausar leitura** ou **Retomar leitura**, **Próxima frase**, **Parar leitura**) e os comandos correspondentes no menu **Conversa**. Iniciar uma mensagem de voz pausa Ler em voz alta, e iniciar Ler em voz alta interrompe a reprodução de voz. Se nenhuma voz compatível estiver instalada, o White Noise oferece **Abrir Ajustes do Sistema**.
 
 ## Editar uma mensagem
 

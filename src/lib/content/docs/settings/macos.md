@@ -29,13 +29,13 @@ The first group of pages is about your account: **Profile**, **Profile Keys**, *
 
 **Quick Reactions** sets the emoji shown in message actions. Click a reaction to replace it, or Control-click it to move it. **Restore Defaults** puts back the original set.
 
-## Translation
+### Translation
 
 Under **Preferences > Translation**, choose a language in **Translate To**. **Same as App Language** follows your **Language** choice.
 
 To translate a received message, choose **Translate** in its menu. Apple Translation translates on this Mac and downloads a language the first time it's needed. If translation isn't available on your Mac, this section says so.
 
-## Dictation
+### Dictation
 
 On macOS 26 or later, **Preferences** also has **Dictation**. Turn on **Dictate Messages**, then click the waveform button in the message field and speak. Your words appear in the field for you to check before you send. macOS turns your speech into text on this Mac and downloads its speech model from Apple; the audio isn't saved or sent. If **Speech Model** shows **Download**, click it first.
 
@@ -66,6 +66,8 @@ Under **Connectors**, click **Preview Prompt** to read a setup prompt, then **Co
 
 Turn on **Developer mode** for troubleshooting tools, including audit log export and the **Key Packages** and **Quarantined Groups** pages. See [macOS diagnostics and local logs](/docs/settings/macos/diagnostics#other-tools).
 
-## Find your version
+## Find your version and updates
 
 The version is at the bottom of the Settings sidebar, shown as **White Noise ·** followed by the version and, in parentheses, the build number. Include both when you report a problem.
+
+Direct DMG builds check for updates automatically via Sparkle 2, and include **White Noise > Check for Updates…** in the app menu. Source builds omit that menu item.

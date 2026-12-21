@@ -29,6 +29,10 @@ Vous pouvez choisir le contenu des notifications sous **Aperçu**.
 - **Expéditeur uniquement** : la personne qui a envoyé le message, sans le texte.
 - **Tout masquer** : une notification générique, sans expéditeur ni texte.
 
+## Agir depuis une notification
+
+Les notifications de message incluent **Répondre** (saisissez votre texte dans **Message** puis cliquez sur **Envoyer**) et **Marquer comme lu** pour vous permettre de réagir sans ramener White Noise au premier plan. Ces deux actions nécessitent de déverrouiller votre Mac avant de s’exécuter.
+
 ## Ce qui ne déclenche pas de notification
 
 - La discussion ouverte et visible à l’écran.

@@ -29,13 +29,13 @@ Il primo gruppo di pagine riguarda il tuo account: **Profilo**, **Chiavi del pro
 
 In **Reazioni rapide** scegli le emoji che compaiono tra le azioni sui messaggi. Fai clic su una reazione per sostituirla o fai clic tenendo premuto Ctrl per spostarla. Usa **Ripristina predefiniti** per tornare alle emoji iniziali.
 
-## Traduzione
+### Traduzione
 
 In **Preferenze > Traduzione**, scegli una lingua in **Traduci in**. **Come la lingua dell’app** usa la lingua impostata in **Lingua**.
 
 Per tradurre un messaggio ricevuto, scegli **Traduci** nel suo menu. Apple Translation traduce sul tuo Mac e scarica la lingua la prima volta che serve. Se la traduzione non è disponibile sul tuo Mac, in questa sezione compare un avviso.
 
-## Dettatura
+### Dettatura
 
 Su macOS 26 o versioni successive, nelle **Preferenze** trovi anche **Dettatura**. Attiva **Detta messaggi**, fai clic sul pulsante con la forma d’onda nel campo del messaggio e parla. Le parole appaiono nel campo, dove puoi controllarle prima di inviarle. macOS trascrive la tua voce su questo Mac e scarica il modello vocale da Apple. L’audio non viene salvato né inviato. Se in **Modello vocale** compare **Scarica**, fai prima clic su quel pulsante.
 
@@ -66,6 +66,8 @@ In **Connettori**, fai clic su **Anteprima prompt** per leggere il prompt di con
 
 Attiva **Modalità sviluppatore** per accedere agli strumenti di risoluzione dei problemi, tra cui l’esportazione dei log di audit e le pagine **Pacchetti chiavi** e **Gruppi in quarantena**. Vedi [Diagnostica di macOS e log locali](/docs/settings/macos/diagnostics#other-tools).
 
-## Trova la tua versione
+## Trova la tua versione e gli aggiornamenti
 
 In fondo alla barra laterale delle impostazioni trovi **White Noise ·** seguito dalla versione e, tra parentesi, dal numero di build. Indica entrambi quando segnali un problema.
+
+Le build DMG dirette verificano automaticamente la presenza di aggiornamenti tramite Sparkle 2 e includono **White Noise > Verifica aggiornamenti…** nel menu dell’app. Le build compilate dal codice sorgente non includono questa voce di menu.

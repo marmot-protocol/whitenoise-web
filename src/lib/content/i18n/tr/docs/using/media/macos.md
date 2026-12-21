@@ -29,11 +29,11 @@ Bir sohbette paylaşılan her şeyi görmek için Kontrol-Komut-I tuşlarıyla s
 
 Kayıt yapmak için **Mesaj** alanının yanındaki **Sesli mesaj** düğmesini tıklayın. **Kaydı bitir** düğmesini tıklayın, isterseniz kaydı dinleyin ve ardından **Gönder** düğmesini tıklayın. **Kaydı sil** kaydı kaldırır.
 
-Gelen bir sesli mesajı daha hızlı dinlemek için **Oynatma hızı** ayarını kullanın. Sesi bu Mac’te yazıya çevirmek için **Metne dönüştür** düğmesini tıklayın. İlk seferde **Konuşma modelini indir** düğmesini tıklamanız gerekebilir. Metni **Dökümü göster** ve **Dökümü gizle** seçenekleriyle açıp kapatabilirsiniz.
+Gelen bir sesli mesajı daha hızlı dinlemek için **Oynatma hızı** ayarını kullanın. Bir sesli mesaj bittiğinde White Noise, sohbetteki art arda gelen bir sonraki sesli mesajı otomatik olarak oynatır. Sesi bu Mac’te yazıya çevirmek için **Metne dönüştür** düğmesini tıklayın. İlk seferde **Konuşma modelini indir** düğmesini tıklamanız gerekebilir. Metni **Dökümü göster** ve **Dökümü gizle** seçenekleriyle açıp kapatabilirsiniz.
 
 ## GIF’ler
 
-GIF araması yapabilmek için uygulamayı derlerken bir GIPHY API anahtarı gerekir. [Mac derleme talimatlarındaki](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) isteğe bağlı yapılandırma adımını izleyin.
+Doğrudan DMG sürümleri GIF aramasını içerir. Kaynak koddan derliyorsanız GIF araması için [Mac derleme talimatlarındaki](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) isteğe bağlı yapılandırma adımında belirtilen GIPHY API anahtarı gerekir.
 
 **Arama yapmadan önce** sorgunuzun ve IP adresinizin GIPHY’ye gönderildiğini unutmayın. Gelen bir GIF’i açtığınızda da GIPHY ile bağlantı kurulur.
 
@@ -51,7 +51,7 @@ Yüklü paketler **Yüklü** altında görünür. **Kaldır** paketi kaldırır.
 
 ## Özel emojiler
 
-Emoji setlerini kullanmak için **Ek ekle > Özel Emojiler** komutunu seçin. **Emoji Setleri** bölümünde **Keşfet** veya **Emoji listenizden** seçenekleriyle set yükleyin ya da setin adresini **Bağlantıyla Ekle** alanına yapıştırın. **Kaldır**, bir setin emojilerini seçim listenizden çıkarır. Daha önce gönderdiğiniz mesajlardaki emojiler kalır.
+Emoji setlerini kullanmak için **Ek ekle > Özel Emojiler** komutunu seçin. **Emoji Setleri** bölümünde **Keşfet** sekmesinden, **Emoji listenizden** altından set yükleyin ya da setin adresini **Bağlantıyla Ekle** alanına yapıştırın. **Kaldır**, bir setin emojilerini seçim listenizden çıkarır. Daha önce gönderdiğiniz mesajlardaki emojiler kalır.
 
 ## İndirme konumu ve depolama
 
@@ -60,7 +60,7 @@ Bu ayarlar yalnızca geçerli profili etkiler. Ayarlar’ı ve ardından **Veri 
 - **İndirmeleri şuraya kaydet** indirme klasörünü gösterir. Başka klasör seçmek için **Klasörü değiştir…** düğmesini tıklayın veya **Her zaman nereye kaydedileceğini sor** ayarını açın.
 - **İndirme depolama sınırı**, **Boş disk alanını koru** ve **Otomatik indirme boyutu sınırı** White Noise’un ne kadar veri saklayacağını belirler. Depolama alanı dolduğunda indirmeler duraklatılır ve mevcut dosyalar korunur.
 - **Depolama alanını yönet**, **En büyük ekler** listesini gösterir. **Eski ekleri kaldır** ve her sohbet için **Tüm ekleri kaldır…** seçeneklerini sunar. Yerel kopyalarını kaldırdığınız ekler mesajlarda görünmeye devam eder. Erişilebilir oldukları sürece ekleri yeniden indirebilirsiniz.
-- **Medya önbelleği**, eklerin şifreli kopyalarını bu Mac’te tutar. **Önbelleği temizle…** bu kopyaları kaldırır. Hesaplar, mesajlar, taslaklar ve ayarlar korunur.
+- **Medya önbelleği**, eklerin şifreli kopyalarını bu Mac’te tutar. **Önbelleği temizle…** bu kopyaları kaldırır. Hesaplar, mesajlar, taslaklar ve ayarlar korunur. Paylaşılan medya ve şifreli bağlantı önizleme önbellekleri, oturumu kapattığınızda, bağlantıyı kaldırdığınızda veya bir hesabı sildiğinizde de temizlenir.
 
 ## İlgili konular
 

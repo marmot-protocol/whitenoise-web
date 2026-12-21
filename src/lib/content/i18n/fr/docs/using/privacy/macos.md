@@ -18,7 +18,7 @@ Certains contenus sont hébergés sur des serveurs externes à vos discussions. 
 
 - **Charger automatiquement les GIF distants** : lorsque ce réglage est activé, ouvrir une discussion peut communiquer à GIPHY votre adresse IP et le GIF demandé. Lorsqu’il est désactivé, vous devez cliquer sur un GIF reçu pour le charger.
 - **Charger automatiquement les autocollants** : lorsque ce réglage est activé, ouvrir une discussion peut communiquer votre adresse IP et l’autocollant demandé au serveur du pack. Lorsqu’il est désactivé, vous devez cliquer sur les autocollants des packs que vous n’avez pas installés pour les charger.
-- **Afficher les aperçus de liens** : affiche le titre et l’image des liens dans les discussions, ainsi que les publications Nostr vers lesquelles ils pointent. Le chargement d’un aperçu communique votre adresse IP au site lié, aux sites qui hébergent ses images et aux relais et services de recherche qui fournissent la publication.
+- **Afficher les aperçus de liens** : affiche le titre et l’image des liens dans les discussions, ainsi que les publications Nostr vers lesquelles ils pointent. Le chargement d’un aperçu communique votre adresse IP au site lié, aux sites qui hébergent ses images et aux relais et services de recherche qui fournissent la publication. Les aperçus récupérés sont mis en cache de façon chiffrée sur ce Mac et supprimés avec les caches de médias partagés lorsque vous vous déconnectez, dissociez ou supprimez un compte.
 
 Vos recherches sont aussi envoyées aux services concernés lorsque vous cherchez sur GIPHY un GIF à envoyer ou une photo de profil sur le web.
 
@@ -33,7 +33,7 @@ Résultat attendu : ses messages réapparaissent et vous pouvez lui écrire. Pou
 
 ## Effacer les données de l’application
 
-> **Attention :** **Effacer les données de l’app…** déconnecte tous les comptes et efface définitivement toutes les données de White Noise sur ce Mac, y compris les discussions et les messages. White Noise revient à son état d’origine, comme lors d’une nouvelle installation. Cette action est irréversible. Sauvegardez d’abord la clé privée de chaque profil et vérifiez que toutes les sauvegardes sont enregistrées.
+> **Attention :** **Effacer les données de l’app…** déconnecte tous les comptes et efface définitivement toutes les données de White Noise sur ce Mac, y compris les discussions et les messages. White Noise revient à son état d’origine, comme lors d’une nouvelle installation. Cette action est irréversible. Sauvegardez d’abord la clé privée de chaque profil et vérifiez que vous disposez d’une copie exploitable ou d’une méthode locale de confiance pour la déchiffrer avant d’effacer ; voir [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
 
 1. Dans **Confidentialité et sécurité**, sous **Données de l’appareil**, cliquez sur **Effacer les données de l’app…**.
 2. Dans **Effacer les données de l’app ?**, cliquez sur **Effacer les données de l’app**.

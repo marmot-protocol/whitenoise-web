@@ -31,15 +31,15 @@ White Noise bu Mac’te birden fazla profilin oturumunu açık tutabilir. Her pr
 
 Oturumunuz kapanır. Hesap bu Mac’te yerel verileriyle birlikte kalır. Daha sonra özel anahtarınızla yeniden oturum açabilirsiniz.
 
-> **Bu Mac’teki verileri sil** seçeneğini açmak, bu hesabı ve hesabın tüm yerel verilerini bu Mac’ten kaldırır. İşlem geri alınamaz. Önce özel anahtarınızı yedekleyin.
+> **Bu Mac’teki verileri sil** seçeneğini açmak, bu hesabı ve hesabın tüm yerel verilerini bu Mac’ten kaldırır. İşlem geri alınamaz. Önce özel anahtarınızı yedekleyin ve onu kurtarabildiğinizi doğrulayın; bkz. [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import).
 
 Oturumu kapatırken verileri silmek için **Bu Mac’teki verileri sil** seçeneğini açın, **Profil adı** alanına profil adını yazın ve **Oturumu kapat ve verileri sil** düğmesini tıklayın. Bu Mac diğer cihazlarınıza bağlıysa o cihazlar katıldıkları sohbetleri korur ve bu Mac’i sohbetlerden çıkarır. Bu işlem yaklaşık 30 saniye sürebilir.
 
 ## Profili silin
 
-> Profili sildiğinizde bu Mac’te o profile ait sohbetler, medya, taslaklar ve özel anahtar silinir. Yeniden oturum açmak bunları geri getirmez. Gruplarınızdan ayrılırsınız ve yeniden katılmak için yeni davetlere ihtiyacınız olur. Başkalarının veya bağımsız rölelerin sakladığı mesajlar ve profil bilgileri kalabilir.
+> Profili sildiğinizde bu Mac’te o profile ait sohbetler, medya, taslaklar ve özel anahtar silinir. Yeniden oturum açmak bunları geri getirmez. Bu Mac profiliniz için tek cihazınızsa gruplarınızdan ayrılırsınız ve yeniden katılmak için yeni davetlere ihtiyacınız olur; başka bağlı cihazlarınız varsa o cihazlar bu sohbetleri korur ve bu Mac’i sohbetlerden çıkarır. Başkalarının veya bağımsız rölelerin sakladığı mesajlar ve profil bilgileri kalabilir.
 
-1. Özel anahtarınızı yedekleyin ve yedeğin kaydedildiğini doğrulayın. [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/macos) kılavuzuna bakın.
+1. Özel anahtarınızı yedekleyin ve kullanılabilir bir kopyanızın ya da güvenilir bir yerel şifre çözme yönteminizin olduğunu doğrulayın. [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/macos) ile [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import) kılavuzlarına bakın.
 2. Ayarlar’da kenar çubuğundaki **Profili Sil** seçeneğini, ardından **Profili Sil…** düğmesini tıklayın.
 3. Kaldırılacak verilerin listesini okuyun.
 4. Profil adını ekranda göründüğü gibi yazın ve **Profili Sil** düğmesini tıklayın.

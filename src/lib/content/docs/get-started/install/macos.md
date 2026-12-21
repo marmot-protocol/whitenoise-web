@@ -6,9 +6,13 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos). The guides 
 
 ## Get the app
 
-To use the Mac app, follow the [build instructions on GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). You need Xcode with the Swift 6 toolchain and a network connection for the first build. Check [Download](/download) for new distribution options.
+1. Download the notarized disk image (`White-Noise-macOS-arm64.dmg`) from [Download](/download) or [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest).
+2. Open the `.dmg` file and drag **White Noise** into your **Applications** folder.
+3. Open **White Noise** from **Applications**. Direct DMG builds check for updates automatically, and you can check manually from **White Noise > Check for Updates…**.
 
-> **Before you build:** Running the project from Xcode builds a development app called **White Noise Dev**. It keeps its data apart from the regular White Noise app, so profiles and chats you create in one don't appear in the other. If you test sign-in with a real identity, back up its private key first.
+To build the app yourself instead, follow the [build instructions on GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). You need Xcode with the Swift 6 toolchain and a network connection for the first build.
+
+> **Before you build from source:** Running the project from Xcode builds a development app called **White Noise Dev**. It keeps its data apart from the regular White Noise app, so profiles and chats you create in one don't appear in the other. If you test sign-in with a real identity, back up its private key first.
 
 **Expected result:** White Noise opens on a welcome screen with **Sign In** and **Sign Up**.
 
@@ -25,20 +29,20 @@ If you leave before finishing, White Noise asks **Discard This Profile?** Click 
 
 ## Sign in with a private key
 
-Your public key (npub) is the address you share with people. Your private key (nsec) signs you in. Anyone who has your nsec can use your profile, and White Noise can't recover a lost one.
+Your public key (`npub`) is the address you share with people. Your private key (`nsec`) signs you in. Anyone who has your `nsec` can use your profile, and White Noise can't recover a lost one.
 
 1. Click **Sign In** on the welcome screen.
-2. Paste your key into **Private Key**. It starts with nsec.
+2. Paste your key into **Private Key**. It starts with `nsec`.
 3. Click **Sign In**.
 
-If White Noise says **That private key isn’t valid. Check it and try again.**, check that you copied the whole key. The sign-in screen accepts an nsec, not an encrypted `ncryptsec1` backup; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
+If White Noise says **That private key isn’t valid. Check it and try again.**, check that you copied the whole key. The sign-in screen accepts an `nsec`, not an encrypted `ncryptsec1` backup; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
 
 ## Sign in with a remote signer
 
 With a remote signer, your private key stays in your signer app and White Noise asks it to sign. You need a NIP-46 bunker link from the signer.
 
 1. On the **Sign In** screen, click **Use a Remote Signer**.
-2. Paste the link into **Bunker Link**. It starts with bunker://. Click **Continue**.
+2. Paste the link into **Bunker Link**. It starts with `bunker://`. Click **Continue**.
 3. Under **Allow This Signer**, review the permissions White Noise asks for. Nothing connects until you approve them. Click **Approve and Connect**.
 4. Approve the connection request in your signer app. If **Signer Approval Required** appears, click **Open Approval Page**, finish in your browser, then click **I’ve Finished**.
 
@@ -53,7 +57,7 @@ After you sign in, White Noise works through a checklist: **Your Profile**, **Pe
 - **Chats on This Mac**: signing in alone does not restore your existing chats or messages. If you use another device, keep its app and data until you've checked your chats here. To bring chats from another device, see [Link this Mac to another device](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Secure Messaging** must be ready before you can open Chats.
 
-When the checklist says **You’re Ready to Chat**, click **Open Chats**. If a step fails, click **Try Again**. To stop, click **Cancel Sign-In**; the profile won't be signed in on this Mac, and changes already made to it are kept.
+When the checklist says **You’re Ready to Chat**, click **Open Chats**. If a step fails, click **Try Again**. If setup cannot restore a saved sign-in session, use **Recover Sign-In Setup** as described in [Sign in with your key](/docs/using/recovery/macos#sign-in-with-your-key). To stop, click **Cancel Sign-In**; the profile won't be signed in on this Mac, and changes already made to it are kept.
 
 ## Choose what you share
 

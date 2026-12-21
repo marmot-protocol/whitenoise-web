@@ -43,7 +43,6 @@ const schema = $derived({
             <Text role="lead">{t("hero.lead")}</Text>
             <Action href={href("/download")} label={t("hero.download")} icon="down" />
             <TextLink href={href("/download#first-message")}>{t("hero.firstChat")}</TextLink>
-            <TextLink href={href("/docs/get-started/install/macos")}>{t("hero.macBuild")}</TextLink>
             <Text role="small" tone="muted">{t("hero.note")}</Text>
         </div>
     </section>

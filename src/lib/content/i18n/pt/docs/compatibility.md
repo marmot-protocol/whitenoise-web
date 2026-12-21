@@ -1,6 +1,6 @@
 # Compatibilidade
 
-Esta página lista as versões publicadas e as bases de código-fonte com as quais estes guias foram verificados. Os outros guias apontam para cá para concentrar os detalhes de versão em um só lugar. Para os apps de celular, vá para [Download](/download). Para os pacotes do Linux, veja [Instalar e configurar o White Noise](/docs/get-started/install/linux). Para o app do Mac, veja o guia de [macOS](/docs/get-started/install/macos).
+Esta página lista as versões publicadas e as bases de código-fonte com as quais estes guias foram verificados. Os outros guias apontam para cá para concentrar os detalhes de versão em um só lugar. Para baixar no iPhone, Android e Mac, vá para [Download](/download). Os pacotes do Linux e o app para Mac também têm guias de configuração: [Linux](/docs/get-started/install/linux) e [macOS](/docs/get-started/install/macos).
 
 ## Versões de referência por plataforma
 
@@ -39,11 +39,11 @@ Os controles de novo chat variam entre essas versões de referência. A compila�
 
 ### macOS
 
-É preciso ter um Mac com chip da Apple e macOS 15.6 ou mais recente. Ainda não há um download público. Para usar o app, compile a partir do [repositório do código-fonte](https://github.com/marmot-protocol/whitenoise-mac). Veja [Instalar e configurar o White Noise](/docs/get-started/install/macos).
+É preciso ter um Mac com chip da Apple e macOS 15.6 ou mais recente. Obtenha a imagem de disco notarizada com Developer ID (`White-Noise-macOS-arm64.dmg`) em [Download](/download) ou no [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), ou compile a partir do [repositório do código-fonte](https://github.com/marmot-protocol/whitenoise-mac); veja [Instalar e configurar o White Noise](/docs/get-started/install/macos).
 
-- Código-fonte revisado: versão 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, verificado em 20 de dezembro de 2026.
-- Evidência: revisão do código-fonte. O app não foi compilado nem executado para estes guias, e os guias de macOS não têm capturas de tela.
-- Verificações pendentes: execução do app, entrega de mensagens, notificações, vinculação de dispositivos e recuperação.
+- Versão: `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, verificada em 21 de dezembro de 2026. As compilações DMG diretas incluem atualizações automáticas via Sparkle 2 (**White Noise > Buscar Atualizações…**).
+- Evidência: revisão do código-fonte de `v2026.12.21` (build 34). Os guias de macOS ainda não têm capturas de tela.
+- Verificações pendentes: entrega completa de mensagens de ponta a ponta, notificações, vinculação de dispositivos e recuperação.
 
 ### Computador do conector de agentes
 
@@ -52,7 +52,7 @@ O guia de configuração atual no site lista Mac e Linux. O suporte ao Windows �
 ## O que isso significa
 
 - As instruções de iOS e Android usam os códigos-fonte revisados acima. As capturas de tela do iOS abrangem duas compilações locais identificadas separadamente. Se um controle for diferente, compare a versão do seu app com a versão de referência dessa plataforma e atualize o app quando houver uma versão mais nova.
-- As instruções de macOS seguem o código-fonte revisado acima. Não havia uma versão pública para Mac para comparar.
+- As instruções de macOS seguem a versão revisada acima. Se um controle for diferente, compare a versão do seu app com a referência do macOS e escolha **White Noise > Buscar Atualizações…** (ou instale o DMG mais recente no GitHub Releases).
 - As instruções do Linux usam o código-fonte revisado acima, que pode incluir controles mais novos que a versão pública. O app do Linux usa um cofre criptografado por senha e tem seu próprio procedimento de backup; as instruções de recuperação do celular não se aplicam a esse cofre.
 - As capturas de tela de dispositivos usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo delas. As ilustrações adicionais do app usam as renderizações de referência da interface registradas no projeto Android, no código-fonte revisado. Elas ilustram os controles sem afirmar que esses recursos foram executados em um dispositivo.
 - Os guias foram verificados com essas fontes e continuam sem teste de ponta a ponta em cada versão.

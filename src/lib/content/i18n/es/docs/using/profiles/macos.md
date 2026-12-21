@@ -31,15 +31,15 @@ White Noise permite mantener la sesión iniciada en varios perfiles en este Mac.
 
 La sesión se cierra. La cuenta y sus datos locales permanecen en el Mac, así que más adelante podrás volver a iniciar sesión con tu clave privada.
 
-> Ten cuidado al activar **Borrar los datos de este Mac**. Esta opción borra de este Mac la cuenta y todos sus datos locales. Esta acción es irreversible. Primero haz una copia de seguridad de tu clave privada.
+> **Advertencia:** Activar **Borrar los datos de este Mac** borra de este Mac la cuenta y todos sus datos locales. Esta acción es irreversible. Primero haz una copia de seguridad de tu clave privada y confirma que puedes recuperarla; consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).
 
 Para borrar los datos al cerrar sesión, activa **Borrar los datos de este Mac**, escribe el nombre del perfil en **Nombre del perfil** y haz clic en **Cerrar sesión y borrar datos**. Si este Mac está vinculado a tus otros dispositivos, ellos conservan los chats en los que participan y completan la eliminación de este Mac de esos chats. Esto puede tardar unos 30 segundos.
 
 ## Elimina un perfil
 
-> Antes de eliminar un perfil, ten en cuenta que se borran de este Mac sus chats, archivos multimedia, borradores y clave privada. Volver a iniciar sesión no los recupera. Saldrás de tus grupos y necesitarás nuevas invitaciones para volver a unirte. Pueden conservarse mensajes e información de perfil en poder de otras personas o de relés independientes.
+> **Advertencia:** Eliminar un perfil borra de este Mac sus chats, archivos multimedia, borradores y clave privada. Volver a iniciar sesión no los recupera. Si este Mac es tu único dispositivo para el perfil, saldrás de tus grupos y necesitarás nuevas invitaciones para volver a unirte; si quedan otros dispositivos vinculados, conservan esos chats y quitan este Mac de ellos. Pueden conservarse mensajes e información de perfil en poder de otras personas o de relés independientes.
 
-1. Haz una copia de seguridad de tu clave privada y comprueba que se haya guardado. Consulta [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/macos).
+1. Haz una copia de seguridad de tu clave privada y confirma que tienes una copia utilizable o un método local de descifrado de confianza. Consulta [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/macos) e [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).
 2. En Configuración, haz clic en **Eliminar perfil** en la barra lateral y luego en **Eliminar perfil…**.
 3. Lee la lista de lo que se va a eliminar.
 4. Escribe el nombre del perfil tal como aparece y haz clic en **Eliminar perfil**.

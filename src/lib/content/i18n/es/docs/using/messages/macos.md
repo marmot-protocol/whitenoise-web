@@ -22,10 +22,11 @@ Coloca el puntero sobre un mensaje para ver **Reaccionar**, **Responder** y **M�
 
 - **Responder** cita el mensaje encima del campo de escritura. Haz clic en **Cancelar respuesta** para quitar la cita.
 - **Reaccionar** ofrece reacciones rápidas. **Más emojis** abre el selector completo. Al hacer doble clic en un mensaje, se añade la reacción que elegiste en [Apariencia](/docs/settings/macos#appearance). Para quitar tu reacción, haz clic en ella debajo del mensaje.
-- **Copiar texto** copia el texto del mensaje.
+- **Copiar texto** copia el texto del mensaje. Los bloques de código delimitados también incluyen un botón para copiar.
 - **Reenviar…** abre **Reenviar a**. Elige uno o varios chats. Usa **Buscar chats** para filtrar la lista.
 - **Información del mensaje…** muestra quién lo envió, cuándo, su estado y cuándo caduca.
-- **Traducir** muestra el mensaje en el idioma que elegiste y lo traduce en este Mac. Consulta [Configuración en macOS](/docs/settings/macos#translation). Haz clic en **Mostrar original** para volver al texto original.
+- **Traducir** muestra el mensaje en el idioma que elegiste y lo traduce en este Mac. Consulta [Configuración en macOS](/docs/settings/macos#translation). Haz clic en **Mostrar original** para volver al texto original; **Mostrar traducción** permanece debajo para que puedas ver de nuevo la traducción sin volver a traducir.
+- **Leer en voz alta** lee un mensaje de texto entregado en este Mac usando las voces instaladas en macOS (funciona sin conexión). Elige **Detener lectura** en el mensaje activo o usa la barra **Leyendo en voz alta** al final del chat (**Frase anterior**, **Pausar lectura** o **Reanudar lectura**, **Frase siguiente**, **Detener lectura**) y los comandos correspondientes en el menú **Conversación**. Al iniciar un mensaje de voz se pausa la lectura en voz alta, y al iniciar **Leer en voz alta** se detiene la reproducción de voz. Si no hay ninguna voz compatible instalada, White Noise ofrece **Abrir Ajustes del Sistema**.
 
 ## Edita un mensaje
 

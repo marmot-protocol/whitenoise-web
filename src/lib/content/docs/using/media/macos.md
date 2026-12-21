@@ -29,11 +29,11 @@ To see everything shared in a chat, open its info with Control-Command-I and cli
 
 Click **Voice Message** beside the **Message** field to record. Click **Finish recording**, listen back if you like, then click **Send**. **Delete recording** discards it.
 
-On a received voice message, use **Playback speed** to listen faster. Click **Transcribe** to turn it into text on this Mac; the first time, you may need to click **Download Speech Model**. **Show Transcript** and **Hide Transcript** toggle the text.
+On a received voice message, use **Playback speed** to listen faster. When a voice message finishes, White Noise automatically plays the next consecutive voice message in the conversation. Click **Transcribe** to turn it into text on this Mac; the first time, you may need to click **Download Speech Model**. **Show Transcript** and **Hide Transcript** toggle the text.
 
 ## GIFs
 
-GIF search requires a GIPHY API key when you build the app. Follow the optional configuration step in the [Mac build instructions](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
+Direct DMG releases include GIF search. If you build from source, GIF search requires a GIPHY API key from the optional configuration step in the [Mac build instructions](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Before you search:** your search and IP address are sent to GIPHY. Opening a received GIF also contacts GIPHY.
 
@@ -51,7 +51,7 @@ Installed packs appear under **Installed**, where **Remove** uninstalls a pack a
 
 ## Custom emoji
 
-Choose **Add attachment > Custom Emoji** to use emoji sets. Under **Emoji Sets**, install a set from **Discover**, from **From Your Emoji List**, or by pasting its address into **Add by Link**. **Remove** takes a set's emoji out of your picker; messages you already sent keep them.
+Choose **Add attachment > Custom Emoji** to use emoji sets. Under **Emoji Sets**, install a set from **Discover**, under **From Your Emoji List**, or by pasting its address into **Add by Link**. **Remove** takes a set's emoji out of your picker; messages you already sent keep them.
 
 ## Download location and storage
 
@@ -60,7 +60,7 @@ These settings apply to the current profile. Open Settings, then **Data Usage**.
 - **Save downloads to** shows the folder. Click **Change Folder…** to pick another, or turn on **Always ask where to save**.
 - **Download storage limit**, **Keep disk space free** and **Automatic download size limit** control how much White Noise keeps. When storage is full, downloads pause and existing files are kept.
 - **Manage Storage** lists **Largest Attachments** and offers **Remove Older Attachments** and, per chat, **Remove All Attachments…**. Removed attachments stay in their messages, and you can download them again while they're still available.
-- **Media Cache** holds encrypted copies of attachments on this Mac. **Clear Cache…** removes them without removing accounts, messages, drafts or settings.
+- **Media Cache** holds encrypted copies of attachments on this Mac. **Clear Cache…** removes them without removing accounts, messages, drafts or settings. Shared media and encrypted link-preview caches are also cleared when you sign out, unlink or remove an account.
 
 ## Related
 

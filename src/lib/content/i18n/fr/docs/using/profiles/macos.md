@@ -31,15 +31,15 @@ White Noise peut garder plusieurs profils connectés sur ce Mac. Chacun a ses pr
 
 Résultat attendu : vous êtes déconnecté. Le compte et ses données locales restent sur ce Mac ; vous pourrez donc vous reconnecter plus tard avec votre clé privée.
 
-> **Avertissement :** activer **Effacer les données de ce Mac** supprime ce compte et toutes ses données locales de ce Mac. Cette action est irréversible. Sauvegardez d’abord votre clé privée.
+> **Avertissement :** activer **Effacer les données de ce Mac** supprime ce compte et toutes ses données locales de ce Mac. Cette action est irréversible. Sauvegardez d’abord votre clé privée et vérifiez que vous pouvez la récupérer ; voir [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
 
 Pour effacer les données en vous déconnectant, activez **Effacer les données de ce Mac**, saisissez le nom du profil dans **Nom du profil**, puis cliquez sur **Se déconnecter et effacer les données**. Si ce Mac est associé à vos autres appareils, ceux-ci conservent les discussions dont ils font partie et terminent le retrait de ce Mac, ce qui peut prendre environ 30 secondes.
 
 ## Supprimer un profil
 
-> **Avertissement :** supprimer un profil retire de ce Mac ses discussions, ses médias et ses brouillons, ainsi que sa clé privée. Vous reconnecter ne les restaurera pas. Vous quittez vos groupes et aurez besoin de nouvelles invitations pour les rejoindre. Les messages et les informations de profil détenus par d’autres personnes ou par des relais indépendants peuvent subsister.
+> **Avertissement :** supprimer un profil retire de ce Mac ses discussions, ses médias et ses brouillons, ainsi que sa clé privée. Vous reconnecter ne les restaurera pas. Si ce Mac est votre seul appareil pour ce profil, vous quittez vos groupes et aurez besoin de nouvelles invitations pour les rejoindre ; si d’autres appareils associés subsistent, ils conservent ces discussions et en retirent ce Mac. Les messages et les informations de profil détenus par d’autres personnes ou par des relais indépendants peuvent subsister.
 
-1. Sauvegardez votre clé privée et vérifiez que la sauvegarde est bien enregistrée. Voir [Sauvegarder et récupérer votre compte](/docs/using/recovery/macos).
+1. Sauvegardez votre clé privée et vérifiez que vous disposez d’une copie exploitable ou d’une méthode locale de confiance pour la déchiffrer. Voir [Sauvegarder et récupérer votre compte](/docs/using/recovery/macos) et [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
 2. Dans les Paramètres, cliquez sur **Supprimer le profil** dans la barre latérale, puis sur **Supprimer le profil…**.
 3. Lisez la liste de ce qui est supprimé.
 4. Saisissez le nom du profil exactement tel qu’il est affiché, puis cliquez sur **Supprimer le profil**.

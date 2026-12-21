@@ -29,6 +29,10 @@ Mac’inizi yeniden başlattıktan sonra da bildirim almaya devam etmek için [T
 - **Yalnızca gönderen**: metin olmadan, yalnızca mesajın kimden geldiği.
 - **Tümünü gizle**: gönderen veya metin içermeyen genel bir bildirim.
 
+## Bildirimden işlem yapın
+
+Mesaj bildirimleri, White Noise’u öne getirmeden yanıt verebilmeniz için **Yanıtla** (**Mesaj** alanına metin girip **Gönder** düğmesini tıklayın) ve **Okundu olarak işaretle** işlemlerini içerir. Her iki işlemin çalışması için önce Mac’inizin kilidini açmanız gerekir.
+
 ## Hangi durumlarda bildirim gelmez
 
 - Açık olan ve ekranda gördüğünüz sohbet.

@@ -40,7 +40,7 @@ Jos White Noise ei voi jatkaa tallennetusta käyttöönottovaiheesta, se tarjoaa
 
 ## Linkitä tämä Mac toiseen laitteeseen
 
-Linkittäminen lisää laitteen profiiliisi. Kun hyväksyt pyynnön, voit antaa uudelle laitteelle pääsyn aiempiin keskusteluihin ja niiden historiaan. Molemmissa laitteissa pitää olla White Noise ja laitteiden linkitys käytössä. Molempien on oltava verkossa. Avaa asetukset ja **Laitteet**. Valitse **Lisää laite…**, jos haluat hyväksyä toiselta laitteelta tulevan pyynnön, tai **Linkitä tämä Mac…**, jos tämä Mac on uusi laite.
+Linkittäminen lisää laitteen profiiliisi. Kun hyväksyt pyynnön, voit antaa uudelle laitteelle pääsyn aiempiin keskusteluihin ja niiden historiaan. Molemmissa laitteissa pitää olla White Noise ja laitteiden linkitys käytössä (**Laitteet** näkyy asetuksissa vain, kun laitteiden linkitys on saatavilla koontiversiossasi), ja molempien on oltava verkossa. Avaa asetukset ja **Laitteet**. Valitse **Lisää laite…**, jos haluat hyväksyä toiselta laitteelta tulevan pyynnön, tai **Linkitä tämä Mac…**, jos tämä Mac on uusi laite.
 
 **Kun tämä Mac on uusi laite**
 
@@ -62,6 +62,10 @@ Linkittäminen lisää laitteen profiiliisi. Kun hyväksyt pyynnön, voit antaa 
 Voit linkittää enintään 20 laitetta. Kohdan **Laitteesi** toiminto **Poista laite…** poistaa laitteen keskusteluistasi, minkä jälkeen se ei enää saa niiden viestejä. Jos haluat poistaa tämän Macin, kirjaudu ulos.
 
 **Kirjautumisten tarkistaminen.** White Noise näyttää kohdassa **Kirjautumiset** profiilisi kirjautumiset, joita mikään laitteistasi ei tunnista. Jos et kirjautunut itse, valitse **Se en ollut minä…**. Jollakulla toisella saattaa olla yksityinen avaimesi. Poista tunnistamattomat laitteet ja harkitse siirtymistä uudelle tilille.
+
+## Salatun varmuuskopion tuonti
+
+White Noise vie salasanalla suojatut identiteetin varmuuskopiot NIP-49-`ncryptsec1`-merkkijonoina. Nykyiset kirjautumisnäkymät vaativat salauksesta puretun yksityisen avaimen (`nsec`). Ennen kuin poistat profiilin tai tyhjennät sovelluksen tiedot, pidä olemassa oleva asennus kirjautuneena sisään ja varmista luotettava paikallinen tapa purkaa `ncryptsec1`-varmuuskopiosi salaus. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
 
 ## Uloskirjautuminen tai poistaminen
 

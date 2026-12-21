@@ -18,7 +18,7 @@ Bazı içerikler sohbetlerinizin dışındaki sunuculardan yüklenir. İçerik y
 
 - **Uzak GIF’leri otomatik yükle** açıkken bir sohbeti açtığınızda GIPHY, IP adresinizi ve hangi GIF’in istendiğini görebilir. Ayar kapalıyken gelen GIF’ler ancak üzerlerine tıkladığınızda yüklenir.
 - **Çıkartmaları otomatik yükle** açıkken bir sohbeti açtığınızda paket sunucusu, IP adresinizi ve hangi çıkartmanın istendiğini görebilir. Ayar kapalıyken yüklemediğiniz paketlerdeki çıkartmalar ancak üzerlerine tıkladığınızda yüklenir.
-- **Bağlantı önizlemelerini göster**, sohbetlerdeki bağlantıların başlık ve görsellerinin yanı sıra bağlantıların yönlendirdiği Nostr gönderilerini de gösterir. Önizleme yüklendiğinde IP adresinizi bağlantının yönlendirdiği site, görselleri barındıran siteler ve gönderiyi bulup getirmek için kullanılan röleler ile arama hizmetleri görür.
+- **Bağlantı önizlemelerini göster**, sohbetlerdeki bağlantıların başlık ve görsellerinin yanı sıra bağlantıların yönlendirdiği Nostr gönderilerini de gösterir. Önizleme yüklendiğinde IP adresinizi bağlantının yönlendirdiği site, görselleri barındıran siteler ve gönderiyi bulup getirmek için kullanılan röleler ile arama hizmetleri görür. Alınan önizlemeler bu Mac’te şifreli olarak önbelleğe alınır ve oturumu kapattığınızda, bağlantıyı kaldırdığınızda veya bir hesabı sildiğinizde paylaşılan medya önbellekleriyle birlikte temizlenir.
 
 Göndermek üzere GIPHY’de GIF aradığınızda veya web’de profil fotoğrafı aradığınızda da arama sorgunuz ilgili hizmete iletilir.
 
@@ -33,7 +33,7 @@ Kişinin mesajları yeniden görünür ve ona mesaj gönderebilirsiniz. Birini e
 
 ## Uygulama verilerini silin
 
-> **Uygulama verilerini sil…** tüm hesapların oturumunu kapatır ve sohbetler ile mesajlar dahil tüm White Noise verilerini bu Mac’ten kalıcı olarak kaldırır. Uygulama ilk kurulduğu duruma döner. İşlem geri alınamaz. Önce her profilin özel anahtarını yedekleyin ve tüm yedeklerin kaydedildiğini doğrulayın.
+> **Uygulama verilerini sil…** tüm hesapların oturumunu kapatır ve sohbetler ile mesajlar dahil tüm White Noise verilerini bu Mac’ten kalıcı olarak kaldırır. Uygulama ilk kurulduğu duruma döner. İşlem geri alınamaz. Silmeden önce her profilin özel anahtarını yedekleyin ve çalışan bir kopyanızın ya da güvenilir bir yerel şifre çözme yönteminizin olduğunu doğrulayın; bkz. [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import).
 
 1. **Gizlilik ve güvenlik** bölümündeki **Cihaz verileri** altında **Uygulama verilerini sil…** düğmesini tıklayın.
 2. **Uygulama verileri silinsin mi?** sorusu göründüğünde **Uygulama verilerini sil** düğmesini tıklayın.

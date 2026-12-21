@@ -41,7 +41,7 @@ Lokit voivat sisältää ryhmä- ja viestitunnisteita. Tarkista viety tiedosto e
 
 ## Muut työkalut
 
-Kun **Kehittäjätila** on käytössä, **Kehittäjätyökalut** näyttää myös White Noisen tietojen sijainnin tällä Macilla toiminnolla **Näytä Finderissa** sekä sivut **Avainpaketit** ja **Karanteenissa olevat ryhmät**. Ryhmä asetetaan karanteeniin, kun White Noise ei voi ladata turvallisesti sen tälle Macille tallennettua salaustilaa. **Yritä palautusta uudelleen** yrittää palautusta uudelleen poistamatta viestihistoriaa tai liittymättä ryhmään uudelleen.
+Kun **Kehittäjätila** on käytössä, **Kehittäjätyökalut** näyttää myös White Noisen tietojen sijainnin tällä Macilla toiminnolla **Näytä Finderissa** sekä sivut **Avainpaketit** ja **Karanteenissa olevat ryhmät**. **Avainpaketit** näyttää aktiiviset avainpaketit kohdissa **Nykyinen tällä Macilla** ja **Muut KeyPackaget releillä** (merkinnällä **Kvanttiturvallinen** tai **Klassinen**) sekä kohdan **Relen tapahtumahistoria**, ja toiminnolla **Päivitä** voit tehdä kyselyn releillesi. Ryhmä asetetaan karanteeniin, kun White Noise ei voi ladata turvallisesti sen tälle Macille tallennettua salaustilaa. **Yritä palautusta uudelleen** yrittää palautusta uudelleen poistamatta viestihistoriaa tai liittymättä ryhmään uudelleen.
 
 ## Ongelmasta ilmoittaminen
 

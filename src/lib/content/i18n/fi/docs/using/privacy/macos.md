@@ -18,7 +18,7 @@ Osa sisällöstä ladataan keskustelujesi ulkopuolisilta palvelimilta. Lataamine
 
 - **Lataa etä-GIFit automaattisesti**. Kun asetus on päällä, keskustelun avaaminen voi välittää GIPHYlle IP-osoitteesi ja tiedon pyydetystä GIF-kuvasta. Muuten vastaanotetut GIF-kuvat ladataan vain, kun napsautat niitä.
 - **Lataa tarrat automaattisesti**. Kun asetus on päällä, keskustelun avaaminen voi välittää tarrapaketin palvelimelle IP-osoitteesi ja tiedon pyydetystä tarrasta. Muuten asentamattomien pakettien tarrat ladataan vain, kun napsautat niitä.
-- **Näytä linkkien esikatselut** näyttää keskustelun linkkien otsikot ja kuvat sekä Nostr-julkaisut, joihin ne viittaavat. Esikatselun lataaminen välittää IP-osoitteesi linkitetyille sivustoille, niiden kuvia tarjoaville palvelimille sekä releille ja hakupalveluille, joista julkaisu haetaan.
+- **Näytä linkkien esikatselut** näyttää keskustelun linkkien otsikot ja kuvat sekä Nostr-julkaisut, joihin ne viittaavat. Esikatselun lataaminen välittää IP-osoitteesi linkitetyille sivustoille, niiden kuvia tarjoaville palvelimille sekä releille ja hakupalveluille, joista julkaisu haetaan. Haetut esikatselut tallennetaan salattuina välimuistiin tällä Macilla, ja ne poistetaan yhdessä jaetun median välimuistien kanssa, kun kirjaudut ulos, purat linkityksen tai poistat tilin.
 
 Kun etsit lähetettävää GIF-kuvaa GIPHYstä tai profiilikuvaa verkosta, hakusi välitetään kyseiselle palvelulle.
 
@@ -33,7 +33,7 @@ Henkilön viestit tulevat taas näkyviin ja voit lähettää hänelle viestejä.
 
 ## Sovelluksen tietojen tyhjentäminen
 
-> **Varoitus.** **Tyhjennä sovelluksen tiedot…** kirjaa kaikki tilit ulos ja poistaa tältä Macilta pysyvästi kaikki White Noisen tiedot, myös keskustelut ja viestit. Seuraavalla avauskerralla White Noise on samassa tilassa kuin juuri asennettuna. Toimintoa ei voi perua. Varmuuskopioi ensin jokaisen profiilin yksityinen avain ja varmista, että kaikki varmuuskopiot on tallennettu.
+> **Varoitus.** **Tyhjennä sovelluksen tiedot…** kirjaa kaikki tilit ulos ja poistaa tältä Macilta pysyvästi kaikki White Noisen tiedot, myös keskustelut ja viestit. Seuraavalla avauskerralla White Noise on samassa tilassa kuin juuri asennettuna. Toimintoa ei voi perua. Varmuuskopioi ensin jokaisen profiilin yksityinen avain ja varmista ennen tyhjentämistä, että sinulla on toimiva kopio tai luotettava paikallinen salauksenpurkutapa. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
 
 1. Avaa **Yksityisyys ja suojaus** ja valitse kohdassa **Laitteen tiedot** **Tyhjennä sovelluksen tiedot…**.
 2. Valitse kysymyksessä **Tyhjennetäänkö sovelluksen tiedot?** **Tyhjennä sovelluksen tiedot**.

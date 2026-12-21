@@ -29,13 +29,13 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 **Hızlı tepkiler**, mesaj işlemlerinde gösterilen emojileri belirler. Bir tepkiyi değiştirmek için üzerine tıklayın. Yerini değiştirmek için Kontrol tuşunu basılı tutarak tıklayın. **Varsayılanları geri yükle** ilk emoji grubunu geri getirir.
 
-## Çeviri
+### Çeviri
 
 **Tercihler > Çeviri** bölümünde **Hedef dil** alanından bir dil seçin. **Uygulama diliyle aynı**, **Dil** ayarında seçtiğiniz dili kullanır.
 
 Gelen bir mesajı çevirmek için mesajın menüsünden **Çevir** seçeneğini seçin. Apple Translation çeviriyi bu Mac’te yapar ve bir dil ilk kez gerektiğinde o dili indirir. Çeviri bu Mac’te kullanılamıyorsa bu bölümde belirtilir.
 
-## Dikte
+### Dikte
 
 macOS 26 ve daha yeni sürümlerde **Tercihler** bölümünde **Dikte** de bulunur. **Mesajları dikte et** özelliğini açın, mesaj alanındaki ses dalgası düğmesini tıklayın ve konuşun. Söyledikleriniz, göndermeden önce kontrol edebilmeniz için alanda görünür. macOS konuşmanızı bu Mac’te metne dönüştürür ve konuşma modelini Apple’dan indirir. Ses kaydedilmez veya gönderilmez. **Konuşma modeli** yanında **İndir** düğmesi görünüyorsa önce bu düğmeyi tıklayın.
 
@@ -66,6 +66,8 @@ Bir ajan, kendi bilgisayarınızda veya sunucunuzda ayrı bir hesap olarak çal�
 
 Denetim kaydını dışa aktarma, **Anahtar paketleri** ve **Karantinadaki Gruplar** sayfaları gibi sorun giderme araçlarını kullanmak için **Geliştirici modu** seçeneğini açın. [macOS tanılama ve yerel günlükler](/docs/settings/macos/diagnostics#other-tools) kılavuzuna bakın.
 
-## Sürümünüzü bulun
+## Sürümünüzü ve güncellemeleri bulun
 
 Sürüm, Ayarlar’ın kenar çubuğunun altında **White Noise ·** ifadesinden sonra görünür. Derleme numarası parantez içinde sürümün yanında yer alır. Sorun bildirirken ikisini de belirtin.
+
+Doğrudan DMG derlemeleri güncellemeleri Sparkle 2 üzerinden otomatik olarak denetler ve uygulama menüsünde **White Noise > Güncellemeleri Denetle…** öğesini içerir. Kaynak koddan yapılan derlemelerde bu menü öğesi bulunmaz.

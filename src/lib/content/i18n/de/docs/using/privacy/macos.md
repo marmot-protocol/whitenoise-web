@@ -18,7 +18,7 @@ Manche Inhalte werden von Servern außerhalb deiner Chats geladen, und beim Lade
 
 - **Externe GIFs automatisch laden**: Wenn eingeschaltet, kann das Öffnen einer Unterhaltung GIPHY deine IP-Adresse und das angeforderte GIF verraten. Wenn ausgeschaltet, werden empfangene GIFs erst geladen, wenn du darauf klickst.
 - **Sticker automatisch laden**: Wenn eingeschaltet, kann das Öffnen einer Unterhaltung dem Server eines Sticker-Pakets deine IP-Adresse und den angeforderten Sticker verraten. Wenn ausgeschaltet, werden Sticker aus Paketen, die du nicht installiert hast, erst geladen, wenn du darauf klickst.
-- **Linkvorschauen anzeigen**: zeigt Titel und Bild von Links in Chats sowie die Nostr-Beiträge, auf die sie verweisen. Das Laden einer Vorschau verrät deine IP-Adresse an die verlinkte Website, an die Seiten, die ihre Bilder hosten, und an die Relays und Suchdienste, von denen ein Beitrag abgerufen wird.
+- **Linkvorschauen anzeigen**: zeigt Titel und Bild von Links in Chats sowie die Nostr-Beiträge, auf die sie verweisen. Das Laden einer Vorschau verrät deine IP-Adresse an die verlinkte Website, an die Seiten, die ihre Bilder hosten, und an die Relays und Suchdienste, von denen ein Beitrag abgerufen wird. Abgerufene Vorschauen werden verschlüsselt auf diesem Mac zwischengespeichert und zusammen mit den Caches für geteilte Medien geleert, wenn du dich abmeldest, ein Konto trennst oder es entfernst.
 
 Wenn du bei GIPHY nach einem GIF zum Senden suchst oder im Web nach einem Profilbild, wird deine Suche ebenfalls an diese Dienste gesendet.
 
@@ -33,7 +33,7 @@ Die Nachrichten dieser Person erscheinen wieder und du kannst ihr Nachrichten se
 
 ## App-Daten löschen
 
-> **Warnung:** **App-Daten löschen…** meldet jedes Konto ab und entfernt alle White-Noise-Daten dauerhaft von diesem Mac, einschließlich Chats und Nachrichten. White Noise kehrt in den Zustand einer Neuinstallation zurück. Das lässt sich nicht rückgängig machen. Sichere zuerst den privaten Schlüssel jedes Profils und vergewissere dich, dass jedes Backup gespeichert ist.
+> **Warnung:** **App-Daten löschen…** meldet jedes Konto ab und entfernt alle White-Noise-Daten dauerhaft von diesem Mac, einschließlich Chats und Nachrichten. White Noise kehrt in den Zustand einer Neuinstallation zurück. Das lässt sich nicht rückgängig machen. Sichere zuerst den privaten Schlüssel jedes Profils und vergewissere dich vor dem Löschen, dass du eine funktionierende Kopie oder eine vertrauenswürdige lokale Entschlüsselungsmethode hast; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
 
 1. Klicke in **Datenschutz & Sicherheit** unter **Gerätedaten** auf **App-Daten löschen…**.
 2. Klicke unter **App-Daten löschen?** auf **App-Daten löschen**.

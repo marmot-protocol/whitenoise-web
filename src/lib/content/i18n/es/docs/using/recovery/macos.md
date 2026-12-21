@@ -40,7 +40,7 @@ Si la configuración no puede recuperar el progreso guardado al iniciar sesión 
 
 ## Vincula este Mac con otro dispositivo
 
-La vinculación añade un dispositivo a tu perfil. Al aprobar la solicitud, puedes decidir si quieres darle acceso a tus chats existentes y a su historial. Ambos dispositivos deben estar en línea y tener White Noise con la vinculación de dispositivos activada. Abre Configuración y luego **Dispositivos**. Elige **Añadir dispositivo…** para aprobar una solicitud de tu otro dispositivo o **Vincular este Mac…** si este Mac es el dispositivo nuevo.
+La vinculación añade un dispositivo a tu perfil. Al aprobar la solicitud, puedes decidir si quieres darle acceso a tus chats existentes y a su historial. Ambos dispositivos deben tener White Noise con la vinculación de dispositivos activada (**Dispositivos** aparece en Configuración solo cuando la vinculación de dispositivos está disponible en tu compilación) y ambos deben estar en línea. Abre Configuración y luego **Dispositivos**. Elige **Añadir dispositivo…** para aprobar una solicitud de tu otro dispositivo o **Vincular este Mac…** si este Mac es el dispositivo nuevo.
 
 **Si este Mac es el dispositivo nuevo**
 
@@ -62,6 +62,10 @@ La vinculación añade un dispositivo a tu perfil. Al aprobar la solicitud, pued
 Puedes vincular hasta 20 dispositivos. En **Tus dispositivos**, **Quitar dispositivo…** quita un dispositivo de tus chats para que deje de recibir sus mensajes. Para quitar este Mac, cierra sesión.
 
 **Revisa los inicios de sesión.** En **Inicios de sesión**, White Noise muestra los inicios de sesión de tu perfil que ninguno de tus dispositivos reconoce. Si tú no hiciste uno de esos inicios de sesión, haz clic en **No fui yo…**. Es posible que otra persona tenga tu clave privada. Quita los dispositivos que no reconozcas y considera cambiar a una cuenta nueva.
+
+## Importar una copia de seguridad cifrada
+
+White Noise exporta copias de seguridad de identidad protegidas con contraseña como cadenas NIP-49 `ncryptsec1`. Las pantallas de inicio de sesión actuales requieren una clave privada descifrada (`nsec`). Antes de eliminar un perfil o borrar los datos de la app, mantén una instalación existente con la sesión iniciada y confirma que dispones de un método local de confianza para descifrar tu copia de seguridad `ncryptsec1`. Consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).
 
 ## Cierra sesión o elimina el perfil
 

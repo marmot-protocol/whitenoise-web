@@ -41,7 +41,7 @@ Los registros pueden incluir identificadores de grupos y mensajes. Revisa lo que
 
 ## Otras herramientas
 
-Con **Modo desarrollador** activado, **Herramientas de desarrollador** también muestra dónde guarda White Noise sus datos en este Mac, con la opción **Mostrar en el Finder** y las páginas **Paquetes de llaves** y **Grupos en cuarentena**. Un grupo queda en cuarentena cuando White Noise no puede cargar de forma segura su estado de cifrado guardado en este Mac. **Reintentar recuperación** vuelve a intentarlo sin borrar el historial ni volver a unirse al grupo.
+Con **Modo desarrollador** activado, **Herramientas de desarrollador** también muestra dónde guarda White Noise sus datos en este Mac, con la opción **Mostrar en el Finder** y las páginas **Paquetes de llaves** y **Grupos en cuarentena**. **Paquetes de llaves** muestra los paquetes de claves activos en **Actual en este Mac**, **Otros KeyPackages en relays** (etiquetados como **Cuánticamente seguro** o **Clásico**) e **Historial de eventos en relés**, con **Actualizar** para consultar tus relés. Un grupo queda en cuarentena cuando White Noise no puede cargar de forma segura su estado de cifrado guardado en este Mac. **Reintentar recuperación** vuelve a intentarlo sin borrar el historial ni volver a unirse al grupo.
 
 ## Reporta un problema
 

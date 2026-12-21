@@ -29,11 +29,11 @@ Jos haluat nähdä kaiken keskustelussa jaetun sisällön, avaa keskustelun tied
 
 Aloita tallennus napsauttamalla **Ääniviesti**-painiketta **Viesti**-kentän vieressä. Valitse **Lopeta tallennus**, kuuntele tallenne halutessasi ja valitse **Lähetä**. **Poista tallenne** hylkää tallenteen.
 
-Nopeuta saapuneen ääniviestin kuuntelua toiminnolla **Toistonopeus**. Valitse **Litteroi**, niin puhe muunnetaan tekstiksi tällä Macilla. Ensimmäisellä kerralla sinun on ehkä valittava **Lataa puhemalli**. **Näytä litterointi** ja **Piilota litterointi** näyttävät tai piilottavat tekstin.
+Nopeuta saapuneen ääniviestin kuuntelua toiminnolla **Toistonopeus**. Kun ääniviesti päättyy, White Noise toistaa automaattisesti keskustelun seuraavan peräkkäisen ääniviestin. Valitse **Litteroi**, niin puhe muunnetaan tekstiksi tällä Macilla. Ensimmäisellä kerralla sinun on ehkä valittava **Lataa puhemalli**. **Näytä litterointi** ja **Piilota litterointi** näyttävät tai piilottavat tekstin.
 
 ## GIF-kuvat
 
-GIF-haku edellyttää GIPHY-rajapinta-avainta sovelluksen koonnissa. Noudata [Mac-sovelluksen koontiohjeiden](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) valinnaista määritysvaihetta.
+Suorissa DMG-julkaisuissa GIF-haku on mukana. Jos koostit sovelluksen lähdekoodista, GIF-haku edellyttää GIPHY-rajapinta-avainta [Mac-sovelluksen koontiohjeiden](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running) valinnaisesta määritysvaiheesta.
 
 **Ennen hakua.** Hakusi ja IP-osoitteesi lähetetään GIPHYlle. Myös saapuneen GIF-kuvan avaaminen ottaa yhteyden GIPHYyn.
 
@@ -60,7 +60,7 @@ Nämä asetukset koskevat nykyistä profiilia. Avaa asetukset ja **Datan käytt�
 - **Tallenna lataukset kansioon** näyttää kansion. Valitse **Vaihda kansio…**, jos haluat valita toisen kansion, tai ota käyttöön **Kysy aina tallennuspaikka**.
 - **Latausten tallennusraja**, **Pidä levytilaa vapaana** ja **Automaattisten latausten kokoraja** määrittävät, kuinka paljon White Noise tallentaa. Kun tila täyttyy, lataukset keskeytyvät ja olemassa olevat tiedostot säilyvät.
 - **Hallitse tallennustilaa** luettelee **Suurimmat liitteet** ja tarjoaa toiminnon **Poista vanhemmat liitteet** sekä keskustelukohtaisen toiminnon **Poista kaikki liitteet…**. Poistetut liitteet pysyvät viesteissään, ja voit ladata ne uudelleen, kunhan ne ovat vielä saatavilla.
-- **Mediavälimuisti** sisältää liitteiden salattuja kopioita tällä Macilla. **Tyhjennä välimuisti…** poistaa kopiot poistamatta tilejä, viestejä, luonnoksia tai asetuksia.
+- **Mediavälimuisti** sisältää liitteiden salattuja kopioita tällä Macilla. **Tyhjennä välimuisti…** poistaa kopiot poistamatta tilejä, viestejä, luonnoksia tai asetuksia. Jaetun median ja salattujen linkkiesikatselujen välimuistit tyhjennetään myös, kun kirjaudut ulos, purat linkityksen tai poistat tilin.
 
 ## Aiheeseen liittyvät oppaat
 

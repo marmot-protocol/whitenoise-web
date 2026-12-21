@@ -1,6 +1,6 @@
 # Compatibilità
 
-Questa pagina elenca le versioni e i sorgenti di riferimento con cui sono state verificate queste guide. Le altre guide rimandano qui per tenere in un solo punto i dettagli sulle versioni. Per le app mobili vai a [Download](/download). Per i pacchetti Linux vedi [Installare e configurare White Noise](/docs/get-started/install/linux). Per l’app per Mac, vedi la guida per [macOS](/docs/get-started/install/macos).
+Questa pagina elenca le versioni e i sorgenti di riferimento con cui sono state verificate queste guide. Le altre guide rimandano qui per tenere in un solo punto i dettagli sulle versioni. Per i download per iPhone, Android e Mac vai a [Download](/download). I pacchetti Linux e l’app per Mac hanno anche una guida di configurazione: [Linux](/docs/get-started/install/linux) e [macOS](/docs/get-started/install/macos).
 
 ## Versioni di riferimento per piattaforma
 
@@ -39,11 +39,11 @@ I controlli per iniziare una nuova chat differiscono tra queste versioni di rife
 
 ### macOS
 
-Serve un Mac con chip Apple e macOS 15.6 o successivo. Il download pubblico non è ancora disponibile. Per usare l’app, compilala dal [repository del codice sorgente](https://github.com/marmot-protocol/whitenoise-mac). Vedi [Installare e configurare White Noise](/docs/get-started/install/macos).
+Serve un Mac con chip Apple e macOS 15.6 o successivo. Scarica l’immagine disco notarizzata con Developer ID (`White-Noise-macOS-arm64.dmg`) da [Download](/download) o da [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), oppure compilala dal [repository del codice sorgente](https://github.com/marmot-protocol/whitenoise-mac); vedi [Installare e configurare White Noise](/docs/get-started/install/macos).
 
-- Codice sorgente verificato: versione 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, controllato il 20 dicembre 2026.
-- Verifica: revisione del codice sorgente. L’app non è stata compilata né eseguita per queste guide. Le guide per macOS non includono schermate.
-- Verifiche mancanti: esecuzione dell’app, consegna dei messaggi, notifiche, collegamento dei dispositivi e ripristino.
+- Versione: `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, controllata il 21 dicembre 2026. Le build DMG dirette includono gli aggiornamenti automatici tramite Sparkle 2 (**White Noise > Verifica aggiornamenti…**).
+- Prove: revisione del codice sorgente di `v2026.12.21` (build 34). Le guide per macOS non hanno ancora screenshot.
+- Verifiche mancanti: consegna completa end-to-end dei messaggi, notifiche, collegamento dei dispositivi e ripristino.
 
 ### Computer del connettore per agenti
 
@@ -52,7 +52,7 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 ## Cosa significa
 
 - Le istruzioni per iOS e Android usano i sorgenti esaminati indicati sopra. Gli screenshot di iOS coprono due build locali identificate separatamente. Se un controllo è diverso, confronta la versione della tua app con quella di riferimento della piattaforma e aggiorna l'app quando è disponibile una versione più recente.
-- Le istruzioni per macOS fanno riferimento al codice sorgente verificato qui sopra. Non era disponibile una build pubblica per Mac con cui confrontarle.
+- Le istruzioni per macOS fanno riferimento alla versione esaminata qui sopra. Se un controllo è diverso, confronta la versione della tua app con quella di riferimento per macOS e scegli **White Noise > Verifica aggiornamenti…** (oppure installa il DMG più recente da GitHub Releases).
 - Le istruzioni per Linux usano il sorgente esaminato indicato sopra, che può includere controlli più recenti della versione pubblica. L'app Linux usa una cassaforte cifrata con una password e ha una propria procedura di backup; le istruzioni di ripristino per il telefono non si applicano a quella cassaforte.
 - Gli screenshot dei dispositivi usano dati di prova sintetici e mostrano come muoversi nell'app. La consegna dei messaggi tra dispositivi reali era fuori dal loro ambito. Altre illustrazioni dell'app usano le immagini di riferimento dell'interfaccia del progetto Android, presenti nel repository, al sorgente esaminato. Illustrano i controlli senza sostenere che quelle funzioni siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.

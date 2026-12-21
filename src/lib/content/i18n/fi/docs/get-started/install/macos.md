@@ -6,9 +6,13 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 ## Hanki sovellus
 
-Voit ottaa Mac-sovelluksen käyttöön [GitHubin koontiohjeilla](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Tarvitset Xcoden, Swift 6 -työkaluketjun ja verkkoyhteyden ensimmäistä koontia varten. Tarkista uudet jakeluvaihtoehdot [lataussivulta](/download).
+1. Lataa notarisoitu levytiedosto (`White-Noise-macOS-arm64.dmg`) sivulta [Lataa](/download) tai [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) -sivulta.
+2. Avaa `.dmg`-tiedosto ja vedä **White Noise** **Ohjelmat**-kansioon.
+3. Avaa **White Noise** **Ohjelmat**-kansiosta. Suorat DMG-koontiversiot tarkistavat päivitykset automaattisesti, ja voit tarkistaa ne manuaalisesti kohdasta **White Noise > Tarkista päivitykset…**.
 
-> **Ennen koontia.** Kun suoritat projektin Xcodesta, syntyy kehitysversio nimeltä **White Noise Dev**. Sen tiedot ovat erillään tavallisen White Noise -sovelluksen tiedoista. Toisessa sovelluksessa luodut profiilit ja keskustelut eivät näy toisessa. Jos testaat kirjautumista oikealla identiteetillä, varmuuskopioi sen yksityinen avain ensin.
+Jos haluat koostaa sovelluksen itse, noudata [GitHubin koontiohjeita](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Tarvitset Xcoden, Swift 6 -työkaluketjun ja verkkoyhteyden ensimmäistä koontia varten.
+
+> **Ennen lähdekoodista koontia.** Kun suoritat projektin Xcodesta, syntyy kehitysversio nimeltä **White Noise Dev**. Sen tiedot ovat erillään tavallisen White Noise -sovelluksen tiedoista. Toisessa sovelluksessa luodut profiilit ja keskustelut eivät näy toisessa. Jos testaat kirjautumista oikealla identiteetillä, varmuuskopioi sen yksityinen avain ensin.
 
 **Tervetulonäkymä.** White Noise avautuu näkymään, jossa ovat **Kirjaudu sisään** ja **Rekisteröidy**.
 
@@ -25,20 +29,20 @@ Jos poistut ennen kuin olet valmis, White Noise kysyy **Hylätäänkö tämä pr
 
 ## Kirjautuminen yksityisellä avaimella
 
-Julkinen avaimesi (npub) on osoite, jonka jaat muille. Yksityisellä avaimellasi (nsec) kirjaudut sisään. Kuka tahansa, jolla on nsec-avaimesi, voi käyttää profiiliasi. White Noise ei voi palauttaa kadonnutta avainta.
+Julkinen avaimesi (`npub`) on osoite, jonka jaat muille. Yksityisellä avaimellasi (`nsec`) kirjaudut sisään. Kuka tahansa, jolla on `nsec`-avaimesi, voi käyttää profiiliasi. White Noise ei voi palauttaa kadonnutta avainta.
 
 1. Valitse tervetulonäkymässä **Kirjaudu sisään**.
-2. Liitä avaimesi kenttään **Yksityinen avain**. Se alkaa merkeillä nsec.
+2. Liitä avaimesi kenttään **Yksityinen avain**. Se alkaa merkeillä `nsec`.
 3. Valitse **Kirjaudu sisään**.
 
-Jos White Noise ilmoittaa **Yksityinen avain ei kelpaa. Tarkista se ja yritä uudelleen.**, varmista, että kopioit avaimen kokonaan. Kirjautumisnäkymä hyväksyy nsec-avaimen. Jos käytät salattua `ncryptsec1`-varmuuskopiota, pura sen salaus ensin. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
+Jos White Noise ilmoittaa **Yksityinen avain ei kelpaa. Tarkista se ja yritä uudelleen.**, varmista, että kopioit avaimen kokonaan. Kirjautumisnäkymä hyväksyy `nsec`-avaimen, ei salattua `ncryptsec1`-varmuuskopiota. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
 
 ## Kirjautuminen etäallekirjoittajalla
 
 Kun käytät etäallekirjoittajaa, yksityinen avaimesi pysyy allekirjoitussovelluksessa, ja White Noise pyytää siltä allekirjoituksia. Tarvitset allekirjoittajalta NIP-46-bunker-linkin.
 
 1. Valitse **Kirjaudu sisään** -näkymässä **Käytä etäallekirjoittajaa**.
-2. Liitä linkki kenttään **Bunker-linkki**. Se alkaa merkeillä bunker://. Valitse **Jatka**.
+2. Liitä linkki kenttään **Bunker-linkki**. Se alkaa merkeillä `bunker://`. Valitse **Jatka**.
 3. Tarkista White Noisen pyytämät käyttöoikeudet kohdassa **Salli tämä allekirjoittaja**. Yhteys muodostetaan vasta, kun hyväksyt ne. Valitse **Hyväksy ja yhdistä**.
 4. Hyväksy yhdistämispyyntö allekirjoitussovelluksessa. Jos näet ilmoituksen **Allekirjoittajan hyväksyntä vaaditaan**, valitse **Avaa hyväksymissivu**, viimeistele hyväksyntä selaimessa ja valitse **Olen valmis**.
 
@@ -53,7 +57,7 @@ Kirjautumisen jälkeen White Noise käy läpi tarkistuslistan **Profiilisi**, **
 - **Keskustelut tällä Macilla**. Pelkkä kirjautuminen ei palauta aiempia keskusteluja tai viestejä. Jos käytät toista laitetta, säilytä sen sovellus ja tiedot, kunnes olet tarkistanut keskustelut tällä Macilla. Jos haluat tuoda keskustelut toisesta laitteesta, katso [Linkitä tämä Mac toiseen laitteeseen](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Suojattu viestintä** täytyy saada valmiiksi ennen Keskustelut-näkymän avaamista.
 
-Kun tarkistuslistalla lukee **Olet valmis keskustelemaan**, valitse **Avaa keskustelut**. Jos jokin vaihe epäonnistuu, valitse **Yritä uudelleen**. Keskeytä valitsemalla **Peruuta kirjautuminen**. Profiilia ei kirjata sisään tällä Macilla. Profiiliin jo tehdyt muutokset säilyvät.
+Kun tarkistuslistalla lukee **Olet valmis keskustelemaan**, valitse **Avaa keskustelut**. Jos jokin vaihe epäonnistuu, valitse **Yritä uudelleen**. Jos käyttöönotto ei pysty palauttamaan tallennettua kirjautumisistuntoa, käytä toimintoa **Palauta kirjautumisen käyttöönotto** ohjeen [Kirjautuminen omalla avaimella](/docs/using/recovery/macos#sign-in-with-your-key) mukaisesti. Keskeytä valitsemalla **Peruuta kirjautuminen**. Profiilia ei kirjata sisään tällä Macilla. Profiiliin jo tehdyt muutokset säilyvät.
 
 ## Jaettavien tietojen valinta
 

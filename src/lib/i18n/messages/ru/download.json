@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Скачать",
-        "description": "Скачайте White Noise для iPhone или Android или соберите приложение для Mac из исходного кода. Номер телефона и адрес электронной почты не нужны."
+        "description": "Скачайте White Noise для iPhone, Android или Mac. Номер телефона и адрес электронной почты не нужны."
     },
     "schema": {
-        "description": "Скачайте White Noise для iPhone или Android или соберите приложение для Mac из исходного кода."
+        "description": "Скачайте White Noise для iPhone, Android или Mac."
     },
     "intro": {
         "title": "Скачать White Noise",
@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Соберите приложение из исходного кода на Mac с чипом Apple и macOS 15.6 или новее."
+            "requires": "Требуется Mac с чипом Apple и macOS 15.6 или новее. Нотаризованная сборка с автоматическими обновлениями."
         }
     },
     "stores": {
         "githubRelease": "Выпуск на GitHub",
-        "macSource": "Исходный код на GitHub"
+        "macDmg": "Скачать (.dmg)"
     },
     "setUp": "Настройка на {platform}",
     "firstMessage": {

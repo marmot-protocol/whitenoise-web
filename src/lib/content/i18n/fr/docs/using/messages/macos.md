@@ -22,10 +22,11 @@ Survolez un message pour afficher **Réagir**, **Répondre** et **Plus**. Pour o
 
 - **Répondre** cite le message au-dessus du champ de saisie. Cliquez sur **Annuler la réponse** pour retirer la citation.
 - **Réagir** propose des réactions rapides. **Plus d’émojis** ouvre le sélecteur complet. Double-cliquez sur un message pour ajouter la réaction choisie sous [Apparence](/docs/settings/macos#appearance). Pour retirer votre réaction, cliquez dessus sous le message.
-- **Copier le texte** copie le texte du message.
+- **Copier le texte** copie le texte du message. Les blocs de code délimités incluent également un bouton de copie.
 - **Transférer…** ouvre **Transférer à**. Choisissez une ou plusieurs discussions. Utilisez **Rechercher des discussions** pour filtrer la liste.
 - **Infos du message…** indique qui a envoyé le message, quand, son statut et la date d’expiration.
-- **Traduire** affiche le message dans la langue choisie. La traduction est effectuée sur ce Mac. Voir les [paramètres macOS](/docs/settings/macos#translation). Cliquez sur **Afficher l’original** pour revenir au texte d’origine.
+- **Traduire** affiche le message dans la langue choisie. La traduction est effectuée sur ce Mac. Voir les [paramètres macOS](/docs/settings/macos#translation). Cliquez sur **Afficher l’original** pour revenir au texte d’origine ; **Afficher la traduction** reste en dessous afin que vous puissiez consulter à nouveau la traduction sans relancer la traduction.
+- **Lire à voix haute** lit un message texte reçu sur ce Mac à l’aide des voix installées dans macOS (fonctionne hors ligne). Choisissez **Arrêter la lecture** sur le message actif, ou utilisez la barre **Lecture à voix haute** en bas de la discussion (**Phrase précédente**, **Suspendre la lecture** ou **Reprendre la lecture**, **Phrase suivante**, **Arrêter la lecture**) ainsi que les commandes correspondantes dans le menu **Conversation**. Lancer un message vocal met la lecture à voix haute en pause, et lancer la lecture à voix haute arrête la lecture vocale. Si aucune voix correspondante n’est installée, White Noise propose **Ouvrir Réglages Système**.
 
 ## Modifier un message
 

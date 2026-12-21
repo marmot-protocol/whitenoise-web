@@ -31,15 +31,15 @@ White Noise kann auf diesem Mac mehrere Profile angemeldet halten. Jedes hat eig
 
 Erwartetes Ergebnis: Du bist abgemeldet. Das Konto und seine lokalen Daten bleiben auf diesem Mac, sodass du dich später mit deinem privaten Schlüssel wieder anmelden kannst.
 
-> **Warnung:** Wenn du **Daten von diesem Mac löschen** einschaltest, werden dieses Konto und alle seine lokalen Daten von diesem Mac entfernt. Das lässt sich nicht rückgängig machen. Sichere zuerst deinen privaten Schlüssel.
+> **Warnung:** Wenn du **Daten von diesem Mac löschen** einschaltest, werden dieses Konto und alle seine lokalen Daten von diesem Mac entfernt. Das lässt sich nicht rückgängig machen. Sichere zuerst deinen privaten Schlüssel und vergewissere dich, dass du ihn wiederherstellen kannst; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
 
 Um beim Abmelden zu löschen, schalte **Daten von diesem Mac löschen** ein, gib den Profilnamen in **Profilname** ein und klicke dann auf **Abmelden und Daten löschen**. Wenn dieser Mac mit deinen anderen Geräten verknüpft ist, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Macs aus den Chats ab. Das kann etwa 30 Sekunden dauern.
 
 ## Profil löschen
 
-> **Warnung:** Wenn du ein Profil löschst, werden die Chats, Medien und Entwürfe dieses Macs für das Profil sowie sein privater Schlüssel entfernt. Eine erneute Anmeldung stellt sie nicht wieder her. Du verlässt deine Gruppen und brauchst neue Einladungen, um wieder beizutreten. Nachrichten und Profilangaben, die andere Personen oder unabhängige Relays gespeichert haben, können erhalten bleiben.
+> **Warnung:** Wenn du ein Profil löschst, werden die Chats, Medien und Entwürfe dieses Macs für das Profil sowie sein privater Schlüssel entfernt. Eine erneute Anmeldung stellt sie nicht wieder her. Wenn dieser Mac dein einziges Gerät für das Profil ist, verlässt du deine Gruppen und brauchst neue Einladungen, um wieder beizutreten; bleiben andere verknüpfte Geräte bestehen, behalten sie diese Chats und entfernen diesen Mac daraus. Nachrichten und Profilangaben, die andere Personen oder unabhängige Relays gespeichert haben, können erhalten bleiben.
 
-1. Sichere deinen privaten Schlüssel und vergewissere dich, dass das Backup gespeichert ist. Siehe [Dein Konto sichern und wiederherstellen](/docs/using/recovery/macos).
+1. Sichere deinen privaten Schlüssel und vergewissere dich, dass du eine nutzbare Kopie oder eine vertrauenswürdige lokale Entschlüsselungsmethode hast. Siehe [Dein Konto sichern und wiederherstellen](/docs/using/recovery/macos) und [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
 2. Klicke in den Einstellungen in der Seitenleiste auf **Profil löschen** und dann auf **Profil löschen …**.
 3. Lies die Liste dessen, was entfernt wird.
 4. Gib den Profilnamen genau so ein, wie er angezeigt wird, und klicke dann auf **Profil löschen**.

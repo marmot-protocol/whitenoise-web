@@ -22,10 +22,11 @@ Bewege den Zeiger über eine Nachricht, um **Reagieren**, **Antworten** und **Me
 
 - **Antworten** zitiert die Nachricht oberhalb des Eingabefelds. Klicke auf **Antwort abbrechen**, um das Zitat zu entfernen.
 - **Reagieren** bietet Schnellreaktionen. **Weitere Emojis** öffnet die vollständige Auswahl. Ein Doppelklick auf eine Nachricht fügt die Reaktion hinzu, die du unter [Erscheinungsbild](/docs/settings/macos#appearance) festgelegt hast. Klicke auf deine Reaktion unter der Nachricht, um sie zu entfernen.
-- **Text kopieren** kopiert den Nachrichtentext.
+- **Text kopieren** kopiert den Nachrichtentext. Codeblöcke mit Begrenzungszeichen enthalten außerdem eine Kopier-Schaltfläche.
 - **Weiterleiten …** öffnet **Weiterleiten an**. Wähle einen oder mehrere Chats. Über **Chats suchen** kannst du die Liste eingrenzen.
 - **Nachrichteninfo…** zeigt, von wem die Nachricht stammt, wann sie gesendet wurde, welchen Status sie hat und wann sie abläuft.
-- **Übersetzen** zeigt die Nachricht in der gewählten Sprache an. Die Übersetzung läuft auf diesem Mac. Siehe [macOS-Einstellungen](/docs/settings/macos#translation). Klicke auf **Original anzeigen**, um zurückzuwechseln.
+- **Übersetzen** zeigt die Nachricht in der gewählten Sprache an. Die Übersetzung läuft auf diesem Mac. Siehe [macOS-Einstellungen](/docs/settings/macos#translation). Klicke auf **Original anzeigen**, um zurückzuwechseln; **Übersetzung anzeigen** bleibt darunter stehen, sodass du die Übersetzung erneut ansehen kannst, ohne sie noch einmal zu übersetzen.
+- **Vorlesen** liest eine zugestellte Textnachricht auf diesem Mac mit den in macOS installierten Stimmen vor (funktioniert offline). Wähle **Vorlesen beenden** an der aktiven Nachricht oder nutze die Leiste **Wird vorgelesen** unten im Chat (**Vorheriger Satz**, **Vorlesen pausieren** oder **Vorlesen fortsetzen**, **Nächster Satz**, **Vorlesen beenden**) sowie die entsprechenden Befehle im Menü **Gespräch**. Das Starten einer Sprachnachricht pausiert das Vorlesen, und das Starten von **Vorlesen** stoppt die Wiedergabe von Sprachnachrichten. Wenn keine passende Stimme installiert ist, bietet White Noise **Systemeinstellungen öffnen** an.
 
 ## Nachricht bearbeiten
 

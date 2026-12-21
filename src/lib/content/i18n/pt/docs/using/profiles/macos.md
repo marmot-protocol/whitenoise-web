@@ -31,15 +31,15 @@ O White Noise permite manter vários perfis conectados neste Mac. Cada perfil te
 
 Você sai do perfil. A conta e os dados locais permanecem neste Mac. Você pode entrar novamente com sua chave privada.
 
-> **Aviso:** Ativar **Apagar os dados deste Mac** remove de forma permanente a conta e todos os dados dela que estão neste Mac. Faça antes um backup da chave privada.
+> **Aviso:** Ativar **Apagar os dados deste Mac** remove de forma permanente a conta e todos os dados dela que estão neste Mac. Faça antes um backup da chave privada e confirme se você consegue recuperá-la; veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
 
 Para apagar os dados ao sair, ative **Apagar os dados deste Mac**, digite o nome do perfil em **Nome do perfil** e clique em **Sair e apagar dados**. Se este Mac estiver vinculado a outros dispositivos seus, eles mantêm as conversas de que participam e concluem a remoção deste Mac das conversas. Isso pode levar cerca de 30 segundos.
 
 ## Excluir um perfil
 
-> **Aviso:** Excluir um perfil remove deste Mac as conversas, mídias e rascunhos do perfil e sua chave privada. Esses dados não voltam ao entrar novamente. Você sai dos grupos e precisa de novos convites para retornar. Mensagens e informações do perfil podem permanecer com outras pessoas ou em relays independentes.
+> **Aviso:** Excluir um perfil remove deste Mac as conversas, mídias e rascunhos do perfil e sua chave privada. Esses dados não voltam ao entrar novamente. Se este Mac for o seu único dispositivo para o perfil, você sai dos grupos e precisa de novos convites para retornar; se houver outros dispositivos vinculados, eles mantêm essas conversas e removem este Mac delas. Mensagens e informações do perfil podem permanecer com outras pessoas ou em relays independentes.
 
-1. Faça um backup da chave privada e confirme se ele foi salvo. Veja [Faça backup e recupere sua conta](/docs/using/recovery/macos).
+1. Faça um backup da chave privada e confirme se você tem uma cópia utilizável ou um método local confiável de descriptografia. Veja [Faça backup e recupere sua conta](/docs/using/recovery/macos) e [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
 2. Nas configurações, clique em **Eliminar perfil** na barra lateral e depois em **Eliminar perfil…**.
 3. Leia a lista do que será removido.
 4. Digite o nome do perfil exatamente como aparece e clique em **Eliminar perfil**.

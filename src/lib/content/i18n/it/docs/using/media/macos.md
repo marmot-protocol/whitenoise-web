@@ -29,11 +29,11 @@ Per vedere tutti gli elementi condivisi in una chat, premi Ctrl-Comando-I per ap
 
 Fai clic su **Messaggio vocale** accanto al campo **Messaggio** per registrare. Fai clic su **Termina registrazione**, ascolta l’audio se vuoi, poi fai clic su **Invia**. **Elimina registrazione** scarta la registrazione.
 
-Per ascoltare più rapidamente un messaggio vocale ricevuto, usa **Velocità di riproduzione**. Fai clic su **Trascrivi** per ottenere il testo su questo Mac. La prima volta potresti dover fare clic su **Scarica modello vocale**. Con **Mostra trascrizione** e **Nascondi trascrizione** puoi mostrare o nascondere il testo.
+Per ascoltare più rapidamente un messaggio vocale ricevuto, usa **Velocità di riproduzione**. Quando un messaggio vocale finisce, White Noise riproduce automaticamente il messaggio vocale consecutivo successivo nella conversazione. Fai clic su **Trascrivi** per ottenere il testo su questo Mac. La prima volta potresti dover fare clic su **Scarica modello vocale**. Con **Mostra trascrizione** e **Nascondi trascrizione** puoi mostrare o nascondere il testo.
 
 ## GIF
 
-Per abilitare la ricerca delle GIF, ti serve una chiave API di GIPHY da usare quando compili l’app. Segui il passaggio facoltativo di configurazione nelle [istruzioni di compilazione per Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
+Le versioni DMG dirette includono la ricerca delle GIF. Se compili dal codice sorgente, per la ricerca delle GIF serve una chiave API di GIPHY tramite il passaggio facoltativo di configurazione nelle [istruzioni di compilazione per Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Prima di cercare:** GIPHY riceve i termini di ricerca e il tuo indirizzo IP. Anche quando apri una GIF ricevuta, l’app si connette a GIPHY.
 
@@ -51,7 +51,7 @@ I pacchetti installati compaiono in **Installati**. Qui **Rimuovi** disinstalla 
 
 ## Emoji personalizzate
 
-Scegli **Aggiungi allegato > Emoji personalizzate** per usare i set di emoji. In **Set di emoji**, installa un set tramite **Scopri** o **Dal tuo elenco di emoji**, oppure incollandone l’indirizzo in **Aggiungi tramite link**. **Rimuovi** toglie le emoji del set dal selettore. Le emoji restano nei messaggi che hai già inviato.
+Scegli **Aggiungi allegato > Emoji personalizzate** per usare i set di emoji. In **Set di emoji**, installa un set da **Scopri**, sotto **Dal tuo elenco di emoji** oppure incollandone l’indirizzo in **Aggiungi tramite link**. **Rimuovi** toglie le emoji del set dal selettore. Le emoji restano nei messaggi che hai già inviato.
 
 ## Cartella dei download e spazio
 
@@ -60,7 +60,7 @@ Queste impostazioni si applicano al profilo che stai usando. Apri Impostazioni, 
 - **Salva i download in** mostra la cartella. Per sceglierne un’altra, fai clic su **Cambia cartella…**, oppure attiva **Chiedi sempre dove salvare**.
 - **Limite di spazio per i download**, **Mantieni spazio libero** e **Dimensione massima dei download automatici** regolano quanto spazio usa White Noise. Se lo spazio finisce, i download si fermano e i file esistenti vengono conservati.
 - **Gestisci spazio** elenca gli **Allegati più grandi** e offre **Rimuovi allegati meno recenti** e, per ogni chat, **Rimuovi tutti gli allegati…**. Gli allegati restano nei messaggi anche dopo averne rimosso le copie scaricate. Puoi scaricarli di nuovo finché sono disponibili.
-- **Cache dei media** contiene copie cifrate degli allegati su questo Mac. **Svuota cache…** le rimuove senza cancellare account, messaggi, bozze o impostazioni.
+- **Cache dei media** contiene copie cifrate degli allegati su questo Mac. **Svuota cache…** le rimuove senza cancellare account, messaggi, bozze o impostazioni. Le cache dei media condivisi e delle anteprime cifrate dei link vengono svuotate anche quando esci, scolleghi o rimuovi un account.
 
 ## Vedi anche
 

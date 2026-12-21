@@ -4,11 +4,15 @@ White Noise per macOS richiede un Mac con chip Apple e macOS 15.6 o versione suc
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Le guide di questa app non includono ancora schermate.
 
-## Compila l’app
+## Ottieni l’app
 
-Per usare l’app per Mac, segui le [istruzioni di compilazione su GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Per la prima compilazione servono Xcode con gli strumenti Swift 6 e una connessione a Internet. Per eventuali nuove opzioni di distribuzione, consulta la pagina [Scarica](/download).
+1. Scarica l’immagine disco notarizzata (`White-Noise-macOS-arm64.dmg`) da [Scarica](/download) o da [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest).
+2. Apri il file `.dmg` e trascina **White Noise** nella cartella **Applicazioni**.
+3. Apri **White Noise** da **Applicazioni**. Le build DMG dirette verificano automaticamente la presenza di aggiornamenti; puoi controllare anche manualmente da **White Noise > Verifica aggiornamenti…**.
 
-> **Prima di compilare:** avviando il progetto da Xcode ottieni un’app di sviluppo chiamata **White Noise Dev**. I suoi dati sono separati da quelli dell’app White Noise normale. I profili e le chat che crei in una non compaiono nell’altra. Se provi ad accedere con un’identità che usi davvero, fai prima un backup della sua chiave privata.
+Se invece preferisci compilare l’app in autonomia, segui le [istruzioni di compilazione su GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Per la prima compilazione servono Xcode con gli strumenti Swift 6 e una connessione a Internet.
+
+> **Prima di compilare dal codice sorgente:** avviando il progetto da Xcode ottieni un’app di sviluppo chiamata **White Noise Dev**. I suoi dati sono separati da quelli dell’app White Noise normale. I profili e le chat che crei in una non compaiono nell’altra. Se provi ad accedere con un’identità che usi davvero, fai prima un backup della sua chiave privata.
 
 **Risultato atteso:** White Noise apre una schermata di benvenuto con i pulsanti **Accedi** e **Registrati**.
 
@@ -25,20 +29,20 @@ Se esci prima di finire, White Noise chiede **Scartare questo profilo?** Fai cli
 
 ## Accedi con una chiave privata
 
-La chiave pubblica (npub) è l’indirizzo che condividi. Con la chiave privata (nsec) accedi al profilo. Chiunque abbia il tuo nsec può usare il tuo profilo. Se lo perdi, White Noise non può recuperarlo.
+La chiave pubblica (`npub`) è l’indirizzo che condividi. Con la chiave privata (`nsec`) accedi al profilo. Chiunque abbia il tuo `nsec` può usare il tuo profilo. Se lo perdi, White Noise non può recuperarlo.
 
 1. Fai clic su **Accedi** nella schermata di benvenuto.
-2. Incolla la chiave nel campo **Chiave privata**. Inizia con nsec.
+2. Incolla la chiave nel campo **Chiave privata**. Inizia con `nsec`.
 3. Fai clic su **Accedi**.
 
-Se White Noise mostra **Questa chiave privata non è valida. Controllala e riprova.**, verifica di aver copiato tutta la chiave. La schermata di accesso richiede un nsec. Per un backup cifrato `ncryptsec1`, segui [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
+Se White Noise mostra **Questa chiave privata non è valida. Controllala e riprova.**, verifica di aver copiato tutta la chiave. La schermata di accesso richiede un `nsec`, non un backup cifrato `ncryptsec1`; vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 
 ## Accedi con un firmatario remoto
 
 Con un firmatario remoto, la chiave privata resta nell’app del firmatario e White Noise le chiede di firmare. Ti serve un link bunker NIP-46 fornito dal firmatario.
 
 1. Nella schermata **Accedi**, fai clic su **Usa un firmatario remoto**.
-2. Incolla il link nel campo **Link bunker**. Inizia con bunker://. Fai clic su **Continua**.
+2. Incolla il link nel campo **Link bunker**. Inizia con `bunker://`. Fai clic su **Continua**.
 3. In **Consenti questo firmatario**, controlla le autorizzazioni richieste da White Noise. La connessione parte solo dopo che le hai approvate. Fai clic su **Approva e connetti**.
 4. Approva la richiesta di connessione nell’app del firmatario. Se compare **Approvazione del firmatario richiesta**, fai clic su **Apri pagina di approvazione**, completa la procedura nel browser e fai clic su **Ho finito**.
 
@@ -53,7 +57,7 @@ Dopo l’accesso, White Noise esegue questi controlli: **Il tuo profilo**, **Per
 - **Chat su questo Mac**. Accedere non basta per recuperare chat e messaggi esistenti. Se usi un altro dispositivo, conserva l’app e i dati finché non hai controllato le chat sul Mac. Per trasferirle, vedi [Collega questo Mac a un altro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Messaggi sicuri**. Questa voce deve essere pronta prima di poter aprire le chat.
 
-Quando compare **Puoi iniziare a chattare**, fai clic su **Apri le chat**. Se un passaggio non riesce, fai clic su **Riprova**. Per interrompere la procedura, fai clic su **Annulla accesso**. Su questo Mac il profilo resta disconnesso. Le modifiche già apportate al profilo vengono conservate.
+Quando compare **Puoi iniziare a chattare**, fai clic su **Apri le chat**. Se un passaggio non riesce, fai clic su **Riprova**. Se la configurazione non riesce a ripristinare una sessione di accesso salvata, usa **Recupera configurazione di accesso** come descritto in [Accedi con la tua chiave](/docs/using/recovery/macos#sign-in-with-your-key). Per interrompere la procedura, fai clic su **Annulla accesso**. Su questo Mac il profilo resta disconnesso. Le modifiche già apportate al profilo vengono conservate.
 
 ## Scegli cosa condividere
 

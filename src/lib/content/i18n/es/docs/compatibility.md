@@ -1,6 +1,6 @@
 # Compatibilidad
 
-Esta página enumera las versiones de las publicaciones y del código fuente con las que se comprobaron estas guías. Las demás guías enlazan aquí para reunir en un solo lugar los detalles de versión. Para las apps móviles, ve a [Descargar](/download). Para los paquetes de Linux, consulta [Instala y configura White Noise](/docs/get-started/install/linux). Para la app de Mac, consulta la guía de [macOS](/docs/get-started/install/macos).
+Esta página enumera las versiones de las publicaciones y del código fuente con las que se comprobaron estas guías. Las demás guías enlazan aquí para reunir en un solo lugar los detalles de versión. Para descargas de iPhone, Android y Mac, ve a [Descargar](/download). Los paquetes de Linux y la app de Mac también tienen guías de configuración: [Linux](/docs/get-started/install/linux) y [macOS](/docs/get-started/install/macos).
 
 ## Versiones de referencia por plataforma
 
@@ -39,11 +39,11 @@ Los controles para crear un chat nuevo difieren entre estas versiones de referen
 
 ### macOS
 
-Requiere una Mac con chip de Apple y macOS 15.6 o posterior. Aún no hay una descarga pública. Para usar la app, compílala desde el [repositorio del código fuente](https://github.com/marmot-protocol/whitenoise-mac). Consulta [Instala y configura White Noise](/docs/get-started/install/macos).
+Requiere macOS 15.6 o posterior en una Mac con chip de Apple. Consigue la imagen de disco notarizada con Developer ID (`White-Noise-macOS-arm64.dmg`) desde [Descargar](/download) o [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), o compílala desde el [repositorio del código fuente](https://github.com/marmot-protocol/whitenoise-mac); consulta [Instala y configura White Noise](/docs/get-started/install/macos).
 
-- Código fuente revisado: versión 2026.12.18, compilación 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, comprobado el 20 de diciembre de 2026.
-- Evidencia: revisión del código fuente. No se compiló ni se ejecutó la app para estas guías y las guías de macOS no incluyen capturas.
-- Comprobaciones pendientes: ejecución de la app, entrega de mensajes, notificaciones, vinculación de dispositivos y recuperación.
+- Versión: `v2026.12.21`, compilación 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, comprobada el 21 de diciembre de 2026. Las compilaciones directas en DMG incluyen actualizaciones automáticas mediante Sparkle 2 (**White Noise > Buscar actualizaciones…**).
+- Evidencia: revisión del código fuente de `v2026.12.21` (compilación 34). Las guías de macOS aún no tienen capturas de pantalla.
+- Comprobaciones pendientes: entrega completa de mensajes de extremo a extremo, notificaciones, vinculación de dispositivos y recuperación.
 
 ### Computadora del conector de agentes
 
@@ -52,7 +52,7 @@ La guía de configuración actual del sitio web menciona Mac y Linux. Se descono
 ## Qué significa esto
 
 - Las instrucciones de iOS y Android usan los códigos fuente revisados indicados arriba. Las capturas de iOS abarcan dos compilaciones locales identificadas por separado. Si un control es distinto, compara la versión de tu app con la versión de referencia de su plataforma y actualiza la app cuando haya una versión más reciente.
-- Las instrucciones de macOS se basan en el código fuente revisado indicado arriba. No había una compilación pública para Mac con la que compararlas.
+- Las instrucciones de macOS usan la versión revisada indicada arriba. Si un control es distinto, compara la versión de tu app con la versión de referencia de macOS y elige **White Noise > Buscar actualizaciones…** (o instala el último DMG desde GitHub Releases).
 - Las instrucciones de Linux usan el código fuente revisado indicado arriba, que puede incluir controles más recientes que la versión pública. La app de Linux usa una bóveda cifrada con contraseña y tiene su propio procedimiento de copia de seguridad; las instrucciones de recuperación del teléfono no se aplican a esa bóveda.
 - Las capturas de pantalla de los dispositivos usan datos de prueba sintéticos y muestran cómo moverse por la app. La entrega de mensajes entre dispositivos reales quedó fuera de su alcance. Otras ilustraciones de la app usan las imágenes de referencia de la interfaz que el proyecto de Android tiene incluidas en el código fuente revisado. Ilustran los controles sin afirmar que esas funciones se ejecutaran en un dispositivo.
 - Las guías se comprobaron con estos códigos fuente y no se han probado de extremo a extremo en cada versión.

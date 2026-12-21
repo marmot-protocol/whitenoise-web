@@ -29,11 +29,11 @@ Para ver as mídias e os arquivos compartilhados em uma conversa, abra as inform
 
 Clique em **Mensagem de voz** ao lado do campo **Mensagem** para gravar. Clique em **Concluir gravação**, ouça a gravação se quiser e clique em **Enviar**. Para descartar a gravação, use **Excluir gravação**.
 
-Em uma mensagem de voz recebida, use **Velocidade de reprodução** para ouvir mais rápido. Clique em **Transcrever** para gerar o texto neste Mac. Na primeira vez, talvez você precise clicar em **Baixar modelo de fala**. Use **Mostrar transcrição** e **Ocultar transcrição** para mostrar ou ocultar o texto.
+Em uma mensagem de voz recebida, use **Velocidade de reprodução** para ouvir mais rápido. Quando uma mensagem de voz termina, o White Noise reproduz automaticamente a próxima mensagem de voz consecutiva na conversa. Clique em **Transcrever** para gerar o texto neste Mac. Na primeira vez, talvez você precise clicar em **Baixar modelo de fala**. Use **Mostrar transcrição** e **Ocultar transcrição** para mostrar ou ocultar o texto.
 
 ## GIFs
 
-Para usar a pesquisa de GIFs, você precisa de uma chave de API do GIPHY ao compilar o app. Siga a etapa opcional de configuração nas [instruções de compilação para Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
+As versões DMG diretas incluem a pesquisa de GIFs. Se você compilar a partir do código-fonte, a pesquisa de GIFs requer uma chave de API do GIPHY na etapa opcional de configuração das [instruções de compilação para Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Antes de pesquisar:** Seus termos de busca e seu endereço IP são enviados ao GIPHY. Abrir um GIF recebido também faz uma requisição ao GIPHY.
 
@@ -51,7 +51,7 @@ Os pacotes instalados aparecem em **Instalados**. **Remover** desinstala um paco
 
 ## Emojis personalizados
 
-Escolha **Adicionar anexo > Emojis personalizados** para usar conjuntos de emojis. Em **Conjuntos de emojis**, instale um conjunto em **Descobrir** ou em **Da sua lista de emojis**, ou cole o endereço em **Adicionar por link**. **Remover** tira os emojis do conjunto da sua lista de seleção. As mensagens em que você já os usou mantêm os emojis.
+Escolha **Adicionar anexo > Emojis personalizados** para usar conjuntos de emojis. Em **Conjuntos de emojis**, instale um conjunto em **Descobrir**, em **Da sua lista de emojis** ou cole o endereço em **Adicionar por link**. **Remover** tira os emojis do conjunto da sua lista de seleção. As mensagens em que você já os usou mantêm os emojis.
 
 ## Local dos downloads e armazenamento
 
@@ -60,7 +60,7 @@ Essas configurações se aplicam ao perfil atual. Abra as configurações e sele
 - **Salvar downloads em** mostra a pasta. Clique em **Alterar pasta…** para escolher outra pasta ou ative **Sempre perguntar onde salvar**.
 - **Limite de armazenamento de downloads**, **Manter espaço livre** e **Tamanho máximo de download automático** controlam quanto o White Noise guarda. Se o armazenamento ficar cheio, os downloads são pausados e os arquivos existentes são mantidos.
 - **Gerenciar armazenamento** lista os **Maiores anexos**. Você pode usar **Remover anexos antigos** ou, em uma conversa específica, **Remover todos os anexos…**. Os anexos removidos continuam nas mensagens e você pode baixá-los de novo enquanto estiverem disponíveis.
-- **Cache de mídia** guarda cópias criptografadas dos anexos neste Mac. **Limpar cache…** apaga essas cópias e mantém as contas, mensagens, rascunhos e configurações.
+- **Cache de mídia** guarda cópias criptografadas dos anexos neste Mac. **Limpar cache…** apaga essas cópias e mantém as contas, mensagens, rascunhos e configurações. Os caches de mídia compartilhada e de pré-visualizações de links criptografadas também são limpos quando você sai, desvincula ou remove uma conta.
 
 ## Veja também
 

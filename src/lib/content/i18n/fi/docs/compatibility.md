@@ -1,6 +1,6 @@
 # Yhteensopivuus
 
-Tällä sivulla luetellaan julkaisu- ja lähdeversiot, joiden perusteella nämä oppaat on tarkistettu. Muut oppaat viittaavat tänne, jotta versiotiedot pysyvät yhdessä paikassa. Mobiilisovellukset löytyvät sivulta [Lataa](/download). Linux-paketit löytyvät oppaasta [White Noisen asennus ja käyttöönotto](/docs/get-started/install/linux). Mac-sovelluksen ohjeet löydät [macOS-oppaasta](/docs/get-started/install/macos).
+Tällä sivulla luetellaan julkaisu- ja lähdeversiot, joiden perusteella nämä oppaat on tarkistettu. Muut oppaat viittaavat tänne, jotta versiotiedot pysyvät yhdessä paikassa. iPhone-, Android- ja Mac-lataukset löytyvät sivulta [Lataa](/download). Linux-paketeille ja Mac-sovellukselle on myös käyttöönotto-oppaat: [Linux](/docs/get-started/install/linux) ja [macOS](/docs/get-started/install/macos).
 
 ## Alustojen versiot
 
@@ -41,11 +41,11 @@ Uuden keskustelun hallintalaitteet poikkeavat näissä versioissa toisistaan. Ju
 
 ### macOS
 
-Tarvitset Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Julkista latausta ei vielä ole. Jos haluat käyttää sovellusta nyt, koosta se [lähdekoodista](https://github.com/marmot-protocol/whitenoise-mac). Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/macos).
+Tarvitset Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Hanki Developer ID -notarisoitu levytiedosto (`White-Noise-macOS-arm64.dmg`) sivulta [Lataa](/download) tai [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) -sivulta tai koosta sovellus [lähdekoodista](https://github.com/marmot-protocol/whitenoise-mac). Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/macos).
 
-- Tarkistettu lähdekoodi: versio 2026.12.18, koonti 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, tarkistettu 20. joulukuuta 2026.
-- Tarkistustapa: lähdekoodin tarkistus. Sovellusta ei koottu eikä ajettu näitä oppaita varten. macOS-oppaissa ei ole kuvakaappauksia.
-- Tarkistamatta: sovelluksen ajo, viestien toimitus, ilmoitukset, laitteiden linkitys ja palauttaminen.
+- Julkaisu: `v2026.12.21`, koonti 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, tarkistettu 21. joulukuuta 2026. Suorissa DMG-koontiversioissa on automaattiset päivitykset Sparkle 2:n kautta (**White Noise > Tarkista päivitykset…**).
+- Tarkistustapa: julkaisun `v2026.12.21` (koonti 34) lähdekoodin tarkistus. macOS-oppaissa ei vielä ole kuvakaappauksia.
+- Tarkistamatta: täysi päästä päähän -viestien toimitus, ilmoitukset, laitteiden linkitys ja palauttaminen.
 
 ### Agenttiliittimen tietokone
 
@@ -54,7 +54,7 @@ Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Wind
 ## Mitä tämä tarkoittaa
 
 - iOS- ja Android-ohjeet perustuvat yllä oleviin tarkistettuihin lähteisiin. iOS-kuvakaappaukset kattavat kaksi erikseen tunnistettua paikallista koontiversiota. Jos jokin hallintalaite poikkeaa, vertaa sovelluksesi versiota alustan versiotietoihin ja päivitä sovellus, jos uudempi julkaisu on saatavilla.
-- macOS-ohjeet perustuvat yllä mainittuun tarkistettuun lähdekoodiin. Julkista Mac-koontia ei ollut käytettävissä vertailuun.
+- macOS-ohjeet perustuvat yllä mainittuun tarkistettuun julkaisuun. Jos jokin hallintalaite poikkeaa, vertaa sovelluksesi versiota macOS-versiotietoihin ja valitse **White Noise > Tarkista päivitykset…** (tai asenna uusin DMG GitHub Releasesistä).
 - Linux-ohjeet perustuvat yllä olevaan tarkistettuun lähteeseen, joka voi sisältää julkaistua versiota uudempia hallintalaitteita. Linux-sovellus käyttää salasanalla salattua holvia, ja sillä on oma varmuuskopiointitapansa; puhelimen palautusohjeet eivät koske tätä holvia.
 - Laitteilta otetuissa kuvakaappauksissa on synteettistä testidataa, ja ne näyttävät, miten sovelluksessa liikutaan. Viestien toimitus oikeiden laitteiden välillä ei kuulunut niiden tarkoitukseen. Muut sovelluskuvitukset perustuvat Android-projektin versionhallinnassa oleviin käyttöliittymän viitekuviin tarkistetulla lähteellä. Ne havainnollistavat hallintalaitteita väittämättä, että kyseiset toiminnot olisi ajettu laitteella.
 - Oppaat on tarkistettu näitä lähteitä vastaan, mutta niitä ei ole testattu kokonaisuudessaan päästä päähän jokaisella julkaisulla.

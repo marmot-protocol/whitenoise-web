@@ -29,13 +29,13 @@ Le premier groupe de pages concerne votre compte : **Profil**, **Clés du profil
 
 **Réactions rapides** définit les emojis affichés dans les actions des messages. Cliquez sur une réaction pour la remplacer, ou cliquez dessus en maintenant la touche Contrôle enfoncée pour la déplacer. **Rétablir les valeurs par défaut** remet l’ensemble d’origine.
 
-## Traduction
+### Traduction
 
 Sous **Préférences > Traduction**, choisissez une langue dans **Traduire en**. **Comme la langue de l’app** utilise l’option que vous avez choisie sous **Langue**.
 
 Pour traduire un message reçu, choisissez **Traduire** dans son menu. Apple Translation traduit sur ce Mac et télécharge une langue la première fois qu’elle est nécessaire. Si la traduction n’est pas disponible sur votre Mac, cette section l’indique.
 
-## Dictée
+### Dictée
 
 Sous macOS 26 ou version ultérieure, **Préférences** contient aussi **Dictée**. Activez **Dicter des messages**, puis cliquez sur le bouton en forme d’onde dans le champ de message et parlez. Vos mots apparaissent dans le champ pour que vous les vérifiiez avant d’envoyer. macOS transforme votre voix en texte sur ce Mac et télécharge son modèle vocal depuis Apple ; l’audio n’est ni enregistré ni envoyé. Si **Modèle vocal** affiche **Télécharger**, cliquez d’abord dessus.
 
@@ -66,6 +66,8 @@ Sous **Connecteurs**, cliquez sur **Aperçu de l’invite** pour lire une invite
 
 Activez le **Mode développeur** pour accéder aux outils de dépannage, notamment l’export des journaux d’audit et les pages **Paquets de clés** et **Groupes en quarantaine**. Voir [Diagnostic macOS et journaux locaux](/docs/settings/macos/diagnostics#other-tools).
 
-## Trouver votre version
+## Trouver votre version et les mises à jour
 
 En bas de la barre latérale des paramètres, **White Noise ·** est suivi du numéro de version et du numéro de compilation entre parenthèses. Indiquez les deux lorsque vous signalez un problème.
+
+Les versions DMG directes recherchent automatiquement les mises à jour via Sparkle 2 et incluent **White Noise > Rechercher des mises à jour…** dans le menu de l’application. Les versions compilées depuis les sources ne proposent pas cet élément de menu.

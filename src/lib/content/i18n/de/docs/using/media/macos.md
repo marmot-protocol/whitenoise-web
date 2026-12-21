@@ -29,11 +29,11 @@ Um alles zu sehen, was in einem Chat geteilt wurde, öffne seine Info mit ctrl-B
 
 Klicke zum Aufnehmen neben dem Feld **Nachricht** auf **Sprachnachricht**. Klicke auf **Aufnahme beenden** und höre sie dir bei Bedarf an. Klicke dann auf **Senden**. Mit **Aufnahme löschen** verwirfst du sie.
 
-Bei einer empfangenen Sprachnachricht kannst du mit **Wiedergabegeschwindigkeit** schneller zuhören. Klicke auf **Transkribieren**, um sie auf diesem Mac in Text umzuwandeln. Beim ersten Mal musst du möglicherweise auf **Sprachmodell herunterladen** klicken. **Transkript einblenden** und **Transkript ausblenden** steuern, ob der Text sichtbar ist.
+Bei einer empfangenen Sprachnachricht kannst du mit **Wiedergabegeschwindigkeit** schneller zuhören. Wenn eine Sprachnachricht endet, spielt White Noise automatisch die nächste direkt darauf folgende Sprachnachricht in der Unterhaltung ab. Klicke auf **Transkribieren**, um sie auf diesem Mac in Text umzuwandeln. Beim ersten Mal musst du möglicherweise auf **Sprachmodell herunterladen** klicken. **Transkript einblenden** und **Transkript ausblenden** steuern, ob der Text sichtbar ist.
 
 ## GIFs
 
-Die GIF-Suche erfordert einen GIPHY-API-Schlüssel, wenn du die App selbst baust. Folge dem optionalen Konfigurationsschritt in der [Mac-Build-Anleitung](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
+Direkte DMG-Releases enthalten die GIF-Suche. Wenn du die App aus dem Quellcode baust, erfordert die GIF-Suche einen GIPHY-API-Schlüssel aus dem optionalen Konfigurationsschritt in der [Mac-Build-Anleitung](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Bevor du suchst**, beachte, dass deine Suchanfrage und deine IP-Adresse an GIPHY gesendet werden. Beim Öffnen eines empfangenen GIFs wird GIPHY ebenfalls kontaktiert.
 
@@ -51,7 +51,7 @@ Installierte Pakete erscheinen unter **Installiert**. Mit **Entfernen** deinstal
 
 ## Eigene Emojis
 
-Wähle **Anhang hinzufügen > Eigene Emojis**, um Emoji-Sets zu verwenden. Unter **Emoji-Sets** kannst du ein Set über **Entdecken** oder **Aus deiner Emoji-Liste** installieren oder seine Adresse in **Per Link hinzufügen** einfügen. **Entfernen** nimmt die Emojis eines Sets aus deiner Auswahl. Bereits gesendete Nachrichten behalten sie.
+Wähle **Anhang hinzufügen > Eigene Emojis**, um Emoji-Sets zu verwenden. Unter **Emoji-Sets** kannst du ein Set über **Entdecken**, unter **Aus deiner Emoji-Liste** oder durch Einfügen seiner Adresse in **Per Link hinzufügen** installieren. **Entfernen** nimmt die Emojis eines Sets aus deiner Auswahl. Bereits gesendete Nachrichten behalten sie.
 
 ## Download-Ordner und Speicher
 
@@ -60,7 +60,7 @@ Diese Einstellungen gelten für das aktuelle Profil. Öffne die Einstellungen un
 - **Downloads speichern in** zeigt den Ordner. Klicke auf **Ordner ändern …**, um einen anderen zu wählen, oder aktiviere **Immer fragen, wo gespeichert werden soll**.
 - **Speicherlimit für Downloads**, **Speicherplatz freihalten** und **Größenlimit für automatische Downloads** legen fest, wie viel White Noise speichert. Wenn der dafür verfügbare Speicherplatz ausgeschöpft ist, pausieren Downloads und vorhandene Dateien bleiben erhalten.
 - **Speicher verwalten** listet **Größte Anhänge** auf und bietet **Ältere Anhänge entfernen** sowie pro Chat **Alle Anhänge entfernen …** an. Entfernte Anhänge bleiben in ihren Nachrichten und lassen sich erneut herunterladen, solange sie verfügbar sind.
-- Der **Medien-Cache** enthält verschlüsselte Kopien von Anhängen auf diesem Mac. **Cache leeren …** entfernt diese Kopien, ohne Konten, Nachrichten, Entwürfe oder Einstellungen zu löschen.
+- Der **Medien-Cache** enthält verschlüsselte Kopien von Anhängen auf diesem Mac. **Cache leeren …** entfernt diese Kopien, ohne Konten, Nachrichten, Entwürfe oder Einstellungen zu löschen. Geteilte Medien und verschlüsselte Caches für Linkvorschauen werden außerdem geleert, wenn du dich abmeldest, ein Konto trennst oder es entfernst.
 
 ## Weitere Informationen
 

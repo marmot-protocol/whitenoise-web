@@ -40,7 +40,7 @@ White Noise, bir profilin kayıtlı oturum açma adımlarını geri yükleyemezs
 
 ## Bu Mac’i başka bir cihaza bağlayın
 
-Cihaz bağlamak, profilinize bir cihaz ekler. İsteği onayladığınızda cihaza mevcut sohbetlerinize ve geçmişlerine erişim verip vermeyeceğinizi seçebilirsiniz. Her iki cihaz da çevrimiçi olmalı ve her ikisinde de White Noise’un cihaz bağlama özelliği açık olmalıdır. Ayarlar’ı ve ardından **Cihazlar** bölümünü açın. Diğer cihazdan gelen isteği onaylamak için **Cihaz Ekle…**, yeni cihaz bu Mac ise **Bu Mac’i Bağla…** düğmesini tıklayın.
+Cihaz bağlamak, profilinize bir cihaz ekler. İsteği onayladığınızda cihaza mevcut sohbetlerinize ve geçmişlerine erişim verip vermeyeceğinizi seçebilirsiniz. Her iki cihaz da çevrimiçi olmalı ve her ikisinde de White Noise’un cihaz bağlama özelliği açık olmalıdır (**Cihazlar**, yalnızca derlemenizde cihaz bağlama kullanılabiliyorsa Ayarlar’da görünür). Ayarlar’ı ve ardından **Cihazlar** bölümünü açın. Diğer cihazdan gelen isteği onaylamak için **Cihaz Ekle…**, yeni cihaz bu Mac ise **Bu Mac’i Bağla…** düğmesini tıklayın.
 
 **Yeni cihaz bu Mac ise**
 
@@ -62,6 +62,10 @@ Cihaz bağlamak, profilinize bir cihaz ekler. İsteği onayladığınızda cihaz
 En fazla 20 cihaz bağlayabilirsiniz. **Cihazlarınız** bölümündeki **Cihazı Kaldır…** seçeneği, bir cihazı sohbetlerinizden çıkarır ve o cihaz artık bu sohbetlerin mesajlarını almaz. Bu Mac’i kaldırmak için oturumu kapatın.
 
 **Oturum açma işlemlerini kontrol edin.** White Noise, cihazlarınızın hiçbirinin tanımadığı profil oturum açma işlemlerini **Oturum Açmalar** altında listeler. Bu işlemlerden birini siz yapmadıysanız **Bu ben değildim…** düğmesini tıklayın. Başka biri özel anahtarınızı ele geçirmiş olabilir. Tanımadığınız cihazları kaldırın ve yeni bir hesaba geçmeyi değerlendirin.
+
+## Şifreli yedeği içe aktarma
+
+White Noise, parolayla korunan kimlik yedeklerini NIP-49 `ncryptsec1` dizeleri olarak dışa aktarır. Mevcut oturum açma ekranları şifresi çözülmüş bir özel anahtar (`nsec`) gerektirir. Bir profili silmeden veya uygulama verilerini silmeden önce mevcut bir kurulumda oturumunuzu açık tutun ve `ncryptsec1` yedeğinizin şifresini çözmek için güvenilir bir yerel yönteminiz olduğunu doğrulayın. Bkz. [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import).
 
 ## Oturumu kapatın veya profili silin
 

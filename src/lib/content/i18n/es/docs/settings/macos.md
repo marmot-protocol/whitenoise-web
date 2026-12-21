@@ -29,13 +29,13 @@ El primer grupo de páginas reúne los ajustes de tu cuenta. Incluye **Perfil**,
 
 **Reacciones rápidas** controla qué emojis aparecen en el menú de acciones del mensaje. Haz clic en una reacción para cambiarla o mantén pulsada la tecla Control mientras haces clic para moverla. **Restaurar valores predeterminados** recupera los emojis originales.
 
-## Traducción
+### Traducción
 
 En **Preferencias > Traducción**, elige un idioma en **Traducir a**. **Igual que el idioma de la app** sigue la opción que elegiste en **Idioma**.
 
 Para traducir un mensaje recibido, elige **Traducir** en su menú. La función de traducción de Apple funciona en este Mac y descarga el idioma la primera vez que se necesita. Esta sección te avisa si la traducción no está disponible en tu Mac.
 
-## Dictado
+### Dictado
 
 En macOS 26 o posterior, **Preferencias** también incluye **Dictado**. Activa **Dictar mensajes**, haz clic en el botón con forma de onda en el campo del mensaje y habla. El texto aparece en el campo para que lo revises antes de enviarlo. macOS descarga de Apple el modelo de voz y convierte lo que dices en texto en este Mac. El audio no se guarda ni se envía. Si **Modelo de voz** muestra **Descargar**, haz clic primero en ese botón.
 
@@ -66,6 +66,8 @@ En **Conectores**, haz clic en **Ver instrucción** para leer la instrucción de
 
 Activa **Modo desarrollador** para usar las herramientas de diagnóstico, entre ellas la exportación del registro de auditoría y las páginas **Paquetes de llaves** y **Grupos en cuarentena**. Consulta [Diagnósticos y registros locales de macOS](/docs/settings/macos/diagnostics#other-tools).
 
-## Encuentra tu versión
+## Encuentra tu versión y actualizaciones
 
 Al final de la barra lateral de Configuración aparece **White Noise ·**, seguido de la versión y el número de compilación entre paréntesis. Incluye ambos al reportar un problema.
+
+Las compilaciones directas en DMG buscan actualizaciones automáticamente mediante Sparkle 2 e incluyen **White Noise > Buscar actualizaciones…** en el menú de la app. Las compilaciones desde el código fuente omiten esa opción del menú.

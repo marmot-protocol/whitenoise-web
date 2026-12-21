@@ -1,6 +1,6 @@
 # 兼容性
 
-本页列出这些指南所核对的发布版本和源码基线。其他指南会链接到这里，以便把版本细节集中在一处。移动应用请前往[下载](/download)。Linux 软件包请参阅[安装并设置 White Noise](/docs/get-started/install/linux)。Mac 应用请参阅 [macOS 指南](/docs/get-started/install/macos)。
+本页列出这些指南所核对的发布版本和源码基线。其他指南会链接到这里，以便把版本细节集中在一处。iPhone、Android 和 Mac 下载请前往[下载](/download)。Linux 软件包和 Mac 应用也有各自的安装指南：[Linux](/docs/get-started/install/linux) 和 [macOS](/docs/get-started/install/macos)。
 
 ## 平台基线
 
@@ -39,11 +39,11 @@
 
 ### macOS
 
-需要搭载 Apple 芯片且运行 macOS 15.6 或更新版本的 Mac。应用暂未开放下载。你可以从[源代码仓库](https://github.com/marmot-protocol/whitenoise-mac)构建应用，步骤见[安装并设置 White Noise](/docs/get-started/install/macos)。
+需要搭载 Apple 芯片且运行 macOS 15.6 或更新版本的 Mac。请从[下载](/download)或 [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) 获取经 Developer ID 公证的磁盘映像（`White-Noise-macOS-arm64.dmg`），或从[源代码仓库](https://github.com/marmot-protocol/whitenoise-mac)自行构建；请参阅[安装并设置 White Noise](/docs/get-started/install/macos)。
 
-- 审查的源代码：版本 2026.12.18，构建号 33，提交 `7add87eeaed2ef90578428bcef78194185271e70`，于 2026 年 12 月 20 日核查。
-- 核查范围：仅审查源代码。编写指南时未构建或运行应用。macOS 指南没有截图。
-- 待验证：运行应用、消息投递、通知、关联设备和恢复。
+- 发布版本：`v2026.12.21`，构建号 34，提交 `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`，于 2026 年 12 月 21 日核查。直接分发的 DMG 构建包含通过 Sparkle 2 实现的自动更新（**White Noise > 检查更新…**）。
+- 核查依据：对 `v2026.12.21`（构建号 34）的源码审阅。macOS 指南目前还没有截图。
+- 尚未检查：完整的端到端消息送达、通知、设备关联和恢复。
 
 ### 代理连接器电脑
 
@@ -52,7 +52,7 @@
 ## 这意味着什么
 
 - iOS 和 Android 的说明使用上面列出的已审阅源码。iOS 截图来自两个分别标明的本地构建。如果某个控件与你看到的不同，请对照你的应用版本和对应平台基线，并在有新版本时更新应用。
-- macOS 的操作步骤依据上面审查的源代码。当时没有公开的 Mac 构建可供比对。
+- macOS 的操作步骤依据上面核查的发布版本。如果某个控件与你看到的不同，请对照你的应用版本和 macOS 基线，并选择 **White Noise > 检查更新…**（或从 GitHub Releases 安装最新的 DMG）。
 - Linux 的说明使用上面的已审阅源码，其中可能包含比公开版本更新的控件。Linux 应用使用密码加密的保险库，并有自己的备份流程；手机上的恢复说明不适用于该保险库。
 - 设备截图使用合成测试数据，展示如何在应用中操作。真实设备之间的消息送达不在其范围内。其他应用插图使用 Android 项目在已审阅源码处检入的 UI 参考渲染图。它们用来说明控件，并不表示这些功能已在设备上运行过。
 - 这些指南已对照上述来源核对过，但尚未在每个版本上做端到端测试。

@@ -18,7 +18,7 @@ Alcuni contenuti vengono caricati da server esterni alla chat. Quando li carichi
 
 - **Carica automaticamente le GIF remote**. Se l’opzione è attiva, quando apri una conversazione GIPHY può ricevere il tuo indirizzo IP e sapere quale GIF è stata richiesta. Se la disattivi, le GIF ricevute vengono caricate solo quando ci fai clic.
 - **Carica automaticamente gli sticker**. Se l’opzione è attiva, quando apri una conversazione il server del pacchetto può ricevere il tuo indirizzo IP e sapere quale sticker è stato richiesto. Se la disattivi, gli sticker dei pacchetti che non hai installato vengono caricati solo quando ci fai clic.
-- **Mostra anteprime dei link**. Mostra il titolo e l’immagine dei link nelle chat, oltre ai post Nostr a cui rimandano. Quando carichi un’anteprima, il tuo indirizzo IP viene comunicato al sito a cui rimanda il link, ai siti che ospitano le immagini e ai relay e servizi di ricerca da cui viene recuperato il post.
+- **Mostra anteprime dei link**. Mostra il titolo e l’immagine dei link nelle chat, oltre ai post Nostr a cui rimandano. Quando carichi un’anteprima, il tuo indirizzo IP viene comunicato al sito a cui rimanda il link, ai siti che ospitano le immagini e ai relay e servizi di ricerca da cui viene recuperato il post. Le anteprime scaricate vengono salvate in cache cifrate su questo Mac e rimosse insieme alle cache dei media condivisi quando esci, scolleghi o rimuovi un account.
 
 Anche quando cerchi su GIPHY una GIF da inviare o cerchi sul web una foto per il profilo, i termini di ricerca vengono inviati ai rispettivi servizi.
 
@@ -33,7 +33,7 @@ I messaggi della persona riappaiono e puoi scriverle di nuovo. Per bloccare qual
 
 ## Cancella i dati dell’app
 
-> **Attenzione:** **Cancella i dati dell’app…** disconnette tutti gli account e rimuove definitivamente da questo Mac tutti i dati di White Noise, compresi chat e messaggi. White Noise torna allo stato di una nuova installazione. L’operazione è irreversibile. Prima fai un backup della chiave privata di ogni profilo e verifica che ciascun backup sia stato salvato.
+> **Attenzione:** **Cancella i dati dell’app…** disconnette tutti gli account e rimuove definitivamente da questo Mac tutti i dati di White Noise, compresi chat e messaggi. White Noise torna allo stato di una nuova installazione. L’operazione è irreversibile. Prima fai un backup della chiave privata di ogni profilo e verifica di avere una copia funzionante o un metodo affidabile di decifratura in locale prima di cancellare; vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 
 1. In **Privacy e sicurezza**, sotto **Dati del dispositivo**, fai clic su **Cancella i dati dell’app…**.
 2. In **Cancellare i dati dell’app?**, fai clic su **Cancella i dati dell’app**.

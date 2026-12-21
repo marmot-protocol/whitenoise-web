@@ -41,7 +41,7 @@ Günlükler grup ve mesaj tanımlayıcıları içerebilir. Dışa aktarılan dos
 
 ## Diğer araçlar
 
-**Geliştirici modu** açıkken **Geliştirici Araçları**, White Noise’un bu Mac’te verilerini nerede sakladığını ve **Finder’da Göster** seçeneğini gösterir. Burada **Anahtar paketleri** ve **Karantinadaki Gruplar** sayfaları da bulunur. White Noise bir grubun bu Mac’te kayıtlı şifreleme durumunu güvenle yükleyemediğinde grup karantinaya alınır. **Kurtarmayı Yeniden Dene**, geçmişi silmeden veya gruba yeniden katılmadan yüklemeyi yeniden dener.
+**Geliştirici modu** açıkken **Geliştirici Araçları**, White Noise’un bu Mac’te verilerini nerede sakladığını ve **Finder’da Göster** seçeneğini gösterir. Burada **Anahtar paketleri** ve **Karantinadaki Gruplar** sayfaları da bulunur. **Anahtar paketleri** sayfasında etkin anahtar paketleri olan **Bu Mac’te geçerli**, **Aktarıcılardaki Diğer KeyPackage’lar** (**Kuantum Güvenli** veya **Klasik** etiketli) ve **Aktarıcı Olay Geçmişi** görünür; rölelerinizi sorgulamak için **Yenile** düğmesini kullanabilirsiniz. White Noise bir grubun bu Mac’te kayıtlı şifreleme durumunu güvenle yükleyemediğinde grup karantinaya alınır. **Kurtarmayı Yeniden Dene**, geçmişi silmeden veya gruba yeniden katılmadan yüklemeyi yeniden dener.
 
 ## Sorun bildirin
 

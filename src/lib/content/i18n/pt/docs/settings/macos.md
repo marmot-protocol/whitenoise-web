@@ -29,13 +29,13 @@ O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do
 
 **Reações rápidas** define os emojis que aparecem nas ações da mensagem. Clique em uma reação para substituí-la. Para movê-la, pressione Control ao clicar. **Restaurar padrões** recupera o conjunto original.
 
-## Tradução
+### Tradução
 
 Em **Preferências > Tradução**, escolha um idioma em **Traduzir para**. **Igual ao idioma do app** usa o idioma que você escolheu em **Idioma**.
 
 Para traduzir uma mensagem recebida, escolha **Traduzir** no menu dela. O Apple Translation traduz no próprio Mac e baixa um idioma na primeira vez em que você precisa dele. A seção avisa se o recurso não estiver disponível no seu Mac.
 
-## Ditado
+### Ditado
 
 No macOS 26 ou posterior, **Preferências** também tem **Ditado**. Ative **Ditar mensagens**, clique no botão com forma de onda no campo da mensagem e fale. Suas palavras aparecem no campo para você revisar antes de enviar. O macOS baixa da Apple o modelo de fala e transcreve o que você diz no próprio Mac, sem salvar ou enviar o áudio. Se **Modelo de fala** mostrar **Baixar**, clique primeiro nesse botão.
 
@@ -66,6 +66,8 @@ Em **Conectores**, clique em **Pré-visualizar prompt** para ler o prompt de con
 
 Ative **Modo de desenvolvedor** para usar as ferramentas de diagnóstico, entre elas a exportação dos logs de auditoria e as páginas **Pacotes de chaves** e **Grupos em quarentena**. Veja [Diagnóstico e logs locais do macOS](/docs/settings/macos/diagnostics#other-tools).
 
-## Encontrar sua versão
+## Encontrar sua versão e atualizações
 
 No fim da barra lateral das configurações, **White Noise ·** aparece seguido da versão e do número de compilação entre parênteses. Inclua os dois quando relatar um problema.
+
+As compilações DMG diretas verificam se há atualizações automaticamente via Sparkle 2 e incluem **White Noise > Buscar Atualizações…** no menu do app. Compilações feitas a partir do código-fonte não incluem esse item de menu.

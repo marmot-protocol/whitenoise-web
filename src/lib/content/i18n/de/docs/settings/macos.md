@@ -29,13 +29,13 @@ Die erste Gruppe von Seiten betrifft dein Konto: **Profil**, **Profilschlüssel*
 
 **Schnellreaktionen** legt die Emojis fest, die in den Nachrichtenaktionen erscheinen. Klicke auf eine Reaktion, um sie zu ersetzen, oder klicke bei gedrückter ctrl-Taste darauf, um sie zu verschieben. **Standardwerte wiederherstellen** stellt die ursprüngliche Auswahl wieder her.
 
-## Übersetzung
+### Übersetzung
 
 Wähle unter **Voreinstellungen > Übersetzung** bei **Übersetzen in** eine Sprache. **Wie App-Sprache** folgt deiner Auswahl unter **Sprache**.
 
 Um eine empfangene Nachricht zu übersetzen, wähle in ihrem Menü **Übersetzen**. Apple Translation übersetzt auf diesem Mac und lädt eine Sprache herunter, wenn sie zum ersten Mal gebraucht wird. Wenn Übersetzung auf deinem Mac nicht verfügbar ist, steht das in diesem Abschnitt.
 
-## Diktat
+### Diktat
 
 Ab macOS 26 enthält **Voreinstellungen** auch **Diktat**. Schalte **Nachrichten diktieren** ein, klicke dann im Nachrichtenfeld auf die Wellenform-Taste und sprich. Deine Worte erscheinen im Feld, damit du sie vor dem Senden prüfen kannst. macOS wandelt deine Sprache auf diesem Mac in Text um und lädt sein Sprachmodell von Apple herunter; das Audio wird weder gespeichert noch gesendet. Wenn bei **Sprachmodell** **Herunterladen** steht, klicke zuerst darauf.
 
@@ -66,6 +66,8 @@ Klicke unter **Konnektoren** auf **Anweisung ansehen**, um eine Einrichtungsanwe
 
 Schalte **Entwicklermodus** ein, um Werkzeuge zur Fehlersuche zu bekommen, darunter den Export von Audit-Logs und die Seiten **Schlüsselpakete** und **Gruppen in Quarantäne**. Siehe [macOS-Diagnose und lokale Protokolle](/docs/settings/macos/diagnostics#other-tools).
 
-## Deine Version finden
+## Deine Version und Updates finden
 
 Die Version steht unten in der Seitenleiste der Einstellungen, angezeigt als **White Noise ·** gefolgt von der Version und, in Klammern, der Build-Nummer. Gib beides an, wenn du ein Problem meldest.
+
+Direkte DMG-Builds suchen automatisch über Sparkle 2 nach Updates und enthalten **White Noise > Nach Updates suchen …** im App-Menü. Selbst gebaute Versionen aus dem Quellcode enthalten diesen Menüeintrag nicht.

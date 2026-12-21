@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "İndir",
-        "description": "iPhone veya Android için White Noise’u indirin ya da Mac uygulamasını kaynak koddan derleyin. Telefon numarası veya e-posta adresi gerekmez."
+        "description": "iPhone, Android veya Mac için White Noise’u indirin. Telefon numarası veya e-posta adresi gerekmez."
     },
     "schema": {
-        "description": "iPhone veya Android için White Noise’u indirin ya da Mac uygulamasını kaynak koddan derleyin."
+        "description": "iPhone, Android veya Mac için White Noise’u indirin."
     },
     "intro": {
         "title": "White Noise’u indirin",
@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Uygulamayı Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü Mac’te kaynak koddan derleyin."
+            "requires": "Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü bir Mac gerekir. Otomatik güncellemeli, noter onaylı indirme."
         }
     },
     "stores": {
         "githubRelease": "GitHub sürümü",
-        "macSource": "GitHub’da kaynak kod"
+        "macDmg": "İndir (.dmg)"
     },
     "setUp": "{platform} kurulumu",
     "firstMessage": {

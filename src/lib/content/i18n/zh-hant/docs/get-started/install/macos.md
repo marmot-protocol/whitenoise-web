@@ -6,9 +6,13 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 
 ## 取得應用程式
 
-要使用 Mac 應用程式，請按照 [GitHub 上的建置說明](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running)操作。你需要配有 Swift 6 工具鏈的 Xcode，首次建置也需要聯網。有關新增的取得方式，請查看[下載](/download)頁面。
+1. 從[下載](/download)或 [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) 下載經公證的磁碟映像檔（`White-Noise-macOS-arm64.dmg`）。
+2. 開啟 `.dmg` 檔案，將 **White Noise** 拖移至 **應用程式** 資料夾。
+3. 從 **應用程式** 開啟 **White Noise**。直接提供的 DMG 版本會自動檢查更新，你也可以透過 **White Noise > 檢查更新項目…** 手動檢查。
 
-> **建置前請注意：** 從 Xcode 執行專案會建置一個名為 **White Noise Dev** 的開發版應用程式。開發版和普通版 White Noise 分開儲存資料。在其中一個版本建立的個人檔案和聊天不會出現在另一個版本中。如果用真實身分測試登入，請先備份該身分的私鑰。
+如果你想自行建置應用程式，請按照 [GitHub 上的建置說明](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running)操作。你需要配有 Swift 6 工具鏈的 Xcode，首次建置也需要聯網。
+
+> **從原始碼建置前請注意：** 從 Xcode 執行專案會建置一個名為 **White Noise Dev** 的開發版應用程式。開發版和普通版 White Noise 分開儲存資料。在其中一個版本建立的個人檔案和聊天不會出現在另一個版本中。如果用真實身分測試登入，請先備份該身分的私鑰。
 
 **預期結果：** White Noise 會開啟歡迎介面，顯示 **登入** 和 **註冊**。
 
@@ -25,20 +29,20 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 
 ## 使用私鑰登入
 
-公開金鑰（npub）是可以分享給別人的位址。登入需要私鑰（nsec）。任何拿到你的 nsec 的人都能使用你的個人檔案。White Noise 無法找回遺失的私鑰。
+公開金鑰（`npub`）是可以分享給別人的位址。登入需要私鑰（`nsec`）。任何拿到你的 `nsec` 的人都能使用你的個人檔案。White Noise 無法找回遺失的私鑰。
 
 1. 在歡迎介面點一下 **登入**。
-2. 將以 nsec 開頭的金鑰貼上到 **私密金鑰**。
+2. 將以 `nsec` 開頭的金鑰貼上到 **私密金鑰**。
 3. 點一下 **登入**。
 
-如果 White Noise 顯示 **此私鑰無效。請檢查後再試一次。**，請確認複製了完整金鑰。登入介面只接受 nsec，無法直接用加密的 `ncryptsec1` 備份登入。請參閱[匯入加密備份](/docs/settings/identity#encrypted-backup-import)。
+如果 White Noise 顯示 **此私鑰無效。請檢查後再試一次。**，請確認複製了完整金鑰。登入介面只接受 `nsec`，無法直接用加密的 `ncryptsec1` 備份登入。請參閱[匯入加密備份](/docs/settings/identity#encrypted-backup-import)。
 
 ## 使用遠端簽章器登入
 
 使用遠端簽章器時，私鑰留在簽章器應用程式中，White Noise 會向它發出簽署請求。你需要從簽章器取得 NIP-46 bunker 連結。
 
 1. 在 **登入** 介面點一下 **使用遠端簽章器**。
-2. 將以 bunker:// 開頭的連結貼上到 **Bunker 連結**，然後點一下 **繼續**。
+2. 將以 `bunker://` 開頭的連結貼上到 **Bunker 連結**，然後點一下 **繼續**。
 3. 在 **允許此簽章器** 下檢查 White Noise 請求的權限。只有核准後才會連線。點一下 **核准並連線**。
 4. 在簽章器應用程式中核准連線請求。如果顯示 **需要簽章器核准**，請點一下 **開啟核准頁面**，在瀏覽器中完成後點一下 **我已完成**。
 
@@ -53,7 +57,7 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 - **這台 Mac 上的聊天**：只登入無法復原原有聊天或訊息。如果還在用其他裝置，請保留其應用程式和資料，直到你在這台 Mac 上查看過聊天。要帶入另一台裝置的聊天，請參閱[將這台 Mac 連結到另一台裝置](/docs/using/recovery/macos#link-this-mac-to-another-device)。
 - **安全訊息** 就緒後才能開啟聊天。
 
-當清單顯示 **可以開始聊天了** 時，請點一下 **開啟聊天**。如果某一步失敗，請點一下 **重試**。若要停止，請點一下 **取消登入**。此個人檔案不會在這台 Mac 上登入，已經做出的變更會保留。
+當清單顯示 **可以開始聊天了** 時，請點一下 **開啟聊天**。如果某一步失敗，請點一下 **重試**。如果設定流程無法復原已儲存的登入工作階段，請依照[用私鑰登入](/docs/using/recovery/macos#sign-in-with-your-key)中的說明使用 **恢復登入設定**。若要停止，請點一下 **取消登入**。此個人檔案不會在這台 Mac 上登入，已經做出的變更會保留。
 
 ## 選擇分享內容
 

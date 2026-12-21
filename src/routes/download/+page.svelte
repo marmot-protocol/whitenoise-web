@@ -10,8 +10,7 @@ import TextLink from "#lib/components/system/TextLink.svelte";
 import { href, t, tp } from "#lib/i18n/page.js";
 import { canonicalUrl } from "#lib/seo.js";
 
-// Store names are product names and stay as written; GitHub Release is a message.
-// A source link is not a download: it gets the external icon and stays out of downloadUrl.
+// Store names are product names and stay as written; GitHub Release and DMG labels are messages.
 const options: {
     key: "iphone" | "android" | "mac";
     setup: string;
@@ -20,7 +19,6 @@ const options: {
         message?: string;
         href: string;
         variant?: "primary" | "secondary";
-        source?: boolean;
     }[];
 }[] = [
     {
@@ -53,10 +51,13 @@ const options: {
         setup: "/docs/get-started/install/macos",
         downloads: [
             {
-                message: "stores.macSource",
-                href: "https://github.com/marmot-protocol/whitenoise-mac",
+                message: "stores.macDmg",
+                href: "https://github.com/marmot-protocol/whitenoise-mac/releases/latest/download/White-Noise-macOS-arm64.dmg",
+            },
+            {
+                message: "stores.githubRelease",
+                href: "https://github.com/marmot-protocol/whitenoise-mac/releases/latest",
                 variant: "secondary",
-                source: true,
             },
         ],
     },
@@ -70,9 +71,7 @@ const schema = $derived({
     description: t("schema.description"),
     url: canonicalUrl(href("/download")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    downloadUrl: options.flatMap(({ downloads }) =>
-        downloads.filter(({ source }) => !source).map(({ href }) => href)
-    ),
+    downloadUrl: options.flatMap(({ downloads }) => downloads.map(({ href }) => href)),
     isAccessibleForFree: true,
 });
 </script>
@@ -101,7 +100,7 @@ const schema = $derived({
                             href={download.href}
                             label={download.message ? t(download.message) : (download.label ?? "")}
                             variant={download.variant}
-                            icon={download.source ? "external" : "down"}
+                            icon="down"
                         />
                     {/each}
                 </div>

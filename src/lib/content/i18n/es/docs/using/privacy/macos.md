@@ -18,7 +18,7 @@ Algunos contenidos se cargan desde servidores externos al chat. Al cargarlos, re
 
 - Con **Cargar GIFs remotos automáticamente** activado, al abrir una conversación puedes revelar a GIPHY tu dirección IP y el GIF que se solicitó. Si el ajuste está desactivado, los GIF recibidos solo se cargan cuando haces clic en ellos.
 - Con **Cargar stickers automáticamente** activado, al abrir una conversación puedes revelar tu dirección IP y el sticker solicitado al servidor del paquete de stickers. Si el ajuste está desactivado, los stickers de paquetes que no hayas instalado solo se cargan cuando haces clic en ellos.
-- **Mostrar vistas previas de enlaces** muestra el título y la imagen de los enlaces en los chats, así como las publicaciones de Nostr a las que apuntan. Al cargar una vista previa, revelas tu dirección IP al sitio enlazado, a los sitios que alojan sus imágenes y a los relés y servicios de búsqueda de los que se obtiene la publicación.
+- **Mostrar vistas previas de enlaces** muestra el título y la imagen de los enlaces en los chats, así como las publicaciones de Nostr a las que apuntan. Al cargar una vista previa, revelas tu dirección IP al sitio enlazado, a los sitios que alojan sus imágenes y a los relés y servicios de búsqueda de los que se obtiene la publicación. Las vistas previas obtenidas se almacenan en caché cifradas en este Mac y se eliminan junto con las cachés de contenido multimedia compartido cuando cierras sesión, desvinculas o eliminas una cuenta.
 
 Si buscas en GIPHY un GIF para enviarlo o buscas en la web una foto de perfil, también envías tu búsqueda a esos servicios.
 
@@ -33,7 +33,7 @@ Sus mensajes vuelven a aparecer y puedes enviarle mensajes. Para bloquear a algu
 
 ## Borra los datos de la app
 
-> Ten cuidado al elegir **Borrar los datos de la app…**. Esta opción cierra la sesión de todas las cuentas y borra permanentemente todos los datos de White Noise de este Mac, incluidos los chats y los mensajes. White Noise vuelve al estado de una instalación nueva. Esta acción es irreversible. Primero haz una copia de seguridad de la clave privada de cada perfil y comprueba que cada copia se haya guardado.
+> **Advertencia:** **Borrar los datos de la app…** cierra la sesión de todas las cuentas y borra permanentemente todos los datos de White Noise de este Mac, incluidos los chats y los mensajes. White Noise vuelve al estado de una instalación nueva. Esta acción es irreversible. Primero haz una copia de seguridad de la clave privada de cada perfil y confirma que tienes una copia funcional o un método local de descifrado de confianza antes de borrar; consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).
 
 1. En **Privacidad y seguridad**, dentro de **Datos del dispositivo**, haz clic en **Borrar los datos de la app…**.
 2. En **¿Borrar los datos de la app?**, haz clic en **Borrar los datos de la app**.

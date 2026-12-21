@@ -29,6 +29,10 @@ Valitse kohdassa **Esikatselu** haluamasi vaihtoehto.
 - **Vain lähettäjä** näyttää lähettäjän ilman viestin tekstiä.
 - **Piilota kaikki** näyttää yleisen ilmoituksen ilman lähettäjää ja viestin tekstiä.
 
+## Toiminnot suoraan ilmoituksesta
+
+Viesti-ilmoituksissa on toiminnot **Vastaa** (kirjoita teksti kenttään **Viesti** ja valitse **Lähetä**) ja **Merkitse luetuksi**, jotta voit reagoida tuomatta White Noisea etualalle. Molemmat toiminnot edellyttävät Macin lukituksen avaamista ennen suorittamista.
+
 ## Milloin ilmoitusta ei tule
 
 - Kun keskustelu on auki ja näkyvissä.

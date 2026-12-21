@@ -1,5 +1,5 @@
 {
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-21",
     "android": {
         "minimumOS": "Android 11",
         "channel": "GitHub Releases; screenshots use the separate CI preview channel",
@@ -32,13 +32,13 @@
         "capturedAt": "2026-11-17"
     },
     "macos": {
-        "source": "7add87eeaed2ef90578428bcef78194185271e70",
-        "version": "2026.12.18 (33)",
+        "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
+        "version": "2026.12.21 (34)",
         "minimumOS": "macOS 15.6",
         "architectures": ["Apple silicon (arm64)"],
-        "channel": "No public download; build from source",
-        "evidence": "source-reviewed; not built or run",
-        "behaviorQualification": "No app execution, delivery, device-linking or recovery qualification"
+        "channel": "GitHub Releases: Developer ID notarized Direct DMG with Sparkle 2 updates; also buildable from source",
+        "evidence": "source-reviewed against v2026.12.21 (build 34)",
+        "behaviorQualification": "Full end-to-end delivery, notification, device-linking and recovery validation pending"
     },
     "linux": {
         "source": "7d961e3526b534bd7283e5d409677806c5c64f2c",

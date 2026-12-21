@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "我可以在哪些设备上使用？",
-                    "answer": "你可以从 App Store 下载 iPhone 版 White Noise。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。如果你的 Mac 搭载 Apple 芯片，可以从源代码构建应用。",
+                    "answer": "White Noise 提供 App Store 的 iPhone 版，以及 Android 版和 Mac 版。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。如果你的 Mac 搭载 Apple 芯片，可以从 GitHub 下载经公证的磁盘映像。",
                     "link": "查看下载选项"
                 },
                 "startChat": {

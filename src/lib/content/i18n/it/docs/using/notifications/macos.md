@@ -29,6 +29,10 @@ In **Anteprima**, scegli:
 - **Solo mittente** indica chi ha inviato il messaggio senza mostrarne il testo.
 - **Nascondi tutto** mostra un avviso generico senza mittente né testo.
 
+## Agisci da una notifica
+
+Le notifiche dei messaggi includono **Rispondi** (scrivi nel campo **Messaggio** e fai clic su **Invia**) e **Segna come letto**, così puoi rispondere senza portare White Noise in primo piano. Entrambe le azioni richiedono di sbloccare il Mac prima di essere eseguite.
+
 ## Cosa non genera notifiche
 
 - La chat che hai aperto e che stai visualizzando.

@@ -22,10 +22,11 @@ Bir mesajda **Teslim edilmedi** yazıyorsa **Yeniden dene** düğmesini tıklay�
 
 - **Yanıtla**, mesajı giriş alanının üstünde alıntılar. Alıntıyı kaldırmak için **Cevabı iptal et** düğmesini tıklayın.
 - **Tepki ver** hızlı tepkileri sunar. **Daha fazla emoji** tüm emoji seçeneklerini açar. Bir mesaja çift tıkladığınızda [Görünüm](/docs/settings/macos#appearance) bölümünde belirlediğiniz çift tıklama tepkisi eklenir. Tepkinizi kaldırmak için mesajın altındaki tepkinizi tıklayın.
-- **Metni kopyala** mesaj metnini kopyalar.
+- **Metni kopyala** mesaj metnini kopyalar. Sınırlanmış kod bloklarında da bir kopyalama düğmesi bulunur.
 - **İlet…**, **Şuraya ilet** ekranını açar. Bir veya daha fazla sohbet seçin. Listeyi daraltmak için **Sohbetlerde ara** alanını kullanın.
 - **Mesaj bilgileri…**, göndereni, gönderim zamanını, mesajın durumunu ve süresinin ne zaman dolacağını gösterir.
-- **Çevir**, mesajı bu Mac’te seçtiğiniz dile çevirip gösterir. [macOS ayarları](/docs/settings/macos#translation) kılavuzuna bakın. Mesajın aslına dönmek için **Orijinali göster** seçeneğini tıklayın.
+- **Çevir**, mesajı bu Mac’te seçtiğiniz dile çevirip gösterir. [macOS ayarları](/docs/settings/macos#translation) kılavuzuna bakın. Mesajın aslına dönmek için **Orijinali göster** seçeneğini tıklayın; **Çeviriyi göster** altta kalır, böylece yeniden çevirmeden çeviriyi tekrar görüntüleyebilirsiniz.
+- **Sesli oku**, teslim edilmiş bir metin mesajını macOS’ta yüklü sesleri kullanarak bu Mac’te seslendirir (çevrimdışı çalışır). Etkin mesajda **Okumayı durdur** seçeneğini seçin ya da sohbetin altındaki **Sesli okunuyor** çubuğunu (**Önceki cümle**, **Okumayı duraklat** veya **Okumaya devam et**, **Sonraki cümle**, **Okumayı durdur**) ve **Konuşma** menüsündeki ilgili komutları kullanın. Bir sesli mesaj başlatmak sesli okumayı duraklatır, sesli okumayı başlatmak ise sesli mesaj oynatmayı durdurur. Uygun bir ses yüklü değilse White Noise **Sistem Ayarları’nı aç** seçeneğini sunar.
 
 ## Mesajı düzenleyin
 

@@ -41,7 +41,7 @@ Logs can include group and message identifiers. Check an export before you send 
 
 ## Other tools
 
-With **Developer mode** on, **Developer Tools** also shows where White Noise keeps its data on this Mac, with **Show in Finder**, and pages for **Key Packages** and **Quarantined Groups**. A group is quarantined when White Noise can't safely load its stored encryption state on this Mac. **Retry Recovery** tries again without deleting history or rejoining the group.
+With **Developer mode** on, **Developer Tools** also shows where White Noise keeps its data on this Mac, with **Show in Finder**, and pages for **Key Packages** and **Quarantined Groups**. **Key Packages** shows the active key packages **Current on this Mac**, **Other Key Packages on Relays** (labelled **Quantum-Safe** or **Classical**) and **Relay Event History**, with **Refresh** to query your relays. A group is quarantined when White Noise can't safely load its stored encryption state on this Mac. **Retry Recovery** tries again without deleting history or rejoining the group.
 
 ## Report a problem
 

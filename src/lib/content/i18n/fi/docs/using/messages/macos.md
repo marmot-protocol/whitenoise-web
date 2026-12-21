@@ -22,10 +22,11 @@ Siirrä osoitin viestin päälle, niin näet **Reagoi**, **Vastaa** ja **Lisää
 
 - **Vastaa** lainaa viestiä kentän yläpuolella. Poista lainaus valitsemalla **Peruuta vastaus**.
 - **Reagoi** näyttää pikareaktiot ja **Lisää emojeja** avaa koko emojivalikoiman. Kaksoisnapsautus lisää viestiin reaktion, jonka olet määrittänyt kohdassa [Ulkoasu](/docs/settings/macos#appearance). Poista reaktiosi napsauttamalla sitä viestin alla.
-- **Kopioi teksti** kopioi viestin tekstin.
+- **Kopioi teksti** kopioi viestin tekstin. Koodilohkoissa on myös kopiointipainike.
 - **Välitä…** avaa näkymän **Välitä keskusteluun**. Valitse yksi tai useita keskusteluja. Rajaa luetteloa tarvittaessa kentän **Hae keskusteluista** avulla.
 - **Viestin tiedot…** näyttää, kuka lähetti viestin, milloin se lähetettiin, mikä sen tila on ja milloin se vanhenee.
-- **Käännä** näyttää viestin valitsemallasi kielellä. Käännös tehdään tällä Macilla. Katso [macOS-asetukset](/docs/settings/macos#translation). Palaa alkuperäiseen valitsemalla **Näytä alkuperäinen**.
+- **Käännä** näyttää viestin valitsemallasi kielellä. Käännös tehdään tällä Macilla. Katso [macOS-asetukset](/docs/settings/macos#translation). Palaa alkuperäiseen valitsemalla **Näytä alkuperäinen**; **Näytä käännös** jää alle, jotta voit katsoa käännöksen uudelleen kääntämättä sitä uudestaan.
+- **Lue ääneen** lukee toimitetun tekstiviestin ääneen tällä Macilla macOS:ään asennetuilla äänillä (toimii ilman verkkoyhteyttä). Valitse käynnissä olevasta viestistä **Lopeta lukeminen** tai käytä keskustelun alareunassa olevaa **Luetaan ääneen** -palkkia (**Edellinen lause**, **Keskeytä lukeminen** tai **Jatka lukemista**, **Seuraava lause**, **Lopeta lukeminen**) ja vastaavia komentoja **Keskustelu**-valikossa. Ääniviestin toiston aloittaminen keskeyttää ääneen lukemisen, ja ääneen lukemisen aloittaminen pysäyttää ääniviestin toiston. Jos sopivaa ääntä ei ole asennettu, White Noise tarjoaa toiminnon **Avaa Järjestelmäasetukset**.
 
 ## Viestin muokkaaminen
 

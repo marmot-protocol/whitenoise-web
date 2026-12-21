@@ -40,7 +40,7 @@ Si White Noise ne parvient pas à reprendre la configuration de connexion enregi
 
 ## Associer ce Mac à un autre appareil
 
-L’association ajoute un appareil à votre profil. Quand vous approuvez la demande, vous pouvez décider si cet appareil a accès à vos discussions et à leur historique. Les deux appareils doivent être en ligne et l’association d’appareils doit être activée dans White Noise sur chacun. Ouvrez les paramètres, puis **Appareils**. Choisissez **Ajouter un appareil…** pour approuver la demande de votre autre appareil ou **Associer ce Mac…** si ce Mac est le nouvel appareil.
+L’association ajoute un appareil à votre profil. Quand vous approuvez la demande, vous pouvez décider si cet appareil a accès à vos discussions et à leur historique. Les deux appareils doivent être en ligne et l’association d’appareils doit être activée dans White Noise sur chacun (**Appareils** n’apparaît dans les paramètres que lorsque l’association d’appareils est disponible dans votre version). Ouvrez les paramètres, puis **Appareils**. Choisissez **Ajouter un appareil…** pour approuver la demande de votre autre appareil ou **Associer ce Mac…** si ce Mac est le nouvel appareil.
 
 **Si ce Mac est le nouvel appareil**
 
@@ -62,6 +62,10 @@ L’association ajoute un appareil à votre profil. Quand vous approuvez la dema
 Vous pouvez associer jusqu’à 20 appareils. Sous **Vos appareils**, **Retirer l’appareil…** retire un appareil de vos discussions. Il cesse alors d’en recevoir les messages. Pour retirer ce Mac, déconnectez-vous.
 
 **Vérifier les connexions :** sous **Connexions**, White Noise répertorie les connexions à votre profil qu’aucun de vos appareils ne reconnaît. Si vous n’êtes pas à l’origine d’une connexion, cliquez sur **Ce n’était pas moi…**. Il se peut que quelqu’un d’autre ait votre clé privée. Retirez les appareils que vous ne reconnaissez pas et envisagez de passer à un nouveau compte.
+
+## Importer une sauvegarde chiffrée
+
+White Noise exporte les sauvegardes d’identité protégées par mot de passe sous forme de chaînes NIP-49 `ncryptsec1`. Les écrans de connexion actuels exigent une clé privée déchiffrée (`nsec`). Avant de supprimer un profil ou d’effacer les données de l’application, gardez une installation existante connectée et vérifiez que vous disposez d’une méthode locale de confiance pour déchiffrer votre sauvegarde `ncryptsec1`. Voir [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
 
 ## Se déconnecter ou supprimer un profil
 

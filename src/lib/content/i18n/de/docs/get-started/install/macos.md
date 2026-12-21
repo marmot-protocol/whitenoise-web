@@ -6,9 +6,13 @@ Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos). Die 
 
 ## App beziehen
 
-Um die Mac-App zu nutzen, folge der [Build-Anleitung auf GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Du brauchst Xcode mit der Swift-6-Toolchain und beim ersten Build eine Netzwerkverbindung. Schau unter [Download](/download) nach neuen Bezugsquellen.
+1. Lade das notarisierte Disk-Image (`White-Noise-macOS-arm64.dmg`) von [Download](/download) oder [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) herunter.
+2. Öffne die `.dmg`-Datei und ziehe **White Noise** in deinen Ordner **Programme**.
+3. Öffne **White Noise** aus **Programme**. Direkte DMG-Builds suchen automatisch nach Updates, und du kannst manuell über **White Noise > Nach Updates suchen …** danach suchen.
 
-> **Bevor du beginnst:** Wenn du das Projekt aus Xcode startest, erstellt Xcode die Entwicklungs-App **White Noise Dev**. Die beiden White-Noise-Versionen speichern ihre Daten getrennt. Profile und Chats, die du in einer Version erstellst, erscheinen nur dort. Wenn du die Anmeldung mit einer echten Identität testest, sichere vorher ihren privaten Schlüssel.
+Wenn du die App stattdessen selbst bauen möchtest, folge der [Build-Anleitung auf GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Du brauchst Xcode mit der Swift-6-Toolchain und beim ersten Build eine Netzwerkverbindung.
+
+> **Bevor du aus dem Quellcode baust:** Wenn du das Projekt aus Xcode startest, erstellt Xcode die Entwicklungs-App **White Noise Dev**. Sie speichert ihre Daten getrennt von der regulären White-Noise-App, sodass Profile und Chats, die du in einer erstellst, nicht in der anderen erscheinen. Wenn du die Anmeldung mit einer echten Identität testest, sichere vorher ihren privaten Schlüssel.
 
 **Erwartetes Ergebnis:** White Noise öffnet sich mit einem Willkommensbildschirm mit **Anmelden** und **Registrieren**.
 
@@ -25,20 +29,20 @@ Wenn du abbrichst, bevor du fertig bist, fragt White Noise **Dieses Profil verwe
 
 ## Mit einem privaten Schlüssel anmelden
 
-Dein öffentlicher Schlüssel (npub) ist die Adresse, die du mit anderen teilst. Mit deinem privaten Schlüssel (nsec) meldest du dich an. Jeder, der deinen nsec hat, kann dein Profil nutzen, und White Noise kann einen verlorenen nsec nicht wiederherstellen.
+Dein öffentlicher Schlüssel (`npub`) ist die Adresse, die du mit anderen teilst. Mit deinem privaten Schlüssel (`nsec`) meldest du dich an. Jeder, der deinen `nsec` hat, kann dein Profil nutzen, und White Noise kann einen verlorenen nicht wiederherstellen.
 
 1. Klicke auf dem Willkommensbildschirm auf **Anmelden**.
-2. Füge deinen Schlüssel in **Privater Schlüssel** ein. Er beginnt mit nsec.
+2. Füge deinen Schlüssel in **Privater Schlüssel** ein. Er beginnt mit `nsec`.
 3. Klicke auf **Anmelden**.
 
-Wenn White Noise **Dieser private Schlüssel ist ungültig. Überprüfe ihn und versuche es erneut.** meldet, prüfe, ob du den ganzen Schlüssel kopiert hast. Der Anmeldebildschirm akzeptiert einen nsec, kein verschlüsseltes `ncryptsec1`-Backup; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
+Wenn White Noise **Dieser private Schlüssel ist ungültig. Überprüfe ihn und versuche es erneut.** meldet, prüfe, ob du den ganzen Schlüssel kopiert hast. Der Anmeldebildschirm akzeptiert einen `nsec`, kein verschlüsseltes `ncryptsec1`-Backup; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
 
 ## Mit einem Remote-Signer anmelden
 
 Mit einem Remote-Signer bleibt dein privater Schlüssel in deiner Signer-App, und White Noise bittet sie um Signaturen. Du brauchst einen NIP-46-Bunker-Link vom Signer.
 
 1. Klicke auf dem Bildschirm **Anmelden** auf **Remote-Signer verwenden**.
-2. Füge den Link in **Bunker-Link** ein. Er beginnt mit bunker://. Klicke auf **Fortfahren**.
+2. Füge den Link in **Bunker-Link** ein. Er beginnt mit `bunker://`. Klicke auf **Fortfahren**.
 3. Prüfe unter **Diesen Signer erlauben** die Berechtigungen, die White Noise anfragt. Es wird nichts verbunden, bevor du sie genehmigst. Klicke auf **Genehmigen und verbinden**.
 4. Genehmige die Verbindungsanfrage in deiner Signer-App. Wenn **Signer-Genehmigung erforderlich** erscheint, klicke auf **Genehmigungsseite öffnen**, schließe den Vorgang in deinem Browser ab und klicke dann auf **Ich bin fertig**.
 
@@ -53,7 +57,7 @@ Nach der Anmeldung arbeitet White Noise eine Checkliste ab: **Dein Profil**, **G
 - **Chats auf diesem Mac**: Die Anmeldung allein stellt deine bestehenden Chats und Nachrichten nicht wieder her. Wenn du ein anderes Gerät nutzt, behalte dort App und Daten, bis du deine Chats hier geprüft hast. Um Chats von einem anderen Gerät zu übernehmen, siehe [Diesen Mac mit einem anderen Gerät verknüpfen](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Sichere Nachrichten** muss bereit sein, bevor du Chats öffnen kannst.
 
-Wenn die Checkliste **Du kannst jetzt chatten** anzeigt, klicke auf **Chats öffnen**. Wenn ein Schritt fehlschlägt, klicke auf **Erneut versuchen**. Zum Beenden klicke auf **Anmeldung abbrechen**; das Profil ist dann auf diesem Mac nicht angemeldet, und bereits daran vorgenommene Änderungen bleiben erhalten.
+Wenn die Checkliste **Du kannst jetzt chatten** anzeigt, klicke auf **Chats öffnen**. Wenn ein Schritt fehlschlägt, klicke auf **Erneut versuchen**. Wenn die Einrichtung eine gespeicherte Anmeldesitzung nicht wiederherstellen kann, nutze **Anmeldung wiederherstellen** wie unter [Mit deinem Schlüssel anmelden](/docs/using/recovery/macos#sign-in-with-your-key) beschrieben. Zum Beenden klicke auf **Anmeldung abbrechen**; das Profil ist dann auf diesem Mac nicht angemeldet, und bereits daran vorgenommene Änderungen bleiben erhalten.
 
 ## Festlegen, was du teilst
 

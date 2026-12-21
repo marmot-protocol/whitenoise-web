@@ -31,15 +31,15 @@ White Noise può mantenere attivi più profili su questo Mac. Ognuno ha le propr
 
 La sessione termina. L’account e i suoi dati locali restano su questo Mac, così puoi accedere in seguito con la tua chiave privata.
 
-> **Attenzione:** attivare **Cancella i dati da questo Mac** rimuove l’account e tutti i suoi dati locali da questo Mac. L’operazione è irreversibile. Fai prima un backup della chiave privata.
+> **Attenzione:** attivare **Cancella i dati da questo Mac** rimuove l’account e tutti i suoi dati locali da questo Mac. L’operazione è irreversibile. Fai prima un backup della chiave privata e verifica di poterla recuperare; vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 
 Per cancellare i dati quando esci, attiva **Cancella i dati da questo Mac**, scrivi il nome del profilo in **Nome del profilo**, poi fai clic su **Esci e cancella i dati**. Se questo Mac è collegato ad altri tuoi dispositivi, questi restano nelle chat a cui partecipano e completano la rimozione del Mac da quelle chat. L’operazione può richiedere circa 30 secondi.
 
 ## Elimina un profilo
 
-> **Attenzione:** eliminare un profilo rimuove da questo Mac le sue chat, i contenuti multimediali, le bozze e la chiave privata. Se accedi di nuovo, questi dati non vengono ripristinati. Esci anche dai tuoi gruppi. Per rientrare ti serviranno nuovi inviti. I messaggi e le informazioni del profilo conservati da altre persone o da relay indipendenti possono restare disponibili.
+> **Attenzione:** eliminare un profilo rimuove da questo Mac le sue chat, i contenuti multimediali, le bozze e la chiave privata. Se accedi di nuovo, questi dati non vengono ripristinati. Se questo Mac è il tuo unico dispositivo per il profilo, esci dai tuoi gruppi e per rientrare ti serviranno nuovi inviti; se restano altri dispositivi collegati, questi mantengono quelle chat e rimuovono questo Mac da esse. I messaggi e le informazioni del profilo conservati da altre persone o da relay indipendenti possono restare disponibili.
 
-1. Fai un backup della chiave privata e verifica che sia stato salvato. Vedi [Esegui il backup e recupera il tuo account](/docs/using/recovery/macos).
+1. Fai un backup della chiave privata e verifica di avere una copia utilizzabile o un metodo affidabile di decifratura in locale. Vedi [Esegui il backup e recupera il tuo account](/docs/using/recovery/macos) e [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 2. Nelle impostazioni, fai clic su **Elimina profilo** nella barra laterale e poi su **Elimina profilo…**.
 3. Leggi l’elenco dei dati che verranno rimossi.
 4. Scrivi il nome del profilo esattamente come compare, poi fai clic su **Elimina profilo**.

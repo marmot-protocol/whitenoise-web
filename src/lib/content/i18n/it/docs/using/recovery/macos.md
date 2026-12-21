@@ -40,7 +40,7 @@ Se non riesce a riprendere una procedura di accesso salvata, White Noise propone
 
 ## Collega questo Mac a un altro dispositivo
 
-Collegare un dispositivo lo aggiunge al profilo. Quando approvi la richiesta, puoi scegliere se dargli accesso alle chat esistenti e alla loro cronologia. Entrambi i dispositivi devono essere online, con White Noise e il collegamento dei dispositivi abilitato. Apri Impostazioni, poi **Dispositivi**. Scegli **Aggiungi dispositivo…** per approvare una richiesta da un altro dispositivo o **Collega questo Mac…** se questo Mac è il nuovo dispositivo.
+Collegare un dispositivo lo aggiunge al profilo. Quando approvi la richiesta, puoi scegliere se dargli accesso alle chat esistenti e alla loro cronologia. Entrambi i dispositivi devono avere White Noise con il collegamento dei dispositivi abilitato (**Dispositivi** compare nelle impostazioni solo quando il collegamento dei dispositivi è disponibile nella tua build) ed essere online. Apri Impostazioni, poi **Dispositivi**. Scegli **Aggiungi dispositivo…** per approvare una richiesta da un altro dispositivo o **Collega questo Mac…** se questo Mac è il nuovo dispositivo.
 
 **Se questo Mac è il nuovo dispositivo**
 
@@ -62,6 +62,10 @@ Collegare un dispositivo lo aggiunge al profilo. Quando approvi la richiesta, pu
 Puoi collegare fino a 20 dispositivi. In **I tuoi dispositivi**, **Rimuovi dispositivo…** rimuove un dispositivo dalle tue chat, così non ne riceve più i messaggi. Per rimuovere questo Mac, esci dal profilo.
 
 **Controlla gli accessi:** in **Accessi**, White Noise elenca gli accessi al profilo che nessuno dei tuoi dispositivi riconosce. Se un accesso non è tuo, fai clic su **Non ero io…**. Qualcun altro potrebbe avere la tua chiave privata. Rimuovi i dispositivi che non riconosci e valuta se passare a un nuovo account.
+
+## Importare un backup cifrato
+
+White Noise esporta i backup dell’identità protetti da password come stringhe NIP-49 `ncryptsec1`. Le attuali schermate di accesso richiedono una chiave privata decifrata (`nsec`). Prima di eliminare un profilo o cancellare i dati dell’app, mantieni connessa un’installazione esistente e verifica di avere un metodo affidabile per decifrare in locale il backup `ncryptsec1`. Vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 
 ## Esci o elimina il profilo
 

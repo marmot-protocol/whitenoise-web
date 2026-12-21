@@ -6,9 +6,13 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 ## Obtenir l’application
 
-Pour utiliser l’application Mac, suivez les [instructions de compilation sur GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Il vous faut Xcode avec la chaîne d’outils Swift 6 et une connexion réseau pour la première compilation. Consultez la page [Télécharger](/download) pour connaître les nouvelles options dès qu’elles sont disponibles.
+1. Téléchargez l’image disque notariée (`White-Noise-macOS-arm64.dmg`) depuis [Télécharger](/download) ou [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest).
+2. Ouvrez le fichier `.dmg` et faites glisser **White Noise** dans votre dossier **Applications**.
+3. Ouvrez **White Noise** depuis **Applications**. Les versions DMG directes recherchent les mises à jour automatiquement, et vous pouvez les vérifier manuellement dans **White Noise > Rechercher des mises à jour…**.
 
-> **Avant de compiler :** exécuter le projet depuis Xcode compile une application de développement appelée **White Noise Dev**. Elle garde ses données séparées de celles de l’application White Noise habituelle, si bien que les profils et les discussions créés dans l’une n’apparaissent pas dans l’autre. Si vous testez la connexion avec une véritable identité, sauvegardez d’abord sa clé privée.
+Pour compiler l’application vous-même, suivez les [instructions de compilation sur GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Il vous faut Xcode avec la chaîne d’outils Swift 6 et une connexion réseau pour la première compilation.
+
+> **Avant de compiler depuis les sources :** exécuter le projet depuis Xcode compile une application de développement appelée **White Noise Dev**. Elle garde ses données séparées de celles de l’application White Noise habituelle, si bien que les profils et les discussions créés dans l’une n’apparaissent pas dans l’autre. Si vous testez la connexion avec une véritable identité, sauvegardez d’abord sa clé privée.
 
 **Résultat attendu :** White Noise s’ouvre sur un écran de bienvenue avec **Se connecter** et **S'inscrire**.
 
@@ -25,20 +29,20 @@ Si vous partez avant d’avoir terminé, White Noise demande **Abandonner ce pro
 
 ## Se connecter avec une clé privée
 
-Votre clé publique (npub) est l’adresse que vous partagez avec les autres. Votre clé privée (nsec) vous permet de vous connecter. Toute personne qui la possède peut utiliser votre profil. White Noise ne peut pas récupérer une clé privée perdue.
+Votre clé publique (`npub`) est l’adresse que vous partagez avec les autres. Votre clé privée (`nsec`) vous permet de vous connecter. Toute personne qui possède votre `nsec` peut utiliser votre profil. White Noise ne peut pas récupérer une clé privée perdue.
 
 1. Cliquez sur **Se connecter** sur l’écran de bienvenue.
-2. Collez votre clé dans **Clé privée**. Elle commence par nsec.
+2. Collez votre clé dans **Clé privée**. Elle commence par `nsec`.
 3. Cliquez sur **Se connecter**.
 
-Si White Noise affiche **Cette clé privée n’est pas valide. Vérifiez-la et réessayez.**, vérifiez que vous avez copié la clé entière. L’écran de connexion exige une clé nsec. Si vous avez une sauvegarde chiffrée `ncryptsec1`, voir [Import d’une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
+Si White Noise affiche **Cette clé privée n’est pas valide. Vérifiez-la et réessayez.**, vérifiez que vous avez copié la clé entière. L’écran de connexion accepte une clé `nsec`, et non une sauvegarde chiffrée `ncryptsec1` ; voir [Import d’une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
 
 ## Se connecter avec un signataire distant
 
 Avec un signataire distant, votre clé privée reste dans votre application de signature et White Noise lui demande de signer. Il vous faut un lien bunker NIP-46 fourni par le signataire.
 
 1. Sur l’écran **Se connecter**, cliquez sur **Utiliser un signataire distant**.
-2. Collez le lien dans **Lien bunker**. Il commence par bunker://. Cliquez sur **Continuer**.
+2. Collez le lien dans **Lien bunker**. Il commence par `bunker://`. Cliquez sur **Continuer**.
 3. Sous **Autoriser ce signataire**, examinez les autorisations que demande White Noise. La connexion ne s’établit qu’après votre approbation. Cliquez sur **Approuver et connecter**.
 4. Approuvez la demande de connexion dans votre application de signature. Si **Approbation du signataire requise** apparaît, cliquez sur **Ouvrir la page d’approbation**, terminez dans votre navigateur, puis cliquez sur **J’ai terminé**.
 
@@ -53,7 +57,7 @@ Après votre connexion, White Noise parcourt une liste de vérification : **Votr
 - **Discussions sur ce Mac** : la connexion seule ne restaure pas vos discussions ni vos messages existants. Si vous utilisez un autre appareil, conservez son application et ses données jusqu’à ce que vous ayez vérifié vos discussions ici. Pour récupérer les discussions d’un autre appareil, voir [Associer ce Mac à un autre appareil](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Messagerie sécurisée** doit être prête avant que vous puissiez ouvrir les discussions.
 
-Lorsque la liste indique **Tout est prêt pour discuter**, cliquez sur **Ouvrir les discussions**. Si une étape échoue, cliquez sur **Réessayer**. Pour arrêter, cliquez sur **Annuler la connexion**. Le profil reste déconnecté sur ce Mac et conserve les modifications déjà apportées.
+Lorsque la liste indique **Tout est prêt pour discuter**, cliquez sur **Ouvrir les discussions**. Si une étape échoue, cliquez sur **Réessayer**. Si la configuration ne parvient pas à restaurer une session de connexion enregistrée, utilisez **Récupérer la configuration de connexion** comme indiqué dans [Se connecter avec sa clé](/docs/using/recovery/macos#sign-in-with-your-key). Pour arrêter, cliquez sur **Annuler la connexion**. Le profil reste déconnecté sur ce Mac et conserve les modifications déjà apportées.
 
 ## Choisir ce que vous partagez
 

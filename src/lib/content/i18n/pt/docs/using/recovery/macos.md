@@ -40,7 +40,7 @@ Se o White Noise não conseguir recuperar o andamento da configuração salva pa
 
 ## Vincular este Mac a outro dispositivo
 
-Ao vincular um dispositivo, você o adiciona ao perfil. Ao aprovar a solicitação, pode dar ao dispositivo acesso às conversas existentes e ao histórico delas. Os dois dispositivos precisam estar online, com o White Noise instalado e a vinculação de dispositivos ativada. Abra as configurações e selecione **Dispositivos**. Escolha **Adicionar dispositivo…** para aprovar um pedido de outro dispositivo, ou **Vincular este Mac…** se este Mac for o dispositivo novo.
+Ao vincular um dispositivo, você o adiciona ao perfil. Ao aprovar a solicitação, pode dar ao dispositivo acesso às conversas existentes e ao histórico delas. Os dois dispositivos precisam ter o White Noise com a vinculação de dispositivos ativada (**Dispositivos** aparece nas configurações apenas quando a vinculação de dispositivos está disponível na sua versão) e precisam estar online. Abra as configurações e selecione **Dispositivos**. Escolha **Adicionar dispositivo…** para aprovar um pedido de outro dispositivo, ou **Vincular este Mac…** se este Mac for o dispositivo novo.
 
 **Quando este Mac é o dispositivo novo**
 
@@ -62,6 +62,10 @@ Ao vincular um dispositivo, você o adiciona ao perfil. Ao aprovar a solicitaç�
 Você pode vincular até 20 dispositivos. Em **Seus dispositivos**, **Remover dispositivo…** remove um dispositivo das suas conversas para que ele pare de receber as mensagens delas. Para remover este Mac, saia do perfil.
 
 **Confira os logins:** Em **Logins**, o White Noise lista os logins no seu perfil que nenhum dos seus dispositivos reconhece. Se encontrar um que você não fez, clique em **Não fui eu…**. Outra pessoa pode ter a chave privada. Remova os dispositivos que você não reconhece e considere mudar para uma conta nova.
+
+## Importação de backup criptografado
+
+O White Noise exporta backups de identidade protegidos por senha como strings NIP-49 `ncryptsec1`. As telas de login atuais exigem uma chave privada descriptografada (`nsec`). Antes de excluir um perfil ou apagar os dados do app, mantenha uma instalação existente conectada e confirme um método local confiável para descriptografar seu backup `ncryptsec1`. Veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
 
 ## Sair ou apagar
 

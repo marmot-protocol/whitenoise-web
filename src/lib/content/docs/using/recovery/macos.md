@@ -40,7 +40,7 @@ If setup can't restore a profile's saved sign-in progress, White Noise offers **
 
 ## Link this Mac to another device
 
-Linking adds a device to your profile. When you approve the request, you can choose to give it access to your existing chats and their history. Both devices need White Noise with device linking on, and both must be online. Open Settings, then **Devices**. Choose **Add Device…** to approve a request from your other device, or **Link This Mac…** if this Mac is the new device.
+Linking adds a device to your profile. When you approve the request, you can choose to give it access to your existing chats and their history. Both devices need White Noise with device linking on (**Devices** appears in Settings only when device linking is available in your build), and both must be online. Open Settings, then **Devices**. Choose **Add Device…** to approve a request from your other device, or **Link This Mac…** if this Mac is the new device.
 
 **When this Mac is the new device**
 
@@ -62,6 +62,10 @@ Linking adds a device to your profile. When you approve the request, you can cho
 You can link up to 20 devices. In **Your Devices**, **Remove Device…** removes a device from your chats so it stops getting their messages. To remove this Mac, sign out instead.
 
 **Check sign-ins:** under **Sign-Ins**, White Noise lists sign-ins to your profile that none of your devices recognizes. If one wasn't you, click **This Wasn’t Me…**. Someone else may have your private key: remove any device you don't recognize, and consider moving to a new account.
+
+## Encrypted backup import
+
+White Noise exports password-protected identity backups as NIP-49 `ncryptsec1` strings. The current sign-in screens require a decrypted private key (`nsec`). Before you delete a profile or erase app data, keep an existing installation signed in and confirm a trusted local method to decrypt your `ncryptsec1` backup. See [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
 
 ## Sign out or delete
 

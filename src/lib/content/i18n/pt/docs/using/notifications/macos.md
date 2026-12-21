@@ -29,6 +29,10 @@ Em **Pré-visualização**, escolha:
 - **Apenas o remetente**: mostra quem enviou a mensagem, sem o texto.
 - **Ocultar tudo**: mostra um aviso genérico, sem remetente ou texto.
 
+## Agir a partir de uma notificação
+
+As notificações de mensagens incluem **Responder** (digite o texto em **Mensagem** e clique em **Enviar**) e **Marcar como lida** para que você possa responder sem trazer o White Noise para o primeiro plano. Ambas as ações exigem desbloquear o Mac antes de serem executadas.
+
 ## Quando não há notificações
 
 - A conversa que você está vendo.

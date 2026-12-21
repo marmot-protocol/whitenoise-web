@@ -22,10 +22,11 @@ Passa il puntatore sopra un messaggio per mostrare **Reagisci**, **Rispondi** e 
 
 - **Rispondi** aggiunge una citazione del messaggio sopra il campo di scrittura. Fai clic su **Annulla risposta** per rimuoverla.
 - **Reagisci** offre reazioni rapide. **Altre emoji** apre il selettore completo. Facendo doppio clic su un messaggio, aggiungi la reazione che hai impostato in [Aspetto](/docs/settings/macos#appearance). Per rimuoverla, fai clic sulla reazione sotto il messaggio.
-- **Copia testo** copia il testo del messaggio.
+- **Copia testo** copia il testo del messaggio. Anche i blocchi di codice delimitati includono un pulsante di copia.
 - **Inoltra…** apre **Inoltra a**. Scegli una o più chat e usa **Cerca chat** per restringere l’elenco.
 - **Info messaggio…** mostra il mittente, l’ora di invio, lo stato e la scadenza del messaggio.
-- **Traduci** traduce il messaggio sul Mac e lo mostra nella lingua che hai scelto. Vedi [Impostazioni di macOS](/docs/settings/macos#translation). Fai clic su **Mostra originale** per tornare al messaggio originale.
+- **Traduci** traduce il messaggio sul Mac e lo mostra nella lingua che hai scelto. Vedi [Impostazioni di macOS](/docs/settings/macos#translation). Fai clic su **Mostra originale** per tornare al messaggio originale; **Mostra traduzione** resta sotto così puoi rivedere la traduzione senza tradurre di nuovo.
+- **Leggi ad alta voce** legge un messaggio di testo consegnato su questo Mac usando le voci installate in macOS (funziona offline). Scegli **Interrompi lettura** sul messaggio attivo, oppure usa la barra **Lettura ad alta voce** in fondo alla chat (**Frase precedente**, **Sospendi lettura** o **Riprendi lettura**, **Frase successiva**, **Interrompi lettura**) e i comandi corrispondenti nel menu **Conversazione**. Avviare un messaggio vocale mette in pausa Leggi ad alta voce, e avviare Leggi ad alta voce interrompe la riproduzione vocale. Se non è installata alcuna voce corrispondente, White Noise propone **Apri Impostazioni di Sistema**.
 
 ## Modifica un messaggio
 

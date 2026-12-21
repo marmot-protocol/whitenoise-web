@@ -1011,22 +1011,22 @@
         "category": "settings",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Models/SettingsModels.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/SettingsSidebarView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SettingsGroupedForm.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AppearanceSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PreferencesSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Translation/MessageTranslationSettingsSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DictationSettingsSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/RelaySettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/RelayDetailSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AddRelaySheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Models/RelayConfiguration.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AIAgentsSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SupportSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DonateSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Models/SettingsModels.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Settings/SettingsSidebarView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/SettingsGroupedForm.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/AppearanceSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/PreferencesSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Translation/MessageTranslationSettingsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DictationSettingsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/RelaySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/RelayDetailSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/AddRelaySheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Models/RelayConfiguration.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/AIAgentsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/SupportSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DonateSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1036,15 +1036,15 @@
         "category": "settings",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DataSharingToggleRows.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DiagnosticsSharingDetailsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/DiagnosticsSettingsViewModel.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/AuditLogRetentionViewModel.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/QuarantinedGroupsSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DataSharingToggleRows.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DiagnosticsSharingDetailsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Settings/DiagnosticsSettingsViewModel.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Settings/AuditLogRetentionViewModel.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/QuarantinedGroupsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1054,15 +1054,15 @@
         "category": "get-started",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/README.md",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingWelcomeView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignUpView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingRemoteSignerView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/AccountSetupView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Onboarding/AccountSetupGuide.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/README.md",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/OnboardingWelcomeView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/OnboardingSignUpView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/OnboardingRemoteSignerView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/AccountSetupView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Onboarding/AccountSetupGuide.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1072,14 +1072,14 @@
         "category": "get-started",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/NewChat/DirectChatChooserSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/NewChat/DirectChatChoices.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposeFlowViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageSendFailureActions.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PendingInviteActionButtons.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/MessengerCommands.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/NewChat/DirectChatChooserSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/NewChat/DirectChatChoices.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ComposeFlowViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ComposerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageSendFailureActions.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/PendingInviteActionButtons.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Conversation/MessengerCommands.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1089,13 +1089,13 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/ChatList/SidebarProfileSwitcherView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SignOutSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeleteProfileSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ProfilePrivacyNote.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/ProfileSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/ChatList/SidebarProfileSwitcherView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/SignOutSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DeleteProfileSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ProfilePrivacyNote.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1105,13 +1105,13 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactDetailsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactIdentitySection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactGroupActionsSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactNicknameViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactBlockingSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PeerPqKeyAlertViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ContactDetails/ContactDetailsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ContactDetails/ContactIdentitySection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ContactDetails/ContactGroupActionsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ContactNicknameViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ContactBlockingSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/PeerPqKeyAlertViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1121,16 +1121,16 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsQuickActionsRow.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupAddMembersSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupModerationSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsLeaveSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ChatAdminHandoffSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupLifecycleViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/DeleteLocalGroupSection.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupDetails/GroupDetailsSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupDetails/GroupDetailsQuickActionsRow.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupAddMembersSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupModerationSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupDetails/GroupDetailsLeaveSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ChatAdminHandoffSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupLifecycleViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GroupDetails/DeleteLocalGroupSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1140,17 +1140,17 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageActionMenuViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageInlineActionViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageEditHistorySheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageDeletionConfirmation.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/ConversationSelectionBar.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PollMessageViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/ConversationSearchBar.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ChatRowMenuActions.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ReportMessageSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ComposerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageActionMenuViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageInlineActionViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageEditHistorySheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageDeletionConfirmation.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Conversation/ConversationSelectionBar.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/PollMessageViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Conversation/ConversationSearchBar.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ChatRowMenuActions.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ReportMessageSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1160,17 +1160,17 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerAttachmentMenu.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageImageGalleryViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageAudioAttachmentViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GiphyViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Giphy/GiphyBuildConfig.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/StickerViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/EmojiSetViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/RetainedSharedMediaViews.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/StorageSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ManageStorageSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ComposerAttachmentMenu.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageImageGalleryViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/MessageAudioAttachmentViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/GiphyViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Core/Giphy/GiphyBuildConfig.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/StickerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/EmojiSetViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/RetainedSharedMediaViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/StorageSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/ManageStorageSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1180,12 +1180,12 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/NotificationsSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/NotificationPermissionPrompt.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/LocalNotificationContent.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/DockBadgeController.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/WorkspaceState+Notifications.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/NotificationsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Core/Notifications/NotificationPermissionPrompt.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Core/Notifications/LocalNotificationContent.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Core/Notifications/DockBadgeController.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Core/WorkspaceState+Notifications.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1195,13 +1195,13 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/EncryptedPrivateKeyExportSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DevicesSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Devices/DeviceLinkSheets.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Devices/DeviceLinkPresentation.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/EncryptedPrivateKeyExportSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/DevicesSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Devices/DeviceLinkSheets.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Features/Devices/DeviceLinkPresentation.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     },
     {
@@ -1211,11 +1211,11 @@
         "category": "using",
         "platform": "macos",
         "sources": [
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/BlockedUsersSettingsView.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ProfilePrivacyNote.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
-            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/Settings/BlockedUsersSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/ProfilePrivacyNote.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/8b8a10744f2c1e4993c4151e5f4efcf75f2d984c/whitenoise-mac/Localizable.xcstrings"
         ]
     }
 ]

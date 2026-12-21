@@ -22,10 +22,11 @@ Hover over a message to show **React**, **Reply** and **More**, or right-click t
 
 - **Reply** quotes the message above the field. Click **Cancel reply** to drop it.
 - **React** offers quick reactions; **More Emoji** opens the full picker. Double-clicking a message adds your double-click reaction, set in [Appearance](/docs/settings/macos#appearance). To remove your reaction, click it under the message.
-- **Copy Text** copies the message text.
+- **Copy Text** copies the message text. Fenced code blocks also include a copy button.
 - **Forward…** opens **Forward To**. Choose one or more chats, using **Search chats** to narrow the list.
 - **Message Info…** shows who sent it, when, its status and when it expires.
-- **Translate** shows the message in your chosen language, translated on this Mac; see [macOS settings](/docs/settings/macos#translation). Click **Show Original** to switch back.
+- **Translate** shows the message in your chosen language, translated on this Mac; see [macOS settings](/docs/settings/macos#translation). Click **Show Original** to switch back; **Show Translation** stays underneath so you can view the translation again without re-translating.
+- **Read Aloud** speaks a delivered text message on this Mac using voices installed in macOS (works offline). Choose **Stop Reading** on the active message, or use the **Reading Aloud** bar at the bottom of the chat (**Previous Sentence**, **Pause Reading** or **Resume Reading**, **Next Sentence**, **Stop Reading**) and the matching commands in the **Conversation** menu. Starting a voice message pauses Read Aloud, and starting Read Aloud stops voice playback. If no matching voice is installed, White Noise offers **Open System Settings**.
 
 ## Edit a message
 
