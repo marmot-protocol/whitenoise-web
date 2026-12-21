@@ -29,8 +29,7 @@ Un indicateur de progression apparaît pendant que White Noise prépare l’imag
 Ouvrez **Paramètres**. La ligne de gestion des profils sous la carte de profil dépend du nombre d’autres profils connectés sur cet appareil :
 
 - Avec seulement votre profil actuel, la ligne indique **Ajouter un profil**. Touchez-la pour ajouter un autre profil.
-- Avec un autre profil, la ligne affiche l’image et le nom de ce profil. Touchez-la pour ouvrir **Changer de profil**, où vous pouvez changer de profil ou en ajouter un.
-- Avec plusieurs autres profils, la ligne indique **Changer de profil**. Touchez-la, puis choisissez un profil connecté ou touchez **Ajouter un profil**.
+- Avec un ou plusieurs autres profils, la ligne affiche leurs images et indique **Changer de profil**. Touchez-la, puis choisissez un profil connecté ou touchez **Ajouter un profil**.
 
 ## Se déconnecter
 
@@ -39,7 +38,7 @@ Ouvrez **Paramètres**. La ligne de gestion des profils sous la carte de profil 
 
 Résultat attendu : vous êtes déconnecté, et ce profil et ses discussions restent sur cet appareil. Si d’autres profils sont connectés, choisissez-en un pour continuer ou touchez **Ajouter un profil**. Lorsque vous ouvrirez plus tard **Se connecter** sur l’écran de bienvenue, ce profil apparaîtra sous **Prêt à se connecter**. Son bouton **Se connecter** exige toujours la clé privée du profil. Touchez **Se connecter avec un autre compte** pour utiliser une autre clé.
 
-Pour effacer aussi de cet appareil les discussions, les médias et la clé secrète de ce profil, activez **Effacer les données locales**, saisissez le nom du profil sous **Nom du profil**, et touchez **Se déconnecter et supprimer les données**. Vous quittez vos groupes et avez besoin de nouvelles invitations pour les rejoindre. Quitter vos discussions peut prendre jusqu’à une minute ; gardez donc White Noise ouvert jusqu’à la fin. Si une partie du nettoyage échoue, **Détails du nettoyage** liste ce qui a été supprimé et ce qui peut subsister.
+Pour effacer aussi de cet appareil les discussions, les médias et la clé secrète de ce profil, activez **Effacer les données locales**, saisissez le nom du profil sous **Nom du profil**, et touchez **Se déconnecter et supprimer les données**. Sans autres appareils associés, vous quittez vos groupes et avez besoin de nouvelles invitations pour les rejoindre. Si ce profil a d’autres appareils associés, ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous ne quittez que les autres discussions. Quitter des discussions peut prendre jusqu’à une minute. Il faut environ 30 secondes à vos autres appareils associés pour retirer cet appareil de leurs discussions. Gardez White Noise ouvert jusqu’à la fin du nettoyage. Si une partie du nettoyage échoue, **Détails du nettoyage** liste ce qui a été supprimé et ce qui peut subsister.
 
 ## Supprimer un profil
 
@@ -49,7 +48,7 @@ Pour effacer aussi de cet appareil les discussions, les médias et la clé secr�
 2. Ouvrez **Paramètres** et touchez **Supprimer le profil**.
 3. Lisez le récapitulatif de ce qui est supprimé.
 4. Sous **Nom du profil**, saisissez le nom du profil exactement comme affiché.
-5. Touchez **Supprimer le profil** et gardez White Noise ouvert. Quitter vos discussions peut prendre jusqu’à une minute.
+5. Touchez **Supprimer le profil** et gardez White Noise ouvert. Quitter des discussions peut prendre jusqu’à une minute. Il faut environ 30 secondes à vos autres appareils associés pour retirer cet appareil de leurs discussions.
 
 Résultat attendu : le profil a disparu de cet appareil. Si le nettoyage est incomplet, **Détails du nettoyage** indique ce qui peut subsister.
 

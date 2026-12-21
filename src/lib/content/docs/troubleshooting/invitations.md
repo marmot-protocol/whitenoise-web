@@ -8,7 +8,7 @@ Your public key is safe to share. Keep your private key secret, including in con
 
 ## Diagnose
 
-1. Confirm the identity. Compare the `npub` you entered with the one shown in the other person's profile, using a channel you trust. A single changed character points to a different account.
+1. Confirm the identity. Compare the `npub` you entered with the one shown in the other person's profile, using a channel you trust. A single changed character points to a different account. On iOS, **This invitation is paused until you confirm.** or **Inviting this contact is paused until you confirm.** means the contact's quantum-safe security key is missing or changed. Check with them before you confirm; see [Security key warnings](/docs/using/groups/ios#security-key-warnings).
 2. Ask the recipient to open White Noise and stay connected for a few minutes. An account has to publish the key material others need before anyone can invite it.
 3. Check relays. Everyone in a conversation needs a shared way to exchange messages. If either of you uses a custom relay list, make sure you can both reach at least one relay in common.
 4. Check both people’s invitation lists before starting another conversation. Use a retry action if White Noise offers one. On Android, an invitation you received shows **Accept** and **Decline**, or **Invitation pending**. If it says **Couldn't check invitation**, tap **Retry**. Starting again can create a duplicate conversation.

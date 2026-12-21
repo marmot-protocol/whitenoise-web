@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS-Einstellungen",
-        "description": "Finde eine White-Noise-Einstellung auf dem iPhone und sieh, was sie ändert."
+        "description": "Finde eine White-Noise-Einstellung auf dem iPhone, verknüpfe deine Geräte und sieh, was jede Einstellung ändert."
     },
     "settings/android/diagnostics": {
         "title": "Android-Diagnose und lokale Protokolle",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "White Noise installieren und einrichten",
-        "description": "Installiere White Noise auf dem iPhone und erstelle ein Profil."
+        "description": "Installiere White Noise auf dem iPhone, erstelle ein Profil und verknüpfe es mit einem weiteren deiner Geräte."
     },
     "get-started/first-message/android": {
         "title": "Nachricht senden",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Gruppen",
-        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, verlasse oder lösche sie und stelle eine Gruppe wieder her, die auf dem iPhone nicht mehr synchronisiert wird."
+        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, prüfe ihre Verschlüsselung, verlasse oder lösche sie und stelle eine Gruppe wieder her, die auf dem iPhone nicht mehr synchronisiert wird."
     },
     "using/messages/android": {
         "title": "Nachrichten",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Nachrichten",
-        "description": "Sende Text, diktiere eine Nachricht und nutze eigene Emojis, Sticker, Sprachnachrichten und Umfragen auf dem iPhone."
+        "description": "Sende Text, diktiere eine Nachricht, reagiere, teile Profile, chatte mit einem Agenten und nutze eigene Emojis, Sticker, Sprachnachrichten und Umfragen auf dem iPhone."
     },
     "using/media/android": {
         "title": "Medien und Downloads",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Datenschutz- und Sicherheitseinstellungen",
-        "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Benachrichtigungen, Link-Vorschauen und Löschen der App-Daten auf dem iPhone."
+        "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Laden von Medien und Links, Blockierungsmodus und Löschen der App-Daten auf dem iPhone."
     },
     "troubleshooting/access": {
         "title": "Kontozugriff",

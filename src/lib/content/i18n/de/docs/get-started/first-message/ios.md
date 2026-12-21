@@ -6,7 +6,7 @@ Du kannst über **Neue Nachricht** einen direkten Chat starten, indem du die Nos
 
 ## Chat starten
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Die Chats-Symbolleiste mit dem Button „Neue Nachricht“ oben rechts." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Verwende in „Chats“ den Button „Neue Nachricht“ oben rechts. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Der Bildschirm „Chats“ mit der Profil-Schaltfläche, Filter, Suche, dem Button „Neue Nachricht“ und der fiktiven Gruppe Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Verwende in „Chats“ den Button „Neue Nachricht“ oben rechts. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 1. Tippe in **Chats** auf **Neue Nachricht**, um den Bildschirm **Neuer Chat** zu öffnen.
 2. Gib die Nostr-Adresse oder npub der Person ein oder tippe auf **QR-Code scannen**, um ihren Profilcode zu scannen.
@@ -15,6 +15,8 @@ Du kannst über **Neue Nachricht** einen direkten Chat starten, indem du die Nos
 Wenn du bereits einen Chat mit dieser Person hast, bittet dich White Noise, eine bestehende Unterhaltung auszuwählen oder auf **Beginnen Sie ein neues Gespräch** zu tippen. Wenn die Suche kein Profil findet, kläre die Adresse mit der Person ab. Wenn die Suche oder das Erstellen des Chats fehlschlägt, prüfe deine Verbindung und tippe auf **Erneut versuchen**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Der Bildschirm „Neuer Chat“ mit „Neue Gruppe“, „QR-Code scannen“ und einem Suchfeld für Name oder npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Suche unten nach Name oder npub oder wähle „QR-Code scannen“. In diesem Beispiel gibt es noch keine Kontakte. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
+Auf dem iPad können die Chatliste und der geöffnete Chat nebeneinander stehen. Solange du keinen Chat auswählst, zeigt die rechte Seite **Chat auswählen**.
 
 ## Erste Nachricht senden
 

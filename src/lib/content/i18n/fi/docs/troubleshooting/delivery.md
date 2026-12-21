@@ -8,7 +8,7 @@ Androidissa omat viestisi näyttävät tekstin **Lähetetään…**, **Lähetett
 
 ## Selvitä
 
-1. Tarkista tila laitteellasi. Viesti, joka jää tilaan **Lähetetään…**, viittaa yleensä yhteys- tai releongelmaan, joten käy ensin läpi [Yhteys](/docs/troubleshooting/connection).
+1. Tarkista tila laitteellasi. Viesti, joka jää tilaan **Lähetetään…**, viittaa yleensä yhteys- tai releongelmaan, joten käy ensin läpi [Yhteys](/docs/troubleshooting/connection). Jos iOS:ssä näkyy **Mitään tämän keskustelun releistä ei voi käyttää, joten mitään ei lähetetty.**, avaa keskustelun tiedot ja tarkista **Releet**.
 2. Epäonnistuneen viestin kohdalla tarjotaan **Hylkää epäonnistunut viesti**, joka poistaa sen keskustelusta. Muuten kysy vastaanottajalta, saapuiko se, joko keskustelussa tai toisen luotetun kanavan kautta. Toimitus hidastuu, kun osallistuja on offline-tilassa tai kun osallistujilla ei ole relettä, jonka kaikki tavoittavat.
 3. Ennen uudelleenlähetystä selvitä, saapuiko alkuperäinen, sillä kaksoiskappaleet sotkevat ryhmää ja voivat saada agentin toistamaan toiminnon. Säilytä viestin tarkka teksti sekä sen virhetunniste.
 4. Varmista, että vastaanottaja on yhä ryhmän jäsen. Kun poisto tulee voimaan, poistettu jäsen menettää kyvyn purkaa uusia viestejä.

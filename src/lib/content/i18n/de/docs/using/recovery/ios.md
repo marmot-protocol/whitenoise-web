@@ -4,7 +4,9 @@ Mit deinem privaten Schlüssel (nsec) kommst du wieder in dieses Profil. Sichere
 
 ## Was ein Schlüssel-Backup wiederherstellt
 
-Ein Backup des privaten Schlüssels stellt deine Identität wieder her: dein Profil und die Möglichkeit, dich als du selbst anzumelden. Der Nachrichtenverlauf und der Gruppenverschlüsselungsstatus (MLS) liegen auf dem Gerät, auf dem sie entstanden sind, und sind nicht im Backup enthalten. Wenn du nur mit deinem Schlüssel auf ein neues iPhone umziehst, zieht deine Identität mit, und deine Unterhaltungen bleiben auf dem alten Gerät. Um von einem neuen Gerät aus Gruppen wieder beizutreten, bitte die Mitglieder, dich erneut einzuladen.
+Ein Backup des privaten Schlüssels stellt deine Identität wieder her: dein Profil und die Möglichkeit, dich als du selbst anzumelden. Der Nachrichtenverlauf und der Gruppenverschlüsselungsstatus (MLS) liegen auf dem Gerät, auf dem sie entstanden sind, und sind nicht im Backup enthalten. Wenn du nur mit deinem Schlüssel auf ein neues iPhone umziehst, zieht deine Identität mit, und deine Unterhaltungen bleiben auf dem alten Gerät. Solange auf dem alten Gerät White Noise noch bei diesem Profil angemeldet ist, kannst du [das neue iPhone](/docs/get-started/install/ios#link-this-iphone) damit verknüpfen, um Chats zu übertragen. Chats, die ein App-Update brauchen, werden aktiviert, sobald alle White Noise aktualisiert haben. Ohne verknüpftes Gerät bitte die Mitglieder, dich erneut einzuladen, um Gruppen wieder beizutreten.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Geräteeinstellungen mit Neues Gerät hinzufügen, Mit anderem Gerät verknüpfen, Zu prüfende Anmeldungen und Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Einstellungen &gt; Geräte verwaltet verknüpfte Geräte und nicht erkannte Anmeldungen. Während der Aufnahme war kein Gerät verknüpft. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Import eines verschlüsselten Backups
 
@@ -20,7 +22,7 @@ White Noise exportiert Identitäts-Backups als NIP-49-`ncryptsec1`-Zeichenfolgen
 2. Fülle im Fenster **Verschlüsselter privater Schlüssel** die Felder **Passwort** und **Passwort bestätigen** aus und tippe dann auf **Exportieren**.
 3. Das Teilen-Menü öffnet sich mit deinem verschlüsselten Backup als ncryptsec1-Text. Wähle ein sicheres Ziel, etwa einen Passwortmanager, und schließe das Speichern dort ab.
 
-Erwartetes Ergebnis: Der ncryptsec1-Text ist am gewählten Ort gespeichert. **Exportieren** übergibt den Text nur an das Teilen-Menü; öffne also das Ziel und prüfe, ob das Backup angekommen ist. White Noise speichert das Passwort nie. Wähle ein langes, einmaliges Passwort und bewahre es sicher und getrennt vom Backup auf, denn du brauchst beides zum Wiederherstellen.
+Erwartetes Ergebnis: Der ncryptsec1-Text ist am gewählten Ort gespeichert. **Exportieren** übergibt den Text nur an das Teilen-Menü; öffne also das Ziel und prüfe, ob das Backup angekommen ist. White Noise speichert das Passwort nie. Es muss mindestens 12 Zeichen lang sein, und **Exportieren** bleibt deaktiviert, bis beide Felder übereinstimmen. Während du tippst, erscheint eine Anzeige mit **Schwach**, **Mittel** oder **Stark**; sie dient nur als grobe Orientierung. Bewahre das Passwort sicher und getrennt vom Backup auf, denn du brauchst beides zum Wiederherstellen.
 
 **Ohne Passwort**
 
@@ -48,7 +50,7 @@ Auf dem Bildschirm **Anmeldung wiederherstellen** gibt es außerdem **Profil von
 
 ## Abmelden
 
-Tippe in den Einstellungen auf **Abmelden**. Lass **Lokale Daten löschen** ausgeschaltet und tippe auf **Abmelden**, um dieses Profil und seine Chats auf diesem Gerät zu behalten. Danach erscheint das Profil unter **Bereit zum Anmelden**, und sein Button **Anmelden** fragt weiterhin nach dem privaten Schlüssel. Tippe auf **Mit einem anderen Konto anmelden**, um einen anderen Schlüssel zu verwenden. Wenn du **Lokale Daten löschen** einschaltest, werden stattdessen die Chats und Medien dieses Profils sowie sein geheimer Schlüssel von diesem Gerät gelöscht; sichere deinen Schlüssel also zuerst. Das Löschen kann bis zu einer Minute dauern; lass White Noise geöffnet. Wenn **Bereinigungsdetails** erscheint, ist ein Teil der Bereinigung fehlgeschlagen; dort steht, was möglicherweise noch vorhanden ist.
+Tippe in den Einstellungen auf **Abmelden**. Lass **Lokale Daten löschen** ausgeschaltet und tippe auf **Abmelden**, um dieses Profil und seine Chats auf diesem Gerät zu behalten. Danach erscheint das Profil unter **Bereit zum Anmelden**, und sein Button **Anmelden** fragt weiterhin nach dem privaten Schlüssel. Tippe auf **Mit einem anderen Konto anmelden**, um einen anderen Schlüssel zu verwenden. Wenn du **Lokale Daten löschen** einschaltest, werden stattdessen die Chats und Medien dieses Profils sowie sein geheimer Schlüssel von diesem Gerät gelöscht; sichere deinen Schlüssel also zuerst. Wenn dieses Profil weitere verknüpfte Geräte hat, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab; alle anderen Chats verlässt du. Das Verlassen von Chats kann bis zu einer Minute dauern. Deine anderen verknüpften Geräte brauchen etwa 30 Sekunden, um dieses Gerät aus ihren Chats zu entfernen. Lass White Noise geöffnet, bis die Bereinigung abgeschlossen ist. Wenn **Bereinigungsdetails** erscheint, ist ein Teil der Bereinigung fehlgeschlagen; dort steht, was möglicherweise noch vorhanden ist. Der Abschnitt **Deine anderen Geräte** sagt dort, ob deine anderen Geräte nicht erreichbar waren. Sie führen dieses Gerät dann möglicherweise weiter auf, bis du es auf einem von ihnen entfernst.
 
 ## Profil löschen
 
@@ -60,6 +62,14 @@ Tippe in den Einstellungen auf **Abmelden**. Lass **Lokale Daten löschen** ausg
 4. Gib unter **Profilname** den Profilnamen genau wie angezeigt ein und tippe dann auf **Profil löschen**. Das kann bis zu einer Minute dauern; lass White Noise daher geöffnet.
 
 Erwartetes Ergebnis: Das Profil ist abgemeldet, und seine lokalen Daten sind von diesem iPhone entfernt. Wenn **Bereinigungsdetails** erscheint, ist ein Teil der Bereinigung fehlgeschlagen; dort steht, was möglicherweise noch vorhanden ist.
+
+Wenn dieses Profil weitere verknüpfte Geräte hat, sagt die Warnung das: Diese Geräte behalten die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab.
+
+## Wenn ein anderes Gerät die Verknüpfung mit diesem aufhebt
+
+Wenn ein anderes deiner Geräte dieses iPhone entfernt, zeigt White Noise **Gerät nicht mehr verknüpft**. Dieses iPhone ist dann von diesem Profil abgemeldet und bekommt seine Nachrichten nicht mehr. **Von diesem Gerät entfernen** löscht das Profil und seine Chats von diesem iPhone. Tippe darauf, um sie zu entfernen, oder auf **Später**, um die lokale Kopie vorerst zu behalten.
+
+Wenn du dich später erneut mit demselben Schlüssel anmeldest, fragt White Noise **Nicht mehr verknüpftes Profil entfernen?** Beim Entfernen wird die Kopie der Chats des Profils auf diesem Gerät gelöscht. Tippe auf **Entfernen und anmelden**, um fortzufahren, und [verknüpfe dieses iPhone](/docs/get-started/install/ios#link-this-iphone) danach erneut, wenn du deine Chats hier haben möchtest. Tippe auf **Abbrechen**, um abzubrechen.
 
 Um alle Profile und alle White-Noise-Daten auf einmal zu entfernen, nutze **App-Daten löschen**; die Option ist unter „Datenschutz- und Sicherheitseinstellungen“ beschrieben.
 

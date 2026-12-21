@@ -24,6 +24,15 @@ Sur l’écran **Nouvelle discussion**, touchez **Inviter sur White Noise**. Tou
 
 Un groupe qui ne commence qu’avec vous a besoin d’un nom. Les groupes sans nom affichent à la place les noms de leurs membres, et vous pouvez ajouter des membres après avoir créé le groupe.
 
+## Partager le profil de quelqu’un dans une discussion
+
+**Choisir une personne envoie immédiatement son profil.** Le message contient son nom public et son npub, jamais un surnom privé que vous lui avez donné.
+
+1. Dans une discussion, touchez **+** dans la zone de saisie, puis touchez **User** (Utilisateur).
+2. Sous **Personnes**, choisissez quelqu’un, ou cherchez par nom, npub ou adresse NIP-05.
+
+Résultat attendu : White Noise affiche le message sous forme de carte de profil qui ouvre le profil lorsque vous la touchez. D’autres applications peuvent l’afficher sous forme de nom et de npub en texte brut.
+
 ## Aider les autres à vous trouver
 
 Touchez la carte de profil en haut de **Paramètres** pour ouvrir **Partager et se connecter**, où vous pouvez partager l’URL ou l’image de votre profil, ou afficher votre QR code. Consultez [Votre profil sur iOS](/docs/using/profiles/ios).

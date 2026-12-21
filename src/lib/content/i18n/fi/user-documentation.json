@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS:n asetukset",
-        "description": "Löydä White Noisen asetus iPhonessa ja katso, mitä se muuttaa."
+        "description": "Löydä White Noisen asetus iPhonessa, yhdistä laitteesi ja katso, mitä kukin asetus muuttaa."
     },
     "settings/android/diagnostics": {
         "title": "Androidin diagnostiikka ja paikalliset lokit",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "Asenna White Noise ja ota se käyttöön",
-        "description": "Asenna White Noise iPhoneen ja luo profiili."
+        "description": "Asenna White Noise iPhoneen, luo profiili ja yhdistä se toiseen laitteeseesi."
     },
     "get-started/first-message/android": {
         "title": "Lähetä viesti",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Ryhmät",
-        "description": "Luo ryhmä, hallitse jäseniä ja asetuksia, poistu ryhmästä tai poista se ja palauta ryhmä, joka lakkaa synkronoimasta, iPhonella."
+        "description": "Luo ryhmä, hallitse jäseniä ja asetuksia, tarkista sen salaus, poistu ryhmästä tai poista se ja palauta ryhmä, joka lakkaa synkronoimasta, iPhonella."
     },
     "using/messages/android": {
         "title": "Viestit",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Viestit",
-        "description": "Lähetä tekstiä, sanele viesti ja käytä mukautettuja emojeja, tarroja, ääniviestejä ja kyselyjä iPhonella."
+        "description": "Lähetä tekstiä, sanele viesti, reagoi, jaa profiileja, keskustele agentin kanssa ja käytä mukautettuja emojeja, tarroja, ääniviestejä ja kyselyjä iPhonella."
     },
     "using/media/android": {
         "title": "Media ja lataukset",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Yksityisyys- ja suojausasetukset",
-        "description": "Sovellusvalitsimen yksityisyys, automaattinen lukitus, estäminen, ilmoitukset, linkkien esikatselut ja sovelluksen tietojen tyhjentäminen iPhonella."
+        "description": "Sovellusvalitsimen yksityisyys, automaattinen lukitus, estäminen, median ja linkkien lataaminen, lukitustila ja sovelluksen tietojen tyhjentäminen iPhonella."
     },
     "using/devices/android": {
         "title": "Linkitetyt laitteet",

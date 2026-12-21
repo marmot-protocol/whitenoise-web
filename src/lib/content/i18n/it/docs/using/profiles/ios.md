@@ -29,8 +29,7 @@ Un indicatore di avanzamento compare mentre White Noise prepara l'immagine del p
 Apri **Impostazioni**. La riga di gestione dei profili sotto la scheda del profilo dipende da quanti altri profili hanno effettuato l'accesso su questo dispositivo:
 
 - Con solo il tuo profilo attuale, la riga dice **Aggiungi profilo**. Toccala per aggiungere un altro profilo.
-- Con un altro profilo, la riga mostra l'immagine e il nome di quel profilo. Toccala per aprire **Cambia profilo**, dove puoi passare all'altro profilo o aggiungerne uno nuovo.
-- Con diversi altri profili, la riga dice **Cambia profilo**. Toccala, poi scegli un profilo con cui hai già effettuato l'accesso o tocca **Aggiungi profilo**.
+- Con uno o più altri profili, la riga mostra le loro immagini e dice **Cambia profilo**. Toccala, poi scegli un profilo con cui hai già effettuato l'accesso o tocca **Aggiungi profilo**.
 
 ## Esci
 
@@ -39,7 +38,7 @@ Apri **Impostazioni**. La riga di gestione dei profili sotto la scheda del profi
 
 Risultato atteso: hai effettuato la disconnessione, e questo profilo e le sue chat restano su questo dispositivo. Se altri profili hanno effettuato l'accesso, scegline uno per continuare o tocca **Aggiungi profilo**. Quando in seguito apri **Accedi** nella schermata di benvenuto, questo profilo compare sotto **Pronto per accedere**. Il suo pulsante **Accedi** richiede comunque la chiave privata del profilo. Tocca **Accedi con un altro account** per usare una chiave diversa.
 
-Per cancellare da questo dispositivo anche le chat, i media e la chiave segreta di questo profilo, attiva **Cancella dati locali**, scrivi il nome del profilo in **Nome del profilo** e tocca **Esci ed elimina i dati**. Esci dai tuoi gruppi e ti servono nuovi inviti per rientrare. Uscire dalle tue chat può richiedere fino a un minuto, quindi tieni aperto White Noise finché non finisce. Se non è stato possibile rimuovere tutti i dati, **Dettagli della pulizia** elenca cosa è stato rimosso e cosa potrebbe restare.
+Per cancellare da questo dispositivo anche le chat, i media e la chiave segreta di questo profilo, attiva **Cancella dati locali**, scrivi il nome del profilo in **Nome del profilo** e tocca **Esci ed elimina i dati**. Senza altri dispositivi collegati, esci dai tuoi gruppi e ti servono nuovi inviti per rientrare. Se questo profilo ha altri dispositivi collegati, questi mantengono le chat di cui fanno parte e completano la rimozione di questo dispositivo da quelle chat, mentre tu esci solo dalle altre chat. Uscire dalle chat può richiedere fino a un minuto. Gli altri dispositivi collegati impiegano circa 30 secondi a rimuovere questo dispositivo dalle loro chat. Tieni aperto White Noise fino al termine della pulizia. Se non è stato possibile rimuovere tutti i dati, **Dettagli della pulizia** elenca cosa è stato rimosso e cosa potrebbe restare.
 
 ## Elimina un profilo
 
@@ -49,7 +48,7 @@ Per cancellare da questo dispositivo anche le chat, i media e la chiave segreta 
 2. Apri **Impostazioni** e tocca **Elimina profilo**.
 3. Leggi il riepilogo di ciò che viene eliminato.
 4. In **Nome del profilo**, scrivi il nome del profilo esattamente come mostrato.
-5. Tocca **Elimina profilo** e tieni aperto White Noise. Uscire dalle tue chat può richiedere fino a un minuto.
+5. Tocca **Elimina profilo** e tieni aperto White Noise. Uscire dalle chat può richiedere fino a un minuto. Gli altri dispositivi collegati impiegano circa 30 secondi a rimuovere questo dispositivo dalle loro chat.
 
 Risultato atteso: il profilo non è più su questo dispositivo. Se la pulizia è incompleta, **Dettagli della pulizia** mostra cosa potrebbe restare.
 

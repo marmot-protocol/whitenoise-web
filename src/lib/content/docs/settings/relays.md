@@ -64,6 +64,8 @@ To remove a relay, swipe it left and delete it, or tap **Edit** and use the dele
 
 **Published Relay Lists** has expandable **NIP-65** and **Inbox** rows with the relays published in each list and a count. The footer says **All relay lists are published.**, or names the missing lists and asks you to add a relay to publish them. If the screen fails to load, tap **Retry**.
 
+When you sign in, White Noise checks this profile's relay lists and can propose changes before you continue. A relay proposed for removal can show a reason such as “This relay requires payment.”, “This relay asks for a sign-in White Noise can’t give it.” or “This relay is no longer running.” When the check was incomplete, saving the proposal asks **Save Without a Full Check?**. **Save Anyway** publishes the change, and broken relays in it could stop others from finding you or reaching your inbox. If a relay limits the check, wait a moment and retry.
+
 ## Invitation keys
 
 Invitation keys, also called key packages, are published to relays so others can add you to groups. See [Identity and keys](/docs/settings/identity) and Groups for [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) or [Linux](/docs/using/groups/linux).

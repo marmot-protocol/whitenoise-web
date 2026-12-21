@@ -64,6 +64,8 @@ Para remover um relay, deslize-o para a esquerda e exclua-o, ou toque em **Edita
 
 **Listas de retransmissão publicadas** tem linhas expansíveis **NIP-65** e **Caixa de entrada** com os relays publicados em cada lista e uma contagem. O rodapé diz **Todas as listas de retransmissão são publicadas.** ou nomeia as listas ausentes e pede que você adicione um relay para publicá-las. Se a tela não carregar, toque em **Tentar novamente**.
 
+Quando você entra, o White Noise verifica as listas de relays deste perfil e pode propor alterações antes de você continuar. Um relay proposto para remoção pode mostrar um motivo como “Este relay exige pagamento.”, “Este relay pede um login que o White Noise não consegue fornecer.” ou “Este relay não está mais em funcionamento.” Quando a verificação ficou incompleta, salvar a proposta pergunta **Salvar sem uma verificação completa?**. **Salvar mesmo assim** publica a alteração, e relays com defeito nela podem impedir que outras pessoas encontrem você ou alcancem sua caixa de entrada. Se um relay limitar a verificação, aguarde um momento e tente de novo.
+
 ## Chaves de convite
 
 As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos relays para que outras pessoas possam adicionar você a grupos. Veja [Identidade e chaves](/docs/settings/identity) e Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) ou [Linux](/docs/using/groups/linux).

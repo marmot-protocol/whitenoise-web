@@ -64,6 +64,8 @@ Para quitar un relé, deslízalo hacia la izquierda y elimínalo, o toca **Edita
 
 **Listas de retransmisión publicadas** tiene filas desplegables **NIP-65** y **Bandeja de entrada** con los relés publicados en cada lista y un recuento. El pie dice **Todas las listas de retransmisiones están publicadas.**, o nombra las listas que faltan y te pide que añadas un relé para publicarlas. Si la pantalla no se carga, toca **Reintentar**.
 
+Al iniciar sesión, White Noise comprueba las listas de relés de este perfil y puede proponer cambios antes de que continúes. Un relé que se propone quitar puede mostrar un motivo como «Este relay requiere un pago.», «Este relay pide un inicio de sesión que White Noise no puede darle.» o «Este relay ya no está en funcionamiento.» Si la comprobación fue incompleta, al guardar la propuesta aparece **¿Guardar sin una comprobación completa?**. **Guardar de todos modos** publica el cambio, y los relés averiados que incluya podrían impedir que otras personas te encuentren o te envíen invitaciones. Si un relé limita la comprobación, espera un momento y vuelve a intentarlo.
+
 ## Claves de invitación
 
 Las claves de invitación, también llamadas paquetes de claves, se publican en los relés para que otras personas puedan añadirte a grupos. Consulta [Identidad y claves](/docs/settings/identity) y Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) o [Linux](/docs/using/groups/linux).

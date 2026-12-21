@@ -58,19 +58,21 @@ Android cihazdaki tüm profilleri ve White Noise verilerini tek seferde kaldırm
 
 **Özel Anahtarınızı Yedekleyin** altında:
 
-- **Parolayla Yedekle**, **Şifreli Özel Anahtar** sayfasını açar. Bir **Parola** ve **Parolayı Onayla** girin, ardından bir ncryptsec1 yedeği paylaşmak için **Dışa aktar**'a dokunun. White Noise parolayı hiçbir zaman saklamaz.
+- **Parolayla Yedekle**, **Şifreli Özel Anahtar** ekranını açar. En az 12 karakterli bir **Parola** girin ve **Parolayı Onayla** alanına tekrar yazın. ncryptsec1 yedeğini paylaşmak için **Dışa aktar**'a dokunun. Yedeği açmak için bu parola gerekir. White Noise parolayı saklamaz. Gösterge, parolanın gücünü yaklaşık olarak **Zayıf**, **Orta** veya **Güçlü** şeklinde değerlendirir. Parola yeterince uzun ve iki alan eşleşene kadar **Dışa aktar** kullanılamaz.
 - **Parolasız Yedekle**, **Parolasız Dışa Aktarılsın mı?** sorusunu sorar. Düz metin anahtarı paylaşmak ve kalıcı olarak güvensiz işlenmiş olarak işaretlemek için **Anahtarı Dışa Aktar**'a dokunun.
 
 ## iOS: oturumu kapatma ve profili silme
 
 Her iki eylem de ana Ayarlar ekranının altındadır ve etkin profile uygulanır.
 
-- **Oturumu Kapat** bir sayfa açar. **Yerel Verileri Sil** kapalıyken bu profil ve yerel verileri bu cihazda kalır; karşılama ekranındaki **Giriş yapmaya hazır** listesinde yer alan **Oturum Aç** düğmesi yine de özel anahtarını gerektirir. **Başka Bir Hesapla Giriş Yap** farklı bir anahtar kullanır. **Yerel Verileri Sil** açıkken bu profilin sohbetleri, medyası ve gizli anahtarı bu cihazdan silinir ve gruplarınızdan ayrılırsınız; profil adını yazın, ardından **Çıkış Yap ve Verileri Sil**'e dokunun.
-- **Profili Sil**, Android'in Oturumu kapat & sil eyleminin iOS karşılığıdır. Oturumunuzu kapatır ve bu profilin sohbetlerini, medyasını, taslaklarını, gizli anahtarını ve yerel ayarlarını bu cihazdan kalıcı olarak kaldırır. Gruplarınızdan ayrılırsınız ve diğer profilleriniz etkilenmez. Onaylamak için profil adını tam olarak yazın. Başarısız olursa ekran Profil silinemedi der.
+- **Oturumu Kapat** bir sayfa açar. **Yerel Verileri Sil** kapalıyken bu profil ve yerel verileri bu cihazda kalır; karşılama ekranındaki **Giriş yapmaya hazır** listesinde yer alan **Oturum Aç** düğmesi yine de özel anahtarını gerektirir. **Başka Bir Hesapla Giriş Yap** farklı bir anahtar kullanır. **Yerel Verileri Sil** açıkken bu profilin sohbetleri, medyası ve gizli anahtarı bu cihazdan silinir. [Bağlı cihazlarınız](/docs/settings/ios#devices) varsa kendi sohbetlerini korur ve bu cihazı o sohbetlerden çıkarırlar. Geri kalan sohbetlerden ayrılırsınız. Bağlı cihaz yoksa gruplarınızdan ayrılırsınız. Profil adını yazın ve **Çıkış Yap ve Verileri Sil**'e dokunun.
+- **Profili Sil**, Android'in Oturumu kapat & sil eyleminin iOS karşılığıdır. Oturumunuzu kapatır ve bu profilin sohbetlerini, medyasını, taslaklarını, gizli anahtarını ve yerel ayarlarını bu cihazdan kalıcı olarak kaldırır. [Bağlı cihazlarınız](/docs/settings/ios#devices) varsa kendi sohbetlerini korur ve bu cihazı o sohbetlerden çıkarırlar; geri kalan sohbetlerden ayrılırsınız. Bağlı cihaz yoksa gruplarınızdan ayrılırsınız. Diğer profilleriniz etkilenmez. Onaylamak için profil adını tam olarak yazın. Başarısız olursa ekran Profil silinemedi der.
 
-Sohbetlerden ayrılmak bir dakikaya kadar sürebilir; bu yüzden bitene kadar White Noise'ı açık tutun. **Temizleme Ayrıntıları** görünürse bazı temizlik işlemleri tamamlanmamıştır ve ekran nelerin kaldırıldığını ve nelerin kalmış olabileceğini listeler.
+Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. White Noise’u işlem tamamlanana kadar açık tutun. Başka bağlı cihazlar varsa bu cihazı yaklaşık 30 saniyede çıkarırlar. **Temizleme Ayrıntıları** görünürse temizliğin bir bölümü tamamlanmamıştır. Ekranda kaldırılan ve kalmış olabilecek veriler listelenir. Diğer cihazlarınıza ulaşılamadıysa bu cihazı birinden kaldırana kadar onların listesinde kalabilir.
 
-> **Uyarı:** Bir profili sildikten veya yerel verilerini sildikten sonra aynı anahtarla yeniden oturum açmak kimliğinizi korur, ancak geçmiş grupları, mesajları veya medyayı geri getirmez. Yeni grup davetlerine ihtiyacınız olur. Diğer üyelere zaten teslim edilmiş şifreli mesajlar ve bağımsız rölelerde tutulan kopyalar olduğu yerde kalır.
+Başka bir cihazınızın bu cihazla bağlantısını kaldırması, bu cihazın profilin mesajlarını almasını durdurur. Bkz. [Cihazlar](/docs/settings/ios#devices). Bu cihazda o profille tekrar oturum açarken **Bağlantısı kaldırılan profil kaldırılsın mı?** sorusu çıkar. **Kaldır ve Giriş Yap** bu cihazdaki profil sohbetlerini siler ve oturum açar. Ardından bu cihazı tekrar bağlayabilirsiniz.
+
+> **Uyarı:** Bir profili sildikten veya yerel verilerini sildikten sonra aynı anahtarla yeniden oturum açmak kimliğinizi korur, ancak geçmiş grupları, mesajları veya medyayı bu cihazda geri getirmez. Bu sohbetlerin hâlâ bulunduğu başka bir bağlı cihazınız yoksa yeni grup davetlerine ihtiyacınız olur. Diğer üyelere zaten teslim edilmiş şifreli mesajlar ve bağımsız rölelerde tutulan kopyalar olduğu yerde kalır.
 
 > **Uyarı:** Tüm uygulama verilerini silmeden önce her profilin özel anahtarını yedekleyin ve her şifreli yedek için çalışan bir yerel kurtarma yöntemi olduğunu doğrulayın.
 

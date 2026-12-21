@@ -1,6 +1,6 @@
 # Nachrichten
 
-Starte Chats und sende Text, eigene Emojis, Sticker, Sprachnachrichten und Umfragen.
+Starte Chats und sende Text, eigene Emojis, Sticker, Sprachnachrichten, Profile und Umfragen.
 
 ## Einen Chat starten
 
@@ -14,19 +14,23 @@ Ein neuer Chat zeigt **Senden Sie die erste Nachricht, um loszulegen.** Tippe in
 
 Tippe auf das Nachrichtenfeld, um zu schreiben, und tippe dann auf **Senden**. Die Eingabetaste (Return) fügt eine neue Zeile ein. Um zu antworten, wähle **Antworten** in den Aktionen der Nachricht; über dem Nachrichtenfeld erscheint eine Antwortvorschau, und **Antwort abbrechen** entfernt sie. Für Fotos, Videos, GIFs und Dateien siehe [Medien und Downloads](/docs/using/media/ios).
 
+Wenn der Text zu lang zum Senden ist, zeigt das Nachrichtenfeld, wie viele Zeichen du entfernen musst, etwa **12 Zeichen zu viel**. Kürze die Nachricht und sende sie dann.
+
+Nachrichten können Markdown-Formatierung enthalten. Ein Codeblock in einer Nachricht hat eine Schaltfläche **Kopieren**, die seinen Code kopiert.
+
 ### Zum Diktieren halten
 
 Unter **iOS 26 oder neuer** kannst du Sprache in eine Textnachricht umwandeln, ohne die Tastatur zu öffnen. Das ist etwas anderes, als eine Aufnahme deiner Stimme zu senden.
 
 > **Loslassen sendet:** Beim Loslassen wird der erkannte Text gesendet, einschließlich Text, Anhängen oder Antworten, die bereits im Nachrichtenfeld stehen. Wenn du vor dem Senden prüfen möchtest, tippe stattdessen auf das Feld und schreibe. Schiebe den Finger während des Haltens nach links, um abzubrechen.
 
-1. Halte bei ausgeblendeter Tastatur das Feld mit der Beschriftung **Tippen zum Schreiben, halten zum Diktieren** gedrückt. Erlaube den Mikrofonzugriff, wenn du danach gefragt wirst.
-2. Sprich, während du hältst. Schiebe den Finger nach oben, um das Diktat zu sperren, wenn die App weiter zuhören soll, ohne dass du den Bildschirm berührst.
+1. Halte bei ausgeblendeter Tastatur das Feld mit der Beschriftung **Tippen zum Schreiben, halten zum Diktieren** gedrückt und erlaube den Mikrofonzugriff, wenn du danach gefragt wirst.
+2. Sprich, während du das Feld hältst. Damit die App weiter zuhört, ohne dass du den Bildschirm berührst, schiebe den Finger nach oben, um das Diktat zu sperren.
 3. Lass zum Senden los oder tippe nach dem Sperren auf **Senden**. **Diktat abbrechen** verwirft das Diktat. Pro Halten hört die App bis zu zwei Minuten lang zu.
 
 <figure><a href="/docs/ios/composer.svg"><img src="/docs/ios/composer.svg" alt="iOS-Nachrichtenfeld mit Plus, Tippen zum Schreiben, halten zum Diktieren und der Wellenform für Sprachnachrichten." loading="lazy" width="1206" height="220" /></a><figcaption class="type-small">Tippe auf das Nachrichtenfeld, um zu schreiben, oder halte es bei ausgeblendeter Tastatur gedrückt, um zu diktieren. Das Loslassen eines abgeschlossenen Diktats sendet es. Dieses Bild zeigt das ruhende Bedienelement, keine Transkription. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-Wenn die Erkennung vorzeitig endet, du gerade eine Nachricht bearbeitest oder sich das Nachrichtenfeld während des Haltens ändert, bleibt der erkannte Text im Entwurf, damit du ihn prüfst und selbst sendest oder speicherst. **Diktieren wurde vorzeitig beendet** fordert dich auf, die Nachricht vor dem Senden zu prüfen.
+Der erkannte Text wartet im Entwurf, wenn die Erkennung vorzeitig endet, wenn du gerade eine Nachricht bearbeitest oder wenn sich das Nachrichtenfeld während des Haltens ändert. Prüfe ihn und sende oder speichere ihn dann selbst. **Diktieren wurde vorzeitig beendet** fordert dich auf, die Nachricht vor dem Senden zu prüfen. Wenn Anhänge im Entwurf beim Loslassen noch vorbereitet werden, erscheint **Nachricht noch nicht gesendet**; sende die Nachricht, sobald sie fertig sind.
 
 Unter **Einstellungen > Erscheinungsbild > Diktat** ist **Zum Diktieren halten** standardmäßig eingeschaltet. **Sprachmodell** zeigt, ob das Modell bereit ist; nutze **Sprachmodell herunterladen**, falls angeboten. iOS muss möglicherweise zuerst ein Modell von Apple herunterladen. Warte, bis der Vorgang abgeschlossen ist, und versuche es dann erneut. Nicht jede Sprache wird unterstützt; auf älteren iOS-Versionen wird die Funktion nicht angeboten.
 
@@ -50,29 +54,45 @@ Die Auswahl enthält integrierte Emojis, installierte Emoji-Sets und nutzbare ei
 
 Öffne **Emoji-Sets** neben dem Suchfeld der Auswahl. Stöbere unter **Entdecken**, suche nach einem Set oder füge den `npub` eines Urhebers ein. **Per Link hinzufügen** akzeptiert den `naddr` oder die Adresse eines Emoji-Sets; tippe auf **Link öffnen**. **Aus deiner Emoji-Liste** zeigt Vorschläge, wenn welche verfügbar sind.
 
-Öffne ein Set und tippe auf **Installieren**. Seine Emojis stehen nach der Installation in der Auswahl zur Verfügung. Du kannst eine Installation **Abbrechen**, ein Set **Aktualisieren**, wenn ein Update angeboten wird, oder es **Entfernen**. Bei einer fehlgeschlagenen Bildvorschau gibt es **Erneut versuchen**.
+Öffne ein Set und tippe auf **Installieren**. Seine Emojis stehen nach der Installation in der Auswahl zur Verfügung. Du kannst eine Installation **Abbrechen** und ein Set **Entfernen**. **Aktualisieren** erscheint, wenn eine neuere Version des Sets verfügbar ist. Bei einer fehlgeschlagenen Bildvorschau gibt es **Erneut versuchen**.
 
 ## Sticker
 
-Tippe auf **+**, dann auf **Sticker** und wähle ein installiertes Paket. **Wenn du auf einen Sticker tippst, wird er sofort gesendet**, statt zu einem Entwurf hinzugefügt zu werden. Beim Bearbeiten einer Nachricht werden keine Sticker angeboten.
+Tippe auf **+** und dann auf **Sticker**. Wähle ein installiertes Paket. **Wenn du auf einen Sticker tippst, wird er sofort gesendet**; er wartet nicht in deinem Entwurf. Beim Bearbeiten einer Nachricht werden keine Sticker angeboten.
 
-Standardpakete können nach der ersten Synchronisierung mit den White-Noise-Relays eintreffen. Wenn die Auswahl **Keine Sticker** zeigt, tippe auf **Sticker-Pakete durchsuchen**; andernfalls nutze **Sticker-Pakete** in der Symbolleiste der Auswahl. Stöbere unter **Entdecken**, suche oder nutze **Per Link hinzufügen > Link öffnen** mit einem Link zu einem Sonar-Sticker-Paket oder einem `naddr`. Öffne ein Paket und tippe auf **Hinzufügen**. Wische bei einem installierten Paket, um es zu entfernen, oder nutze **Entfernen** in seinen Details.
+Standardpakete können nach der ersten Synchronisierung mit den White-Noise-Relays eintreffen. Wenn die Auswahl **Keine Sticker** zeigt, tippe auf **Sticker-Pakete durchsuchen**; andernfalls nutze **Sticker-Pakete** in der Symbolleiste der Auswahl. Stöbere unter **Entdecken** oder suche nach einem Paket. Um eines über einen Link hinzuzufügen, nutze **Per Link hinzufügen > Link öffnen** mit einem Link zu einem Sonar-Sticker-Paket oder einem `naddr`. Öffne ein Paket und tippe auf **Hinzufügen**. Wische bei einem installierten Paket, um es zu entfernen, oder nutze **Entfernen** in seinen Details.
 
 > Sticker werden von Servern geladen, die der Urheber des jeweiligen Pakets ausgewählt hat. Diese Server können deine IP-Adresse sehen. Das Durchsuchen von Namen und Anzahlen lädt keine Grafiken, das Öffnen einer Paketvorschau oder das Laden eines Stickers aber schon.
 
 <figure><a href="/docs/ios/stickers.svg"><img src="/docs/ios/stickers.svg" alt="iOS-Stickerauswahl mit dem Marmot-Paket, Abbrechen, der Schaltfläche zum Hinzufügen eines Pakets und dem Datenschutzhinweis zum Bildserver." loading="lazy" width="1206" height="1350" /></a><figcaption class="type-small">Das installierte Marmot-Sticker-Paket. Das Tippen auf einen Sticker sendet ihn sofort; das Plus öffnet Sticker-Pakete. Für diese Aufnahme wurde kein Sticker gesendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-Empfangene Sticker zeigen möglicherweise **Zum Laden des Stickers tippen** oder **Zum Wiederholen tippen**. Das automatische Laden hängt davon ab, ob das Paket installiert ist, und von deinen Einstellungen für den automatischen Foto-Download; siehe [Medien und Downloads](/docs/using/media/ios#data-usage-settings).
+Empfangene Sticker zeigen möglicherweise **Zum Laden des Stickers tippen** oder **Zum Wiederholen tippen**. Das automatische Laden hängt davon ab, ob das Paket installiert ist, und von deinen Einstellungen für den automatischen Download von Fotos und Chat-Anhängen; siehe [Medien und Downloads](/docs/using/media/ios#data-usage-settings).
+
+## Ein Profil teilen
+
+**Wenn du eine Person auswählst, wird ihre Profilkarte sofort gesendet.** Tippe auf **+** und dann auf **User** (Person). Wähle unter **Personen** jemanden aus, oder suche mit **Name, npub, or NIP-05** (Name, npub oder NIP-05). Die Karte enthält ihren öffentlichen Profilnamen und ihren `npub`; Spitznamen, die du privat vergeben hast, sind nicht enthalten. Tippe in einem Chat auf eine Profilkarte, um dieses Profil zu öffnen.
+
+Eine Kontaktkarte (vCard), die dir jemand sendet, zeigt den Namen und die Angaben des Kontakts in der Nachricht. Tippe darauf, um die enthaltenen Telefonnummern und E-Mail-Adressen zu sehen. Um einen Kontakt aus deinem Telefon zu teilen, tippe auf **+**, dann auf **Kontakt**, und wähle den Kontakt aus. Seine Karte wird deinem Entwurf hinzugefügt, bis du sendest.
 
 ## Eine Sprachnachricht aufnehmen
 
 > **Loslassen sendet:** Eine Sprachnachricht sendet aufgenommenes Audio, keinen diktierten Text. Beim Loslassen wird die Aufnahme zusammen mit allem gesendet, was bereits im Nachrichtenfeld steht.
 
 1. Halte **Sprachnachricht**, die Wellenform-Taste rechts im Nachrichtenfeld, gedrückt. Die Aufnahme startet nach kurzem Halten; ein kurzes Tippen startet keine Aufnahme.
-2. Lass zum Senden los. Für eine längere Aufnahme schiebe den Finger nach oben, um sie zu sperren, und tippe dann auf **Senden**, den Pfeil nach oben.
+2. Lass zum Senden los. Für eine längere Aufnahme schiebe den Finger nach oben, um sie zu sperren. Tippe auf **Senden**, den Pfeil nach oben, um sie zu senden. Um sie zuerst anzuhören, tippe auf **Anhalten**; die Aufnahme wandert dann in deinen Entwurf.
 3. Schiebe den Finger während des Haltens nach links, um abzubrechen, oder tippe nach dem Sperren auf **Aufnahme abbrechen**.
 
-Wenn du gerade etwas bearbeitest oder sich das Nachrichtenfeld während der Aufnahme ändert, bleibt die Aufnahme stattdessen im Entwurf. Prüfe sie vor dem Senden oder tippe auf **Anhang entfernen**, um sie zu verwerfen.
+Eine Aufnahme kann bis zu 10 Minuten lang sein. An dieser Grenze stoppt die Aufnahme und wartet im Entwurf. Wenn du gerade etwas bearbeitest oder sich das Nachrichtenfeld während der Aufnahme ändert, bleibt die Aufnahme ebenfalls im Entwurf. Spiele sie ab und sende sie dann oder tippe auf **Anhang entfernen**, um sie zu verwerfen.
+
+### Sprachnachrichten anhören
+
+Tippe auf eine Sprachnachricht, um sie abzuspielen. Wenn sie endet, wird auch die nächste Sprachnachricht direkt darunter abgespielt, sofern diese Aufnahme schon heruntergeladen ist oder deine Download-Einstellungen es zulassen. Die Wiedergabe stoppt bei der ersten Nachricht, die keine Sprachnachricht ist.
+
+Unter **iOS 26 oder neuer** kannst du eine Sprachnachricht, die dir jemand gesendet hat, in Text umwandeln. Halte sie gedrückt und wähle **Transkribieren**. Das Transkript erscheint unter der Aufnahme und ist mit **Transkribiert** gekennzeichnet. In denselben Aktionen findest du **Transkript ausblenden**, **Transkript anzeigen** und **Transkript kopieren**.
+
+- Die Transkription läuft auf diesem Gerät und braucht ein bereits installiertes Sprachmodell für die Sprache der Aufnahme. Ohne Modell zeigt die App **Für diese Sprache ist auf diesem Gerät kein Spracherkennungsmodell verfügbar.**
+- Lade die Aufnahme zuerst herunter. **Lade die Aufnahme vor dem Transkribieren herunter.** bedeutet, dass sie noch nicht auf diesem Gerät ist.
+- Transkripte werden weder gesendet noch gespeichert. Sie werden gelöscht, wenn du den Chat verlässt oder White Noise in den Hintergrund wechselt.
 
 ## Nachrichtenaktionen
 
@@ -83,20 +103,38 @@ Halte eine Nachricht gedrückt, um ihre Aktionen zu öffnen. Die Liste hängt vo
 - **Bearbeiten**: Ändere den Text und tippe auf **Speichern**; danach behält die Nachricht einen **Bearbeitungsverlauf** mit der **Original**- und der **Aktuell**-Version.
 - **Weiterleiten**: Wähle einen Chat, an den eine Kopie gesendet werden soll, und tippe auf **Erneut versuchen**, wenn Chats nicht geladen werden.
 - **Nachrichteninfo**: zeigt **Status**, **Gesendet**, **Empfangen** und **Läuft ab** zusammen mit den **Reaktionen** der Nachricht.
+- **Vorlesen**: Bei einer Textnachricht, die dir jemand gesendet hat, liest das Gerät sie vor. **Vorlesen beenden** stoppt das.
+- **Transkribieren**: Wandelt eine Sprachnachricht, die dir jemand gesendet hat, auf diesem Gerät in Text um. Siehe [Sprachnachrichten anhören](#listen-to-voice-messages).
 
 Wenn mehrere Nachrichten ausgewählt sind, stehen **Ausgewählte Nachrichten löschen** und **Ausgewählte Nachrichten kopieren** zur Verfügung, und **Ausgewählte Nachrichten weiterleiten** sendet sie an einen anderen Chat.
 
 Wenn du auf einen Link in einer Nachricht tippst, öffnet sich ein Menü mit Optionen. Prüfe daher, wohin der Link führt, bevor du ihn öffnest; **Abbrechen** schließt das Menü.
 
+## Reaktionen
+
+Tippe doppelt auf eine Nachricht, um mit deiner Standardreaktion zu reagieren; das ist 👍, sofern du sie nicht änderst. Tippe erneut doppelt, um sie zu entfernen. Wenn du dieser Nachricht auch andere Reaktionen hinzugefügt hast, öffnet der zweite Doppeltipp stattdessen die Reaktionsdetails. Um ein anderes Standard-Emoji zu wählen, öffne **Einstellungen > Erscheinungsbild > Doppeltipp-Reaktion**; siehe [Einstellungen](/docs/settings/ios).
+
+Reaktionen erscheinen als kleine Blasen unter der Nachricht. Tippe auf eine Blase, um zu sehen, wer reagiert hat. Halte eine Blase gedrückt, um die Reaktionsauswahl zu öffnen. In den Reaktionsdetails entfernt **Alle meine Reaktionen entfernen** jede Reaktion, die du dieser Nachricht hinzugefügt hast.
+
+## Ungelesene Nachrichten und Erwähnungen
+
+Wenn ein Chat ungelesene Nachrichten enthält, in denen du erwähnt wirst, erscheint über der Schaltfläche zum Scrollen nach unten eine Schaltfläche **@** mit der Anzahl der Erwähnungen. Tippe darauf, um zur ältesten ungelesenen Erwähnung zu springen; tippe erneut für die nächste.
+
+Um später zu einem Chat zurückzukehren, wische ihn in der Chatliste und tippe auf **Als ungelesen markieren**. Der Chat bleibt markiert, bis du ihn öffnest.
+
 ## Eine Umfrage erstellen
 
 > **Bevor du sendest oder abstimmst:** Abstimmungen sind nicht anonym, und jedes Gruppenmitglied kann sehen, wer für welche Option gestimmt hat.
 
-1. Öffne **Neue Umfrage** im Nachrichtenfeld, um in diesem Chat eine Umfrage zu starten.
+1. Tippe neben dem Nachrichtenfeld auf **+** und dann auf **Umfrage**. Der Bildschirm **Neue Umfrage** öffnet sich.
 2. Gib eine **Frage** ein und tippe dann für jede Auswahlmöglichkeit, die du anbieten möchtest, einmal auf **Option hinzufügen**.
 3. Stelle **Mehrere Antworten erlauben** und **Endet** passend zur Umfrage ein und tippe dann auf **Senden**.
 
-**Stimmen** listet auf, wer welche Option gewählt hat. Dort steht **Noch keine Stimmen**, bis jemand abstimmt, und **Umfrage nicht verfügbar**, wenn die Umfrage gelöscht wurde.
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Blatt „Neue Umfrage“ mit Frage, Option 1, Option 2, Option hinzufügen, Mehrere Antworten erlauben und Endet." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Das Blatt „Neue Umfrage“ mit Frage, Optionen, dem Schalter für mehrere Antworten und der Auswahl für das Ablaufdatum. Während der Aufnahme wurde keine Umfrage gesendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
+**Endet** bietet **Nie**, **1 Stunde**, **1 Tag**, **1 Woche** und **Eigene Dauer**. Gib bei **Eigene Dauer** eine **Dauer** ein und wähle eine Einheit; eine Umfrage kann von 1 Sekunde bis 30 Tage laufen.
+
+Unter einer Umfrage zeigt die Fußzeile die Anzahl der Stimmen, **Eine Antwort wählen** oder **Eine oder mehrere wählen** und wann die Umfrage endet. Eine abgeschlossene Umfrage zeigt **Umfrage beendet**. **Stimmen** listet auf, wer welche Option gewählt hat. Dort steht **Noch keine Stimmen**, bis jemand abstimmt, und **Umfrage nicht verfügbar**, wenn die Umfrage gelöscht wurde.
 
 ## Eine Nachricht melden
 
@@ -114,9 +152,25 @@ Gruppen-Admins prüfen Gruppenmeldungen unter [Moderation](/docs/using/groups/io
 
 In der Löschabfrage wählst du, ob die Nachricht nur von diesem Gerät oder für alle entfernt werden soll. Einige Nachrichten können nur von diesem Gerät entfernt werden, während Gruppen-Admins eine Nachricht für alle entfernen können.
 
+## Mit einem Agenten chatten
+
+Ein KI-Agent kann einem Chat beitreten, sobald du einen eingerichtet hast; siehe [KI-Agenten](/docs/settings/ios#ai-agents). Schreib ihm wie jedem anderen Chatmitglied. Seine Schritte, Pläne und Ergebnisse erscheinen als Einträge im Chat.
+
+- **Slash-Befehle:** Tippe `/` in das Nachrichtenfeld, um die Befehle des Agenten zu sehen, und tippe dann auf einen, um ihn einzufügen.
+- **Agent-Steuerung:** Nachdem der Agent eine Sitzung gestartet hat, tippe oben rechts im Chat auf die Schieberegler-Schaltfläche, um **Agent-Sitzung** zu öffnen. Dort stehen die **Einstellungen** und **Slash-Befehle** des Agenten. **Neue Sitzung** fängt von vorn an. Unter **Berechtigungen** legen **Wer Anfragen senden darf** und **Wer genehmigen darf** fest, welche Mitglieder dem Agenten Aufgaben geben und seine Aktionen genehmigen dürfen. Nur der **Eigentümer** der Sitzung kann sie ändern.
+- **Aktivitätsleiste:** Während der Agent arbeitet, zeigt eine Leiste über dem Nachrichtenfeld seinen Status. Tippe auf **Anhalten**, um den aktuellen Durchgang zu beenden.
+- **Genehmigungen und Fragen:** Ein Eintrag mit der Markierung **Aktion erforderlich** wartet auf deine Antwort. Tippe auf eine der angebotenen Auswahlmöglichkeiten, oder schreib in **Antwort eingeben…** und tippe auf **Antwort senden**. Eine geheime Frage zeigt in einem Chat, in dem nur du und der Agent seid, **Geheime Antwort eingeben…**. Die Antwort wird im Chat nicht angezeigt. In einer Gruppe zeigt die App stattdessen **Im Terminal beantworten**.
+- **Subagenten:** Wenn der Agent Arbeit an einen Subagenten übergibt, tippe auf **Thread öffnen**, um seinen Schritten zu folgen. Nachrichten, die du aus einem Thread sendest, gehen in den Hauptchat. Tippe auf **Zurück zum Hauptchat**, um zurückzukehren.
+
+## White Noise auf dem iPad nutzen
+
+Auf dem iPad bleibt die Chatliste neben dem geöffneten Chat. **Chat auswählen** erscheint, bis du einen Chat auswählst. Mit einer Hardwaretastatur startet Befehl-N eine neue Nachricht, Befehl-F durchsucht die Chats, Wahl-Pfeil-nach-oben und Wahl-Pfeil-nach-unten wechseln zum vorherigen oder nächsten Chat, und Befehl-W schließt den Chat.
+
 ## Wenn etwas schiefgeht
 
 - **Nicht zugestellt. Für Optionen tippen.**: Tippe auf die Nachricht und dann auf **Erneut versuchen**; **Löschen** verwirft die nicht gesendete Nachricht.
+- **Keines der Relays dieses Chats kann verwendet werden, daher wurde nichts gesendet.**: Versuche es später erneut. Deine Nachricht wurde an niemanden gesendet.
+- **Dieser Chat wurde auf quantensichere Verschlüsselung aktualisiert. Neue Nachrichten sind hier deaktiviert.**: Das ist die alte Kopie eines aktualisierten Chats. Mach im aktualisierten Chat weiter. Siehe [Quantensichere Verschlüsselung](/docs/using/groups/ios#quantum-safe-encryption).
 - Entwurfskonflikt: Der gespeicherte Entwurf hat sich geändert, während du getippt hast, und dein Text bleibt erhalten. Wähle **Meinen Entwurf behalten** oder tippe auf **Gespeicherten Entwurf verwenden**, um deinen Text zu ersetzen.
 - **Du hast diese Person blockiert. Hebe die Blockierung auf, um Nachrichten zu senden.**: Tippe auf **Entsperren** oder auf **Profil ansehen**.
 - **Konversation konnte nicht geladen werden**: Tippe auf **Erneut versuchen**.

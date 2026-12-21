@@ -4,7 +4,9 @@ Votre clé privée (nsec) est ce qui vous permet de revenir dans ce profil. Sauv
 
 ## Ce que restaure une sauvegarde de clé
 
-Une sauvegarde de clé privée restaure votre identité : votre profil et la possibilité de vous connecter en tant que vous-même. L’historique des messages et l’état du chiffrement de groupe (MLS) se trouvent sur l’appareil où ils ont été créés et ne font pas partie de la sauvegarde. Si vous passez à un nouvel iPhone avec seulement votre clé, votre identité vous suit et vos conversations restent sur l’ancien appareil. Pour rejoindre à nouveau des groupes depuis un nouvel appareil, demandez aux membres de vous réinviter.
+Une sauvegarde de clé privée restaure votre identité : votre profil et la possibilité de vous connecter en tant que vous-même. L’historique des messages et l’état du chiffrement de groupe (MLS) se trouvent sur l’appareil où ils ont été créés et ne font pas partie de la sauvegarde. Si vous passez à un nouvel iPhone avec seulement votre clé, votre identité vous suit et vos conversations restent sur l’ancien appareil. Tant que l’ancien appareil est encore connecté à ce profil dans White Noise, vous pouvez y [associer le nouvel iPhone](/docs/get-started/install/ios#link-this-iphone) pour y transférer vos discussions. Les discussions qui nécessitent une mise à jour s’activent dès que tout le monde a mis à jour White Noise. Sans appareil associé, demandez aux membres de vous réinviter pour rejoindre à nouveau des groupes.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Paramètres Appareils montrant Ajouter un nouvel appareil, Associer à un autre appareil, Connexions à examiner et Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Paramètres &gt; Appareils gère les appareils associés et les connexions non reconnues. Aucun appareil n’a été associé pendant la capture. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Import d’une sauvegarde chiffrée
 
@@ -20,7 +22,7 @@ Ouvrez **Paramètres > Clés du profil**. Sous **Sauvegardez votre clé privée*
 2. Dans la fenêtre **Clé privée chiffrée**, saisissez un mot de passe dans **Mot de passe**, puis répétez-le dans **Confirmer le mot de passe**, puis touchez **Exporter**.
 3. Le menu de partage s’ouvre avec votre sauvegarde chiffrée sous forme de texte ncryptsec1. Choisissez une destination sûre, comme un gestionnaire de mots de passe, et terminez-y l’enregistrement.
 
-Résultat attendu : le texte ncryptsec1 est stocké à l’endroit que vous avez choisi. **Exporter** transmet simplement le texte au menu de partage. Ouvrez ensuite la destination choisie et vérifiez que la sauvegarde s’y trouve. White Noise ne stocke jamais le mot de passe. Utilisez-en un long et unique, et conservez-le en lieu sûr, séparément de la sauvegarde, car vous avez besoin des deux pour restaurer.
+Résultat attendu : le texte ncryptsec1 est stocké à l’endroit que vous avez choisi. **Exporter** transmet simplement le texte au menu de partage. Ouvrez ensuite la destination choisie et vérifiez que la sauvegarde s’y trouve. White Noise ne stocke jamais le mot de passe. Il doit comporter au moins 12 caractères, et **Exporter** reste désactivé tant que les deux champs ne correspondent pas. Un indicateur **Faible**, **Moyen** ou **Fort** apparaît pendant la saisie ; il ne donne qu’une indication approximative. Conservez le mot de passe en lieu sûr, séparément de la sauvegarde, car vous avez besoin des deux pour restaurer.
 
 **Sans mot de passe**
 
@@ -48,7 +50,7 @@ L’écran **Récupération de connexion** propose aussi **Supprimer le profil d
 
 ## Se déconnecter
 
-Dans Paramètres, touchez **Se déconnecter**. Laissez **Effacer les données locales** désactivé et touchez **Se déconnecter** pour conserver ce profil et ses discussions sur cet appareil. Ensuite, le profil apparaît sous **Prêt à se connecter**, et son bouton **Se connecter** demande toujours la clé privée. Touchez **Se connecter avec un autre compte** pour utiliser une autre clé. Si vous activez **Effacer les données locales**, les discussions, les médias et la clé secrète de ce profil sont effacés de cet appareil. Sauvegardez donc d’abord votre clé. L’effacement peut prendre jusqu’à une minute ; gardez White Noise ouvert. Si **Détails du nettoyage** apparaît, une partie du nettoyage a échoué. Cet écran indique ce qui peut subsister.
+Dans Paramètres, touchez **Se déconnecter**. Laissez **Effacer les données locales** désactivé et touchez **Se déconnecter** pour conserver ce profil et ses discussions sur cet appareil. Ensuite, le profil apparaît sous **Prêt à se connecter**, et son bouton **Se connecter** demande toujours la clé privée. Touchez **Se connecter avec un autre compte** pour utiliser une autre clé. Si vous activez **Effacer les données locales**, les discussions, les médias et la clé secrète de ce profil sont effacés de cet appareil. Sauvegardez donc d’abord votre clé. Si ce profil a d’autres appareils associés, ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous quittez les autres discussions. Quitter des discussions peut prendre jusqu’à une minute. Il faut environ 30 secondes à vos autres appareils associés pour retirer cet appareil de leurs discussions. Gardez White Noise ouvert jusqu’à la fin du nettoyage. Si **Détails du nettoyage** apparaît, une partie du nettoyage a échoué. Cet écran indique ce qui peut subsister. Sa section **Vos autres appareils** indique si vos autres appareils n’ont pas pu être joints. Ils peuvent continuer à afficher cet appareil jusqu’à ce que vous le retiriez depuis l’un d’eux.
 
 ## Supprimer un profil
 
@@ -60,6 +62,14 @@ Dans Paramètres, touchez **Se déconnecter**. Laissez **Effacer les données lo
 4. Sous **Nom du profil**, saisissez exactement le nom du profil, puis touchez **Supprimer le profil**. Cela peut prendre jusqu’à une minute ; gardez donc White Noise ouvert.
 
 Résultat attendu : le profil est déconnecté et ses données locales sont supprimées de cet iPhone. Si **Détails du nettoyage** apparaît, une partie du nettoyage a échoué. Cet écran indique ce qui peut subsister.
+
+Si ce profil a d’autres appareils associés, l’avertissement l’indique : ces appareils conservent les discussions dont ils font partie et finissent d’y retirer celui-ci.
+
+## Quand un autre appareil dissocie celui-ci
+
+Si un autre de vos appareils retire cet iPhone, White Noise affiche **Appareil dissocié**. Cet iPhone est déconnecté de ce profil et ne reçoit plus ses messages. **Supprimer de cet appareil** supprime le profil et ses discussions de cet iPhone. Touchez-le pour les supprimer, ou **Plus tard** pour conserver la copie locale pour l’instant.
+
+Si vous vous reconnectez plus tard avec la même clé, White Noise demande **Supprimer le profil dissocié ?** La suppression efface la copie des discussions du profil présente sur cet appareil. Touchez **Supprimer et se connecter** pour continuer, puis [associez de nouveau cet iPhone](/docs/get-started/install/ios#link-this-iphone) si vous voulez retrouver vos discussions ici. Touchez **Annuler** pour arrêter.
 
 Pour supprimer en une fois tous les profils et toutes les données de White Noise, utilisez **Effacer les données de l’app**, décrit dans les paramètres de confidentialité et de sécurité.
 

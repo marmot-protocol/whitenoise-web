@@ -5,11 +5,11 @@ White Noise for iOS runs on iOS 18 or later. After you install it, you can creat
 ## Get the app
 
 1. Go to [Download](/download) and follow the iOS option listed on that page.
-2. Open White Noise. The first time, the welcome screen links the Terms of Service and Acceptable Use Policy. Review them, then tap **Agree & Continue** to accept them.
+2. Open White Noise. The first time, the welcome screen links the Terms of Service and Acceptable Use Policy above its buttons. Review them first, because tapping **Sign In** or **Sign Up** accepts them.
 
 **Expected result:** the welcome screen shows **Sign Up** and **Sign In**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Welcome to White Noise with Agree & Continue." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Review the linked terms before choosing Agree & Continue. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="White Noise welcome screen with Sign In and Sign Up buttons." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">The welcome screen with Sign In and Sign Up. On first launch, tapping either button accepts the linked terms. Select the image to enlarge.</figcaption></figure>
 
 ## Create a new profile
 
@@ -35,15 +35,15 @@ Your public key (npub) is the address you share with people, and your private ke
 2. Enter your **Private Key**, which starts with nsec. You can also scan a QR code that contains it.
 3. Tap **Sign In** and wait while White Noise prepares your account.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Sign In sheet with an empty private-key field and QR scan control." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">The private-key field is blank in this example. Never share a screenshot containing your private key. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Sign In sheet with an empty private-key field, paste button and QR scan control." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">The private-key field is blank in this example. Never share a screenshot containing your private key. Select the image to enlarge.</figcaption></figure>
 
 After you sign in, a **Getting ready to chat** checklist checks your profile, people you follow, relays, message inbox, chats on this device and secure messaging. Tap **Review and Continue** for any item that needs your attention, and check each proposal before you approve it. When everything is ready, tap **Open Chats**.
 
-**Your profile.** If White Noise finds no profile, or one it needs you to review, it shows a **Your profile** form. Tap **Save** to publish it, or **Not Now** to skip. If the step fails, tap **Try Again**. When it can't continue, **Cancel Sign-In** appears here too.
+**Your profile.** If White Noise finds no profile, or one it needs you to review, the profile form opens by itself. With no profile, it's titled **Add your profile**, and you can add a name and photo now or later in Settings. Tap **Save** to publish it, or **Not Now** to skip. If the step fails, tap **Try Again**. When it can't continue, **Cancel Sign-In** appears here too.
 
 **Relays.** Inbox relays receive invitations to new chats and groups. If White Noise can't find a usable relay list, it offers default relays or a search of a relay you have used with this profile. Searching only reads from that relay. Choosing **Replace With Default Relays** asks you to confirm first. If you already have an inbox relay list, the defaults replace it and relays you leave out stop receiving your invitations. You review the change before anything is published.
 
-**Chats on this device.** Each sign-in has its own chat history. Chats in another app or on another device stay there and don't appear here. When someone starts a new chat with you, it may arrive in either app. Tap **Continue** to accept this, or **Continue anyway** if White Noise found messaging keys from another app or couldn't check.
+**Chats on this device.** Each sign-in starts with its own chat history. Chats in another app or on another device stay there and don't appear here. When someone starts a new chat with you, it may arrive in either app. When you sign in, White Noise usually accepts this step for you and shows it only if something needs a look. Then tap **Continue**, or **Continue anyway** if White Noise found messaging keys from another app or couldn't check. After setup, you can [link this iPhone](#link-this-iphone) to another device where you're signed in to the same profile.
 
 Setup can stop at a few points:
 
@@ -52,6 +52,29 @@ Setup can stop at a few points:
 - **This sign-in can't continue:** tap **Cancel Sign-In**, then confirm. You sign in again afterwards; changes already published are kept.
 - **Your key is rejected:** check it for missing or extra characters.
 - **A scanned code holds something other than a private key:** tap **Try Again** and scan the right code.
+- **Another of your devices unlinked this one:** White Noise asks **Remove Unlinked Profile?** Removing it deletes this device's copy of that profile's chats. Tap **Remove and Sign In** to remove it and sign in again, then link this device anew. Tap **Cancel** to keep it.
+
+## Link this iPhone
+
+Linking brings chats to this iPhone from a device where you're already signed in to the same profile. Sign in on this iPhone with the profile's private key first. Both devices need an up-to-date version of White Noise.
+
+If White Noise sees that this profile was signed in on another device before this one, the chat list asks **Signed in on another device?** once after setup. Tap **Link This iPhone** to start, or **Not Now** to skip. To link later, open **Settings**, tap **Devices**, then tap **Link to Another Device**.
+
+1. On the **Link This Device** screen, tap **Start Linking** if it appears. Linking from the chat list starts right away.
+2. Open White Noise on your other device. It needs to be online. The request appears there and expires after 10 minutes.
+3. Check that both devices show the same seven emoji in the same order. Tap **They Match** only if they do.
+4. Confirm on your other device. Keep White Noise open on both devices while it adds this one.
+5. When **Device Linked** appears, you can enter a name under **Name This iPhone** and tap **Save Name**. Tap **Done**.
+
+If the emoji don't match, tap **They Don’t Match**. The devices aren't linked. If you didn't expect different emoji, someone else may have your private key. The same warning appears when the devices can't verify each other.
+
+If linking stops, the screen explains why, for example when it took too long or the other device needs an update. Tap **Try Again** with both devices open, or **Close**.
+
+Chats that are ready appear as your other device adds this one. Older chats that need an app update stay on your other device until everyone updates White Noise, then turn on automatically. Tap **Why Aren’t My Chats Here?** on an empty chat list, or **More info** on the **Missing older chats?** banner, to learn more.
+
+If you'd rather not link, you can start fresh. White Noise then stops asking about your earlier sign-ins, and only chats you're invited to from now on appear here. You can still link this device later. Open **Settings > Devices**, tap **No, Start Fresh** under **Sign-Ins to Review**, then confirm.
+
+On iPad, the same steps use **Link This iPad**. To approve a link on your other device, remove a device or review sign-ins, see [Devices](/docs/settings/ios#devices).
 
 ## Recover an unfinished setup
 
