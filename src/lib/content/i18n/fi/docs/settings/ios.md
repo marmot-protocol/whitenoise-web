@@ -30,7 +30,7 @@ Muut rivit on jaettu neljään ryhmään:
 
 Yhdistetty laite saa keskustelusi ja voi lukea ja lähettää viestejä nimissäsi. Yhdistä vain laite, jonka otat itse käyttöön ja joka on edessäsi. White Noise ei koskaan ota sinuun yhteyttä pyytääkseen yhdistämään laitteen tai vertaamaan emojeja, joten jos joku pyytää sinua tekemään jommankumman, kyse on huijauksesta.
 
-Avaa **Asetukset > Laitteet**. Ensimmäisenä on **Tämä laite**, sitten **Muut laitteesi**. Jokaisella rivillä näkyvät laitteen nimi, sovellus, milloin laite oli viimeksi aktiivinen ja mahdollinen tila, kuten **Passiivinen** tai ei nähty 30 päivään. Jos tätä laitetta ei ole vielä yhdistetty, näkymässä lukee, ettei tätä laitetta ole yhdistetty muihin laitteisiin.
+Avaa **Asetukset > Laitteet**. Ensimmäisenä on **Tämä laite**, sitten **Muut laitteesi**. Jokaisella rivillä näkyvät laitteen nimi, sovellus, milloin laite oli viimeksi aktiivinen ja mahdollinen tila, kuten **Passiivinen** tai **Ei nähty 30 päivään**. Jos tätä laitetta ei ole vielä yhdistetty, näkymässä lukee **Tätä laitetta ei ole yhdistetty muihin laitteisiin.**
 
 ### Yhdistä uusi laite
 
@@ -38,7 +38,7 @@ Molemmissa laitteissa on oltava White Noisen ajantasainen versio, ja niiden on o
 
 1. Asenna uuteen laitteeseen White Noise ja kirjaudu sisään tämän profiilin yksityisellä avaimella. Jos uuden laitteen ensimmäinen käyttöönotto on vielä kesken, se tarjoutuu yhdistämään heti; katso [Yhdistä tämä iPhone](/docs/get-started/install/ios#link-this-iphone) ja jatka vaiheesta 3.
 2. Avaa uudessa laitteessa **Asetukset > Laitteet**, napauta **Yhdistä toiseen laitteeseen** ja napauta sitten **Aloita yhdistäminen**. Pyyntö vanhenee 10 minuutin kuluttua.
-3. Napauta laitteessa, jossa keskustelusi ovat, keskusteluluettelon Laite haluaa yhdistää -banneria tai pyyntöä kohdassa **Yhdistämispyynnöt** näkymässä **Asetukset > Laitteet**.
+3. Napauta laitteessa, jossa keskustelusi ovat, keskusteluluettelon **Laite haluaa yhdistää** -banneria tai pyyntöä kohdassa **Yhdistämispyynnöt** näkymässä **Asetukset > Laitteet**.
 4. **Aloititko tämän itse?** pyytää vahvistamaan, että aloitit yhdistämisen itse ja että uusi laite on edessäsi. Jos molemmat pitävät paikkansa, napauta **Uusi laite on luonani**. Painike tulee käyttöön muutaman sekunnin kuluttua tai pidemmän odotuksen jälkeen, jos olet puhelussa.
 5. Napauta painiketta, joka näyttää emojit, ja tunnistaudu Face ID:llä, Touch ID:llä tai pääsykoodillasi.
 6. Tarkista, että molemmissa laitteissa näkyvät samat emojit samassa järjestyksessä. Napauta uudessa laitteessa **Ne täsmäävät**.
@@ -199,7 +199,7 @@ Agenttisi toimii omalla koneellasi tai palvelimellasi erillisenä Marmot-tilinä
 Molemmat toiminnot ovat pääasetusnäkymän alareunassa, ja ne koskevat aktiivista profiilia.
 
 - **Kirjaudu ulos** avaa valintaikkunan. Kun **Tyhjennä paikalliset tiedot** on pois päältä, profiilisi ja keskustelusi pysyvät tällä laitteella; napauta **Kirjaudu ulos**. Kun se on päällä, tämän profiilin keskustelut, media ja salainen avain poistetaan tältä laitteelta. Jos sinulla on yhdistettyjä laitteita, ne pysyvät niissä keskusteluissa, joissa ne ovat, ja viimeistelevät tämän laitteen poistamisen niistä, ja sinä poistut muista keskusteluista. Ilman yhdistettyjä laitteita poistut ryhmistäsi. Kirjoita profiilin nimi kenttään **Profiilin nimi** ja napauta sitten **Kirjaudu ulos ja poista tiedot**. Jos uloskirjautuminen epäonnistuu, valintaikkunassa lukee Uloskirjautuminen epäonnistui. Yritä uudelleen.
-- **Poista profiili** kirjaa sinut ulos ja poistaa pysyvästi tämän profiilin keskustelut, median, luonnokset, salaisen avaimen ja paikalliset asetukset tältä laitteelta. Poistut ryhmistäsi, eikä se vaikuta muihin profiileihisi. Kirjoita profiilin nimi kenttään **Profiilin nimi** ottaaksesi painikkeen käyttöön. Jos se epäonnistuu, näkymässä lukee Profiilia ei voitu pyyhkiä.
+- **Poista profiili** kirjaa sinut ulos ja poistaa pysyvästi tämän profiilin keskustelut, median, luonnokset, salaisen avaimen ja paikalliset asetukset tältä laitteelta. Jos sinulla on yhdistettyjä laitteita, ne pysyvät niissä keskusteluissa, joissa ne ovat, ja viimeistelevät tämän laitteen poistamisen niistä, ja sinä poistut muista keskusteluista. Ilman yhdistettyjä laitteita poistut ryhmistäsi. Muihin profiileihisi tämä ei vaikuta. Kirjoita profiilin nimi kenttään **Profiilin nimi** ottaaksesi painikkeen käyttöön. Jos se epäonnistuu, näkymässä lukee Profiilia ei voitu pyyhkiä.
 
 Muiden ihmisten tai itsenäisten releiden hallussa olevat viestien ja profiilitietojen kopiot voivat säilyä. Pidä White Noise auki, kunnes siivous on valmis. Keskusteluista poistuminen voi kestää jopa minuutin; jos sinulla on yhdistettyjä laitteita, muut laitteesi viimeistelevät tämän laitteen poistamisen noin 30 sekunnissa. Tarkista **Siivouksen tiedot**, jos jotakin siivousta ei voitu suorittaa loppuun. Siinä voidaan myös kertoa, ettei muihin laitteisiisi saatu yhteyttä, jolloin niiden luettelossa saattaa yhä näkyä tämä laite, kunnes poistat sen jollakin niistä. Jos muita profiileja on kirjautuneena, valitse yksi jatkaaksesi; muuten käytä **Kirjaudu sisään**. Tallennettu profiili kohdassa **Valmis kirjautumaan** tarvitsee yhä yksityisen avaimensa.
 
@@ -213,7 +213,7 @@ Lue [Henkilöllisyys ja avaimet](/docs/settings/identity) ennen kuin käytät ku
 | Enter-näppäin | Return lisää uuden rivin | Enter-näppäimen toiminnan valinta, ja Shift+Enter lisää aina uuden rivin |
 | Sanelu | Pidä viestikenttää painettuna iOS 26+:ssa; kytkin ja mallin tila Ulkoasussa | Erilliset sanelun asetukset |
 | Mukautetut emojit ja tarrat | Kirjoituskentän **+**-valikko, emojisarjoilla ja tarrapaketeilla | Erilliset hallintalaitteet ja asetukset |
-| Kansiot, ääneen lukeminen ja kääntäminen | Ei vastaavia iOS-asetuksia | Erilliset asetusnäkymät |
+| Kansiot, ääneen lukeminen ja kääntäminen | **Lue ääneen** on viestin toiminnoissa (ei erillistä asetusnäkymää); ei kansio- tai käännösasetuksia | Erilliset asetusnäkymät |
 | Näytön yksityisyys | Piilota arkaluonteinen sisältö, ja kuvakaappaukset toimivat edelleen | Näytön suojaus estää kuvakaappaukset |
 | Sovelluslukitus | Face ID/Touch ID/pääsykoodi, ja Automaattinen lukitus -viive | Laitteen näytön lukitus ja Automaattinen lukitus |
 | Tietojen poistaminen | Kirjaudu ulos (valinnaisella Tyhjennä paikalliset tiedot) ja Poista profiili Asetuksissa, Tyhjennä sovelluksen tiedot kohdassa Yksityisyys ja suojaus | Kirjaudu ulos sekä Kirjaudu ulos ja tyhjennä Profiilin avaimissa |

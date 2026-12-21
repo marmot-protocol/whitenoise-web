@@ -25,7 +25,7 @@ Cada linha oferece **Desativado** (toque para carregar manualmente), **Contacts*
 
 ## Modo de Isolamento
 
-Quando o Modo de Isolamento do iOS está ativado, o White Noise define o padrão das quatro linhas como **Desativado** e mostra acima delas o aviso Lockdown Mode Is On (Modo de Isolamento ativado). As linhas que você não alterou passam a carregar imagens, anexos, pré-visualizações de links e GIFs só quando você toca neles. Sem o Modo de Isolamento, o padrão é **Accepted Chats**.
+Quando o Modo de Isolamento do iOS está ativado, o White Noise define o padrão das quatro linhas como **Desativado** e mostra acima delas o aviso **Lockdown Mode Is On** (Modo de Isolamento ativado). As linhas que você não alterou passam a carregar imagens, anexos, pré-visualizações de links e GIFs só quando você toca neles. Sem o Modo de Isolamento, o padrão é **Accepted Chats**.
 
 Uma linha que você mesmo definiu mantém sua escolha com o Modo de Isolamento ativado ou desativado, então ativar o Modo de Isolamento não desfaz uma escolha que você fez antes. Enquanto o Modo de Isolamento estiver ativado, o botão de restaurar diz **Reset to Lockdown Mode Defaults** (restaurar os padrões do Modo de Isolamento). **Data & Storage** também informa que os downloads automáticos ficam desativados por padrão enquanto o Modo de Isolamento estiver ativado.
 

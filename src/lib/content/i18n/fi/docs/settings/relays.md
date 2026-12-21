@@ -58,7 +58,7 @@ Poista rele pyyhkäisemällä sitä vasemmalle ja poistamalla se tai napauttamal
 
 **Julkaistut relelistat** sisältää laajennettavat **NIP-65**- ja **Saapuvien viestien releet** -rivit, joilla näkyvät kussakin listassa julkaistut releet ja lukumäärä. Alatunnisteessa lukee **Kaikki relelistat on julkaistu.**, tai siinä nimetään puuttuvat listat ja pyydetään lisäämään rele niiden julkaisemiseksi. Jos näkymä ei lataudu, napauta **Yritä uudelleen**.
 
-Kun kirjaudut sisään, White Noise tarkistaa tämän profiilin relelistat ja voi ehdottaa muutoksia ennen kuin jatkat. Poistettavaksi ehdotetun releen kohdalla voi näkyä syy: Tämä rele on maksullinen., Tämä rele vaatii kirjautumista, jota White Noise ei pysty sille antamaan. tai Tämä rele ei ole enää toiminnassa. Jos tarkistus jäi kesken, ehdotuksen tallentaminen kysyy **Tallennetaanko ilman täyttä tarkistusta?**. **Tallenna silti** julkaisee muutoksen, ja siihen sisältyvät toimimattomat releet voivat estää muita löytämästä sinua tai tavoittamasta saapuvien viestien laatikkoasi. Jos rele rajoittaa tarkistusta, odota hetki ja yritä uudelleen.
+Kun kirjaudut sisään, White Noise tarkistaa tämän profiilin relelistat ja voi ehdottaa muutoksia ennen kuin jatkat. Poistettavaksi ehdotetun releen kohdalla voi näkyä syy, kuten ”Tämä rele on maksullinen.”, ”Tämä rele vaatii kirjautumista, jota White Noise ei pysty sille antamaan.” tai ”Tämä rele ei ole enää toiminnassa.” Jos tarkistus jäi kesken, ehdotuksen tallentaminen kysyy **Tallennetaanko ilman täyttä tarkistusta?**. **Tallenna silti** julkaisee muutoksen, ja siihen sisältyvät toimimattomat releet voivat estää muita löytämästä sinua tai tavoittamasta saapuvien viestien laatikkoasi. Jos rele rajoittaa tarkistusta, odota hetki ja yritä uudelleen.
 
 ## Kutsuavaimet
 

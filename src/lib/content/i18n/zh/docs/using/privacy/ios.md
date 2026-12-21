@@ -25,7 +25,7 @@
 
 ## 锁定模式
 
-开启 iOS 锁定模式时，White Noise 会将四项设置的默认选项设为 **关闭**，并在上方显示 Lockdown Mode Is On 提示。你没有更改过的设置会在你点按时才加载图片、附件、链接预览和 GIF。关闭锁定模式时，默认选项是 **Accepted Chats**。
+开启 iOS 锁定模式时，White Noise 会将四项设置的默认选项设为 **关闭**，并在上方显示 **Lockdown Mode Is On** 提示。你没有更改过的设置会在你点按时才加载图片、附件、链接预览和 GIF。关闭锁定模式时，默认选项是 **Accepted Chats**。
 
 无论锁定模式开启还是关闭，你更改过的设置都会保留。锁定模式开启时，重置按钮显示 **Reset to Lockdown Mode Defaults**（恢复锁定模式默认设置）。**Data & Storage** 也会提示你，锁定模式开启期间，自动下载默认关闭。
 

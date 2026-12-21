@@ -70,7 +70,7 @@ Vastaanotetuissa tarroissa voi näkyä **Lataa tarra napauttamalla** tai **Yrit�
 
 ## Jaa profiili
 
-Napauta **+** ja sitten **User** (Käyttäjä). Valitse joku kohdassa **Henkilöt** tai hae kentällä **Name, npub, or NIP-05** (nimi, npub tai NIP-05). **Henkilön valitseminen lähettää hänen profiilikorttinsa heti.** Kortissa on hänen julkinen profiilinimensä ja `npub`-avaimensa; yksityisesti asettamiasi lempinimiä ei sisällytetä. Avaa profiili napauttamalla profiilikorttia keskustelussa.
+**Henkilön valitseminen lähettää hänen profiilikorttinsa heti.** Napauta **+** ja sitten **User** (Käyttäjä). Valitse joku kohdassa **Henkilöt** tai hae kentällä **Name, npub, or NIP-05** (nimi, npub tai NIP-05). Kortissa on hänen julkinen profiilinimensä ja `npub`-avaimensa; yksityisesti asettamiasi lempinimiä ei sisällytetä. Avaa profiili napauttamalla profiilikorttia keskustelussa.
 
 Jonkun lähettämä yhteystietokortti (vCard) näyttää yhteystiedon nimen ja tiedot viestissä. Napauttamalla sitä näet sen sisältämät puhelinnumerot ja sähköpostiosoitteet. Jos haluat jakaa yhteystiedon puhelimestasi, napauta **+**, sitten **Yhteystieto**, ja valitse yhteystieto. Sen kortti lisätään luonnokseesi, kunnes lähetät sen.
 

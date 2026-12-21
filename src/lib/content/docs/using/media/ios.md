@@ -53,7 +53,7 @@ To retry an unsent message, tap its delivery warning and choose **Try Again** fr
 
 ## Browse shared media
 
-Open the conversation details and, under **Shared in Chat**, choose **Photos & Videos**, **Links** or **Documents**. The **Shared Media** screen has **Media**, **Voice**, **Files** and **Links** views. Open an item to view or play it. Use **Refresh**, **Retry** after a loading error, or **Load more** when more items are available.
+Open the conversation details and, under **Shared in Chat**, open **Shared Media** or tap **View Shared Media**. The **Shared Media** screen has **Media**, **Voice**, **Files** and **Links** views. Open an item to view or play it. Use **Refresh**, **Retry** after a loading error, or **Load more** when more items are available.
 
 ## Manage a single download
 
@@ -71,7 +71,7 @@ The **Data Usage** screen is now called **Data & Storage**. Open **Settings**, t
 
 - **Chat Attachments**: choose whose media downloads automatically. **Off** downloads nothing automatically. **Contacts** covers people you follow and accepted 1-on-1 chats. **Accepted Chats**, the default, adds all accepted chats and groups. Media from anyone else downloads when you tap it.
 - **Auto-Download**: choose **Never**, **Wi-Fi Only** or **Wi-Fi and Cellular** separately for **Photos**, **Audio**, **Videos** and **Files**. Wi-Fi Only excludes personal hotspots and Low Data Mode. **Reset Auto-Download Settings** appears when your choices differ from the defaults.
-- **Sent Media Quality**: choose **Standard** or **High** for **Photos and Voice Notes**. Identifying photo metadata, including location, is removed at both levels. Videos are sent at their original quality, with their location, device and date metadata removed.
+- **Sent Media Quality**: choose **Standard** or **High** for **Photos and Voice Notes**. Identifying photo metadata, including location, is removed at both levels. Videos are sent at their original quality, with their location, device and date metadata removed before sending, even though this screen says videos are sent unchanged.
 - **Manage Storage**: see [Manage storage](#manage-storage).
 
 Media in invitations you haven't accepted always waits for a tap. While iOS Lockdown Mode is on, automatic downloads start out **Off**; see [Lockdown Mode](/docs/using/privacy/ios#lockdown-mode).

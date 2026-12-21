@@ -70,7 +70,7 @@ Empfangene Sticker zeigen möglicherweise **Zum Laden des Stickers tippen** oder
 
 ## Ein Profil teilen
 
-Tippe auf **+** und dann auf **User** (Person). Wähle unter **Personen** jemanden aus, oder suche mit **Name, npub, or NIP-05** (Name, npub oder NIP-05). **Wenn du eine Person auswählst, wird ihre Profilkarte sofort gesendet.** Die Karte enthält ihren öffentlichen Profilnamen und ihren `npub`; Spitznamen, die du privat vergeben hast, sind nicht enthalten. Tippe in einem Chat auf eine Profilkarte, um dieses Profil zu öffnen.
+**Wenn du eine Person auswählst, wird ihre Profilkarte sofort gesendet.** Tippe auf **+** und dann auf **User** (Person). Wähle unter **Personen** jemanden aus, oder suche mit **Name, npub, or NIP-05** (Name, npub oder NIP-05). Die Karte enthält ihren öffentlichen Profilnamen und ihren `npub`; Spitznamen, die du privat vergeben hast, sind nicht enthalten. Tippe in einem Chat auf eine Profilkarte, um dieses Profil zu öffnen.
 
 Eine Kontaktkarte (vCard), die dir jemand sendet, zeigt den Namen und die Angaben des Kontakts in der Nachricht. Tippe darauf, um die enthaltenen Telefonnummern und E-Mail-Adressen zu sehen. Um einen Kontakt aus deinem Telefon zu teilen, tippe auf **+**, dann auf **Kontakt**, und wähle den Kontakt aus. Seine Karte wird deinem Entwurf hinzugefügt, bis du sendest.
 

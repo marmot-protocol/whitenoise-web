@@ -53,7 +53,7 @@ Para tentar reenviar uma mensagem que não foi enviada, toque no aviso de entreg
 
 ## Navegar pela mídia compartilhada
 
-Abra os detalhes da conversa e, em **Compartilhado na conversa**, escolha **Fotos e vídeos**, **Links** ou **Documentos**. A tela **Mídia compartilhada** tem as visualizações **Mídia**, **Voz**, **Arquivos** e **Links**. Abra um item para vê-lo ou reproduzi-lo. Use **Atualizar**, **Tentar novamente** após um erro de carregamento, ou **Carregar mais** quando houver mais itens disponíveis.
+Abra os detalhes da conversa e, em **Compartilhado na conversa**, abra **Mídia compartilhada** ou toque em **Ver mídia compartilhada**. A tela **Mídia compartilhada** tem as visualizações **Mídia**, **Voz**, **Arquivos** e **Links**. Abra um item para vê-lo ou reproduzi-lo. Use **Atualizar**, **Tentar novamente** após um erro de carregamento, ou **Carregar mais** quando houver mais itens disponíveis.
 
 ## Gerenciar um único download
 
@@ -71,7 +71,7 @@ A tela **Uso de dados** agora se chama **Data & Storage** (dados e armazenamento
 
 - **Chat Attachments** (anexos nas conversas): escolha as pessoas cuja mídia é baixada automaticamente. **Desativado** impede downloads automáticos. **Contacts** (contatos) inclui as pessoas que você segue e as conversas individuais aceitas. **Accepted Chats** (conversas aceitas), a opção padrão, inclui também todas as conversas e grupos aceitos. A mídia das demais pessoas só é baixada quando você toca nela.
 - **Download automático**: escolha entre **Nunca**, **Somente Wi-Fi** ou **Wi-Fi e dados móveis** separadamente para **Fotos**, **Áudio**, **Vídeos** e **Arquivos**. Somente Wi-Fi exclui pontos de acesso pessoais e o Modo de Dados Reduzidos. **Redefinir as configurações de download automático** aparece quando suas escolhas diferem dos padrões.
-- **Qualidade da mídia enviada**: escolha **Padrão** ou **Alta** para **Fotos e mensagens de voz**. Metadados que podem identificar você, como a localização, são removidos das fotos nos dois níveis. Vídeos são enviados com a qualidade original e sem metadados de localização, dispositivo ou data.
+- **Qualidade da mídia enviada**: escolha **Padrão** ou **Alta** para **Fotos e mensagens de voz**. Metadados que podem identificar você, como a localização, são removidos das fotos nos dois níveis. Vídeos são enviados com a qualidade original, com os metadados de localização, dispositivo e data removidos antes do envio, mesmo que esta tela diga que os vídeos são enviados sem alterações.
 - **Gerenciar armazenamento**: veja [Gerenciar armazenamento](#manage-storage).
 
 A mídia de convites que você ainda não aceitou sempre aguarda um toque. Enquanto o Modo de Isolamento do iOS estiver ativo, os downloads automáticos começam em **Desativado**. Veja [Modo de Isolamento](/docs/using/privacy/ios#lockdown-mode).

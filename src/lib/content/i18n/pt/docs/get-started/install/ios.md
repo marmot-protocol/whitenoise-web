@@ -72,7 +72,7 @@ Se a vinculação parar, a tela explica o motivo, por exemplo quando ela demorou
 
 As conversas que estiverem prontas aparecem à medida que seu outro dispositivo adiciona este. As conversas mais antigas que precisam de uma atualização ficam no outro dispositivo até todos atualizarem o White Noise. Depois, são ativadas automaticamente. Toque em **Por que minhas conversas não estão aqui?** em uma lista de conversas vazia, ou em **Mais informações** no aviso **Faltando conversas antigas?**, para saber mais.
 
-Se preferir não vincular, você pode começar do zero. Nesse caso, o White Noise deixa de perguntar sobre seus logins anteriores, e só as conversas para as quais você for convidado daqui em diante aparecem aqui. Você ainda pode vincular este dispositivo mais tarde. Abra **Configurações** → **Dispositivos**, toque em **Não, começar do zero** em **Logins para revisar** e confirme.
+Se preferir não vincular, você pode começar do zero. Nesse caso, o White Noise deixa de perguntar sobre seus logins anteriores, e só as conversas para as quais você for convidado daqui em diante aparecem aqui. Você ainda pode vincular este dispositivo mais tarde. Abra **Configurações > Dispositivos**, toque em **Não, começar do zero** em **Logins para revisar** e confirme.
 
 No iPad, as mesmas etapas usam **Vincular este iPad**. Para aprovar uma vinculação no seu outro dispositivo, remover um dispositivo ou revisar logins, veja [Dispositivos](/docs/settings/ios#devices).
 

@@ -72,7 +72,7 @@ Si l’association s’interrompt, l’écran en explique la raison, par exemple
 
 Les discussions prêtes apparaissent à mesure que votre autre appareil ajoute celui-ci. Les discussions plus anciennes qui nécessitent une mise à jour restent sur votre autre appareil jusqu’à ce que tout le monde ait mis à jour White Noise, puis s’activent automatiquement. Touchez **Pourquoi mes discussions ne sont-elles pas ici ?** sur une liste de discussions vide, ou **Plus d’infos** sur la bannière **Des discussions anciennes manquent ?**, pour en savoir plus.
 
-Si vous préférez ne pas associer cet appareil, vous pouvez repartir de zéro. White Noise cesse alors de vous interroger sur vos connexions précédentes, et seules les discussions auxquelles vous êtes invité à partir de maintenant apparaissent ici. Vous pouvez toujours associer cet appareil plus tard. Ouvrez **Paramètres** → **Appareils**, touchez **Non, repartir de zéro** sous **Connexions à examiner**, puis confirmez.
+Si vous préférez ne pas associer cet appareil, vous pouvez repartir de zéro. White Noise cesse alors de vous interroger sur vos connexions précédentes, et seules les discussions auxquelles vous êtes invité à partir de maintenant apparaissent ici. Vous pouvez toujours associer cet appareil plus tard. Ouvrez **Paramètres > Appareils**, touchez **Non, repartir de zéro** sous **Connexions à examiner**, puis confirmez.
 
 Sur iPad, les mêmes étapes utilisent **Associer cet iPad**. Pour approuver une association sur votre autre appareil, retirer un appareil ou examiner les connexions, voir [Appareils](/docs/settings/ios#devices).
 

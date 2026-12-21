@@ -72,7 +72,7 @@ Wenn das Verknüpfen abbricht, erklärt der Bildschirm den Grund, zum Beispiel w
 
 Chats, die bereit sind, erscheinen, während dein anderes Gerät dieses hinzufügt. Ältere Chats, die ein App-Update brauchen, bleiben auf deinem anderen Gerät, bis alle White Noise aktualisiert haben, und werden dann automatisch aktiviert. Tippe bei einer leeren Chatliste auf **Warum sind meine Chats nicht hier?** oder im Banner **Fehlen ältere Chats?** auf **Mehr Infos**, um mehr zu erfahren.
 
-Wenn du lieber nicht verknüpfen möchtest, kannst du neu beginnen. White Noise fragt dann nicht mehr nach deinen früheren Anmeldungen, und hier erscheinen nur Chats, zu denen du ab jetzt eingeladen wirst. Du kannst dieses Gerät trotzdem später verknüpfen. Öffne **Einstellungen** → **Geräte**, tippe unter **Zu prüfende Anmeldungen** auf **Nein, neu beginnen** und bestätige dann.
+Wenn du lieber nicht verknüpfen möchtest, kannst du neu beginnen. White Noise fragt dann nicht mehr nach deinen früheren Anmeldungen, und hier erscheinen nur Chats, zu denen du ab jetzt eingeladen wirst. Du kannst dieses Gerät trotzdem später verknüpfen. Öffne **Einstellungen > Geräte**, tippe unter **Zu prüfende Anmeldungen** auf **Nein, neu beginnen** und bestätige dann.
 
 Auf dem iPad verwenden dieselben Schritte **Dieses iPad verknüpfen**. Wie du eine Verknüpfung auf deinem anderen Gerät bestätigst, ein Gerät entfernst oder Anmeldungen prüfst, steht unter [Geräte](/docs/settings/ios#devices).
 

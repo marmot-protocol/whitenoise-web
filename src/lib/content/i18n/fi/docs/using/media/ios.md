@@ -53,7 +53,7 @@ Voit yrittää lähettää lähettämättä jääneen viestin uudelleen napautta
 
 ## Selaa jaettua mediaa
 
-Avaa keskustelun tiedot ja valitse kohdasta **Jaettu keskustelussa** jokin vaihtoehdoista **Kuvat ja videot**, **Linkit** tai **Dokumentit**. **Jaettu media** -näkymässä on näkymät **Media**, **Ääni**, **Tiedostot** ja **Linkit**. Avaa kohde katsoaksesi tai toistaaksesi sen. Käytä toimintoa **Päivitä**, latausvirheen jälkeen **Yritä uudelleen** tai **Lataa lisää**, kun kohteita on saatavilla enemmän.
+Avaa keskustelun tiedot ja avaa kohdan **Jaettu keskustelussa** alla **Jaettu media** tai napauta **Näytä jaettu media**. **Jaettu media** -näkymässä on näkymät **Media**, **Ääni**, **Tiedostot** ja **Linkit**. Avaa kohde katsoaksesi tai toistaaksesi sen. Käytä toimintoa **Päivitä**, latausvirheen jälkeen **Yritä uudelleen** tai **Lataa lisää**, kun kohteita on saatavilla enemmän.
 
 ## Hallitse yksittäistä latausta
 
@@ -71,7 +71,7 @@ Jos White Noise näyttää **Tallennustila ei riitä**, vapauta tilaa tältä la
 
 - **Chat Attachments** (keskustelujen liitteet): valitse, keneltä media ladataan automaattisesti. **Pois** ei lataa mitään automaattisesti. **Contacts** (yhteystiedot) kattaa seuraamasi ihmiset ja hyväksytyt kahdenkeskiset keskustelut. **Accepted Chats** (hyväksytyt keskustelut) on oletus, ja se lisää mukaan kaikki hyväksytyt keskustelut ja ryhmät. Muiden lähettämä media latautuu, kun napautat sitä.
 - **Automaattinen lataus**: valitse erikseen **Kuvat**, **Ääni**, **Videot** ja **Tiedostot** -kohdille **Ei koskaan**, **Vain Wi-Fi** tai **Wi-Fi ja mobiilidata**. Vain Wi-Fi -valinta ei lataa liitteitä automaattisesti jaetun nettiyhteyden kautta eikä vähäisen datan tilassa. **Nollaa automaattisen latauksen asetukset** näkyy, kun valintasi poikkeavat oletuksista.
-- **Lähetetyn median laatu**: valitse **Normaali** tai **Korkea** kohdalle **Kuvat ja ääniviestit**. Tunnistettavat kuvien metatiedot, myös sijainti, poistetaan molemmilla tasoilla. Videot lähetetään alkuperäisessä laadussa, ja niistä poistetaan sijaintia, laitetta ja päivämäärää koskevat metatiedot.
+- **Lähetetyn median laatu**: valitse **Normaali** tai **Korkea** kohdalle **Kuvat ja ääniviestit**. Tunnistettavat kuvien metatiedot, myös sijainti, poistetaan molemmilla tasoilla. Videot lähetetään alkuperäisessä laadussa, ja niistä poistetaan sijaintia, laitetta ja päivämäärää koskevat metatiedot ennen lähettämistä, vaikka tässä näkymässä lukee, että videot lähetetään muuttamattomina.
 - **Hallitse tallennustilaa**: katso [Hallitse tallennustilaa](#manage-storage).
 
 Hyväksymättömien kutsujen media odottaa aina napautusta. Kun iOS:n lukitustila on päällä, automaattiset lataukset ovat aluksi **Pois**; katso [Lukitustila](/docs/using/privacy/ios#lockdown-mode).

@@ -53,7 +53,7 @@ Per riprovare un messaggio non inviato, tocca il suo avviso di consegna e scegli
 
 ## Sfogliare i contenuti condivisi
 
-Apri i dettagli della conversazione e, sotto **Condivisi nella chat**, scegli **Foto e video**, **Link** o **Documenti**. La schermata **Media condivisi** ha le viste **Media**, **Vocali**, **File** e **Link**. Apri un elemento per vederlo o riprodurlo. Usa **Aggiorna**, **Riprova** dopo un errore di caricamento, oppure **Carica altro** quando sono disponibili altri elementi.
+Apri i dettagli della conversazione e, sotto **Condivisi nella chat**, apri **Media condivisi** oppure tocca **Vedi media condivisi**. La schermata **Media condivisi** ha le viste **Media**, **Vocali**, **File** e **Link**. Apri un elemento per vederlo o riprodurlo. Usa **Aggiorna**, **Riprova** dopo un errore di caricamento, oppure **Carica altro** quando sono disponibili altri elementi.
 
 ## Gestire un singolo download
 
@@ -71,7 +71,7 @@ La schermata **Utilizzo dati** ora si chiama **Data & Storage** (dati e archivia
 
 - **Chat Attachments** (allegati delle chat): scegli le persone i cui contenuti multimediali si scaricano automaticamente. **Disattivato** non scarica nulla automaticamente. **Contacts** (contatti) comprende le persone che segui e le chat dirette accettate. **Accepted Chats** (chat accettate), il valore predefinito, aggiunge tutte le chat e i gruppi accettati. I contenuti di chiunque altro si scaricano quando li tocchi.
 - **Download automatico**: scegli **Mai**, **Solo Wi-Fi** o **Wi-Fi e cellulare** separatamente per **Foto**, **Audio**, **Video** e **File**. Solo Wi-Fi esclude gli hotspot personali e la modalità Dati ridotti. **Ripristina le impostazioni di download automatico** compare quando le tue scelte differiscono da quelle predefinite.
-- **Qualità dei media inviati**: scegli **Standard** o **Alta** per **Foto e messaggi vocali**. I metadati identificativi delle foto, compresa la posizione, vengono rimossi a entrambi i livelli. I video vengono inviati alla qualità originale, senza i metadati di posizione, dispositivo e data.
+- **Qualità dei media inviati**: scegli **Standard** o **Alta** per **Foto e messaggi vocali**. I metadati identificativi delle foto, compresa la posizione, vengono rimossi a entrambi i livelli. I video vengono inviati alla qualità originale, con i metadati di posizione, dispositivo e data rimossi prima dell'invio, anche se questa schermata dice che i video vengono inviati invariati.
 - **Gestisci spazio**: vedi [Gestire lo spazio](#manage-storage).
 
 I contenuti negli inviti che non hai accettato aspettano sempre un tocco. Mentre la modalità di isolamento (Lockdown Mode) di iOS è attiva, i download automatici partono da **Disattivato**; vedi [Modalità di isolamento](/docs/using/privacy/ios#lockdown-mode).

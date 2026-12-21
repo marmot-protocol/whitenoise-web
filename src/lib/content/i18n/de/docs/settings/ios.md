@@ -30,7 +30,7 @@ Die übrigen Zeilen sind in vier Gruppen angeordnet:
 
 Ein verknüpftes Gerät bekommt deine Chats und kann in deinem Namen Nachrichten lesen und senden. Verknüpfe nur ein Gerät, das du selbst einrichtest und vor dir hast. White Noise kontaktiert dich nie, um dich zu bitten, ein Gerät zu verknüpfen oder Emojis zu vergleichen. Wenn dich also jemand um eines davon bittet, ist es Betrug.
 
-Öffne **Einstellungen > Geräte**. **Dieses Gerät** steht ganz oben, danach **Deine anderen Geräte**. Jede Zeile zeigt den Gerätenamen, die App, wann das Gerät zuletzt aktiv war, und einen eventuellen Status wie **Inaktiv** oder „Seit 30 Tagen nicht gesehen“. Wenn dieses Gerät noch nicht verknüpft ist, steht auf dem Bildschirm „Dieses Gerät ist mit keinen anderen Geräten verknüpft.“
+Öffne **Einstellungen > Geräte**. **Dieses Gerät** steht ganz oben, danach **Deine anderen Geräte**. Jede Zeile zeigt den Gerätenamen, die App, wann das Gerät zuletzt aktiv war, und einen eventuellen Status wie **Inaktiv** oder **Seit 30 Tagen nicht gesehen**. Wenn dieses Gerät noch nicht verknüpft ist, steht auf dem Bildschirm **Dieses Gerät ist mit keinen anderen Geräten verknüpft.**
 
 ### Neues Gerät verknüpfen
 
@@ -38,7 +38,7 @@ Beide Geräte brauchen eine aktuelle Version von White Noise und müssen online 
 
 1. Installiere White Noise auf dem neuen Gerät und melde dich mit dem privaten Schlüssel dieses Profils an. Wenn sich das neue Gerät noch in der Ersteinrichtung befindet, bietet es das Verknüpfen sofort an; siehe [Dieses iPhone verknüpfen](/docs/get-started/install/ios#link-this-iphone), und mach bei Schritt 3 weiter.
 2. Öffne auf dem neuen Gerät **Einstellungen > Geräte**, tippe auf **Mit anderem Gerät verknüpfen** und dann auf **Verknüpfung starten**. Die Anfrage läuft nach 10 Minuten ab.
-3. Tippe auf dem Gerät mit deinen Chats auf das Banner „Ein Gerät möchte sich verknüpfen“ in der Chatliste oder auf die Anfrage unter **Verknüpfungsanfragen** in **Einstellungen > Geräte**.
+3. Tippe auf dem Gerät mit deinen Chats auf das Banner **Ein Gerät möchte sich verknüpfen** in der Chatliste oder auf die Anfrage unter **Verknüpfungsanfragen** in **Einstellungen > Geräte**.
 4. **Hast du das gestartet?** bittet dich zu bestätigen, dass du die Verknüpfung gestartet hast und das neue Gerät vor dir liegt. Wenn beides zutrifft, tippe auf **Das neue Gerät ist bei mir**. Diese Schaltfläche wird nach ein paar Sekunden verfügbar, während eines Telefonats erst nach längerer Wartezeit.
 5. Tippe auf die Schaltfläche zum Anzeigen der Emojis und authentifiziere dich mit Face ID, Touch ID oder deinem Code.
 6. Prüfe, ob beide Geräte dieselben Emojis in derselben Reihenfolge zeigen. Tippe auf dem neuen Gerät auf **Stimmen überein**.
@@ -199,7 +199,7 @@ Dein Agent läuft auf deiner eigenen Maschine oder deinem eigenen Server als sep
 Beide Aktionen stehen unten auf dem Hauptbildschirm der Einstellungen und gelten für das aktive Profil.
 
 - **Abmelden** öffnet ein Blatt. Wenn **Lokale Daten löschen** aus ist, bleiben dein Profil und deine Chats auf diesem Gerät; tippe auf **Abmelden**. Wenn es an ist, werden die Chats, Medien und der geheime Schlüssel dieses Profils von diesem Gerät gelöscht. Wenn du verknüpfte Geräte hast, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab; alle anderen Chats verlässt du. Ohne verknüpfte Geräte verlässt du deine Gruppen. Gib den Profilnamen unter **Profilname** ein und tippe dann auf **Abmelden und Daten löschen**. Wenn das Abmelden fehlschlägt, zeigt das Blatt „Die Abmeldung ist fehlgeschlagen. Versuche es erneut.“
-- **Profil löschen** meldet dich ab und entfernt die Chats, Medien, Entwürfe, den geheimen Schlüssel und die lokalen Einstellungen dieses Profils dauerhaft von diesem Gerät. Du verlässt deine Gruppen, und deine anderen Profile bleiben unberührt. Gib den Profilnamen unter **Profilname** ein, um die Schaltfläche zu aktivieren. Wenn es fehlschlägt, zeigt der Bildschirm „Profil konnte nicht gelöscht werden“.
+- **Profil löschen** meldet dich ab und entfernt die Chats, Medien, Entwürfe, den geheimen Schlüssel und die lokalen Einstellungen dieses Profils dauerhaft von diesem Gerät. Wenn du verknüpfte Geräte hast, behalten sie die Chats, in denen sie sind, und schließen das Entfernen dieses Geräts daraus ab; alle anderen Chats verlässt du. Ohne verknüpfte Geräte verlässt du deine Gruppen. Deine anderen Profile bleiben unberührt. Gib den Profilnamen unter **Profilname** ein, um die Schaltfläche zu aktivieren. Wenn es fehlschlägt, zeigt der Bildschirm „Profil konnte nicht gelöscht werden“.
 
 Kopien von Nachrichten und Profilinformationen, die bei anderen Personen oder auf unabhängigen Relays liegen, können erhalten bleiben. Lass White Noise geöffnet, bis die Bereinigung fertig ist. Das Verlassen von Chats kann bis zu einer Minute dauern; mit verknüpften Geräten schließen deine anderen Geräte das Entfernen dieses Geräts in etwa 30 Sekunden ab. Prüfe **Bereinigungsdetails**, wenn ein Teil der Bereinigung nicht abgeschlossen werden konnte. Dort kann auch stehen, dass deine anderen Geräte nicht erreichbar waren; dann führen sie dieses Gerät möglicherweise weiter auf, bis du es auf einem von ihnen entfernst. Wenn andere Profile angemeldet sind, wähle eines zum Fortfahren; nutze sonst **Anmelden**. Ein gespeichertes Profil unter **Bereit zum Anmelden** braucht weiterhin seinen privaten Schlüssel.
 
@@ -213,7 +213,7 @@ Lies [Identität und Schlüssel](/docs/settings/identity), bevor du eine von bei
 | Eingabetaste | Die Eingabetaste fügt eine neue Zeile ein | Auswahl bei Verhalten der Eingabetaste, und Umschalt+Eingabe fügt immer eine neue Zeile ein |
 | Diktat | Halte ab iOS 26 das Nachrichtenfeld gedrückt; Schalter und Modellstatus in der Darstellung | Separate Diktateinstellungen |
 | Eigene Emoji und Sticker | **+**-Menü im Nachrichtenfeld, mit Emoji-Sets und Sticker-Paketen | Separate Steuerungen und Einstellungen |
-| Ordner, Vorlesen und Übersetzen | Keine entsprechenden iOS-Einstellungen | Separate Einstellungsbildschirme |
+| Ordner, Vorlesen und Übersetzen | **Vorlesen** befindet sich in den Nachrichtenaktionen (kein eigener Einstellungsbildschirm); keine Ordner- oder Übersetzungseinstellungen | Separate Einstellungsbildschirme |
 | Bildschirmprivatsphäre | Vertrauliche Inhalte ausblenden, und Screenshots funktionieren weiterhin | Bildschirmsicherheit blockiert Screenshots |
 | App-Sperre | Face ID/Touch ID/Code, mit Verzögerung über Automatische Sperre | Bildschirmsperre des Geräts, mit Automatisch sperren |
 | Daten entfernen | Abmelden (mit optionalem Lokale Daten löschen) und Profil löschen in den Einstellungen, App-Daten löschen in Datenschutz & Sicherheit | Abmelden und Abmelden & löschen in den Profilschlüsseln |

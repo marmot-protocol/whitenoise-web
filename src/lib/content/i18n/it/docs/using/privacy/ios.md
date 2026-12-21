@@ -25,7 +25,7 @@ Ogni riga offre **Disattivato** (tocca per caricare manualmente), **Contacts** (
 
 ## Modalità di isolamento
 
-Quando la modalità di isolamento (Lockdown Mode) di iOS è attiva, White Noise imposta su **Disattivato** il valore predefinito di tutte e quattro le righe e mostra sopra di esse un banner Lockdown Mode Is On (la modalità di isolamento è attiva). Le righe che non hai modificato caricano allora immagini, allegati, anteprime dei link e GIF solo quando le tocchi. Senza la modalità di isolamento, il valore predefinito è **Accepted Chats**.
+Quando la modalità di isolamento (Lockdown Mode) di iOS è attiva, White Noise imposta su **Disattivato** il valore predefinito di tutte e quattro le righe e mostra sopra di esse un banner **Lockdown Mode Is On** (la modalità di isolamento è attiva). Le righe che non hai modificato caricano allora immagini, allegati, anteprime dei link e GIF solo quando le tocchi. Senza la modalità di isolamento, il valore predefinito è **Accepted Chats**.
 
 Una riga che hai impostato tu mantiene la tua scelta sia con la modalità di isolamento attiva sia senza, quindi attivare la modalità di isolamento non annulla una scelta fatta in precedenza. Mentre la modalità di isolamento è attiva, il pulsante di ripristino dice **Reset to Lockdown Mode Defaults** (ripristina i valori predefiniti della modalità di isolamento). Anche **Data & Storage** indica che, mentre la modalità di isolamento è attiva, i download automatici sono disattivati per impostazione predefinita.
 

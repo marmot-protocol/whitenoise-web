@@ -30,7 +30,7 @@ Le altre righe sono divise in quattro gruppi:
 
 Un dispositivo collegato riceve le tue chat e può leggere e inviare messaggi a tuo nome. Collega solo un dispositivo che stai configurando tu e che hai davanti. White Noise non ti contatta mai per chiederti di collegare un dispositivo o di confrontare delle emoji, quindi se qualcuno ti chiede di fare una di queste cose, è una truffa.
 
-Apri **Impostazioni > Dispositivi**. **Questo dispositivo** è elencato per primo, poi **I tuoi altri dispositivi**. Ogni riga mostra il nome del dispositivo, l'app, quando è stato attivo l'ultima volta ed eventuali stati, come **Inattivo** o Non visto da 30 giorni. Se questo dispositivo non è ancora collegato, la schermata dice Questo dispositivo non è collegato ad altri dispositivi.
+Apri **Impostazioni > Dispositivi**. **Questo dispositivo** è elencato per primo, poi **I tuoi altri dispositivi**. Ogni riga mostra il nome del dispositivo, l'app, quando è stato attivo l'ultima volta ed eventuali stati, come **Inattivo** o **Non visto da 30 giorni**. Se questo dispositivo non è ancora collegato, la schermata dice **Questo dispositivo non è collegato ad altri dispositivi.**
 
 ### Collega un nuovo dispositivo
 
@@ -38,7 +38,7 @@ Entrambi i dispositivi devono avere una versione aggiornata di White Noise ed es
 
 1. Sul nuovo dispositivo, installa White Noise e accedi con la chiave privata di questo profilo. Se il nuovo dispositivo è ancora nella prima configurazione, propone subito il collegamento; vedi [Collega questo iPhone](/docs/get-started/install/ios#link-this-iphone) e prosegui dal passaggio 3.
 2. Sul nuovo dispositivo, apri **Impostazioni > Dispositivi**, tocca **Collega a un altro dispositivo**, poi tocca **Avvia collegamento**. La richiesta scade dopo 10 minuti.
-3. Sul dispositivo che ha le tue chat, tocca il banner Un dispositivo vuole collegarsi nell'elenco delle chat, oppure la richiesta sotto **Richieste di collegamento** in **Impostazioni > Dispositivi**.
+3. Sul dispositivo che ha le tue chat, tocca il banner **Un dispositivo vuole collegarsi** nell'elenco delle chat, oppure la richiesta sotto **Richieste di collegamento** in **Impostazioni > Dispositivi**.
 4. **L’hai avviato tu?** ti chiede di confermare che hai avviato tu il collegamento e che il nuovo dispositivo è davanti a te. Se entrambe le cose sono vere, tocca **Il nuovo dispositivo è con me**. Questo pulsante diventa disponibile dopo qualche secondo, o dopo un'attesa più lunga se sei in una telefonata.
 5. Tocca il pulsante per mostrare le emoji e autenticati con Face ID, Touch ID o il codice.
 6. Controlla che entrambi i dispositivi mostrino le stesse emoji, nello stesso ordine. Sul nuovo dispositivo, tocca **Corrispondono**.
@@ -199,7 +199,7 @@ Gli **Strumenti di sviluppo** servono solo per lo sviluppo e i test. L'interrutt
 Entrambe le azioni si trovano in fondo alla schermata principale delle Impostazioni e si applicano al profilo attivo.
 
 - **Esci** apre una finestra. Con **Cancella dati locali** disattivato, il tuo profilo e le tue chat restano su questo dispositivo; tocca **Esci**. Con l'opzione attiva, le chat, i contenuti multimediali e la chiave segreta di questo profilo vengono cancellati da questo dispositivo. Se hai dispositivi collegati, questi mantengono le chat di cui fanno parte e completano la rimozione di questo dispositivo da quelle chat, mentre abbandoni tutte le altre chat. Senza dispositivi collegati, abbandoni i tuoi gruppi. Scrivi il nome del profilo sotto **Nome del profilo**, poi tocca **Esci ed elimina i dati**. Se l'uscita non riesce, la finestra dice Impossibile uscire. Riprova.
-- **Elimina profilo** ti fa uscire e rimuove in modo permanente da questo dispositivo le chat, i contenuti multimediali, le bozze, la chiave segreta e le impostazioni locali di questo profilo. Abbandoni i tuoi gruppi, e gli altri tuoi profili non sono toccati. Scrivi il nome del profilo sotto **Nome del profilo** per abilitare il pulsante. Se non riesce, la schermata dice Impossibile eliminare il profilo.
+- **Elimina profilo** ti fa uscire e rimuove in modo permanente da questo dispositivo le chat, i contenuti multimediali, le bozze, la chiave segreta e le impostazioni locali di questo profilo. Se hai dispositivi collegati, questi mantengono le chat di cui fanno parte e completano la rimozione di questo dispositivo da quelle chat, mentre abbandoni tutte le altre chat. Senza dispositivi collegati, abbandoni i tuoi gruppi. Gli altri tuoi profili non sono toccati. Scrivi il nome del profilo sotto **Nome del profilo** per abilitare il pulsante. Se non riesce, la schermata dice Impossibile eliminare il profilo.
 
 Le copie dei messaggi e delle informazioni del profilo conservate da altre persone o da relay indipendenti possono restare. Tieni aperto White Noise finché la pulizia non è terminata. Abbandonare le chat può richiedere fino a un minuto; con i dispositivi collegati, gli altri tuoi dispositivi completano la rimozione di questo in circa 30 secondi. Controlla **Dettagli della pulizia** se una parte della pulizia non è stata completata. Può anche indicare che non è stato possibile raggiungere gli altri tuoi dispositivi: in quel caso potrebbero continuare a elencare questo dispositivo finché non lo rimuovi da uno di essi. Se sono connessi altri profili, scegline uno per continuare; altrimenti usa **Accedi**. Un profilo salvato sotto **Pronto per accedere** richiede comunque la sua chiave privata.
 
@@ -213,7 +213,7 @@ Leggi [Identità e chiavi](/docs/settings/identity) prima di usare una delle due
 | Tasto Invio | Invio aggiunge una nuova riga | Scelta del comportamento del tasto Invio, e Maiusc+Invio aggiunge sempre una nuova riga |
 | Dettatura | Tieni premuto il campo del messaggio su iOS 26+; interruttore e stato del modello in Aspetto | Impostazioni di dettatura separate |
 | Emoji personalizzate e sticker | Menu **+** del campo del messaggio, con set di emoji e pacchetti di sticker | Controlli e impostazioni separati |
-| Cartelle, lettura ad alta voce e traduzione | Nessuna impostazione corrispondente su iOS | Schermate di impostazioni separate |
+| Cartelle, lettura ad alta voce e traduzione | **Leggi ad alta voce** è nelle azioni del messaggio (nessuna schermata di impostazioni separata); nessuna impostazione per cartelle o traduzione | Schermate di impostazioni separate |
 | Privacy dello schermo | Nascondi contenuti sensibili, e gli screenshot funzionano comunque | Sicurezza dello schermo blocca gli screenshot |
 | Blocco dell'app | Face ID/Touch ID/codice, con ritardo del Blocco automatico | Blocco schermo del dispositivo, con Blocco automatico |
 | Rimozione dei dati | Esci (con Cancella dati locali facoltativo) ed Elimina profilo nelle Impostazioni, Cancella i dati dell’app in Privacy e sicurezza | Esci ed Esci & cancella in Chiavi del profilo |

@@ -72,7 +72,7 @@ If linking stops, the screen explains why, for example when it took too long or 
 
 Chats that are ready appear as your other device adds this one. Older chats that need an app update stay on your other device until everyone updates White Noise, then turn on automatically. Tap **Why Aren’t My Chats Here?** on an empty chat list, or **More info** on the **Missing older chats?** banner, to learn more.
 
-If you'd rather not link, you can start fresh. White Noise then stops asking about your earlier sign-ins, and only chats you're invited to from now on appear here. You can still link this device later. Open **Settings** → **Devices**, tap **No, Start Fresh** under **Sign-Ins to Review**, then confirm.
+If you'd rather not link, you can start fresh. White Noise then stops asking about your earlier sign-ins, and only chats you're invited to from now on appear here. You can still link this device later. Open **Settings > Devices**, tap **No, Start Fresh** under **Sign-Ins to Review**, then confirm.
 
 On iPad, the same steps use **Link This iPad**. To approve a link on your other device, remove a device or review sign-ins, see [Devices](/docs/settings/ios#devices).
 

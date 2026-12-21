@@ -53,7 +53,7 @@ Para reintentar un mensaje no enviado, toca su advertencia de entrega y elige **
 
 ## Explorar el contenido compartido
 
-Abre los detalles de la conversación y, en **Compartido en el chat**, elige **Fotos y vídeos**, **Enlaces** o **Documentos**. La pantalla **Archivos multimedia compartidos** tiene las vistas **Multimedia**, **Voz**, **Archivos** y **Enlaces**. Abre un elemento para verlo o reproducirlo. Usa **Actualizar**, **Reintentar** después de un error de carga, o **Cargar más** cuando haya más elementos disponibles.
+Abre los detalles de la conversación y, en **Compartido en el chat**, abre **Archivos multimedia compartidos** o toca **Ver contenido compartido**. La pantalla **Archivos multimedia compartidos** tiene las vistas **Multimedia**, **Voz**, **Archivos** y **Enlaces**. Abre un elemento para verlo o reproducirlo. Usa **Actualizar**, **Reintentar** después de un error de carga, o **Cargar más** cuando haya más elementos disponibles.
 
 ## Gestionar una descarga individual
 
@@ -71,7 +71,7 @@ La pantalla **Uso de datos** ahora se llama **Data & Storage** (Datos y almacena
 
 - **Chat Attachments** (adjuntos del chat): elige de quién se descarga automáticamente el contenido multimedia. **Desactivado** no descarga nada automáticamente. **Contacts** (contactos) abarca a las personas a las que sigues y los chats 1 a 1 aceptados. **Accepted Chats** (chats aceptados), el valor predeterminado, añade todos los chats y grupos aceptados. El contenido de cualquier otra persona se descarga cuando lo tocas.
 - **Descarga automática**: elige **Nunca**, **Solo Wi-Fi** o **Wi-Fi y datos móviles** por separado para **Fotos**, **Audio**, **Videos** y **Archivos**. Solo Wi-Fi excluye los puntos de acceso personal y el modo de datos reducidos. **Restablecer los ajustes de descarga automática** aparece cuando tus elecciones difieren de los valores predeterminados.
-- **Calidad del multimedia enviado**: elige **Estándar** o **Alta** para **Fotos y notas de voz**. Los metadatos que identifican una foto, incluida la ubicación, se eliminan en ambos niveles. Los videos se envían con su calidad original, sin sus metadatos de ubicación, dispositivo y fecha.
+- **Calidad del multimedia enviado**: elige **Estándar** o **Alta** para **Fotos y notas de voz**. Los metadatos que identifican una foto, incluida la ubicación, se eliminan en ambos niveles. Los videos se envían con su calidad original, con sus metadatos de ubicación, dispositivo y fecha eliminados antes de enviarlos, aunque esta pantalla diga que los videos se envían sin cambios.
 - **Gestionar almacenamiento**: consulta [Gestionar el almacenamiento](#manage-storage).
 
 El contenido multimedia de las invitaciones que no has aceptado siempre espera a que lo toques. Mientras el modo de aislamiento (Lockdown Mode) de iOS está activado, las descargas automáticas empiezan en **Desactivado**; consulta [Modo de aislamiento](/docs/using/privacy/ios#lockdown-mode).

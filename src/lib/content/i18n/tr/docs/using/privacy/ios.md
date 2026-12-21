@@ -25,7 +25,7 @@ Her satırda **Kapalı** (yüklemek için dokunun), **Contacts** (takip ettiğin
 
 ## Kilitleme Modu
 
-iOS Kilitleme Modu açıksa White Noise dört satırın varsayılanını **Kapalı** yapar ve üzerlerinde Lockdown Mode Is On (Kilitleme Modu açık) bildirimini gösterir. Değiştirmediğiniz satırlarda resimler, ekler, bağlantı önizlemeleri ve GIF’ler yalnızca dokunduğunuzda yüklenir. Kilitleme Modu kapalı olduğunda varsayılan seçenek **Accepted Chats** olur.
+iOS Kilitleme Modu açıksa White Noise dört satırın varsayılanını **Kapalı** yapar ve üzerlerinde **Lockdown Mode Is On** (Kilitleme Modu açık) bildirimini gösterir. Değiştirmediğiniz satırlarda resimler, ekler, bağlantı önizlemeleri ve GIF’ler yalnızca dokunduğunuzda yüklenir. Kilitleme Modu kapalı olduğunda varsayılan seçenek **Accepted Chats** olur.
 
 Kilitleme Modu’nu açmak veya kapatmak önceden yaptığınız seçimi değiştirmez. Kilitleme Modu açıkken sıfırlama düğmesinde **Reset to Lockdown Mode Defaults** (Kilitleme Modu varsayılanlarına sıfırla) yazar. **Data & Storage** ekranı da Kilitleme Modu açıkken otomatik indirmelerin varsayılan olarak kapalı olduğunu belirtir.
 

@@ -53,7 +53,7 @@ Gönderilemeyen bir mesajı yeniden denemek için teslimat uyarısına dokunun v
 
 ## Paylaşılan medyaya göz atma
 
-Konuşma ayrıntılarını açın ve **Sohbette Paylaşılanlar** altında **Fotoğraflar ve Videolar**, **Bağlantılar** veya **Belgeler**'i seçin. **Paylaşılan Medya** ekranında **Medya**, **Ses**, **Dosyalar** ve **Bağlantılar** görünümleri bulunur. Görüntülemek veya oynatmak için bir öğeyi açın. **Yenile**'yi, yükleme hatasından sonra **Yeniden dene**'yi veya daha fazla öğe olduğunda **Daha fazla yükle**'yi kullanın.
+Konuşma ayrıntılarını açın ve **Sohbette Paylaşılanlar** altında **Paylaşılan Medya**'yı açın veya **Paylaşılan medyayı gör**'e dokunun. **Paylaşılan Medya** ekranında **Medya**, **Ses**, **Dosyalar** ve **Bağlantılar** görünümleri bulunur. Görüntülemek veya oynatmak için bir öğeyi açın. **Yenile**'yi, yükleme hatasından sonra **Yeniden dene**'yi veya daha fazla öğe olduğunda **Daha fazla yükle**'yi kullanın.
 
 ## Tek bir indirmeyi yönetme
 
@@ -71,7 +71,7 @@ White Noise **Yeterli depolama alanı yok** gösterirse bu cihazda yer açın, a
 
 - **Chat Attachments**: Kimlerin medyasının otomatik indirileceğini seçin. **Kapalı** otomatik indirmeyi kapatır. **Contacts** takip ettiğiniz kişileri ve kabul ettiğiniz bire bir sohbetleri kapsar. Varsayılan **Accepted Chats**, kabul ettiğiniz tüm sohbet ve grupları kapsar. Diğer kişilerden gelen medya, dokunduğunuzda indirilir.
 - **Otomatik indirme**: **Fotoğraflar**, **Ses**, **Videolar** ve **Dosyalar** için ayrı ayrı **Hiçbir zaman**, **Yalnızca Wi-Fi** veya **Wi-Fi ve hücresel** seçeneğini belirleyin. Yalnızca Wi-Fi, kişisel erişim noktalarını ve Düşük Veri Modu'nu kapsamaz. Seçimleriniz varsayılanlardan farklı olduğunda **Otomatik indirme ayarlarını sıfırla** görünür.
-- **Gönderilen medya kalitesi**: **Fotoğraflar ve Sesli Mesajlar** için **Standart** veya **Yüksek** seçeneğini kullanın. İki düzeyde de konum bilgisi dahil kimliği belirleyebilecek fotoğraf meta verileri kaldırılır. Videolar özgün kalitede gönderilir. Konum, cihaz ve tarih bilgileri kaldırılır.
+- **Gönderilen medya kalitesi**: **Fotoğraflar ve Sesli Mesajlar** için **Standart** veya **Yüksek** seçeneğini kullanın. İki düzeyde de konum bilgisi dahil kimliği belirleyebilecek fotoğraf meta verileri kaldırılır. Videolar özgün kalitede gönderilir; bu ekranda videoların değişmeden gönderildiği yazsa da konum, cihaz ve tarih meta verileri gönderilmeden önce kaldırılır.
 - **Depolama alanını yönet**: Bkz. [Depolama alanını yönetme](#manage-storage).
 
 Kabul etmediğiniz davetlerdeki medyayı yüklemek için her zaman dokunmanız gerekir. iOS Kilitleme Modu etkinken otomatik indirme varsayılan olarak **Kapalı** olur. Bkz. [Kilitleme Modu](/docs/using/privacy/ios#lockdown-mode).

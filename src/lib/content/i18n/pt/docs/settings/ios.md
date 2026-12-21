@@ -30,7 +30,7 @@ As outras linhas ficam em quatro grupos:
 
 Um dispositivo vinculado recebe suas conversas e pode ler e enviar mensagens como você. Vincule apenas um dispositivo que você mesmo está configurando e que está na sua frente. O White Noise nunca entra em contato com você para pedir que vincule um dispositivo ou compare emojis; então, se alguém pedir qualquer uma dessas coisas, é golpe.
 
-Abra **Configurações > Dispositivos**. **Este dispositivo** aparece primeiro e depois **Seus outros dispositivos**. Cada linha mostra o nome do dispositivo, o app, quando ele esteve ativo pela última vez e qualquer status, como **Inativo** ou Sem atividade há 30 dias. Se este dispositivo ainda não estiver vinculado, a tela diz Este dispositivo não está vinculado a nenhum outro dispositivo.
+Abra **Configurações > Dispositivos**. **Este dispositivo** aparece primeiro e depois **Seus outros dispositivos**. Cada linha mostra o nome do dispositivo, o app, quando ele esteve ativo pela última vez e qualquer status, como **Inativo** ou **Sem atividade há 30 dias**. Se este dispositivo ainda não estiver vinculado, a tela diz **Este dispositivo não está vinculado a nenhum outro dispositivo.**
 
 ### Vincular um novo dispositivo
 
@@ -38,7 +38,7 @@ Os dois dispositivos precisam de uma versão atualizada do White Noise e precisa
 
 1. No novo dispositivo, instale o White Noise e entre com a chave privada deste perfil. Se o novo dispositivo ainda estiver na configuração inicial, ele oferece a vinculação na hora; veja [Vincular este iPhone](/docs/get-started/install/ios#link-this-iphone) e continue no passo 3.
 2. No novo dispositivo, abra **Configurações > Dispositivos**, toque em **Vincular a outro dispositivo** e depois em **Iniciar vinculação**. A solicitação expira depois de 10 minutos.
-3. No dispositivo que tem suas conversas, toque no aviso Um dispositivo quer se vincular na lista de conversas, ou na solicitação em **Solicitações de vinculação**, em **Configurações > Dispositivos**.
+3. No dispositivo que tem suas conversas, toque no aviso **Um dispositivo quer se vincular** na lista de conversas, ou na solicitação em **Solicitações de vinculação**, em **Configurações > Dispositivos**.
 4. **Você iniciou isso?** pede que você confirme que iniciou a vinculação e que o novo dispositivo está na sua frente. Se as duas coisas forem verdade, toque em **O novo dispositivo está comigo**. Esse botão fica disponível depois de alguns segundos, ou depois de uma espera maior se você estiver em uma ligação.
 5. Toque no botão para mostrar os emojis e autentique-se com o Face ID, o Touch ID ou seu código de acesso.
 6. Confira se os dois dispositivos mostram os mesmos emojis, na mesma ordem. No novo dispositivo, toque em **Correspondem**.
@@ -199,7 +199,7 @@ As **Ferramentas de desenvolvedor** servem apenas para desenvolvimento e testes.
 As duas ações ficam na parte inferior da tela principal das Configurações e se aplicam ao perfil ativo.
 
 - **Sair** abre uma janela. Com **Apagar dados locais** desativado, seu perfil e suas conversas permanecem neste dispositivo; toque em **Sair**. Com ele ativado, as conversas, a mídia e a chave secreta deste perfil são apagadas deste dispositivo. Se você tiver dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. Sem dispositivos vinculados, você sai dos seus grupos. Digite o nome do perfil em **Nome do perfil** e toque em **Terminar sessão e eliminar dados**. Se a saída falhar, a janela diz Não foi possível sair. Tente novamente.
-- **Eliminar perfil** desconecta você e remove permanentemente deste dispositivo os chats, a mídia, os rascunhos, a chave secreta e as configurações locais deste perfil. Você sai dos seus grupos, e seus outros perfis não são afetados. Digite o nome do perfil em **Nome do perfil** para ativar o botão. Se falhar, a tela diz Não foi possível apagar o perfil.
+- **Eliminar perfil** desconecta você e remove permanentemente deste dispositivo os chats, a mídia, os rascunhos, a chave secreta e as configurações locais deste perfil. Se você tiver dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. Sem dispositivos vinculados, você sai dos seus grupos. Seus outros perfis não são afetados. Digite o nome do perfil em **Nome do perfil** para ativar o botão. Se falhar, a tela diz Não foi possível apagar o perfil.
 
 Cópias de mensagens e de informações de perfil mantidas por outras pessoas ou por relays independentes podem permanecer. Mantenha o White Noise aberto até a limpeza terminar. Sair das conversas pode levar até um minuto; com dispositivos vinculados, seus outros dispositivos terminam de remover este em cerca de 30 segundos. Confira **Detalhes da limpeza** se alguma etapa da limpeza não puder terminar. A tela também pode dizer que não foi possível alcançar seus outros dispositivos; nesse caso, eles podem continuar listando este dispositivo até que você o remova em um deles. Se houver outros perfis conectados, escolha um para continuar; caso contrário, use **Entrar**. Um perfil salvo em **Pronto para iniciar sessão** ainda precisa da chave privada dele.
 
@@ -213,7 +213,7 @@ Leia [Identidade e chaves](/docs/settings/identity) antes de usar qualquer uma d
 | Tecla Enter | Return insere uma nova linha | Opção Comportamento da tecla Enter, e Shift+Enter sempre insere uma nova linha |
 | Ditado | Mantenha pressionado o campo de mensagem no iOS 26+; botão e status do modelo em Aparência | Configurações de ditado separadas |
 | Emojis personalizados e figurinhas | Menu **+** do campo de mensagem, com conjuntos de emojis e pacotes de figurinhas | Controles e configurações separados |
-| Pastas, leitura em voz alta e tradução | Sem configurações correspondentes no iOS | Telas de configurações separadas |
+| Pastas, leitura em voz alta e tradução | **Ler em voz alta** fica nas ações da mensagem (sem tela de configurações separada); sem configurações de pastas ou tradução | Telas de configurações separadas |
 | Privacidade da tela | Ocultar conteúdo sensível, e as capturas de tela continuam funcionando | Segurança da tela bloqueia as capturas de tela |
 | Bloqueio do app | Face ID/Touch ID/código, com atraso do Bloqueio automático | Bloqueio de tela do dispositivo, com Bloqueio automático |
 | Remoção de dados | Sair (com Apagar dados locais opcional) e Eliminar perfil nas Configurações, Apagar dados do app em Privacidade e segurança | Sair e Sair & apagar em Chaves do perfil |

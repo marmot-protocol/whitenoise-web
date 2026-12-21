@@ -70,7 +70,7 @@ Gli sticker ricevuti possono mostrare **Tocca per caricare lo sticker** o **Tocc
 
 ## Condividere un profilo
 
-Tocca **+**, poi **User** (utente). Scegli qualcuno sotto **Persone**, oppure cerca con **Name, npub, or NIP-05** (nome, npub o NIP-05). **Quando selezioni una persona, la sua scheda del profilo viene inviata subito.** La scheda contiene il nome del suo profilo pubblico e il suo `npub`; i soprannomi che hai impostato privatamente non sono inclusi. Tocca una scheda del profilo in una chat per aprire quel profilo.
+**Quando selezioni una persona, la sua scheda del profilo viene inviata subito.** Tocca **+**, poi **User** (utente). Scegli qualcuno sotto **Persone**, oppure cerca con **Name, npub, or NIP-05** (nome, npub o NIP-05). La scheda contiene il nome del suo profilo pubblico e il suo `npub`; i soprannomi che hai impostato privatamente non sono inclusi. Tocca una scheda del profilo in una chat per aprire quel profilo.
 
 Una scheda contatto (vCard) che qualcuno invia mostra nel messaggio il nome e i dettagli del contatto. Toccala per vedere i numeri di telefono e gli indirizzi email che contiene. Per condividere un contatto dal tuo telefono, tocca **+**, poi **Contatto**, e scegli il contatto. La sua scheda viene aggiunta alla bozza finché non invii.
 

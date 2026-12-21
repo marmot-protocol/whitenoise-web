@@ -25,7 +25,7 @@
 
 ## 封閉模式
 
-開啟 iOS 封閉模式時，White Noise 會把四項設定的預設值都設為 **關閉**，並在上方顯示 Lockdown Mode Is On 提示。如果你沒有修改過這些設定，圖片、附件、連結預覽和 GIF 就會在你點一下時才載入。未使用封閉模式時，預設值為 **Accepted Chats**。
+開啟 iOS 封閉模式時，White Noise 會把四項設定的預設值都設為 **關閉**，並在上方顯示 **Lockdown Mode Is On** 提示。如果你沒有修改過這些設定，圖片、附件、連結預覽和 GIF 就會在你點一下時才載入。未使用封閉模式時，預設值為 **Accepted Chats**。
 
 開啟或關閉封閉模式時，你自行修改過的設定會保留。封閉模式開啟期間，重設按鈕顯示 **Reset to Lockdown Mode Defaults**（恢復封閉模式預設值）。**Data & Storage** 也會提示你，封閉模式開啟時自動下載預設為關閉。
 

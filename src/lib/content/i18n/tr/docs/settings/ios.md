@@ -30,7 +30,7 @@ En altta **Profili Sil** ve **Oturumu Kapat** ile uygulama sürümü (White Nois
 
 Bağlı cihaz sohbetlerinizi alır ve sizin adınıza mesaj okuyup gönderebilir. Yalnızca bizzat kurduğunuz ve önünüzde olan bir cihazı bağlayın. White Noise sizden cihaz bağlamanızı veya emojileri karşılaştırmanızı istemek için iletişime geçmez. Biri sizden bunlardan birini isterse bu bir dolandırıcılıktır.
 
-**Ayarlar > Cihazlar** bölümünü açın. Önce **Bu Cihaz**, ardından **Diğer Cihazlarınız** listelenir. Her satır cihazın adını, uygulamasını, son etkinlik zamanını ve varsa **Etkin değil** veya «30 gündür görülmedi» gibi bir durumu gösterir. Cihaz henüz bağlı değilse ekranda «Bu cihaz başka hiçbir cihaza bağlı değil.» yazılır.
+**Ayarlar > Cihazlar** bölümünü açın. Önce **Bu Cihaz**, ardından **Diğer Cihazlarınız** listelenir. Her satır cihazın adını, uygulamasını, son etkinlik zamanını ve varsa **Etkin değil** veya **30 gündür görülmedi** gibi bir durumu gösterir. Cihaz henüz bağlı değilse ekranda **Bu cihaz başka hiçbir cihaza bağlı değil.** yazılır.
 
 ### Yeni bir cihaz bağlama
 
@@ -38,7 +38,7 @@ Her iki cihazda da White Noise güncel olmalı ve cihazlar çevrimiçi olmalıd�
 
 1. Yeni cihaza White Noise'u kurun ve bu profilin özel anahtarıyla oturum açın. İlk kurulum sırasında uygulama hemen bağlantı kurmayı önerir. [Bu iPhone'u bağlama](/docs/get-started/install/ios#link-this-iphone) bölümüne bakın ve 3. adımdan devam edin.
 2. Yeni cihazda **Ayarlar > Cihazlar** bölümünü açın. **Başka Bir Cihaza Bağla**, ardından **Bağlamayı Başlat** seçeneğine dokunun. İsteğin süresi 10 dakika sonra dolar.
-3. Sohbetlerin bulunduğu cihazda sohbet listesindeki «Bir cihaz bağlanmak istiyor» bildirimine veya **Ayarlar > Cihazlar** bölümünde **Bağlama İstekleri** altındaki isteğe dokunun.
+3. Sohbetlerin bulunduğu cihazda sohbet listesindeki **Bir cihaz bağlanmak istiyor** bildirimine veya **Ayarlar > Cihazlar** bölümünde **Bağlama İstekleri** altındaki isteğe dokunun.
 4. **Bunu Siz mi Başlattınız?** ekranı, bağlantıyı sizin başlattığınızı ve yeni cihazın önünüzde olduğunu doğrulamanızı ister. Her ikisi de doğruysa **Yeni Cihaz Yanımda** seçeneğine dokunun. Düğme birkaç saniye sonra kullanılabilir. Telefon görüşmesi yapıyorsanız bekleme süresi uzar.
 5. Emojileri göstermek için düğmeye dokunun ve Face ID, Touch ID veya ekran parolanızla kimliğinizi doğrulayın.
 6. İki cihazın aynı emojileri aynı sırayla gösterdiğini kontrol edin. Yeni cihazda **Eşleşiyor** seçeneğine dokunun.
@@ -199,7 +199,7 @@ Ajanınız kendi bilgisayarınızda veya sunucunuzda ayrı bir Marmot hesabı ol
 Her iki eylem de ana Ayarlar ekranının altındadır ve etkin profile uygulanır.
 
 - **Oturumu Kapat** bir panel açar. **Yerel Verileri Sil** kapalıysa profil ve sohbetler cihazda kalır. **Oturumu Kapat** seçeneğine dokunun. Ayar açıksa profilin sohbetleri, medyası ve gizli anahtarı cihazdan silinir. Bağlı cihazlarınız varsa katıldıkları sohbetleri korur ve bu cihazı o sohbetlerden çıkarmayı tamamlar. Diğer sohbetlerden ayrılırsınız. Bağlı cihazınız yoksa gruplarınızdan ayrılırsınız. **Profil adı** alanına profil adını yazın ve **Çıkış Yap ve Verileri Sil** seçeneğine dokunun. İşlem başarısız olursa ekranda çıkış yapılamadığı ve tekrar denemeniz gerektiği yazılır.
-- **Profili Sil**, oturumunuzu kapatır ve bu profilin sohbetlerini, medyasını, taslaklarını, özel anahtarını ve yerel ayarlarını bu cihazdan kalıcı olarak kaldırır. Gruplarınızdan ayrılırsınız ve diğer profilleriniz etkilenmez. Düğmeyi etkinleştirmek için **Profil adı** altına profil adını yazın. Başarısız olursa ekran Profil silinemedi der.
+- **Profili Sil**, oturumunuzu kapatır ve bu profilin sohbetlerini, medyasını, taslaklarını, özel anahtarını ve yerel ayarlarını bu cihazdan kalıcı olarak kaldırır. Bağlı cihazlarınız varsa katıldıkları sohbetleri korur ve bu cihazı o sohbetlerden çıkarmayı tamamlar; diğer sohbetlerden ayrılırsınız. Bağlı cihazınız yoksa gruplarınızdan ayrılırsınız. Diğer profilleriniz etkilenmez. Düğmeyi etkinleştirmek için **Profil adı** altına profil adını yazın. Başarısız olursa ekran Profil silinemedi der.
 
 Başka kişilerde veya bağımsız rölelerde saklanan mesaj ve profil bilgisi kopyaları kalabilir. Temizleme bitene kadar White Noise'u açık tutun. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Bağlı cihazlarınız varsa bu cihazı sohbetlerden çıkarmaları yaklaşık 30 saniye sürer. Temizlik tamamlanmadıysa **Temizleme Ayrıntıları** bölümüne bakın. Başka cihazlarınıza ulaşılamadıysa o bölümde belirtilir. Bu durumda bu cihaz, siz onu diğer cihazlardan birinde kaldırana kadar onların listesinde görünebilir. Oturumu açık başka bir profil varsa devam etmek için onu seçin. Aksi halde **Oturum Aç** seçeneğini kullanın. **Giriş yapmaya hazır** altında kayıtlı bir profil için yine de özel anahtar gerekir.
 
@@ -213,7 +213,7 @@ Başka kişilerde veya bağımsız rölelerde saklanan mesaj ve profil bilgisi k
 | Enter tuşu | Return yeni bir satır ekler | Enter tuşu davranışı seçimi; Shift+Enter her zaman yeni satır ekler |
 | Dikte | iOS 26+ sürümünde mesaj alanına basılı tutun; Görünüm içinde anahtar ve model durumu | Ayrı dikte ayarları |
 | Özel emoji ve çıkartmalar | Emoji setleri ve çıkartma paketleriyle Mesaj alanı **+** menüsü | Ayrı denetimler ve ayarlar |
-| Klasörler, sesli okuma ve çeviri | Karşılık gelen iOS ayarı yok | Ayrı ayar ekranları |
+| Klasörler, sesli okuma ve çeviri | **Sesli Oku** mesaj eylemlerindedir (ayrı bir ayar ekranı yoktur); klasör veya çeviri ayarı yok | Ayrı ayar ekranları |
 | Ekran gizliliği | Hassas İçeriği Gizle; ekran görüntüleri yine çalışır | Ekran güvenliği ekran görüntülerini engeller |
 | Uygulama kilidi | Face ID/Touch ID/şifre, Otomatik kilit gecikmesiyle | Cihaz ekran kilidi, Otomatik kilitleme ile |
 | Veri kaldırma | Ayarlar'da Oturumu Kapat (isteğe bağlı Yerel Verileri Sil ile) ve Profili Sil, Gizlilik ve güvenlik içinde Uygulama Verilerini Sil | Profil Anahtarları'nda Oturumu kapat ve Oturumu kapat & sil |

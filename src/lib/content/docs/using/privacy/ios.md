@@ -25,7 +25,7 @@ Each row offers **Off** (tap to load manually), **Contacts** (people you follow 
 
 ## Lockdown Mode
 
-When iOS Lockdown Mode is on, White Noise sets the defaults for all four rows to **Off** and shows a Lockdown Mode Is On banner above them. Rows you haven't changed then load pictures, attachments, link previews and GIFs only when you tap them. Without Lockdown Mode, the defaults are **Accepted Chats**.
+When iOS Lockdown Mode is on, White Noise sets the defaults for all four rows to **Off** and shows a **Lockdown Mode Is On** banner above them. Rows you haven't changed then load pictures, attachments, link previews and GIFs only when you tap them. Without Lockdown Mode, the defaults are **Accepted Chats**.
 
 A row you set yourself keeps your choice whether Lockdown Mode is on or off, so turning on Lockdown Mode doesn't undo a choice you made earlier. While Lockdown Mode is on, the reset button says **Reset to Lockdown Mode Defaults**. **Data & Storage** also says that automatic downloads default to Off while Lockdown Mode is on.
 

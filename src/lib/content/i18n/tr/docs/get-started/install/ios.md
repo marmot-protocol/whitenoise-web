@@ -72,7 +72,7 @@ Bağlama durursa ekran, örneğin süre dolduğunda veya diğer cihazın güncel
 
 Hazır sohbetler, diğer cihazınız bu iPhone’u ekledikçe görünür. Güncelleme gerektiren eski sohbetler, herkes White Noise’u güncelleyene kadar diğer cihazda kalır, sonra otomatik olarak açılır. Ayrıntılar için boş sohbet listesinde **Sohbetlerim Neden Burada Değil?** veya **Eski sohbetler eksik mi?** bildiriminde **Daha fazla bilgi** seçeneğine dokunun.
 
-Bağlamak yerine sıfırdan başlayabilirsiniz. White Noise daha önceki oturumları sormayı bırakır ve burada yalnızca bundan sonra davet edildiğiniz sohbetler görünür. Bu cihazı yine de daha sonra bağlayabilirsiniz. **Ayarlar** → **Cihazlar** yolunu açın, **İncelenecek Girişler** altında **Hayır, Sıfırdan Başla** seçeneğine dokunun ve onaylayın.
+Bağlamak yerine sıfırdan başlayabilirsiniz. White Noise daha önceki oturumları sormayı bırakır ve burada yalnızca bundan sonra davet edildiğiniz sohbetler görünür. Bu cihazı yine de daha sonra bağlayabilirsiniz. **Ayarlar > Cihazlar** yolunu açın, **İncelenecek Girişler** altında **Hayır, Sıfırdan Başla** seçeneğine dokunun ve onaylayın.
 
 Aynı adımları iPad’de uygularken **Bu iPad’i Bağla** seçeneğini kullanın. Diğer cihazınızda bağlantıyı onaylamak, bir cihazı kaldırmak veya girişleri incelemek için [Cihazlar](/docs/settings/ios#devices) sayfasına bakın.
 

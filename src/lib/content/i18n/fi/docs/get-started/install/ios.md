@@ -72,7 +72,7 @@ Jos yhdistäminen keskeytyy, näkymä kertoo syyn, esimerkiksi kun se kesti liia
 
 Valmiit keskustelut ilmestyvät sitä mukaa, kun toinen laitteesi lisää tämän laitteen. Päivitystä tarvitsevat vanhemmat keskustelut pysyvät toisella laitteellasi, kunnes kaikki päivittävät White Noisen, ja tulevat sitten käyttöön automaattisesti. Lisätietoja saat napauttamalla tyhjässä keskusteluluettelossa **Miksi keskusteluni eivät ole täällä?** tai **Puuttuuko vanhempia keskusteluja?** -bannerissa **Lisätietoja**.
 
-Jos et halua yhdistää, voit aloittaa alusta. White Noise lakkaa silloin kysymästä aiemmista kirjautumisistasi, ja tänne tulevat vain keskustelut, joihin sinut kutsutaan tästä eteenpäin. Voit silti yhdistää tämän laitteen myöhemmin. Avaa **Asetukset** → **Laitteet**, napauta kohdassa **Tarkistettavat kirjautumiset** painiketta **Ei, aloita alusta** ja vahvista.
+Jos et halua yhdistää, voit aloittaa alusta. White Noise lakkaa silloin kysymästä aiemmista kirjautumisistasi, ja tänne tulevat vain keskustelut, joihin sinut kutsutaan tästä eteenpäin. Voit silti yhdistää tämän laitteen myöhemmin. Avaa **Asetukset > Laitteet**, napauta kohdassa **Tarkistettavat kirjautumiset** painiketta **Ei, aloita alusta** ja vahvista.
 
 iPadilla samat vaiheet käyttävät painiketta **Yhdistä tämä iPad**. Jos haluat hyväksyä yhdistämisen toisella laitteellasi, poistaa laitteen tai tarkistaa kirjautumisia, katso [Laitteet](/docs/settings/ios#devices).
 

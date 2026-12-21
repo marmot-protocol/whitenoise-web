@@ -30,7 +30,7 @@ Las demás filas se reparten en cuatro grupos:
 
 Un dispositivo vinculado recibe tus chats y puede leer y enviar mensajes en tu nombre. Vincula solo un dispositivo que estés configurando tú y que tengas delante. White Noise nunca se pone en contacto contigo para pedirte que vincules un dispositivo o que compares emojis, así que, si alguien te pide cualquiera de las dos cosas, es una estafa.
 
-Abre **Configuración > Dispositivos**. **Este dispositivo** aparece primero y después **Tus otros dispositivos**. Cada fila muestra el nombre del dispositivo, la app, cuándo estuvo activo por última vez y cualquier estado, como **Inactivo** o Sin actividad desde hace 30 días. Si este dispositivo aún no está vinculado, la pantalla dice Este dispositivo no está vinculado a ningún otro dispositivo.
+Abre **Configuración > Dispositivos**. **Este dispositivo** aparece primero y después **Tus otros dispositivos**. Cada fila muestra el nombre del dispositivo, la app, cuándo estuvo activo por última vez y cualquier estado, como **Inactivo** o **Sin actividad desde hace 30 días**. Si este dispositivo aún no está vinculado, la pantalla dice **Este dispositivo no está vinculado a ningún otro dispositivo.**
 
 ### Vincula un dispositivo nuevo
 
@@ -38,7 +38,7 @@ Ambos dispositivos necesitan una versión actualizada de White Noise y deben est
 
 1. En el dispositivo nuevo, instala White Noise e inicia sesión con la llave privada de este perfil. Si el dispositivo nuevo todavía está en la configuración inicial, ofrece vincularlo de inmediato; consulta [Vincula este iPhone](/docs/get-started/install/ios#link-this-iphone) y continúa en el paso 3.
 2. En el dispositivo nuevo, abre **Configuración > Dispositivos**, toca **Vincular a otro dispositivo** y luego **Empezar a vincular**. La solicitud caduca después de 10 minutos.
-3. En el dispositivo que tiene tus chats, toca el aviso Un dispositivo quiere vincularse en la lista de chats, o la solicitud en **Solicitudes de vinculación** de **Configuración > Dispositivos**.
+3. En el dispositivo que tiene tus chats, toca el aviso **Un dispositivo quiere vincularse** en la lista de chats, o la solicitud en **Solicitudes de vinculación** de **Configuración > Dispositivos**.
 4. **¿Iniciaste esto tú?** te pide que confirmes que iniciaste la vinculación y que tienes delante el dispositivo nuevo. Si ambas cosas son ciertas, toca **Tengo el dispositivo nuevo conmigo**. Este botón se activa al cabo de unos segundos, o tras una espera más larga si estás en una llamada.
 5. Toca el botón para mostrar los emojis y autentícate con Face ID, Touch ID o tu código de acceso.
 6. Comprueba que ambos dispositivos muestran los mismos emojis, en el mismo orden. En el dispositivo nuevo, toca **Coinciden**.
@@ -199,7 +199,7 @@ Las **Herramientas de desarrollo** son solo para desarrollo y pruebas. El interr
 Ambas acciones están al final de la pantalla principal de Configuración y se aplican al perfil activo.
 
 - **Cerrar sesión** abre una hoja. Con **Borrar datos locales** desactivado, tu perfil y tus chats permanecen en este dispositivo; toca **Cerrar sesión**. Con él activado, los chats, los archivos multimedia y la clave secreta de este perfil se borran de este dispositivo. Si tienes dispositivos vinculados, estos conservan los chats en los que están y terminan de quitar este dispositivo de ellos, y abandonas los demás chats. Sin dispositivos vinculados, abandonas tus grupos. Escribe el nombre del perfil en **Nombre del perfil** y toca **Cerrar sesión y eliminar datos**. Si falla el cierre de sesión, la hoja dice No se pudo cerrar sesión. Inténtalo de nuevo.
-- **Eliminar perfil** cierra tu sesión y elimina de forma permanente de este dispositivo los chats, los archivos multimedia, los borradores, la clave secreta y los ajustes locales de este perfil. Abandonas tus grupos, y tus otros perfiles no se ven afectados. Escribe el nombre del perfil en **Nombre del perfil** para activar el botón. Si falla, la pantalla dice No se pudo borrar el perfil.
+- **Eliminar perfil** cierra tu sesión y elimina de forma permanente de este dispositivo los chats, los archivos multimedia, los borradores, la clave secreta y los ajustes locales de este perfil. Si tienes dispositivos vinculados, estos conservan los chats en los que están y terminan de quitar este dispositivo de ellos, y abandonas los demás chats. Sin dispositivos vinculados, abandonas tus grupos. Tus otros perfiles no se ven afectados. Escribe el nombre del perfil en **Nombre del perfil** para activar el botón. Si falla, la pantalla dice No se pudo borrar el perfil.
 
 Pueden quedar copias de mensajes y de información del perfil en poder de otras personas o de relays independientes. Mantén White Noise abierto hasta que termine la limpieza. Abandonar los chats puede tardar hasta un minuto; con dispositivos vinculados, tus otros dispositivos terminan de quitar este en unos 30 segundos. Revisa **Detalles de la limpieza** si parte de la limpieza no pudo terminar. También puede indicar que no se pudo contactar con tus otros dispositivos; en ese caso, puede que sigan mostrando este dispositivo hasta que lo quites desde uno de ellos. Si hay otros perfiles con la sesión iniciada, elige uno para continuar; si no, usa **Iniciar sesión**. Un perfil guardado en **Listo para iniciar sesión** sigue necesitando su clave privada.
 
@@ -213,7 +213,7 @@ Lee [Identidad y claves](/docs/settings/identity) antes de usar cualquiera de la
 | Tecla Intro | Intro añade una nueva línea | Opción de comportamiento de la tecla Intro, y Mayús+Intro siempre añade una nueva línea |
 | Dictado | Mantén pulsado el campo de mensaje en iOS 26+; interruptor y estado del modelo en Apariencia | Ajustes de dictado independientes |
 | Emoji personalizados y stickers | Menú **+** del campo de mensaje, con conjuntos de emojis y paquetes de stickers | Controles y ajustes independientes |
-| Carpetas, lectura en voz alta y traducción | No hay ajustes correspondientes en iOS | Pantallas de ajustes independientes |
+| Carpetas, lectura en voz alta y traducción | **Leer en voz alta** está en las acciones del mensaje (sin pantalla de ajustes independiente); no hay ajustes de carpetas ni de traducción | Pantallas de ajustes independientes |
 | Privacidad de la pantalla | Ocultar contenido sensible, y las capturas de pantalla siguen funcionando | Seguridad de pantalla bloquea las capturas de pantalla |
 | Bloqueo de la app | Face ID/Touch ID/código, con retraso de Bloqueo automático | Bloqueo de pantalla del dispositivo, con Bloqueo automático |
 | Eliminación de datos | Cerrar sesión (con Borrar datos locales opcional) y Eliminar perfil en Configuración, Borrar datos de la app en Privacidad y seguridad | Cerrar sesión y Cerrar sesión y borrar en Claves del perfil |

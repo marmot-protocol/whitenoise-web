@@ -53,7 +53,7 @@ Pour renvoyer un message non envoyé, touchez son avertissement de livraison et 
 
 ## Parcourir les médias partagés
 
-Ouvrez les détails de la conversation et, sous **Partagé dans la discussion**, choisissez **Photos et vidéos**, **Liens** ou **Documents**. L’écran **Médias partagés** propose les vues **Médias**, **Vocaux**, **Fichiers** et **Liens**. Ouvrez un élément pour l’afficher ou le lire. Utilisez **Actualiser**, **Réessayer** après une erreur de chargement, ou **Charger plus** lorsque d’autres éléments sont disponibles.
+Ouvrez les détails de la conversation et, sous **Partagé dans la discussion**, ouvrez **Médias partagés** ou touchez **Voir les médias partagés**. L’écran **Médias partagés** propose les vues **Médias**, **Vocaux**, **Fichiers** et **Liens**. Ouvrez un élément pour l’afficher ou le lire. Utilisez **Actualiser**, **Réessayer** après une erreur de chargement, ou **Charger plus** lorsque d’autres éléments sont disponibles.
 
 ## Gérer un téléchargement isolé
 
@@ -71,7 +71,7 @@ L’écran **Utilisation des données** s’appelle désormais **Data & Storage*
 
 - **Chat Attachments** (Pièces jointes des discussions) : choisissez de qui les médias sont téléchargés automatiquement. **Désactivé** ne télécharge rien automatiquement. **Contacts** couvre les personnes que vous suivez et les discussions individuelles acceptées. **Accepted Chats** (Discussions acceptées), la valeur par défaut, y ajoute toutes les discussions et tous les groupes acceptés. Les médias de toute autre personne se téléchargent lorsque vous les touchez.
 - **Téléchargement automatique** : choisissez **Jamais**, **Wi-Fi uniquement** ou **Wi-Fi et données cellulaires** séparément pour **Photos**, **Audio**, **Vidéos** et **Fichiers**. Wi-Fi uniquement exclut les points d’accès personnels et le mode Données réduites. **Réinitialiser les réglages de téléchargement automatique** apparaît lorsque vos choix diffèrent des valeurs par défaut.
-- **Qualité des médias envoyés** : choisissez **Standard** ou **Élevée** pour **Photos et messages vocaux**. Les métadonnées d’identification des photos, y compris la localisation, sont supprimées aux deux niveaux. Les vidéos sont envoyées dans leur qualité d’origine, sans leurs métadonnées de localisation, d’appareil et de date.
+- **Qualité des médias envoyés** : choisissez **Standard** ou **Élevée** pour **Photos et messages vocaux**. Les métadonnées d’identification des photos, y compris la localisation, sont supprimées aux deux niveaux. Les vidéos sont envoyées dans leur qualité d’origine, leurs métadonnées de localisation, d’appareil et de date étant supprimées avant l’envoi, même si cet écran indique que les vidéos sont envoyées telles quelles.
 - **Gérer le stockage** : voir [Gérer le stockage](#manage-storage).
 
 Les médias des invitations que vous n’avez pas acceptées attendent toujours que vous les touchiez. Lorsque le mode Isolement d’iOS est activé, les téléchargements automatiques sont d’abord réglés sur **Désactivé** ; voir [Mode Isolement](/docs/using/privacy/ios#lockdown-mode).

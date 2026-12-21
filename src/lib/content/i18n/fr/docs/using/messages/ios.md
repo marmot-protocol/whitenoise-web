@@ -70,7 +70,7 @@ Les autocollants reçus peuvent afficher **Touchez pour charger l’autocollant*
 
 ## Partager un profil
 
-Touchez **+**, puis **User** (Utilisateur). Choisissez quelqu’un sous **Personnes**, ou cherchez avec **Name, npub, or NIP-05** (Nom, npub ou NIP-05). **Sélectionner une personne envoie immédiatement sa carte de profil.** La carte contient son nom de profil public et son `npub` ; les surnoms que vous définissez en privé ne sont pas inclus. Touchez une carte de profil dans une discussion pour ouvrir ce profil.
+**Sélectionner une personne envoie immédiatement sa carte de profil.** Touchez **+**, puis **User** (Utilisateur). Choisissez quelqu’un sous **Personnes**, ou cherchez avec **Name, npub, or NIP-05** (Nom, npub ou NIP-05). La carte contient son nom de profil public et son `npub` ; les surnoms que vous définissez en privé ne sont pas inclus. Touchez une carte de profil dans une discussion pour ouvrir ce profil.
 
 Une fiche de contact (vCard) envoyée par quelqu’un affiche le nom et les coordonnées du contact dans le message. Touchez-la pour voir les numéros de téléphone et les adresses e-mail qu’elle contient. Pour partager un contact de votre téléphone, touchez **+**, puis **Contact**, et choisissez le contact. Sa fiche est ajoutée à votre brouillon jusqu’à l’envoi.
 

@@ -70,7 +70,7 @@ Gelen çıkartmalarda **Çıkartmayı yüklemek için dokunun** veya **Yeniden d
 
 ## Profil paylaşma
 
-**+**, ardından **User** seçeneğine dokunun. **Kişiler** listesinden birini seçin veya **Name, npub, or NIP-05** alanında arayın. **Birini seçtiğinizde profil kartı hemen gönderilir.** Kart kişinin herkese açık profil adını ve `npub` anahtarını içerir. Kendiniz için belirlediğiniz takma adlar paylaşılmaz. Profili açmak için sohbetteki karta dokunun.
+**Birini seçtiğinizde profil kartı hemen gönderilir.** **+**, ardından **User** seçeneğine dokunun. **Kişiler** listesinden birini seçin veya **Name, npub, or NIP-05** alanında arayın. Kart kişinin herkese açık profil adını ve `npub` anahtarını içerir. Kendiniz için belirlediğiniz takma adlar paylaşılmaz. Profili açmak için sohbetteki karta dokunun.
 
 Birinin gönderdiği kişi kartı (vCard) kişinin adını ve ayrıntılarını mesajda gösterir. Telefon numaralarını ve e-posta adreslerini görmek için karta dokunun. Telefonunuzdaki bir kişiyi paylaşmak için **+**, ardından **Kişi** seçeneğine dokunun ve kişiyi seçin. Kişi kartı siz gönderene kadar taslakta kalır.
 

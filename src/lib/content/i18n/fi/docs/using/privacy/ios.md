@@ -25,7 +25,7 @@ Jokaisessa rivissä on vaihtoehdot **Pois** (lataa napauttamalla), **Contacts** 
 
 ## Lukitustila
 
-Kun iOS:n lukitustila on päällä, White Noise asettaa kaikkien neljän rivin oletukseksi **Pois** ja näyttää niiden yläpuolella Lockdown Mode Is On -ilmoituksen (lukitustila on päällä). Rivit, joita et ole muuttanut, lataavat silloin kuvat, liitteet, linkkien esikatselut ja GIFit vain, kun napautat niitä. Ilman lukitustilaa oletus on **Accepted Chats**.
+Kun iOS:n lukitustila on päällä, White Noise asettaa kaikkien neljän rivin oletukseksi **Pois** ja näyttää niiden yläpuolella **Lockdown Mode Is On** -ilmoituksen (lukitustila on päällä). Rivit, joita et ole muuttanut, lataavat silloin kuvat, liitteet, linkkien esikatselut ja GIFit vain, kun napautat niitä. Ilman lukitustilaa oletus on **Accepted Chats**.
 
 Itse asettamasi rivi säilyttää valintasi riippumatta siitä, onko lukitustila päällä vai ei, joten lukitustilan käyttöönotto ei kumoa aiemmin tekemääsi valintaa. Kun lukitustila on päällä, palautuspainikkeessa lukee **Reset to Lockdown Mode Defaults** (palauta lukitustilan oletukset). Myös **Data & Storage** kertoo, että automaattiset lataukset ovat oletuksena pois päältä, kun lukitustila on päällä.
 

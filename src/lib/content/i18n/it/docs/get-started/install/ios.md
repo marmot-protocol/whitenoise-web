@@ -72,7 +72,7 @@ Se il collegamento si interrompe, la schermata spiega il motivo, per esempio qua
 
 Le chat pronte compaiono man mano che l'altro dispositivo aggiunge questo. Le chat più vecchie che richiedono un aggiornamento restano sull’altro dispositivo finché tutti non aggiornano White Noise, poi si attivano automaticamente. Per saperne di più, tocca **Perché le mie chat non sono qui?** in un elenco delle chat vuoto, oppure **Altre informazioni** nel banner **Mancano chat precedenti?**.
 
-Se preferisci non collegare, puoi ricominciare da zero. White Noise smette allora di chiederti dei tuoi accessi precedenti, e qui compaiono solo le chat a cui verrai invitato da ora in poi. Puoi comunque collegare questo dispositivo più tardi. Apri **Impostazioni** → **Dispositivi**, tocca **No, ricomincia da zero** sotto **Accessi da controllare**, poi conferma.
+Se preferisci non collegare, puoi ricominciare da zero. White Noise smette allora di chiederti dei tuoi accessi precedenti, e qui compaiono solo le chat a cui verrai invitato da ora in poi. Puoi comunque collegare questo dispositivo più tardi. Apri **Impostazioni > Dispositivi**, tocca **No, ricomincia da zero** sotto **Accessi da controllare**, poi conferma.
 
 Su iPad gli stessi passaggi usano **Collega questo iPad**. Per approvare un collegamento sull'altro dispositivo, rimuovere un dispositivo o controllare gli accessi, vedi [Dispositivi](/docs/settings/ios#devices).
 

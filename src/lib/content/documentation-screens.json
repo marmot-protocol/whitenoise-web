@@ -440,7 +440,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Conversation/ConversationView.swift",
             "guide": "/docs/using/messages/ios#write-and-send",
             "visual": "ios-composer",
-            "reason": "Current simulator capture shows the message field and hold-to-dictate affordance, not successful transcription or delivery."
+            "reason": "Earlier simulator capture (2026.11.16 build 52) shows the message field and hold-to-dictate affordance, not successful transcription or delivery."
         },
         {
             "platform": "ios",
@@ -952,7 +952,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Conversation/EmojiPicker.swift",
             "guide": "/docs/using/messages/ios#custom-emoji",
             "visual": "ios-custom-emoji",
-            "reason": "Current simulator capture shows built-in custom emoji and the Emoji Sets button."
+            "reason": "Earlier simulator capture (2026.11.16 build 52) shows built-in custom emoji and the Emoji Sets button."
         },
         {
             "platform": "ios",
@@ -968,7 +968,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Conversation/StickerViews.swift",
             "guide": "/docs/using/messages/ios#stickers",
             "visual": "ios-stickers",
-            "reason": "Current simulator capture shows the installed Marmot pack; no sticker was sent."
+            "reason": "Earlier simulator capture (2026.11.16 build 52) shows the installed Marmot pack; no sticker was sent."
         },
         {
             "platform": "ios",
@@ -984,7 +984,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/DictationSettingsSection.swift",
             "guide": "/docs/using/messages/ios#hold-to-dictate",
             "visual": "ios-dictation",
-            "reason": "Current simulator capture shows Hold to Dictate and actual Speech Model status; microphone transcription is unverified."
+            "reason": "Earlier simulator capture (2026.11.16 build 52) shows Hold to Dictate and actual Speech Model status; microphone transcription is unverified."
         },
         {
             "platform": "ios",
@@ -1062,8 +1062,8 @@
             "platform": "ios",
             "id": "ManageStorageView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/ManageStorageView.swift",
-            "guide": "/docs/settings/ios#manage-storage",
-            "visual": "text",
+            "guide": "/docs/using/media/ios#manage-storage",
+            "visual": "ios-manage-storage",
             "reason": "The linked instructions describe this screen; another image is optional."
         },
         {

@@ -53,7 +53,7 @@ Um eine nicht gesendete Nachricht erneut zu senden, tippe auf ihre Zustellwarnun
 
 ## Geteilte Medien durchsuchen
 
-Öffne die Unterhaltungsdetails und wähle unter **Im Chat geteilt** eine der Optionen **Fotos & Videos**, **Links** oder **Dokumente**. Der Bildschirm **Geteilte Medien** hat die Ansichten **Medien**, **Sprache**, **Dateien** und **Links**. Öffne ein Element, um es anzusehen oder abzuspielen. Nutze **Aktualisieren**, **Erneut versuchen** nach einem Ladefehler oder **Mehr laden**, wenn weitere Elemente verfügbar sind.
+Öffne die Unterhaltungsdetails, öffne unter **Im Chat geteilt** den Bereich **Geteilte Medien** oder tippe auf **Geteilte Medien anzeigen**. Der Bildschirm **Geteilte Medien** hat die Ansichten **Medien**, **Sprache**, **Dateien** und **Links**. Öffne ein Element, um es anzusehen oder abzuspielen. Nutze **Aktualisieren**, **Erneut versuchen** nach einem Ladefehler oder **Mehr laden**, wenn weitere Elemente verfügbar sind.
 
 ## Einzelnen Download verwalten
 
@@ -71,7 +71,7 @@ Der Bildschirm **Datennutzung** heißt jetzt **Data & Storage** (Daten & Speiche
 
 - **Chat Attachments** (Chat-Anhänge): Wähle, wessen Medien automatisch heruntergeladen werden. **Aus** lädt nichts automatisch herunter. **Contacts** (Kontakte) umfasst Personen, denen du folgst, und angenommene Einzelchats. **Accepted Chats** (angenommene Chats), der Standard, nimmt alle angenommenen Chats und Gruppen hinzu. Medien von allen anderen werden heruntergeladen, wenn du sie antippst.
 - **Automatischer Download**: Wähle getrennt für **Fotos**, **Audio**, **Videos** und **Dateien** zwischen **Nie**, **Nur WLAN** oder **WLAN und Mobilfunk**. „Nur WLAN“ schließt persönliche Hotspots und den Datensparmodus aus. **Einstellungen für automatischen Download zurücksetzen** erscheint, wenn sich deine Auswahl von den Standardwerten unterscheidet.
-- **Qualität gesendeter Medien**: Wähle **Standard** oder **Hoch** für **Fotos und Sprachnachrichten**. Identifizierende Foto-Metadaten, auch der Standort, werden bei beiden Stufen entfernt. Videos werden in Originalqualität gesendet, ohne ihre Metadaten zu Standort, Gerät und Datum.
+- **Qualität gesendeter Medien**: Wähle **Standard** oder **Hoch** für **Fotos und Sprachnachrichten**. Identifizierende Foto-Metadaten, auch der Standort, werden bei beiden Stufen entfernt. Videos werden in Originalqualität gesendet, wobei ihre Metadaten zu Standort, Gerät und Datum vor dem Senden entfernt werden, auch wenn dieser Bildschirm sagt, dass Videos unverändert gesendet werden.
 - **Speicher verwalten**: Siehe [Speicher verwalten](#manage-storage).
 
 Medien in Einladungen, die du nicht angenommen hast, warten immer auf ein Antippen. Solange der iOS-Blockierungsmodus an ist, stehen automatische Downloads anfangs auf **Aus**; siehe [Blockierungsmodus](/docs/using/privacy/ios#lockdown-mode).

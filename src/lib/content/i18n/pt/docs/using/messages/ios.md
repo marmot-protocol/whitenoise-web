@@ -70,7 +70,7 @@ As figurinhas recebidas podem mostrar **Toque para carregar a figurinha** ou **T
 
 ## Compartilhar um perfil
 
-Toque em **+** e depois em **User** (usuário). Escolha alguém em **Pessoas** ou use o campo **Name, npub, or NIP-05** para pesquisar por nome, npub ou NIP-05. **O cartão de perfil é enviado assim que você seleciona uma pessoa.** O cartão contém o nome público e o `npub` dela, sem os apelidos que você definiu em privado. Toque no cartão de perfil em uma conversa para abrir o perfil correspondente.
+**O cartão de perfil é enviado assim que você seleciona uma pessoa.** Toque em **+** e depois em **User** (usuário). Escolha alguém em **Pessoas** ou use o campo **Name, npub, or NIP-05** para pesquisar por nome, npub ou NIP-05. O cartão contém o nome público e o `npub` dela, sem os apelidos que você definiu em privado. Toque no cartão de perfil em uma conversa para abrir o perfil correspondente.
 
 Quando alguém envia um cartão de contato (vCard), o nome e os dados do contato aparecem na mensagem. Toque no cartão para ver os números de telefone e endereços de e-mail. Para compartilhar um contato do seu celular, toque em **+**, depois em **Contato** e selecione o contato. O cartão fica no rascunho até você enviar a mensagem.
 

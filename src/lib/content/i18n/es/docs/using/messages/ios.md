@@ -70,7 +70,7 @@ Los stickers recibidos pueden mostrar **Toca para cargar el sticker** o **Toca p
 
 ## Compartir un perfil
 
-Toca **+** y luego **User** (usuario). Elige a alguien en **Personas**, o busca con **Name, npub, or NIP-05** (nombre, npub o NIP-05). **Al seleccionar a una persona, su tarjeta de perfil se envía de inmediato.** La tarjeta contiene el nombre de su perfil público y su `npub`; los apodos que hayas puesto en privado no se incluyen. Toca una tarjeta de perfil en un chat para abrir ese perfil.
+**Al seleccionar a una persona, su tarjeta de perfil se envía de inmediato.** Toca **+** y luego **User** (usuario). Elige a alguien en **Personas**, o busca con **Name, npub, or NIP-05** (nombre, npub o NIP-05). La tarjeta contiene el nombre de su perfil público y su `npub`; los apodos que hayas puesto en privado no se incluyen. Toca una tarjeta de perfil en un chat para abrir ese perfil.
 
 Una tarjeta de contacto (vCard) que alguien envía muestra el nombre y los datos del contacto en el mensaje. Tócala para ver los números de teléfono y las direcciones de correo que contiene. Para compartir un contacto de tu teléfono, toca **+**, luego **Contacto**, y elige el contacto. Su tarjeta se añade a tu borrador hasta que la envíes.
 

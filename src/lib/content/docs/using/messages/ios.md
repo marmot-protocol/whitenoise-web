@@ -70,7 +70,7 @@ Received stickers may show **Tap to load sticker** or **Tap to retry**. Automati
 
 ## Share a profile
 
-Tap **+**, then **User**. Pick someone under **People**, or search with **Name, npub, or NIP-05**. **Selecting a person sends their profile card immediately.** The card carries their public profile name and `npub`; nicknames you set privately aren't included. Tap a profile card in a chat to open that profile.
+**Selecting a person sends their profile card immediately.** Tap **+**, then **User**. Pick someone under **People**, or search with **Name, npub, or NIP-05**. The card carries their public profile name and `npub`; nicknames you set privately aren't included. Tap a profile card in a chat to open that profile.
 
 A contact card (vCard) someone sends shows the contact's name and details in the message. Tap it to see the phone numbers and email addresses inside. To share a contact from your phone, tap **+**, then **Contact**, and pick the contact. Its card is added to your draft until you send.
 

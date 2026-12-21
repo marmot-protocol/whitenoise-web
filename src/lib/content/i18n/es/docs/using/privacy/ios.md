@@ -25,7 +25,7 @@ Cada fila ofrece **Desactivado** (toca para cargar manualmente), **Contacts** (c
 
 ## Modo de aislamiento
 
-Cuando el modo de aislamiento (Lockdown Mode) de iOS está activado, White Noise establece **Desactivado** como valor predeterminado de las cuatro filas y muestra encima de ellas un aviso Lockdown Mode Is On (el modo de aislamiento está activado). Las filas que no hayas cambiado solo cargan entonces imágenes, adjuntos, vistas previas de enlaces y GIFs cuando los tocas. Sin el modo de aislamiento, el valor predeterminado es **Accepted Chats**.
+Cuando el modo de aislamiento (Lockdown Mode) de iOS está activado, White Noise establece **Desactivado** como valor predeterminado de las cuatro filas y muestra encima de ellas un aviso **Lockdown Mode Is On** (el modo de aislamiento está activado). Las filas que no hayas cambiado solo cargan entonces imágenes, adjuntos, vistas previas de enlaces y GIFs cuando los tocas. Sin el modo de aislamiento, el valor predeterminado es **Accepted Chats**.
 
 Los ajustes que ya cambiaste se conservan al activar o desactivar el modo de aislamiento. Mientras el modo de aislamiento está activado, el botón de restablecer dice **Reset to Lockdown Mode Defaults** (restablecer los valores predeterminados del modo de aislamiento). **Data & Storage** también indica que las descargas automáticas están desactivadas de forma predeterminada mientras el modo de aislamiento está activado.
 

@@ -25,7 +25,7 @@ Chaque ligne propose **Désactivé** (touchez pour charger manuellement), **Cont
 
 ## Mode Isolement
 
-Lorsque le mode Isolement d’iOS est activé, White Noise règle par défaut les quatre lignes sur **Désactivé** et affiche au-dessus une bannière « Lockdown Mode Is On » (Le mode Isolement est activé). Les lignes que vous n’avez pas modifiées ne chargent alors les images, les pièces jointes, les aperçus de liens et les GIF que lorsque vous les touchez. Sans le mode Isolement, la valeur par défaut est **Accepted Chats**.
+Lorsque le mode Isolement d’iOS est activé, White Noise règle par défaut les quatre lignes sur **Désactivé** et affiche au-dessus une bannière **Lockdown Mode Is On** (Le mode Isolement est activé). Les lignes que vous n’avez pas modifiées ne chargent alors les images, les pièces jointes, les aperçus de liens et les GIF que lorsque vous les touchez. Sans le mode Isolement, la valeur par défaut est **Accepted Chats**.
 
 Une ligne que vous avez réglée vous-même conserve votre choix, que le mode Isolement soit activé ou non ; activer le mode Isolement n’annule donc pas un choix fait auparavant. Lorsque le mode Isolement est activé, le bouton de réinitialisation indique **Reset to Lockdown Mode Defaults** (Rétablir les valeurs par défaut du mode Isolement). **Data & Storage** indique aussi que les téléchargements automatiques sont désactivés par défaut lorsque le mode Isolement est activé.
 

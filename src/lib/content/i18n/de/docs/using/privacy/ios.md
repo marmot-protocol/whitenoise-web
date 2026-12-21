@@ -25,7 +25,7 @@ Jede Zeile bietet **Aus** (zum manuellen Laden antippen), **Contacts** (Kontakte
 
 ## Blockierungsmodus
 
-Wenn der iOS-Blockierungsmodus an ist, setzt White Noise die Standardwerte aller vier Zeilen auf **Aus** und zeigt darüber das Banner Lockdown Mode Is On (Blockierungsmodus ist aktiv). Zeilen, die du nicht geändert hast, laden Bilder, Anhänge, Link-Vorschauen und GIFs dann nur, wenn du sie antippst. Ohne Blockierungsmodus ist der Standard **Accepted Chats**.
+Wenn der iOS-Blockierungsmodus an ist, setzt White Noise die Standardwerte aller vier Zeilen auf **Aus** und zeigt darüber das Banner **Lockdown Mode Is On** (Blockierungsmodus ist aktiv). Zeilen, die du nicht geändert hast, laden Bilder, Anhänge, Link-Vorschauen und GIFs dann nur, wenn du sie antippst. Ohne Blockierungsmodus ist der Standard **Accepted Chats**.
 
 Eine Zeile, die du selbst eingestellt hast, behält deine Wahl, egal ob der Blockierungsmodus an oder aus ist. Das Einschalten des Blockierungsmodus macht also keine Wahl rückgängig, die du vorher getroffen hast. Solange der Blockierungsmodus an ist, heißt die Schaltfläche zum Zurücksetzen **Reset to Lockdown Mode Defaults** (Auf Standards des Blockierungsmodus zurücksetzen). Auch **Data & Storage** weist darauf hin, dass automatische Downloads standardmäßig aus sind, solange der Blockierungsmodus an ist.
 

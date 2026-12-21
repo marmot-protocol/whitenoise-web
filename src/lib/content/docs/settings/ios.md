@@ -30,7 +30,7 @@ The other rows come in four groups:
 
 A linked device gets your chats and can read and send messages as you. Link only a device you're setting up yourself and have in front of you. White Noise never contacts you to ask you to link a device or compare emoji, so if someone asks you to do either, it's a scam.
 
-Open **Settings > Devices**. **This Device** is listed first, then **Your Other Devices**. Each row shows the device name, the app, when it was last active and any status, such as **Inactive** or Not seen for 30 days. If this device isn't linked yet, the screen says This device isn’t linked to any other devices.
+Open **Settings > Devices**. **This Device** is listed first, then **Your Other Devices**. Each row shows the device name, the app, when it was last active and any status, such as **Inactive** or **Not seen for 30 days**. If this device isn't linked yet, the screen says **This device isn’t linked to any other devices.**
 
 ### Link a new device
 
@@ -38,7 +38,7 @@ Both devices need an up-to-date version of White Noise and must be online. The d
 
 1. On the new device, install White Noise and sign in with this profile's private key. If the new device is still in first setup, it offers to link right away; see [Link this iPhone](/docs/get-started/install/ios#link-this-iphone) and continue at step 3.
 2. On the new device, open **Settings > Devices**, tap **Link to Another Device**, then tap **Start Linking**. The request expires after 10 minutes.
-3. On the device that has your chats, tap the A device wants to link banner on the chat list, or the request under **Link Requests** in **Settings > Devices**.
+3. On the device that has your chats, tap the **A device wants to link** banner on the chat list, or the request under **Link Requests** in **Settings > Devices**.
 4. **Did You Start This?** asks you to confirm that you started the link and that the new device is in front of you. If both are true, tap **The New Device Is With Me**. This button becomes available after a few seconds, or after a longer wait while you're on a phone call.
 5. Tap the button to show the emoji and authenticate with Face ID, Touch ID or your passcode.
 6. Check that both devices show the same emoji, in the same order. On the new device, tap **They Match**.
@@ -199,7 +199,7 @@ Your agent runs on your own machine or server as a separate Marmot account, and 
 Both actions are at the bottom of the main Settings screen and apply to the active profile.
 
 - **Sign Out** opens a sheet. With **Wipe Local Data** off, your profile and chats stay on this device; tap **Sign Out**. With it on, this profile's chats, media and secret key are erased from this device. If you have linked devices, they keep the chats they're in and finish removing this device from them, and you leave any other chats. Without linked devices, you leave your groups. Type the profile name under **Profile name**, then tap **Sign Out and Delete Data**. If signing out fails, the sheet says Couldn't sign out. Try again.
-- **Delete Profile** signs you out and permanently removes this profile's chats, media, drafts, secret key and local settings from this device. You leave your groups, and your other profiles are unaffected. Type the profile name under **Profile name** to enable the button. If it fails, the screen says Couldn't wipe profile.
+- **Delete Profile** signs you out and permanently removes this profile's chats, media, drafts, secret key and local settings from this device. If you have linked devices, they keep the chats they're in and finish removing this device from them, and you leave any other chats. Without linked devices, you leave your groups. Your other profiles are unaffected. Type the profile name under **Profile name** to enable the button. If it fails, the screen says Couldn't wipe profile.
 
 Copies of messages and profile information held by other people or independent relays may remain. Keep White Noise open until cleanup finishes. Leaving chats can take up to a minute; with linked devices, your other devices finish removing this one in about 30 seconds. Check **Cleanup Details** if some cleanup couldn't finish. It can also say your other devices couldn't be reached, in which case they may still list this device until you remove it from one of them. If other profiles are signed in, choose one to continue; otherwise use **Sign In**. A saved profile under **Ready to sign in** still needs its private key.
 
@@ -213,7 +213,7 @@ Read [Identity and keys](/docs/settings/identity) before you use either one.
 | Enter key | Return adds a new line | Enter key behavior choice, and Shift+Enter always adds a new line |
 | Dictation | Hold the message field on iOS 26+; switch and model status in Appearance | Separate dictation settings |
 | Custom emoji and stickers | Composer **+** menu, with emoji sets and sticker packs | Separate controls and settings |
-| Folders, read aloud and translate | No corresponding iOS settings | Separate settings screens |
+| Folders, read aloud and translate | **Read Aloud** is in message actions (no separate settings screen); no folders or translation settings | Separate settings screens |
 | Screen privacy | Hide Sensitive Content, and screenshots still work | Screen security blocks screenshots |
 | App lock | Face ID/Touch ID/passcode, with Auto-Lock delay | Device screen lock, with Auto-lock |
 | Removing data | Sign Out (with optional Wipe Local Data) and Delete Profile in Settings, Erase App Data in Privacy & Security | Sign Out and Sign Out & Wipe in Profile Keys |

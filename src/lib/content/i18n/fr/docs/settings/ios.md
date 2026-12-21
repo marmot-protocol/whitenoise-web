@@ -30,7 +30,7 @@ Les autres lignes sont réparties en quatre groupes :
 
 Un appareil associé reçoit vos discussions et peut lire et envoyer des messages en votre nom. N’associez qu’un appareil que vous configurez vous-même et que vous avez devant vous. White Noise ne vous contacte jamais pour vous demander d’associer un appareil ou de comparer des emojis : si quelqu’un vous demande l’un ou l’autre, c’est une arnaque.
 
-Ouvrez **Paramètres > Appareils**. **Cet appareil** apparaît en premier, puis **Vos autres appareils**. Chaque ligne affiche le nom de l’appareil, l’application, sa dernière activité et un éventuel état, comme **Inactif** ou « Inactif depuis 30 jours ». Si cet appareil n’est pas encore associé, l’écran indique « Cet appareil n’est associé à aucun autre appareil. »
+Ouvrez **Paramètres > Appareils**. **Cet appareil** apparaît en premier, puis **Vos autres appareils**. Chaque ligne affiche le nom de l’appareil, l’application, sa dernière activité et un éventuel état, comme **Inactif** ou **Inactif depuis 30 jours**. Si cet appareil n’est pas encore associé, l’écran indique **Cet appareil n’est associé à aucun autre appareil.**
 
 ### Associer un nouvel appareil
 
@@ -38,7 +38,7 @@ Les deux appareils doivent disposer d’une version à jour de White Noise et ê
 
 1. Sur le nouvel appareil, installez White Noise et connectez-vous avec la clé privée de ce profil. Si le nouvel appareil en est encore à la première configuration, il propose de l’associer tout de suite ; voir [Associer cet iPhone](/docs/get-started/install/ios#link-this-iphone) et reprenez à l’étape 3.
 2. Sur le nouvel appareil, ouvrez **Paramètres > Appareils**, touchez **Associer à un autre appareil**, puis **Commencer l’association**. La demande expire au bout de 10 minutes.
-3. Sur l’appareil qui contient vos discussions, touchez la bannière « Un appareil souhaite être associé » dans la liste des discussions, ou la demande sous **Demandes d’association** dans **Paramètres > Appareils**.
+3. Sur l’appareil qui contient vos discussions, touchez la bannière **Un appareil souhaite être associé** dans la liste des discussions, ou la demande sous **Demandes d’association** dans **Paramètres > Appareils**.
 4. **Avez-vous lancé cette demande ?** vous demande de confirmer que vous avez lancé l’association et que le nouvel appareil est devant vous. Si c’est bien le cas, touchez **Le nouvel appareil est avec moi**. Ce bouton devient disponible au bout de quelques secondes, ou après une attente plus longue si vous êtes en communication téléphonique.
 5. Touchez le bouton qui affiche les emojis et authentifiez-vous avec Face ID, Touch ID ou votre code.
 6. Vérifiez que les deux appareils affichent les mêmes emojis, dans le même ordre. Sur le nouvel appareil, touchez **Ils correspondent**.
@@ -199,7 +199,7 @@ Les **Outils de développement** servent uniquement au développement et aux tes
 Les deux actions se trouvent en bas de l’écran principal des Paramètres et s’appliquent au profil actif.
 
 - **Se déconnecter** ouvre une fenêtre. Avec **Effacer les données locales** désactivé, votre profil et vos discussions restent sur cet appareil ; touchez **Se déconnecter**. Avec cette option activée, les discussions, les médias et la clé secrète de ce profil sont effacés de cet appareil. Si vous avez des appareils associés, ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous quittez les autres discussions. Sans appareils associés, vous quittez vos groupes. Saisissez le nom du profil sous **Nom du profil**, puis touchez **Se déconnecter et supprimer les données**. Si la déconnexion échoue, la fenêtre indique « Impossible de se déconnecter. Réessayez. »
-- **Supprimer le profil** vous déconnecte et supprime définitivement de cet appareil les discussions, les médias, les brouillons, la clé secrète et les réglages locaux de ce profil. Vous quittez vos groupes, et vos autres profils ne sont pas affectés. Saisissez le nom du profil sous **Nom du profil** pour activer le bouton. En cas d’échec, l’écran indique « Impossible d’effacer le profil ».
+- **Supprimer le profil** vous déconnecte et supprime définitivement de cet appareil les discussions, les médias, les brouillons, la clé secrète et les réglages locaux de ce profil. Si vous avez des appareils associés, ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous quittez les autres discussions. Sans appareils associés, vous quittez vos groupes. Vos autres profils ne sont pas affectés. Saisissez le nom du profil sous **Nom du profil** pour activer le bouton. En cas d’échec, l’écran indique « Impossible d’effacer le profil ».
 
 Les copies de messages et d’informations de profil détenues par d’autres personnes ou par des relais indépendants peuvent subsister. Gardez White Noise ouvert jusqu’à la fin du nettoyage. Quitter les discussions peut prendre jusqu’à une minute ; avec des appareils associés, vos autres appareils finissent de retirer celui-ci en 30 secondes environ. Consultez **Détails du nettoyage** si une partie du nettoyage n’a pas pu aboutir. Cet écran peut aussi indiquer que vos autres appareils n’ont pas pu être joints ; ils peuvent alors continuer à afficher cet appareil jusqu’à ce que vous le retiriez depuis l’un d’eux. Si d’autres profils sont connectés, choisissez-en un pour continuer ; sinon, utilisez **Se connecter**. Un profil enregistré sous **Prêt à se connecter** a toujours besoin de sa clé privée.
 
@@ -213,7 +213,7 @@ Lisez [Identité et clés](/docs/settings/identity) avant d’utiliser l’une o
 | Touche Entrée | Retour ajoute une nouvelle ligne | Choix du comportement de la touche Entrée, et Maj+Entrée ajoute toujours une nouvelle ligne |
 | Dictée | Maintenez le champ de message sous iOS 26+ ; commutateur et état du modèle dans Apparence | Paramètres de dictée distincts |
 | Emojis personnalisés et autocollants | Menu **+** de la zone de saisie, avec des ensembles d’emojis et des packs d’autocollants | Commandes et paramètres distincts |
-| Dossiers, lecture à voix haute et traduction | Aucun paramètre correspondant sur iOS | Écrans de paramètres distincts |
+| Dossiers, lecture à voix haute et traduction | **Lire à voix haute** se trouve dans les actions sur les messages (pas d’écran de paramètres distinct) ; aucun paramètre de dossiers ni de traduction | Écrans de paramètres distincts |
 | Confidentialité de l’écran | Masquer le contenu sensible, et les captures d’écran fonctionnent toujours | La sécurité de l’écran bloque les captures d’écran |
 | Verrouillage de l’app | Face ID/Touch ID/code, avec délai de verrouillage automatique | Verrouillage d’écran de l’appareil, avec verrouillage automatique |
 | Suppression des données | Se déconnecter (avec Effacer les données locales en option) et Supprimer le profil dans les Paramètres, Effacer les données de l’app dans Confidentialité et sécurité | Se déconnecter et Se déconnecter & effacer dans Clés du profil |
