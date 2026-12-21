@@ -277,6 +277,6 @@
     },
     "using/privacy/macos": {
         "title": "Ajustes de privacidad y seguridad",
-        "description": "Controla el contenido remoto y los diagnósticos, administra contactos bloqueados y borra los datos de la app en tu Mac."
+        "description": "Controla el contenido remoto y los diagnósticos, administra usuarios bloqueados y borra los datos de la app en tu Mac."
     }
 }

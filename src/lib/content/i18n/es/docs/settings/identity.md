@@ -2,7 +2,7 @@
 
 Tu perfil se identifica mediante un par de claves. Comparte tu **clave pública** para que otras personas puedan encontrarte y conectar contigo. Quien tenga tu **clave privada** puede usar tu perfil, y White Noise no puede recuperarla por ti.
 
-Los procedimientos siguientes cubren Android e iOS. En Linux, usa [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) para las contraseñas de la bóveda, las claves de identidad y los límites de las copias de seguridad, y [Tu perfil](/docs/using/profiles/linux) para eliminar la cuenta. No uses el procedimiento de copia de seguridad del teléfono para recuperar una bóveda de Linux. En macOS, consulta [Haz una copia de seguridad y recupera tu cuenta](/docs/using/recovery/macos) y [Tu perfil](/docs/using/profiles/macos#sign-out).
+Los procedimientos siguientes cubren Android e iOS. En Linux, usa [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) para las contraseñas de la bóveda, las claves de identidad y los límites de las copias de seguridad, y [Tu perfil](/docs/using/profiles/linux) para eliminar la cuenta. No uses el procedimiento de copia de seguridad del teléfono para recuperar una bóveda de Linux. En macOS, consulta [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/macos) y [Tu perfil](/docs/using/profiles/macos#sign-out).
 
 > **Importante:** Tu clave privada solo restaura tu identidad. Después de un borrado, los grupos, mensajes y archivos multimedia anteriores desaparecen de ese dispositivo, incluso si vuelves a iniciar sesión con la misma clave, y necesitas invitaciones nuevas para volver a unirte a los grupos. Consulta Recuperación para [Android](/docs/using/recovery/android) o [iOS](/docs/using/recovery/ios).
 
