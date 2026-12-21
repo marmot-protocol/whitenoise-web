@@ -29,7 +29,7 @@ Un mensaje puede tener hasta 8.000 caracteres. Si es más largo, no se envía y 
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Campo de redacción con el borrador: Las ardillas se comieron el orden del día de la reunión." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Escribe en Mensaje y toca Enviar mensaje. El borrador son datos de prueba ficticios. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-Si no se puede iniciar el chat, revisa tu conexión y toca **Reintentar**. Si White Noise muestra **Chat creado** con **Abrir chat**, el chat existe y aún está llegando a tu lista; espera un momento y toca **Abrir chat**. Si falla un mensaje tuyo, White Noise muestra **Envío fallido**. Revisa tu conexión y elige **Reintentar** en el mensaje, o **Descartar mensaje fallido** para quitarlo de tu chat. Algunos envíos fallidos ofrecen solo **Descartar**. Consulta [Problemas de entrega](/docs/troubleshooting/delivery).
+Si no se puede iniciar el chat, revisa tu conexión y toca **Reintentar**. Si White Noise muestra **Chat creado** con **Abrir chat**, el chat existe y aún está llegando a tu lista; espera un momento y toca **Abrir chat**. Si falla un mensaje tuyo, White Noise muestra **Envío fallido**. Revisa tu conexión y elige **Reintentar** en el mensaje, o **Descartar mensaje fallido** para quitarlo de tu chat. Algunos mensajes que no se han enviado solo se pueden descartar. Consulta [Problemas de entrega](/docs/troubleshooting/delivery).
 
 ## Deja que otros te escriban
 

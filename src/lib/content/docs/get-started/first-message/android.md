@@ -29,7 +29,7 @@ A message can hold up to 8,000 characters. A longer one is not sent, and White N
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Message composer holding the draft: The squirrels ate the meeting agenda." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Write in Message, then tap Send. The draft is fictional test data. Select the image to enlarge.</figcaption></figure>
 
-If starting the chat fails, check your connection and tap **Retry**. If White Noise shows **Chat created** with **Open chat**, the chat exists and is still reaching your list, so wait a moment and tap **Open chat**. If a message of yours fails, White Noise shows **Send failed**. Check your connection, then choose **Retry** on the message, or **Discard failed message** to remove it from your chat. Some failed sends offer only **Discard**. See [Delivery problems](/docs/troubleshooting/delivery).
+If starting the chat fails, check your connection and tap **Retry**. If White Noise shows **Chat created** with **Open chat**, the chat exists and is still reaching your list, so wait a moment and tap **Open chat**. If a message of yours fails, White Noise shows **Send failed**. Check your connection, then choose **Retry** on the message, or **Discard failed message** to remove it from your chat. For some failed sends, discarding the message is the only option. See [Delivery problems](/docs/troubleshooting/delivery).
 
 ## Let others message you
 

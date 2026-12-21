@@ -29,7 +29,7 @@
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="消息输入框中的草稿：松鼠把会议议程吃掉了。" loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">在“消息”中输入内容，然后点按“发送”。草稿是虚构的测试数据。点选图片可放大。</figcaption></figure>
 
-如果开始聊天失败，请检查网络连接并点按**重试**。如果 White Noise 显示**聊天已创建**和**打开聊天**，说明聊天已经存在，只是还在同步到你的列表中，请稍等片刻，然后点按**打开聊天**。如果你的某条消息发送失败，White Noise 会显示**发送失败**。请检查网络连接，然后在该消息上选择**重试**，或选择**丢弃发送失败的消息**将其从聊天中移除。有些发送失败的消息只提供**丢弃**。参阅[送达问题](/docs/troubleshooting/delivery)。
+如果开始聊天失败，请检查网络连接并点按**重试**。如果 White Noise 显示**聊天已创建**和**打开聊天**，说明聊天已经存在，只是还在同步到你的列表中，请稍等片刻，然后点按**打开聊天**。如果你的某条消息发送失败，White Noise 会显示**发送失败**。请检查网络连接，然后在该消息上选择**重试**，或选择**丢弃发送失败的消息**将其从聊天中移除。有些发送失败的消息只能丢弃。参阅[送达问题](/docs/troubleshooting/delivery)。
 
 ## 让别人给你发消息
 
