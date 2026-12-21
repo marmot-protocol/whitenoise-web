@@ -37,11 +37,11 @@ Anahtarınız kimliğinizi geri getirebilir, sohbetlerinizi geri getirmeyebilir.
 
 > **Windows'ta kaldırmadan veya yükleyiciyi yeniden çalıştırmadan önce:** İki işlem de o bilgisayardaki cihaz kasasını, yerel hesap anahtarlarını, sohbetleri ve ayarları siler. Windows, yükleyicinin `%LOCALAPPDATA%\WhiteNoise` klasörünü ve `%LOCALAPPDATA%\whitenoise` veri klasörünü aynı klasör olarak görür. İki işlem de bu klasörü temizler. Bu durum, taşınabilir ZIP'i kullandıktan sonra da geçerlidir. Önce her yerel hesabın kimliğini dışa aktarın ve isterseniz ayarları yedekleyin. Dosyaları bu klasörün dışında saklayın.
 
-Windows'ta White Noise'u güncellemek için [White Noise'u güncel tutun](/docs/get-started/install/linux#keep-white-noise-up-to-date) bölümündeki uygulama güncelleyicisini kullanın. Yükleyiciyi yeniden çalıştırmak verilerinizi siler.
+Windows'ta White Noise'u güncellemek için [White Noise'u güncel tutun](/docs/get-started/install/linux#keep-white-noise-up-to-date) bölümündeki uygulama güncelleyicisini kullanın. Yükleyiciyi yeniden çalıştırmak güncelleme değildir.
 
 ## Yerel bir kimliği dışa aktarın
 
-> **Dışa aktarmadan önce:** nsec'inize sahip olan herkes sizin yerinize hareket edebilir. Şifreli bir anahtar dışa aktarımına ve parolasına sahip olan herkes de aynısını yapabilir. Güvenilir bir depolama kullanın ve parolayı dışa aktarımdan ayrı tutun.
+> **Dışa aktarmadan önce:** nsec'inize sahip olan herkes sizin adınıza işlem yapabilir. Şifreli bir anahtar dışa aktarımına ve parolasına sahip olan herkes de aynısını yapabilir. Güvenilir bir depolama kullanın ve parolayı dışa aktarımdan ayrı tutun.
 
 1. Yedeklemek istediğiniz hesaba geçin.
 2. **Settings > Account & devices** yolunu açın.
@@ -62,7 +62,7 @@ Seçtiğiniz hedefin değerin tamamını kaydettiğini kontrol edin. Her yerel h
 
 Asıl hesabı veya uygulama verilerini silmeden önce NIP-49 dışa aktarımının şifresini çözmek için güvenilir bir yerel yöntem bulun ve doğru nsec anahtarını kurtarabildiğinizi doğrulayın. Kurtarmayı doğrulayana kadar asıl kurulumu saklayın. Anahtarı ve parolayı bir web sitesine yüklemeyin.
 
-Kurtarılan bir nsec ile giriş yapmak için [White Noise'u kurun ve ayarlayın](/docs/get-started/install/linux) sayfasını izleyin. Bu, kimliğe giriş yapar; eski mesaj veritabanının geri yüklenmiş bir kopyasına değil.
+Kurtarılan bir nsec ile giriş yapmak için [White Noise'u kurun ve ayarlayın](/docs/get-started/install/linux) sayfasını izleyin. Böylece eski mesaj veritabanının geri yüklenmiş bir kopyasına değil, kimliğe giriş yaparsınız.
 
 ### Uzak imzalayıcı hesapları
 
@@ -84,7 +84,7 @@ White Noise, uzak imzalayıcının gizli kimlik anahtarını gösteremez veya d�
 3. Yedek için bir parola belirleyin, parolayı yeniden girin ve **Create backup** düğmesini seçin.
 4. Kaydetme penceresini tamamlayın. Varsayılan dosya adı `whitenoise-backup.wnbk`'dir.
 
-Uygulama dosya yazıldıktan sonra **Backup created.** (Yedek oluşturuldu.) bildirir ve **Last backup** (Son yedek) alanını günceller. İptal edilen bir kayıt, kaydedilmiş bir yedek değildir. Bu parolayı saklayın: kasa parolası da bir kimlik anahtarı parolası da, aynı değeri bilerek kullanmadıysanız dosyayı açmaz.
+Uygulama dosya yazıldıktan sonra **Backup created.** (Yedek oluşturuldu.) bildirir ve **Last backup** (Son yedek) alanını günceller. Kaydetmeyi iptal ederseniz yedek kaydedilmez. Bu parolayı saklayın: kasa parolası da bir kimlik anahtarı parolası da, aynı değeri bilerek kullanmadıysanız dosyayı açmaz.
 
 ## Bir ayar yedeğini içe aktarın
 
@@ -110,6 +110,6 @@ Profilinizdeki **Sign out** seçeneği bu hesabın anahtarlarını ve sohbetleri
 
 Silme işlemi sırasında **Sign out and wipe your profile?** sorusu çıkar. **Sign out and wipe** düğmesiyle onaylayın. Hesabın sohbetlerini bu cihazda korumak için **Sign out** seçeneğini kullanın.
 
-> **Kasayı silmeden önce:** Parola ekranından kasayı silmek, bu bilgisayardaki kasada bulunan tüm hesaplara erişimi, bekleyen gönderileri, önbelleğe alınmış medyayı, kayıtlı çıkartmaları ve GIF'leri siler. `.wnbk` yedeği bunları geri yüklemez. Diğer cihazlar, herkese açık profiller ve grup üyelikleri etkilenmez.
+> **Kasayı silmeden önce:** Parola ekranından kasayı silmek parolayı kurtarmaz; verileri silen bir sıfırlamadır. Bu bilgisayardaki kasada bulunan tüm hesapları hesap erişimi, bekleyen gönderiler, önbelleğe alınmış medya, kayıtlı çıkartmalar ve GIF'lerle birlikte siler. `.wnbk` yedeği bunların yerini tutmaz. Diğer cihazlar, herkese açık profiller ve grup üyelikleri etkilenmez.
 
 Parolanızı unutursanız **Forgot password?** seçeneklerinizi açıklar. **Review local data deletion** kasayı sildiğinizde kaldırılacak verileri listeler. **Keep vault** kasayı olduğu gibi bırakır, **Delete vault** kasayı siler. Parola hatasını gidermek için kasayı silmeyin. Herhangi bir şeyi sıfırlamadan önce mevcut uygulama verilerini saklayın ve ayrı kimlik veya imzalayıcı yedeklerinizi kontrol edin. Sorununuzu nasıl anlatacağınızı öğrenmek için [Erişim sorunları](/docs/troubleshooting/access) bölümüne bakın.

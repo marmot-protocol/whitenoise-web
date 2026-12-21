@@ -1,6 +1,6 @@
 # White Noise installieren und einrichten
 
-White Noise läuft unter Windows und Linux als dieselbe Desktop-App. Für Windows gibt es ein Installationsprogramm und eine portable ZIP-Datei. Für Linux gibt es ein AppImage und ein Flatpak-Bundle für x86-64 sowie portable Tarballs für x86-64 und ARM64. Wähle das Paket für dein System, erstelle einen passwortgeschützten Geräte-Tresor und füge ein Nostr-Konto hinzu.
+White Noise läuft unter Windows und Linux als dieselbe Desktop-App. Für Windows gibt es ein Installationsprogramm und eine portable ZIP-Datei. Für Linux gibt es ein AppImage und ein Flatpak-Bundle für x86-64 sowie portable Tarballs für x86-64 und ARM64. Wähle das Paket für dein System, erstelle einen passwortgeschützten Gerätetresor und füge ein Nostr-Konto hinzu.
 
 Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)). Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Einige Bildschirme sehen mittlerweile anders aus. Die Windows-Pakete wurden für diese Anleitung nicht ausgeführt. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
@@ -14,7 +14,7 @@ Zur Version gehört die Datei `SHA256SUMS.txt`. Vergleiche zur Prüfung den SHA-
 
 White Noise braucht Windows 10 oder neuer auf einem 64-Bit-PC mit x86-64-Prozessor. Für ARM-Prozessoren gibt es kein Windows-Paket.
 
-> **Vor der Deinstallation oder einem erneuten Start von Setup:** Bei der Deinstallation von White Noise werden der Geräte-Tresor, die lokalen Kontoschlüssel, die Chats und die Einstellungen auf diesem Computer gelöscht. Dieselben Daten werden auch gelöscht, wenn du in Setup bestätigst, eine Installation zu ersetzen. Das gilt auch, wenn du vorher die portable ZIP-Datei verwendet hast. Windows behandelt den Installationsordner `%LOCALAPPDATA%\WhiteNoise` und den Datenordner `%LOCALAPPDATA%\whitenoise` als denselben Ordner. [Exportiere zuerst die verschlüsselte Identität jedes lokalen Kontos](/docs/using/recovery/linux#export-a-local-identity) und bei Bedarf [ein Einstellungsbackup](/docs/using/recovery/linux#create-a-settings-backup). Speichere sie außerhalb dieses Ordners. Verwende für Updates die integrierte Update-Funktion von White Noise.
+> **Vor der Deinstallation oder einem erneuten Start von Setup:** Bei der Deinstallation von White Noise werden der Gerätetresor, die lokalen Kontoschlüssel, die Chats und die Einstellungen auf diesem Computer gelöscht. Dieselben Daten werden auch gelöscht, wenn du in Setup bestätigst, eine Installation zu ersetzen. Das gilt auch, wenn du vorher die portable ZIP-Datei verwendet hast. Windows behandelt den Installationsordner `%LOCALAPPDATA%\WhiteNoise` und den Datenordner `%LOCALAPPDATA%\whitenoise` als denselben Ordner. [Exportiere zuerst die verschlüsselte Identität jedes lokalen Kontos](/docs/using/recovery/linux#export-a-local-identity) und bei Bedarf [ein Einstellungsbackup](/docs/using/recovery/linux#create-a-settings-backup). Bewahre sie an einem anderen Ort auf. Verwende für Updates die integrierte Update-Funktion von White Noise.
 
 Wähle eines der Pakete.
 
@@ -23,7 +23,7 @@ Wähle eines der Pakete.
 
 Die Windows-Pakete sind nicht codesigniert. Microsoft Defender SmartScreen kann beim Öffnen **Der Computer wurde durch Windows geschützt** und einen unbekannten Herausgeber anzeigen. Lade die Pakete nur aus einem GitHub-Release des Projekts herunter. Prüfe die Datei in PowerShell mit `Get-FileHash .\WhiteNoise-win-Setup.exe` (oder dem Namen der ZIP-Datei) und vergleiche den Hash mit `SHA256SUMS.txt`. Wähle dann **Weitere Informationen** und **Trotzdem ausführen**.
 
-Beide Pakete speichern deine Daten unter `%LOCALAPPDATA%\whitenoise`. Dazu gehören der Geräte-Tresor, lokale Kontoschlüssel, Nachrichten, Medien und Einstellungen. Auch bei der portablen ZIP-Datei liegen die Daten nicht neben der App. **Einstellungen > Datenschutz & Speicher > Datenordner** zeigt den verwendeten Ordner.
+Beide Pakete speichern deine Daten unter `%LOCALAPPDATA%\whitenoise`. Dazu gehören der Gerätetresor, lokale Kontoschlüssel, Nachrichten, Medien und Einstellungen. Auch bei der portablen ZIP-Datei liegen die Daten nicht neben der App. **Einstellungen > Datenschutz & Speicher > Datenordner** zeigt den verwendeten Ordner.
 
 Wenn du die Backups erstellt hast, kannst du White Noise aus der Liste der installierten Apps von Windows deinstallieren. Bei der portablen ZIP-Datei löschst du den entpackten Ordner. Deine Daten bleiben in `%LOCALAPPDATA%\whitenoise`, bis du sie löschst.
 
@@ -73,7 +73,7 @@ Wie White Noise Updates erhält, hängt vom Paket ab.
 
 Wenn du Setup unter Windows für ein Update erneut ausführst, werden deine Daten gelöscht. Lies die Warnung unter [Windows](#windows).
 
-## Geräte-Tresor erstellen
+## Gerätetresor erstellen
 
 > **Bevor du fortfährst:** White Noise kann dieses Passwort nicht zurücksetzen, um den vorhandenen Tresor zu entsperren. Bewahre das Passwort sicher auf. Wenn du es vergisst, kannst du auf diesem Gerät erst weiterarbeiten, nachdem du den Tresor gelöscht hast. Dabei gehen seine Schlüssel, Chats und wartenden Nachrichten verloren. Ein Einstellungsbackup hilft dabei nicht.
 

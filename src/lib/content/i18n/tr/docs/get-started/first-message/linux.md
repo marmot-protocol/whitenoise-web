@@ -6,7 +6,7 @@ Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/do
 
 ## Kurulumunuzu kontrol edin
 
-İlk sohbetinizi başlatana kadar **Chats** ekranı kısa bir kontrol listesi gösterir. Önce **Connect to relays** (Rölelere bağlan) ve **Publish your key package** (Anahtar paketinizi yayımlayın) adımlarını tamamlayın. Rölelere yeniden bağlanmayı denemek için **Check now**, mevcut bir paket aramak için **Check for a key package** seçeneğini kullanın. Yayımlanmış paket yoksa **Publish** düğmesini seçin. Tamamlanan satırda **Key package published** yazar.
+İlk sohbetinizi başlatana kadar **Chats** ekranı kısa bir kontrol listesi gösterir. Önce **Connect to relays** (Rölelere bağlan) ve **Publish your key package** (Anahtar paketinizi yayımlayın) adımlarını kontrol edin. Rölelere yeniden bağlanmayı denemek için **Check now**, mevcut bir paket aramak için **Check for a key package** seçeneğini kullanın. Yayımlanmış paket yoksa **Publish** düğmesini seçin. Tamamlanan satırda **Key package published** yazar.
 
 Hesabınız uzak bir imzalayıcı kullanıyorsa onu açık tutun ve istekleri orada onaylayın. Bağlantısı kopmuş bir imzalayıcı, röleler bağlı olsa bile işlemleri geciktirebilir.
 
@@ -39,9 +39,9 @@ Kişinin davet anahtarı olmadığı için grubu oluşturamazsanız ondan uyumlu
 2. **Send a message...** (Mesaj gönderin...) alanına yazın.
 3. Göndermek için **Enter** tuşuna basın. Yeni satır için **Shift+Enter** kullanın.
 
-Mesajınız görüşmede görünür. Bu, karşı tarafın mesajı aldığını veya okuduğunu göstermez. Çevrimdışı yazılan mesajlar, cihaz tekrar bağlanana kadar gönderim kuyruğunda bekler. Kasayı silmek veya hesabı kaldırmak bağlantı sorununu çözmez ve bekleyen mesajları siler.
+Beklenen sonuç: Mesajınız görüşmede görünür. Yerel gönderim sonucu, karşı tarafın mesajı aldığını veya okuduğunu kanıtlamaz. Çevrimdışı yazılan mesajlar, cihaz tekrar bağlanana kadar gönderim kuyruğunda bekler. Kasayı silmek veya hesabı kaldırmak bağlantı sorununu çözmez ve bekleyen mesajları siler.
 
-**You can't send messages to someone you blocked.** uyarısını görürseniz kişinin kimliğini kontrol edin. Doğrudan mesajlaşmaya devam etmek istiyorsanız **Unblock** (Engeli kaldır) seçeneğini seçin. Diğer hatalarda hata ayrıntılarını saklayın ve [Teslim sorunları](/docs/troubleshooting/delivery) ile [tanılama](/docs/settings/linux/diagnostics) bölümlerine bakın.
+**You can't send messages to someone you blocked.** uyarısını görürseniz kişinin kimliğini kontrol edin. Yalnızca doğrudan mesajlaşmaya devam etmek istiyorsanız **Unblock** (Engeli kaldır) seçeneğini seçin. Diğer hatalarda hata ayrıntılarını saklayın ve [Teslim sorunları](/docs/troubleshooting/delivery) ile [tanılama](/docs/settings/linux/diagnostics) bölümlerine bakın.
 
 <figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Toplantı gündemini sincaplar ödünç aldı adlı kurgusal taslağı, ek ve mikrofon düğmelerini gösteren mesaj alanı." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Önceki bir sürümün mesaj alanındaki kurgusal taslak. Ataş ek ekler, mikrofon düğmesi kayıt başlatır. Mesaj gönderilmedi. Büyütmek için görseli seçin.</figcaption></figure>
 

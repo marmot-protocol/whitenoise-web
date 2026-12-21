@@ -35,9 +35,9 @@ Ein Schlüssel kann deine Identität wiederherstellen, auch wenn deine Unterhalt
 
 ## Vor der Deinstallation oder Neuinstallation unter Windows
 
-> **Vor der Deinstallation oder einem erneuten Start von Setup unter Windows:** Beide Vorgänge löschen den Geräte-Tresor, die lokalen Kontoschlüssel, die Chats und die Einstellungen auf diesem Computer. Windows behandelt den Installationsordner `%LOCALAPPDATA%\WhiteNoise` und den Datenordner `%LOCALAPPDATA%\whitenoise` als denselben Ordner. Beide Vorgänge leeren ihn. Das gilt auch, wenn du zuvor die portable ZIP-Datei verwendet hast. Exportiere zuerst die Identität jedes lokalen Kontos und bei Bedarf ein Einstellungsbackup. Speichere sie außerhalb dieses Ordners.
+> **Vor der Deinstallation oder einem erneuten Start von Setup unter Windows:** Beide Vorgänge löschen den Gerätetresor, die lokalen Kontoschlüssel, die Chats und die Einstellungen auf diesem Computer. Windows behandelt den Installationsordner `%LOCALAPPDATA%\WhiteNoise` und den Datenordner `%LOCALAPPDATA%\whitenoise` als denselben Ordner. Beide Vorgänge leeren ihn. Das gilt auch, wenn du zuvor die portable ZIP-Datei verwendet hast. Exportiere zuerst die Identität jedes lokalen Kontos und bei Bedarf ein Einstellungsbackup. Speichere sie außerhalb dieses Ordners.
 
-Verwende für Updates unter Windows die integrierte Update-Funktion, wie unter [White Noise aktuell halten](/docs/get-started/install/linux#keep-white-noise-up-to-date) beschrieben. Wenn du Setup erneut ausführst, ist das eine Neuinstallation.
+Verwende für Updates unter Windows die integrierte Update-Funktion, wie unter [White Noise aktuell halten](/docs/get-started/install/linux#keep-white-noise-up-to-date) beschrieben. Setup erneut auszuführen ist kein Update.
 
 ## Lokale Identität exportieren
 
@@ -46,7 +46,7 @@ Verwende für Updates unter Windows die integrierte Update-Funktion, wie unter [
 1. Wechsle zu dem Konto, das du sichern möchtest.
 2. Öffne **Einstellungen > Konto & Geräte**.
 3. Suche unter **Gerätetresor** nach **Verschlüsselten Schlüssel exportieren (ncryptsec)** und wähle **Exportieren**.
-4. Gib unter **Deinen Schlüssel sichern** in **PASSWORT** und **PASSWORT BESTÄTIGEN** ein eigenes Passwort für diesen Export ein. Es darf vom Passwort des Geräte-Tresors abweichen.
+4. Gib unter **Deinen Schlüssel sichern** in **PASSWORT** und **PASSWORT BESTÄTIGEN** ein eigenes Passwort für diesen Export ein. Es darf vom Passwort des Gerätetresors abweichen.
 5. Wähle **Schlüssel exportieren**.
 6. Nutze **Datei speichern** oder **Kopieren**, um den entstandenen verschlüsselten Schlüssel zu sichern, und schließe den Dialog dann mit **Fertig**.
 
@@ -60,7 +60,7 @@ Unter **Sicherheitsaktionen** bietet **Geheimen Schlüssel anzeigen (nsec)** zue
 
 Das Anmeldeformular **Geheimen Schlüssel importieren (nsec)** hat kein Passwortfeld zum Entschlüsseln eines NIP-49-Exports im Format `ncryptsec`. **Einstellungssicherung importieren** öffnet ausschließlich Einstellungsbackups im Format `.wnbk`.
 
-Bevor du das ursprüngliche Konto oder seine App-Daten löschst, prüfe, ob du den NIP-49-Export mit einer vertrauenswürdigen lokalen Methode entschlüsseln und den richtigen nsec wiederherstellen kannst. Behalte das Original, bis die Wiederherstellung bestätigt ist. Lade weder den Schlüssel noch das Passwort auf eine Website hoch.
+Bevor du das ursprüngliche Konto oder seine App-Daten löschst, prüfe, ob du den NIP-49-Export mit einer vertrauenswürdigen lokalen Methode entschlüsseln und den richtigen nsec wiederherstellen kannst. Behalte die ursprüngliche Installation, bis die Wiederherstellung bestätigt ist. Lade weder den Schlüssel noch das Passwort auf eine Website hoch.
 
 Um dich mit einem wiederhergestellten nsec anzumelden, folge [White Noise installieren und einrichten](/docs/get-started/install/linux). Dadurch meldest du dich bei der Identität an, nicht bei einer wiederhergestellten Kopie der alten Nachrichtendatenbank.
 
@@ -104,7 +104,7 @@ Wenn du das Tresor-Passwort kennst, kannst du es unter **Einstellungen > Konto &
 
 > **Vor dem Abmelden:** Beim Abmelden werden die privaten Kontaktnotizen und Kontaktfotos dieses Kontos von diesem Gerät gelöscht.
 
-**Abmelden** in deinem Profil lässt die Schlüssel und Chats des Kontos im Geräte-Tresor. Du kannst dich dadurch ohne den geheimen Schlüssel wieder anmelden. Wenn du einen Remote-Signer verwendest, musst du ihn zur erneuten Anmeldung wieder verbinden.
+**Abmelden** in deinem Profil lässt die Schlüssel und Chats des Kontos im Gerätetresor. Du kannst dich dadurch ohne den geheimen Schlüssel wieder anmelden. Wenn du einen Remote-Signer verwendest, musst du ihn zur erneuten Anmeldung wieder verbinden.
 
 > **Vor dem Löschen eines Kontos:** Mit **Abmelden und löschen** in deinem Profil werden die Schlüssel und Chats dieses Kontos unwiderruflich von diesem Gerät gelöscht. Ohne verknüpfte Geräte versucht dieses Gerät zuerst, seine Chats zu verlassen. Verknüpfte Geräte behalten ihre eigenen Chats. Sichere vorher die Identität. Ein Schlüssel-Backup stellt die Unterhaltungen dieses Geräts nicht wieder her.
 

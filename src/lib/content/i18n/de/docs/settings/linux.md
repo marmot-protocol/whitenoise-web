@@ -57,7 +57,7 @@ Die Eingabetaste sendet die Nachricht. Umschalt+Eingabe fügt einen Zeilenumbruc
 
 - **Sprache und Formate** enthält **Oberflächensprache**, **Zeitformat** und **Datumsformat**. Die App-Oberfläche ist auf Englisch, Italienisch, Deutsch, Japanisch und Koreanisch verfügbar.
 - **Nachrichtenübersetzung** übersetzt empfangene Nachrichten nach einem Download von etwa 2,5 GB auf deinem Gerät. Mit **Lokale Übersetzung aktivieren** stimmst du den Nutzungsbedingungen und der Richtlinie zu unzulässigen Nutzungen von Gemma zu. Die Funktion gibt es nur in nativen Linux-Versionen wie AppImage und Flatpak. Unter Windows und in portablen Tarballs steht auf der Seite **Die Nachrichtenübersetzung ist in nativen Linux-Versionen verfügbar.**
-- **Sprache zu Text** und **Vorlesen** laufen nach dem Download ihrer Modelle auf deinem Gerät. Siehe [Fotos, Dateien und Sprachnachrichten](/docs/using/media/linux).
+- **Auf diesem Gerät** enthält **Sprache zu Text** und **Vorlesen**. Wenn du **Sprache zu Text** einschaltest, erscheint **Transkriptionsmodell**, und wenn du **Vorlesen** einschaltest, erscheint **Sprachmodell**. Jede Funktion läuft auf deinem Gerät, sobald du ihr Modell dort heruntergeladen hast. Siehe [Fotos, Dateien und Sprachnachrichten](/docs/using/media/linux).
 
 <a id="storage"></a>
 
@@ -71,7 +71,7 @@ Die Eingabetaste sendet die Nachricht. Umschalt+Eingabe fügt einen Zeilenumbruc
 
 > **Vor dem Leeren oder Importieren:** Beim Leeren des Caches werden lokal zwischengespeicherte Anhänge entfernt. Beim Import eines Backups werden Einstellungen, Entwürfe, eigene Emojis und Themes auf diesem Gerät ersetzt. Backups enthalten keine Kontoschlüssel, keinen Verschlüsselungszustand von Gruppen und keinen Nachrichtenverlauf. Bewahre ein separates Identitätsbackup auf und lies zuerst die [Wiederherstellungsanleitung](/docs/using/recovery/linux).
 
-Unter Linux können einige App-Dateien, etwa die Einstellungen, in einem separaten Konfigurationsordner liegen.
+Unter Linux enthält der Datenordner nicht alle App-Dateien. Einstellungen können in einem separaten Konfigurationsordner liegen.
 
 ## Verbindung
 
@@ -89,7 +89,7 @@ Aktiviere unter **SOCKS5-Proxy** die Option **SOCKS5-Proxy verwenden**, gib eine
 - **Audit-Protokolle** zeichnet Gruppen-Audit-Protokolle auf diesem Gerät auf und ist zunächst aus. Siehe [Diagnose](/docs/settings/linux/diagnostics).
 - Unter **Grafik** findest du **Renderer**. Falls das Fenster falsch dargestellt wird, probiere OpenGL oder CPU und starte White Noise neu.
 - **Start** enthält **Beim Anmelden starten**, **Minimiert im Tray starten**, **In den Tray schließen** und **Letzten Chat beim Start wiederherstellen**. Der minimierte Start gilt ab dem nächsten Start. Mit **In den Tray schließen** läuft White Noise nach dem Schließen des Fensters im Infobereich weiter.
-- Unter **KI-Agenten** findest du Prompts zum Einrichten von Agenten-Connectors. Prüfe einen Prompt, bevor du ihn in einen Agenten einfügst, den du selbst betreibst und dem du vertraust. Er enthält nur den öffentlichen npub des aktiven Kontos, keinen geheimen Schlüssel. White Noise installiert den Connector nicht für dich.
+- Unter **KI-Agenten** findest du Prompts zum Einrichten von Agenten-Connectors. Prüfe einen Prompt, bevor du ihn in einen Agenten einfügst, den du selbst betreibst und dem du vertraust. Er enthält den öffentlichen npub des aktiven Kontos, nicht seinen geheimen Schlüssel. White Noise installiert den Connector nicht für dich.
 - Unter **Entwickler** blendet **Entwicklermodus** die Bereiche **Debug** und **KP-Inspektor** ein. Für gewöhnliche Chats brauchst du ihn nicht.
 
 Unter Windows fügt **Beim Anmelden starten** einen Eintrag `WhiteNoise` zu den Autostart-Programmen deines Benutzerkontos hinzu. Wenn du den portablen Ordner verschiebst, schalte die Einstellung aus und wieder ein, damit sie auf den neuen Ort verweist.

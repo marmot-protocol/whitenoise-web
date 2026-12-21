@@ -28,9 +28,9 @@ Profili düzenlerken **Change picture** düğmesine veya profil resmine tıklay�
 
 Dosya okunamıyor veya çözülemiyorsa başka bir görsel seçin. Daha önce yayımlanmış bir resmin kopyaları, onu değiştirdikten sonra bile diğer sunucularda kalabilir.
 
-## Genel anahtarınızı paylaşın
+## Açık anahtarınızı paylaşın
 
-Profilin **IDENTITY** (KİMLİK) kartında `npub` yanındaki **Copy** (Kopyala) düğmesine tıklayın veya birinin görüntülenen QR kodunu taramasına izin verin. Genel anahtar, adını veya resmini değiştirseniz bile bu hesabı tanımlar.
+Profilin **IDENTITY** (KİMLİK) kartında `npub` yanındaki **Copy** (Kopyala) düğmesine tıklayın veya birinin görüntülenen QR kodunu taramasına izin verin. Hesabın adını veya resmini değiştirseniz bile açık anahtar bu hesabı tanımlar.
 
 Herkese açık `npub` anahtarınızı paylaşabilirsiniz. Gizli `nsec` anahtarınızı paylaşmayın. Özel anahtar işlemleri için [Linux ve Windows ayarları](/docs/settings/linux#account--devices) bölümüne bakın.
 
@@ -40,7 +40,7 @@ Profilin hesap listesinde başka bir hesaba tıklayın. Soldaki çubukta avatara
 
 Yerel anahtarlı ve uzak imzalayıcılı hesaplar yan yana kullanılabilir. Bağlı hesaplar arka planda mesaj almaya devam eder. Uygulama normalde en son kullandığınız hesabı açar; o hesap bir uzak imzalayıcı kullanıyorsa imzalayıcı yeniden bağlanırken bir yerel hesapla başlar.
 
-Bir profili düzenlemeden veya mesaj göndermeden önce etkin hesabı kontrol edin. Hesap değiştirmek, tüm sohbetler arama sorgusunu ve sonuçlarını temizler.
+Bir profili düzenlemeden veya mesaj göndermeden önce etkin hesabı kontrol edin. Hesap değiştirmek, tüm sohbetlerde aramanın sorgusunu ve sonuçlarını temizler.
 
 ## Başka bir hesap ekleyin
 
@@ -58,7 +58,7 @@ Hesap oluşturma ve oturum açma adımları için [White Noise'u yükleme ve kur
 
 Profil sayfasındaki **Sign out** seçeneği **Sign out of this account?** sorusunu gösterir. Yerel hesabın anahtarı ve sohbetleri bu cihazın kasasında kalır. Böylece gizli anahtara gerek kalmadan yeniden oturum açabilirsiniz. Uzak imzalayıcı kullanan hesabın sohbetleri kalır. Daha sonra oturum açmak için imzalayıcıyı yeniden bağlayın.
 
-> **Silmeden önce:** **Sign out and wipe**, bu hesabın anahtarlarını ve sohbetlerini cihazdan geri alınamayacak şekilde siler. Bağlı cihaz yoksa bu cihaz önce sohbetlerinden ayrılmaya çalışır. Bağlı cihazlar kendi sohbetlerini korur. Önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun ve kimliğinizi yedekleyin.
+> **Silmeden önce:** **Sign out and wipe**, bu hesabın anahtarlarını ve sohbetlerini cihazdan geri alınamayacak şekilde siler. Bağlı cihaz yoksa bu cihaz önce sohbetlerinden ayrılmaya çalışır. Bağlı cihazlar varsa diğer cihazlar kendi sohbetlerini korur. Önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun ve kimliğinizi yedekleyin.
 
 Hesabı cihazdan silmek için profil sayfasında **Sign out and wipe** seçeneğini seçin, **Sign out and wipe your profile?** sorusunu okuyun ve **Sign out and wipe** ile onaylayın.
 

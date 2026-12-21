@@ -35,7 +35,7 @@ Masaüstü uygulaması Windows 10 ve sonrasında, ayrıca Linux'ta çalışır. 
 - İncelenen kaynak: sürümün `084ac37092f613167f255546fb26e331540aeb98` commit'i.
 - Ekran görüntülerinin kaynağı: önceki `v2026.10.6-build.1` sürümünün `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8` yapısı. x86-64 taşınabilir tar arşivinin sağlama toplamı doğrulandı. SDL'nin sahte görüntü sürücüsüyle, yapay hesaplarla ve ağ kapalıyken uygulama açıldı ve ekranlar incelendi. Görsel açıklamaları güncel sürümde nerelerin farklı olduğunu belirtir.
 - Windows için incelenenler: sürüm dosyalarının listesi, `SHA256SUMS.txt`, kod imzası taşımayan yükleyicinin dosya başlığı ve taşınabilir ZIP'in içerik listesi. Kurulum konumu, veri klasörü, güncellemeler ve kaldırma davranışı uygulama kaynak koduna ve Velopack 1.2.158 güncelleyicisine dayanır.
-- Yapılmayan kontroller: iki Windows paketinden birini çalıştırma, AppImage ve Flatpak kurulumu, uzak imzalayıcılar, bağlı cihazlar, tam kurtarma, masaüstü bildirim entegrasyonu ve istemciler arası teslim.
+- Yapılmayan kontroller: Windows paketlerinden herhangi birini çalıştırma, AppImage ve Flatpak kurulumu, uzak imzalayıcılar, bağlı cihazlar, tam kurtarma, masaüstü bildirim entegrasyonu ve istemciler arası teslim.
 
 ### Ajan bağlayıcısının çalıştığı bilgisayar
 

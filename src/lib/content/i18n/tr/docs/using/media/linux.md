@@ -8,7 +8,7 @@ Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/do
 
 1. Sohbeti açın ve mesaj alanındaki ataca tıklayın.
 2. Dosya seçicide bir veya daha fazla dosya seçin.
-3. Mesaj alanının üstünde hazırlanan ekleri gözden geçirin. Yanlış dosyayı seçtiyseniz bir ekin kaldırma denetimine tıklayın.
+3. Mesaj alanının üstünde hazırlanan ekleri gözden geçirin. Yanlış dosyayı seçtiyseniz o ekin kaldırma denetimine tıklayın.
 4. Göndermek için Enter'a basın. Metin eklemeden de ek gönderebilirsiniz.
 
 Panoya kopyalanmış bir görseli veya dosyaları Ctrl+V ile mesaj alanına yapıştırabilirsiniz. Desteklenen görsel veya dosya ek olarak taslağa konur.
@@ -19,14 +19,14 @@ Sohbet ekleri Marmot'un şifreli medya yolunu kullanır. Profil fotoğrafları f
 
 ## Sesli mesaj kaydetme
 
-Mikrofon düğmesi, sisteminizin varsayılan giriş aygıtıyla ses kaydeder. Masaüstünde kayda başlamak için düğmeye bir kez tıklayın.
+Mikrofon düğmesi, sisteminizin varsayılan giriş aygıtıyla ses kaydeder. Mobil uygulamalarda kayıt için düğmeyi basılı tutarsınız; masaüstü uygulamasında kayıt tek tıklamayla başlar.
 
 1. Mesaj alanındaki mikrofona tıklayın.
 2. **Starting microphone…** mesajı yerini **Recording** sayacına bırakana kadar bekleyin. Konuşurken sayacı ve giriş düzeyi göstergesini kontrol edin.
 3. Kaydı durdurup WAV eki olarak göndermek için **Send** (Gönder) öğesine tıklayın veya Enter'a basın.
-4. Bunun yerine atmak için **Cancel** (İptal) öğesine tıklayın veya Escape'e basın.
+4. Kaydı göndermeden silmek için **Cancel** (İptal) öğesine tıklayın veya Escape'e basın.
 
-**Send** düğmesi, taslakta önizleme göstermeden kaydı hemen gönderir. White Noise mikrofonu açamıyorsa sistem ayarlarında giriş aygıtını ve mikrofon iznini kontrol edip yeniden deneyin. Windows'ta **Privacy & security > Microphone** (Windows 10'da **Privacy > Microphone**) altında **Let desktop apps access your microphone** ayarını kontrol edin.
+**Send** düğmesi, taslakta önizleme göstermeden kaydı hemen gönderir. White Noise mikrofonu açamıyorsa sistem ayarlarında giriş aygıtını ve mikrofon iznini kontrol edip yeniden deneyin. Windows'ta Windows Ayarları'nda **Privacy & security > Microphone** (Gizlilik ve güvenlik > Mikrofon; Windows 10'da **Privacy > Microphone**, Gizlilik > Mikrofon) altında **Let desktop apps access your microphone** (Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin) ayarının açık olduğunu kontrol edin.
 
 ## Ekleri oynatma ve önizleme
 

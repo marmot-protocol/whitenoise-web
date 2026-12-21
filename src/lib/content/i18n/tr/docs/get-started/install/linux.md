@@ -54,9 +54,9 @@ flatpak run dev.ipf.whitenoise
 
 Flatpak, uygulama verilerini `~/.var/app/dev.ipf.whitenoise/` altında tutar. **Launch at login** (Oturum açılışında başlat) ayarı, korumalı alanın dışında çalışır.
 
-### Taşınabilir tarball
+### Taşınabilir tar arşivi
 
-Taşınabilir tar arşivi glibc 2.39 veya üstünü gerektirir. x86-64 için adı `-linux-amd64.tar.gz`, ARM64 için `-linux-arm64.tar.gz` ile biten dosyayı indirin. ARM64 kullanıyorsanız ARM64 tar arşivini seçin. Bu sürüm 32 bit Linux paketi içermez ve musl/Alpine uyumluluğu garanti edilmez.
+Taşınabilir tar arşivi glibc 2.39 veya üstünü gerektirir. x86-64 için adı `-linux-amd64.tar.gz`, ARM64 için `-linux-arm64.tar.gz` ile biten dosyayı indirin. ARM64 kullanıyorsanız x86-64 AppImage veya Flatpak'i değil, ARM64 tar arşivini kullanın. Bu sürüm 32 bit Linux paketi içermez ve musl/Alpine uyumluluğu garanti edilmez.
 
 Arşivin tamamını arşiv yöneticinizle çıkarın ve dosyalarını bir arada tutun. Çıkarılan klasörü açın ve en üst düzeydeki `whitenoise` betiğini çalıştırın. Bir iç ikili dosyayı, birlikte gelen kaynaklardan ayırdıktan sonra başlatmayın.
 
@@ -67,7 +67,7 @@ Arşivin tamamını arşiv yöneticinizle çıkarın ve dosyalarını bir arada 
 Güncelleme adımları pakete göre değişir:
 
 - **Windows yükleyicisi ve taşınabilir ZIP:** White Noise açılışta ve altı saatte bir projenin GitHub sürümlerini kontrol eder. Daha yeni bir kararlı sürüm varsa arka planda indirir. Ardından bir çubukta **White Noise *version* is ready to install.** yazar. Güncellemeyi hemen uygulamak için **Restart now**, bir sonraki açılışta uygulamak için **Later** düğmesini seçin. **Settings > Help & about > Updates** altında güncelleme durumunu ve **Check now** düğmesini bulabilirsiniz. Güncelleme denetimleri, uygulamanın SOCKS5 proxy'sini kullanmadan doğrudan GitHub'a bağlanır.
-- **AppImage:** **Settings > Help & about > Updates** yolunu açıp **Check now** düğmesini seçin. Açılışta ve altı saatte bir güncelleme denetimi için varsayılan olarak kapalı olan **Automatically download updates** ayarını açın. Güncellemeler, çalıştırdığınız AppImage ile aynı anahtarla imzalanmış olmalıdır. Güncelleme hazır olduğunda **Restart now** düğmesini seçin. SOCKS5 proxy'si yapılandırılmışsa güncelleme denetimleri kapalıdır. Yeni sürümü kendiniz indirin.
+- **AppImage:** **Settings > Help & about > Updates** yolunu açıp **Check now** düğmesini seçin. Açılışta ve altı saatte bir güncelleme denetimi için varsayılan olarak kapalı olan **Automatically download updates** ayarını açın. Güncellemeler, çalıştırdığınız AppImage ile aynı anahtarla imzalanmış olmalıdır. Güncelleme hazır olduğunda **Restart now** düğmesini seçin. SOCKS5 proxy'si yapılandırılmışsa güncelleme denetimleri kapalıdır. Bu durumda yeni sürümü kendiniz indirin.
 - **Flatpak:** Orchard güncellemeleri kurar. Bağımsız paket kendini güncellemez. Bir sonraki sürümün paketini kendiniz kurun.
 - **Taşınabilir tar arşivi:** Her yeni sürümü kendiniz indirip arşivden çıkarın.
 
@@ -99,7 +99,7 @@ Kasayı oluşturduktan sonra White Noise bir hesap seçmenizi ister:
 
 Yerel hesabın gizli anahtarı bu cihazın şifreli kasasında tutulur. Uzak imzalayıcı kullanan bir hesabın gizli anahtarı imzalayıcıda kalır. White Noise, istemci oturumu anahtarlarını ve bu cihaza ait anahtarları kasada tutar. Bu cihaz, uzak imzalayıcının anahtarını gösteremez veya dışa aktaramaz. İmzalayıcınızda ayrı bir yedek bulundurun.
 
-Hesap ekranındaki **Import settings backup** yalnızca ayarları geri yükler. Hesapları, gizli anahtarları ve sohbetleri geri yüklemez. Şifreli `ncryptsec` kimlik yedeği almak için eski kurulumunuzu kaldırmadan önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun.
+Hesap ekranındaki **Import settings backup** yalnızca ayarları geri yükler. Hesapları, gizli anahtarları ve sohbetleri geri yüklemez. Şifreli bir `ncryptsec` kimlik yedeği için eski kurulumunuzu kaldırmadan önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun.
 
 Oturum açamazsanız hatayı okuyun ve yardım almanız gerekirse **Copy error** düğmesini kullanın. Uzak bağlantılarda **Review signer approval link** veya **Cancel connection** seçenekleri görünebilir. Kullandığınız kimliği kurtarmak için yeni bir hesap oluşturmayın.
 

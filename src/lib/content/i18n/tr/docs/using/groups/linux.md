@@ -37,7 +37,7 @@ Yönetici olarak Group settings (Grup ayarları) öğesini açın:
 
 Bu değişiklikler grupla paylaşılır. Bir fotoğrafın kodu çözülemezse PNG veya JPEG deneyin.
 
-**Search images** (Görsel ara) başka bir fotoğraf seçeneğidir. Web görsel aramasını kullanmak, harici bir arama hizmetiyle ve görsel barındırıcılarıyla iletişim kurar; bu isteklerin yapılmasını istemiyorsanız yerel bir dosya kullanın.
+**Search images** (Görsel ara) başka bir fotoğraf seçeneğidir. Web görsel araması harici bir arama hizmetine ve görsel sunucularına bağlanır; bu isteklerin yapılmasını istemiyorsanız yerel bir dosya kullanın.
 
 ## Üyeleri davet etme ve yönetme
 
@@ -45,11 +45,11 @@ Bu değişiklikler grupla paylaşılır. Bir fotoğrafın kodu çözülemezse PN
 2. Yönetici olarak **Add member** (Üye ekle) altına bir `npub`, onaltılık açık anahtar, `name@domain` veya `.bit` adresi girin.
 3. İstendiğinde **Look up** (Ara) öğesini kullanın, ardından **Invite** (Davet et) öğesini kullanın.
 
-Mevcut bir üye için **...** menüsünü açın. Yöneticiler **Promote** (Yönetici yap), **Demote** (Yöneticilikten çıkar) veya **Remove** (Kaldır) öğesini seçebilir, ardından onayı inceler. Yönetici yaptığınız kişi üye ekleyip çıkarabilir ve grup ayrıntılarını değiştirebilir. Yöneticilikten çıkardığınız kişi grupta normal üye olarak kalır.
+Mevcut bir üye için **...** menüsünü açın. Yöneticiler **Promote** (Yönetici yap), **Demote** (Yöneticilikten çıkar) veya **Remove** (Kaldır) öğesini seçip ardından onay mesajını inceleyebilir. Yönetici yaptığınız kişi üye ekleyip çıkarabilir ve grup ayrıntılarını değiştirebilir. Yöneticilikten çıkardığınız kişi grupta normal üye olarak kalır.
 
 > Bir üyeyi çıkarmak, yeni grup mesajlarına erişimini keser. Onun zaten sakladığı mesajları, dosyaları, dışa aktarımları veya ekran görüntülerini silemez.
 
-Kendi yönetici satırınızda **Step down** (Çekil), sizi grupta tutarken yönetici haklarınızı kaldırır. Bu hakları başka bir yönetici size geri vermelidir.
+Kendi yönetici satırınızda **Step down** (Yöneticilikten çekil), sizi grupta tutarken yönetici haklarınızı kaldırır. Bu hakları size ancak başka bir yönetici geri verebilir.
 
 Üyeler, yönetici olmadan başka bir kişinin satırındaki **Nickname** (Takma ad) öğesini kullanabilir. Takma adı girin ve Enter'a basın. Bu, kişinin herkese açık adını veya grup üyeliğini değil, yerel bir etiketi değiştirir.
 
@@ -57,15 +57,15 @@ Kendi yönetici satırınızda **Step down** (Çekil), sizi grupta tutarken yön
 
 > Zamanlayıcıyı değiştirmek, yeni mesajların yanı sıra sohbette zaten bulunan mesajları da etkiler. Herkes için geçerlidir. Bir zamanlayıcı, birinin kaydettiği, dışa aktardığı, ilettiği veya ekran görüntüsünü aldığı kopyaları kaldıramaz.
 
-Yönetici olarak Group settings (Grup ayarları) öğesini açın ve **Disappearing messages** (Kaybolan mesajlar) altında **Off** (Kapalı), **1h**, **1d**, **1w** veya **4w** öğesini seçin. Uygulamak için istemi inceleyin ve **Change timer** (Zamanlayıcıyı değiştir) öğesine tıklayın. Yönetici olmayanlar mevcut zamanlayıcıyı, değiştirme denetimleri olmadan görür.
+Yönetici olarak Group settings (Grup ayarları) öğesini açın ve **Disappearing messages** (Kaybolan mesajlar) altında **Off** (Kapalı), **1h**, **1d**, **1w** veya **4w** öğesini seçin. İstemi inceleyin ve değişikliği uygulamak için **Change timer** (Zamanlayıcıyı değiştir) öğesine tıklayın. Yönetici olmayanlar mevcut zamanlayıcıyı görür ancak değiştiremez.
 
-## Grubu sessize alın, arşivleyin veya gruptan ayrılın
+## Sessize alma, arşivleme veya gruptan ayrılma
 
 Bir sohbeti sessize almak için sohbet listesindeki satırına sağ tıklayın ve **Mute** (Sessize al) öğesini seçin. **Unmute** (Sesi aç) uyarıları yeniden açar. Bu, genel [bildirim ayarlarından](/docs/using/notifications/linux) ayrıdır.
 
 Aynı menüdeki **Archive** (Arşivle), sohbetten ayrılmadan sohbeti ana sohbet listesinden gizler. Tüm sohbetlerde arama, arşivlenmiş sohbetlerdeki yerel olarak saklanan mesajları yine de bulabilir.
 
-> Ayrılmak, sizin için yeni mesajları durdurur. Yeniden katılmak için yeni bir davete ihtiyacınız olur. Grubu başka birinin yönetmesi gerekiyorsa ayrılmadan veya yöneticilikten çekilmeden önce onu yönetici yapın.
+> Gruptan ayrıldığınızda size yeni mesaj gelmez. Yeniden katılmak için yeni bir davete ihtiyacınız olur. Grubu başka birinin yönetmesi gerekiyorsa ayrılmadan veya yöneticilikten çekilmeden önce onu yönetici yapın.
 
 Grup ayarlarını açın, **Leave group** seçeneğine tıklayın, **Leave this group?** mesajını okuyun ve **Leave** ile onaylayın.
 
@@ -73,7 +73,7 @@ Grup ayarlarını açın, **Leave group** seçeneğine tıklayın, **Leave this 
 
 Grubu silmek için **Delete group** seçeneğini seçin, **Delete this group?** mesajını okuyun ve **Delete** ile onaylayın.
 
-## Bir dökümü kaydetme
+## Sohbet dökümünü kaydetme
 
 Grup ayarlarındaki **Export chat** seçeneği **HTML** ve **Markdown** biçimlerini sunar. Bu işlem yüklenmiş geçmişten okunabilir dosyalar oluşturur. Dosyalar hesabınızı geri yüklemek için kullanılamaz. Dışa aktarma uyarısı ve adımları için [Mesajlar](/docs/using/messages/linux#export-a-conversation) bölümüne bakın.
 

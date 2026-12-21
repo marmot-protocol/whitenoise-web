@@ -18,7 +18,7 @@ Ton, Vorschau und Test funktionieren nur, wenn **Desktop-Benachrichtigungen** ei
 
 **Nachrichtentöne** unter **Töne in der App** ist ein eigener Schalter für kurze Töne beim Senden, Empfangen oder bei einem Sendefehler. Schalte ihn ebenfalls aus, wenn du diese Töne nicht hören möchtest.
 
-Unter Windows erscheint die Benachrichtigung über ein vorübergehendes White-Noise-Symbol im Infobereich. Dabei ertönt der Windows-Systemton „Stern“. Unter Linux leitet die App die Meldung an den Benachrichtigungsdienst deiner Desktop-Umgebung weiter.
+Unter Windows erscheint die Benachrichtigung über ein vorübergehendes White-Noise-Symbol im Infobereich. Dabei ertönt der Windows-Systemton „Sternchen“. Unter Linux leitet die App die Meldung an den Benachrichtigungsdienst deiner Desktop-Umgebung weiter.
 
 <figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Schalter für Desktop-Benachrichtigungen, Ton und Nachrichtenvorschau mit Test senden in einer früheren Version." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Benachrichtigungseinstellungen in einer früheren Version. Die aktuelle Version gruppiert sie unter Desktop-Benachrichtigungen und Töne in der App. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
@@ -30,7 +30,7 @@ Unter Windows erscheint die Benachrichtigung über ein vorübergehendes White-No
 
 Das Stummschalten ändert deine lokale Einstellung, nicht die Mitgliedschaft in der Gruppe oder die Einstellungen anderer Personen. Es ist etwas anderes, als Desktop-Benachrichtigungen für die ganze App auszuschalten.
 
-Die Glocke im Kopfbereich einer Unterhaltung öffnet deren **Erwähnungen**. Zum Stummschalten und Aufheben der Stummschaltung verwende Stummschalten und Stummschaltung aufheben im Menü der Chatliste.
+Die Glocke im Kopfbereich einer Unterhaltung öffnet deren **Erwähnungen** und ist kein Schalter zum Stummschalten. Verwende dafür Stummschalten und Stummschaltung aufheben im Menü der Chatliste.
 
 ## Verstehen, wann ein Hinweis gesendet wird
 

@@ -45,12 +45,12 @@ Ekler arka planda indirilir ve hazırlanır. Bir durum şeridi hedefi belirtir v
 
 ## Mesajlarda arama
 
-Açık konuşma için başlığındaki **Search** (Ara) öğesine tıklayın, **Search messages** (Mesajlarda ara) alanına yazın ve Enter'a basın. Escape normal zaman akışına döner.
+Açık konuşma için başlığındaki **Search** (Ara) öğesine tıklayın, **Search messages** (Mesajlarda ara) alanına yazın ve Enter'a basın. Escape tuşu normal mesaj akışına döndürür.
 
 Konuşmalar arasında aramak için:
 
 1. **Search all chats** (Tüm sohbetlerde ara) öğesini açmak için Ctrl+K'ye basın.
-2. Kelimesi kelimesine mesaj metni girin. Bu bir metin aramasıdır, düzenli ifade araması değildir.
+2. Aradığınız mesaj metnini aynen yazın. Bu bir metin aramasıdır, düzenli ifade araması değildir.
 3. İsteğe bağlı olarak sohbete, ek türüne veya gönderene göre filtreleyin. Bir gönderen adı veya onaltılık açık anahtar yazabilir ya da **Known senders** (Bilinen göndericiler) öğesini kullanabilirsiniz.
 4. Tarihe göre arama yapmak için **Start day** ve **End day (inclusive)** alanlarını kendi **Date format** ayarınızı veya `YYYY-MM-DD` biçimini kullanarak doldurun. Tarihler bilgisayarınızın saat dilimine göre değerlendirilir.
 5. Konuşmayı o mesajda açmak için bir sonuca tıklayın. Başka bir eşleşme sayfası için **More results** (Daha fazla sonuç) öğesini kullanın.
@@ -64,17 +64,17 @@ Aramayı kapatmak, sorgusunu ve sonuçlarını geçerli hesap için korur. Hesap
 > Dışa aktarılan HTML ve Markdown dosyaları White Noise tarafından şifrelenmez. Konuşma metnini ve tanımlayıcıları açığa çıkarırlar ve HTML görselleri gömebilir. Dosyayı açabilen herkes onu okuyabilir. Hedefi ve alıcıları dikkatle seçin.
 
 1. Konuşmayı açın ve ihtiyacınız olan geçmiş bölümünü yükleyin.
-2. Görüşmenin adından veya başlıktaki ayarlar düğmesinden **Group settings** ekranını açın. Doğrudan sohbette **Chat details** ekranını açın.
+2. Görüşmenin adından veya başlıktaki ayarlar düğmesinden **Group settings** ekranını açın. Doğrudan sohbette bunun yerine **Chat details** ekranını açın.
 3. **Export chat** (Sohbeti dışa aktar) altında **HTML** veya **Markdown** seçin. Sohbet listesi satırına sağ tıklayıp **Export as HTML** (HTML olarak dışa aktar) veya **Export as Markdown** (Markdown olarak dışa aktar) öğesini de seçebilirsiniz.
 4. Hazırlığı bekleyin, ardından kaydetme iletişim kutusunda bir hedef seçin.
 
-Açık görüşmeden dışa aktardığınız dosya, o görüşmede yüklenmiş geçmişi içerir. Sohbet listesinden dışa aktardığınız dosya, mesajların en son sayfasını içerir. İki yöntem de geçmişin tamamını içermeyebilir. Gizli mesajlar ve engellediğiniz kişilerin mesajları dosyaya eklenmez. HTML biçimi gömülü görselleri arka planda hazırlar ve ilerlemeyi gösterir. Alınamayan her görsel için dosyaya bir not düşülür. Sohbetten çıkarsanız veya hesap değiştirirseniz bitmemiş dışa aktarma iptal edilir.
+Açık görüşmeden dışa aktardığınız dosya, o görüşmede yüklenmiş geçmişi içerir. Sohbet listesinden dışa aktardığınız dosya, mesajların en son sayfasını içerir. İki yöntem de geçmişin tamamını içermeyebilir. Gizlenmiş mesajlar ve engellediğiniz kişilerin mesajları dosyaya eklenmez. HTML biçimi gömülü görselleri arka planda hazırlar ve ilerlemeyi gösterir. Alınamayan her görsel için dosyaya bir not düşülür. Sohbetten çıkarsanız veya hesap değiştirirseniz bitmemiş dışa aktarma iptal edilir.
 
-Bir döküm okumak içindir; hesap anahtarlarını veya grup şifreleme durumunu geri yüklemek için değildir. Ayrı kurtarma denetimleri ve sınırları için [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) sayfasına bakın.
+Döküm okumak içindir; hesap anahtarlarını veya grup şifreleme durumunu geri yüklemek için değildir. Ayrı kurtarma denetimleri ve sınırları için [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) sayfasına bakın.
 
 ## Bir mesajı silme
 
-> Silme, ekran görüntülerini, dışa aktarımları, iletilmiş mesajları veya başka bir istemcinin tuttuğu kopyaları kaldıramaz. Bunu, her kopyanın yok olduğuna dair bir söz olarak kullanmayın.
+> Silme, ekran görüntülerini, dışa aktarımları, iletilmiş mesajları veya başka bir istemcinin tuttuğu kopyaları kaldıramaz. Silmeyi, tüm kopyaların yok olduğunun garantisi olarak görmeyin.
 
 Bir mesaja sağ tıklayın ve onu bu cihazda gizleyip diğer herkes için bırakmak üzere **Delete for me** (Benim için sil) öğesini seçin. Kendi mesajlarınızda **Delete for everyone** (Herkes için sil) de kullanılabilir. Silmeden önce onayı inceleyin; herkes için silme bu denetimle geri alınamaz.
 

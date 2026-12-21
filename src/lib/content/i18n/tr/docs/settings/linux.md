@@ -56,8 +56,8 @@ Enter mesajı gönderir, Shift+Enter yeni satır ekler.
 ## Dil ve konuşma
 
 - **Language and formats**: **Interface language**, **Time format** ve **Date format**. Uygulama arayüzü İngilizce, İtalyanca, Almanca, Japonca ve Korece kullanılabilir.
-- **Message translation**, yaklaşık 2,5 GB'lık indirmeden sonra gelen mesajları cihazınızda çevirir. **Enable local translation** ayarını açmak, Gemma şartlarını ve yasak kullanım politikasını kabul eder. Bu özellik AppImage ve Flatpak gibi yerel Linux yapılarında bulunur. Windows'ta ve taşınabilir tar arşivlerinde sayfa **Message translation is available in native Linux builds.** mesajını gösterir.
-- **Speech to text** ve **Read aloud**, ilgili modelleri indirdikten sonra cihazınızda çalışır. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
+- **Message translation**, yaklaşık 2,5 GB'lık indirmeden sonra gelen mesajları cihazınızda çevirir. **Enable local translation** ayarını açmak, Gemma şartlarını ve yasak kullanım politikasını kabul eder. Bu özellik yalnızca AppImage ve Flatpak gibi yerel Linux yapılarında bulunur. Windows'ta ve taşınabilir tar arşivlerinde sayfa **Message translation is available in native Linux builds.** mesajını gösterir.
+- **On this device**: **Speech to text** ve **Read aloud**. **Speech to text** açıldığında **Transcription model**, **Read aloud** açıldığında **Speech model** eklenir. Her biri, modelini cihazınıza indirdikten sonra cihazınızda çalışır. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
 
 <a id="storage"></a>
 
@@ -75,11 +75,11 @@ Linux'taki veri klasörü tüm uygulama dosyalarını içermeyebilir. Ayarlar ay
 
 ## Bağlantı
 
-**Relay status**, rölelerin bağlantı durumunu gösterir. **Published outbox relays** ve **Published inbox relays** yayımladığınız röle listeleridir. **Republish relay lists** ile bu listeleri yeniden yayımlayabilirsiniz. **Event fetch relays**, bağlantısı verilen Nostr olaylarını açmak için kullanılan rölelerdir. Sohbetleriniz ayrı röleler kullanır. Bkz. [Röleler](/docs/settings/relays).
+**Relay status**, rölelerin bağlantı durumunu gösterir. **Published outbox relays** ve **Published inbox relays** yayımladığınız röle listeleridir. **Republish relay lists** ile bu listeleri yeniden yayımlayabilirsiniz. **Event fetch relays**, bağlantısı verilen Nostr olaylarını açmak için kullanılan rölelerdir. Bunlar sohbet röleleriniz değildir. Bkz. [Röleler](/docs/settings/relays).
 
 Bu sayfada **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** ve **Open git patches in** de bulunur. Bkz. [Gizlilik denetimleri](/docs/using/privacy/linux).
 
-**SOCKS5 proxy**: **Use a SOCKS5 proxy** ayarını açın, sayısal bir IP adresi ile bağlantı noktası girip **Save** düğmesini seçin. Ardından White Noise'u yeniden başlatın. **Use username and password** seçeneği kimlik bilgilerinizi kasada saklar. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Harici tarayıcılar, diğer uygulamalar ve Windows'taki güncelleme denetimleri bu ayarı kullanmaz. Linux'ta bir proxy yapılandırıldığında AppImage güncelleme denetimleri kapatılır.
+**SOCKS5 proxy**: **Use a SOCKS5 proxy** ayarını açın, sayısal bir IP adresi ile bağlantı noktası girip **Save** düğmesini seçin. Ardından White Noise'u yeniden başlatın. **Use username and password** seçeneği kimlik bilgilerinizi kasada saklar. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yine yerel DNS kullanır. Harici tarayıcılar, diğer uygulamalar ve Windows'taki güncelleme denetimleri bu ayarı kullanmaz. Linux'ta bir proxy yapılandırıldığında AppImage güncelleme denetimleri kapatılır.
 
 <a id="general--startup"></a>
 <a id="advanced-ai-agents-and-about"></a>

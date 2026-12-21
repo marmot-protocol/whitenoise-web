@@ -57,7 +57,7 @@ Mitglieder können **Spitzname** in der Zeile einer anderen Person auch ohne Adm
 
 > Wenn du den Timer änderst, betrifft das sowohl bereits im Chat vorhandene als auch neue Nachrichten. Er gilt für alle. Ein Timer kann Kopien nicht entfernen, die jemand gespeichert, exportiert, weitergeleitet oder per Screenshot festgehalten hat.
 
-Öffne als Admin die Gruppeneinstellungen und wähle unter **Selbstlöschende Nachrichten** eine der Optionen **Aus**, **1h**, **1d**, **1w** oder **4w**. Prüfe die Rückfrage und klicke auf **Change timer** (Timer ändern), um die Änderung anzuwenden. Personen ohne Adminrechte sehen den aktuellen Timer ohne Bedienelemente zum Ändern.
+Öffne als Admin die Gruppeneinstellungen und wähle unter **Selbstlöschende Nachrichten** eine der Optionen **Aus**, **1h**, **1d**, **1w** oder **4w**. Prüfe die Rückfrage und klicke auf **Timer ändern**, um die Änderung anzuwenden. Personen ohne Adminrechte sehen den aktuellen Timer ohne Bedienelemente zum Ändern.
 
 ## Gruppe stummschalten, archivieren oder verlassen
 

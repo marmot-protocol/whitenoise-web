@@ -26,9 +26,9 @@ Gelecekteki tanılama yüklemelerini durdurmak için anahtarı kapatın. Zaten g
 
 **Settings > Advanced** yolunu açın ve **Audit logs** bölümünü bulun. Yalnızca gruplarla ilgili tanılama etkinliklerini kaydetmeniz gerekiyorsa **Audit logs** ayarını açın. Sayfaya göre tanımlayıcılar özetlenir. Bu işlem tek başına günlüğün yayımlanmasını güvenli kılmaz.
 
-**Audit log files** (Denetim günlüğü dosyaları) listesini yeniden yüklemek için **Refresh** (Yenile) seçeneğini seçin. Her satır bir dosya adı, boyut ve varsa değiştirilme zamanını gösterir. Boş bir liste **No audit log files.** (Denetim günlüğü dosyası yok.) der.
+**Audit log files** (Denetim günlüğü dosyaları) listesini yeniden yüklemek için **Refresh** (Yenile) seçeneğini seçin. Her satır bir dosya adı, boyut ve varsa değiştirilme zamanını gösterir. Liste boşsa **No audit log files.** (Denetim günlüğü dosyası yok.) yazar.
 
-Sayfa, mobildeki **Export Latest Audit Log** veya **Share group diagnostic logs** denetimlerini değil, bir kayıt anahtarı ve dosya silme sunar. Ölçüm paylaşımını kapatmak bu kaydediciyi kapatmaz.
+Sayfa, mobildeki **Son denetim günlüklerini dışa aktar** veya **Grup tanılama günlüklerini paylaş** denetimlerini değil, bir kayıt anahtarı ve dosya silme sunar. Ölçüm paylaşımını kapatmak bu kaydediciyi kapatmaz.
 
 İstemci, ayarlar değiştirilmedikçe denetim günlüklerini toplamak için `https://otlp.whitenoise.chat/v1/logs` adresini yapılandırır. Uygulama ekranları bu hizmete hangi koşullarda yükleme yapıldığını veya saklama politikasını doğrulamaz. Yerel günlük listesinin bulunması günlüklerin hiçbir zaman gönderilemeyeceği anlamına gelmez. Ölçüm akışından çıkarılan tanımlayıcıların denetim günlüklerinden de çıkarıldığını varsaymayın.
 
@@ -40,7 +40,7 @@ Sayfa, mobildeki **Export Latest Audit Log** veya **Share group diagnostic logs*
 
 1. **Audit log files** içinde dosyanın yanındaki **Delete** (Sil) seçeneğini seçin.
 2. Dosya adını yeniden kontrol edin, ardından **Confirm delete** (Silmeyi onayla) seçeneğini seçin.
-3. Ortaya çıkan durumu okuyun. Dosya kaydediliyorsa White Noise yeni bir dosya başlatır ve kayıt sürer.
+3. Görüntülenen durum mesajını okuyun. Dosya kaydediliyorsa White Noise yeni bir dosya başlatır ve kayıt sürer.
 
 Kaydın durmasını istiyorsanız **Audit logs**'u da kapatın. Dosya listesi bundan sonra kaydı yeniden etkinleştirmeden yenilenebilir.
 
@@ -48,6 +48,6 @@ Kaydın durmasını istiyorsanız **Audit logs**'u da kapatın. Dosya listesi bu
 
 **Settings > Help & about** ekranındaki uygulama sürümünü, kullandığınız paketi (Windows yükleyicisi veya taşınabilir ZIP, AppImage, Flatpak ya da tar arşivi), Windows sürümünüzü veya Linux dağıtımınızı ve yaptığınız işlemin kısa bir açıklamasını belirtin. Hata metnini ve hesabın yerel anahtar mı yoksa uzak imzalayıcı mı kullandığını ekleyin. Bağlantı sorunlarında **Settings > Connection > Relay status** altında görünen bağlı röle sayısını da yazın.
 
-**Settings > Advanced > Developer mode**, **Debug** ve **KP inspector** ekranlarını açar. Teknik ekranlar hesap ve grup bilgilerini gösterebilir. Ekran görüntülerini ve günlükleri göndermeden önce inceleyin. nsec, kasa parolası, imzalayıcı eşleştirme sırrı veya yedek parolası eklemeyin.
+**Settings > Advanced > Developer mode**, **Debug** ve **KP inspector** ekranlarını açar. Teknik ekranlar hesap ve grup bilgilerini gösterebilir. Ekran görüntülerini ve günlükleri göndermeden önce inceleyin. nsec, kasa parolası, imzalayıcı eşleştirme sırrı veya yedek parolasını asla eklemeyin.
 
 Bu kılavuzlarda doğrulanmış bir günlük dışa aktarma işlemi yoktur. Uygulama klasörlerinden dosya kopyalamadan önce destek ekibine hangi dosyayı istediklerini ve nasıl göndermeniz gerektiğini sorun. [Sorun bildirme](/docs/troubleshooting/report-problem) bölümüne ve [gizlilik politikasına](/privacy) bakın.

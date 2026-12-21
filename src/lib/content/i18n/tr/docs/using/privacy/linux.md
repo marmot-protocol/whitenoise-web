@@ -16,7 +16,7 @@ Kasa parolanızı güvenli bir yerde saklayın. Unutursanız kasayı ve içindek
 
 ## Yerel olarak nelerin saklandığını anlayın
 
-Kasa, hesabın gizli bilgilerini ve gönderim kuyruğu ile medya önbelleği gibi yerel depoları şifreleyen anahtarı korur. Yalnızca bu depolar şifrelenir. White Noise taslakları, özel takma adları, engelleme durumunu ve diğer ayarları ayrı bir ayar dosyasına yazar. Gizlenen mesajların kimliklerini de ayrı tutar. Kasa parolası bu dosyaları korumaz.
+Kasa, hesabın gizli bilgilerini ve gönderim kuyruğu ile medya önbelleği gibi yerel depoları şifreleyen anahtarı korur. Klasörün tamamı değil, yalnızca bu depolar şifrelenir. White Noise taslakları, özel takma adları, engelleme durumunu ve diğer ayarları ayrı bir ayar dosyasına yazar. Gizlenen mesajların kimliklerini de ayrı tutar. Kasa parolası bu dosyaları korumaz.
 
 Kaydettiğiniz veya dışa aktardığınız dosyalar da kasanın koruması dışındadır. Bilgisayar hesabınızı ve depolama alanınızı koruyun, yedekleri paylaşmadan önce gözden geçirin. Uygulamanın veri klasörü **Settings > Privacy & storage > Data folder** altında görünür. Linux'ta bazı yapılandırma dosyaları farklı konumlarda olabilir.
 
@@ -53,13 +53,13 @@ Engellediğiniz kişiler ve sessize aldığınız sohbetler bildirim oluşturmaz
 1. Kişinin iletişim sayfasını açın.
 2. **Block** (Engelle) seçeneğini seçin, **Block this contact?** (Bu kişi engellensin mi?) sorusunu okuyun, ardından **Block** ile onaylayın.
 
-Engelleme yerel kalır ve yayımlanmaz. Siz yeniden gösterene kadar kişinin mesajları gizli kalır ve aranızdaki doğrudan sohbetin mesaj alanı kaybolur. Geçmiş saklanır. Mesajlaşmaya devam etmek için kişinin sayfasında veya doğrudan sohbette **Unblock** seçeneğini kullanın. Kişi ortak gruplarda kalır ve diğer cihazlardaki mesaj kopyaları silinmez.
+Engelleme yereldir ve hiçbir şey yayımlanmaz. Siz yeniden gösterene kadar kişinin mesajları gizli kalır ve aranızdaki doğrudan sohbetin mesaj alanı kaybolur. Geçmiş saklanır. Mesajlaşmaya devam etmek için kişinin sayfasında veya doğrudan sohbette **Unblock** seçeneğini kullanın. Kişi ortak gruplarda kalır ve diğer cihazlardaki mesaj kopyaları silinmez.
 
-Mobil uygulamalardaki **Block and Report** işlemi masaüstü uygulamasında yoktur. Birini bulmak ve yerel kişi etiketlerinizi yönetmek için [Kişiler](/docs/using/contacts/linux) bölümüne bakın.
+Mobil uygulamalardaki **Engelle ve Bildir** işlemi masaüstü uygulamasında yoktur. Birini bulmak ve yerel kişi etiketlerinizi yönetmek için [Kişiler](/docs/using/contacts/linux) bölümüne bakın.
 
 ## Proxy ve tanılama sınırları
 
-**Settings > Connection > SOCKS5 proxy** altında **Use a SOCKS5 proxy** ayarı bulunur. Değişiklikleri kaydedin ve uygulamayı yeniden başlatın. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Bu ayar White Noise bağlantılarını kapsar. Harici tarayıcılar, diğer uygulamalar ve Windows güncelleme denetimleri proxy'yi kullanmaz.
+**Settings > Connection > SOCKS5 proxy** altında **Use a SOCKS5 proxy** ayarı bulunur. Değişikliklerin geçerli olması için kaydedin ve uygulamayı yeniden başlatın. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Bu ayar yalnızca White Noise'un kendi bağlantılarını kapsar. Harici tarayıcılar, diğer uygulamalar ve Windows güncelleme denetimleri proxy'yi kullanmaz.
 
 **Share usage and diagnostics** ve **Audit logs** ayrı ayarlardır ve ikisi de başlangıçta kapalıdır. Ölçümlerde kurulum tanımlayıcısı, uygulama ve cihaz bilgileri ve röle etiketleri yer alabilir. Ölçüm toplayıcısı IP adresinizi alır. Denetim günlükleri tanılama etkinliklerini ve özetlenmiş tanımlayıcıları içerir. Sunucudaki saklama koşulları ve denetim toplayıcısının verileri nasıl aktardığı doğrulanmamıştır. Ayarları açmadan veya günlükleri paylaşmadan önce [tanılama ve yerel günlükler](/docs/settings/linux/diagnostics) bölümüne bakın.
 

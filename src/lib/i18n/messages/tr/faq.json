@@ -41,7 +41,7 @@
                 },
                 "multipleDevices": {
                     "question": "Aynı kimliği birden fazla cihazda kullanabilir miyim?",
-                    "answer": "Başka bir telefonda veya bilgisayarda aynı özel anahtarla giriş yapıp profilinizi orada da kullanabilirsiniz. Yalnızca giriş yaptığınızda sohbetler ve grup üyelikleri ilk cihazda kalır. Windows ve Linux uygulamasında, bu özelliği destekleyen sohbetler için cihazları bağlayabilirsiniz.",
+                    "answer": "Başka bir telefonda veya bilgisayarda aynı özel anahtarla giriş yapıp profilinizi orada da kullanabilirsiniz. Giriş yapmak tek başına sohbetleri ve grup üyeliklerini taşımaz; bunlar ilk cihazda kalır. Windows ve Linux uygulamasında, bu özelliği destekleyen sohbetler için cihazları bağlayabilirsiniz.",
                     "link": "Bağlı cihazlar hakkında bilgi alın"
                 }
             }

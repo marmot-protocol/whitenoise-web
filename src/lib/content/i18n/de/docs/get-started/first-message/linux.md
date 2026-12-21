@@ -22,7 +22,7 @@ Wenn in der Suche **Dieser Schlüssel enthält einen Tippfehler.** erscheint, ve
 
 Bestätige einen öffentlichen Schlüssel über einen Kanal, dem du vertraust, bevor du damit einen Chat startest. Jeder kann ein Profil mit einem vertrauten Namen und Bild veröffentlichen.
 
-## Gruppe starten
+## Stattdessen eine Gruppe starten
 
 1. Wähle in **Neuer Chat** die Option **Neue Gruppe**.
 2. Gib im Feld **Gruppenname** einen Namen ein. Ein Foto, eine **Beschreibung** und **Selbstlöschende Nachrichten** sind optional.
@@ -39,7 +39,7 @@ Wenn die Gruppe nicht erstellt werden kann, weil der Person ein Einladungsschlü
 2. Schreibe in **Nachricht senden...**.
 3. Drücke **Enter** zum Senden. Mit **Shift+Enter** beginnst du eine neue Zeile.
 
-Dein Text erscheint in der Unterhaltung. Die lokale Anzeige bestätigt nicht, dass die andere Person den Text erhalten oder gelesen hat. Offline geschriebene Nachrichten bleiben in der Sendewarteschlange dieses Geräts, bis es sich wieder verbindet. Wenn du den Tresor löschst oder das Konto entfernst, werden wartende Nachrichten verworfen und das Verbindungsproblem bleibt bestehen.
+Erwartetes Ergebnis: Dein Text erscheint in der Unterhaltung. Die lokale Anzeige bestätigt nicht, dass die andere Person den Text erhalten oder gelesen hat. Offline geschriebene Nachrichten bleiben in der Sendewarteschlange dieses Geräts, bis es sich wieder verbindet. Wenn du den Tresor löschst oder das Konto entfernst, werden wartende Nachrichten verworfen und das Verbindungsproblem bleibt bestehen.
 
 Wenn **Du kannst Personen, die du blockiert hast, keine Nachrichten senden.** erscheint, prüfe die Identität und wähle **Blockierung aufheben** nur, wenn du wieder direkt mit der Person chatten möchtest. Bewahre bei anderen Fehlern die Fehlerdetails auf und lies [Zustellprobleme](/docs/troubleshooting/delivery) und [Diagnose](/docs/settings/linux/diagnostics).
 

@@ -31,7 +31,7 @@ Takma ad, kişinin yayımlanmış Nostr profilini değiştirmeden yalnızca sizi
 3. **Private note** alanına yazın. Yalnızca sizin göreceğiniz bir fotoğraf için **Choose photo** veya **Change photo** seçeneğini kullanın. Fotoğrafı kaldırmak için **Remove private photo** seçeneğini kullanın.
 4. **Save** (Kaydet) düğmesini seçin.
 
-Not ve fotoğraf cihaz kasanızda şifrelenir. Yayımlanmaz ve kişi listesi dışa aktarımına eklenmez.
+Not ve fotoğraf cihaz kasanızla şifrelenir. Asla yayımlanmaz ve kişi listesi dışa aktarımına eklenmez.
 
 ## Bir kişinin açık anahtarını kopyalayın veya gösterin
 
@@ -65,7 +65,7 @@ White Noise masaüstü uygulamasından aldığınız bir dışa aktarma dosyası
 
 ## Birini kaldırın veya engelleyin
 
-> Bir kişiyi kaldırmak, yayımlanmış kişi listenizi değiştirir. İkinizi de zaten ortak olduğunuz gruplardan çıkarmaz.
+> Bir kişiyi kaldırmak, yayımlanmış kişi listenizi değiştirir. Hiçbirinizi zaten ortak olduğunuz gruplardan çıkarmaz.
 
 Kişinin sayfasında **Remove contact** seçeneğini seçin. **Remove this contact?** mesajını okuyup **Remove** düğmesiyle onaylayın.
 

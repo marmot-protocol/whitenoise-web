@@ -31,7 +31,7 @@ Der Spitzname ändert die Anzeige auf deinem Gerät. Das veröffentlichte Nostr-
 3. Schreibe unter **Private Notiz** und füge mit **Foto auswählen** oder **Foto ändern** ein Bild hinzu, das nur du siehst. **Privates Foto entfernen** löscht es.
 4. Wähle **Speichern**.
 
-Die Notiz und das Foto sind mit dem Geräte-Tresor verschlüsselt, werden nicht veröffentlicht und sind nicht in Kontaktexporten enthalten.
+Die Notiz und das Foto sind mit dem Gerätetresor verschlüsselt, werden nicht veröffentlicht und sind nicht in Kontaktexporten enthalten.
 
 ## Öffentlichen Schlüssel eines Kontakts kopieren oder anzeigen
 

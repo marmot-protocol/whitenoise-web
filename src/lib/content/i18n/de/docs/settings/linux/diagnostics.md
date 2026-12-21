@@ -28,9 +28,9 @@ Schalte die Option aus, um künftige Diagnose-Uploads zu stoppen. Bereits gesend
 
 Wähle **Aktualisieren**, um **Audit-Protokolldateien** neu zu laden. Jede Zeile zeigt einen Dateinamen, die Größe und, wenn verfügbar, die Änderungszeit. Ist die Liste leer, steht dort **Keine Audit-Protokolldateien.**
 
-Die Seite bietet einen Schalter zum Aufzeichnen und das Löschen von Dateien, nicht die Steuerung **Neueste Audit-Protokolle exportieren** oder **Gruppendiagnoseprotokolle teilen** vom Handy. Das Ausschalten des Teilens von Metriken schaltet diese Aufzeichnung nicht aus.
+Die Seite bietet einen Schalter zum Aufzeichnen und das Löschen von Dateien, nicht die mobilen Bedienelemente **Neueste Audit-Protokolle exportieren** oder **Gruppendiagnoseprotokolle teilen**. Das Ausschalten des Teilens von Metriken schaltet diese Aufzeichnung nicht aus.
 
-Sofern die Konfiguration kein anderes Ziel vorgibt, verwendet der Client `https://otlp.whitenoise.chat/v1/logs` als Empfänger für Audit-Protokolle. Aus der App-Oberfläche geht weder hervor, wie dieser Dienst Daten erhält, noch wie lange er sie aufbewahrt. Auch wenn Protokolle in einer lokalen Liste stehen, können sie übertragen werden. Die Regeln zu Kennungen im Metrik-Datenstrom gelten nicht automatisch für Audit-Protokolle.
+Sofern die Konfiguration kein anderes Ziel vorgibt, verwendet der Client `https://otlp.whitenoise.chat/v1/logs` als Empfänger für Audit-Protokolle. Aus der App-Oberfläche geht weder hervor, wie Uploads an diesen Dienst ablaufen, noch wie lange er Daten aufbewahrt. Schließe aus einer lokalen Protokollliste nicht, dass Protokolle nie übertragen werden können, und übertrage die Ausschlüsse von Kennungen aus dem Metrik-Datenstrom nicht auf Audit-Protokolle.
 
 <figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Einstellungen für Audit-Protokolle in einer früheren Version mit ausgeschalteter Aufzeichnung, Aktualisieren und leerer Protokollliste." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Das Aufzeichnen von Audit-Protokollen ist vom Teilen der Diagnosedaten getrennt. Für dieses isolierte Konto wurden keine Audit-Dateien aufgezeichnet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
@@ -46,8 +46,8 @@ Schalte auch **Audit-Protokolle** aus, wenn die Aufzeichnung enden soll. Die Dat
 
 ## Einen hilfreichen Problembericht zusammenstellen
 
-Nenne zuerst die App-Version unter **Einstellungen > Hilfe & Info**, dein Paket (Windows-Installationsprogramm oder portable ZIP-Datei, AppImage, Flatpak oder Tarball), deine Windows-Version oder Linux-Distribution und deine letzten Arbeitsschritte. Füge den Fehlertext hinzu und sag, ob das Konto einen lokalen Schlüssel oder einen Remote-Signer verwendet. Notiere bei Verbindungsproblemen die Anzahl verbundener Relays unter **Einstellungen > Verbindung > Relay-Status**.
+Nenne zuerst die App-Version unter **Einstellungen > Hilfe & Info**, dein Paket (Windows-Installationsprogramm oder portable ZIP-Datei, AppImage, Flatpak oder Tarball), deine Windows-Version oder Linux-Distribution und eine kurze Beschreibung dessen, was du getan hast. Füge den Fehlertext hinzu und sag, ob das Konto einen lokalen Schlüssel oder einen Remote-Signer verwendet. Notiere bei Verbindungsproblemen die Anzahl verbundener Relays unter **Einstellungen > Verbindung > Relay-Status**.
 
-**Einstellungen > Erweitert > Entwicklermodus** blendet **Debug** und den **KP-Inspektor** ein. Technische Anzeigen können Konto- und Gruppeninformationen preisgeben. Prüfe Screenshots und Protokolle vor dem Weitergeben und lasse nsec, Tresor-Passwort, Kopplungsgeheimnis eines Signers und Backup-Passwort weg.
+**Einstellungen > Erweitert > Entwicklermodus** blendet **Debug** und den **KP-Inspektor** ein. Technische Anzeigen können Konto- und Gruppeninformationen preisgeben. Prüfe Screenshots und Protokolle, bevor du sie sendest, und füge niemals nsec, Tresor-Passwort, Kopplungsgeheimnis eines Signers oder Backup-Passwort bei.
 
 Diese Anleitungen beschreiben keinen überprüften Protokollexport. Frag den Support, welche Datei er braucht und wie du sie senden sollst, bevor du Dateien aus den App-Ordnern kopierst. Siehe [Ein Problem melden](/docs/troubleshooting/report-problem) und die [Datenschutzerklärung](/privacy).

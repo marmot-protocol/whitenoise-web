@@ -26,7 +26,7 @@ Die Mikrofontaste startet die Aufnahme mit dem Standard-Eingabegerät deines Sys
 3. Klicke auf **Senden** oder drücke die Eingabetaste, um die Aufnahme zu beenden und als WAV-Anhang zu senden.
 4. Um sie stattdessen zu verwerfen, klicke auf **Abbrechen** oder drücke die Escape-Taste.
 
-**Senden** sendet die Aufnahme sofort, ohne Vorschau im Entwurf. Wenn White Noise das Mikrofon nicht öffnen kann, prüfe das Eingabegerät und den Mikrofonzugriff in den Systemeinstellungen und versuche es erneut. Prüfe unter Windows, ob die Option **Let desktop apps access your microphone** (Mikrofonzugriff für Desktop-Apps) in den Windows-Einstellungen unter **Datenschutz und Sicherheit > Mikrofon** (**Datenschutz > Mikrofon** unter Windows 10) aktiviert ist.
+**Senden** sendet die Aufnahme sofort, ohne Vorschau im Entwurf. Wenn White Noise das Mikrofon nicht öffnen kann, prüfe das Eingabegerät und den Mikrofonzugriff in den Systemeinstellungen und versuche es erneut. Prüfe unter Windows, ob die Option **Desktop-Apps den Zugriff auf Ihr Mikrofon erlauben** in den Windows-Einstellungen unter **Datenschutz und Sicherheit > Mikrofon** (**Datenschutz > Mikrofon** unter Windows 10) aktiviert ist.
 
 ## Anhänge abspielen und in der Vorschau ansehen
 

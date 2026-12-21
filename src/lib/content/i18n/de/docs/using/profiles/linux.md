@@ -4,7 +4,7 @@ Bearbeite dein öffentliches Nostr-Profil und wähle das Konto, das du in White 
 
 Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
-> Deine Profilangaben und dein Bild sind öffentlich. Das Profilbild wird an einen öffentlichen Blossom-Bildserver hochgeladen. Anhänge in verschlüsselten Chats bleiben geschützt. Veröffentliche nur, was andere sehen sollen.
+> Deine Profilangaben und dein Bild sind öffentlich. Anders als ein verschlüsselter Chat-Anhang wird das Profilbild auf einen öffentlichen Blossom-Bildserver hochgeladen. Veröffentliche nur, was andere sehen sollen.
 
 ## Deine Angaben bearbeiten
 
@@ -32,7 +32,7 @@ Wenn die Datei nicht gelesen oder dekodiert werden kann, wähle ein anderes Bild
 
 Klicke in der Karte **IDENTITÄT** des Profils neben `npub` auf **Kopieren** oder lass jemanden den angezeigten QR-Code scannen. Der öffentliche Schlüssel identifiziert dieses Konto, auch wenn du seinen Namen oder sein Bild änderst.
 
-Teile den öffentlichen `npub` und halte den privaten `nsec` geheim. Die Bedienelemente für den privaten Schlüssel findest du unter [Einstellungen unter Linux und Windows](/docs/settings/linux#account--devices).
+Teile den öffentlichen `npub`, niemals den privaten `nsec`. Die Bedienelemente für den privaten Schlüssel findest du unter [Einstellungen unter Linux und Windows](/docs/settings/linux#account--devices).
 
 ## Konten wechseln
 
@@ -58,7 +58,7 @@ Prüfe das aktive Konto, bevor du ein Profil bearbeitest oder eine Nachricht sen
 
 Bei **Abmelden** auf der Profilseite fragt die App **Von diesem Konto abmelden?**. Bei einem lokalen Konto bleiben Schlüssel und Chats im Tresor dieses Geräts, sodass du dich ohne deinen geheimen Schlüssel wieder anmelden kannst. Ein Konto mit Remote-Signer behält seine Chats. Verbinde den Signer erneut, um dich wieder anzumelden.
 
-> **Vor dem Löschen:** **Abmelden und löschen** löscht die Schlüssel und Chats dieses Kontos unwiderruflich von diesem Gerät. Ohne verknüpfte Geräte versucht dieses Gerät zuerst, seine Chats zu verlassen. Andere verknüpfte Geräte behalten ihre Chats. Lies [Dein Konto sichern und wiederherstellen](/docs/using/recovery/linux) und sichere zuerst die Identität.
+> **Vor dem Löschen:** **Abmelden und löschen** löscht die Schlüssel und Chats dieses Kontos unwiderruflich von diesem Gerät. Ohne verknüpfte Geräte versucht dieses Gerät zuerst, seine Chats zu verlassen. Mit verknüpften Geräten behalten die anderen Geräte ihre Chats. Lies [Dein Konto sichern und wiederherstellen](/docs/using/recovery/linux) und sichere zuerst die Identität.
 
 Um ein Konto zu löschen, wähle auf der Profilseite **Abmelden und löschen**, lies **Abmelden und dein Profil löschen?** und bestätige mit **Abmelden und löschen**.
 

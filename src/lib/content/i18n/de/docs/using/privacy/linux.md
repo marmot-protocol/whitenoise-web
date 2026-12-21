@@ -1,14 +1,14 @@
 # Datenschutzeinstellungen
 
-Die Datenschutzeinstellungen von White Noise für Windows und Linux umfassen den Geräte-Tresor, Benachrichtigungen, Netzwerkanfragen und die lokale Kontaktsperre. Die Verschlüsselung der Chats schützt Nachrichteninhalte. Das öffentliche Profil, heruntergeladene Dateien und einige App-Einstellungen fallen nicht unter diesen Schutz.
+Die Datenschutzeinstellungen von White Noise für Windows und Linux umfassen den Gerätetresor, Benachrichtigungen, Netzwerkanfragen und die lokale Kontaktsperre. Die Verschlüsselung der Chats schützt Nachrichteninhalte. Das öffentliche Profil, heruntergeladene Dateien und einige App-Einstellungen fallen nicht unter diesen Schutz.
 
 Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux, sofern nicht anders angegeben. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
-## Geräte-Tresor sperren
+## Gerätetresor sperren
 
-Wähle **Jetzt sperren** in der Statusleiste, im Menü der Chatliste oder in der Befehlsliste, die du mit **Ctrl+P** öffnest. Beim Sperren werden die Verbindungen der App geschlossen und der Tresorschlüssel und der Sitzungszustand aus dem Arbeitsspeicher entfernt. Das Fenster bleibt auf dem Passwortbildschirm geöffnet. Gib zum Wiederverbinden das Tresor-Passwort ein.
+Wähle **Jetzt sperren** in der Statusleiste, im Menü der Chatliste oder in der Befehlsliste, die du mit **Strg+P** öffnest. Beim Sperren werden die Verbindungen der App geschlossen und der Tresorschlüssel und der Sitzungszustand gelöscht. Das Fenster bleibt auf dem Passwortbildschirm geöffnet. Gib zum Wiederverbinden das Tresor-Passwort ein.
 
-Beim Sperren oder Neustart von White Noise wird ein Konto mit Remote-Signer getrennt. Der private Schlüssel der Identität bleibt im Signer. Der Geräte-Tresor enthält die gespeicherten Client-Sitzungsschlüssel und die lokalen Schlüssel.
+Beim Sperren oder Neustart von White Noise wird ein Konto mit Remote-Signer getrennt. Der private Schlüssel der Identität bleibt im Signer. Der Gerätetresor enthält die gespeicherten Client-Sitzungsschlüssel und die lokalen Schlüssel.
 
 **In den Tray schließen** blendet das Fenster nur aus. Der Tresor bleibt geöffnet. Diese Anleitungen behandeln weder automatisches Sperren bei Inaktivität noch biometrische Anmeldung oder das Blockieren von Screenshots. Sperre deshalb auch den Bildschirm deines Computers, wenn du ihn verlässt.
 
@@ -61,6 +61,6 @@ Der Ablauf **Blockieren und melden** aus den mobilen Apps ist in der Desktop-App
 
 Unter **Einstellungen > Verbindung > SOCKS5-Proxy** findest du **SOCKS5-Proxy verwenden**. Speichere Änderungen und starte die App neu, damit sie wirksam werden. Die Relay-Namen werden über den Proxy aufgelöst. Die Prüfung von Medienservern verwendet weiterhin das lokale DNS. Die Einstellung gilt nur für die Verbindungen von White Noise. Externe Browser, andere Apps und die Update-Prüfung der App unter Windows umgehen den Proxy.
 
-**Nutzung und Diagnose teilen** und **Audit-Protokolle** sind getrennte Einstellungen, beide sind zunächst aus. Metriken können eine Installationskennung, Angaben zur App und zum Gerät sowie Relay-Bezeichnungen enthalten. Der Empfänger erhält deine IP-Adresse. Audit-Protokolle enthalten Diagnoseaktivitäten und gehashte Kennungen. Wie lange der Server die Daten aufbewahrt und wie er die Audit-Protokolle empfängt, wurde nicht geprüft. Lies [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics), bevor du die Aufzeichnung aktivierst oder Protokolle teilst.
+**Nutzung und Diagnose teilen** und **Audit-Protokolle** sind getrennte Einstellungen, beide sind zunächst aus. Metriken können eine Installationskennung, Angaben zur App und zum Gerät sowie Relay-Bezeichnungen enthalten. Der Empfänger erhält deine IP-Adresse. Audit-Protokolle enthalten Diagnoseaktivitäten und gehashte Kennungen. Wie lange der Server die Daten aufbewahrt und wie er die Audit-Protokolle empfängt, wurde nicht geprüft. Lies [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics), bevor du sie aktivierst oder Protokolle teilst.
 
 Dein Nostr-Profil und dein Profilbild sind öffentlich. Verwende einen Namen und ein Foto, die du ohne Bedenken veröffentlichen kannst; Anhänge in verschlüsselten Chats gehen einen anderen Weg. Siehe [Dein Profil](/docs/using/profiles/linux) und die [Datenschutzerklärung](/privacy).
