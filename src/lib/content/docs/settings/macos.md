@@ -68,4 +68,4 @@ Turn on **Developer mode** for troubleshooting tools, including audit log export
 
 ## Find your version
 
-The version is at the bottom of the Settings sidebar, shown as **White Noise ·** followed by the version and, in brackets, the build number. Include both when you report a problem.
+The version is at the bottom of the Settings sidebar, shown as **White Noise ·** followed by the version and, in parentheses, the build number. Include both when you report a problem.
