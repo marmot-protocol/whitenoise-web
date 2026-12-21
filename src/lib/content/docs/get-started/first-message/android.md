@@ -8,11 +8,11 @@ Find the person using their Nostr public key or profile QR code, then start a di
 
 ## Find the person
 
-1. On **Chats**, tap the pencil control labelled **New Message** to open the recipient search.
+1. On **Chats**, tap the pencil control labelled **New message** to open the recipient search.
 2. In **Name or npub**, type a name or Nostr address, or tap **Paste** to insert a copied npub or profile link. To scan a profile code instead, tap **Connect with QR**.
 3. Choose the person from the results. Results are grouped as **People in chats**, **Following**, **Network results** and **On this device**, and people you follow are marked **You follow**.
 
-The same screen also has **Invite a friend** and **Talk to your agent** rows, and a **New Group** row for group chats.
+The same screen also has **Invite a friend** and **Talk to your agent** rows, and a **New group** row for group chats.
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="New Message screen with Name or npub outlined above New Group, Connect with QR, Invite a friend and Talk to your agent." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Search in Name or npub, or start a group, connect with QR, invite a friend or talk to your agent. Select the image to enlarge.</figcaption></figure>
 
@@ -25,7 +25,7 @@ If White Noise marks an address as unverified, tap **Retry** or confirm the addr
 
 A message can hold up to 8,000 characters. A longer one is not sent, and White Noise shows **Message too long. Shorten your message, then send again.**
 
-**Expected result:** your text appears in the chat. To check it, select the message and tap **Info** to open **Message Details**, where **Status** shows **Sending…**, **Sent** or **Failed**. The list of people under it repeats that one status for each member, not a separate receipt per person. **Sent** does not tell you that anyone received or read the message, and they may be offline. **Received** appears only on messages sent to you.
+**Expected result:** your text appears in the chat. To check it, select the message and tap **Info** to open **Message details**, where **Status** shows **Sending…**, **Sent** or **Failed**. The list of people under it repeats that one status for each member, not a separate receipt per person. **Sent** does not tell you that anyone received or read the message, and they may be offline. **Received** appears only on messages sent to you.
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Message composer holding the draft: The squirrels ate the meeting agenda." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Write in Message, then tap Send. The draft is fictional test data. Select the image to enlarge.</figcaption></figure>
 
@@ -33,7 +33,7 @@ If starting the chat fails, check your connection and tap **Retry**. If White No
 
 ## Let others message you
 
-In **Settings**, tap your profile card (**Share & Connect**) to show your QR code or copy your npub for others.
+In **Settings**, tap your profile card (**Share & connect**) to show your QR code or copy your npub for others.
 
 ## Invite someone new
 

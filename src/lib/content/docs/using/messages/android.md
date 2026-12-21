@@ -6,7 +6,7 @@ Use this page to start chats and send messages, then work with any message in a 
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="New Message screen with Name or npub outlined above New Group, Connect with QR, Invite a friend and Talk to your agent." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Search in Name or npub, or start a group, connect with QR, invite a friend or talk to your agent. Select the image to enlarge.</figcaption></figure>
 
-1. Tap **New Message** to open the screen where you pick who to talk to.
+1. Tap **New message** to open the screen where you pick who to talk to.
 2. Search in **Name or npub**, which accepts an npub, a profile link or a hex public key, or tap **Connect with QR** to scan someone's code.
 3. Choose a person from the results, and the chat opens with a **Chat created** confirmation.
 
@@ -62,7 +62,7 @@ A sticker that has not loaded shows **Tap to load** or **Tap to retry**. A sent 
 
 ### Read a message aloud
 
-Touch and hold a text message, then choose **Read Aloud**. Review [speech-engine settings](/docs/settings/android#read-aloud) first: a separate engine may receive decrypted message text.
+Touch and hold a text message, then choose **Read aloud**. Review [speech-engine settings](/docs/settings/android#read-aloud) first: a separate engine may receive decrypted message text.
 
 Use **Pause reading** and **Resume reading** to pause or continue. The sentence arrows and message-skip buttons move between passages; the rate control changes playback speed. **Stop reading** ends playback. Tap the control bar’s body to return to the spoken message when it is still available.
 
@@ -92,7 +92,7 @@ To translate what you write, add the **Translate** shortcut to the composer. A *
 4. Under **Poll closes**, choose **No deadline**, a preset, or **Custom time**. A custom time can be anywhere from 1 second to 30 days.
 5. Tap **Post poll**.
 
-Tap an option in the poll to send your vote right away. In a **Single choice** poll, tapping a different option replaces your previous choice. In a **Multiple choice** poll, tapping an option selects or deselects it, but you can't remove your last remaining choice. Tap **View votes** to see who chose each option. A closed poll no longer accepts votes.
+Tap an option in the poll to send your vote right away. In a **Single choice** poll, tapping a different option replaces your previous choice. In a **Multiple choice** poll, tap options to select or deselect them. To clear all your choices in either type of poll, tap **Withdraw vote**. Tap **View votes** to see who chose each option. A closed poll no longer accepts votes.
 
 ## Act on a message
 
@@ -103,19 +103,19 @@ Touch and hold a message to open **Message actions**. The list depends on the me
 - **Select** starts multi-select, and **Select text** lets you highlight part of the text.
 - **Copy**, and **Share**, which hands the message to the Android app you choose. That app is outside White Noise.
 - **Save** saves the message's attachments to your device.
-- **Read Aloud** and a code-reading option listed right after it.
+- **Read aloud** and a code-reading option listed right after it.
 - **Translate**: see [Translate a message](#translate-a-message).
 - **Forward**: in **Forward to**, find chats with **Search chats** or **Recent chats**, or switch to **Select by folder**. Pick one or more chats, then tap **Forward**. Progress shows as, for example, **Forwarded to 2 of 3 chats**, where you can **Retry** or **Cancel**, or **Dismiss** the progress message. If an attachment has to finish uploading or be downloaded first, the action tells you.
-- **Keep on screen**: pins the message as a **Kept on screen** card. **Kept message options** include **Go to Message**, **Move to top**, **Move to bottom**, **Move to other side**, **Remove this message**, and **Clear all kept messages**.
+- **Keep on screen**: pins the message as a **Kept on screen** card. **Kept message options** include **Go to message**, **Move to top**, **Move to bottom**, **Move to other side**, **Remove this message**, and **Clear all kept messages**.
 - **Show less**: collapses a long message you expanded.
-- **Info**: opens **Message Details**, which shows **Status**, **Sent**, **Received**, **Disappears**, and **Reactions**, plus **Copy Message ID** and **Copy Sender Public Key**.
+- **Info**: opens **Message details**, which shows **Status**, **Sent**, **Received**, **Disappears**, and **Reactions**, plus **Copy message ID** and **Copy sender public key**.
 - **Report**: see [Report a message](#report-a-message).
 
 Touch and hold some buttons and rows, such as composer shortcuts, **Add attachment** menu rows, message actions, chat actions and Settings rows, to read a short description of what they do. The control does not run when you hold it.
 
 ### Long messages
 
-Long messages show **Read More**. Tap it to show the whole message in the chat. To shorten it again, touch and hold the message and tap **Show less**. In chat details, the **Collapse long messages** switch ("Show a preview of long messages in this chat.") controls this per chat. It is on by default.
+Long messages show **Read more**. Tap it to show the whole message in the chat. To shorten it again, touch and hold the message and tap **Show less**. In chat details, the **Collapse long messages** switch ("Show a preview of long messages in this chat.") controls this per chat. It is on by default.
 
 ### Nostr links
 
@@ -127,7 +127,9 @@ If a card shows **Event not found**, **This event couldn’t be verified.** or *
 
 ### React to a message
 
-Touch and hold a message, then tap a reaction. For others, tap **Open emoji picker** and use **Search emoji**. **Configure Reactions** changes your quick reactions: tap an emoji to replace it, or use **Add a reaction**. To see who reacted, open **Reactions**, filter with **All**, and tap **Tap to remove** next to your own reaction.
+Touch and hold a message, then tap a reaction. For others, tap **Open emoji picker** and use **Search emoji**. **Configure reactions** changes your quick reactions: tap an emoji to replace it, or use **Add a reaction**. To see who reacted, open **Reactions**, filter with **All**, and tap **Tap to remove** next to your own reaction.
+
+In **Configure reactions**, choose one of your quick reactions under **Double-tap reaction**. Double-tap the text of someone else's message to send it. Choose **Off** to disable the shortcut.
 
 ### Edit a message
 
@@ -163,10 +165,10 @@ The app searches older messages as well as the ones already loaded. While it doe
 
 ### Search all chats
 
-In the chat list, tap the search field (**Search chats**). Use **Filters** to narrow results, and **Clear All** to reset them. The filter groups are **Chats**, **Senders**, **Date**, **Content**, **Folders** and **Chat type** (**Direct chats** or **Groups**).
+In the chat list, tap the search field (**Search chats**). To speak your search, tap the microphone while the field is empty. Use **Filters** to narrow results, and **Clear all** to reset them. The filter groups are **Chats**, **Senders**, **Date**, **Content**, **Folders** and **Chat type** (**Direct chats** or **Groups**).
 
-- **Date**: **Last 7 Days**, **Last 30 Days** or **Custom Range**. The end date must be on or after the start date.
-- **Content**: **Text**, **Links**, **Images & Video**, **Voice & Audio**, **Files & Documents** or **Any Attachment**.
+- **Date**: **Last 7 days**, **Last 30 days** or **Custom range**. The end date must be on or after the start date.
+- **Content**: **Text**, **Links**, **Images & video**, **Voice & audio**, **Files & documents** or **Any attachment**.
 - **By me**: shows messages you sent.
 - A filter marked **Not in current scope** can't apply to the current search.
 

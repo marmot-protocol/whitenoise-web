@@ -4,7 +4,7 @@
 
 The status on your device tracks local send progress only. Only the recipient can confirm that the message was fetched and decrypted, and the same applies to whether they read it.
 
-On Android, your own messages show **Sending…**, **Sent** or **Failed**, and a message that White Noise couldn't confirm was published shows **Delivery not confirmed**. **Received** appears on messages from other people: it means the message arrived and was decrypted on your device. It is not a receipt for the messages you send. **Message Details** shows a message's status, times and sender.
+On Android, your own messages show **Sending…**, **Sent** or **Failed**, and a message that White Noise couldn't confirm was published shows **Delivery not confirmed**. **Received** appears on messages from other people: it means the message arrived and was decrypted on your device. It is not a receipt for the messages you send. **Message details** shows a message's status, times and sender.
 
 ## Diagnose
 
