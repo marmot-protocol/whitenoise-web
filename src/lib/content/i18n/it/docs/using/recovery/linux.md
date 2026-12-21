@@ -31,7 +31,7 @@ Non ripristina le chiavi segrete degli account, lo stato MLS, la cronologia dei 
 
 La password della cassaforte sblocca la cassaforte cifrata di questo dispositivo. Non offre alcun recupero senza la cassaforte e i relativi dati dell'app.
 
-Una chiave può recuperare la tua identità senza recuperare le conversazioni. Conserva il vecchio dispositivo e i dati dell'app finché non hai verificato quali dati hai recuperato. In queste guide non sono state verificate né la migrazione completa né il ripristino delle conversazioni su un'altra piattaforma. Se perdi lo stato locale di un gruppo, chiedi un nuovo invito a un amministratore. La cronologia precedente non verrà ripristinata.
+Una chiave può recuperare la tua identità senza recuperare le conversazioni. Conserva il vecchio dispositivo e i dati dell'app finché non hai verificato quali dati hai recuperato. In queste guide non sono state verificate né la migrazione completa né il ripristino delle conversazioni su un'altra piattaforma. Se perdi lo stato locale di un gruppo, chiedi un nuovo invito a un amministratore. Non dare per scontato che torni la cronologia precedente.
 
 ## Prima di disinstallare o reinstallare su Windows
 
@@ -84,7 +84,7 @@ Conserva il computer originale e il backup dell'identità finché non vedi le ch
 3. Scegli una password per il backup, digitala di nuovo e scegli **Crea backup**.
 4. Completa la finestra di salvataggio. Il nome file predefinito è `whitenoise-backup.wnbk`.
 
-L'app segnala **Backup creato.** dopo che il file è stato scritto e aggiorna **Ultimo backup**. Un salvataggio annullato non è un backup salvato. Conserva questa password: né la password della cassaforte né la password di una chiave di identità aprirà il file, a meno che tu non abbia usato deliberatamente lo stesso valore.
+L'app segnala **Backup creato.** dopo aver scritto il file e aggiorna **Ultimo backup**. Se annulli il salvataggio, il backup non viene salvato. Conserva la password del backup. Puoi aprire il file con la password della cassaforte o di una chiave di identità solo se hai scelto di usare la stessa password anche per questo backup.
 
 ## Importa un backup delle impostazioni
 
@@ -106,7 +106,7 @@ Per cambiare la password della cassaforte, se la conosci, vai a **Impostazioni >
 
 **Disconnetti**, sul tuo profilo, conserva le chiavi e le chat dell'account nella cassaforte del dispositivo, così puoi accedere di nuovo senza la chiave segreta. Se usi un firmatario remoto, devi connetterlo di nuovo per accedere.
 
-> **Prima di cancellare un account:** **Disconnetti e cancella**, sul tuo profilo, elimina le chiavi e le chat dell'account da questo dispositivo. L'operazione non può essere annullata. Se non hai dispositivi collegati, il dispositivo tenta prima di abbandonare le chat. I dispositivi collegati conservano le proprie chat. Esegui prima il backup dell'identità: un backup della chiave non ripristina le conversazioni su questo dispositivo.
+> **Prima di rimuovere un account dal dispositivo:** **Disconnetti e cancella**, sul tuo profilo, elimina le chiavi e le chat dell'account da questo dispositivo. L'operazione non può essere annullata. Se non hai dispositivi collegati, il dispositivo tenta prima di abbandonare le chat. I dispositivi collegati conservano le proprie chat. Esegui prima il backup dell'identità. Un backup della chiave non ripristina le conversazioni su questo dispositivo.
 
 Quando compare **Disconnettersi e cancellare il tuo profilo?**, scegli **Disconnetti e cancella** per confermare. Se vuoi conservare le chat dell'account sul dispositivo, scegli **Disconnetti**.
 

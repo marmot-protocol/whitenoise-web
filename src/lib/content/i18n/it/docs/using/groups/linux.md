@@ -47,7 +47,7 @@ Queste modifiche vengono condivise con il gruppo. Se una foto non viene decodifi
 
 Per un membro esistente, apri il suo menu **...**. Gli admin possono scegliere **Promuovi**, **Declassa** o **Rimuovi**, poi controllare la conferma. Dare a una persona il ruolo di amministratore le permette di aggiungere e rimuovere membri e di modificare i dettagli del gruppo. Se le revochi il ruolo, rimane nel gruppo come membro ordinario.
 
-> Rimuovere un membro interrompe il suo accesso ai nuovi messaggi del gruppo. Non può cancellare i messaggi, i file, le esportazioni o gli screenshot che ha già conservato.
+> Rimuovere un membro interrompe il suo accesso ai nuovi messaggi del gruppo. La rimozione non può cancellare i messaggi, i file, le esportazioni o gli screenshot che quella persona ha già conservato.
 
 Sulla tua riga di admin, **Rinuncia** rimuove i tuoi diritti di admin lasciandoti nel gruppo. Un altro admin deve restituirti quei diritti.
 
@@ -57,7 +57,7 @@ I membri possono usare **Soprannome** sulla riga di un'altra persona senza dirit
 
 > Cambiare il timer riguarda sia i messaggi già presenti nella chat sia quelli nuovi. Vale per tutti. Un timer non può rimuovere le copie che qualcuno ha salvato, esportato, inoltrato o catturato.
 
-Come admin, apri Impostazioni del gruppo e scegli **Off**, **1h**, **1d**, **1w** o **4w** sotto **Messaggi effimeri**. Controlla l'avviso e fai clic su **Change timer** (Cambia timer) per applicarlo. Chi non è admin vede il timer attuale senza controlli per cambiarlo.
+Come admin, apri Impostazioni del gruppo e scegli **Off**, **1h**, **1d**, **1w** o **4w** sotto **Messaggi effimeri**. Controlla l'avviso e fai clic su **Cambia timer** per applicarlo. Chi non è admin vede il timer attuale senza controlli per cambiarlo.
 
 ## Silenzia, archivia o abbandona il gruppo
 

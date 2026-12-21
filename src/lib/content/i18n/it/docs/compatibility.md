@@ -29,7 +29,7 @@ Gli screenshot Android nelle altre lingue provengono dalla build di anteprima CI
 
 ### Linux e Windows
 
-L'app desktop funziona su Windows 10 o successivo e su Linux. Le [versioni su GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) comprendono un programma di installazione e un archivio ZIP portatile per Windows x86-64, un'AppImage e un pacchetto Flatpak per x86-64, oltre ad archivi portatili per x86-64 e ARM64. Gli archivi portatili richiedono glibc 2.39 o successiva. Vedi [Installa e configura White Noise](/docs/get-started/install/linux).
+L'app desktop funziona su Windows 10 o successivo e su Linux. Le [versioni su GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) comprendono un programma di installazione e un archivio ZIP portatile per Windows x86-64. Per Linux trovi un'AppImage e un pacchetto Flatpak per x86-64, oltre ad archivi tar portatili per x86-64 e ARM64. Gli archivi tar richiedono glibc 2.39 o successiva. Vedi [Installa e configura White Noise](/docs/get-started/install/linux).
 
 - Ultima versione stabile: `v2026.11.27-build.2`, pubblicata il 27 novembre 2026.
 - Codice verificato: il commit della versione, `084ac37092f613167f255546fb26e331540aeb98`.

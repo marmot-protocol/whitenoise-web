@@ -26,7 +26,7 @@ Il pulsante del microfono avvia la registrazione con il dispositivo di ingresso 
 3. Fai clic su **Invia** o premi Invio per fermare e inviare la registrazione come allegato WAV.
 4. Per scartarla, fai invece clic su **Annulla** o premi Esc.
 
-**Invia** invia subito la registrazione senza aggiungere un'anteprima alla bozza. Se White Noise non riesce ad aprire il microfono, controlla il dispositivo di ingresso e l'accesso al microfono nelle impostazioni di sistema, poi riprova. Nelle impostazioni di Windows, verifica che **Consenti alle app desktop di accedere al microfono** sia attivo in **Privacy e sicurezza > Microfono** (**Privacy > Microfono** su Windows 10).
+Con **Invia**, la registrazione parte subito senza passare dalla bozza. Se White Noise non riesce ad aprire il microfono, controlla il dispositivo di ingresso e l'accesso al microfono nelle impostazioni di sistema, poi riprova. Nelle impostazioni di Windows, verifica che l'opzione **Consenti alle app desktop di accedere al microfono** sia attiva in **Privacy e sicurezza > Microfono** (**Privacy > Microfono** su Windows 10).
 
 ## Riprodurre e visualizzare in anteprima gli allegati
 
@@ -34,7 +34,7 @@ Le immagini possono comparire come album, mentre video e audio hanno controlli d
 
 I riquadri e le anteprime dei PDF offrono **Schermo intero**. Riempie la finestra dell'app, non il desktop. Usa i controlli di pagina per scorrere il documento; **Esci da schermo intero** torna all'anteprima, ed Esc la chiude.
 
-Le anteprime GLB mostrano scene statiche che puoi ruotare e ingrandire e includono un ispettore. Le animazioni e alcune funzioni di compressione o modellazione avanzata non sono supportate. Il visualizzatore non scarica le risorse esterne del modello. Il file originale può contenere elementi che non compaiono nell'anteprima.
+Le anteprime GLB mostrano scene statiche che puoi ruotare e ingrandire e includono un ispettore. Le animazioni e alcune caratteristiche dei modelli compressi o avanzati non sono supportate. Il visualizzatore non scarica le risorse esterne del modello. Il file originale può contenere elementi che non compaiono nell'anteprima.
 
 Un tipo di file non supportato può comunque essere salvato. Un'anteprima non garantisce che un file sia sicuro da eseguire in un altro programma.
 

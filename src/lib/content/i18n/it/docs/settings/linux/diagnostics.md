@@ -16,7 +16,7 @@ Quando è abilitato, condivide misurazioni aggregate dei tempi di esecuzione e d
 - Dettagli sull'app e sul dispositivo, tra cui la versione dell'app e le informazioni sul sistema operativo.
 - Le etichette dei relay.
 
-Il servizio di raccolta riceve anche il tuo indirizzo IP. Il contenuto dei messaggi e gli identificatori di account e gruppi sono esclusi da questo flusso di dati diagnostici. In questa versione, l'esportazione degli eventi di utilizzo non è configurata. Il nome dell'opzione non garantisce la raccolta di tutte le metriche di utilizzo.
+Il servizio di raccolta riceve anche il tuo indirizzo IP. Il contenuto dei messaggi e gli identificatori di account e gruppi sono esclusi da questo flusso di dati diagnostici. In questa versione, l'esportazione degli eventi di utilizzo non è configurata. Dal nome dell'opzione non si può dedurre quali tipi di dati sull'uso dell'app vengano raccolti.
 
 Il servizio di raccolta delle metriche predefinito è `https://otlp.ipf.dev/v1/metrics`. Una configurazione personalizzata in `observability.toml` può cambiare la destinazione. L'app indica che la politica di conservazione non è stata verificata. I periodi indicati nelle guide per dispositivi mobili non offrono garanzie per l'app desktop.
 
@@ -30,7 +30,7 @@ Scegli **Aggiorna** per ricaricare i **File dei log di audit**. Ogni riga mostra
 
 La pagina offre un interruttore di registrazione e l'eliminazione dei file, non i controlli mobili **Esporta i registri di audit recenti** o **Condividi i log diagnostici dei gruppi**. Disattivare la condivisione delle metriche non disattiva questo registratore.
 
-Il client configura anche un servizio di raccolta dei log di audit all'indirizzo `https://otlp.whitenoise.chat/v1/logs`, salvo configurazione diversa. Dalle schermate dell'app non si può sapere quando il servizio riceva i log o per quanto tempo li conservi. Anche se l'app mostra i log locali, potrebbero essere trasmessi. Le regole di esclusione degli identificatori dalle metriche non si applicano automaticamente ai log di audit.
+Il client configura anche un servizio di raccolta dei log di audit all'indirizzo `https://otlp.whitenoise.chat/v1/logs`, salvo configurazione diversa. Le schermate dell'app non indicano in quali circostanze i log vengano trasmessi o per quanto tempo il servizio li conservi. I log nell'elenco locale potrebbero essere trasmessi. Le regole di esclusione degli identificatori dalle metriche non si applicano automaticamente ai log di audit.
 
 <figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Impostazioni dei log di audit in una versione precedente, con registrazione disattivata, il comando Aggiorna e un elenco di file vuoto." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">La registrazione dei log di audit è separata dalla condivisione della diagnostica. Per questo account isolato non sono stati registrati file di audit. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 

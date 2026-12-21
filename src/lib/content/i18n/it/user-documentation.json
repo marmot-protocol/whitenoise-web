@@ -185,7 +185,7 @@
     },
     "using/profiles/linux": {
         "title": "Il tuo profilo",
-        "description": "Modifica e condividi il tuo profilo pubblico, cambia o aggiungi account su Windows o Linux e scopri la differenza tra disconnettere e cancellare un account."
+        "description": "Modifica e condividi il tuo profilo pubblico, cambia o aggiungi account su Windows o Linux e scopri la differenza tra disconnetterti e rimuovere l'account dal dispositivo."
     },
     "using/contacts/linux": {
         "title": "Contatti",
@@ -205,15 +205,15 @@
     },
     "using/notifications/linux": {
         "title": "Notifiche",
-        "description": "Imposta le notifiche desktop su Windows o Linux, scegli la privacy delle anteprime e i suoni, silenzia le chat e individua la causa delle notifiche mancanti."
+        "description": "Imposta le notifiche desktop su Windows o Linux, scegli quali anteprime e suoni attivare, silenzia le chat e scopri perché le notifiche non arrivano."
     },
     "settings/linux": {
         "title": "Impostazioni per Linux e Windows",
-        "description": "Trova le impostazioni dell'app desktop di White Noise per Windows e Linux, dall'account e i dispositivi alla connessione e all'avvio."
+        "description": "Trova le impostazioni dell'app desktop di White Noise per Windows e Linux, a partire da quelle per l'account, i dispositivi, la connessione e l'avvio."
     },
     "settings/linux/diagnostics": {
         "title": "Diagnostica e log locali per Linux e Windows",
-        "description": "Scopri come funzionano la condivisione della diagnostica su Windows e Linux, la registrazione separata dei log di audit e l'eliminazione dei file, e quali informazioni sono disponibili sulla conservazione."
+        "description": "Scopri come funziona la diagnostica su Windows e Linux, come registrare ed eliminare i log di audit e cosa si sa sulla conservazione dei dati."
     },
     "get-started/install/linux": {
         "title": "Installa e configura White Noise",
@@ -225,10 +225,10 @@
     },
     "using/recovery/linux": {
         "title": "Esegui il backup e recupera il tuo account",
-        "description": "Esegui il backup delle identità locali o dei firmatari remoti su Windows o Linux, collega un altro dispositivo e scopri quali dati puoi perdere se disinstalli l'app, dimentichi la password, ti disconnetti o cancelli un account."
+        "description": "Esegui il backup delle identità locali o dei firmatari remoti su Windows o Linux, collega un altro dispositivo e scopri quali dati puoi perdere se disinstalli l'app, dimentichi la password, ti disconnetti o rimuovi un account dal dispositivo."
     },
     "using/privacy/linux": {
         "title": "Controlli della privacy",
-        "description": "Gestisci il blocco della cassaforte, i link e le posizioni, le anteprime delle notifiche, il blocco dei contatti e il proxy su Windows o Linux. Scopri quali dati sono cifrati."
+        "description": "Gestisci il blocco della cassaforte, i link e le posizioni, le anteprime delle notifiche, il blocco dei contatti e il proxy su Windows o Linux. Scopri cosa copre la cifratura nella cartella dei dati."
     }
 }

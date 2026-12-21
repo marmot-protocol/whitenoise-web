@@ -16,7 +16,7 @@ Conserva la password della cassaforte al sicuro. Se la dimentichi, per continuar
 
 ## Capisci cosa viene memorizzato localmente
 
-La cassaforte protegge i segreti degli account e la chiave di archivi locali cifrati come quella dei messaggi in attesa di invio e la cache dei contenuti multimediali. La cifratura copre questi archivi. White Noise scrive le impostazioni, tra cui bozze, soprannomi privati e stato dei blocchi, in un file separato. Gli identificatori dei messaggi nascosti vengono salvati a parte. La password della cassaforte non protegge questi file.
+La cassaforte protegge i segreti degli account e la chiave usata per cifrare gli archivi locali, come la coda dei messaggi in attesa di invio e la cache dei contenuti multimediali. La cifratura si limita a questi archivi. White Noise scrive le impostazioni, tra cui bozze, soprannomi privati e stato dei blocchi, in un file separato. Gli identificatori dei messaggi nascosti vengono salvati a parte. La password della cassaforte non protegge questi file.
 
 Anche i file che salvi o esporti restano fuori da questa protezione. Proteggi l'account e l'archiviazione del computer e controlla i backup prima di condividerli. **Impostazioni > Privacy e archiviazione > Cartella dei dati** mostra la cartella dei dati dell'app. Su Linux, alcuni file di configurazione possono trovarsi altrove.
 
@@ -24,7 +24,7 @@ Su Windows, la cartella dei dati è `%LOCALAPPDATA%\whitenoise` sia per il progr
 
 ## Limita le richieste automatiche dei link
 
-Apri **Impostazioni > Connessione** e disattiva **Anteprime dei link** se non vuoi che i link nei messaggi vengano aperti automaticamente per generarne l'anteprima. L'opzione è attiva per impostazione predefinita. I server delle anteprime possono vedere il tuo indirizzo IP. Disattivare l'opzione interrompe solo le nuove richieste automatiche di anteprima. Le richieste precedenti e i download degli allegati non subiscono modifiche.
+Apri **Impostazioni > Connessione** e disattiva **Anteprime dei link** se non vuoi che l'app contatti automaticamente i siti dei link per generarne l'anteprima. L'opzione è attiva per impostazione predefinita. I server delle anteprime possono vedere il tuo indirizzo IP. Disattivare l'opzione interrompe solo le nuove richieste automatiche di anteprima. Le richieste già inviate e i download degli allegati non subiscono modifiche.
 
 Aprire un link di un messaggio può mostrare **Aprire questo link?** con il suo sito e l'URL completo prima di passarlo al tuo browser. Controlla entrambi prima di scegliere **Apri**. Selezionare **Apri sempre i link a questo sito** salta la conferma successiva per quel sito esatto. Rimuovi un sito in **Siti affidabili per i link**, oppure usa **Dimentica tutti**, poi **Conferma e dimentica tutti**, per ripristinare la conferma per l'elenco.
 
@@ -55,7 +55,7 @@ I messaggi dei mittenti bloccati e le conversazioni silenziate non generano avvi
 
 Il blocco rimane locale e non viene pubblicato. I messaggi di quella persona restano nascosti finché non li mostri e nella chat diretta non compare più il campo per scrivere. La cronologia resta disponibile. Scegli **Sblocca** nella scheda della persona o nella chat diretta per scambiare di nuovo messaggi. La persona resta nei gruppi condivisi e le copie dei messaggi sugli altri dispositivi restano disponibili.
 
-L'app desktop non offre la procedura di blocco con segnalazione delle app mobili. Vedi [Contatti](/docs/using/contacts/linux) per cercare una persona e gestire le informazioni locali dei contatti.
+La procedura **Blocca e segnala** è disponibile solo sulle app mobili. Vedi [Contatti](/docs/using/contacts/linux) per cercare una persona e gestire le informazioni locali dei contatti.
 
 ## Limiti di proxy e diagnostica
 

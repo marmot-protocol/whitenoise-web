@@ -101,7 +101,7 @@ Per un account locale, la chiave segreta resta nella cassaforte cifrata del disp
 
 **Importa backup delle impostazioni**, nella schermata dell'account, ripristina solo le impostazioni. Non ripristina account, chiavi segrete o chat. Per un backup cifrato dell'identità in formato `ncryptsec`, leggi [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) prima di rimuovere la vecchia installazione.
 
-Se l'accesso non riesce, leggi il messaggio e usa **Copia errore** se ti serve aiuto. Per le connessioni remote possono comparire **Controlla il link di approvazione del firmatario** o **Annulla connessione**. Evita di creare un altro account per recuperare l'identità che usi già.
+Se l'accesso non riesce, leggi il messaggio di errore e usa **Copia errore** se ti serve aiuto. Per le connessioni remote possono comparire **Controlla il link di approvazione del firmatario** o **Annulla connessione**. Evita di creare un altro account per recuperare l'identità che usi già.
 
 <figure><a href="/docs/linux/sign-in.svg"><img src="/docs/linux/sign-in.svg" alt="Metodi di accesso per le chiavi locali e i firmatari remoti in una versione precedente." loading="lazy" width="990" height="548" /></a><figcaption class="type-small">Accesso in una versione precedente, in cui tutti i metodi erano visibili nella stessa schermata. Nella versione attuale scegli prima Crea un account o Usa un account esistente. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 

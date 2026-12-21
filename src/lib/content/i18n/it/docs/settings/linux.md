@@ -36,7 +36,7 @@ Da qui non puoi mostrare o esportare le chiavi segrete di un firmatario remoto. 
 
 ## Notifiche
 
-In **Notifiche sul desktop** trovi **Notifiche desktop**, **Suono delle notifiche sul desktop**, **Anteprima dei messaggi** e **Invia una notifica di prova**. I comandi per il suono, le anteprime e la prova richiedono che **Notifiche desktop** sia attivo. In **Suoni nell’app** trovi **Suoni dei messaggi**. Vedi [Notifiche](/docs/using/notifications/linux).
+In **Notifiche sul desktop** trovi **Notifiche desktop**, **Suono delle notifiche sul desktop**, **Anteprima dei messaggi** e **Invia una notifica di prova**. I comandi per il suono, le anteprime e la prova funzionano solo quando l'opzione **Notifiche desktop** è attiva. In **Suoni nell’app** trovi **Suoni dei messaggi**. Vedi [Notifiche](/docs/using/notifications/linux).
 
 <a id="general--messaging"></a>
 

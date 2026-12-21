@@ -24,7 +24,7 @@ Verifica la chiave pubblica attraverso un canale di cui ti fidi prima di usarla 
 
 ## Crea una chat di gruppo
 
-1. In **Nuova chat** (New chat), scegli **Nuovo gruppo** (New group).
+1. In **Nuova chat**, scegli **Nuovo gruppo**.
 2. Inserisci un **Nome del gruppo**. La foto, la **Descrizione** e i **Messaggi effimeri** sono facoltativi.
 3. In **Membri**, cerca i contatti oppure incolla una o più chiavi pubbliche e scegli **Aggiungi**. Per un indirizzo Nostr, scegli **Cerca** e verifica che la persona trovata sia quella giusta.
 4. Scegli **Crea gruppo**.

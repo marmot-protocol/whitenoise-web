@@ -31,11 +31,11 @@ Il soprannome cambia il nome del contatto su questo dispositivo. Il profilo Nost
 3. Scrivi in **Nota privata** e usa **Scegli foto** o **Cambia foto** per scegliere una foto visibile solo a te. **Rimuovi foto privata** la elimina.
 4. Scegli **Salva**.
 
-La nota e la foto sono cifrate nella cassaforte del dispositivo e non vengono pubblicate né incluse nelle esportazioni dei contatti.
+White Noise usa la cassaforte del dispositivo per cifrare la nota e la foto. Non le pubblica né le include nelle esportazioni dei contatti.
 
 ## Copia o mostra la chiave pubblica di un contatto
 
-In **IDENTITÀ**, fai clic su **Copia** accanto a `npub` oppure lascia che l'altra persona scansioni il codice QR mostrato. Per condividere il tuo account, apri [Il tuo profilo](/docs/using/profiles/linux#share-your-public-key).
+In **IDENTITÀ**, fai clic su **Copia** accanto a `npub` oppure lascia che qualcuno scansioni il codice QR mostrato. Per condividere il tuo account, apri [Il tuo profilo](/docs/using/profiles/linux#share-your-public-key).
 
 ## Esporta i contatti
 

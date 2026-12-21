@@ -14,7 +14,7 @@ Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatib
 4. Disattiva **Anteprima dei messaggi** per mostrare **Nuovo messaggio** al posto del testo del messaggio.
 5. Scegli **Invia prova** accanto a **Invia una notifica di prova** per verificare le impostazioni del suono e delle anteprime.
 
-I comandi per il suono, le anteprime e la prova funzionano solo quando **Notifiche desktop** è attivo. In una nuova installazione, le notifiche desktop, i suoni e le anteprime sono tutti attivi. Controlla queste impostazioni prima di usare White Noise su uno schermo condiviso.
+I comandi per il suono, le anteprime e la prova funzionano solo quando l'opzione **Notifiche desktop** è attiva. In una nuova installazione, le notifiche desktop, i suoni e le anteprime sono attivi. Controlla queste impostazioni prima di usare White Noise su uno schermo condiviso.
 
 **Suoni dei messaggi**, in **Suoni nell’app**, è un'opzione separata che riproduce brevi toni quando invii o ricevi un messaggio o quando l'invio non riesce. Disattivala se vuoi silenziare anche questi suoni dell'app.
 
@@ -42,7 +42,7 @@ Per le notifiche desktop, White Noise deve essere in esecuzione e l'account deve
 
 ## Se mancano avvisi o suoni
 
-1. Verifica che **Notifiche desktop** sia attivo, poi scegli **Invia prova**. Su Linux l'app indica se il servizio di notifica ha accettato la prova. Su Windows ti chiede di controllare se ricevi la notifica di prova.
+1. Verifica che l'opzione **Notifiche desktop** sia attiva, poi scegli **Invia prova**. Su Linux l'app indica se il servizio di notifica ha accettato la prova. Su Windows ti chiede di controllare se ricevi la notifica di prova.
 2. Controlla le impostazioni di notifica del sistema, la modalità Non disturbare o Concentrazione e l'uscita audio. Queste impostazioni possono nascondere o silenziare un avviso anche quando White Noise lo richiede.
 3. Verifica che la conversazione non sia silenziata.
 4. Per una verifica con un messaggio reale, esci dalla conversazione o sposta il focus su un'altra finestra. Un messaggio che arriva nella conversazione aperta e con il focus è volutamente silenzioso.

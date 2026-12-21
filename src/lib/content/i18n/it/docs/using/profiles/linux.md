@@ -52,15 +52,15 @@ Consulta [Installa e configura White Noise](/docs/get-started/install/linux#add-
 
 <a id="sign-out-or-remove-an-account"></a>
 
-## Disconnetti o cancella un account
+## Disconnetti o rimuovi un account dal dispositivo
 
 > **Prima di disconnetterti:** **Disconnetti** elimina da questo dispositivo le note e le foto private dei contatti dell'account.
 
 **Disconnetti**, nella pagina del profilo, chiede **Disconnettersi da questo account?** Per un account locale, la chiave e le chat restano nella cassaforte del dispositivo e puoi accedere di nuovo senza la chiave segreta. Per un account con firmatario remoto, le chat restano sul dispositivo e devi connettere di nuovo il firmatario per accedere.
 
-> **Prima di cancellare l'account:** **Disconnetti e cancella** elimina le chiavi e le chat dell'account da questo dispositivo. L'operazione non può essere annullata. Se non hai dispositivi collegati, questo dispositivo tenta prima di abbandonare le chat. Se hai dispositivi collegati, gli altri dispositivi conservano le proprie chat. Leggi [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) ed esegui prima il backup dell'identità.
+> **Prima di rimuovere l'account:** **Disconnetti e cancella** elimina le chiavi e le chat dell'account da questo dispositivo. L'operazione non può essere annullata. Se non hai dispositivi collegati, questo dispositivo tenta prima di abbandonare le chat. Se hai dispositivi collegati, gli altri dispositivi conservano le proprie chat. Leggi [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) ed esegui prima il backup dell'identità.
 
-Per cancellare un account, scegli **Disconnetti e cancella** nella pagina del profilo, leggi **Disconnettersi e cancellare il tuo profilo?**, poi conferma con **Disconnetti e cancella**.
+Per rimuovere un account dal dispositivo, scegli **Disconnetti e cancella** nella pagina del profilo, leggi **Disconnettersi e cancellare il tuo profilo?**, poi conferma con **Disconnetti e cancella**.
 
 ## Correlati
 
