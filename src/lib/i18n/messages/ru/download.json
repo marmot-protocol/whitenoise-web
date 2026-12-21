@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "Скачать",
-        "description": "Скачайте White Noise бесплатно: для iPhone в App Store, для Android в Zapstore, Google Play или на GitHub. Номер телефона и электронная почта не нужны."
+        "description": "Скачайте White Noise бесплатно: для iPhone в App Store, для Android в Zapstore, Google Play или на GitHub, для Windows и Linux на GitHub. Номер телефона и электронная почта не нужны."
     },
     "schema": {
-        "description": "Скачайте White Noise, мессенджер для приватного общения на iPhone и Android."
+        "description": "Скачайте White Noise, мессенджер для приватного общения на iPhone, Android, Windows и Linux."
     },
     "intro": {
         "title": "Скачать White Noise",
-        "description": "Профиль создаётся в два нажатия."
+        "description": "White Noise работает на iPhone, Android, Windows и Linux. На телефоне профиль создаётся в два нажатия."
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "Требуется Android 11 или новее."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Требуется Windows 10 или новее на 64-битном ПК с процессором Intel или AMD. Установщику не нужны права администратора, а портативный zip-архив работает без установки."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage и Flatpak для x86-64, а также портативные tar-архивы для x86-64 и ARM64, которым нужна glibc 2.39 или новее."
         }
     },
     "stores": {
-        "githubRelease": "Выпуск на GitHub"
+        "githubRelease": "Выпуск на GitHub",
+        "windowsInstaller": "Установщик (.exe)",
+        "windowsPortable": "Портативная версия (.zip)"
     },
     "setUp": "Настройка на {platform}",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "Первый чат на iPhone",
         "android": "Первый чат на Android",
+        "desktop": "Первый чат в Windows или Linux",
         "faq": "Все вопросы"
     }
 }

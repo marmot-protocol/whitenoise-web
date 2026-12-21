@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "下載",
-        "description": "從 App Store 免費下載 iPhone 版 White Noise，或從 Zapstore、Google Play 或 GitHub 免費下載 Android 版。無需電話號碼或電子郵件地址。"
+        "description": "免費下載 White Noise：iPhone 版從 App Store 下載，Android 版從 Zapstore、Google Play 或 GitHub 下載，Windows 和 Linux 版從 GitHub 下載。無需電話號碼或電子郵件地址。"
     },
     "schema": {
-        "description": "下載 White Noise 私密通訊軟體，適用於 iPhone 和 Android。"
+        "description": "下載 White Noise 私密通訊軟體，適用於 iPhone、Android、Windows 和 Linux。"
     },
     "intro": {
         "title": "下載 White Noise",
-        "description": "點兩下就能建立個人檔案。"
+        "description": "White Noise 可在 iPhone、Android、Windows 和 Linux 上使用。在手機上點兩下就能建立個人檔案。"
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "需要 Android 11 或更新版本。"
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "需要 Windows 10 或更新版本，以及搭載 Intel 或 AMD 處理器的 64 位元電腦。安裝程式不需要系統管理員權限，可攜版 zip 不必安裝即可執行。"
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "提供 x86-64 的 AppImage 和 Flatpak，以及 x86-64 和 ARM64 的可攜版 tar 封存檔（需要 glibc 2.39 或更新版本）。"
         }
     },
     "stores": {
-        "githubRelease": "GitHub 發行版本"
+        "githubRelease": "GitHub 發行版本",
+        "windowsInstaller": "安裝程式 (.exe)",
+        "windowsPortable": "可攜版 (.zip)"
     },
     "setUp": "在 {platform} 上設定",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "在 iPhone 上開始第一次聊天",
         "android": "在 Android 上開始第一次聊天",
+        "desktop": "在 Windows 或 Linux 上開始第一次聊天",
         "faq": "查看所有問題"
     }
 }

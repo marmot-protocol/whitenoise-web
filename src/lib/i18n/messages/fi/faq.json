@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Millä laitteilla voin käyttää White Noisea?",
-                    "answer": "White Noise on saatavilla iPhonelle App Storesta sekä Androidille. Suosittelemme Androidille Zapstorea. Sovelluksen voi ladata myös Google Playsta ja GitHubista.",
+                    "answer": "White Noise toimii iPhonessa, Androidissa, Windowsissa ja Linuxissa. iPhonelle sen saa App Storesta. Androidille suosittelemme Zapstorea; sovelluksen voi ladata myös Google Playsta ja GitHubista. Windows- ja Linux-sovellus ladataan GitHubista.",
                     "link": "Katso latausvaihtoehdot"
                 },
                 "startChat": {
@@ -41,7 +41,7 @@
                 },
                 "multipleDevices": {
                     "question": "Voinko käyttää samaa identiteettiä usealla laitteella?",
-                    "answer": "Voit kirjautua toisella puhelimella samalla yksityisellä avaimella, jolloin profiilisi on käytettävissä sielläkin. Keskustelut ja ryhmäjäsenyydet pysyvät alkuperäisellä laitteella. Ryhmän jäsenten on siksi kutsuttava sinut uudelleen, jotta pääset ryhmiin uudella laitteella. Marmot-protokollaan kehitetään linkitettyjen laitteiden tukea, jotta keskustelut voidaan synkronoida.",
+                    "answer": "Voit kirjautua toisella puhelimella tai tietokoneella samalla yksityisellä avaimella, jolloin profiilisi on käytettävissä sielläkin. Keskustelut ja ryhmäjäsenyydet pysyvät alkuperäisellä laitteella. Ryhmän jäsenten on siksi kutsuttava sinut uudelleen, jotta pääset ryhmiin uudella laitteella. Marmot-protokollaan kehitetään linkitettyjen laitteiden tukea, jotta keskustelut voidaan synkronoida.",
                     "link": "Lue usean laitteen tuen kehityksestä"
                 }
             }

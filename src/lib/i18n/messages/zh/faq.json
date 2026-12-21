@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "我可以在哪些设备上使用？",
-                    "answer": "你可以从 App Store 下载 iPhone 版 White Noise。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。",
+                    "answer": "White Noise 可在 iPhone、Android、Windows 和 Linux 上使用。iPhone 版可从 App Store 下载。Android 版推荐从 Zapstore 下载，也可以从 Google Play 或 GitHub 下载。Windows 和 Linux 版从 GitHub 下载。",
                     "link": "查看下载选项"
                 },
                 "startChat": {
@@ -41,7 +41,7 @@
                 },
                 "multipleDevices": {
                     "question": "我可以在多台设备上使用同一身份吗？",
-                    "answer": "你可以在另一部手机上用同一把私钥登录，继续使用原有的个人资料。聊天和群组成员资格仍保留在最初的设备上，因此群组成员需要重新邀请你在新设备上加入。Marmot 协议正在开发可同步聊天的设备关联功能。",
+                    "answer": "你可以在另一部手机或电脑上用同一把私钥登录，继续使用原有的个人资料。聊天和群组成员资格仍保留在最初的设备上，因此群组成员需要重新邀请你在新设备上加入。Marmot 协议正在开发可同步聊天的设备关联功能。",
                     "link": "了解多设备支持的开发进展"
                 }
             }

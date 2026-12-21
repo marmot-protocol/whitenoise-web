@@ -11,12 +11,12 @@
         "lead": "Schreib einer Person oder starte einen Gruppenchat. Du brauchst keine E-Mail-Adresse.",
         "download": "Download",
         "firstChat": "So startest du einen Chat",
-        "note": "Kostenlos, quelloffen und werbefrei."
+        "note": "Kostenlos, quelloffen und werbefrei. Für iPhone, Android, Windows und Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Private Nachrichten.\nPrivate Gruppen.",
-            "description": "Teile Nachrichten, Fotos, Sprachnachrichten und Dateien mit einer Person oder einer ganzen Gruppe. Dein Handy verschlüsselt alles Ende zu Ende, bevor es die Inhalte versendet. So können nur die Personen im Chat sie lesen.",
+            "description": "Teile Nachrichten, Fotos, Sprachnachrichten und Dateien mit einer Person oder einer ganzen Gruppe. Dein Gerät verschlüsselt alles Ende zu Ende, bevor es die Inhalte versendet. So können nur die Personen im Chat sie lesen.",
             "link": "Warum Privatsphäre zählt"
         },
         "profiles": {

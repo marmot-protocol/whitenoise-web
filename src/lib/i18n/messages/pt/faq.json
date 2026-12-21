@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Em quais dispositivos posso usar o app?",
-                    "answer": "O White Noise está disponível para iPhone na App Store e também para Android. Recomendamos o Zapstore para Android. Você também pode baixar pelo Google Play ou pelo GitHub.",
+                    "answer": "O White Noise funciona no iPhone, Android, Windows e Linux. Para iPhone, baixe na App Store. Para Android, recomendamos o Zapstore; você também pode baixar pelo Google Play ou pelo GitHub. O app para Windows e Linux é baixado do GitHub.",
                     "link": "Veja as opções para baixar"
                 },
                 "startChat": {
@@ -41,7 +41,7 @@
                 },
                 "multipleDevices": {
                     "question": "Posso usar a mesma identidade em vários dispositivos?",
-                    "answer": "Você pode entrar com a mesma chave privada em outro celular e ter acesso ao seu perfil. As conversas e a participação nos grupos ficam no dispositivo em que começaram. Por isso, os membros precisarão convidar você novamente no novo dispositivo. O suporte a dispositivos vinculados que sincronizam conversas está em desenvolvimento no protocolo Marmot.",
+                    "answer": "Você pode entrar com a mesma chave privada em outro celular ou computador e ter acesso ao seu perfil. As conversas e a participação nos grupos ficam no dispositivo em que começaram. Por isso, os membros precisarão convidar você novamente no novo dispositivo. O suporte a dispositivos vinculados que sincronizam conversas está em desenvolvimento no protocolo Marmot.",
                     "link": "Leia sobre o desenvolvimento do suporte a vários dispositivos"
                 }
             }

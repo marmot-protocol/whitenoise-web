@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "Download",
-        "description": "Lade White Noise kostenlos für iPhone aus dem App Store oder für Android aus Zapstore, Google Play oder von GitHub herunter. Du brauchst keine Telefonnummer oder E-Mail-Adresse."
+        "description": "Lade White Noise kostenlos herunter: für iPhone aus dem App Store, für Android aus Zapstore, Google Play oder von GitHub und für Windows und Linux von GitHub. Du brauchst keine Telefonnummer oder E-Mail-Adresse."
     },
     "schema": {
-        "description": "Lade White Noise, den Messenger für private Chats, für iPhone oder Android herunter."
+        "description": "Lade White Noise, den Messenger für private Chats, für iPhone, Android, Windows oder Linux herunter."
     },
     "intro": {
         "title": "White Noise herunterladen",
-        "description": "Mit zweimal Tippen erstellst du ein Profil."
+        "description": "White Noise läuft auf iPhone, Android, Windows und Linux. Auf dem Handy erstellst du mit zweimal Tippen ein Profil."
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "Erfordert Android 11 oder neuer."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Erfordert Windows 10 oder neuer auf einem 64-Bit-PC mit Intel- oder AMD-Prozessor. Das Installationsprogramm braucht keine Administratorrechte, und die portable ZIP-Datei läuft ohne Installation."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage und Flatpak für x86-64, dazu portable Tarballs für x86-64 und ARM64, die glibc 2.39 oder neuer brauchen."
         }
     },
     "stores": {
-        "githubRelease": "GitHub-Release"
+        "githubRelease": "GitHub-Release",
+        "windowsInstaller": "Installationsprogramm (.exe)",
+        "windowsPortable": "Portabel (.zip)"
     },
     "setUp": "Für {platform} einrichten",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "Erster Chat auf dem iPhone",
         "android": "Erster Chat unter Android",
+        "desktop": "Erster Chat unter Windows oder Linux",
         "faq": "Alle Fragen ansehen"
     }
 }

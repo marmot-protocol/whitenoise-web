@@ -33,7 +33,7 @@
             "ios": "用 Swift 构建的原生 iPhone 应用。",
             "android": "用 Kotlin 构建的原生 Android 应用。",
             "macos": "用 Swift 构建的原生 Mac 应用。",
-            "linux": "用 Odin 构建的原生 Linux 应用。"
+            "linux": "用 Odin 构建的 Linux 和 Windows 桌面应用。"
         }
     }
 }

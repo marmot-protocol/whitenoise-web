@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "Lataa",
-        "description": "Lataa White Noise maksutta iPhonelle App Storesta tai Androidille Zapstoresta, Google Playsta tai GitHubista. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+        "description": "Lataa White Noise maksutta iPhonelle App Storesta, Androidille Zapstoresta, Google Playsta tai GitHubista sekä Windowsille ja Linuxille GitHubista. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
     },
     "schema": {
-        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle ja Androidille."
+        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle, Androidille, Windowsille ja Linuxille."
     },
     "intro": {
         "title": "Lataa White Noise",
-        "description": "Luo profiili kahdella napautuksella."
+        "description": "White Noise toimii iPhonessa, Androidissa, Windowsissa ja Linuxissa. Puhelimella profiilin voi luoda kahdella napautuksella."
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "Vaatii Android 11:n tai uudemman."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Vaatii Windows 10:n tai uudemman 64-bittisessä tietokoneessa, jossa on Intel- tai AMD-suoritin. Asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja kannettava zip-paketti toimii ilman asennusta."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage ja Flatpak x86-64:lle sekä kannettavat tar-paketit x86-64:lle ja ARM64:lle. Tar-paketit vaativat glibc 2.39:n tai uudemman."
         }
     },
     "stores": {
-        "githubRelease": "GitHub-julkaisu"
+        "githubRelease": "GitHub-julkaisu",
+        "windowsInstaller": "Asennusohjelma (.exe)",
+        "windowsPortable": "Kannettava (.zip)"
     },
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "Ensimmäinen keskustelu iPhonella",
         "android": "Ensimmäinen keskustelu Androidilla",
+        "desktop": "Ensimmäinen keskustelu Windowsissa tai Linuxissa",
         "faq": "Katso kaikki kysymykset"
     }
 }

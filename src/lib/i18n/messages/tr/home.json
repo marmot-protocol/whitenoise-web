@@ -11,12 +11,12 @@
         "lead": "Bir kişiye mesaj gönderin veya grup sohbeti başlatın. E-posta gerekmez.",
         "download": "İndir",
         "firstChat": "Sohbet başlatmayı öğrenin",
-        "note": "Ücretsiz, açık kaynaklı ve reklamsız."
+        "note": "Ücretsiz, açık kaynaklı ve reklamsız. iPhone, Android, Windows ve Linux için."
     },
     "features": {
         "privateMessages": {
             "title": "Gizli mesajlar.\nGizli gruplar.",
-            "description": "Bir kişiyle veya tüm grupla mesaj, fotoğraf, sesli mesaj ve dosya paylaşın. Her biri telefonunuzdan çıkmadan uçtan uca şifrelenir, böylece içeriğine yalnızca sohbetteki kişiler erişebilir.",
+            "description": "Bir kişiyle veya tüm grupla mesaj, fotoğraf, sesli mesaj ve dosya paylaşın. Her biri cihazınızdan çıkmadan uçtan uca şifrelenir, böylece içeriğine yalnızca sohbetteki kişiler erişebilir.",
             "link": "Gizlilik neden önemli?"
         },
         "profiles": {

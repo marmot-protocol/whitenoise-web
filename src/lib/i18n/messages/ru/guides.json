@@ -33,7 +33,7 @@
             "ios": "Нативное приложение для iPhone на Swift.",
             "android": "Нативное приложение для Android на Kotlin.",
             "macos": "Нативное приложение для Mac на Swift.",
-            "linux": "Нативное приложение для Linux на Odin."
+            "linux": "Настольное приложение для Linux и Windows на Odin."
         }
     }
 }

@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "Télécharger",
-        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store ou sur Android depuis Zapstore, Google Play ou GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
+        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store, sur Android depuis Zapstore, Google Play ou GitHub, et sur Windows et Linux depuis GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
     },
     "schema": {
-        "description": "Téléchargez White Noise, la messagerie privée pour iPhone et Android."
+        "description": "Téléchargez White Noise, la messagerie privée pour iPhone, Android, Windows et Linux."
     },
     "intro": {
         "title": "Télécharger White Noise",
-        "description": "Deux pressions suffisent pour créer un profil."
+        "description": "White Noise fonctionne sur iPhone, Android, Windows et Linux. Sur un téléphone, deux pressions suffisent pour créer un profil."
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "Nécessite Android 11 ou une version ultérieure."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Nécessite Windows 10 ou une version ultérieure sur un PC 64 bits Intel ou AMD. Le programme d’installation ne demande pas de droits d’administrateur, et le zip portable fonctionne sans installation."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage et Flatpak pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64, qui nécessitent glibc 2.39 ou une version ultérieure."
         }
     },
     "stores": {
-        "githubRelease": "Version GitHub"
+        "githubRelease": "Version GitHub",
+        "windowsInstaller": "Programme d’installation (.exe)",
+        "windowsPortable": "Portable (.zip)"
     },
     "setUp": "Installation sur {platform}",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "Première discussion sur iPhone",
         "android": "Première discussion sur Android",
+        "desktop": "Première discussion sur Windows ou Linux",
         "faq": "Voir toutes les questions"
     }
 }

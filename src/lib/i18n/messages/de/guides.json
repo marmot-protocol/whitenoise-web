@@ -33,7 +33,7 @@
             "ios": "Die native iPhone-App, in Swift geschrieben.",
             "android": "Die native Android-App, in Kotlin geschrieben.",
             "macos": "Die native Mac-App, in Swift geschrieben.",
-            "linux": "Die native Linux-App, in Odin geschrieben."
+            "linux": "Die Desktop-App für Linux und Windows, in Odin geschrieben."
         }
     }
 }
