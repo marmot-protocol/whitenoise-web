@@ -6,7 +6,7 @@ Kişinin Nostr adresini veya npub'unu kullanarak **Yeni mesaj** üzerinden doğr
 
 ## Sohbet başlatın
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Sağ üstte Yeni mesaj düğmesi bulunan Sohbetler araç çubuğu." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Sohbetler ekranında sağ üstteki Yeni mesaj düğmesini kullanın. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Profil düğmesi, filtre, arama, Yeni mesaj düğmesi ve kurgusal Acorn Council grubunu gösteren Sohbetler ekranı." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Sohbetler ekranında sağ üstteki Yeni mesaj düğmesini kullanın. Büyütmek için görsele dokunun.</figcaption></figure>
 
 1. **Sohbetler** ekranında **Yeni sohbet** ekranını açmak için **Yeni mesaj**'a dokunun.
 2. Kişinin Nostr adresini veya npub'unu girin ya da profil kodunu taramak için **QR kodu tara**'ya dokunun.
@@ -15,6 +15,8 @@ Kişinin Nostr adresini veya npub'unu kullanarak **Yeni mesaj** üzerinden doğr
 O kişiyle zaten bir sohbetiniz varsa White Noise sizden var olan bir görüşmeyi seçmenizi veya **Yeni görüşme başlat**'a dokunmanızı ister. Arama hiçbir profil bulamazsa adresi kişiyle birlikte doğrulayın. Arama veya sohbet oluşturma başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Yeni grup, QR kodu tara ve ad veya npub arama alanı bulunan Yeni sohbet ekranı." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Altta ad veya npub ile arayın ya da QR kodu tara'yı seçin. Bu örnekte kayıtlı kişi yoktur. Büyütmek için görsele dokunun.</figcaption></figure>
+
+iPad’de sohbet listesi ve açık sohbet yan yana durabilir. Bir sohbet seçene kadar sağda **Bir sohbet seçin** görünür.
 
 ## İlk mesajınızı gönderin
 

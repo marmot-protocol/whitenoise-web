@@ -7,7 +7,16 @@ White Noise para Android tiene dos interruptores opcionales de uso compartido, y
 1. Abre **Configuración > Privacidad y seguridad**.
 2. Toca **Diagnóstico y mejoras**. El valor de la fila muestra Activado, Uso, Registros o Desactivado. La pantalla se abre con **Compartir uso y telemetría** y **Compartir registros de diagnóstico de grupos**, y después **Envío de registros de auditoría** y **Registros de diagnóstico almacenados**.
 
-Si la pantalla muestra **No se pudo cargar o guardar la configuración**, toca **Reintentar**. Si muestra **El uso compartido ahora incluye la actividad de funciones. Revísalo y elige de nuevo.**, revisa la información y elige de nuevo.
+Si la pantalla muestra **No se pudo cargar o guardar la configuración.**, toca **Reintentar**. Si muestra **El uso compartido ahora incluye la actividad de funciones. Revísalo y elige de nuevo.**, revisa el aviso y elige de nuevo.
+
+## Cuándo lo pregunta White Noise por primera vez
+
+Tras una instalación nueva, White Noise guarda los registros de diagnóstico solo en este dispositivo y no los sube. Cuando tienes un chat o han pasado unos cinco minutos de uso, la lista de chats muestra **Ayúdanos a corregir errores más rápido**.
+
+- **Revisar y compartir** abre **Ayuda a mejorar White Noise**, con **Compartir uso** y **Compartir registros de diagnóstico**. **Detalles**, debajo de cada opción, indica qué datos comparte. Al activar **Compartir registros de diagnóstico**, también se pueden subir los registros aptos que ya están en el dispositivo. Cada interruptor surte efecto sin otro aviso de confirmación.
+- **No, gracias** deja ambas opciones desactivadas y elimina los registros guardados desde la configuración.
+
+Si cierras el panel sin compartir nada o dejas la pregunta sin responder durante 24 horas, también se dejan de guardar registros y se eliminan los que ya se guardaron. Los datos de uso solo se recopilan una vez que actives la opción para compartirlos.
 
 ## Compartir uso y telemetría
 
@@ -37,7 +46,7 @@ Los servidores de White Noise eliminan los registros de diagnóstico de grupos a
 | Sin configurar, No disponible en esta versión | El uso compartido está desactivado en esta compilación. |
 | Configuración rechazada | Se rechazó la configuración. |
 | Sin cargar | El estado aún no se ha cargado. |
-| No se pudo cargar o guardar la configuración | Toca **Reintentar**. |
+| **No se pudo cargar o guardar la configuración.** | Toca **Reintentar**. |
 
 ## Envío de registros de auditoría
 
@@ -79,4 +88,4 @@ Los **Registros de rendimiento** recopilan en este dispositivo eventos de tiempo
 
 ## Informar de un problema
 
-**Configuración > Ayuda y soporte > Ayuda > Informar de un error** abre una pantalla de revisión que indica que no se adjunta nada y después abre un formulario público de GitHub vacío. Todo lo que añadas allí se vuelve público, así que, si adjuntas registros, expórtalos primero y quita todo lo que quieras mantener privado. También puedes usar **Chatear con soporte**. Consulta [Informar de un problema](/docs/troubleshooting/report-problem).
+**Configuración** > **Ayuda y soporte** > **Ayuda** > **Informar de un error** abre una pantalla de revisión que indica que no hay archivos adjuntos y luego abre un formulario público vacío en GitHub. Todo lo que añadas será público. Si quieres adjuntar registros, expórtalos primero y elimina los datos que prefieras mantener en privado. También puedes tocar **Habla con el equipo de White Noise** en **Ayuda y soporte** y luego **Iniciar chat** en **Soporte de White Noise**. La opción solo aparece mientras hay un perfil activo, y el perfil debe tener publicado un relé de recepción. Consulta [Informa de un problema](/docs/troubleshooting/report-problem).

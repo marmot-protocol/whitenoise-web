@@ -4,11 +4,11 @@ Groups let you chat with several people together.
 
 ## Create a group
 
-1. Tap **New Message**, then tap **New Group** to start choosing members.
-2. Find people by searching with **Name, Nostr address, or npub**. You can also tap **Paste** or **Scan QR Code**. An unconfirmed address shows **Address not verified**.
+1. Tap **New message**, then tap **New group** to start choosing members.
+2. Find people by searching with **Name, Nostr address, or npub**. You can also tap **Paste** or **Scan QR code**. An unconfirmed address shows **Address not verified**.
 3. Review **Selected people** and tap **Continue**. To start alone, tap **Create without other members**.
-4. On **Set Up Group**, enter a **Group name**, an optional **Description**, and a **Disappearing messages** setting. Tap **Add Photo** for an image. A photo or GIF is uploaded to a public image server, and anyone with its link can view it; White Noise asks you to confirm with **Use this photo for the group?** before uploading.
-5. Tap **Create Group**.
+4. On **Set up group**, enter a **Group name**, an optional **Description**, and a **Disappearing messages** setting. Tap **Add photo** for an image. A photo or GIF is uploaded to a public image server, and anyone with its link can view it; White Noise asks you to confirm with **Use this photo for the group?** before uploading.
+5. Tap **Create group**.
 
 Expected result: **Creating group…** appears, then **Chat created**. When setup fails, check your connection and tap **Retry**. To skip one person who is holding up setup, tap **Remove this person and continue**. A new chat can take a moment to reach your chat list; wait, then tap **Open chat**.
 
@@ -17,6 +17,8 @@ Expected result: **Creating group…** appears, then **Chat created**. When setu
 ## Open group details
 
 Open the conversation and tap its header. Group details show **Group · N members** and quick actions for **Mute** (**Unmute** once muted), **Disappearing**, and **Search**. Admins also see management options.
+
+Group details also show **Quantum-safe encryption** when the chat uses it. **Upgrading to quantum-safe…** means White Noise is waiting for the upgraded chat to arrive.
 
 Tap **Group relays** to view and copy the relays this chat is configured to use. The list doesn't show whether each relay is connected right now. Only admins can change these relays, and editing them isn't available in White Noise yet.
 
@@ -31,9 +33,9 @@ Only admins can edit these details, and every member sees the result.
 Web search sends your query and IP address to DuckDuckGo and image hosts.
 
 1. In group details, tap **Edit group name and description**.
-2. On **Edit Group**, change **Group name** or **Description (optional)**.
-3. Tap **Add Photo** or **Change Photo**, then pick an image from Photos or Files. You can also tap **Find Image on Web**, which sends your search and IP address to DuckDuckGo and to the image hosts, or tap **Create from emoji** and pick one or two emoji. **Remove Photo** clears the current image.
-4. Tap **Save Group**.
+2. On **Edit group**, change **Group name** or **Description (optional)**.
+3. Tap **Add photo** or **Change photo**, then pick an image from Photos or Files. You can also tap **Find image on web**, which sends your search and IP address to DuckDuckGo and to the image hosts, or tap **Create from emoji** and pick one or two emoji. **Remove photo** clears the current image.
+4. Tap **Save group**.
 
 When an image fails to upload, try a PNG or JPEG.
 
@@ -41,13 +43,13 @@ When an image fails to upload, try a PNG or JPEG.
 
 > Removed members lose access to the chat and aren't notified. Removal can't erase messages they already received.
 
-- **Add:** tap **Add Members** and choose people. A review screen shows the group you are adding to, the people selected and your acting account. Tap **Add member** or **Add members** to send the invitations, or **Cancel**. In groups of 150 or more, additional invitations might not be delivered reliably; you can still continue.
+- **Add:** tap **Add members** and choose people. A review screen shows the group you are adding to, the people selected and your acting account. Tap **Add member** or **Add members** to send the invitations, or **Cancel**. In groups of 1,000 or more, White Noise warns that additional invitations might not be delivered reliably. You can still continue.
 - **Remove:** on a member, choose **Remove member** and confirm.
-- **Make or remove an admin:** on a member, choose **Make Admin** or **Remove Admin**.
+- **Make or remove an admin:** on a member, choose **Make admin** or **Remove admin**.
 - **Transfer admin:** tap **Transfer administration** and pick a member. You step down right away.
 - **Step down:** tap **Step down as admin**. Another admin can restore you later.
 
-Rows show **Admin** or **Member**, and **Updating member…** during a change. The chat shows **Invite pending** or **Removal pending** until it completes. Tap **Retry** when members fail to load. From a person's profile, you can also open **Groups in Common** and tap **Add to a group** or **Add to another group**.
+Rows show **Admin** or **Member**, and **Updating member…** during a change. The chat shows **Invite pending** or **Removal pending** until it completes. Tap **Retry** when members fail to load. From a person's profile, you can also open **Groups in common** and tap **Add to a group** or **Add to another group**.
 
 If some people can't be added, White Noise shows **Some people weren't added** and lists **People not added**. A person who is already a member, or whose signing key conflicts with an existing member, can't be added again.
 
@@ -96,7 +98,7 @@ The file contains the conversation's decrypted inner Marmot/Nostr events, includ
 **To share the transcript with another app:**
 
 1. Open the conversation details.
-2. Tap **Export Conversation Transcript**.
+2. Tap **Export conversation transcript**.
 3. Choose the app you want to share the file with.
 
 **To save the transcript to a location you choose:**
@@ -110,7 +112,7 @@ The file contains the conversation's decrypted inner Marmot/Nostr events, includ
 > Leaving removes you, and you need a new invitation to rejoin. If you're the only member, the group is deleted. If you're the only admin, transfer admin first; White Noise can transfer and leave in one step.
 
 - **Leave:** tap **Leave group**, then **Leave**. If you're the only admin, choose a new admin if asked, then tap **Transfer admin and leave**. If leaving doesn't finish, you can reset the group on this device instead, as described below.
-- **Archive:** tap **Archive Chat** to hide it. **Unarchive Chat** restores it.
+- **Archive:** tap **Archive chat** to hide it. **Unarchive chat** restores it.
 - **Leave and delete:** in the chat list, press and hold a chat and choose **Leave and delete** to leave and remove its history from this device.
 - **Delete:** **Delete group** appears in group details after you are no longer a member, or once the group has been disbanded. Tap it, then **Delete**. This removes the chat from this device only; nothing changes for anyone else. For a direct chat the row says **Delete chat**.
 
@@ -136,7 +138,7 @@ In group details, tap **Reset and wait for a new invite**, then **Reset**. You r
 
 For a direct chat, the same control is **Delete from this device**, then **Abandon**. It erases the chat's history and encryption state for this account on this device. Nothing is sent, so the other person may still see you in the chat, and your other devices keep their copy. To talk again, start a new chat or accept a new invite.
 
-**Quarantined groups.** A group is quarantined when its stored encryption state can't load safely. Turn on developer mode by tapping **Version** seven times in **Settings > Help & support > Help > About & licenses**. Then go to **Settings > Help & support > Developer Tools > Quarantined groups** and tap **Retry recovery**. Tap **Refresh groups** when the list fails to load. Recovery reruns every check and keeps history; it doesn't rejoin you. On success the group returns to your chat list. If it stays quarantined, history is still kept; try again later.
+**Quarantined groups.** A group is quarantined when its stored encryption state can't load safely. Turn on developer mode by tapping **Version** seven times in **Settings > Help & support > Help > About & licenses**. Then go to **Settings > Help & support > Developer tools > Quarantined groups** and tap **Retry recovery**. Tap **Refresh groups** when the list fails to load. Recovery reruns every check and keeps history; it doesn't rejoin you. On success the group returns to your chat list. If it stays quarantined, history is still kept; try again later.
 
 **Restart White Noise.** This notice appears once per chat when a group could not be restored after reading its earlier state. Force stop White Noise in Android settings or restart your phone, then open White Noise.
 

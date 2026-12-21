@@ -6,7 +6,7 @@ Un buen informe describe qué ocurrió y dónde, y lo compara con lo que esperab
 
 ## Dónde informar
 
-En Android, abre **Configuración > Ayuda y soporte > Chatear con soporte**, que aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. En Windows y Linux, abre **Settings > Help & about > Reach out to support**. Cualquiera de estas opciones abre la ayuda dentro de White Noise. Para un error reproducible, elige el proyecto afectado:
+En Android, abre **Configuración > Ayuda y soporte > Habla con el equipo de White Noise**, que aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. En Windows y Linux, abre **Settings > Help & about > Reach out to support**. Cualquiera de estas opciones abre la ayuda dentro de White Noise. Para un error reproducible, elige el proyecto afectado:
 
 - [Incidencias de Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Incidencias de iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)

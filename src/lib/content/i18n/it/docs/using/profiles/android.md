@@ -17,7 +17,7 @@ Risultato atteso: **Salvataggio del profilo…** compare mentre White Noise pubb
 ## Aggiungi una foto o un banner
 
 1. Tocca **Aggiungi foto** o **Aggiungi banner**. Se ne hai già uno, tocca **Cambia foto** o **Cambia banner**.
-2. Scegli **Scegli foto** o **Scegli file** per usare un'immagine dal tuo dispositivo, oppure scegli **Cerca immagine sul web**. I link delle immagini devono essere URL HTTPS pubblici.
+2. Scegli **Scegli dalle foto** o **Scegli dai file** per usare un’immagine del dispositivo, oppure **Cerca immagine sul web**. I link alle immagini devono essere URL HTTPS pubblici.
 3. Per togliere un'immagine dal tuo profilo, scegli **Rimuovi foto** o **Rimuovi banner**.
 
 **Caricamento…** resta sullo schermo finché l'immagine non è stata archiviata.
@@ -42,15 +42,17 @@ Apri **Condividi e connetti** toccando la riga del tuo profilo in cima a **Impos
 - Tocca **Salva nella galleria** per conservare l'immagine. Risultato atteso: **Salvato nella galleria**.
 - Tocca **Scansiona codice QR** per scansionare il codice del profilo di qualcun altro.
 
+Per mostrare il codice senza uscire dalla chat, attiva **Capovolgi per mostrare il codice QR** in **Impostazioni** > **Conversazioni** > **Azioni di scorrimento**. Con White Noise aperto, tieni il telefono in verticale e inclina il bordo superiore in avanti finché lo schermo non è rivolto verso l’altra persona. Tienilo in quella posizione per un momento. Torna indietro per rientrare nella chat.
+
 ## Cambia o aggiungi profili
 
-In **Impostazioni**, tocca **Aggiungi profilo** se questo dispositivo ha un solo profilo, o **Cambia profilo** se ne ha più di uno. **Cambia profilo** ti permette di scegliere un altro profilo con cui hai già effettuato l'accesso o di aggiungerne uno. Aggiungere un profilo offre le stesse scelte della schermata di benvenuto: **Accedi** con una chiave privata o con Amber, oppure **Registrati** per una nuova identità. Consulta [Installa e configura White Noise](/docs/get-started/install/android) per ogni passaggio.
+In **Impostazioni**, tocca **Aggiungi profilo** se il dispositivo ha un solo profilo o **Cambia profilo** se ne ha più di uno. **Cambia profilo** ti permette di scegliere un altro profilo già connesso o di aggiungerne uno. Quando aggiungi un profilo, tocca **Accedi** per usare una chiave privata, Amber o un’app di firma remota, oppure **Registrati** per creare una nuova identità. Vedi [Installa e configura White Noise](/docs/get-started/install/android) per tutti i passaggi.
 
 <figure><a href="/docs/android/add-profile.svg"><img src="/docs/android/add-profile.svg" alt="Scelte di Aggiungi profilo per accedere o creare una nuova identità." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Aggiungere un altro profilo offre le stesse scelte Accedi e Registrati. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 Se la creazione dell'identità o l'accesso con Amber non riesce, ricomincia il passaggio. Quando Amber chiede l'approvazione, approva la richiesta così l'accesso può concludersi.
 
-**Esci** è in fondo a **Impostazioni** e in **Impostazioni** > **Profilo** > **Chiavi del profilo**. Uscire mantiene su questo dispositivo i tuoi gruppi, la cronologia e le bozze. Per le chiavi, l'uscita e ciò che rimuove **Esci & cancella**, consulta [Recupera ed esegui il backup delle tue chiavi](/docs/using/recovery/android) e [Impostazioni dell'identità](/docs/settings/identity).
+**Esci** è in fondo a **Impostazioni** e in **Impostazioni** > **Profilo** > **Chiavi del profilo**. Uscire mantiene su questo dispositivo i tuoi gruppi, la cronologia e le bozze di testo; i messaggi vocali non inviati vengono eliminati. Per le chiavi, l'uscita e ciò che rimuove **Esci & cancella**, consulta [Recupera ed esegui il backup delle tue chiavi](/docs/using/recovery/android) e [Impostazioni dell'identità](/docs/settings/identity).
 
 ## Risolvi i problemi comuni
 

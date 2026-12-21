@@ -6,7 +6,7 @@ Ein guter Bericht beschreibt, was passiert ist und wo, und vergleicht es dann mi
 
 ## Wo du Probleme meldest
 
-Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem Support chatten**. Dieser Eintrag erscheint, solange ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Öffne unter Windows und Linux **Einstellungen > Hilfe & Info > Support kontaktieren**. Jede dieser Optionen öffnet die Hilfe direkt in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt:
+Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem White-Noise-Team chatten**. Dieser Eintrag erscheint, solange ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Öffne unter Windows und Linux **Einstellungen > Hilfe & Info > Support kontaktieren**. Jede dieser Optionen öffnet die Hilfe direkt in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt:
 
 - [Android-Issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS-Issues](https://github.com/marmot-protocol/whitenoise-ios/issues)

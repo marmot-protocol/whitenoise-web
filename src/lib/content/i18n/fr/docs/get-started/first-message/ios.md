@@ -6,7 +6,7 @@ Vous pouvez démarrer une discussion directe depuis **Nouveau message** avec l�
 
 ## Démarrer une discussion
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barre d’outils Discussions avec le bouton Nouveau message en haut à droite." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Dans Discussions, utilisez le bouton Nouveau message en haut à droite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Écran Discussions montrant le bouton de profil, le filtre, la recherche, le bouton Nouveau message et le groupe fictif Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Dans Discussions, utilisez le bouton Nouveau message en haut à droite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 1. Dans **Discussions**, touchez **Nouveau message** pour ouvrir l’écran **Nouvelle discussion**.
 2. Saisissez l’adresse Nostr ou le npub de la personne, ou touchez **Scanner le code QR** pour scanner son code de profil.
@@ -15,6 +15,8 @@ Vous pouvez démarrer une discussion directe depuis **Nouveau message** avec l�
 Si vous avez déjà une discussion avec cette personne, White Noise vous demande de choisir une conversation existante ou de toucher **Démarrer une nouvelle conversation**. Si la recherche ne trouve aucun profil, confirmez l’adresse auprès de la personne. Si la recherche ou la création de la discussion échoue, vérifiez votre connexion et touchez **Réessayer**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Écran Nouvelle discussion avec Nouveau groupe, Scanner le code QR et un champ de recherche de nom ou de npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Cherchez par nom ou npub en bas, ou choisissez Scanner le code QR. Cet exemple n’a aucun contact existant. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
+Sur iPad, la liste des discussions et la discussion ouverte peuvent s’afficher côte à côte. Tant que vous n’avez pas choisi de discussion, la partie droite affiche **Sélectionner une discussion**.
 
 ## Envoyer votre premier message
 

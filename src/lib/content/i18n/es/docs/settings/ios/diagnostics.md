@@ -44,7 +44,7 @@ Las exportaciones conservan el JSONL original completo, incluidos los detalles d
 
 ## Otras herramientas
 
-Con **Herramientas de desarrollo** activadas, **Modo de depuración del chat** añade detalles técnicos de la conversación, y **Paquetes de llaves** y **Diagnóstico de inicio** muestran información técnica para pruebas. **Envío de registros** muestra el estado de los envíos de registros de este perfil. Si el envío se pausa, **Reanudar envío** lo intenta de nuevo. **Uso y diagnóstico** tiene una acción **Actualizar** que vuelve a cargar tu elección de uso compartido.
+Con **Herramientas de desarrollo** activadas, **Modo de depuración del chat** añade detalles técnicos de la conversación, y **Paquetes de llaves** y **Diagnóstico de inicio** muestran información técnica para pruebas. **Simulate Lockdown Mode** (simular el modo de aislamiento) aplica en este dispositivo, para pruebas, los valores predeterminados del [modo de aislamiento](/docs/using/privacy/ios#lockdown-mode) para multimedia, avatares, vistas previas de enlaces y GIFs. **Envío de registros** muestra el estado de los envíos de registros de este perfil. Si el envío se pausa, **Reanudar envío** lo intenta de nuevo. **Uso y diagnóstico** tiene una acción **Actualizar** que vuelve a cargar tu elección de uso compartido.
 
 ## Informar de un problema
 

@@ -12,15 +12,15 @@ White Noise exporte les sauvegardes d’identité sous forme de chaînes NIP-49 
 
 ## Clés d’invitation
 
-Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour que d’autres personnes puissent vous ajouter à des groupes. Vous devez en avoir au moins une de publiée pour recevoir de nouvelles invitations à des groupes. Sur les deux plateformes, **Outils de développement > Paquets de clés** propose **Publier un nouveau paquet de clés**. Sur iOS, activez d’abord **Outils de développement**. Sur Android, il se trouve sous **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés** ; **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer, et **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Voir Groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
+Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour permettre à d’autres personnes de vous ajouter à des groupes. Au moins une clé doit être publiée pour que vous receviez de nouvelles invitations. Sur iOS, activez d’abord **Outils de développement**, puis ouvrez **Outils de développement > Paquets de clés** et touchez **Publier un nouveau paquet de clés**. Sur Android, ouvrez **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés** et utilisez **Publier un nouveau paquet de clés** ; **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer. **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Android liste les paquets de clés sous **Cet appareil** et **Autres paquets de clés**. Chaque paquet porte la mention **Publié** ou **Non publié**, ainsi que **Sécurité quantique** ou **Classique**. Lorsque cet appareil dispose d’un paquet de clés publié et résistant aux attaques quantiques, la ligne du profil en haut des **Paramètres** Android affiche **Prêt pour la sécurité quantique**. Consultez le guide des groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
 
 ## Android : clés du profil
 
 Ouvrez **Paramètres** > **Profil** > **Clés du profil**. L’en-tête indique si le profil utilise la **Signature locale** ou un **Signataire externe**. Il indique aussi si la session du compte est en cours d’exécution, ainsi que l’état de la connexion.
 
 - **Clé publique** : **Copier la clé publique** copie votre clé publique.
-- **Clé privée** (signature locale uniquement) : **Afficher la clé privée** révèle la clé sans la copier, et **Copier la clé privée** la copie. White Noise efface cette copie du presse-papiers après environ 60 secondes, sauf si vous copiez autre chose avant, et Android peut effectuer cet effacement en retard.
-- Si vous vous êtes connecté avec Amber, c’est Amber qui détient la clé privée ; gérez donc les sauvegardes dans Amber.
+- **Clé privée** (signature locale uniquement) : **Afficher la clé privée** révèle la clé sans la copier, et **Copier la clé privée** la copie. Accéder à la clé privée ou l’exporter demande le verrouillage d’écran ou une confirmation biométrique de votre appareil lorsqu’il y en a un de configuré. White Noise efface cette copie du presse-papiers après environ 60 secondes, sauf si vous copiez autre chose avant, et Android peut effectuer cet effacement en retard.
+- Si vous vous êtes connecté avec Amber ou une application de signature à distance, c’est cette application de signature qui détient la clé privée ; gérez donc les sauvegardes à cet endroit.
 
 ### Exporter la clé privée
 
@@ -35,7 +35,7 @@ Ouvrez **Paramètres** > **Profil** > **Clés du profil**. L’en-tête indique 
 **Se déconnecter** se trouve en bas de **Paramètres** et sous **Session du compte** dans Clés du profil.
 
 
-- **Ce qui reste sur cet appareil :** Vos groupes et votre historique de messages sont conservés, ainsi que vos brouillons. Le profil reste disponible sur cet appareil, et vous pouvez donc vous reconnecter depuis le sélecteur de compte.
+- **Ce qui reste sur cet appareil :** Vos groupes, votre historique de messages et vos brouillons de texte sont conservés. Les messages vocaux non envoyés sont supprimés. Le profil reste disponible sur cet appareil, et vous pouvez donc vous reconnecter depuis le sélecteur de compte.
 - **Ce qui change :** Les notifications de ce compte s’arrêtent et les données temporaires de l’application sont effacées.
 - **Retirer les clés d’invitation des relais** : Activé par défaut. Tente de les retirer pour que vous ne receviez pas de nouvelles invitations à des groupes pendant que vous êtes déconnecté. Désactivez-le pour les laisser publiées.
 
@@ -51,25 +51,29 @@ Si l’application indique que certaines clés d’invitation peuvent encore se 
 
 Si le résultat est **Effacement des données locales incomplet**, certaines données peuvent rester sur l’appareil.
 
+Pour supprimer en une seule fois tous les profils et toutes les données White Noise sur un appareil Android, consultez [Effacer toutes les données de l’application](/docs/settings/android#erase-all-app-data).
+
 ## iOS : clés du profil
 
 Ouvrez **Paramètres > Clés du profil**. **Clé publique** n’affiche que votre npub, avec un bouton de copie. Sous **Clé privée**, **Afficher la clé privée** et **Copier la clé privée** demandent chacun une confirmation, puis révèlent ou copient la clé en clair. Cela marque définitivement la clé comme ayant été manipulée de façon non sécurisée.
 
 Sous **Sauvegardez votre clé privée** :
 
-- **Sauvegarder avec un mot de passe** ouvre la feuille **Clé privée chiffrée**. Saisissez un mot de passe dans **Mot de passe**, puis répétez-le dans **Confirmer le mot de passe**, puis touchez **Exporter** pour partager une sauvegarde ncryptsec1. White Noise ne stocke jamais le mot de passe.
+- **Sauvegarder avec un mot de passe** ouvre la feuille **Clé privée chiffrée**. Saisissez un **Mot de passe** d’au moins 12 caractères et répétez-le dans **Confirmer le mot de passe**, puis touchez **Exporter** pour partager une sauvegarde ncryptsec1. Ce mot de passe est nécessaire pour ouvrir la sauvegarde, et White Noise ne le stocke jamais. Un indicateur évalue le mot de passe comme **Faible**, **Moyen** ou **Fort**, à titre indicatif. **Exporter** n’est disponible que si le mot de passe compte au moins 12 caractères et que les deux champs correspondent.
 - **Sauvegarder sans mot de passe** demande **Exporter sans mot de passe ?**. Touchez **Exporter la clé** pour partager la clé en clair et la marquer définitivement comme manipulée de façon non sécurisée.
 
 ## iOS : déconnexion et suppression du profil
 
 Les deux actions se trouvent en bas de l’écran principal des Paramètres et s’appliquent au profil actif.
 
-- **Se déconnecter** ouvre une feuille. Avec **Effacer les données locales** désactivé, ce profil et ses données locales restent sur cet appareil, et son bouton **Se connecter** dans la liste **Prêt à se connecter** de l’écran d’accueil exige toujours sa clé privée. **Se connecter avec un autre compte** utilise une clé différente. Avec **Effacer les données locales** activé, les discussions, les médias et la clé secrète de ce profil sont effacés de cet appareil et vous quittez vos groupes ; saisissez le nom du profil, puis touchez **Se déconnecter et supprimer les données**.
-- **Supprimer le profil** est l’équivalent iOS de Se déconnecter & effacer sur Android. Il vous déconnecte et supprime définitivement de cet appareil les discussions, les médias, les brouillons, la clé secrète et les réglages locaux de ce profil. Vous quittez vos groupes, et vos autres profils ne sont pas affectés. Saisissez exactement le nom du profil pour confirmer. En cas d’échec, l’écran indique Impossible d’effacer le profil.
+- **Se déconnecter** ouvre une feuille. Avec **Effacer les données locales** désactivé, ce profil et ses données locales restent sur cet appareil, et son bouton **Se connecter** dans la liste **Prêt à se connecter** de l’écran d’accueil exige toujours sa clé privée. **Se connecter avec un autre compte** utilise une clé différente. Avec **Effacer les données locales** activé, les discussions, les médias et la clé secrète de ce profil sont effacés de cet appareil. Si vous avez des [appareils associés](/docs/settings/ios#devices), ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous quittez les autres discussions. Sans appareils associés, vous quittez vos groupes. Saisissez le nom du profil, puis touchez **Se déconnecter et supprimer les données**.
+- **Supprimer le profil** est l’équivalent iOS de Se déconnecter & effacer sur Android. Il vous déconnecte et supprime définitivement de cet appareil les discussions, les médias, les brouillons, la clé secrète et les réglages locaux de ce profil. Si vous avez des [appareils associés](/docs/settings/ios#devices), ils conservent les discussions dont ils font partie et finissent d’y retirer cet appareil, et vous quittez les autres discussions. Sans appareils associés, vous quittez vos groupes. Vos autres profils ne sont pas affectés. Saisissez exactement le nom du profil pour confirmer. En cas d’échec, l’écran indique Impossible d’effacer le profil.
 
-Quitter les discussions peut prendre jusqu’à une minute ; gardez donc White Noise ouvert jusqu’à la fin. Si **Détails du nettoyage** apparaît, une partie du nettoyage n’a pas abouti et l’écran liste ce qui a été supprimé et ce qui peut rester.
+Quitter les discussions peut prendre jusqu’à une minute ; gardez donc White Noise ouvert jusqu’à la fin. Avec des appareils associés, vos autres appareils finissent de retirer celui-ci en 30 secondes environ. Si **Détails du nettoyage** apparaît, une partie du nettoyage n’a pas abouti et l’écran liste ce qui a été supprimé et ce qui peut rester. Si vos autres appareils n’ont pas pu être joints, ils peuvent continuer à afficher cet appareil jusqu’à ce que vous le retiriez depuis l’un d’eux.
 
-> **Avertissement :** Après la suppression d’un profil ou l’effacement de ses données locales, vous reconnecter avec la même clé conserve votre identité, mais ne restaure ni les anciens groupes, ni les messages, ni les médias. Vous aurez besoin de nouvelles invitations à des groupes. Les messages chiffrés déjà remis aux autres membres, et les copies conservées par des relais indépendants, restent où ils sont.
+Un autre de vos appareils peut dissocier celui-ci, qui cesse alors de recevoir les messages du profil ; voir [Appareils](/docs/settings/ios#devices). Se reconnecter à ce profil sur cet appareil affiche **Supprimer le profil dissocié ?**. **Supprimer et se connecter** efface la copie des discussions du profil présente sur cet appareil et vous reconnecte, après quoi vous pouvez associer de nouveau cet appareil.
+
+> **Avertissement :** Après la suppression d’un profil ou l’effacement de ses données locales, vous reconnecter avec la même clé conserve votre identité, mais ne restaure ni les anciens groupes, ni les messages, ni les médias sur cet appareil. Sans autre appareil associé disposant encore de ces discussions, vous aurez besoin de nouvelles invitations à des groupes. Les messages chiffrés déjà remis aux autres membres, et les copies conservées par des relais indépendants, restent où ils sont.
 
 > **Avertissement :** Sauvegardez la clé privée de chaque profil et vérifiez qu’une méthode de récupération locale fonctionne pour chaque sauvegarde chiffrée avant d’effacer toutes les données de l’application.
 

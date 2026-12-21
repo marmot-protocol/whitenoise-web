@@ -30,7 +30,9 @@ With **Mentions in Muted Chats** on, mentions of you still notify in muted chats
 
 ## Lock Screen previews
 
-Under **All Profiles on This Device**, **Notification Preview** applies to every profile. Choose **Sender and Message**, **Sender Only** or **Generic**; the example line shows what each mode displays. Pick a smaller preview if other people can see your phone.
+Under **All Profiles on This Device**, **Notification Preview** applies to every profile. Choose **Sender and Message**, **Sender Only** or **Generic**; the example line shows what each mode displays. Pick a smaller preview if other people can see your phone. A mention in a preview shows the person's name, or a short npub when the name is unknown.
+
+When this iPhone is unlinked from a profile, White Noise removes that profile's notifications from this iPhone. Notifications for your other profiles stay.
 
 Preview and mention choices stay unavailable until **Local Notifications** is on and iOS notifications are allowed.
 

@@ -44,7 +44,7 @@ Exporte enthalten das vollständige ursprüngliche JSONL, einschließlich der Er
 
 ## Weitere Werkzeuge
 
-Wenn **Entwicklerwerkzeuge** an sind, fügt **Chat-Debug-Modus** technische Unterhaltungsdetails hinzu, und **Schlüsselpakete** und **Startdiagnose** zeigen technische Informationen für Tests. **Protokollzustellung** zeigt den Zustand der Protokoll-Uploads dieses Profils. Wenn die Zustellung pausiert, versucht es **Zustellung fortsetzen** erneut. **Nutzung und Diagnose** hat eine Aktion **Aktualisieren**, die deine Entscheidung zum Teilen neu lädt.
+Wenn **Entwicklerwerkzeuge** an sind, fügt **Chat-Debug-Modus** technische Unterhaltungsdetails hinzu, und **Schlüsselpakete** und **Startdiagnose** zeigen technische Informationen für Tests. **Simulate Lockdown Mode** (Blockierungsmodus simulieren) wendet die Standardwerte des [Blockierungsmodus](/docs/using/privacy/ios#lockdown-mode) für Medien, Avatare, Linkvorschauen und GIFs zu Testzwecken auf diesem Gerät an. **Protokollzustellung** zeigt den Zustand der Protokoll-Uploads dieses Profils. Wenn die Zustellung pausiert, versucht es **Zustellung fortsetzen** erneut. **Nutzung und Diagnose** hat eine Aktion **Aktualisieren**, die deine Entscheidung zum Teilen neu lädt.
 
 ## Ein Problem melden
 

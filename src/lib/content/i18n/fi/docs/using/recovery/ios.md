@@ -4,7 +4,9 @@ Tarvitset yksityisen avaimesi (nsec), kun kirjaudut takaisin tähän profiiliin.
 
 ## Mitä avaimen varmuuskopio palauttaa
 
-Yksityisen avaimen varmuuskopio palauttaa identiteettisi: profiilisi ja kyvyn kirjautua sisään omana itsenäsi. Viestihistoria ja ryhmän salauksen (MLS) tila sijaitsevat laitteella, jolla ne luotiin, eivätkä ne kuulu varmuuskopioon. Jos siirryt uuteen iPhoneen pelkän avaimen kanssa, identiteettisi siirtyy mukanasi, mutta keskustelusi jäävät vanhalle laitteelle. Jos haluat liittyä ryhmiin uudelta laitteelta, pyydä jäseniä kutsumaan sinut uudelleen.
+Yksityisen avaimen varmuuskopio palauttaa identiteettisi: profiilisi ja kyvyn kirjautua sisään omana itsenäsi. Viestihistoria ja ryhmän salauksen (MLS) tila sijaitsevat laitteella, jolla ne luotiin, eivätkä ne kuulu varmuuskopioon. Jos siirryt uuteen iPhoneen pelkän avaimen kanssa, identiteettisi siirtyy mukanasi, mutta keskustelusi jäävät vanhalle laitteelle. Niin kauan kuin vanhalla laitteella White Noise on yhä kirjautuneena tähän profiiliin, voit [yhdistää uuden iPhonen](/docs/get-started/install/ios#link-this-iphone) siihen ja tuoda keskustelut mukanasi. Päivitystä tarvitsevat keskustelut tulevat käyttöön, kun kaikki päivittävät White Noisen. Ilman yhdistettyä laitetta pyydä jäseniä kutsumaan sinut uudelleen, jotta voit liittyä ryhmiin.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Laitteet-asetukset, joissa näkyvät Lisää uusi laite, Yhdistä toiseen laitteeseen, Tarkistettavat kirjautumiset ja Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Asetukset &gt; Laitteet hallitsee yhdistettyjä laitteita ja tunnistamattomia kirjautumisia. Kuvauksen aikana ei yhdistetty yhtään laitetta. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Salatun varmuuskopion tuonti
 
@@ -20,7 +22,7 @@ Avaa **Asetukset > Profiilin avaimet**. Valitse kohdassa **Varmuuskopioi yksityi
 2. Anna **Salattu yksityinen avain** -ikkunassa salasana kenttään **Salasana** ja toista se kentässä **Vahvista salasana** ja napauta sitten **Vie**.
 3. Jakovalikko aukeaa, ja salattu varmuuskopiosi on ncryptsec1-tekstinä. Valitse turvallinen kohde, kuten salasananhallinta, ja viimeistele tallennus siellä.
 
-Odotettu tulos: ncryptsec1-teksti on tallennettu valitsemaasi paikkaan. **Vie** avaa jakovalikon, jossa voit valita tallennuskohteen. Avaa sen jälkeen valitsemasi kohde ja tarkista, että varmuuskopio tallentui. White Noise ei koskaan tallenna salasanaa. Käytä pitkää, ainutlaatuista salasanaa ja säilytä se turvassa erillään varmuuskopiosta, koska tarvitset molempia palauttamiseen.
+Odotettu tulos: ncryptsec1-teksti on tallennettu valitsemaasi paikkaan. **Vie** vain antaa tekstin jakovalikolle, joten avaa valitsemasi kohde ja tarkista, että varmuuskopio tallentui. White Noise ei koskaan tallenna salasanaa. Salasanassa on oltava vähintään 12 merkkiä, ja **Vie** pysyy pois käytöstä, kunnes molemmat kentät täsmäävät. Kirjoittaessasi näkyviin tulee mittari **Heikko**, **Kohtalainen** tai **Vahva**; se on vain karkea suuntaa-antava arvio. Säilytä salasana turvassa erillään varmuuskopiosta, koska tarvitset molempia palauttamiseen.
 
 **Ilman salasanaa**
 
@@ -48,7 +50,7 @@ Täällä voi näkyä kaksi palautustoimintoa, ja ne toimivat eri tavoin:
 
 ## Kirjaudu ulos
 
-Napauta Asetuksissa **Kirjaudu ulos**. Jätä **Tyhjennä paikalliset tiedot** pois päältä ja napauta **Kirjaudu ulos**, jos haluat säilyttää tämän profiilin ja sen keskustelut tällä laitteella. Sen jälkeen profiili näkyy kohdassa **Valmis kirjautumaan**, ja sen **Kirjaudu sisään** -painike pyytää edelleen yksityistä avainta. Jos haluat käyttää toista avainta, napauta **Kirjaudu sisään toisella tilillä**. Kun **Tyhjennä paikalliset tiedot** on päällä, tämän profiilin keskustelut ja media sekä sen salainen avain poistetaan tältä laitteelta, joten varmuuskopioi avaimesi ensin. Tyhjennys voi kestää jopa minuutin; pidä White Noise auki. Jos **Siivouksen tiedot** tulee näkyviin, osa siivouksesta epäonnistui, ja se näyttää, mitä voi olla jäljellä.
+Napauta Asetuksissa **Kirjaudu ulos**. Jätä **Tyhjennä paikalliset tiedot** pois päältä ja napauta **Kirjaudu ulos**, jos haluat säilyttää tämän profiilin ja sen keskustelut tällä laitteella. Sen jälkeen profiili näkyy kohdassa **Valmis kirjautumaan**, ja sen **Kirjaudu sisään** -painike pyytää edelleen yksityistä avainta. Jos haluat käyttää toista avainta, napauta **Kirjaudu sisään toisella tilillä**. Kun **Tyhjennä paikalliset tiedot** on päällä, tämän profiilin keskustelut ja media sekä sen salainen avain poistetaan tältä laitteelta, joten varmuuskopioi avaimesi ensin. Jos tällä profiililla on muita yhdistettyjä laitteita, ne pysyvät niissä keskusteluissa, joissa ne ovat, ja viimeistelevät tämän laitteen poistamisen niistä, ja sinä poistut muista keskusteluista. Keskusteluista poistuminen voi kestää jopa minuutin. Muut yhdistetyt laitteesi poistavat tämän laitteen keskusteluistaan noin 30 sekunnissa. Pidä White Noise auki, kunnes siivous on valmis. Jos **Siivouksen tiedot** tulee näkyviin, osa siivouksesta epäonnistui, ja se näyttää, mitä voi olla jäljellä. Sen **Muut laitteesi** -osio kertoo, jos muihin laitteisiisi ei saatu yhteyttä. Niiden luettelossa saattaa yhä näkyä tämä laite, kunnes poistat sen jollakin niistä.
 
 ## Poista profiili
 
@@ -60,6 +62,14 @@ Napauta Asetuksissa **Kirjaudu ulos**. Jätä **Tyhjennä paikalliset tiedot** p
 4. Kirjoita kohtaan **Profiilin nimi** profiilin nimi täsmälleen ja napauta sitten **Poista profiili**. Tämä voi kestää jopa minuutin, joten pidä White Noise auki.
 
 Odotettu tulos: profiili on kirjattu ulos ja sen paikalliset tiedot on poistettu tältä iPhonelta. Jos **Siivouksen tiedot** tulee näkyviin, osa siivouksesta epäonnistui, ja se näyttää, mitä voi olla jäljellä.
+
+Jos tällä profiililla on muita yhdistettyjä laitteita, varoitus kertoo sen: kyseiset laitteet pysyvät niissä keskusteluissa, joissa ne ovat, ja viimeistelevät tämän laitteen poistamisen niistä.
+
+## Kun toinen laite irrottaa tämän laitteen
+
+Jos toinen laitteistasi poistaa tämän iPhonen, White Noise näyttää ilmoituksen **Laite irrotettu**. Tämä iPhone kirjataan ulos kyseisestä profiilista, eikä se enää saa profiilin viestejä. **Poista tästä laitteesta** poistaa profiilin ja sen keskustelut tästä iPhonesta. Napauta sitä poistaaksesi ne tai napauta **Myöhemmin** säilyttääksesi paikallisen kopion toistaiseksi.
+
+Jos myöhemmin kirjaudut uudelleen sisään samalla avaimella, White Noise kysyy **Poistetaanko irrotettu profiili?** Poistaminen poistaa tämän laitteen kopion profiilin keskusteluista. Jatka napauttamalla **Poista ja kirjaudu sisään** ja [yhdistä tämä iPhone](/docs/get-started/install/ios#link-this-iphone) sitten uudelleen, jos haluat keskustelusi tänne. Keskeytä napauttamalla **Peruuta**.
 
 Jos haluat poistaa kaikki profiilit ja kaikki White Noisen tiedot kerralla, käytä **Tyhjennä sovelluksen tiedot** -toimintoa, joka on kuvattu kohdassa Yksityisyys- ja suojausasetukset.
 

@@ -8,13 +8,13 @@ Um das Diktieren zu nutzen, installiere zuerst einen Sprachdienst.
 2. Öffne die App nach der Installation und folge ihren Einrichtungsschritten, einschließlich eines eventuell nötigen Modell-Downloads.
 3. Gehe dann zurück zu White Noise, öffne **Einstellungen > Sprache & Stimme > Diktat** und wähle unter **Sprachdienst** einen Dienst.
 
-Welche Dienste erscheinen, hängt davon ab, was auf deinem Gerät installiert ist. Wenn keiner gefunden wird, fordert dich die App auf, einen zu installieren und zu aktivieren und seine Einrichtung abzuschließen. Eine Tastatur bietet Spracheingabe möglicherweise in ihren eigenen Bedienelementen an.
+Welche Dienste angezeigt werden, hängt davon ab, was auf deinem Gerät installiert ist. Wenn die App keinen Dienst findet, bittet sie dich, einen zu installieren, zu aktivieren und fertig einzurichten. Wenn Offline Speech to Text installiert und noch nicht bereit ist, zeigt die App **Öffne Offline Speech to Text einmal, um die Einrichtung abzuschließen, und versuche es dann erneut.** an. Möglicherweise bietet deine Tastatur eine eigene Spracheingabe an.
 
 ## Eine Nachricht diktieren
 
 Bei Offline Speech to Text wird das Audio auf diesem Gerät verarbeitet. Der Sprachdienst deines Geräts sendet Audio möglicherweise an seinen Anbieter, also prüfe vor dem Diktieren privater Texte, welchen Dienst du nutzt.
 
-Tippe in einer Unterhaltung auf **Text diktieren**. Es wandelt deine Sprache in Text um, den du prüfen und dann **Einfügen** oder **Nachricht senden** kannst, sodass nie eine Aufnahme gesendet wird. Um Audio zu senden, halte stattdessen die Sprachsteuerung gedrückt, wie unter [Sprachnachrichten](/docs/using/media/android#voice-messages) beschrieben.
+Tippe in einem Chat neben dem Nachrichtenfeld auf **Text diktieren** oder wähle den Punkt unter **Anhang hinzufügen**, wenn er in der Symbolleiste fehlt. Die App wandelt deine Sprache in Text um, den du prüfen und dann über **Einfügen** einfügen oder **Senden** kannst. Dabei wird keine Aufnahme gesendet. Während die App den vorherigen Abschnitt noch in Text umwandelt, kannst du mit **Den nächsten Teil diktieren** sofort weiter aufnehmen. Der vorherige Text steht dann zuerst. Um Audio zu senden, halte stattdessen die Sprachschaltfläche gedrückt, wie unter [Sprachnachrichten](/docs/using/media/android#voice-messages) beschrieben.
 
 ## Diktier-Steuerung
 

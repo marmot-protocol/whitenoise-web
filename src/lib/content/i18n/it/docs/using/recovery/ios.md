@@ -4,7 +4,9 @@ La tua chiave privata (nsec) è ciò che ti permette di rientrare in questo prof
 
 ## Cosa ripristina il backup di una chiave
 
-Il backup di una chiave privata ripristina la tua identità: il tuo profilo e la possibilità di accedere come te stesso. La cronologia dei messaggi e lo stato della cifratura dei gruppi (MLS) risiedono sul dispositivo in cui sono stati creati e restano fuori dal backup. Se passi a un nuovo iPhone solo con la tua chiave, la tua identità ti segue e le tue conversazioni restano sul vecchio dispositivo. Per rientrare nei gruppi da un nuovo dispositivo, chiedi ai membri di invitarti di nuovo.
+Il backup di una chiave privata ripristina la tua identità: il tuo profilo e la possibilità di accedere come te stesso. La cronologia dei messaggi e lo stato della cifratura dei gruppi (MLS) risiedono sul dispositivo in cui sono stati creati e restano fuori dal backup. Se passi a un nuovo iPhone solo con la tua chiave, la tua identità ti segue e le tue conversazioni restano sul vecchio dispositivo. Finché sul vecchio dispositivo White Noise ha ancora effettuato l'accesso a questo profilo, puoi [collegare il nuovo iPhone](/docs/get-started/install/ios#link-this-iphone) al vecchio dispositivo per trasferire le chat. Le chat che richiedono un aggiornamento si attivano quando tutti aggiornano White Noise. Senza un dispositivo collegato, chiedi ai membri di invitarti di nuovo per rientrare nei gruppi.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Impostazioni di Dispositivi con Aggiungi un nuovo dispositivo, Collega a un altro dispositivo, Accessi da controllare e Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Impostazioni &gt; Dispositivi gestisce i dispositivi collegati e gli accessi non riconosciuti. Nessun dispositivo è stato collegato durante la cattura. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Importazione del backup cifrato
 
@@ -20,7 +22,7 @@ Apri **Impostazioni > Chiavi del profilo**. In **Esegui il backup della chiave p
 2. Nel pannello **Chiave privata crittografata**, inserisci la password in **Password** e ripetila in **Conferma password**, poi tocca **Esporta**.
 3. Si apre il pannello di condivisione con il tuo backup cifrato come testo ncryptsec1. Scegli una destinazione sicura, come un gestore di password, e completa lì il salvataggio.
 
-Risultato atteso: il testo ncryptsec1 è salvato nel posto che hai scelto. Toccare **Esporta** consegna solo il testo al pannello di condivisione, quindi apri la destinazione e controlla che il backup sia arrivato. White Noise non memorizza mai la password. Usane una lunga e unica, e tienila al sicuro e separata dal backup, perché servono entrambi per il ripristino.
+Risultato atteso: il testo ncryptsec1 è salvato nel posto che hai scelto. Toccare **Esporta** consegna solo il testo al pannello di condivisione, quindi apri la destinazione e controlla che il backup sia arrivato. White Noise non memorizza mai la password. Deve avere almeno 12 caratteri, e **Esporta** resta disattivato finché i due campi non coincidono. Mentre scrivi compare un indicatore **Debole**, **Discreta** o **Forte**; è solo una guida approssimativa. Tieni la password al sicuro e separata dal backup, perché servono entrambi per il ripristino.
 
 **Senza password**
 
@@ -48,7 +50,7 @@ La schermata **Recupero accesso** ha anche **Rimuovi profilo da questo dispositi
 
 ## Esci
 
-In Impostazioni, tocca **Esci**. Lascia disattivato **Cancella dati locali** e tocca **Esci** per mantenere questo profilo e le sue chat su questo dispositivo. In seguito, il profilo compare sotto **Pronto per accedere**, e il suo pulsante **Accedi** chiede comunque la chiave privata. Tocca **Accedi con un altro account** per usare una chiave diversa. Attivare **Cancella dati locali** cancella invece da questo dispositivo le chat e i media di questo profilo, oltre alla sua chiave segreta, quindi esegui prima il backup della tua chiave. La cancellazione può richiedere fino a un minuto; tieni aperto White Noise. Se compare **Dettagli della pulizia**, la cancellazione è parziale. La schermata mostra quali dati potrebbero essere rimasti.
+In Impostazioni, tocca **Esci**. Lascia disattivato **Cancella dati locali** e tocca **Esci** per mantenere questo profilo e le sue chat su questo dispositivo. In seguito, il profilo compare sotto **Pronto per accedere**, e il suo pulsante **Accedi** chiede comunque la chiave privata. Tocca **Accedi con un altro account** per usare una chiave diversa. Attivare **Cancella dati locali** cancella invece da questo dispositivo le chat e i media di questo profilo, oltre alla sua chiave segreta, quindi esegui prima il backup della tua chiave. Se questo profilo ha altri dispositivi collegati, questi mantengono le chat di cui fanno parte e completano la rimozione di questo dispositivo da quelle chat, mentre abbandoni tutte le altre chat. Uscire dalle chat può richiedere fino a un minuto. Gli altri dispositivi collegati impiegano circa 30 secondi a rimuovere questo dispositivo dalle loro chat. Tieni aperto White Noise fino al termine della pulizia. Se compare **Dettagli della pulizia**, la cancellazione è parziale. La schermata mostra quali dati potrebbero essere rimasti. La sua sezione **I tuoi altri dispositivi** indica se non è stato possibile raggiungere gli altri tuoi dispositivi. Questi potrebbero continuare a elencare questo dispositivo finché non lo rimuovi da uno di essi.
 
 ## Elimina un profilo
 
@@ -60,6 +62,14 @@ In Impostazioni, tocca **Esci**. Lascia disattivato **Cancella dati locali** e t
 4. In **Nome del profilo**, scrivi esattamente il nome del profilo, poi tocca **Elimina profilo**. Può richiedere fino a un minuto, quindi tieni aperto White Noise.
 
 Risultato atteso: il profilo è disconnesso e i suoi dati locali sono rimossi da questo iPhone. Se compare **Dettagli della pulizia**, la cancellazione è parziale. La schermata mostra quali dati potrebbero essere rimasti.
+
+Se questo profilo ha altri dispositivi collegati, l'avviso lo indica: quei dispositivi mantengono le chat di cui fanno parte e completano la rimozione di questo dispositivo da quelle chat.
+
+## Quando un altro dispositivo scollega questo
+
+Se un altro dei tuoi dispositivi rimuove questo iPhone, White Noise mostra **Dispositivo scollegato**. Questo iPhone è disconnesso da quel profilo e non ne riceve più i messaggi. **Rimuovi da questo dispositivo** elimina il profilo e le sue chat da questo iPhone. Toccalo per rimuoverli, oppure tocca **Più tardi** per conservare per ora la copia locale.
+
+Se in seguito accedi di nuovo con la stessa chiave, White Noise chiede **Rimuovere il profilo scollegato?** Rimuoverlo elimina la copia delle chat del profilo presente su questo dispositivo. Tocca **Rimuovi e accedi** per continuare, poi [collega di nuovo questo iPhone](/docs/get-started/install/ios#link-this-iphone) se vuoi avere qui le tue chat. Tocca **Annulla** per fermarti.
 
 Per rimuovere tutti i profili e tutti i dati di White Noise in una volta, usa **Cancella i dati dell’app**, descritto in Impostazioni di privacy e sicurezza.
 

@@ -29,19 +29,25 @@ Röleyi açın ve **Röleyi kaldır**'a dokunun, ardından onaylayın. Bu profil
 
 ### Röle listeleri
 
-Durum Yayınlandı, Eksik veya Durum kullanılamıyor gösterir. **Durumu yenile** durumu yeniden denetler. **Eksik listeleri yayınlayın**, insanların size nereden ulaşacağını bulabilmesi için eksik listeleri yayımlar. Yayımlama başarısız olursa röle ayarlarınız korunur.
+Durum Yayınlandı, Eksik veya Durum kullanılamıyor gösterir. **Yayımlanan listeleri yenile** durumu yeniden denetler. **Eksik listeleri yayınlayın**, insanların size nereden ulaşacağını bulabilmesi için eksik listeleri yayımlar. Yayımlama başarısız olursa röle ayarlarınız korunur.
 
 **Dikkat edilmesi gerekiyor** olarak işaretlenen bir röle, güvenli bir wss:// adresi olmayan veya kullanılamayan bir adresle içe aktarılmıştır. Rol atamaları içe aktarma sırasında korunmuştur. Yerine güvenli bir röle ekleyin veya içe aktarılan röleyi kaldırın.
 
 İçe aktarılan bir .onion rölesi **Tor gerekli** olarak işaretlenir. White Noise Tor üzerinden bağlanmaz; bu yüzden o röleyi atlar. Listeleri burada düzenlerseniz bu röle olmadan yeniden yayımlanırlar.
 
+### Davet teslimi
+
+**Davet teslimi**, **Nerede alırım** listenizdeki röleleri denetler. **Gelen kutusu rölelerini denetle**, tıpkı size davet gönderecek birinin yapacağı gibi her rölede davetlerinizi sorgular ve hiçbir şeyi değiştirmez. Ardından her röle için **Gelen kutusu doğrulandı**, **Gelen kutusu doğrulanamadı** veya **Gelen kutunu reddetti** görünür.
+
+Davetlerin size ulaşmama ihtimali varsa **Tek bir gelen kutusu rölesi** veya **Bazı röleler gelen kutunu reddetti** gibi bir uyarı görünür. **Yedek gelen kutusu rölesi ekle**, **Gelen kutusu rölesi ekle** ve **Gelen kutusu listesinden kaldır** sorunu gidermek için gelen kutusu listenizi değiştirir. Siz onaylayana kadar hiçbir şey yayımlanmaz. Gelen kutusu listesinden kaldırdığınız röle **Nerede paylaşırım** listesinde de varsa o listede kalır.
+
 ### Varsayılanları geri yükleme
 
-> **Uyarı:** **Varsayılan Röleleri Geri Yükle**, bu profilin röle listesini ve rol atamalarını varsayılanlarla değiştirir ve özel röleleriniz kaldırılır.
+> **Uyarı:** **Varsayılan röleleri geri yükle**, bu profilin röle listesini ve rol atamalarını varsayılanlarla değiştirir ve özel röleleriniz kaldırılır.
 
 ### Destek sohbeti
 
-**Destek ile sohbet** (**Ayarlar > Yardım ve destek** altında), profilde yayımlanmış bir alıcı rölesi gerektirir. Destek ekranı **Profil aktarıcıları dikkat gerektiriyor** diyorsa **Aktarıcıları Aç**'a dokunun.
+**White Noise ekibiyle konuş** (**Ayarlar > Yardım ve destek** altında), profilde yayımlanmış bir alıcı rölesi gerektirir. Destek ekranı **Profil aktarıcıları dikkat gerektiriyor** diyorsa **Röleleri aç**'a dokunun.
 
 ## iOS
 
@@ -57,6 +63,8 @@ Görsel, bir App Store ikili dosyasını değil, önceki bir yerel iOS Simulator
 Bir röleyi kaldırmak için onu sola kaydırıp silin veya **Düzenle**'ye dokunup silme denetimlerini kullanın. Her liste en az bir röle tutmalıdır; bu yüzden sonuncuyu kaldırmaya çalışırsanız White Noise **En az bir röle bulundurun.** gösterir.
 
 **Yayınlanan Aktarma Listeleri**, her listede yayımlanan rölelerle ve bir sayıyla birlikte genişletilebilir **NIP-65** ve **Gelen kutusu** satırlarına sahiptir. Alt bilgi **Tüm aktarma listeleri yayınlanır.** der veya eksik listeleri adlandırır ve yayımlamak için bir röle eklemenizi ister. Ekran yüklenemezse **Yeniden dene**'ye dokunun.
+
+Oturum açtığınızda White Noise bu profilin röle listelerini denetler ve devam etmeden önce değişiklik önerebilir. Kaldırılması önerilen bir röle için “Bu röle ödeme gerektiriyor.”, “Bu röle, White Noise’un sağlayamadığı bir oturum açma istiyor.” veya “Bu röle artık çalışmıyor.” gibi bir gerekçe görünebilir. Denetim tamamlanmadıysa, öneriyi kaydederken **Tam Kontrol Olmadan Kaydedilsin mi?** sorusu çıkar. **Yine de Kaydet** değişikliği yayımlar. Listede çalışmayan röleler kalırsa başkaları sizi bulamayabilir veya gelen kutunuza ulaşamayabilir. Bir röle denetimi sınırlandırıyorsa biraz bekleyip yeniden deneyin.
 
 ## Davet anahtarları
 

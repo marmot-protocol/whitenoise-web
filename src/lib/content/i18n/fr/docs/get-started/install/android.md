@@ -7,19 +7,39 @@ White Noise pour Android fonctionne sous Android 11 ou version ultérieure. Une 
 1. Sur Android, nous recommandons d’installer White Noise depuis [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
 2. Sur la fiche de White Noise, choisissez **Télécharger** et suivez les instructions d’installation de Zapstore. Si Zapstore n’a pas de version pour votre téléphone, utilisez une autre option de téléchargement.
 3. Si vous préférez Google Play ou un téléchargement depuis GitHub, consultez [Téléchargement](/download) pour ces options.
-4. Ouvrez White Noise pour accéder à l’écran de bienvenue.
+4. Ouvrez White Noise.
 
-**Résultat attendu :** l’écran de bienvenue affiche **S'inscrire** et **Connexion**. Si l’application signale un problème de connexion, connectez-vous au Wi-Fi ou aux données mobiles et touchez **Réessayer**.
+**Résultat attendu :** après une nouvelle installation, un écran vous accueille avec un nom proposé. Voir [Démarrer après une nouvelle installation](#start-on-a-new-install). Dans les autres cas, l’écran de bienvenue affiche **S'inscrire** et **Connexion**. Si l’application signale un problème de connexion, connectez-vous au Wi-Fi ou aux données mobiles et touchez **Réessayer**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Écran de bienvenue avec les choix Connexion et S'inscrire." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Choisissez S'inscrire pour un nouveau profil ou Connexion pour une identité existante. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
+## Démarrer après une nouvelle installation
+
+Après une nouvelle installation, White Noise vous accueille avec un nom proposé et affiche **Tout est prêt pour discuter. Oui, déjà.** À ce stade, rien n’est encore créé ni publié.
+
+**Dès que White Noise crée votre compte, le nom apparaît sur votre profil public.** Pour le modifier avant cela, touchez le message d’accueil pour ouvrir **Changer de nom**, modifiez le champ **Nom** ou demandez une autre suggestion, puis touchez **Enregistrer**. Tant que le compte n’existe pas, le nom reste enregistré uniquement sur cet appareil.
+
+Les actions suivantes créent votre compte, publient le nom, puis se poursuivent comme prévu :
+
+- **Partager votre contact**
+- **Nouveau groupe**
+- **Discuter avec l’équipe**
+- **Rechercher par nom** sur la page **Trouver des personnes**
+- Ouvrir un contact collé ou scanné sur la page **Trouver des personnes**
+
+**Trouver des personnes**, **Faire un tour rapide**, le bouton des paramètres et **Utiliser un compte existant** ne créent rien. Dans **Trouver des personnes**, saisissez un npub ou un lien de contact dans **Lien de contact ou clé publique**, ou touchez **Scanner le code QR**. Le champ refuse les clés privées et affiche **Gardez vos identifiants secrets. Utilisez une clé publique ou un lien de contact.**
+
+Pendant la création du compte, White Noise affiche **Configuration de votre compte…** En cas d’échec, le message **Impossible de créer votre compte. Réessayez ou connectez-vous à un compte que vous avez déjà.** apparaît. Touchez **Réessayer** pour terminer l’action choisie ou connectez-vous à la place.
+
+Pour utiliser un compte que vous avez déjà, touchez **Utiliser un compte existant**. Voir [Se connecter avec une identité existante](#sign-in-with-an-existing-identity).
 
 ## Créer un nouveau profil
 
 **Avant de vous inscrire, sachez que votre profil est public.** Tout le monde sur le réseau peut voir les informations que vous publiez, y compris votre photo ; pensez donc à utiliser un pseudonyme plutôt que votre vrai nom.
 
 1. Touchez **S'inscrire** sur l’écran de bienvenue pour ouvrir le formulaire **S'inscrire**.
-2. Vérifiez le **Nom** que les gens verront. White Noise renseigne un nom généré. Modifiez-le, ou touchez **Suggérer un nom** pour en obtenir un autre. Si vous videz le champ, White Noise publie un nom généré.
-3. Si vous le souhaitez, ajoutez un texte **À propos**, ou touchez **Ajouter une photo** et choisissez **Choisir des photos** ou **Choisir des fichiers**. **Rechercher une image sur le Web** envoie votre recherche et votre adresse IP à DuckDuckGo et aux hébergeurs d’images ; choisissez donc une image de votre appareil pour l’éviter. Utilisez **Changer la photo** ou **Supprimer la photo** pour l’ajuster.
+2. Vérifiez le **Nom** généré que les autres verront. Modifiez-le ou touchez **Suggérer un nom** pour en obtenir un autre. Si vous videz le champ, White Noise publie un nom généré.
+3. Si vous le souhaitez, ajoutez un texte dans **À propos**, ou touchez **Ajouter une photo** et choisissez **Choisir dans les photos** ou **Choisir dans les fichiers**. **Rechercher une image sur le Web** transmet votre recherche et votre adresse IP à DuckDuckGo et aux hébergeurs des images. Pour éviter cela, choisissez une image sur votre appareil. Utilisez **Changer la photo** ou **Supprimer la photo** pour la modifier.
 4. Touchez **S'inscrire**, puis patientez pendant que White Noise affiche **Création de l’identité**, **Envoi…** et **Publication du profil…**.
 
 <figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Formulaire d’inscription avec Ajouter une photo et un champ Nom vide." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Ajoutez une photo de profil si vous le souhaitez, puis saisissez le nom que les gens verront. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
@@ -32,7 +52,7 @@ Pour une sauvegarde chiffrée, suivez d’abord [Import d’une sauvegarde chiff
 
 Une identité Nostr comporte deux clés : votre clé publique (npub) est l’adresse que vous partagez avec les autres, et votre clé privée (nsec) vous connecte. Gardez votre clé nsec secrète, car quiconque la possède peut agir à votre place.
 
-1. Touchez **Connexion** sur l’écran de bienvenue pour ouvrir le formulaire de clé privée.
+1. Touchez **Connexion** sur l’écran de bienvenue ou **Utiliser un compte existant** après une nouvelle installation pour ouvrir le formulaire de clé privée.
 2. Collez ou saisissez votre nsec dans **Saisissez la clé privée**. Pour la scanner à la place, touchez **Scanner le code QR** et autorisez l’accès à l’appareil photo.
 3. Touchez **Connexion** et patientez pendant l’affichage de **Connexion…**. White Noise termine ensuite la configuration de votre compte. Lorsque la connexion réussit, il efface le champ de la clé et le presse-papiers.
 
@@ -40,7 +60,23 @@ Une identité Nostr comporte deux clés : votre clé publique (npub) est l’ad
 
 **Se connecter avec Amber** n’apparaît que si l’application de signature Amber est installée. Touchez-le, approuvez la demande d’identité dans votre signataire (étape 1 sur 2), puis signez la preuve d’identité (étape 2 sur 2). Si Amber indique que la connexion a été annulée, recommencez depuis l’écran de bienvenue.
 
-Si des profils sont enregistrés sur cet appareil, l’écran de bienvenue propose **Continuer en tant que** suivi d’un nom de profil, ou **Choisir un profil**.
+Si un profil est enregistré sur cet appareil, l’écran de bienvenue propose **Continuer en tant que** ou **Choisir un profil**.
+
+Si l’un de vos autres appareils a dissocié un profil enregistré sur cet appareil, l’écran de bienvenue propose de le supprimer de cet appareil. La suppression efface les discussions et les données de ce profil uniquement sur cet appareil. Vos autres appareils conservent leurs données. Si vous saisissez la clé privée du profil pour vous connecter, White Noise vous demande d’abord de confirmer et propose **Supprimer et se connecter**. Voir [Appareils associés](/docs/using/devices/android#when-this-device-is-unlinked).
+
+### Se connecter avec une application de signature à distance
+
+Votre clé privée reste dans une application de signature ou sur un autre appareil. White Noise demande à cette application d’approuver chaque action. Un lien `bunker://` fonctionne comme un mot de passe, alors gardez-le secret. White Noise ne l’affiche pas et ne l’enregistre pas.
+
+1. Dans le formulaire de clé privée, touchez **Utiliser une application de signature à distance**. Si vous saisissez un lien `bunker://` dans le champ de la clé et touchez **Connexion**, White Noise ouvre **Signature à distance** avec ce lien.
+2. Choisissez **Utiliser un lien Bunker** pour coller ou scanner le lien fourni par votre application de signature, puis touchez **Continuez**. Vous pouvez aussi choisir **Afficher un code de connexion** pour que votre application de signature scanne le code affiché à l’écran. Le code de connexion parvient à votre application de signature via les relais `relay.nsec.app` et `nos.lol`.
+3. Sur **Permettez cette application de signature**, vérifiez les autorisations que White Noise demandera à votre application de signature. Touchez **Afficher toutes les autorisations** pour les voir une à une. Elles sont toutes nécessaires et restent soumises à l’approbation de l’application de signature. Touchez **Approuver et connecter**.
+4. Approuvez la demande dans votre application de signature. Avec un lien Bunker, White Noise affiche **Connecter à votre application de signature...** Cela peut prendre jusqu’à 90 secondes. Avec un code de connexion, scannez celui qui apparaît sous **Scanner avec votre application de signature**, ou touchez **Copie du code de connexion** et collez-le dans votre application de signature. White Noise efface le code copié du presse-papiers après une minute.
+5. Si White Noise affiche **Votre application de signature demande une vérification supplémentaire**, touchez **Page d'approbation ouverte**, terminez la vérification dans votre navigateur, puis touchez **J'ai fini**.
+
+**Résultat attendu :** White Noise affiche **Connexion en cours…**, puis poursuit la configuration du compte.
+
+Si votre application de signature refuse la demande, ne répond pas à temps ou est inaccessible, touchez **Essayez encore .** Si elle a répondu pour un autre compte, ne peut pas exécuter une action nécessaire ou a mis fin à la connexion, rien n’est enregistré. Touchez **Commencez à nouveau** et refaites l’association.
 
 Messages de connexion et marche à suivre :
 
@@ -54,9 +90,9 @@ Sans connexion, White Noise affiche **Pas de connexion Internet** et vous demand
 
 ## Terminer la configuration du compte
 
-Si **Connexion** reste ouvert après votre connexion, White Noise vérifie votre compte par étapes. La barre de progression indique l’étape en cours, et la page présente une décision à la fois. Les vérifications portent sur votre profil, votre liste d’abonnements, vos relais de lecture et d’écriture, vos relais de réception, l’utilisation de l’appareil et vos clés de messagerie. Vous voyez **Vérification de votre compte…**, l’étape en cours (**Étape X sur Y**) et le nombre d’étapes terminées. Certaines vérifications prennent plus de temps. Touchez **Détails** pour voir chaque vérification sous **Vérifications de configuration**, avec un statut tel que **En attente**, **Vérification**, **Prêt**, **Action requise**, **Réessayer**, **En attente de l’application de signature** ou **Ignoré**. **Autres options** liste d’autres actions.
+Si **Configurer le compte** s’ouvre après la connexion, White Noise vérifie votre compte par étapes. La barre de progression indique l’étape en cours, et la page vous présente une décision à la fois. Les vérifications portent sur votre profil, votre liste d’abonnements, vos relais de lecture et d’écriture, vos relais de réception, l’utilisation de l’appareil et vos clés de messagerie. Vous voyez **Vérification de votre compte…**, l’étape en cours (**Étape X sur Y**) et le nombre d’étapes terminées. Certaines vérifications prennent plus de temps. Touchez **Détails** pour voir chaque vérification sous **Vérifications de configuration**, avec un état comme **En attente**, **Vérification**, **Prêt**, **Action requise**, **Réessayer**, **En attente de l’application de signature** ou **Ignoré**. **Autres options** affiche d’autres actions.
 
-Si une décision sur les relais apparaît, touchez **Examiner les modifications suggérées** ou **Vérifier les relais**, puis examinez les listes de lecture et d’écriture proposées. Les recommandations conservent les relais existants, tandis qu’une liste personnalisée supprime les entrées que vous omettez. Les modifications peuvent affecter vos autres applications Nostr ; examinez donc les listes avant de choisir **Enregistrer**. Choisissez **Abandonner la proposition** si vous ne voulez pas les publier.
+Si vous devez prendre une décision sur les relais, touchez **Examiner les modifications suggérées** ou **Modifier les relais**, puis vérifiez les listes de relais de lecture et d’écriture proposées. Les recommandations conservent les entrées existantes, tandis qu’une liste personnalisée supprime celles que vous omettez. Les modifications peuvent affecter vos autres applications Nostr. Vérifiez donc les listes avant de choisir **Enregistrer**. Choisissez **Abandonner la proposition** si vous ne souhaitez pas publier les modifications. Si certains relais sont inutilisables, **Retirer les relais inutilisables** les retire de la liste. Rien n’est publié avant l’enregistrement.
 
 <figure><a href="/docs/android/setup-relays.svg"><img src="/docs/android/setup-relays.svg" alt="Configuration du compte, étape 3 sur 6, relais de lecture et d’écriture, avec des exemples de listes de relais, Enregistrer et Abandonner la proposition." loading="lazy" width="360" height="665" /></a><figcaption class="type-small">Examinez les relais de lecture et d’écriture proposés, puis enregistrez-les ou abandonnez vos modifications. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
@@ -64,9 +100,9 @@ Une décision sur le profil (**Ajouter un profil ?**) propose **Modifier le prof
 
 <figure><a href="/docs/android/setup-checklist.svg"><img src="/docs/android/setup-checklist.svg" alt="Configuration du compte à l’étape 1 sur 6, Profil, avec Continuer sans profil et Modifier le profil." loading="lazy" width="360" height="380" /></a><figcaption class="type-small">La configuration du compte demande s’il faut ajouter un profil. Vous pouvez continuer sans en ajouter un et le faire plus tard. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
-**Discussions sur cet appareil** (aussi affiché comme **Un téléphone par compte**) vient ensuite. Les discussions ne se synchronisent pas entre téléphones : utilisez ce compte sur un seul téléphone à la fois. Si White Noise trouve des clés de messagerie provenant d’une autre application ou d’un autre appareil, cet appareil obtient ses propres discussions séparées, les discussions de l’autre application y restent, et une nouvelle discussion avec vous peut arriver dans l’une ou l’autre application. S’il ne peut pas vérifier, il l’indique et donne le même avertissement. Lisez l’avertissement, puis touchez le bouton confirmant que vous avez compris pour continuer.
+Vient ensuite **Discussions sur cet appareil**. White Noise indique s’il a trouvé des signes d’une connexion antérieure à ce compte, sur un autre appareil ou dans une autre application. Si c’est le cas, vous pouvez associer cet appareil après la connexion pour y retrouver les discussions de vos autres appareils. Voir [Appareils associés](/docs/using/devices/android). Si White Noise n’a pas pu terminer la vérification, il indique que les discussions d’une autre application n’apparaîtront pas ici automatiquement. Confirmez que vous avez compris pour continuer.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuration du compte, étape 5 sur 6, Discussions sur cet appareil, expliquant que les discussions de l’autre application y restent, avec des boutons pour confirmer et continuer ou voir les Détails." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">La configuration explique que cet appareil garde ses propres discussions lorsque le compte possède déjà des clés de messagerie provenant d’une autre application ou d’un autre appareil. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Configuration du compte, étape 5 sur 6, Discussions sur cet appareil, expliquant que les discussions de l’autre application y restent, avec des boutons pour confirmer et continuer ou voir les Détails." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Capture de la version 2026.11.17 : la configuration indique que les discussions d’une autre application n’apparaissent pas automatiquement ; dans la version 2026.12.18, vous pouvez associer cet appareil par la suite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 Si un relais est injoignable ou si un signataire est nécessaire, choisissez **Essayer un autre relais de découverte** ou **Reconnecter l’application de signature**. Si la configuration s’arrête, touchez **Reprendre les vérifications**. Pour arrêter, choisissez **Annuler la configuration**.
 
@@ -74,14 +110,16 @@ Lorsque toutes les vérifications sont prêtes, White Noise affiche **Ouverture 
 
 <figure><a href="/docs/android/setup-ready.svg"><img src="/docs/android/setup-ready.svg" alt="Message Ouverture de vos discussions avec un bouton Ouvrir les discussions." loading="lazy" width="360" height="135" /></a><figcaption class="type-small">Après les six étapes, la configuration ouvre vos discussions. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
+Si White Noise a trouvé ce compte sur un autre appareil, il affiche **Associer cet appareil ?** après la configuration. Voir [Associer un nouvel appareil](/docs/using/devices/android#link-a-new-device).
+
 ## Choisir de partager ou non des diagnostics
 
-Une fois la configuration terminée, **Aidez à améliorer White Noise** apparaît par-dessus vos discussions avec deux interrupteurs, tous deux désactivés jusqu’à ce que vous les activiez :
+Après vos débuts dans White Noise, la liste des discussions affiche **Aidez-nous à corriger les bugs plus vite**. Touchez **Vérifier et partager** pour ouvrir **Aidez à améliorer White Noise**. Les deux options de partage sont désactivées au départ :
 
-- **Partager les données d’utilisation** : utilisation des fonctionnalités et performances de l’application.
-- **Partager les journaux de diagnostic** : données techniques sur la messagerie.
+- **Partager les données d’utilisation** : les fonctionnalités utilisées et leur temps de réponse.
+- **Partager les journaux de diagnostic** : les événements d’envoi, de réception et de synchronisation qui aident à corriger les problèmes de remise.
 
-Il n’y a pas de bouton de confirmation. Fermer la feuille enregistre votre choix, et la fermer sans choisir enregistre les deux options comme désactivées. Vous pouvez le modifier plus tard dans **Paramètres** > **Confidentialité et sécurité** > **Diagnostic et améliorations** ; consultez [Confidentialité](/docs/using/privacy/android#diagnostics).
+Il n’y a pas de bouton de confirmation. Fermer la feuille enregistre votre choix, et la fermer sans choisir enregistre les deux options comme désactivées. Après une nouvelle installation, White Noise conserve localement les journaux de diagnostic jusqu’à 24 heures sans les envoyer tant que vous n’avez pas répondu, et activer **Partager les journaux de diagnostic** peut envoyer des journaux admissibles déjà présents sur l’appareil (voir [Quand White Noise pose la question pour la première fois](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Vous pouvez le modifier plus tard dans **Paramètres** > **Confidentialité et sécurité** > **Diagnostic et améliorations** ; consultez [Confidentialité](/docs/using/privacy/android#diagnostics).
 
 ## Récupérer une configuration inachevée
 

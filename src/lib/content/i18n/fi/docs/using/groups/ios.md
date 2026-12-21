@@ -19,7 +19,13 @@ Odotettu tulos: uusi ryhmä ilmestyy keskusteluihisi. Avaa se napauttamalla sit�
 
 ## Avaa ryhmän tiedot
 
-Avaa keskustelu ja napauta sen otsikkoa. **Ryhmän tiedot** -näkymässä näkyy **Ryhmä · N jäsentä** sekä pikatoiminnot **Tietoja**, **Mykistä**, **Katoavat** ja **Hae**. Muut kuin ylläpitäjät näkevät tekstin **Vain ylläpitäjät voivat lisätä ja hallita jäseniä.**
+Avaa keskustelu ja napauta sen otsikkoa. **Ryhmän tiedot** -näkymässä näkyy **Ryhmä · N jäsentä** sekä pikatoiminnot **Mykistä**, **Katoavat** ja **Hae**. Niiden alla ovat keskustelun [salauksen tila](#quantum-safe-encryption) ja sen [yhdistettyjen laitteiden](#linked-devices-in-a-chat) tila. Muut kuin ylläpitäjät näkevät tekstin **Vain ylläpitäjät voivat lisätä ja hallita jäseniä.**
+
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Kuvitteellisen Acorn Council -ryhmän Ryhmän tiedot, jossa näkyvät Mykistä, Katoavat, Hae, Kvanttiturvallinen-tila ja Asetukset." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Kuvitteellisen yhden jäsenen Acorn Council -ryhmän Ryhmän tiedot, jossa näkyvät pikatoiminnot, Kvanttiturvallinen-tila ja keskustelun asetukset. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+**Jaettu media** esikatselee viimeisimpiä kuvia ja videoita; napauttamalla **Näytä jaettu media** näet kaiken. Jos keskustelussa ei ole kuvia tai videoita, rivillä voi niiden sijaan näkyä määrä, kuten **3 tiedostoa**, **2 linkkiä** tai **4 ääniviestiä**. Osio on piilossa, jos mitään ei ole jaettu.
+
+Kun **Kehittäjätyökalut** on päällä, Ryhmän tiedoissa on myös **Keskustelun kehittäjätyökalut**. Sen **Kopioi jäsenluettelo** kopioi jokaisen jäsenen npub-avaimen, nimet ja ylläpitäjän tilan leikepöydälle CSV-muodossa.
 
 ## Muokkaa ryhmän tietoja
 
@@ -35,19 +41,23 @@ Voit vaihtaa kuvan napauttamalla ryhmän kuvaa. Jos päivitys epäonnistuu, tark
 
 > Poistetut jäsenet menettävät pääsyn uusiin viesteihin. Poistaminen ei voi pyyhkiä viestejä, jotka he ovat jo vastaanottaneet.
 
-- **Lisää:** napauta **Lisää henkilöitä** ja napauta henkilöiden valitsemisen jälkeen **Kutsu**.
+> Kutsutut ylläpitäjät voivat hallita jäseniä, muokata ryhmän tietoja ja muuttaa ryhmän asetuksia.
+
+- **Lisää:** napauta **Lisää henkilöitä**, valitse henkilöt ja napauta sitten **Seuraava**. Aseta **Tarkista kutsu** -näkymässä kunkin henkilön **Rooli**: **Jäsen** tai **Ylläpitäjä**, ja napauta sitten **Kutsu**. Voit poistaa henkilön luettelosta pyyhkäisemällä häntä ja napauttamalla **Poista**.
 - **Poista:** avaa jäsenen toiminnot ja valitse **Poista**.
 - **Vaihda rooleja:** valitse samoissa toiminnoissa **Tee ylläpitäjäksi** tai **Poista ylläpitäjän oikeudet**.
 - **Luovu roolista:** napauta **Luovu ylläpitäjän roolista**. Jos olet ainoa ylläpitäjä, tee ensin joku toinen ylläpitäjäksi.
-- **Profiilista:** napauta kohdassa **Yhteiset ryhmät** painiketta **Lisää ryhmään**. Siinä luetellaan ryhmät, joita ylläpidät ja joihin henkilö ei ole vielä liittynyt.
+- **Profiilista:** napauta kohdassa **Yhteiset ryhmät** painiketta **Lisää ryhmään**. Siinä luetellaan ryhmät, joita ylläpidät ja joihin henkilö ei ole vielä liittynyt. Valitse ryhmä, valitse **Rooli** ja napauta sitten **Kutsu**.
 
-Ylläpitäjillä on merkintä **Ylläpitäjä**, ja heidät luetellaan ensin. Jos toiminto epäonnistuu, tarkista yhteytesi ja yritä uudelleen.
+Ylläpitäjillä on merkintä **Ylläpitäjä**, ja heidät luetellaan ensin. Jos toiminto epäonnistuu, tarkista yhteytesi ja yritä uudelleen. Kun aloitat jonkun kanssa toisen keskustelun valinnalla **Aloita uusi keskustelu**, olette molemmat sen ylläpitäjiä.
 
 Jos keskustelu vielä synkronoituu tai ryhmän viimeisin muutos ei ole saavuttanut kaikkia sen releitä, White Noise varoittaa sinua, ennen kuin muutat ryhmää tai kutsut ihmisiä. Ilmoituksessa lukee **Tämä keskustelu voi olla vanhentunut** tai **Ryhmän viimeisintä muutosta ei toimitettu**. Napauta **Odota** ja yritä myöhemmin uudelleen. Jos napautat **Jatka silti**, muutos voi jakaa ryhmän kahtia tai osa jäsenistä ei välttämättä pysty seuraamaan ryhmän muutoksia.
 
 ## Näytä ryhmän releet
 
 Avaa keskustelun tiedoissa **Releet**, niin näet palvelimet, joita tämä keskustelu käyttää. Luetteloa ei voi muokata. Tilisi relelistan muuttaminen ei muuta olemassa olevan ryhmän reititystä.
+
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Ryhmän releet -luettelo, jossa näkyvät kuvitteellisen Acorn Council -ryhmän vain luku -tilassa olevat releet." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Kuvitteellisen Acorn Council -ryhmän vain luku -tilassa oleva Releet-näkymä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Tarkista ryhmän ilmiannot
 
@@ -56,6 +66,8 @@ Aktiiviset ryhmän ylläpitäjät voivat avata **Moderointi**-näkymän ryhmän 
 > Poisto vaikuttaa jäseniin, jotka käyttävät yhteensopivia sovelluksia. Vanhemmat sovellukset voivat säilyttää viestin, ja tallennetut kopiot jäävät hallintasi ulkopuolelle.
 
 Napauta **Yritä uudelleen**, jos luettelon lataus epäonnistuu, tai **Lataa lisää** nähdäksesi lisää ilmiantoja. **Tallennettu. Toimituksen vahvistusta odotetaan.** tarkoittaa, että toiminto odottaa yhä vahvistusta.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Ryhmän moderointi -näkymä, jossa näkyy Ei tarkistettavia ilmiantoja." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderointi ryhmän ylläpitäjille, kun odottavia ilmiantoja ei ole. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Ilmoitukset ja katoavat viestit
 
@@ -67,11 +79,13 @@ Napauta **Ilmoitukset**. Valitse kohdassa **Ilmoita minulle** vaihtoehto **Kaikk
 2. Valitse esiasetus tai **Mukautettu** ja napauta **Tallenna**.
 3. Vahvista napauttamalla **Aseta ajastin**.
 
+Muut kuin ylläpitäjät näkevät nykyisen ajastimen vain luku -tilassa lukon ja tekstin **Vain ylläpitäjät voivat muuttaa tätä.** kanssa.
+
 ## Poistu ryhmästä tai poista ryhmä
 
 > Poistumisen jälkeen et saa enää uusia viestejä. Historia säilyy tällä laitteella, kunnes poistat sen.
 
-- **Poistu:** napauta Ryhmän tiedoissa **Poistu ryhmästä** ja vahvista sitten **Poistu**-valinnalla kohdassa **Poistutaanko tästä ryhmästä?** Jos olet ainoa ylläpitäjä, poistuminen estetään, kunnes teet jonkin toisen jäsenen ylläpitäjäksi. Jos poistuminen on jo jumissa tästä syystä, napauta **Peru poistuminen**. Keskustelulistassa voit myös valita **Poistu keskustelusta**. Rivillä näkyy silloin **Poistuit keskustelusta** tai **Poistettu keskustelusta**, jos joku poisti sinut. Löydät nämä keskustelut **Suodata**-toiminnolla.
+- **Poistu:** napauta Ryhmän tiedoissa **Poistu ryhmästä** ja vahvista sitten **Poistu**-valinnalla kohdassa **Poistutaanko tästä ryhmästä?** Jos olet ainoa ylläpitäjä, poistuminen estetään, kunnes teet jonkin toisen jäsenen ylläpitäjäksi. Jos poistuminen on jo jumissa tästä syystä, napauta **Peru poistuminen**. Jos olet ainoa jäljellä oleva jäsen, Ryhmän tiedot ehdottaa ensin **Lopeta ryhmä** ja sitten **Poista paikallinen kopio**, tai **Arkistoi**, jos et voi lopettaa ryhmää. Keskustelulistassa voit myös valita **Poistu keskustelusta**. Rivillä näkyy silloin **Poistuit keskustelusta** tai **Poistettu keskustelusta**, jos joku poisti sinut. Löydät nämä keskustelut **Suodata**-toiminnolla.
 - **Arkistoi:** napauta **Arkistoi**. Se piilottaa keskustelun pääluettelostasi, eikä siitä ilmoiteta kenellekään.
 
 > Poistaminen poistaa keskustelun ja sen viestit pysyvästi tältä laitteelta. Uudelleen kirjautuminen ei palauta niitä.
@@ -80,7 +94,52 @@ Napauta **Ilmoitukset**. Valitse kohdassa **Ilmoita minulle** vaihtoehto **Kaikk
 
 > Ryhmän lopettaminen poistaa kaikki jäsenet ryhmästä pysyvästi. Kukaan ei voi sen jälkeen lähettää viestejä tai tehdä muutoksia.
 
-- **Lopeta (ylläpitäjät):** napauta **Lopeta ryhmä** ja vahvista. Käsittelyn aikana näkyy **Päätetään ryhmää…** ja sen jälkeen **Ryhmä päättyi**.
+- **Lopeta (ylläpitäjät):** napauta **Lopeta ryhmä** ja vahvista kohdassa **Lopetetaanko tämä ryhmä?** Käsittelyn aikana näkyy **Päätetään ryhmää…** ja sen jälkeen **Ryhmä päättyi**. Keskustelussa näkyy **Lopetit ryhmän**, ja muut jäsenet näkevät, että sinä lopetit sen.
+
+**Lopeta ryhmä** ei ole käytettävissä, kun joillakin jäsenillä on vanhempi White Noise, jolloin näkyy esimerkiksi **2 jäsenen on päivitettävä White Noise ennen kuin voit lopettaa tämän ryhmän.** **Odotetaan:** nimeää heidät. Jos näkyviin tulee **Yhden laitteistasi täytyy päivittää White Noise.**, päivitä ensin White Noise toisella laitteellasi.
+
+## Kvanttiturvallinen salaus
+
+Ryhmän tiedot, ja kahdenkeskisessä keskustelussa Keskustelun tiedot, näyttävät keskustelun salauksen tilan:
+
+- **Kvanttiturvallinen**: keskustelu käyttää kvanttiturvallista salausta tai se on päivitetty siihen.
+- **Perussalaus**: keskustelua ei ole vielä päivitetty. Se päivittyy automaattisesti, kun kaikki päivittävät White Noisen.
+- **Päivitetään kvanttiturvalliseksi…**: keskustelu odottaa päivitetyn keskustelun saapumista.
+- **Päivitetty kvanttiturvalliseen salaukseen**: tämä keskustelu korvattiin päivitetyllä keskustelulla, tai päivitetty keskustelu ei saapunut.
+
+Päivityksen jälkeen aikajanalla näkyy **Tämä keskustelu päivitettiin kvanttiturvalliseen salaukseen**. Vanhempi keskustelu muuttuu vain luku -tilaan: **Tämä keskustelu päivitettiin kvanttiturvalliseen salaukseen. Uudet viestit eivät ole käytössä täällä.** Jos päivitetty keskustelu ei saavu, keskustelussa näkyy **Upgraded chat didn’t arrive** (päivitetty keskustelu ei saapunut), ja tallennettu historiasi pysyy vain luku -tilassa. Piilota ilmoitus napauttamalla **Ohita**.
+
+### Suojausavaimen varoitukset
+
+Kun yhteyshenkilön kvanttiturvallinen avain puuttuu tai on muuttunut, keskustelussa ja yhteyshenkilön profiilissa näkyy **Käyttäjän Nimi kvanttiturvallinen avain puuttuu** tai **Name’s security key changed** (henkilön suojausavain on muuttunut). Muuttunut avain voi tarkoittaa, että jollakulla muulla on hänen avaimensa tai että hän on nollannut laitteensa. Kutsut häneltä tai hänelle on keskeytetty, kunnes vahvistat.
+
+> Vahvista vasta, kun olet varmistanut asian yhteyshenkilöltä jotakin toista luotettavaa kanavaa pitkin.
+
+1. Kysy yhteyshenkilöltä, onko hän nollannut laitteensa tai kadottanut avaimensa.
+2. Napauta **Confirm Without Key** (vahvista ilman avainta) tai **Confirm New Key** (vahvista uusi avain) ja vahvista sitten.
+
+Voit sen sijaan sulkea varoituksen napauttamalla **Ohita**. Jos näkyviin tulee **Couldn’t update key alert** (avainvaroitusta ei voitu päivittää), yritä uudelleen.
+
+## Yhdistetyt laitteet keskustelussa
+
+Kun yhdistät toisen laitteen kohdassa [Asetukset > Laitteet](/docs/settings/ios#devices), se voi liittyä vain keskusteluihin, joissa yhdistetyt laitteet on otettu käyttöön. Ryhmän tiedot näyttää kunkin keskustelun tilan kohdassa **Yhdistetyt laitteet**:
+
+- **Päällä**: jäsenet voivat lisätä muita laitteitaan tähän keskusteluun.
+- **Otetaan käyttöön automaattisesti**: kaikkien sovellukset ovat valmiita, ja yhdistetyt laitteet otetaan pian käyttöön.
+- **Odotetaan sovelluspäivityksiä**: joidenkin jäsenten täytyy päivittää White Noise.
+- **Laitteen on liityttävä uudelleen**: jonkin laitteen on poistuttava keskustelusta ja tultava lisätyksi uudelleen.
+- **Laiteraja saavutettu**: jollakin jäsenellä on liian monta laitetta tässä keskustelussa. Ylimääräisen laitteen poistaminen sallii yhdistettyjen laitteiden käyttöönoton.
+- **Yhdistetyt laitteet eivät ole käytettävissä**: tämä vanhempi keskustelu ei voi käyttää yhdistettyjä laitteita. Aloita uusi keskustelu päivitettyä sovellusta käyttävien yhteyshenkilöiden kanssa, jotta voit käyttää yhdistettyjä laitteitasi siinä.
+
+Jos ongelma on sinun päässäsi, osio kertoo sen, esimerkiksi **Yhden laitteistasi täytyy päivittää White Noise.** Ylläpitäjät näkevät myös, ketkä jäsenet viivästyttävät käyttöönottoa, ja kunkin kohdalla syyn; jos heitä on enemmän kuin kolme, napauta **Odotetaan**.
+
+> Yhdistettyjen laitteiden käyttöönottoa ei voi perua.
+
+Kun tila on **Otetaan käyttöön automaattisesti**, ylläpitäjä voi napauttaa **Ota käyttöön nyt** ja sitten uudelleen **Ota käyttöön nyt** kohdassa **Otetaanko yhdistetyt laitteet käyttöön nyt?** **Linkitetyt laitteet odottavat** tarkoittaa, että muutos on tallennettu mutta sitä ei ole vielä vahvistettu.
+
+Jos haluat nähdä kaikki keskustelut, joihin yhdistetyt laitteesi eivät vielä voi liittyä, avaa **Asetukset > Laitteet > Keskustelut eivät vielä valmiina yhdistetyille laitteille**. **Synkronoimattomat keskustelut** -näkymä ryhmittelee ne syyn mukaan, kuten **Vanhempi keskustelumuoto** tai **20 laitteen raja saavutettu**. Avaa keskustelu napauttamalla sitä. Napauttamalla tietopainiketta näet **Näin monilaitekeskustelut toimivat**.
+
+Kun aiempia viestejä tulee toiselta laitteeltasi, keskustelussa näkyy **Tuodaan aiempia viestejä toiselta laitteeltasi…** ja sen jälkeen erotin, kuten **Yllä olevat viestit tulivat toiselta laitteelta**.
 
 ## Edistyneille: palauta ryhmä
 

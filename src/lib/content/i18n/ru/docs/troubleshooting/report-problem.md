@@ -6,7 +6,7 @@
 
 ## Куда сообщать
 
-На Android откройте **Настройки > Помощь и поддержка > Чат с поддержкой**; он появляется, пока профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В Windows и Linux откройте **Settings > Help & about > Reach out to support**. Любой из этих способов открывает помощь внутри White Noise. Для воспроизводимой ошибки выберите затронутый проект:
+На Android откройте **Настройки > Помощь и поддержка > Написать команде White Noise**. Пункт появляется, когда профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В Windows и Linux откройте **Settings > Help & about > Reach out to support**. Любой из этих способов открывает помощь внутри White Noise. Для воспроизводимой ошибки выберите затронутый проект:
 
 - [Проблемы Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Проблемы iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)

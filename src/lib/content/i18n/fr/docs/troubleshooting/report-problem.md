@@ -6,7 +6,7 @@ Un bon signalement décrit ce qui s’est passé et où, puis le compare à ce q
 
 ## Où signaler
 
-Sur Android, ouvrez **Paramètres > Aide et assistance > Discuter avec l'assistance**, qui apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Paramètres > Contacter l’assistance**. Sous Windows et Linux, ouvrez **Settings > Help & about > Reach out to support**. Chacune de ces options ouvre l’aide dans White Noise. Pour un bug reproductible, choisissez le projet concerné :
+Sur Android, ouvrez **Paramètres > Aide et assistance > Discutez avec l’équipe de White Noise**, qui apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Paramètres > Contacter l’assistance**. Sous Windows et Linux, ouvrez **Settings > Help & about > Reach out to support**. Chacune de ces options ouvre l’aide dans White Noise. Pour un bug reproductible, choisissez le projet concerné :
 
 - [Tickets Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Tickets iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)

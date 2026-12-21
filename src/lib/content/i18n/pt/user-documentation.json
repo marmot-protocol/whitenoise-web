@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "Configurações do iOS",
-        "description": "Encontre uma configuração do White Noise no iPhone e veja o que ela altera."
+        "description": "Encontre as configurações do White Noise no iPhone, vincule seus dispositivos e veja o que cada opção altera."
     },
     "settings/android/diagnostics": {
         "title": "Diagnóstico e logs locais do Android",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "Instalar e configurar o White Noise",
-        "description": "Instale o White Noise no iPhone e crie um perfil."
+        "description": "Instale o White Noise no iPhone, crie um perfil e vincule o iPhone a outro dispositivo seu."
     },
     "get-started/first-message/android": {
         "title": "Enviar uma mensagem",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Grupos",
-        "description": "Crie um grupo, gerencie membros e configurações, saia dele ou exclua-o e recupere um grupo que parou de sincronizar no iPhone."
+        "description": "Crie um grupo, gerencie membros e configurações, verifique a criptografia, saia ou exclua o grupo e recupere um grupo que parou de sincronizar no iPhone."
     },
     "using/messages/android": {
         "title": "Mensagens",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Mensagens",
-        "description": "Envie texto, dite uma mensagem e use emojis personalizados, figurinhas, mensagens de voz e enquetes no iPhone."
+        "description": "Envie mensagens de texto, dite mensagens, reaja, compartilhe perfis, converse com um agente e use emojis personalizados, figurinhas, mensagens de voz e enquetes no iPhone."
     },
     "using/media/android": {
         "title": "Mídia e downloads",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Configurações de privacidade e segurança",
-        "description": "Privacidade no seletor de apps, Bloqueio automático, bloqueio de pessoas, notificações, prévias de links e apagamento dos dados do app no iPhone."
+        "description": "Privacidade no seletor de apps, bloqueio automático, bloqueio de perfis, carregamento de mídia e links, Modo de Isolamento e exclusão de dados do app no iPhone."
     },
     "troubleshooting/access": {
         "title": "Acesso à conta",
@@ -174,6 +174,14 @@
     "compatibility": {
         "title": "Compatibilidade",
         "description": "Consulte os requisitos de cada plataforma e as bases de verificação registradas."
+    },
+    "using/devices/android": {
+        "title": "Dispositivos vinculados",
+        "description": "Vincule um dispositivo à sua conta do White Noise no Android, confira o status da sincronização e remova o dispositivo."
+    },
+    "using/agents/android": {
+        "title": "Conversar com agentes de IA",
+        "description": "Acompanhe, oriente, aprove e interrompa o trabalho de um agente de IA em uma conversa do White Noise para Android."
     },
     "settings/android/translation": {
         "title": "Traduzir mensagens",

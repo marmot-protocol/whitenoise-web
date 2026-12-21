@@ -30,7 +30,9 @@ Wenn **Erwähnungen in stummgeschalteten Chats** eingeschaltet ist, wirst du wei
 
 ## Vorschau auf dem Sperrbildschirm
 
-Unter **Alle Profile auf diesem Gerät** gilt die **Benachrichtigungsvorschau** für jedes Profil. Wähle **Absender und Nachricht**, **Nur Absender** oder **Allgemein**; die Beispielzeile zeigt, was jeder Modus anzeigt. Wähle eine sparsamere Vorschau, wenn andere Personen dein Telefon sehen können.
+Unter **Alle Profile auf diesem Gerät** gilt die **Benachrichtigungsvorschau** für jedes Profil. Wähle **Absender und Nachricht**, **Nur Absender** oder **Allgemein**; die Beispielzeile zeigt, was jeder Modus anzeigt. Wähle eine sparsamere Vorschau, wenn andere Personen dein Telefon sehen können. Eine Erwähnung in einer Vorschau zeigt den Namen der Person oder einen gekürzten npub, wenn der Name unbekannt ist.
+
+Wenn die Verknüpfung dieses iPhones mit einem Profil aufgehoben wird, entfernt White Noise die Benachrichtigungen dieses Profils von diesem iPhone. Benachrichtigungen deiner anderen Profile bleiben erhalten.
 
 Vorschau- und Erwähnungsoptionen bleiben nicht verfügbar, bis **Lokale Benachrichtigungen** eingeschaltet und iOS-Benachrichtigungen erlaubt sind.
 

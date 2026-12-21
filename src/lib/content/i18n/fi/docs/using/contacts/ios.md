@@ -24,6 +24,15 @@ Napauta **Uusi keskustelu** -näkymässä **Kutsu White Noiseen**. Napauta sitte
 
 Ryhmä, jossa aluksi olet vain sinä, tarvitsee nimen. Nimettömissä ryhmissä näytetään sen sijaan jäsenten nimet, ja voit lisätä jäseniä ryhmän luomisen jälkeen.
 
+## Jaa jonkun profiili keskustelussa
+
+**Henkilön valitseminen lähettää hänen profiilinsa heti.** Viestissä on hänen julkinen nimensä ja npub-avaimensa, ei koskaan hänelle antamaasi yksityistä lempinimeä.
+
+1. Napauta keskustelussa viestikentän **+**-painiketta ja napauta sitten **User** (Käyttäjä).
+2. Valitse kohdassa **Henkilöt** joku tai hae nimellä, npub-avaimella tai NIP-05-osoitteella.
+
+Odotettu tulos: White Noise näyttää viestin profiilikorttina, joka avaa profiilin napautettaessa. Muut sovellukset voivat näyttää sen nimenä ja npub-avaimena pelkkänä tekstinä.
+
 ## Auta muita löytämään sinut
 
 Napauta **Asetukset**-näkymän yläreunassa olevaa profiilikorttia, niin **Jaa ja yhdistä** aukeaa. Siellä voit jakaa profiilisi URL-osoitteen tai kuvan tai näyttää QR-koodisi. Katso [Profiilisi iOS:llä](/docs/using/profiles/ios).

@@ -8,12 +8,12 @@ Sua chave pública é segura para compartilhar. Mantenha sua chave privada em se
 
 ## Diagnosticar
 
-1. Confirme a identidade. Compare o `npub` que você digitou com o que aparece no perfil da outra pessoa, usando um canal de confiança. Um único caractere diferente indica outra conta.
+1. Confirme a identidade. Compare o `npub` que você digitou com o que aparece no perfil da outra pessoa, usando um canal de confiança. Um único caractere diferente indica outra conta. No iOS, **This invitation is paused until you confirm.** (este convite está pausado até você confirmar) ou **Inviting this contact is paused until you confirm.** (o convite a este contato está pausado até você confirmar) significa que a chave de segurança resistente à computação quântica do contato está ausente ou mudou. Fale com a pessoa antes de confirmar; veja [Avisos sobre a chave de segurança](/docs/using/groups/ios#security-key-warnings).
 2. Peça ao destinatário que abra o White Noise e fique conectado por alguns minutos. Uma conta precisa publicar os dados criptográficos necessários para que outras pessoas possam convidá-la.
 3. Verifique os relays. Todos em uma conversa precisam de uma forma compartilhada de trocar mensagens. Se um de vocês usa uma lista de relays personalizada, confirme que os dois conseguem acessar pelo menos um relay em comum.
 4. Verifique as listas de convites das duas pessoas antes de iniciar outra conversa. Se o White Noise oferecer uma opção para tentar de novo, use-a. No Android, um convite recebido mostra **Aceitar** e **Recusar**, ou **Convite pendente**. Se mostrar **Não foi possível verificar o convite**, toque em **Tentar novamente**. Começar de novo pode criar uma conversa duplicada.
 5. Para um agente, adicione a chave pública do agente em Nova mensagem. Envie uma mensagem de teste curta da conta que você autorizou durante a configuração. Se o agente continuar em silêncio, confirme que o conector está em execução e que sua conta está na lista de remetentes permitidos dele.
-6. Em grupos com 150 ou mais membros, o Android avisa que convites adicionais podem não ser entregues de forma confiável. Confira se o novo membro vê o grupo antes de contar com a entrega do convite.
+6. Em grupos de 1.000 participantes ou mais, o Android avisa que os novos convites podem falhar. Confira se o novo participante vê o grupo antes de contar com a entrada dele.
 7. Se você foi removido de um grupo, peça a um administrador que adicione você de novo. As mensagens enviadas enquanto você estava fora continuam fora do seu alcance.
 
 ## Resultado esperado

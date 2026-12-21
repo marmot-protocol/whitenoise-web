@@ -7,7 +7,16 @@ White Noisessa Androidille on kaksi valinnaista jakamiskytkintä, ja molemmat ko
 1. Avaa **Asetukset > Yksityisyys ja suojaus**.
 2. Napauta **Diagnostiikka ja parannukset**. Rivin arvona näkyy Päällä, Käyttö, Lokit tai Pois. Näkymän alussa ovat **Jaa käyttötiedot ja telemetria** ja **Jaa ryhmien diagnostiikkalokit**, ja niiden jälkeen **Audit-lokien toimitus** ja **Tallennetut diagnostiikkalokit**.
 
-Jos näkymässä lukee **Asetuksia ei voitu ladata tai tallentaa**, napauta **Yritä uudelleen**. Jos siinä lukee **Käyttötietojen jakaminen sisältää nyt ominaisuuksien käytön. Tarkista ja valitse uudelleen.**, tarkista ilmoitus ja valitse uudelleen.
+Jos näet ilmoituksen **Asetuksia ei voitu ladata tai tallentaa.**, napauta **Yritä uudelleen**. Jos näet ilmoituksen **Käyttötietojen jakaminen sisältää nyt ominaisuuksien käytön. Tarkista ja valitse uudelleen.**, lue kuvaus ja tee valinta uudelleen.
+
+## Milloin White Noise kysyy ensimmäisen kerran
+
+Uudella asennuksella White Noise tallentaa diagnostiikkalokeja vain tälle laitteelle ja pitää lähetyksen pois käytöstä. Kun sinulla on keskustelu tai olet käyttänyt sovellusta noin viisi minuuttia, keskusteluluettelossa näkyy **Auta meitä korjaamaan virheet nopeammin**.
+
+- **Tarkista ja jaa** avaa näkymän **Auta parantamaan White Noisea**, jossa on valinnat **Jaa käyttötiedot** ja **Jaa diagnostiikkalokit**. Kummankin alla on **Tiedot**, josta näet, mitä jaetaan. **Jaa diagnostiikkalokit** voi myös lähettää laitteella jo olevat soveltuvat lokit. Kumpikin kytkin vaikuttaa heti ilman erillistä vahvistusikkunaa.
+- **Ei kiitos** jättää molemmat pois käytöstä ja poistaa käyttöönoton jälkeen tallennetut lokit.
+
+Jos suljet näkymän jakamatta tietoja tai jätät vastaamatta 24 tunniksi, lokien tallennus päättyy ja nämä lokit poistetaan. Käyttötietoja kerätään vasta, kun otat niiden jakamisen käyttöön.
 
 ## Jaa käyttötiedot ja telemetria
 
@@ -37,7 +46,7 @@ White Noisen palvelimet poistavat ryhmien diagnostiikkalokit 30 päivän, teleme
 | Ei määritetty, Ei saatavilla tässä versiossa | Jakaminen on poistettu käytöstä tässä koontiversiossa. |
 | Määritys hylättiin | Määritys evättiin. |
 | Ei ladattu | Tilaa ei ole vielä ladattu. |
-| Asetuksia ei voitu ladata tai tallentaa | Napauta **Yritä uudelleen**. |
+| Asetuksia ei voitu ladata tai tallentaa. | Napauta **Yritä uudelleen**. |
 
 ## Audit-lokien toimitus
 
@@ -79,4 +88,4 @@ Ota **Kehittäjätila** käyttöön kohdassa **Asetukset > Ohjeet ja tuki > Kehi
 
 ## Ilmoita ongelmasta
 
-**Asetukset > Ohjeet ja tuki > Ohje > Ilmoita virheestä** avaa tarkistusnäkymän, jossa kerrotaan, ettei mitään liitetä mukaan, ja avaa sitten tyhjän julkisen GitHub-lomakkeen. Kaikki, mitä sinne lisäät, tulee julkiseksi, joten jos liität lokeja, vie ne ensin ja poista kaikki, minkä haluat pitää yksityisenä. Voit myös käyttää kohtaa **Keskustele tuen kanssa**. Katso [Ilmoita ongelmasta](/docs/troubleshooting/report-problem).
+**Asetukset > Ohjeet ja tuki > Ohje > Ilmoita virheestä** avaa tarkistusnäkymän, joka kertoo, ettei mukaan ole liitetty mitään. Sitten avautuu tyhjä julkinen GitHub-lomake. Kaikki lomakkeelle lisäämäsi on julkista. Jos liität lokeja, vie ne ensin ja poista tiedot, jotka haluat pitää yksityisinä. Voit myös napauttaa **Keskustele White Noisen tiimin kanssa** kohdassa **Ohjeet ja tuki** ja sitten **Aloita keskustelu** näkymässä **White Noisen tuki**. Rivi näkyy vain, kun profiili on aktiivinen. Profiili tarvitsee ensin julkaistun saapuvien viestien releen. Katso [Ilmoita ongelmasta](/docs/troubleshooting/report-problem).

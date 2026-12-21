@@ -4,7 +4,7 @@ Tällä sivulla aloitat keskusteluja ja lähetät viestejä sekä käsittelet mi
 
 ## Aloita keskustelu
 
-<figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Uusi viesti -näkymä, jossa Nimi tai npub on korostettu Uusi ryhmä, Yhdistä QR-koodilla, Kutsu ystävä ja Puhu agentillesi -toimintojen yläpuolella." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Hae kentässä Nimi tai npub tai aloita ryhmä, yhdistä QR-koodilla, kutsu ystävä tai puhu agentillesi. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Uusi viesti -näkymä, jossa Nimi tai npub on korostettu Uusi ryhmä, Yhdistä QR-koodilla, Kutsu ystävä ja Keskustele agenttisi kanssa -toimintojen yläpuolella." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Hae kentässä Nimi tai npub tai aloita ryhmä, yhdistä QR-koodilla, kutsu ystävä tai keskustele agenttisi kanssa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 1. Napauta **Uusi viesti** avataksesi näkymän, jossa valitset, kenelle haluat puhua.
 2. Hae kentässä **Nimi tai npub**, joka hyväksyy npubin, profiililinkin tai heksadesimaalisen julkisen avaimen, tai napauta **Yhdistä QR-koodilla** skannataksesi jonkun koodin.
@@ -18,7 +18,7 @@ Jos henkilö on uusi White Noisessa, napauta **Kutsu ystävä** ja jaa kutsu, jo
 2. Pitkää viestiä varten napauta **Laajenna viestikenttä** tai vedä viestikenttää muuttaaksesi sen kokoa, ja napauta **Pienennä viestikenttä** pienentääksesi sen takaisin.
 3. Ryhmissä voit mainita jonkun valitsemalla hänet mainintavalitsimesta, jossa jokainen kohta on muotoa **Mainitse** *nimi*.
 
-Jos haluat lisätä jotakin muuta kuin tekstiä, napauta **Lisää liite**. Valikossa on **Kamera**, **Kuvat ja videot**, **Tiedostot**, **Sijainti**, **Yhteystieto**, **Laitteen yhteystieto** ja **Luo kysely**. Mediasta katso [Media ja lataukset](/docs/using/media/android). Sijainti- ja yhteystietokohteet jakavat nämä tiedot kaikille keskustelun jäsenille, joten tarkista ne ennen lähettämistä. **Sijainti** lähettää kartalle asetetun kohdan kerran karttalinkkinä. Merkki on aluksi nykyisen sijaintisi kohdalla, ja voit siirtää sitä ennen lähettämistä. Sen jälkeen jakaminen päättyy.
+Jos haluat lisätä jotakin muuta kuin tekstiä, napauta **Lisää liite**. Valikossa on **Kamera**, **Kuvat ja videot**, **Tiedostot**, **Hae GIFejä**, **Ääniviesti**, **Sanele tekstiä**, **Sijainti**, **Yhteystieto**, **Laitteen yhteystieto** ja **Luo kysely**. Mediasta katso [Media ja lataukset](/docs/using/media/android). Sijainti- ja yhteystietokohteet jakavat nämä tiedot kaikille keskustelun jäsenille, joten tarkista ne ennen lähettämistä. **Sijainti** lähettää kartalle asetetun kohdan kerran karttalinkkinä. Merkki on aluksi nykyisen sijaintisi kohdalla, ja voit siirtää sitä ennen lähettämistä. Sen jälkeen jakaminen päättyy.
 
 **Sanele tekstiä** muuttaa puheesi tekstiksi, jonka voit tarkistaa ja sitten joko liittää painikkeella **Liitä** tai lähettää painikkeella **Lähetä**. Keskusteluun menee vain teksti, ja valitsemasi puhepalvelu käsittelee äänen. Jos haluat lähettää ääntä, pidä sen sijaan painettuna äänisäädintä, kuten kohdassa Media ja lataukset kuvataan. Palveluntarjoajan määrityksistä ja sanelun asetuksista katso [Sanele tekstiä](/docs/settings/android/dictation).
 
@@ -78,9 +78,9 @@ Ensimmäisellä käännöskerralla White Noise varoittaa, että Offline Translat
 2. Odota, kun **Käännetään laitteella…** näkyy, ja käännös korvaa sitten alkuperäisen tekstin.
 3. Napauta **Käännä** uudelleen palataksesi alkuperäiseen.
 
-Jos Offline Translator puuttuu, viesti kehottaa asentamaan sen. Käytä **Asenna Zapstoresta** tai **Asenna GitHubista**. Kohdekieltä, **Käännä viestit automaattisesti** -asetusta ja keskustelukohtaisia valintoja **Käytä yleistä asetusta**, **Päällä** ja **Pois** koskevat tiedot löytyvät Asetukset-oppaan kohdasta [Käännä viestejä](/docs/settings/android/translation).
+Jos Offline Translator puuttuu, viesti kehottaa asentamaan sen; avaa **Asetukset > Ääni ja kieli > Käännä** ja napauta **Asenna Offline Translator**. Kohdekieltä, **Käännä viestit automaattisesti** -asetusta ja kohdan **Keskustelun asetukset** keskustelukohtaisia valintoja **Oletus**, **Päällä** ja **Pois** koskevat tiedot löytyvät Asetukset-oppaan kohdasta [Viestien kääntäminen](/docs/settings/android/translation).
 
-Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto viestikenttään. **Lähetetään**-rivi näyttää käännöksen sitä valmisteltaessa, ja paikkamerkki on ”Käännös näkyy tässä”. Mitään ei lähetetä, ennen kuin käännös on valmis, ja **Lähetä** toimittaa käännöksen. Käännös on pois päältä sanelun aikana. Jos sovellus ei tunnista kieltä, kirjoita hieman lisää.
+Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto viestikenttään. **Lähetetään**-rivi näyttää käännöksen sitä valmisteltaessa, ja paikkamerkki on ”Käännös näkyy tässä”. Mitään ei lähetetä, ennen kuin käännös on valmis, ja **Lähetä** toimittaa käännöksen. Jos sanelet, kun **Käännä** on käytössä, saneltu teksti käännetään sanelun päätyttyä. Jos sovellus ei tunnista kieltä, kirjoita hieman lisää.
 
 ## Luo kysely ja äänestä siinä
 
@@ -92,7 +92,7 @@ Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto
 4. Valitse kohdassa **Kysely sulkeutuu** **Ei määräaikaa**, esiasetus tai **Mukautettu aika**. Mukautettu aika voi olla mitä tahansa 1 sekunnin ja 30 päivän väliltä.
 5. Napauta **Julkaise kysely**.
 
-Napauta kyselyn vaihtoehtoa lähettääksesi äänesi heti. **Yksi valinta** -kyselyssä toisen vaihtoehdon napauttaminen korvaa aiemman valintasi. **Monivalinta**-kyselyssä vaihtoehdon napauttaminen valitsee tai poistaa sen valinnan, mutta et voi poistaa viimeistä jäljellä olevaa valintaasi. Napauta **Näytä äänet** nähdäksesi, kuka valitsi minkäkin vaihtoehdon. Suljettu kysely ei enää ota vastaan ääniä.
+Äänestät heti napauttamalla kyselyn vaihtoehtoa. **Yksi valinta** -kyselyssä toisen vaihtoehdon napauttaminen korvaa aiemman valintasi. **Monivalinta**-kyselyssä voit valita vaihtoehtoja ja poistaa valintoja napauttamalla niitä. Voit perua kaikki valintasi kummassakin kyselytyypissä napauttamalla **Peru ääni**. Napauta **Näytä äänet** nähdäksesi, ketkä valitsivat kunkin vaihtoehdon. Suljettu kysely ei enää vastaanota ääniä.
 
 ## Toimi viestin kanssa
 
@@ -115,7 +115,7 @@ Kosketa joitakin painikkeita ja rivejä pitkään, kuten viestikentän pikatoimi
 
 ### Pitkät viestit
 
-Pitkissä viesteissä näkyy **Lue lisää**. Napauta sitä näyttääksesi koko viestin keskustelussa. Voit lyhentää sen uudelleen koskettamalla viestiä pitkään ja napauttamalla **Näytä vähemmän**. Keskustelun tiedoissa **Tiivistä pitkät viestit** -kytkin (”Näytä pitkistä viesteistä esikatselu tässä keskustelussa.”) ohjaa tätä keskustelukohtaisesti. Se on oletuksena päällä.
+Pitkissä viesteissä näkyy **Lue lisää**. Napauta sitä näyttääksesi koko viestin keskustelussa. Voit lyhentää sen uudelleen koskettamalla viestiä pitkään ja napauttamalla **Näytä vähemmän**. Keskustelun tiedoissa **Keskustelun asetukset > Tiivistä pitkät viestit** (”Näytä pitkistä viesteistä esikatselu tässä keskustelussa.”) ohjaa tätä keskustelukohtaisesti noudattaen oletuksena profiilisi kohtaa **Keskustelujen oletukset** ja laitteen asetusta (oletuksena päällä).
 
 ### Nostr-linkit
 
@@ -128,6 +128,8 @@ Jos kortissa näkyy **Tapahtumaa ei löytynyt**, **Tätä tapahtumaa ei voitu va
 ### Reagoi viestiin
 
 Kosketa viestiä pitkään ja napauta reaktiota. Muita varten napauta **Avaa emojivalitsin** ja käytä **Hae emojia**. **Muokkaa reaktioita** muuttaa pikareaktioitasi: napauta emojia korvataksesi sen tai käytä **Lisää reaktio**. Nähdäksesi, kuka reagoi, avaa **Reaktiot**, suodata valinnalla **Kaikki** ja napauta **Poista napauttamalla** oman reaktiosi vieressä.
+
+Valitse kohdasta **Muokkaa reaktioita** yksi pikareaktioistasi asetukseen **Kaksoisnapautuksen reaktio**. Lähetä se kaksoisnapauttamalla toisen henkilön viestin tekstiä. Voit poistaa pikatoiminnon käytöstä valitsemalla **Pois**.
 
 ### Muokkaa viestiä
 
@@ -163,7 +165,7 @@ Sovellus hakee vanhemmista viesteistä sekä jo ladatuista. Sen aikana näet **H
 
 ### Hae kaikista keskusteluista
 
-Napauta keskustelulistassa hakukenttää (**Hae keskusteluista**). Käytä **Suodattimet** rajataksesi tuloksia ja **Tyhjennä kaikki** nollataksesi ne. Suodatinryhmät ovat **Keskustelut**, **Lähettäjät**, **Päivämäärä**, **Sisältö**, **Kansiot** ja **Keskustelun tyyppi** (**Kahdenkeskiset keskustelut** tai **Ryhmät**).
+Napauta keskusteluluettelon hakukenttää (**Hae keskusteluista**). Jos haluat sanella haun, napauta mikrofonia kentän ollessa tyhjä. Rajaa tuloksia kohdassa **Suodattimet** ja nollaa rajaukset valitsemalla **Tyhjennä kaikki**. Suodatinluokat ovat **Keskustelut**, **Lähettäjät**, **Päivämäärä**, **Sisältö**, **Kansiot** ja **Keskustelun tyyppi** (**Kahdenkeskiset keskustelut** tai **Ryhmät**).
 
 - **Päivämäärä**: **Viimeiset 7 päivää**, **Viimeiset 30 päivää** tai **Mukautettu aikaväli**. Loppupäivän on oltava alkupäivä tai sen jälkeen.
 - **Sisältö**: **Teksti**, **Linkit**, **Kuvat ja videot**, **Ääniviestit ja ääni**, **Tiedostot ja dokumentit** tai **Mikä tahansa liite**.

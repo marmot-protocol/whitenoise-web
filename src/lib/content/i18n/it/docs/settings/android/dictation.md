@@ -8,13 +8,13 @@ Per usare la dettatura, installa prima un servizio vocale.
 2. Dopo l'installazione, aprilo e segui i suoi passaggi di configurazione, compreso l'eventuale download del modello.
 3. Poi torna in White Noise, apri **Impostazioni > Voce e lingua > Dettatura** e scegli un servizio sotto **Servizio vocale**.
 
-I servizi che compaiono dipendono da ciò che è installato sul tuo dispositivo. Se non ne viene trovato nessuno, l'app ti chiede di installarne e abilitarne uno e di completarne la configurazione. Una tastiera può offrire la digitazione vocale con i propri controlli.
+I servizi disponibili dipendono da quelli installati sul dispositivo. Se l’app non ne trova nessuno, ti chiede di installarne e attivarne uno e di completarne la configurazione. Se Offline Speech to Text è installato ma non è pronto, l’app mostra **Apri Offline Speech to Text una volta per completare la configurazione, poi riprova.** Alcune tastiere offrono la dettatura nei propri comandi.
 
 ## Dettare un messaggio
 
 Con Offline Speech to Text, l'audio viene elaborato su questo dispositivo. Il servizio vocale del tuo dispositivo può inviare l'audio al suo fornitore, quindi controlla quale servizio usi prima di dettare testo privato.
 
-In una conversazione, tocca **Detta testo**. Trasforma ciò che dici in testo che puoi rivedere e poi **Incolla** oppure **Invia**, quindi non invia mai una registrazione. Per inviare audio, tieni invece premuto il controllo vocale, come descritto in [Messaggi vocali](/docs/using/media/android#voice-messages).
+In una conversazione, tocca **Detta testo** nel campo del messaggio o in **Aggiungi allegato** se il comando non è nella barra degli strumenti. L’app trasforma ciò che dici in testo, che puoi rivedere e poi **Incolla** o **Invia**. La registrazione non viene inviata. Mentre l’app trascrive la parte precedente, tocca **Detta la parte successiva** per riprendere subito a registrare. La parte già trascritta compare prima. Per inviare l’audio, tieni premuto il pulsante vocale come descritto in [Messaggi vocali](/docs/using/media/android#voice-messages).
 
 ## Controlli della dettatura
 

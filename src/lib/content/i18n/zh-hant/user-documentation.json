@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS 設定",
-        "description": "找出 iPhone 上的 White Noise 設定，並了解它會改變什麼。"
+        "description": "在 iPhone 上找出 White Noise 設定、連結你的裝置，並瞭解每項設定的用途。"
     },
     "settings/android/diagnostics": {
         "title": "Android 診斷和本機記錄",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "安裝並設定 White Noise",
-        "description": "在 iPhone 上安裝 White Noise 並建立個人檔案。"
+        "description": "在 iPhone 上安裝 White Noise，建立個人檔案，並將 iPhone 連結到你的另一部裝置。"
     },
     "get-started/first-message/android": {
         "title": "傳送訊息",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "群組",
-        "description": "在 iPhone 上建立群組、管理成員和設定、離開或刪除群組，並復原停止同步的群組。"
+        "description": "在 iPhone 上建立群組、管理成員和設定、查看加密狀態、離開或刪除群組，以及復原停止同步的群組。"
     },
     "using/messages/android": {
         "title": "訊息",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "訊息",
-        "description": "在 iPhone 上傳送文字、聽寫訊息，並使用自訂表情符號、貼圖、語音訊息和投票。"
+        "description": "在 iPhone 上傳送文字、聽寫訊息、給予表情回應、分享個人檔案、與代理程式聊天，並使用自訂表情符號、貼圖、語音訊息和投票。"
     },
     "using/media/android": {
         "title": "媒體與下載",
@@ -101,7 +101,15 @@
     },
     "using/privacy/ios": {
         "title": "隱私與安全設定",
-        "description": "iPhone 上的應用程式切換器隱私、自動鎖定、封鎖、通知、連結預覽和清除應用程式資料。"
+        "description": "瞭解 iPhone 上的 App 切換器隱私、自動鎖定、封鎖、媒體和連結載入、封閉模式和清除 App 資料。"
+    },
+    "using/devices/android": {
+        "title": "已連結裝置",
+        "description": "在 Android 上將另一部裝置連結到 White Noise 帳號、查看同步狀態，以及移除裝置。"
+    },
+    "using/agents/android": {
+        "title": "與 AI 代理聊天",
+        "description": "在 Android 的 White Noise 聊天中查看和引導 AI 代理的工作，以及核准或停止工作。"
     },
     "troubleshooting/access": {
         "title": "帳號存取",

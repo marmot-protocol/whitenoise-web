@@ -6,7 +6,7 @@ Puedes iniciar un chat directo desde **Nuevo mensaje** con la dirección de Nost
 
 ## Inicia un chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra de herramientas de Chats con el botón Nuevo mensaje en la parte superior derecha." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">En Chats, usa el botón Nuevo mensaje de la parte superior derecha. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Pantalla Chats con el botón de perfil, filtro, búsqueda, el botón Nuevo mensaje y el grupo ficticio Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">En Chats, usa el botón Nuevo mensaje de la parte superior derecha. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 1. En **Chats**, toca **Nuevo mensaje** para abrir la pantalla **Nuevo chat**.
 2. Introduce la dirección de Nostr o el npub de la persona, o toca **Escanear código QR** para escanear el código de su perfil.
@@ -15,6 +15,8 @@ Puedes iniciar un chat directo desde **Nuevo mensaje** con la dirección de Nost
 Si ya tienes un chat con esa persona, White Noise te pide que elijas una conversación existente o que toques **Iniciar nueva conversación**. Si la búsqueda no encuentra ningún perfil, confirma la dirección con la persona. Si falla la búsqueda o la creación del chat, revisa tu conexión y toca **Reintentar**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Pantalla Nuevo chat con Nuevo grupo, Escanear código QR y un campo de búsqueda de nombre o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Busca por nombre o npub en la parte inferior, o elige Escanear código QR. Este ejemplo no tiene contactos existentes. Selecciona la imagen para ampliarla.</figcaption></figure>
+
+En iPad, la lista de chats y el chat abierto pueden mostrarse uno al lado del otro. Hasta que elijas un chat, el lado derecho muestra **Selecciona un chat**.
 
 ## Envía tu primer mensaje
 

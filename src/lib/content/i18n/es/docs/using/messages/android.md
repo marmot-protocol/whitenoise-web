@@ -18,7 +18,7 @@ Si la persona es nueva en White Noise, toca **Invitar a un amigo** y comparte la
 2. Para un mensaje largo, toca **Expandir el campo de mensaje** o arrastra el campo para cambiar su tamaño, y toca **Contraer el campo de mensaje** para hacerlo pequeño de nuevo.
 3. En los grupos, menciona a alguien eligiéndolo en el selector de menciones, donde cada entrada dice **Mencionar a** *nombre*.
 
-Para añadir algo distinto de texto, toca **Añadir adjunto**. El menú ofrece **Cámara**, **Fotos y vídeos**, **Archivos**, **Ubicación**, **Contacto**, **Contacto del dispositivo** y **Crear encuesta**. Para el contenido multimedia, consulta [Contenido multimedia y descargas](/docs/using/media/android). Los elementos de ubicación y de contacto comparten esos datos con todos los del chat, así que revísalos antes de enviar. **Ubicación** envía una sola vez el punto marcado en el mapa, como un enlace de mapa. El marcador empieza en tu ubicación actual y puedes moverlo antes de enviar. Después, se deja de compartir.
+Para añadir algo distinto de texto, toca **Añadir adjunto**. El menú ofrece **Cámara**, **Fotos y vídeos**, **Archivos**, **Buscar GIF**, **Nota de voz**, **Dictar texto**, **Ubicación**, **Contacto**, **Contacto del dispositivo** y **Crear encuesta**. Para el contenido multimedia, consulta [Contenido multimedia y descargas](/docs/using/media/android). Los elementos de ubicación y de contacto comparten esos datos con todos los del chat, así que revísalos antes de enviar. **Ubicación** envía una sola vez el punto marcado en el mapa, como un enlace de mapa. El marcador empieza en tu ubicación actual y puedes moverlo antes de enviar. Después, se deja de compartir.
 
 **Dictar texto** convierte tu voz en texto que puedes revisar y luego **Pegar** o **Enviar mensaje**. Solo el texto llega al chat, y el servicio de voz que elijas se encarga del audio. Para enviar audio, mantén pulsado el control de voz, como se describe en Contenido multimedia y descargas. Consulta [Dictar texto](/docs/settings/android/dictation) para configurar el proveedor y ver las opciones de dictado.
 
@@ -78,9 +78,9 @@ La primera vez que traduces, White Noise te avisa de que Offline Translator pued
 2. Espera mientras se muestra **Traduciendo en el dispositivo…**, y la traducción reemplaza entonces el texto original.
 3. Toca **Traducir** de nuevo para volver al original.
 
-Si falta Offline Translator, el mensaje indica que debes instalarlo. Usa **Instalar desde Zapstore** o **Instalar desde GitHub**. Para el idioma de destino, **Traducir mensajes automáticamente** y las opciones por chat **Usar ajuste global**, **Activado** y **Desactivado**, consulta [Traducir mensajes](/docs/settings/android/translation) en la guía de Configuración.
+Si falta Offline Translator, el mensaje indica que debes instalarlo; abre **Configuración > Voz e idioma > Traducir** y toca **Instalar Offline Translator**. Para el idioma de destino, **Traducir mensajes automáticamente** y las opciones por chat **Predeterminado**, **Activado** y **Desactivado** en **Configuración del chat**, consulta [Traducir mensajes](/docs/settings/android/translation) en la guía de Configuración.
 
-Para traducir lo que escribes, añade el acceso directo **Traducir** al campo de mensaje. Una línea **Se enviará** muestra la traducción mientras se prepara, y el texto de marcador dice «Aquí aparece la traducción». No se envía nada hasta que la traducción esté lista, y **Enviar mensaje** entrega la traducción. La traducción está desactivada mientras dictas. Si la app no puede detectar el idioma, escribe un poco más.
+Para traducir lo que escribes, añade el acceso directo **Traducir** al campo de mensaje. Una línea **Se enviará** muestra la traducción mientras se prepara, y el texto de marcador dice «Aquí aparece la traducción». No se envía nada hasta que la traducción esté lista, y **Enviar mensaje** entrega la traducción. Si dictas mientras **Traducir** está activado, el texto dictado se traduce cuando termina el dictado. Si la app no puede detectar el idioma, escribe un poco más.
 
 ## Crear una encuesta y votar en ella
 
@@ -92,7 +92,7 @@ Para traducir lo que escribes, añade el acceso directo **Traducir** al campo de
 4. En **La encuesta termina**, elige **Sin fecha límite**, un ajuste predefinido o **Tiempo personalizado**. Un tiempo personalizado puede ir de 1 segundo a 30 días.
 5. Toca **Publicar encuesta**.
 
-Toca una opción de la encuesta para enviar tu voto de inmediato. En una encuesta de **Una sola opción**, tocar otra opción reemplaza tu elección anterior. En una encuesta de **Varias opciones**, tocar una opción la selecciona o la deselecciona, pero no puedes quitar tu última elección restante. Toca **Ver votos** para ver quién eligió cada opción. Una encuesta cerrada ya no acepta votos.
+Toca una opción de la encuesta para enviar tu voto de inmediato. En una encuesta de **Una sola opción**, tocar otra opción sustituye la anterior. En una encuesta de **Varias opciones**, toca las opciones para seleccionarlas o desmarcarlas. Para quitar todas tus selecciones en cualquier tipo de encuesta, toca **Retirar voto**. Toca **Ver votos** para ver quién eligió cada opción. Una encuesta cerrada ya no acepta votos.
 
 ## Actuar sobre un mensaje
 
@@ -115,7 +115,7 @@ Mantén pulsados algunos botones y filas, como los accesos directos del campo de
 
 ### Mensajes largos
 
-Los mensajes largos muestran **Leer más**. Tócalo para mostrar el mensaje completo en el chat. Para acortarlo de nuevo, mantén pulsado el mensaje y toca **Mostrar menos**. En los detalles del chat, el interruptor **Contraer mensajes largos** («Muestra una vista previa de los mensajes largos en este chat.») controla esto por chat. Está activado de forma predeterminada.
+Los mensajes largos muestran **Leer más**. Tócalo para mostrar el mensaje completo en el chat. Para acortarlo de nuevo, mantén pulsado el mensaje y toca **Mostrar menos**. En los detalles del chat, **Configuración del chat > Contraer mensajes largos** («Muestra una vista previa de los mensajes largos en este chat.») controla esto por chat y toma de forma predeterminada los **Valores predeterminados de chats** de tu perfil y el ajuste del dispositivo (activado de forma predeterminada).
 
 ### Enlaces de Nostr
 
@@ -127,7 +127,9 @@ Si una tarjeta muestra **Evento no encontrado**, **No se pudo verificar este eve
 
 ### Reaccionar a un mensaje
 
-Mantén pulsado un mensaje y toca una reacción. Para otras, toca **Abrir selector de emojis** y usa **Buscar emojis**. **Configurar reacciones** cambia tus reacciones rápidas: toca un emoji para reemplazarlo, o usa **Añadir una reacción**. Para ver quién reaccionó, abre **Reacciones**, filtra con **Todo** y toca **Toca para quitar** junto a tu propia reacción.
+Mantén pulsado un mensaje y toca una reacción. Para ver otras, toca **Abrir selector de emojis** y usa **Buscar emojis**. En **Configurar reacciones** puedes cambiar las reacciones rápidas. Toca un emoji para sustituirlo o usa **Añadir una reacción**. Para ver quién reaccionó, abre **Reacciones**, filtra con **Todos** y toca **Toca para quitar** junto a tu propia reacción.
+
+En **Configurar reacciones**, elige una de tus reacciones rápidas en **Reacción al tocar dos veces**. Toca dos veces el texto de un mensaje de otra persona para enviar esa reacción. Elige **Desactivado** para desactivar el atajo.
 
 ### Editar un mensaje
 
@@ -163,7 +165,7 @@ La app busca tanto en mensajes más antiguos como en los ya cargados. Mientras l
 
 ### Buscar en todos los chats
 
-En la lista de chats, toca el campo de búsqueda (**Buscar chats**). Usa **Filtros** para acotar los resultados y **Borrar todo** para restablecerlos. Los grupos de filtros son **Conversaciones**, **Remitentes**, **Fecha**, **Contenido**, **Carpetas** y **Tipo de chat** (**Chats directos** o **Grupos**).
+En la lista de chats, toca el campo de búsqueda (**Buscar chats**). Para buscar por voz, toca el micrófono mientras el campo esté vacío. Usa **Filtros** para acotar los resultados y **Borrar todo** para restablecerlos. Los filtros se agrupan en **Conversaciones**, **Remitentes**, **Fecha**, **Contenido**, **Carpetas** y **Tipo de chat** (**Chats directos** o **Grupos**).
 
 - **Fecha**: **Últimos 7 días**, **Últimos 30 días** o **Rango personalizado…**. La fecha final debe ser igual o posterior a la fecha inicial.
 - **Contenido**: **Texto**, **Enlaces**, **Imágenes y vídeo**, **Voz y audio**, **Archivos y documentos** o **Cualquier adjunto**.
