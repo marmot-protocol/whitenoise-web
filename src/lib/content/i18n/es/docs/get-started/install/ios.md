@@ -70,7 +70,7 @@ Si los emojis no coinciden, toca **No coinciden**. Los dispositivos no se vincul
 
 Si la vinculación se detiene, la pantalla explica el motivo, por ejemplo cuando tardó demasiado o el otro dispositivo necesita una actualización. Toca **Reintentar** con ambos dispositivos abiertos, o **Cerrar**.
 
-Los chats que admiten la vinculación aparecen a medida que tu otro dispositivo añade este. Los chats anteriores se quedan en tu otro dispositivo hasta que todos sus participantes actualicen White Noise. Después se activan automáticamente. Toca **¿Por qué no están mis chats aquí?** en una lista de chats vacía, o **Más información** en el aviso **¿Faltan chats anteriores?**, para saber más.
+Los chats que admiten la vinculación aparecen a medida que tu otro dispositivo añade este. Los chats anteriores que requieren una actualización permanecen en el otro dispositivo hasta que todos sus participantes actualicen White Noise. Después se activan automáticamente. Toca **¿Por qué no están mis chats aquí?** en una lista de chats vacía, o **Más información** en el aviso **¿Faltan chats anteriores?**, para saber más.
 
 Si prefieres no vincularlo, puedes empezar de cero. White Noise deja entonces de preguntarte por tus inicios de sesión anteriores, y aquí solo aparecen los chats a los que te inviten a partir de ahora. Aún puedes vincular este dispositivo más tarde. Abre **Configuración** → **Dispositivos**, toca **No, empezar de cero** en **Inicios de sesión por revisar** y confirma.
 

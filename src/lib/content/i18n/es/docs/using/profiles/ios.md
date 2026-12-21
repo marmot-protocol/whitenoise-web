@@ -38,7 +38,7 @@ Abre **Configuración**. La fila de gestión de perfiles bajo la tarjeta de perf
 
 Resultado esperado: se cierra tu sesión, y este perfil y sus chats se quedan en este dispositivo. Si hay otros perfiles con la sesión iniciada, elige uno para continuar o toca **Agregar perfil**. Cuando más tarde abras **Iniciar sesión** en la pantalla de bienvenida, este perfil aparece en **Listo para iniciar sesión**. Su botón **Iniciar sesión** sigue requiriendo la llave privada del perfil. Toca **Iniciar sesión con otra cuenta** para usar una llave distinta.
 
-Para borrar también los chats, los archivos multimedia y la llave secreta de este perfil de este dispositivo, activa **Borrar datos locales**, escribe el nombre del perfil en **Nombre del perfil** y toca **Cerrar sesión y eliminar datos**. Sin otros dispositivos vinculados, sales de tus grupos y necesitas invitaciones nuevas para volver a unirte. Si este perfil tiene otros dispositivos vinculados, estos conservan los chats en los que están y terminan de quitar este dispositivo de esos chats. Solo sales de los demás. Salir de tus chats puede tardar hasta un minuto, o unos 30 segundos con dispositivos vinculados, así que mantén White Noise abierto hasta que termine. Si falla parte de la limpieza, **Detalles de la limpieza** enumera lo que se eliminó y lo que puede quedar.
+Para borrar también los chats, los archivos multimedia y la llave secreta de este perfil de este dispositivo, activa **Borrar datos locales**, escribe el nombre del perfil en **Nombre del perfil** y toca **Cerrar sesión y eliminar datos**. Sin otros dispositivos vinculados, sales de tus grupos y necesitas invitaciones nuevas para volver a unirte. Si este perfil tiene otros dispositivos vinculados, estos conservan los chats en los que están y terminan de quitar este dispositivo de esos chats. Solo sales de los demás. Salir de los chats puede tardar hasta un minuto. Tus otros dispositivos vinculados tardan unos 30 segundos en quitar este dispositivo de sus chats. Mantén White Noise abierto hasta que termine la limpieza. Si falla parte de la limpieza, **Detalles de la limpieza** enumera lo que se eliminó y lo que puede quedar.
 
 ## Elimina un perfil
 
@@ -48,7 +48,7 @@ Para borrar también los chats, los archivos multimedia y la llave secreta de es
 2. Abre **Configuración** y toca **Eliminar perfil**.
 3. Lee el resumen de lo que se elimina.
 4. En **Nombre del perfil**, escribe el nombre del perfil exactamente como se muestra.
-5. Toca **Eliminar perfil** y mantén White Noise abierto. Salir de tus chats puede tardar hasta un minuto, o unos 30 segundos cuando tus otros dispositivos vinculados terminan de quitar este.
+5. Toca **Eliminar perfil** y mantén White Noise abierto. Salir de los chats puede tardar hasta un minuto. Tus otros dispositivos vinculados tardan unos 30 segundos en quitar este dispositivo de sus chats.
 
 Resultado esperado: el perfil desaparece de este dispositivo. Si la limpieza está incompleta, **Detalles de la limpieza** muestra lo que puede quedar.
 

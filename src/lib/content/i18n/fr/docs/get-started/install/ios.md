@@ -56,7 +56,7 @@ La configuration peut s’arrêter à quelques endroits :
 
 ## Associer cet iPhone
 
-L’association transfère les discussions sur cet iPhone depuis un appareil sur lequel vous êtes déjà connecté au même profil. Connectez-vous d’abord sur cet iPhone avec la clé privée du profil. Les deux appareils doivent disposer d’une version à jour de White Noise.
+L’association amène sur cet iPhone les discussions d’un appareil sur lequel vous êtes déjà connecté au même profil. Connectez-vous d’abord sur cet iPhone avec la clé privée du profil. Les deux appareils doivent disposer d’une version à jour de White Noise.
 
 Si White Noise constate que ce profil était connecté sur un autre appareil avant celui-ci, la liste des discussions demande une fois, après la configuration, **Déjà connecté sur un autre appareil ?** Touchez **Associer cet iPhone** pour commencer, ou **Pas maintenant** pour passer. Pour l’associer plus tard, ouvrez **Paramètres**, touchez **Appareils**, puis **Associer à un autre appareil**.
 
@@ -70,7 +70,7 @@ Si les emojis ne correspondent pas, touchez **Ils ne correspondent pas**. Les ap
 
 Si l’association s’interrompt, l’écran en explique la raison, par exemple lorsqu’elle a pris trop de temps ou que l’autre appareil doit être mis à jour. Touchez **Réessayer** avec les deux appareils ouverts, ou **Fermer**.
 
-Les discussions prêtes apparaissent à mesure que votre autre appareil ajoute celui-ci. Les discussions plus anciennes restent sur votre autre appareil jusqu’à ce que tout le monde ait mis à jour White Noise, puis s’activent automatiquement. Touchez **Pourquoi mes discussions ne sont-elles pas ici ?** sur une liste de discussions vide, ou **Plus d’infos** sur la bannière **Des discussions anciennes manquent ?**, pour en savoir plus.
+Les discussions prêtes apparaissent à mesure que votre autre appareil ajoute celui-ci. Les discussions plus anciennes qui nécessitent une mise à jour restent sur votre autre appareil jusqu’à ce que tout le monde ait mis à jour White Noise, puis s’activent automatiquement. Touchez **Pourquoi mes discussions ne sont-elles pas ici ?** sur une liste de discussions vide, ou **Plus d’infos** sur la bannière **Des discussions anciennes manquent ?**, pour en savoir plus.
 
 Si vous préférez ne pas associer cet appareil, vous pouvez repartir de zéro. White Noise cesse alors de vous interroger sur vos connexions précédentes, et seules les discussions auxquelles vous êtes invité à partir de maintenant apparaissent ici. Vous pouvez toujours associer cet appareil plus tard. Ouvrez **Paramètres** → **Appareils**, touchez **Non, repartir de zéro** sous **Connexions à examiner**, puis confirmez.
 

@@ -50,7 +50,7 @@ Le nouvel appareil affiche alors **Appareil associé**, et vous pouvez l’y nom
 
 Si les emojis diffèrent, touchez **Ils ne correspondent pas**. Les appareils ne sont pas associés. Si vous ne vous attendiez pas à des emojis différents, quelqu’un d’autre a peut-être votre clé privée.
 
-Si vous n’avez pas lancé de demande, ou si quelqu’un vous a demandé de l’approuver, touchez **Je n’ai pas lancé cette demande** ou **Quelqu’un m’a demandé de le faire**. White Noise arrête l’association et indique que cette connexion n’est pas de vous.
+Si vous n’avez pas lancé de demande, ou si quelqu’un vous a demandé de l’approuver, touchez **Je n’ai pas lancé cette demande** ou **Quelqu’un m’a demandé de le faire**. White Noise arrête l’association et signale cette connexion comme n’étant pas de vous.
 
 Si plusieurs appareils demandent à être associés en même temps, aucun d’eux ne peut l’être. Annulez sur le nouvel appareil et réessayez.
 
@@ -81,14 +81,14 @@ Si un autre de vos appareils retire celui-ci, **Appareil dissocié** apparaît, 
 
 - Si une connexion vient de vous, touchez-la, ou ouvrez son menu d’actions et choisissez **This Was Me — Link Device…** (C’était moi — Associer l’appareil). Poursuivez sur l’appareil à l’origine de cette connexion.
 - **Pas maintenant** la laisse pour plus tard.
-- **Ce n’était pas moi** demande **Indiquer que cette connexion n’est pas de vous ?**. Vos appareils refuseront alors d’associer cette connexion et vous avertiront à son sujet. C’est difficile à annuler : ne l’utilisez que si vous ne vous êtes pas connecté à cet endroit.
-- **Non, repartir de zéro** cesse de demander à propos des connexions précédentes. Ensuite, seules les discussions auxquelles vous êtes invité à partir de ce moment apparaissent sur cet appareil. Vous pouvez toujours l’associer plus tard à l’un de vos autres appareils.
+- **Ce n’était pas moi** demande **Indiquer que cette connexion n’est pas de vous ?**. Vos appareils refuseront alors d’associer cette connexion et vous avertiront à son sujet. C’est difficile à annuler : ne l’utilisez que si vous n’êtes pas à l’origine de cette connexion.
+- **Non, repartir de zéro** cesse de vous interroger sur les connexions précédentes. Ensuite, seules les discussions auxquelles vous êtes invité à partir de ce moment apparaissent sur cet appareil. Vous pouvez toujours l’associer plus tard à l’un de vos autres appareils.
 
-Si **Quelqu’un d’autre a peut-être votre clé privée** apparaît, White Noise a détecté une activité de votre profil qu’il n’a pas pu associer à vos appareils. Toute personne qui possède votre clé privée peut utiliser votre profil. Voir [Identité et clés](/docs/settings/identity).
+Si **Quelqu’un d’autre a peut-être votre clé privée** apparaît, White Noise a détecté une activité de votre profil qu’il n’a pas pu attribuer à vos appareils. Toute personne qui possède votre clé privée peut utiliser votre profil. Voir [Identité et clés](/docs/settings/identity).
 
 ### Résoudre les problèmes d’association
 
-- **Cet appareil n’est plus synchronisé** signifie que cet appareil ne peut plus se mettre à jour avec vos autres appareils. Touchez **Réinitialiser et associer à nouveau**, puis associez-le de nouveau à un autre appareil.
+- **Cet appareil n’est plus synchronisé** signifie que cet appareil ne peut plus se resynchroniser avec vos autres appareils. Touchez **Réinitialiser et associer à nouveau**, puis associez-le de nouveau à un autre appareil.
 - Sous **Device Group Repair** (Réparation du groupe d’appareils), **Reset Device Group** (Réinitialiser le groupe d’appareils) supprime uniquement la copie, sur cet appareil, du groupe d’appareils caché qui relie vos appareils. Cela ne vous déconnecte pas, ne supprime pas de discussions et ne retire pas vos clés. Ensuite, associez de nouveau vos appareils.
 
 ## Apparence
@@ -137,7 +137,7 @@ Le chargement automatique des GIF distants se règle désormais dans **Confident
 
 ## Gérer le stockage
 
-Ouvrez **Paramètres > Data & Storage**, puis touchez **Gérer le stockage** sous **Storage**. Cet écran montre ce que ce profil conserve sur cet appareil sous **Stockage utilisé**. Les autres profils sont comptés séparément.
+Ouvrez **Paramètres > Data & Storage**, puis touchez **Gérer le stockage** sous **Storage** (Stockage). Cet écran montre ce que ce profil conserve sur cet appareil sous **Stockage utilisé**. Les autres profils sont comptés séparément.
 
 - **Conserver les médias** : conservez les pièces jointes **Toujours**, ou pendant **1 an**, **6 mois** ou **30 jours**. Une période plus courte supprime les pièces jointes plus anciennes tout de suite, puis au fil du temps.
 - **Cache** : **Vider le cache** supprime les photos de profil et de groupe téléchargées. Elles se téléchargent de nouveau lorsque vous en avez besoin.
@@ -163,7 +163,7 @@ Voir [Médias](/docs/using/media/ios).
 | Diagnostic et améliorations | Affiche un résumé de votre choix de partage et ouvre les commandes de diagnostic. Voir [Diagnostic iOS](/docs/settings/ios/diagnostics). |
 | Effacer les données de l’app | Sous **Données de l’appareil**, déconnecte tous les profils et supprime toutes les données de White Noise de cet iPhone. |
 
-Chaque ligne de **Media & External Content** propose **Désactivé**, **Contacts** ou **Accepted Chats** (Discussions acceptées). Les contacts sont les personnes que vous suivez et les discussions individuelles acceptées. Dans une invitation en attente, le contenu ne se charge que si vous le touchez. Les quatre lignes sont réglées par défaut sur **Accepted Chats**, ou sur **Désactivé** lorsque le mode Isolement d’iOS est activé. Un choix que vous faites reste en place, que le mode Isolement soit activé ou non. **Reset to Defaults** (Rétablir les valeurs par défaut) apparaît après que vous en avez modifié un. Voir [Mode Isolement](/docs/using/privacy/ios#lockdown-mode).
+Chaque ligne de **Media & External Content** propose **Désactivé**, **Contacts** ou **Accepted Chats** (Discussions acceptées). Les contacts sont les personnes que vous suivez et les discussions individuelles acceptées. Dans une invitation en attente, le contenu ne se charge que si vous le touchez. Les quatre lignes sont réglées par défaut sur **Accepted Chats**, ou sur **Désactivé** lorsque le mode Isolement d’iOS est activé. Un choix que vous faites reste en place, que le mode Isolement soit activé ou non. **Reset to Defaults** (Rétablir les valeurs par défaut) apparaît après que vous avez modifié une ligne. Voir [Mode Isolement](/docs/using/privacy/ios#lockdown-mode).
 
 > **Avertissement :** Effacer les données de l’app est définitif. Cela supprime tous les profils et l’ensemble des discussions, médias, brouillons, clés et réglages locaux de cet iPhone. Pour continuer, vous devez saisir exactement trois mots de confirmation. Sauvegardez d’abord la clé privée de chaque profil. Avant d’effacer, suivez [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import) et vérifiez que vous pouvez récupérer chaque clé. Si l’effacement s’arrête en cours de route, notez l’erreur. N’utilisez une action de nouvelle tentative ou de récupération que si l’application en propose une ; sinon, contactez l’assistance avant de supprimer l’application ou de réessayer.
 
@@ -191,7 +191,7 @@ Les **Outils de développement** servent uniquement au développement et aux tes
 
 - **Démonstration pour l’examen de l’app** crée Johnny Appleseed comme second profil et publie de véritables événements de profil, de KeyPackage, de groupe et de message via vos relais. **Effacer la configuration enregistrée de la démonstration** laisse en place les profils et les événements déjà publiés.
 - **Mode débogage des discussions** ajoute des détails techniques aux conversations. **Simulate Lockdown Mode** (Simuler le mode Isolement) applique sur cet appareil, pour les tests, les réglages par défaut du mode Isolement pour les médias, les avatars, les aperçus de liens et les GIF.
-- **Paquets de clés** indique pour chaque clé publiée si elle est **Résistant au quantique** ou **Classique**. **Diagnostics de démarrage** et **Groupes en quarantaine** se trouvent aussi ici. Dans Groupes en quarantaine, **Réessayer la récupération** conserve votre historique et la validation en place, et votre appartenance au groupe reste la même.
+- **Paquets de clés** indique pour chaque clé publiée **Résistant au quantique** ou **Classique**. **Diagnostics de démarrage** et **Groupes en quarantaine** se trouvent aussi ici. Dans Groupes en quarantaine, **Réessayer la récupération** conserve votre historique et la validation en place, et votre appartenance au groupe reste la même.
 - **Journaux de diagnostic** vous permet d’exporter les journaux d’audit. Voir [Diagnostic iOS](/docs/settings/ios/diagnostics).
 
 ## Se déconnecter et supprimer le profil
