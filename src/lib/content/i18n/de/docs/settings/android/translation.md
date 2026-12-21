@@ -18,7 +18,7 @@ Wenn die Übersetzung fertig ist, wechselt eine Schaltfläche neben der Nachrich
 
 ### Vor dem Senden übersetzen
 
-Füge die Verknüpfung **Übersetzen** am Nachrichtenfeld hinzu oder aktiviere **Übersetzen** dort, um eigenen Text zu übersetzen. Bei der ersten Verwendung erscheint derselbe Datenschutzhinweis. Das Nachrichtenfeld zeigt **Hier erscheint die Übersetzung** und **Wird gesendet**. Gesendet wird die Übersetzung. Solange sie fehlt, aussteht oder veraltet ist, kannst du nicht senden. Die Zielsprache für ausgehenden Text wird pro Chat gespeichert. Wenn du bei aktiviertem **Übersetzen** diktierst, wird der Text nach dem Diktat übersetzt. Kann die App die Sprache nicht erkennen, bittet sie dich, etwas mehr Text einzugeben.
+Füge die Schnellaktion **Übersetzen** zum Nachrichtenfeld hinzu oder aktiviere **Übersetzen** dort, um eigenen Text zu übersetzen. Bei der ersten Verwendung erscheint derselbe Datenschutzhinweis. Das Nachrichtenfeld zeigt **Hier erscheint die Übersetzung** und **Wird gesendet**. Gesendet wird die Übersetzung. Solange sie fehlt, aussteht oder veraltet ist, kannst du nicht senden. Die Zielsprache für ausgehenden Text wird pro Chat gespeichert. Wenn du bei aktiviertem **Übersetzen** diktierst, wird der Text nach dem Diktat übersetzt. Kann die App die Sprache nicht erkennen, bittet sie dich, etwas mehr Text einzugeben.
 
 ### Fehlerbehebung
 

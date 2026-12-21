@@ -16,7 +16,7 @@ White Noise exportiert Identitäts-Backups als NIP-49-`ncryptsec1`-Zeichenfolgen
 
 <figure><a href="/docs/android/backup-dialog.svg"><img src="/docs/android/backup-dialog.svg" alt="Dialog „Verschlüsselter privater Schlüssel“ mit leeren Feldern für Passwort und Bestätigung." loading="lazy" width="360" height="416" /></a><figcaption class="type-small">Verwende ein langes, einmaliges Passwort und bestätige es, bevor du deinen verschlüsselten privaten Schlüssel exportierst. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-Alle Aktionen mit dem privaten Schlüssel unter **Profilschlüssel**, also Anzeigen, Kopieren und beide Exportarten, verlangen zuerst die Displaysperre oder eine biometrische Bestätigung. Dabei steht **Bestätige deine Identität für den Zugriff auf deinen privaten Schlüssel**. Falls dein Telefon keine Displaysperre hat, zeigt die App **Richten Sie zuerst in den Android-Einstellungen eine Bildschirmsperre ein.** an.
+Alle Aktionen mit dem privaten Schlüssel unter **Profilschlüssel**, also Anzeigen, Kopieren und beide Exportarten, verlangen zuerst die Bildschirmsperre oder eine biometrische Bestätigung. Dabei steht **Bestätige deine Identität für den Zugriff auf deinen privaten Schlüssel**. Falls dein Telefon keine Bildschirmsperre hat, zeigt die App **Richten Sie zuerst in den Android-Einstellungen eine Bildschirmsperre ein.** an.
 
 Wenn du das Profil mit **Registrieren** auf diesem Telefon erstellt hast, zeigt die Chatliste **Speichere deinen privaten Schlüssel** an, sobald du einen Chat hast. **Schlüssel speichern** öffnet **Profilschlüssel**. **Nicht jetzt** blendet den Hinweis dauerhaft aus. Er verschwindet auch, nachdem du den Schlüssel kopiert oder exportiert hast.
 

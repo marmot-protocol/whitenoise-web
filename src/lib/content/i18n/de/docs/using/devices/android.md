@@ -7,7 +7,7 @@ Verknüpfe ein Telefon oder ein anderes Gerät, um dasselbe White-Noise-Konto au
 Ein verknüpftes Gerät kann in deinem Namen Nachrichten senden und unter Umständen deinen Chatverlauf empfangen. Beginne erst mit der Verknüpfung, wenn beide Geräte bei dir sind. Lehne es ab, wenn dich jemand bittet, die Emojis in einem Anruf zu vergleichen oder einen Screenshot davon zu schicken.
 
 1. Melde dich auf dem neuen Gerät beim selben White-Noise-Konto an. Wähle **Dieses Gerät verknüpfen**, wenn die Frage erscheint, oder rufe auf dem neuen Gerät **Einstellungen** > **Profil** > **Geräte** auf und wähle den Punkt dort. Wenn du eine externe Signier-App nutzt, beantworte ihre Genehmigungsanfrage.
-2. Lass White Noise auf beiden Geräten geöffnet. Tippe auf dem Gerät, das du bereits verwendest, bei der Verknüpfungsanfrage auf **Prüfen**. Wähle **Ich habe das neue Gerät vor mir** und bestätige mit deiner Displaysperre, falls du dazu aufgefordert wirst.
+2. Lass White Noise auf beiden Geräten geöffnet. Tippe auf dem Gerät, das du bereits verwendest, bei der Verknüpfungsanfrage auf **Prüfen**. Wähle **Ich habe das neue Gerät vor mir** und bestätige mit deiner Bildschirmsperre, falls du dazu aufgefordert wirst.
 3. Vergleiche die Emojis auf beiden Bildschirmen. Wenn die Emojis und ihre Reihenfolge übereinstimmen, tippe auf dem neuen Gerät auf **Sie stimmen überein**. Andernfalls brich die Anfrage auf einem der beiden Geräte ab und beginne erneut.
 4. Prüfe auf dem bereits verwendeten Gerät **Gerätename**, **Zu allen meinen Chats hinzufügen** und **Chatverlauf übertragen**. Tippe anschließend auf **Gerät verknüpfen**. Genehmige die Aktion in deiner Signier-App, falls du dazu aufgefordert wirst. Lass beide Apps bis zum Abschluss der Verknüpfung geöffnet.
 

@@ -65,7 +65,7 @@ Dieser Bildschirm steuert, wo dein Profil Informationen veröffentlicht und Einl
 
 ### Geräte
 
-Unter **Geräte** stehen die mit diesem Profil verknüpften Geräte, Anmeldungen, die du prüfen kannst, und der Synchronisierungsstatus für jeden Chat. Eine Markierung am Eintrag bedeutet, dass du eine Anmeldung prüfen kannst oder eine Sicherheitswarnung offen ist. Siehe [Verknüpfte Geräte](/docs/using/devices/android).
+Unter **Geräte** stehen die mit diesem Profil verknüpften Geräte, Anmeldungen, die auf deine Prüfung warten, und der Synchronisierungsstatus für jeden Chat. Eine Markierung am Eintrag bedeutet, dass eine Anmeldung auf deine Prüfung wartet oder eine Sicherheitswarnung offen ist. Siehe [Verknüpfte Geräte](/docs/using/devices/android).
 
 ### Chat-Standards
 
@@ -247,7 +247,7 @@ Die Einstellungen zur Bildschirmsicherheit, Inkognito-Tastatur, Löschung bei Tr
 2. Achte darauf, dass niemand deinen Bildschirm sieht, tippe auf **Anzeigen** und schreibe die Wiederherstellungswörter auf. Du brauchst sie für die Wiederherstellung. Bewahre sie sicher auf und tippe dann auf **Ich habe sie gespeichert**.
 3. Gib zur Bestätigung die beiden Wörter ein, nach denen die App fragt.
 
-Das Gerät, auf dem du die Sicherungen eingeschaltet hast, erstellt etwa einmal täglich eine Sicherung, wenn es lädt und mit WLAN verbunden ist. Tritt zur Wiederherstellung zuerst deinen Chats auf dem neuen Gerät bei. Gib dann alle Wiederherstellungswörter ein und tippe auf **Verlauf wiederherstellen**. Mit **Neue Wiederherstellungswörter erhalten** erhalten neue Sicherungen neue Wörter. Für ältere Sicherungen brauchst du weiterhin die alten Wörter. **Sicherungen deaktivieren** stoppt neue Sicherungen. Bereits gespeicherte Sicherungen bleiben online. Wenn **Diese Version von White Noise kann noch keine Verlaufssicherungen erstellen oder wiederherstellen.** angezeigt wird, sind Sicherungen für dein Profil noch nicht verfügbar.
+Das Gerät, auf dem du die Sicherungen eingeschaltet hast, erstellt etwa einmal täglich eine Sicherung, wenn es lädt und mit WLAN verbunden ist. Tritt zur Wiederherstellung zuerst deinen Chats auf dem neuen Gerät bei. Gib dann alle Wiederherstellungswörter ein und tippe auf **Verlauf wiederherstellen**. Mit **Neue Wiederherstellungswörter erhalten** verwenden neue Sicherungen neue Wörter. Für ältere Sicherungen brauchst du weiterhin die alten Wörter. **Sicherungen deaktivieren** stoppt neue Sicherungen. Bereits gespeicherte Sicherungen bleiben online. Wenn **Diese Version von White Noise kann noch keine Verlaufssicherungen erstellen oder wiederherstellen.** angezeigt wird, sind Sicherungen für dein Profil noch nicht verfügbar.
 
 ### Speicher verwalten
 
@@ -280,7 +280,7 @@ Bei Fotos werden Standort- und Geräteangaben immer entfernt, auch bei Original.
 
 > **Warnung:** Dadurch werden alle Profile auf diesem Gerät mit ihren Chats, Nachrichten, Medien und gespeicherten Schlüsseln dauerhaft gelöscht. Auch Einladungsschlüssel auf den Relays sowie die Einstellungen, Entwürfe, Benachrichtigungen, Verknüpfungen und Widget-Inhalte von White Noise werden entfernt. Dateien, die du auf dem Telefon gespeichert hast, bleiben erhalten. Sichere vorher deine privaten Schlüssel, wenn du dich erneut anmelden möchtest.
 
-Tippe auf **Alle App-Daten löschen**, prüfe die Liste und gib zur Bestätigung **Löschen** ein. Bei aktiver Geräteauthentifizierung fragt die App zuerst nach der Displaysperre. White Noise schließt sich am Ende und öffnet beim nächsten Start den Begrüßungsbildschirm.
+Tippe auf **Alle App-Daten löschen**, prüfe die Liste und gib zur Bestätigung **ERASE** ein. Bei aktiver Geräteauthentifizierung fragt die App zuerst nach der Bildschirmsperre. White Noise schließt sich am Ende und öffnet beim nächsten Start den Begrüßungsbildschirm.
 
 ## KI-Agenten
 

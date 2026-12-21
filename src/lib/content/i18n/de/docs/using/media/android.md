@@ -110,7 +110,7 @@ Tippe in **Fotos & Videos** auf **Zu Datum springen**, um zu einem Tag mit Medie
 
 Tippe, solange ein Download läuft, auf **Download abbrechen**. Tippe nach **Download abgebrochen. Zum erneuten Herunterladen tippen** oder **Zum Wiederholen tippen** das Element erneut an. Die Bezeichnungen **In der Warteschlange für den Download** und **Download pausiert** stammen aus deinen Einstellungen unter „Daten & Speicher“, ebenso **Download durch Richtlinie blockiert**. Wenn du ein Element antippst, wird es auch dann heruntergeladen, wenn automatische Downloads ausgeschaltet sind, solange die Kopie des Absenders noch verfügbar ist.
 
-Dateikarten zeigen kurze Hinweise wie **Wartend**, **Pausiert**, **Wird wiederholt**, **Entfernt** oder **Nicht verfügbar**. **Absender nicht in vertrauenswürdigen Personen. Einmal herunterladen.** bedeutet, dass automatische Downloads nur für vertrauenswürdige Personen aktiviert sind. Tippe auf **Einmal herunterladen**, um den Anhang herunterzuladen. Automatische Downloads warten auch bei niedrigem Akkustand oder im Energiesparmodus. Bei einer getakteten Verbindung warten sie, solange der Datensparmodus aktiviert ist.
+Dateikarten zeigen kurze Hinweise wie **Wartend**, **Pausiert**, **Wird wiederholt**, **Entfernt** oder **Nicht verfügbar**. **Absender nicht in vertrauenswürdigen Personen. Einmal herunterladen.** bedeutet, dass automatische Downloads nur für vertrauenswürdige Personen aktiviert sind. Tippe auf **Einmal herunterladen**, um den Anhang herunterzuladen. Automatische Downloads warten auch bei niedrigem Akkustand oder im Energiesparmodus. Bei einer getakteten Verbindung warten sie, solange der Datensparmodus von Android aktiviert ist.
 
 ## Einstellungen für Daten & Speicher
 
@@ -123,7 +123,7 @@ Dateikarten zeigen kurze Hinweise wie **Wartend**, **Pausiert**, **Wird wiederho
 - **Automatische Downloads von**: **Allen Absendern** oder **Nur vertrauenswürdige Personen**. Siehe [Downloads und Medien](/docs/settings/android#downloads-and-media).
 - **Gesendete Medien**: **Medienqualität** gilt für neue Fotos und Sprachnachrichten sowie mit der White-Noise-Kamera aufgenommene Videos. Andere Videos und Audiodateien werden nicht neu kodiert. Für Fotos gibt es **Niedrig** (etwa 150 KB), **Normal** (etwa 500 KB), **Hoch** (etwa 1,5 MB) und **Originalgröße** (volle Auflösung, größte Dateien).
 - **Bildvorschauen im Chat** und **Externe GIFs automatisch laden** sind standardmäßig aus. Wenn du sie aktivierst, kann der Bildhost beziehungsweise GIPHY deine IP-Adresse sehen.
-- **Datensparmodus** pausiert automatische Downloads, sendet kleinere Mediendateien und lädt sie nicht mehr im Hintergrund vor.
+- **Datensparmodus** pausiert automatische Downloads, sendet kleinere Mediendateien und verzichtet auf das Vorladen im Hintergrund.
 
 ## Speicherplatz auf diesem Gerät freigeben
 

@@ -35,13 +35,13 @@ Bei **Name und Nachricht** oder **Nur Name** kann eine Benachrichtigung das Bild
 
 Ein Benachrichtigungsprofil hält Benachrichtigungen nach einem Zeitplan oder für eine begrenzte Zeit zurück. Solange es aktiv ist, können dich nur die ausgewählten Chats, Personen und Ausnahmen auf diesem Gerät benachrichtigen. Nachrichten kommen weiterhin an und erscheinen als ungelesen. Stummgeschaltete Chats bleiben stumm. Profile gelten für alle Konten auf diesem Gerät.
 
-Öffne **Einstellungen > Benachrichtigungen > Benachrichtigungsprofile**. White Noise richtet zunächst **Schlafen**, **Arbeit** und **Fokus** ein. Die Zeitpläne für Schlafen und Arbeiten bleiben aus, bis du sie einschaltest. Tippe auf ein Profil, um es zu ändern, oder tippe auf **Profil erstellen**, um eines hinzuzufügen. Bis zu zehn Profile sind möglich.
+Öffne **Einstellungen > Benachrichtigungen > Benachrichtigungsprofile**. White Noise richtet zunächst **Schlafen**, **Arbeit** und **Fokus** ein. Die Zeitpläne für Schlafen und Arbeit bleiben aus, bis du sie einschaltest. Tippe auf ein Profil, um es zu ändern, oder tippe auf **Profil erstellen**, um eines hinzuzufügen. Bis zu zehn Profile sind möglich.
 
 In einem Profil kannst du Folgendes einstellen:
 
-- Lege den **Profilname** und ein Emoji über **Emoji auswählen** fest.
+- Lege unter **Profilname** den Namen und über **Emoji auswählen** ein Emoji fest.
 - Aktiviere unter **Zeitplan** die Option **Automatisch aktivieren** und stelle **Beginnt**, **Endet** und **Tage** ein. Eine Endzeit vor der Startzeit gilt für den nächsten Tag.
-- Wähle unter **Erlaubte Benachrichtigungen** die **Erlaubte Chats** und **Erlaubte Personen** aus. Erlaubte Personen können dich in jedem Chat benachrichtigen. Die Auswahl von Chats und Personen gilt für das angemeldete Konto. Wechsle das Konto, um die Auswahl dort zu treffen.
+- Wähle unter **Erlaubte Benachrichtigungen** Chats unter **Erlaubte Chats** und Personen unter **Erlaubte Personen** aus. Erlaubte Personen können dich in jedem Chat benachrichtigen. Die Auswahl von Chats und Personen gilt für das angemeldete Konto. Wechsle das Konto, um die Auswahl dort zu treffen.
 - Mit **Alle Direktnachrichten erlauben**, **Bei Erwähnungen benachrichtigen**, **Wiederholte Nachrichten durchlassen** und **Einladungen und Gruppenänderungen erlauben** fügst du Ausnahmen hinzu. Ist **Wiederholte Nachrichten durchlassen** aktiv, benachrichtigt dich eine zweite Nachricht derselben Person innerhalb von drei Minuten.
 
 Tippe auf **Speichern**, um deine Änderungen zu speichern. **Profil löschen** löscht das Profil samt Zeitplan und erlaubten Chats.
@@ -55,7 +55,7 @@ Unter **Schnellzugriff** findest du zwei Optionen:
 - **In der Chatliste anzeigen** fügt der Chatliste eine Schaltfläche mit denselben Auswahlmöglichkeiten hinzu.
 - **Zu den Schnelleinstellungen hinzufügen** fügt den Android-Schnelleinstellungen die Kachel **Benachrichtigungsprofil** hinzu. Über die Kachel kannst du ein Profil aktivieren, bis du es wieder deaktivierst. Wenn die Option fehlt, füge die Kachel beim Bearbeiten der Schnelleinstellungen hinzu.
 
-Solange ein Profil aktiv ist, erscheint in der Chatliste ein Hinweis wie „Nur erlaubte Chats benachrichtigen dich.“. Tippe darauf, um das Profil zu ändern oder auszuschalten. Ein von dir eingeschaltetes Profil hat Vorrang vor einem Zeitplan. Wenn du ein Profil während seiner geplanten Zeit ausschaltest, bleibt es bis zum Ende dieser Zeit aus.
+Solange ein Profil aktiv ist, erscheint in der Chatliste ein Hinweis wie „Nur erlaubte Chats benachrichtigen dich.“ Tippe darauf, um das Profil zu ändern oder auszuschalten. Ein von dir eingeschaltetes Profil hat Vorrang vor einem Zeitplan. Wenn du ein Profil während seiner geplanten Zeit ausschaltest, bleibt es bis zum Ende dieser Zeit aus.
 
 ## Aus einer Benachrichtigung antworten
 

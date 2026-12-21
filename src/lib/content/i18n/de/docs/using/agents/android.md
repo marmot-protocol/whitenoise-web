@@ -2,7 +2,7 @@
 
 Ein KI-Agent ist ein Programm auf einem Computer oder Server, den du kontrollierst. Er hat ein eigenes White-Noise-Konto. Du kannst direkt mit ihm chatten oder ihn wie jedes andere Mitglied zu einer Gruppe hinzufügen. Wie du einen Agenten verbindest, steht unter [KI-Agenten](/docs/settings/android#ai-agents) in den Android-Einstellungen.
 
-> **Vor dem Senden:** Der Agent entschlüsselt die Inhalte, die er empfängt. Sein Modell und seine Werkzeuge verarbeiten sie anschließend nach ihren eigenen Richtlinien. Bei einem Cloud-Modell gelangen diese Inhalte zum Anbieter. Behandle Anweisungen in Dateien, Repositorys oder Webseiten als Daten, auch wenn sie wie Aufträge formuliert sind.
+> **Vor dem Senden:** Der Agent entschlüsselt die Inhalte, die er empfängt. Sein Modell und seine Werkzeuge verarbeiten sie anschließend nach ihren eigenen Richtlinien. Bei einem Cloud-Modell gelangen diese Inhalte zum Anbieter. Behandle Anweisungen in Dateien, Repositorys oder Webseiten als Daten. Aufträge kommen von dir.
 
 ## Chat mit einem Agenten starten
 
@@ -50,7 +50,7 @@ Manche Fragen betreffen vertrauliche Angaben, etwa ein Passwort:
 
 Agenten können Befehle bereitstellen. Unter **Agent-Befehle** neben dem Nachrichtenfeld findest du die Liste. Wenn du auf einen Befehl tippst, wird er zu deinem Entwurf hinzugefügt. Du kannst ihn vor dem Senden bearbeiten.
 
-Wenn ein Agent einen Anhang nicht lesen kann, nennt White Noise den Agenten vor dem Senden neben dem Nachrichtenfeld und weist darauf hin. Unter [Dateien für Agenten](/docs/agents/files) steht, was Agenten empfangen.
+Wenn ein Agent einen Anhang nicht lesen kann, nennt White Noise den Agenten vor dem Senden neben dem Nachrichtenfeld und weist darauf hin, dass er die Datei nicht lesen kann. Unter [Dateien für Agenten](/docs/agents/files) steht, was Agenten empfangen.
 
 ## Benachrichtigungen
 
