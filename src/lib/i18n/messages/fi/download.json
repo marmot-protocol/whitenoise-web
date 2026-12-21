@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "Lataa White Noise",
-        "description": "White Noise toimii iPhonessa, Androidissa, Windowsissa ja Linuxissa. Puhelimella profiilin voi luoda kahdella napautuksella."
+        "description": "Luo profiili kahdella napautuksella."
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Vaatii Windows 10:n tai uudemman (64-bittinen). Allekirjoittamaton asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja siirrettävä zip-paketti toimii ilman asennusta. Varoitus: asennuksen poistaminen tai asennusohjelman suorittaminen uudelleen poistaa paikalliset White Noise -tiedot (holvin, avaimet ja keskustelut); päivitä sovelluksen sisältä ja lue ensin Windowsin asennusopas."
+            "requires": "Vaatii Windows 10+ -version (x86-64)."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage ja Flatpak x86-64:lle sekä siirrettävät tar-paketit x86-64:lle ja ARM64:lle. Tar-paketit vaativat glibc 2.39:n tai uudemman."
+            "requires": "AppImage ja Flatpak x86-64:lle. Tarball-paketit x86-64:lle ja ARM64:lle."
         }
     },
     "stores": {
         "githubRelease": "GitHub-julkaisu",
-        "windowsInstaller": "Asennusohjelma (.exe)",
-        "windowsPortable": "Siirrettävä (.zip)"
+        "download": "Lataa"
     },
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {

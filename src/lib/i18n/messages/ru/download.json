@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "Скачать White Noise",
-        "description": "White Noise работает на iPhone, Android, Windows и Linux. На телефоне профиль создаётся в два нажатия."
+        "description": "Профиль создаётся в два нажатия."
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Требуется Windows 10 или новее (64-разрядная). Неподписанному установщику не нужны права администратора, а портативный zip-архив работает без установки. Предупреждение: удаление приложения или повторный запуск Setup удаляет локальные данные White Noise (хранилище, ключи и чаты); обновляйте его внутри приложения и сначала прочитайте руководство по настройке для Windows."
+            "requires": "Требуется Windows 10+ (x86-64)."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage и Flatpak для x86-64, а также портативные tar-архивы для x86-64 и ARM64, которым нужна glibc 2.39 или новее."
+            "requires": "AppImage и Flatpak для x86-64. Архивы tar для x86-64 и ARM64."
         }
     },
     "stores": {
         "githubRelease": "Выпуск на GitHub",
-        "windowsInstaller": "Установщик (.exe)",
-        "windowsPortable": "Портативная версия (.zip)"
+        "download": "Скачать"
     },
     "setUp": "Настройка на {platform}",
     "firstMessage": {

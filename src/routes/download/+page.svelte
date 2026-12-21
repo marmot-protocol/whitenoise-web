@@ -52,13 +52,8 @@ const options: {
         setup: "/docs/get-started/install/linux#windows",
         downloads: [
             {
-                message: "stores.windowsInstaller",
+                message: "stores.download",
                 href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe",
-            },
-            {
-                message: "stores.windowsPortable",
-                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Portable.zip",
-                variant: "secondary",
             },
         ],
     },

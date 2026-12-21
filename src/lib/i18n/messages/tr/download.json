@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "White Noise’u indirin",
-        "description": "White Noise iPhone, Android, Windows ve Linux’ta çalışır. Telefonda iki dokunuşla profil oluşturabilirsiniz."
+        "description": "İki dokunuşla profil oluşturabilirsiniz."
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Windows 10 veya daha yenisini (64 bit) gerektirir. İmzalanmamış yükleyici yönetici hakları istemez, taşınabilir zip ise kurulum gerektirmeden çalışır. Uyarı: Uygulamayı kaldırmak veya Setup dosyasını yeniden çalıştırmak yerel White Noise verilerini (kasa, anahtarlar ve sohbetler) siler; güncellemeleri uygulama içinden yapın ve önce Windows kurulum kılavuzunu okuyun."
+            "requires": "Windows 10+ gerekir (x86-64)."
         },
         "linux": {
             "name": "Linux",
-            "requires": "x86-64 için AppImage ve Flatpak, ayrıca x86-64 ve ARM64 için glibc 2.39 veya daha yenisini gerektiren taşınabilir tar arşivleri."
+            "requires": "x86-64 için AppImage ve Flatpak. x86-64 ve ARM64 için tarball paketleri."
         }
     },
     "stores": {
         "githubRelease": "GitHub sürümü",
-        "windowsInstaller": "Yükleyici (.exe)",
-        "windowsPortable": "Taşınabilir (.zip)"
+        "download": "İndir"
     },
     "setUp": "{platform} kurulumu",
     "firstMessage": {

@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "Download White Noise",
-        "description": "White Noise runs on iPhone, Android, Windows and Linux. On a phone, it takes two taps to create a profile."
+        "description": "It takes two taps to create a profile."
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Requires Windows 10 or newer (64-bit). The unsigned installer needs no administrator rights, and the portable zip runs without installing. Warning: uninstalling or re-running Setup deletes local White Noise data (vault, keys and chats); update inside the app and read the Windows setup guide first."
+            "requires": "Requires Windows 10+ (x86-64)."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage and Flatpak for x86-64, plus portable tarballs for x86-64 and ARM64 that need glibc 2.39 or newer."
+            "requires": "AppImage and Flatpak for x86-64. Tarballs for x86-64 and ARM64."
         }
     },
     "stores": {
         "githubRelease": "GitHub Release",
-        "windowsInstaller": "Installer (.exe)",
-        "windowsPortable": "Portable (.zip)"
+        "download": "Download"
     },
     "setUp": "Set up on {platform}",
     "firstMessage": {

@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "Descarga White Noise",
-        "description": "White Noise funciona en iPhone, Android, Windows y Linux. En el móvil, creas un perfil con solo dos toques."
+        "description": "Crea un perfil con solo dos toques."
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Requiere Windows 10 o posterior (64 bits). El instalador sin firma no necesita permisos de administrador y el zip portátil funciona sin instalarse. Aviso: desinstalar o volver a ejecutar Setup borra los datos locales de White Noise (bóveda, claves y chats); actualiza desde la aplicación y lee primero la guía de instalación de Windows."
+            "requires": "Requiere Windows 10+ (x86-64)."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage y Flatpak para x86-64, además de tarballs portátiles para x86-64 y ARM64 que requieren glibc 2.39 o posterior."
+            "requires": "AppImage y Flatpak para x86-64. Tarballs para x86-64 y ARM64."
         }
     },
     "stores": {
         "githubRelease": "Versión en GitHub",
-        "windowsInstaller": "Instalador (.exe)",
-        "windowsPortable": "Portátil (.zip)"
+        "download": "Descargar"
     },
     "setUp": "Configurar en {platform}",
     "firstMessage": {

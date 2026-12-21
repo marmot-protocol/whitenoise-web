@@ -8,7 +8,7 @@
     },
     "intro": {
         "title": "下载 White Noise",
-        "description": "White Noise 可在 iPhone、Android、Windows 和 Linux 上使用。在手机上点两下即可创建个人资料。"
+        "description": "点两下即可创建个人资料。"
     },
     "options": {
         "iphone": {
@@ -21,17 +21,16 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "需要 Windows 10 或更高版本（64 位）。未签名的安装程序无需管理员权限，便携版 zip 无需安装即可运行。警告：卸载或重新运行安装程序（Setup）会删除本地 White Noise 数据（保险库、密钥和聊天）；请在应用内更新，并先阅读 Windows 设置指南。"
+            "requires": "需要 Windows 10+（x86-64）。"
         },
         "linux": {
             "name": "Linux",
-            "requires": "提供 x86-64 的 AppImage 和 Flatpak，以及 x86-64 和 ARM64 的便携版 tar 包（需要 glibc 2.39 或更高版本）。"
+            "requires": "x86-64 提供 AppImage 和 Flatpak；x86-64 和 ARM64 提供 tarball。"
         }
     },
     "stores": {
         "githubRelease": "GitHub 发布版本",
-        "windowsInstaller": "安装程序 (.exe)",
-        "windowsPortable": "便携版 (.zip)"
+        "download": "下载"
     },
     "setUp": "在 {platform} 上设置",
     "firstMessage": {
