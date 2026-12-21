@@ -1,6 +1,6 @@
 # Uyumluluk
 
-Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. Mobil uygulamalar için [İndir](/download) sayfasına gidin. Linux paketleri için [White Noise'ı yükleme ve kurma](/docs/get-started/install/linux) kılavuzuna bakın.
+Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. Mobil uygulamalar için [İndir](/download) sayfasına gidin. Linux paketleri için [White Noise'ı yükleme ve kurma](/docs/get-started/install/linux) kılavuzuna bakın. Mac uygulaması için [macOS](/docs/get-started/install/macos) kılavuzuna bakın.
 
 ## Platform temelleri
 
@@ -37,6 +37,14 @@ Paketler x86-64 için sunulur, ARM64 için taşınabilir bir tarball vardır. [G
 
 Yeni sohbet denetimleri bu temeller arasında farklıdır. Yayımlanmış yapı, adres ve grup adı formu açar ve başka bir üye olmadan grup kurmaya izin verir. İncelenen kaynak bir kişi seçici kullanır, ardından **New group** (Yeni grup) gelir ve ilk üyeyi zorunlu kılar. Kılavuzlar incelenen kaynağı anlatır; ekran görüntüleri, yakalanan sürümde bulunan denetimlerin yanına yerleştirilmiştir.
 
+### macOS
+
+Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü bir Mac gerekir. Henüz herkese açık bir indirme yok. Uygulamayı kullanmak için [kaynak kod deposundan](https://github.com/marmot-protocol/whitenoise-mac) derleyin. [White Noise'ı yükleme ve kurma](/docs/get-started/install/macos) kılavuzuna bakın.
+
+- İncelenen kaynak: sürüm 2026.12.18, derleme 33, commit `7add87eeaed2ef90578428bcef78194185271e70`. İnceleme tarihi 20 Aralık 2026.
+- Kanıt: yalnızca kaynak kod incelendi. Bu kılavuzlar için uygulama derlenmedi veya çalıştırılmadı. macOS kılavuzlarında ekran görüntüsü yok.
+- Doğrulanacak işlemler: uygulamayı çalıştırma, mesaj teslimi, bildirimler, cihaz bağlama ve kurtarma.
+
 ### Ajan bağlayıcısının çalıştığı bilgisayar
 
 Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows desteği bilinmiyor.
@@ -44,11 +52,12 @@ Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows deste
 ## Bunun anlamı
 
 - iOS ve Android talimatları yukarıdaki incelenen kaynakları kullanır. iOS ekran görüntüleri, ayrı ayrı tanımlanmış iki yerel yapıya yayılır. Bir denetim farklıysa uygulama sürümünüzü kendi platform temeliyle karşılaştırın ve daha yeni bir sürüm varsa uygulamayı güncelleyin.
+- macOS yönergeleri yukarıda belirtilen kaynak kodu temel alır. Karşılaştırma için herkese açık bir Mac derlemesi yoktu.
 - Linux talimatları, herkese açık sürümden daha yeni denetimler içerebilen yukarıdaki incelenen kaynağı kullanır. Linux uygulaması parolayla şifrelenmiş bir kasa kullanır ve kendi yedekleme yöntemi vardır; telefon kurtarma talimatları bu kasa için geçerli değildir.
 - Cihaz ekran görüntüleri yapay test verileri kullanır ve uygulamada nasıl gezineceğinizi gösterir. Gerçek cihazlar arasında mesaj teslimi kapsamlarının dışındaydı. Uygulamanın ek görselleri, Android projesinin incelenen kaynak sürümündeki arayüz referans görsellerinden alınmıştır. Denetimleri gösterir, ancak bu özelliklerin bir cihazda çalıştığını iddia etmez.
 - Kılavuzlar bu kaynaklara göre denetlendi ve her sürümde uçtan uca test edilmiş değildir.
 - Karışık uygulama sürümleri ve karışık istemciler bir bütün olarak birlikte test edilmemiştir.
-- Bağlı cihazlar hâlâ geliştirme aşamasındadır. İkinci bir kurulum geçmişinizi eşitlemez.
+- iPhone, Android ve Linux’ta cihaz bağlama hâlâ geliştirme aşamasındadır. İkinci bir kurulum geçmişinizi eşitlemez. Mac için incelenen kaynakta ayarlarda **Cihazlar** görünüyorsa cihazları bağlayabilirsiniz. [Bu Mac’i başka bir cihaza bağlama](/docs/using/recovery/macos#link-this-mac-to-another-device) bölümüne bakın.
 - Ajan bağlayıcıları Mac veya Linux bilgisayarınızda, telefon uygulamasından ayrı çalışır.
 
 Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Derleme hızlı başlangıcı](/docs/build/quickstart) sayfasına bakın.
@@ -58,6 +67,8 @@ Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Der
 iPhone'da Ayarlar'ı, ardından Genel'i, ardından iPhone Depolama Alanı'nı açın ve yüklü sürümü görmek için White Noise'ı seçin. Android'de **Ayarlar > Yardım ve destek > Yardım > Hakkında ve lisanslar** yolunu açın. **Sürüm** ve **Yapı** neyin yüklü olduğunu gösterir. Bunları GitHub Releases üzerindeki sürüm adlarıyla, örneğin `android-v2026.11.17` ile karşılaştırın. Android'in White Noise için sistem uygulama ayrıntıları da sürümü gösterir.
 
 Linux'ta **Settings > About** (Ayarlar > Hakkında) yolunu açın ve sürümü Linux GitHub sürüm etiketiyle karşılaştırın.
+
+macOS’ta ayarları açın. Sürüm ve derleme numarası kenar çubuğunun altında, **White Noise ·** ifadesinden sonra görünür.
 
 ## Sorun bildirin
 

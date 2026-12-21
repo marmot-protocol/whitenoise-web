@@ -2,7 +2,7 @@
 
 Votre profil est identifié par une paire de clés. Partagez votre **clé publique** pour que d’autres personnes puissent vous trouver et se connecter avec vous. Toute personne qui possède votre **clé privée** peut utiliser votre profil, et White Noise ne peut pas la récupérer pour vous.
 
-Les procédures ci-dessous concernent Android et iOS. Sur Linux, utilisez [Sauvegarder et récupérer votre compte](/docs/using/recovery/linux) pour les mots de passe du coffre, les clés d’identité et les limites des sauvegardes, et [Votre profil](/docs/using/profiles/linux) pour la suppression du compte. N’utilisez pas la procédure de sauvegarde du téléphone pour récupérer un coffre Linux.
+Les procédures ci-dessous concernent Android et iOS. Sur Linux, utilisez [Sauvegarder et récupérer votre compte](/docs/using/recovery/linux) pour les mots de passe du coffre, les clés d’identité et les limites des sauvegardes, et [Votre profil](/docs/using/profiles/linux) pour la suppression du compte. N’utilisez pas la procédure de sauvegarde du téléphone pour récupérer un coffre Linux. Sur macOS, utilisez [Sauvegarder et récupérer votre compte](/docs/using/recovery/macos) et [Votre profil](/docs/using/profiles/macos#sign-out).
 
 > **Important :** Votre clé privée ne restaure que votre identité. Après un effacement, les anciens groupes, messages et médias ont disparu de cet appareil, même si vous vous reconnectez avec la même clé, et vous avez besoin de nouvelles invitations pour rejoindre à nouveau des groupes. Voir Récupération pour [Android](/docs/using/recovery/android) ou [iOS](/docs/using/recovery/ios).
 

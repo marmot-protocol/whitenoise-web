@@ -2,14 +2,15 @@
 
 Un bon signalement décrit ce qui s’est passé et où, puis le compare à ce que vous attendiez. Il partage le moins possible de données de conversation.
 
-**La confidentialité d’abord.** Les captures d’écran et les journaux peuvent exposer les noms et les clés de vos contacts. Copier des messages révèle aussi leur contenu. Recadrez ou masquez les informations des autres personnes, et demandez-leur leur accord avant de partager quoi que ce soit qu’elles ont écrit. Le partage des journaux de diagnostic des groupes est une option distincte qui requiert votre accord. Ces journaux contiennent des identifiants de groupe et de message. Sur iOS et Android, activer le partage des journaux envoie automatiquement les journaux éligibles à l’IPF.
+**La confidentialité d’abord.** Les captures d’écran et les journaux peuvent exposer les noms et les clés de vos contacts. Copier des messages révèle aussi leur contenu. Recadrez ou masquez les informations des autres personnes, et demandez-leur leur accord avant de partager quoi que ce soit qu’elles ont écrit. Le partage des journaux de diagnostic des groupes est une option distincte qui requiert votre accord. Ces journaux contiennent des identifiants de groupe et de message. Sur iOS et Android, activer le partage des journaux envoie automatiquement les journaux éligibles à l’IPF. Sur macOS, l’activer peut aussi envoyer les journaux déjà conservés sur votre Mac.
 
 ## Où signaler
 
-Sur Android, ouvrez **Paramètres > Aide et assistance > Discuter avec l'assistance**, qui apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Paramètres > Contacter l’assistance**. Dans les deux cas, l’aide s’ouvre dans White Noise. Pour un bug reproductible, choisissez le projet concerné :
+Sur Android, ouvrez **Paramètres > Aide et assistance > Discuter avec l'assistance**, qui apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Paramètres > Contacter l’assistance**. Sur macOS, ouvrez les Paramètres, puis **Assistance**, et cliquez sur **Démarrer la discussion** ou **Ouvrir la discussion**. Dans chaque cas, l’aide s’ouvre dans White Noise. Pour un bug reproductible, choisissez le projet concerné :
 
 - [Tickets Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Tickets iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [Tickets macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Tickets Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Tickets du connecteur d’agent](https://github.com/marmot-protocol/mdk/issues)
 - [Tickets du site web](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Ouvrez **Paramètres > Aide et assistance > Aide > Signaler un bug**. White Nois
 
 ## Avant de signaler
 
-Pour les commandes de journaux Linux et leurs limites de confidentialité, voir [Diagnostic Linux et journaux locaux](/docs/settings/linux/diagnostics).
+Pour les commandes de journaux Linux et leurs limites de confidentialité, voir [Diagnostic Linux et journaux locaux](/docs/settings/linux/diagnostics). Pour macOS, voir [Diagnostic macOS et journaux locaux](/docs/settings/macos/diagnostics).
 
 1. Notez votre plateforme et votre appareil. Ajoutez aussi votre version de White Noise ; [Compatibilité](/docs/compatibility#find-your-version) explique où elle apparaît.
 2. Notez les étapes qui ont mené au problème et le moment où il s’est produit. Copiez aussi le libellé exact de l’erreur, si l’un est apparu.

@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Welche Geräte kann ich nutzen?",
-                    "answer": "White Noise gibt es für iPhone im App Store und auch für Android. Für Android empfehlen wir Zapstore. Die App ist außerdem über Google Play und zum Download auf GitHub verfügbar.",
+                    "answer": "White Noise gibt es für iPhone im App Store und auch für Android. Für Android empfehlen wir Zapstore. Die App ist außerdem über Google Play und zum Download auf GitHub verfügbar. Für Macs mit Apple-Chip kannst du die App aus dem Quellcode bauen.",
                     "link": "Download-Optionen ansehen"
                 },
                 "startChat": {

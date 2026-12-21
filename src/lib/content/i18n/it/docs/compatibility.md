@@ -1,6 +1,6 @@
 # Compatibilità
 
-Questa pagina elenca le versioni e i sorgenti di riferimento con cui sono state verificate queste guide. Le altre guide rimandano qui per tenere in un solo punto i dettagli sulle versioni. Per le app mobili vai a [Download](/download). Per i pacchetti Linux vedi [Installare e configurare White Noise](/docs/get-started/install/linux).
+Questa pagina elenca le versioni e i sorgenti di riferimento con cui sono state verificate queste guide. Le altre guide rimandano qui per tenere in un solo punto i dettagli sulle versioni. Per le app mobili vai a [Download](/download). Per i pacchetti Linux vedi [Installare e configurare White Noise](/docs/get-started/install/linux). Per l’app per Mac, vedi la guida per [macOS](/docs/get-started/install/macos).
 
 ## Versioni di riferimento per piattaforma
 
@@ -37,6 +37,14 @@ I pacchetti sono disponibili per x86-64, con un tarball portatile per ARM64. [Gi
 
 I controlli per iniziare una nuova chat differiscono tra queste versioni di riferimento. La build rilasciata apre un modulo con indirizzo e nome del gruppo e consente un gruppo senza un altro membro. Il sorgente esaminato usa un selettore di contatti, seguito da **Nuovo gruppo**, e richiede un primo membro. Le guide descrivono il sorgente esaminato; gli screenshot sono posti accanto ai controlli presenti nella versione rilasciata catturata.
 
+### macOS
+
+Serve un Mac con chip Apple e macOS 15.6 o successivo. Il download pubblico non è ancora disponibile. Per usare l’app, compilala dal [repository del codice sorgente](https://github.com/marmot-protocol/whitenoise-mac). Vedi [Installare e configurare White Noise](/docs/get-started/install/macos).
+
+- Codice sorgente verificato: versione 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, controllato il 20 dicembre 2026.
+- Verifica: revisione del codice sorgente. L’app non è stata compilata né eseguita per queste guide. Le guide per macOS non includono schermate.
+- Verifiche mancanti: esecuzione dell’app, consegna dei messaggi, notifiche, collegamento dei dispositivi e ripristino.
+
 ### Computer del connettore per agenti
 
 La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per Windows non è noto.
@@ -44,11 +52,12 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 ## Cosa significa
 
 - Le istruzioni per iOS e Android usano i sorgenti esaminati indicati sopra. Gli screenshot di iOS coprono due build locali identificate separatamente. Se un controllo è diverso, confronta la versione della tua app con quella di riferimento della piattaforma e aggiorna l'app quando è disponibile una versione più recente.
+- Le istruzioni per macOS fanno riferimento al codice sorgente verificato qui sopra. Non era disponibile una build pubblica per Mac con cui confrontarle.
 - Le istruzioni per Linux usano il sorgente esaminato indicato sopra, che può includere controlli più recenti della versione pubblica. L'app Linux usa una cassaforte cifrata con una password e ha una propria procedura di backup; le istruzioni di ripristino per il telefono non si applicano a quella cassaforte.
 - Gli screenshot dei dispositivi usano dati di prova sintetici e mostrano come muoversi nell'app. La consegna dei messaggi tra dispositivi reali era fuori dal loro ambito. Altre illustrazioni dell'app usano le immagini di riferimento dell'interfaccia del progetto Android, presenti nel repository, al sorgente esaminato. Illustrano i controlli senza sostenere che quelle funzioni siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- I dispositivi collegati sono ancora in sviluppo. Una seconda installazione non sincronizza la tua cronologia.
+- Su iPhone, Android e Linux il collegamento dei dispositivi è ancora in sviluppo e una seconda installazione non sincronizza la cronologia. Il codice sorgente verificato per Mac supporta il collegamento quando nelle impostazioni compare **Dispositivi**. Vedi [Collegare questo Mac a un altro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).
@@ -58,6 +67,8 @@ Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, v
 Su iPhone apri Impostazioni, poi Generali, poi Spazio iPhone e seleziona White Noise per vedere la versione installata. Su Android apri **Impostazioni > Aiuto e supporto > Aiuto > Informazioni e licenze**. **Versione** e **Numero build** mostrano ciò che è installato. Confrontali con i nomi delle versioni su GitHub Releases, come `android-v2026.11.17`. Anche le informazioni su White Noise nelle impostazioni di Android mostrano la versione.
 
 Su Linux apri **Impostazioni > Informazioni** e confronta la versione con il tag della versione Linux su GitHub.
+
+Su macOS, apri le impostazioni. La versione e la build sono in fondo alla barra laterale, dopo **White Noise ·**.
 
 ## Segnala un problema
 

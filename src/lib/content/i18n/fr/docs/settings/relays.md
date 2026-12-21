@@ -9,7 +9,7 @@ Les relais permettent à votre profil de publier des informations, de recevoir d
 | Publication | Où je publie (Profil) | Relais de compte | Publie votre profil et vos informations de connexion. Les modifications sont publiées sous forme de votre liste de relais NIP-65. |
 | Réception | Où je reçois (Boîte de réception) | Relais de boîte de réception | L’endroit où l’on vous envoie des invitations à des discussions et à des groupes. Les modifications sont publiées sous forme de votre liste de relais de réception. |
 
-Les commandes de relais Android et iOS ci-dessous exigent des URL wss://. Pour les commandes de relais Linux, voir [Paramètres Linux](/docs/settings/linux).
+Les commandes de relais Android et iOS ci-dessous exigent des URL wss://. Pour les commandes de relais Linux, voir [Paramètres Linux](/docs/settings/linux). Pour macOS, voir [Paramètres macOS](/docs/settings/macos#relays).
 
 ## Android
 
@@ -60,4 +60,4 @@ Pour supprimer un relais, balayez-le vers la gauche et supprimez-le, ou touchez 
 
 ## Clés d’invitation
 
-Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur des relais pour que d’autres personnes puissent vous ajouter à des groupes. Voir [Identité et clés](/docs/settings/identity) et Groupes pour [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) ou [Linux](/docs/using/groups/linux).
+Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur des relais pour que d’autres personnes puissent vous ajouter à des groupes. Voir [Identité et clés](/docs/settings/identity) et Groupes pour [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) ou [Linux](/docs/using/groups/linux).

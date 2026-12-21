@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "Controles de privacidad",
         "description": "Usa el bloqueo de la bóveda de Linux, los controles de enlaces y mapas, las vistas previas de notificaciones, el bloqueo de contactos y los ajustes de proxy sin dar por hecho que toda la carpeta está cifrada."
+    },
+    "settings/macos": {
+        "title": "Configuración en macOS",
+        "description": "Encuentra los ajustes de White Noise en tu Mac y consulta para qué sirve cada uno."
+    },
+    "settings/macos/diagnostics": {
+        "title": "Diagnósticos y registros locales de macOS",
+        "description": "Elige qué datos de diagnóstico comparte White Noise para macOS y envía, borra o exporta los registros de tu Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Instala y configura White Noise",
+        "description": "Instala White Noise en una Mac con chip de Apple y crea un perfil o inicia sesión."
+    },
+    "get-started/first-message/macos": {
+        "title": "Enviar un mensaje",
+        "description": "Busca a alguien, inicia un chat y responde a invitaciones en White Noise en tu Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Tu perfil",
+        "description": "Edita y comparte tu perfil, cambia de perfil, cierra sesión o elimina un perfil en tu Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contactos",
+        "description": "Consulta a quién sigues, guarda apodos, añade personas a grupos y bloquea o denuncia a alguien en tu Mac."
+    },
+    "using/groups/macos": {
+        "title": "Grupos",
+        "description": "Crea un grupo, administra miembros y administradores, sal del grupo o ciérralo y gestiona reportes en tu Mac."
+    },
+    "using/messages/macos": {
+        "title": "Mensajes",
+        "description": "Responde, reacciona, edita, reenvía, traduce, busca, borra y denuncia mensajes en tu Mac."
+    },
+    "using/media/macos": {
+        "title": "Contenido multimedia y descargas",
+        "description": "Envía archivos, mensajes de voz, GIF y stickers. Abre y guarda contenido multimedia y administra descargas y almacenamiento en tu Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notificaciones",
+        "description": "Permite las notificaciones, actívalas por perfil y elige qué muestran en tu Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Copia de seguridad y recuperación de tu cuenta",
+        "description": "Haz una copia de seguridad de tu clave privada, inicia sesión con ella y vincula tu Mac a tus otros dispositivos."
+    },
+    "using/privacy/macos": {
+        "title": "Ajustes de privacidad y seguridad",
+        "description": "Controla el contenido remoto y los diagnósticos, administra contactos bloqueados y borra los datos de la app en tu Mac."
     }
 }

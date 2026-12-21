@@ -2,7 +2,7 @@
 
 Dein Profil wird durch ein Schlüsselpaar identifiziert. Teile deinen **öffentlichen Schlüssel**, damit Leute dich finden und sich mit dir verbinden können. Wer deinen **privaten Schlüssel** hat, kann dein Profil nutzen, und White Noise kann ihn nicht für dich wiederherstellen.
 
-Die folgenden Verfahren gelten für Android und iOS. Unter Linux nutze [Konto sichern und wiederherstellen](/docs/using/recovery/linux) für Tresor-Passwörter, Identitätsschlüssel und die Grenzen des Backups sowie [Dein Profil](/docs/using/profiles/linux) zum Entfernen des Kontos. Nutze das Backup-Verfahren für Handys nicht, um einen Linux-Tresor wiederherzustellen.
+Die folgenden Verfahren gelten für Android und iOS. Unter Linux nutze [Konto sichern und wiederherstellen](/docs/using/recovery/linux) für Tresor-Passwörter, Identitätsschlüssel und die Grenzen des Backups sowie [Dein Profil](/docs/using/profiles/linux) zum Entfernen des Kontos. Nutze das Backup-Verfahren für Handys nicht, um einen Linux-Tresor wiederherzustellen. Unter macOS siehe [Konto sichern und wiederherstellen](/docs/using/recovery/macos) und [Dein Profil](/docs/using/profiles/macos#sign-out).
 
 > **Wichtig:** Dein privater Schlüssel stellt nur deine Identität wieder her. Nach einem Löschen sind frühere Gruppen, Nachrichten und Medien auf diesem Gerät weg, auch wenn du dich mit demselben Schlüssel erneut anmeldest, und du brauchst neue Einladungen, um den Gruppen wieder beizutreten. Siehe Wiederherstellung für [Android](/docs/using/recovery/android) oder [iOS](/docs/using/recovery/ios).
 

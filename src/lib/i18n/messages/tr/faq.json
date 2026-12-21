@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Hangi cihazları kullanabilirim?",
-                    "answer": "White Noise’u iPhone için App Store’dan indirebilirsiniz. Uygulama Android’de de kullanılabilir. Android için Zapstore’u öneriyoruz. Google Play ve GitHub üzerinden de indirebilirsiniz.",
+                    "answer": "White Noise’u iPhone için App Store’dan indirebilirsiniz. Uygulama Android’de de kullanılabilir. Android için Zapstore’u öneriyoruz. Google Play ve GitHub üzerinden de indirebilirsiniz. Apple çipli bir Mac’te uygulamayı kaynak koddan derleyebilirsiniz.",
                     "link": "İndirme seçenekleri"
                 },
                 "startChat": {

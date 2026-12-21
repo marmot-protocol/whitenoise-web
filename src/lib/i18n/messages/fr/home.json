@@ -11,6 +11,7 @@
         "lead": "Envoyez un message à une personne ou lancez une discussion de groupe. Aucune adresse e-mail n’est requise.",
         "download": "Télécharger",
         "firstChat": "Voir comment démarrer une discussion",
+        "macBuild": "Compiler l’application Mac depuis le code source",
         "note": "Gratuit, open source et sans publicité."
     },
     "features": {

@@ -2,14 +2,15 @@
 
 Um bom relato descreve o que aconteceu, onde aconteceu e o que você esperava. Inclua o mínimo de dados das conversas.
 
-**Privacidade em primeiro lugar.** Capturas de tela e logs podem expor os nomes e as chaves dos seus contatos. As mensagens copiadas expõem também as palavras delas. Recorte ou oculte os dados de outras pessoas e peça permissão antes de compartilhar qualquer coisa que tenham escrito. Você pode optar por compartilhar logs de diagnóstico de grupos em uma configuração separada. Esses logs incluem identificadores de grupos e de mensagens. No iOS e no Android, ativar o compartilhamento de logs envia automaticamente os logs elegíveis à IPF.
+**Privacidade em primeiro lugar.** Capturas de tela e logs podem expor os nomes e as chaves dos seus contatos. As mensagens copiadas expõem também as palavras delas. Recorte ou oculte os dados de outras pessoas e peça permissão antes de compartilhar qualquer coisa que tenham escrito. Você pode optar por compartilhar logs de diagnóstico de grupos em uma configuração separada. Esses logs incluem identificadores de grupos e de mensagens. No iOS e no Android, ativar o compartilhamento de logs envia automaticamente os logs elegíveis à IPF. No macOS, ativar essa opção também pode enviar logs já armazenados no seu Mac.
 
 ## Onde informar
 
-No Android, abra **Configurações > Ajuda e suporte > Conversar com o suporte**, que aparece enquanto um perfil está ativo. No iOS, abra **Configurações > Conversar com o suporte**. Qualquer um dos dois abre a ajuda dentro do White Noise. Para um bug reproduzível, escolha o projeto afetado:
+No Android, abra **Configurações > Ajuda e suporte > Conversar com o suporte**, que aparece enquanto um perfil está ativo. No iOS, abra **Configurações > Conversar com o suporte**. No macOS, abra as configurações, vá para **Suporte** e clique em **Iniciar chat** ou **Abrir chat**. As três opções abrem a ajuda dentro do White Noise. Para um bug reproduzível, escolha o projeto afetado:
 
 - [Issues do Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issues do iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [Issues do macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Issues do Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issues do conector de agentes](https://github.com/marmot-protocol/mdk/issues)
 - [Issues do site](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Abra **Configurações > Ajuda e suporte > Ajuda > Relatar um bug**. Primeiro, o
 
 ## Antes de informar
 
-Para os controles de logs do Linux e seus limites de privacidade, veja [Diagnóstico e logs locais do Linux](/docs/settings/linux/diagnostics).
+Para os controles de logs do Linux e seus limites de privacidade, veja [Diagnóstico e logs locais do Linux](/docs/settings/linux/diagnostics). No macOS, veja [Diagnóstico e logs locais do macOS](/docs/settings/macos/diagnostics).
 
 1. Anote sua plataforma e seu dispositivo. Acrescente também a versão do seu White Noise; [Compatibilidade](/docs/compatibility#find-your-version) explica onde ela aparece.
 2. Escreva os passos que levaram ao problema e quando ele aconteceu. Copie também o texto exato do erro, se algum apareceu.

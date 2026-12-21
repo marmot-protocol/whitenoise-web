@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Télécharger",
-        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store ou sur Android depuis Zapstore, Google Play ou GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
+        "description": "Téléchargez White Noise sur iPhone ou Android, ou compilez l’application Mac à partir du code source. Aucun numéro de téléphone ni aucune adresse e-mail ne sont nécessaires."
     },
     "schema": {
-        "description": "Téléchargez White Noise, la messagerie privée pour iPhone et Android."
+        "description": "Téléchargez White Noise sur iPhone ou Android, ou compilez l’application Mac à partir du code source."
     },
     "intro": {
         "title": "Télécharger White Noise",
@@ -18,10 +18,15 @@
         "android": {
             "name": "Android",
             "requires": "Nécessite Android 11 ou une version ultérieure."
+        },
+        "mac": {
+            "name": "Mac",
+            "requires": "Compilez le code source sur un Mac doté d’une puce Apple sous macOS 15.6 ou une version plus récente."
         }
     },
     "stores": {
-        "githubRelease": "Version GitHub"
+        "githubRelease": "Version GitHub",
+        "macSource": "Code source sur GitHub"
     },
     "setUp": "Installation sur {platform}",
     "firstMessage": {
@@ -38,6 +43,7 @@
         },
         "iphone": "Première discussion sur iPhone",
         "android": "Première discussion sur Android",
+        "mac": "Première discussion sur Mac",
         "faq": "Voir toutes les questions"
     }
 }

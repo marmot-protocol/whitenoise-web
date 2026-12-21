@@ -9,7 +9,7 @@ Los relés permiten que tu perfil publique información, reciba invitaciones de 
 | Publicación | Dónde publico (Perfil) | Retransmisiones de cuentas | Publica tu perfil y la información de conexión. Las ediciones se publican como tu lista de relés NIP-65. |
 | Recepción | Dónde recibo (Bandeja de entrada) | Relés de bandeja de entrada | Donde las personas te envían invitaciones de chat y de grupo. Las ediciones se publican como tu lista de relés de bandeja de entrada. |
 
-Los controles de relés de Android e iOS que aparecen abajo requieren URL wss://. Para los controles de relés de Linux, consulta [Configuración de Linux](/docs/settings/linux).
+Los controles de relés de Android e iOS que aparecen abajo requieren URL wss://. Para los controles de relés de Linux, consulta [Configuración de Linux](/docs/settings/linux). Para macOS, consulta la [configuración en macOS](/docs/settings/macos#relays).
 
 ## Android
 
@@ -60,4 +60,4 @@ Para quitar un relé, deslízalo hacia la izquierda y elimínalo, o toca **Edita
 
 ## Claves de invitación
 
-Las claves de invitación, también llamadas paquetes de claves, se publican en los relés para que otras personas puedan añadirte a grupos. Consulta [Identidad y claves](/docs/settings/identity) y Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) o [Linux](/docs/using/groups/linux).
+Las claves de invitación, también llamadas paquetes de claves, se publican en los relés para que otras personas puedan añadirte a grupos. Consulta [Identidad y claves](/docs/settings/identity) y Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) o [Linux](/docs/using/groups/linux). Para macOS, consulta [Grupos](/docs/using/groups/macos).

@@ -2,14 +2,15 @@
 
 Un buen informe describe qué ocurrió y dónde, y lo compara con lo que esperabas. Comparte el mínimo posible de datos de las conversaciones.
 
-**La privacidad, primero.** Las capturas de pantalla y los registros pueden exponer los nombres y las claves de tus contactos. Los mensajes copiados exponen además sus palabras. Recorta u oculta los datos de otras personas y pídeles permiso antes de compartir cualquier cosa que hayan escrito. Los registros de diagnóstico de grupos son una opción independiente que hay que activar y que incluye identificadores de grupos y de mensajes. En iOS y Android, activar el uso compartido de registros envía automáticamente a IPF los registros que cumplen los requisitos.
+**La privacidad, primero.** Las capturas de pantalla y los registros pueden exponer los nombres y las claves de tus contactos. Los mensajes copiados exponen además sus palabras. Recorta u oculta los datos de otras personas y pídeles permiso antes de compartir cualquier cosa que hayan escrito. Los registros de diagnóstico de grupos son una opción independiente que hay que activar y que incluye identificadores de grupos y de mensajes. En iOS y Android, activar el uso compartido de registros envía automáticamente a IPF los registros que cumplen los requisitos. En macOS, al activar esta opción también se pueden enviar registros que ya estaban guardados en tu Mac.
 
 ## Dónde informar
 
-En Android, abre **Configuración > Ayuda y soporte > Chatear con soporte**, que aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. Ambas opciones abren la ayuda dentro de White Noise. Para un error reproducible, elige el proyecto afectado:
+En Android, abre **Configuración > Ayuda y soporte > Chatear con soporte**, que aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. En macOS, abre la configuración, ve a **Ayuda** y haz clic en **Iniciar chat** o **Abrir chat**. Las tres opciones abren la ayuda dentro de White Noise. Para un error reproducible, elige el proyecto afectado:
 
 - [Incidencias de Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Incidencias de iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [Incidencias de macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Incidencias de Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Incidencias del conector de agentes](https://github.com/marmot-protocol/mdk/issues)
 - [Incidencias del sitio web](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Abre **Configuración > Ayuda y soporte > Ayuda > Informar de un error**. Primer
 
 ## Antes de informar
 
-Para los controles de registros de Linux y sus límites de privacidad, consulta [Diagnósticos y registros locales de Linux](/docs/settings/linux/diagnostics).
+Para los controles de registros de Linux y sus límites de privacidad, consulta [Diagnósticos y registros locales de Linux](/docs/settings/linux/diagnostics). Para macOS, consulta [Diagnósticos y registros locales de macOS](/docs/settings/macos/diagnostics).
 
 1. Anota tu plataforma y tu dispositivo. Añade también tu versión de White Noise; [Compatibilidad](/docs/compatibility#find-your-version) explica dónde aparece.
 2. Escribe los pasos que llevaron al problema y cuándo ocurrió. Copia también la etiqueta exacta del error, si apareció alguna.

@@ -2,7 +2,7 @@
 
 Seu perfil é identificado por um par de chaves. Compartilhe sua **chave pública** para que as pessoas possam encontrar e se conectar com você. Quem tiver sua **chave privada** pode usar seu perfil, e o White Noise não consegue recuperá-la para você.
 
-Os procedimentos abaixo cobrem Android e iOS. No Linux, use [Fazer backup e recuperar sua conta](/docs/using/recovery/linux) para senhas do cofre, chaves de identidade e limites de backup, e [Seu perfil](/docs/using/profiles/linux) para remover a conta. Não use o procedimento de backup do celular para recuperar um cofre do Linux.
+Os procedimentos abaixo cobrem Android e iOS. No Linux, use [Fazer backup e recuperar sua conta](/docs/using/recovery/linux) para senhas do cofre, chaves de identidade e limites de backup, e [Seu perfil](/docs/using/profiles/linux) para remover a conta. Não use o procedimento de backup do celular para recuperar um cofre do Linux. No macOS, veja [Fazer backup e recuperar sua conta](/docs/using/recovery/macos) e [Seu perfil](/docs/using/profiles/macos#sign-out).
 
 > **Importante:** Sua chave privada restaura apenas sua identidade. Depois de uma limpeza, os grupos, as mensagens e a mídia anteriores somem deste dispositivo, mesmo que você entre de novo com a mesma chave, e você precisa de novos convites para voltar aos grupos. Veja Recuperação para [Android](/docs/using/recovery/android) ou [iOS](/docs/using/recovery/ios).
 

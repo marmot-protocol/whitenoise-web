@@ -11,6 +11,7 @@
         "lead": "Escribe a una persona o inicia un chat de grupo. No necesitas correo electrónico.",
         "download": "Descargar",
         "firstChat": "Cómo iniciar un chat",
+        "macBuild": "Compila la app para Mac desde el código fuente",
         "note": "Gratis, de código abierto y sin anuncios."
     },
     "features": {

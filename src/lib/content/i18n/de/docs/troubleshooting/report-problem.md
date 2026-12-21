@@ -2,14 +2,15 @@
 
 Ein guter Bericht beschreibt, was passiert ist und wo, und vergleicht es dann mit dem, was du erwartet hast. Dabei gibt er so wenige Unterhaltungsdaten wie möglich preis.
 
-**Datenschutz zuerst.** Screenshots und Protokolle können die Namen und Schlüssel deiner Kontakte preisgeben. Kopierte Nachrichten verraten außerdem, was sie geschrieben haben. Schneide Angaben zu anderen Personen weg oder schwärze sie, und frage sie, bevor du etwas teilst, das sie geschrieben haben. Gruppendiagnoseprotokolle sind eine separate Option, die du ausdrücklich einschalten musst, und enthalten Gruppen- und Nachrichtenkennungen. Wenn du unter iOS und Android das Teilen von Protokollen einschaltest, werden infrage kommende Protokolle automatisch an die IPF hochgeladen.
+**Datenschutz zuerst.** Screenshots und Protokolle können die Namen und Schlüssel deiner Kontakte preisgeben. Kopierte Nachrichten verraten außerdem, was sie geschrieben haben. Schneide Angaben zu anderen Personen weg oder schwärze sie, und frage sie, bevor du etwas teilst, das sie geschrieben haben. Gruppendiagnoseprotokolle sind eine separate Option, die du ausdrücklich einschalten musst, und enthalten Gruppen- und Nachrichtenkennungen. Wenn du unter iOS und Android das Teilen von Protokollen einschaltest, werden infrage kommende Protokolle automatisch an die IPF hochgeladen. Unter macOS können beim Aktivieren auch bereits auf deinem Mac gespeicherte Protokolle hochgeladen werden.
 
 ## Wo du Probleme meldest
 
-Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem Support chatten**. Dieser Eintrag erscheint, solange ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Beides öffnet die Hilfe direkt in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt:
+Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem Support chatten**. Dieser Eintrag erscheint, solange ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Unter macOS öffne die Einstellungen und dann **Unterstützung**. Klicke auf **Chat starten** oder **Chat öffnen**. Alle drei öffnen die Hilfe direkt in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt:
 
 - [Android-Issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS-Issues](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [macOS-Issues](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Linux-Issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issues zum Agent-Connector](https://github.com/marmot-protocol/mdk/issues)
 - [Website-Issues](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Ein guter Bericht beschreibt, was passiert ist und wo, und vergleicht es dann mi
 
 ## Bevor du ein Problem meldest
 
-Zu den Protokollfunktionen unter Linux und ihren Datenschutzgrenzen siehe [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics).
+Zu den Protokollfunktionen unter Linux und ihren Datenschutzgrenzen siehe [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics). Für macOS siehe [macOS-Diagnose und lokale Protokolle](/docs/settings/macos/diagnostics).
 
 1. Notiere deine Plattform und dein Gerät. Füge auch deine White-Noise-Version hinzu; [Kompatibilität](/docs/compatibility#find-your-version) erklärt, wo sie erscheint.
 2. Schreibe die Schritte auf, die zum Problem geführt haben, und wann es passiert ist. Kopiere auch die genaue Fehlermeldung, falls eine erschienen ist.

@@ -9,7 +9,7 @@ Os relays permitem que seu perfil publique informações, receba convites de cha
 | Publicação | Onde publico (Perfil) | Retransmissões de conta | Publica seu perfil e suas informações de conexão. As edições são publicadas como sua lista de relays NIP-65. |
 | Recebimento | Onde recebo (Caixa de entrada) | Relays da caixa de entrada | Onde as pessoas enviam convites de chat e de grupo para você. As edições são publicadas como sua lista de relays da caixa de entrada. |
 
-Os controles de relays do Android e do iOS abaixo exigem URLs wss://. Para os controles de relays do Linux, veja [Configurações do Linux](/docs/settings/linux).
+Os controles de relays do Android e do iOS abaixo exigem URLs wss://. Para os controles de relays do Linux, veja [Configurações do Linux](/docs/settings/linux). No macOS, veja [Configurações do macOS](/docs/settings/macos#relays).
 
 ## Android
 
@@ -60,4 +60,4 @@ Para remover um relay, deslize-o para a esquerda e exclua-o, ou toque em **Edita
 
 ## Chaves de convite
 
-As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos relays para que outras pessoas possam adicionar você a grupos. Veja [Identidade e chaves](/docs/settings/identity) e Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) ou [Linux](/docs/using/groups/linux).
+As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos relays para que outras pessoas possam adicionar você a grupos. Veja [Identidade e chaves](/docs/settings/identity) e Grupos para [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) ou [Linux](/docs/using/groups/linux). No macOS, veja [Grupos](/docs/using/groups/macos).

@@ -11,6 +11,7 @@
         "lead": "给一个人发消息，或发起群聊。无需电子邮箱。",
         "download": "下载",
         "firstChat": "了解如何开始聊天",
+        "macBuild": "从源代码构建 Mac 应用",
         "note": "免费、开源、无广告。"
     },
     "features": {

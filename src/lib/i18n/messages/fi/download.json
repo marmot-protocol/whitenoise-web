@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Lataa",
-        "description": "Lataa White Noise maksutta iPhonelle App Storesta tai Androidille Zapstoresta, Google Playsta tai GitHubista. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+        "description": "Hanki White Noise iPhonelle tai Androidille tai koosta Mac-sovellus lähdekoodista. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
     },
     "schema": {
-        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle ja Androidille."
+        "description": "Hanki White Noise iPhonelle tai Androidille tai koosta Mac-sovellus lähdekoodista."
     },
     "intro": {
         "title": "Lataa White Noise",
@@ -18,10 +18,15 @@
         "android": {
             "name": "Android",
             "requires": "Vaatii Android 11:n tai uudemman."
+        },
+        "mac": {
+            "name": "Mac",
+            "requires": "Koosta sovellus lähdekoodista Macilla, jossa on Applen siru ja macOS 15.6 tai uudempi."
         }
     },
     "stores": {
-        "githubRelease": "GitHub-julkaisu"
+        "githubRelease": "GitHub-julkaisu",
+        "macSource": "Lähdekoodi GitHubissa"
     },
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {
@@ -38,6 +43,7 @@
         },
         "iphone": "Ensimmäinen keskustelu iPhonella",
         "android": "Ensimmäinen keskustelu Androidilla",
+        "mac": "Ensimmäinen keskustelu Macilla",
         "faq": "Katso kaikki kysymykset"
     }
 }

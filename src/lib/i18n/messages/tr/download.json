@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "İndir",
-        "description": "White Noise’u iPhone için App Store’dan, Android için Zapstore, Google Play veya GitHub’dan ücretsiz indirin. Telefon numarası veya e-posta gerekmez."
+        "description": "iPhone veya Android için White Noise’u indirin ya da Mac uygulamasını kaynak koddan derleyin. Telefon numarası veya e-posta adresi gerekmez."
     },
     "schema": {
-        "description": "Gizliliğe odaklanan mesajlaşma uygulaması White Noise’u iPhone ve Android için indirin."
+        "description": "iPhone veya Android için White Noise’u indirin ya da Mac uygulamasını kaynak koddan derleyin."
     },
     "intro": {
         "title": "White Noise’u indirin",
@@ -18,10 +18,15 @@
         "android": {
             "name": "Android",
             "requires": "Android 11 veya üzeri gerekir."
+        },
+        "mac": {
+            "name": "Mac",
+            "requires": "Uygulamayı Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü Mac’te kaynak koddan derleyin."
         }
     },
     "stores": {
-        "githubRelease": "GitHub sürümü"
+        "githubRelease": "GitHub sürümü",
+        "macSource": "GitHub’da kaynak kod"
     },
     "setUp": "{platform} kurulumu",
     "firstMessage": {
@@ -38,6 +43,7 @@
         },
         "iphone": "iPhone’da ilk sohbet",
         "android": "Android’de ilk sohbet",
+        "mac": "Mac’te ilk sohbet",
         "faq": "Tüm sorular"
     }
 }

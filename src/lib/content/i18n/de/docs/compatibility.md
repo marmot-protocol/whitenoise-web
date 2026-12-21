@@ -1,6 +1,6 @@
 # Kompatibilität
 
-Diese Seite listet die Release- und Quellstände auf, gegen die diese Anleitungen geprüft wurden. Andere Anleitungen verweisen hierher, damit die Versionsangaben an einer Stelle stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Linux-Paketen siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
+Diese Seite listet die Release- und Quellstände auf, gegen die diese Anleitungen geprüft wurden. Andere Anleitungen verweisen hierher, damit die Versionsangaben an einer Stelle stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Linux-Paketen siehe [White Noise installieren und einrichten](/docs/get-started/install/linux). Für die Mac-App siehe [macOS](/docs/get-started/install/macos).
 
 ## Prüfstände der Plattformen
 
@@ -37,6 +37,14 @@ Pakete sind für x86-64 verfügbar, für ARM64 gibt es einen portablen Tarball. 
 
 Die Steuerung für neue Chats unterscheidet sich zwischen diesen Ständen. Der veröffentlichte Build öffnet ein Formular für Adresse und Gruppenname und erlaubt eine Gruppe ohne weiteres Mitglied. Der geprüfte Quellstand verwendet eine Kontaktauswahl, gefolgt von **Neue Gruppe**, und verlangt ein erstes Mitglied. Die Anleitungen beschreiben den geprüften Quellstand; Screenshots stehen neben Bedienelementen, die im aufgenommenen Release vorhanden sind.
 
+### macOS
+
+Du brauchst einen Mac mit Apple-Chip und macOS 15.6 oder neuer. Ein öffentlicher Download steht noch aus. Baue die App aus dem [Quellcode](https://github.com/marmot-protocol/whitenoise-mac), wie in [White Noise installieren und einrichten](/docs/get-started/install/macos) beschrieben.
+
+- Geprüfter Quellstand: Version 2026.12.18, Build 33, Commit `7add87eeaed2ef90578428bcef78194185271e70`, geprüft am 20. Dezember 2026.
+- Nachweis: Der Quellcode wurde geprüft. Für diese Anleitungen wurde die App weder gebaut noch ausgeführt. Die macOS-Anleitungen enthalten keine Bildschirmfotos.
+- Ausstehende Prüfungen: App-Ausführung, Nachrichtenzustellung, Mitteilungen, Geräteverknüpfung und Wiederherstellung.
+
 ### Computer für den Agent-Connector
 
 Die aktuelle Einrichtungsanleitung auf der Website nennt Mac und Linux. Ob Windows unterstützt wird, ist unbekannt.
@@ -44,11 +52,12 @@ Die aktuelle Einrichtungsanleitung auf der Website nennt Mac und Linux. Ob Windo
 ## Was das bedeutet
 
 - Die Anleitungen für iOS und Android beruhen auf den oben genannten geprüften Quellständen. Die iOS-Screenshots stammen aus zwei getrennt gekennzeichneten lokalen Builds. Wenn ein Bedienelement abweicht, vergleiche deine App-Version mit dem Stand ihrer Plattform und aktualisiere die App, sobald ein neueres Release verfügbar ist.
+- Die macOS-Anleitungen beziehen sich auf den oben genannten Quellstand. Ein öffentlicher Mac-Build stand zum Vergleich nicht zur Verfügung.
 - Die Linux-Anleitungen beruhen auf dem oben genannten geprüften Quellstand, der neuere Bedienelemente enthalten kann als das öffentliche Release. Die Linux-App verwendet einen passwortverschlüsselten Tresor und hat ein eigenes Backup-Verfahren; die Anleitungen zur Wiederherstellung auf dem Handy gelten nicht für diesen Tresor.
 - Die Screenshots von Geräten verwenden synthetische Testdaten und zeigen, wie du dich durch die App bewegst. Die Nachrichtenzustellung zwischen echten Geräten lag außerhalb ihres Umfangs. Zusätzliche App-Illustrationen verwenden die im Android-Projekt eingecheckten UI-Referenzbilder im geprüften Quellstand. Sie veranschaulichen Bedienelemente, ohne zu behaupten, dass diese Funktionen auf einem Gerät gelaufen sind.
 - Die Anleitungen wurden gegen diese Quellen geprüft und wurden bei keinem Release durchgängig von Anfang bis Ende getestet.
 - Gemischte App-Versionen und gemischte Clients wurden weiterhin nicht als Ganzes zusammen getestet.
-- Verknüpfte Geräte sind noch in Entwicklung. Eine zweite Installation synchronisiert deinen Verlauf nicht.
+- Auf iPhone, Android und Linux ist die Geräteverknüpfung noch in Entwicklung. Eine zweite Installation synchronisiert deinen Verlauf nicht. Im geprüften Mac-Quellstand kannst du Geräte verknüpfen, wenn in den Einstellungen **Geräte** erscheint. Siehe [Diesen Mac mit einem anderen Gerät verknüpfen](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - Agent-Connectors laufen auf deinem Mac oder Linux-Computer, getrennt von der Handy-App.
 
 Den festgelegten MDK-Quellstand, die Rust-Toolchain und das Ergebnis des gezielten Tests findest du unter [Build-Schnellstart](/docs/build/quickstart).
@@ -58,6 +67,8 @@ Den festgelegten MDK-Quellstand, die Rust-Toolchain und das Ergebnis des gezielt
 Öffne auf dem iPhone Einstellungen, dann Allgemein, dann iPhone-Speicher, und wähle White Noise aus, um die installierte Version zu sehen. Öffne auf Android **Einstellungen > Hilfe & Support > Hilfe > Über und Lizenzen**. **Version** und **Build-Nummer** zeigen, was installiert ist. Vergleiche sie mit den Release-Namen auf GitHub Releases, zum Beispiel `android-v2026.11.17`. Auch die System-App-Details von Android zu White Noise zeigen die Version an.
 
 Öffne unter Linux **Einstellungen > Über** und vergleiche die Version mit dem Linux-GitHub-Release-Tag.
+
+Öffne unter macOS die Einstellungen. Version und Build stehen unten in der Seitenleiste hinter **White Noise ·**.
 
 ## Ein Problem melden
 

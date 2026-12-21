@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "Gizlilik denetimleri",
         "description": "Linux kasa kilidini, bağlantı ve harita denetimlerini, bildirim önizlemelerini, kişi engellemeyi ve proxy ayarlarını tam klasör şifrelemesi varsaymadan kullanın."
+    },
+    "settings/macos": {
+        "title": "macOS ayarları",
+        "description": "Mac’inizde bir White Noise ayarını bulun ve neyi değiştirdiğini görün."
+    },
+    "settings/macos/diagnostics": {
+        "title": "macOS tanılama ve yerel günlükler",
+        "description": "macOS için White Noise’un hangi tanılama verilerini paylaşacağını seçin. Mac’inizde günlükleri yükleyin, temizleyin veya dışa aktarın."
+    },
+    "get-started/install/macos": {
+        "title": "White Noise'u kurun ve ayarlayın",
+        "description": "Apple çipli bir Mac’te White Noise’u kurun, ardından profil oluşturun veya oturum açın."
+    },
+    "get-started/first-message/macos": {
+        "title": "Mesaj gönderin",
+        "description": "Mac’inizde White Noise ile birini bulun, sohbet başlatın ve davetleri yanıtlayın."
+    },
+    "using/profiles/macos": {
+        "title": "Profiliniz",
+        "description": "Mac’inizde profilinizi düzenleyin ve paylaşın. Profiller arasında geçiş yapın, oturumu kapatın veya profil silin."
+    },
+    "using/contacts/macos": {
+        "title": "Kişiler",
+        "description": "Kimi takip ettiğinizi görün, takma ad kaydedin, gruplara kişi ekleyin ve Mac’inizde birini engelleyin veya bildirin."
+    },
+    "using/groups/macos": {
+        "title": "Gruplar",
+        "description": "Mac’inizde grup oluşturun, üyeleri ve yöneticileri yönetin, gruptan ayrılın veya grubu kapatın ve bildirimleri ele alın."
+    },
+    "using/messages/macos": {
+        "title": "Mesajlar",
+        "description": "Mac’inizde mesajlara yanıt verin veya tepki ekleyin. Mesajları düzenleyin, iletin, çevirin, arayın, silin veya bildirin."
+    },
+    "using/media/macos": {
+        "title": "Medya ve indirmeler",
+        "description": "Mac’inizde dosya, sesli mesaj, GIF ve çıkartma gönderin. Medyayı açıp kaydedin, indirmeleri ve depolamayı yönetin."
+    },
+    "using/notifications/macos": {
+        "title": "Bildirimler",
+        "description": "Mac’inizde bildirimlere izin verin, bunları profil bazında açın ve ne göstereceklerini seçin."
+    },
+    "using/recovery/macos": {
+        "title": "Hesabınızı yedekleyin ve kurtarın",
+        "description": "Özel anahtarınızı yedekleyin, anahtarla oturum açın ve Mac’inizi diğer cihazlarınıza bağlayın."
+    },
+    "using/privacy/macos": {
+        "title": "Gizlilik ve güvenlik ayarları",
+        "description": "Mac’inizde uzak içeriği, engellenen kullanıcıları ve tanılamayı yönetin veya uygulama verilerini silin."
     }
 }

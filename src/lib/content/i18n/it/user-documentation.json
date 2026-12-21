@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "Controlli della privacy",
         "description": "Usa il blocco della cassaforte su Linux, i controlli di link e mappe, le anteprime delle notifiche, il blocco dei contatti e le impostazioni del proxy senza dare per scontata la cifratura dell'intera cartella."
+    },
+    "settings/macos": {
+        "title": "Impostazioni di macOS",
+        "description": "Trova un’impostazione di White Noise sul Mac e scopri cosa modifica."
+    },
+    "settings/macos/diagnostics": {
+        "title": "Diagnostica di macOS e log locali",
+        "description": "Scegli quali dati diagnostici condivide White Noise per macOS. Invia, cancella o esporta i log sul Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Installa e configura White Noise",
+        "description": "Installa White Noise su un Mac con chip Apple, poi crea un profilo o accedi."
+    },
+    "get-started/first-message/macos": {
+        "title": "Invia un messaggio",
+        "description": "Trova una persona, avvia una chat e rispondi agli inviti in White Noise sul Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Il tuo profilo",
+        "description": "Modifica e condividi il tuo profilo, passa a un altro profilo, esci o elimina un profilo sul Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contatti",
+        "description": "Controlla chi segui, salva soprannomi, aggiungi persone ai gruppi, bloccale o segnalale sul Mac."
+    },
+    "using/groups/macos": {
+        "title": "Gruppi",
+        "description": "Crea un gruppo, gestisci membri e amministratori, esci dal gruppo o chiudilo e gestisci le segnalazioni sul Mac."
+    },
+    "using/messages/macos": {
+        "title": "Messaggi",
+        "description": "Rispondi ai messaggi, aggiungi reazioni, modificane il testo, inoltrali, traducili, cercali, eliminali o segnalali sul Mac."
+    },
+    "using/media/macos": {
+        "title": "Contenuti multimediali e download",
+        "description": "Invia file, messaggi vocali, GIF e adesivi. Apri e salva i contenuti multimediali e gestisci download e spazio sul Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notifiche",
+        "description": "Consenti le notifiche, attivale per ogni profilo e scegli cosa mostrano sul Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Esegui il backup e recupera il tuo account",
+        "description": "Fai il backup della chiave privata, accedi con la chiave e collega il Mac agli altri dispositivi."
+    },
+    "using/privacy/macos": {
+        "title": "Impostazioni di privacy e sicurezza",
+        "description": "Gestisci contenuti remoti, utenti bloccati, diagnostica e cancellazione dei dati dell’app sul Mac."
     }
 }

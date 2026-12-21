@@ -2,14 +2,15 @@
 
 İyi bir rapor, neyin nerede olduğunu anlatır, ardından bunu beklediğinizle karşılaştırır. Sohbet verilerini mümkün olduğunca az paylaşır.
 
-**Önce gizlilik.** Ekran görüntüleri ve günlükler kişilerinizin adlarını ve anahtarlarını açığa çıkarabilir. Kopyalanan mesajlar ise sözcüklerini de açığa çıkarır. Başkalarının bilgilerini kırpın veya gizleyin ve onların yazdığı herhangi bir şeyi paylaşmadan önce kendilerine sorun. Grup tanılama günlükleri ayrı bir isteğe bağlı tercihtir ve grup ile mesaj tanımlayıcılarını içerir. iOS ve Android'de günlük paylaşımını açmak, uygun günlükleri IPF'ye otomatik olarak yükler.
+**Önce gizlilik.** Ekran görüntüleri ve günlükler kişilerinizin adlarını ve anahtarlarını açığa çıkarabilir. Kopyalanan mesajlar ise sözcüklerini de açığa çıkarır. Başkalarının bilgilerini kırpın veya gizleyin ve onların yazdığı herhangi bir şeyi paylaşmadan önce kendilerine sorun. Grup tanılama günlükleri ayrı bir isteğe bağlı tercihtir ve grup ile mesaj tanımlayıcılarını içerir. iOS ve Android'de günlük paylaşımını açmak, uygun günlükleri IPF'ye otomatik olarak yükler. macOS’ta bu seçeneği açtığınızda Mac’inizde zaten kayıtlı olan günlükler de yüklenebilir.
 
 ## Nereye bildirilir
 
-Android'de **Ayarlar > Yardım ve destek > Destek ile sohbet** yolunu açın; bu, bir profil etkinken görünür. iOS'ta **Ayarlar > Destekle sohbet et** yolunu açın. İkisi de White Noise içinde yardımı açar. Yeniden üretilebilir bir hata için etkilenen projeyi seçin:
+Android'de **Ayarlar > Yardım ve destek > Destek ile sohbet** yolunu açın; bu, bir profil etkinken görünür. iOS'ta **Ayarlar > Destekle sohbet et** yolunu açın. macOS’ta ayarları açın, **Destek** bölümüne gidin ve **Sohbeti Başlat** veya **Sohbeti Aç** düğmesine tıklayın. Bu seçeneklerin hepsi White Noise içinde yardımı açar. Yeniden üretilebilir bir hata için etkilenen projeyi seçin:
 
 - [Android sorunları](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS sorunları](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [macOS sorunları](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Linux sorunları](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Ajan bağlayıcısı sorunları](https://github.com/marmot-protocol/mdk/issues)
 - [Web sitesi sorunları](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Android'de **Ayarlar > Yardım ve destek > Destek ile sohbet** yolunu açın; bu
 
 ## Bildirmeden önce
 
-Linux günlük denetimleri ve gizlilik sınırları için bkz. [Linux tanılama ve yerel günlükler](/docs/settings/linux/diagnostics).
+Linux günlük denetimleri ve gizlilik sınırları için bkz. [Linux tanılama ve yerel günlükler](/docs/settings/linux/diagnostics). macOS için [macOS tanılama ve yerel günlükler](/docs/settings/macos/diagnostics) kılavuzuna bakın.
 
 1. Platformunuzu ve cihazınızı not edin. White Noise sürümünüzü de ekleyin; nerede göründüğünü [Uyumluluk](/docs/compatibility#find-your-version) sayfası açıklar.
 2. Soruna yol açan adımları ve ne zaman olduğunu yazın. Bir hata etiketi göründüyse onu da aynen kopyalayın.

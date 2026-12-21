@@ -1,6 +1,6 @@
 # Yhteensopivuus
 
-Tällä sivulla luetellaan julkaisu- ja lähdeversiot, joiden perusteella nämä oppaat on tarkistettu. Muut oppaat viittaavat tänne, jotta versiotiedot pysyvät yhdessä paikassa. Mobiilisovellukset löytyvät sivulta [Lataa](/download). Linux-paketit löytyvät oppaasta [White Noisen asennus ja käyttöönotto](/docs/get-started/install/linux).
+Tällä sivulla luetellaan julkaisu- ja lähdeversiot, joiden perusteella nämä oppaat on tarkistettu. Muut oppaat viittaavat tänne, jotta versiotiedot pysyvät yhdessä paikassa. Mobiilisovellukset löytyvät sivulta [Lataa](/download). Linux-paketit löytyvät oppaasta [White Noisen asennus ja käyttöönotto](/docs/get-started/install/linux). Mac-sovelluksen ohjeet löydät [macOS-oppaasta](/docs/get-started/install/macos).
 
 ## Alustojen versiot
 
@@ -39,6 +39,14 @@ Suomenkieliset kuvat yhteystiedoista, ilmoituksista, audit-lokeista, profiilista
 
 Uuden keskustelun hallintalaitteet poikkeavat näissä versioissa toisistaan. Julkaistu koontiversio avaa lomakkeen, jossa annetaan osoite ja ryhmän nimi, ja sallii ryhmän ilman toista jäsentä. Tarkistettu lähde käyttää yhteystietojen valitsinta, jonka jälkeen valitaan **Uusi ryhmä**, ja vaatii ensimmäisen jäsenen. Oppaat kuvaavat tarkistettua lähdettä; kuvakaappaukset on sijoitettu sellaisten hallintalaitteiden viereen, jotka ovat kuvatussa julkaisussa.
 
+### macOS
+
+Tarvitset Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Julkista latausta ei vielä ole. Jos haluat käyttää sovellusta nyt, koosta se [lähdekoodista](https://github.com/marmot-protocol/whitenoise-mac). Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/macos).
+
+- Tarkistettu lähdekoodi: versio 2026.12.18, koonti 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, tarkistettu 20. joulukuuta 2026.
+- Tarkistustapa: lähdekoodin tarkistus. Sovellusta ei koottu eikä ajettu näitä oppaita varten. macOS-oppaissa ei ole kuvakaappauksia.
+- Tarkistamatta: sovelluksen ajo, viestien toimitus, ilmoitukset, laitteiden linkitys ja palauttaminen.
+
 ### Agenttiliittimen tietokone
 
 Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Windows-tuesta ei ole tietoa.
@@ -46,11 +54,12 @@ Verkkosivuston nykyisessä käyttöönotto-oppaassa mainitaan Mac ja Linux. Wind
 ## Mitä tämä tarkoittaa
 
 - iOS- ja Android-ohjeet perustuvat yllä oleviin tarkistettuihin lähteisiin. iOS-kuvakaappaukset kattavat kaksi erikseen tunnistettua paikallista koontiversiota. Jos jokin hallintalaite poikkeaa, vertaa sovelluksesi versiota alustan versiotietoihin ja päivitä sovellus, jos uudempi julkaisu on saatavilla.
+- macOS-ohjeet perustuvat yllä mainittuun tarkistettuun lähdekoodiin. Julkista Mac-koontia ei ollut käytettävissä vertailuun.
 - Linux-ohjeet perustuvat yllä olevaan tarkistettuun lähteeseen, joka voi sisältää julkaistua versiota uudempia hallintalaitteita. Linux-sovellus käyttää salasanalla salattua holvia, ja sillä on oma varmuuskopiointitapansa; puhelimen palautusohjeet eivät koske tätä holvia.
 - Laitteilta otetuissa kuvakaappauksissa on synteettistä testidataa, ja ne näyttävät, miten sovelluksessa liikutaan. Viestien toimitus oikeiden laitteiden välillä ei kuulunut niiden tarkoitukseen. Muut sovelluskuvitukset perustuvat Android-projektin versionhallinnassa oleviin käyttöliittymän viitekuviin tarkistetulla lähteellä. Ne havainnollistavat hallintalaitteita väittämättä, että kyseiset toiminnot olisi ajettu laitteella.
 - Oppaat on tarkistettu näitä lähteitä vastaan, mutta niitä ei ole testattu kokonaisuudessaan päästä päähän jokaisella julkaisulla.
 - Sekaversioita ja eri asiakasohjelmien yhdistelmiä ei ole testattu yhdessä kokonaisuutena.
-- Yhdistetyt laitteet ovat yhä kehitteillä. Toinen asennus ei synkronoi historiaasi.
+- Laitteiden linkitys on vielä kehitteillä iPhonella, Androidilla ja Linuxilla. Toinen asennus ei synkronoi historiaasi. Macin tarkistetulla lähdeversiolla linkitys onnistuu, jos asetuksissa näkyy **Laitteet**. Katso [Linkitä tämä Mac toiseen laitteeseen](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - Agenttiliittimet toimivat Macissa tai Linux-tietokoneessa erillään puhelinsovelluksesta.
 
 Kiinnitetystä MDK-lähteestä, Rust-työkaluketjusta ja kohdennetusta testituloksesta kerrotaan oppaassa [Pikaopas koontiin](/docs/build/quickstart).
@@ -60,6 +69,8 @@ Kiinnitetystä MDK-lähteestä, Rust-työkaluketjusta ja kohdennetusta testitulo
 iPhonessa avaa Asetukset, sitten Yleiset, sitten iPhonen tallennustila ja valitse White Noise, niin näet asennetun version. Androidissa avaa **Asetukset > Ohjeet ja tuki > Ohje > Tietoja ja lisenssit**. **Versio** ja **Koontiversio** näyttävät, mikä on asennettuna. Vertaa niitä GitHub Releasesin julkaisunimiin, kuten `android-v2026.11.17`. Myös Androidin järjestelmän sovellustiedot näyttävät White Noisen version.
 
 Linuxissa avaa **Asetukset > Tietoja** ja vertaa versiota Linuxin GitHub-julkaisun tunnisteeseen.
+
+Avaa macOS:ssä asetukset. Versio ja koonti näkyvät sivupalkin alareunassa kohdan **White Noise ·** jälkeen.
 
 ## Ilmoita ongelmasta
 

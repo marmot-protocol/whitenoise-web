@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "Yksityisyyden hallinta",
         "description": "Käytä Linuxin holvin lukitusta, linkki- ja karttavalintoja, ilmoitusten esikatseluja, yhteystietojen estoa ja välityspalvelinasetuksia olettamatta koko kansion salausta."
+    },
+    "settings/macos": {
+        "title": "macOS-asetukset",
+        "description": "Etsi White Noisen asetus Macillasi ja katso, mihin se vaikuttaa."
+    },
+    "settings/macos/diagnostics": {
+        "title": "macOS:n diagnostiikka ja paikalliset lokit",
+        "description": "Valitse, mitä diagnostiikkatietoja White Noise jakaa. Lähetä, tyhjennä tai vie Macisi lokit."
+    },
+    "get-started/install/macos": {
+        "title": "Asenna White Noise ja ota se käyttöön",
+        "description": "Ota White Noise käyttöön Applen sirulla varustetulla Macilla. Luo profiili tai kirjaudu sisään."
+    },
+    "get-started/first-message/macos": {
+        "title": "Lähetä viesti",
+        "description": "Etsi henkilö, aloita keskustelu ja vastaa kutsuihin Macin White Noisessa."
+    },
+    "using/profiles/macos": {
+        "title": "Profiilisi",
+        "description": "Muokkaa ja jaa profiilisi. Vaihda profiilia, kirjaudu ulos tai poista profiili Macillasi."
+    },
+    "using/contacts/macos": {
+        "title": "Yhteystiedot",
+        "description": "Katso, keitä seuraat. Tallenna lempinimiä, lisää henkilöitä ryhmiin, estä heitä tai tee ilmoitus Macillasi."
+    },
+    "using/groups/macos": {
+        "title": "Ryhmät",
+        "description": "Luo ryhmä, hallitse jäseniä ja ylläpitäjiä, poistu ryhmästä tai sulje se ja käsittele ilmoituksia Macillasi."
+    },
+    "using/messages/macos": {
+        "title": "Viestit",
+        "description": "Vastaa viesteihin ja reagoi niihin. Muokkaa, välitä, käännä, hae ja poista viestejä tai ilmoita niistä Macillasi."
+    },
+    "using/media/macos": {
+        "title": "Media ja lataukset",
+        "description": "Lähetä tiedostoja, ääniviestejä, GIF-kuvia ja tarroja. Avaa ja tallenna mediaa sekä hallitse latauksia ja tallennustilaa Macillasi."
+    },
+    "using/notifications/macos": {
+        "title": "Ilmoitukset",
+        "description": "Salli ilmoitukset, ota ne käyttöön profiilikohtaisesti ja valitse, mitä ne näyttävät Macillasi."
+    },
+    "using/recovery/macos": {
+        "title": "Tilin varmuuskopiointi ja palautus",
+        "description": "Varmuuskopioi yksityinen avaimesi, kirjaudu sillä sisään ja linkitä Macisi muihin laitteisiisi."
+    },
+    "using/privacy/macos": {
+        "title": "Yksityisyys- ja suojausasetukset",
+        "description": "Hallitse etäsisältöä, estettyjä käyttäjiä ja diagnostiikkaa sekä poista sovellustiedot Macillasi."
     }
 }

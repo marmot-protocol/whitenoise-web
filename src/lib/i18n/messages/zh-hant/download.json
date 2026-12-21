@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "下載",
-        "description": "從 App Store 免費下載 iPhone 版 White Noise，或從 Zapstore、Google Play 或 GitHub 免費下載 Android 版。無需電話號碼或電子郵件地址。"
+        "description": "下載適用於 iPhone 或 Android 的 White Noise，或從原始碼建置 Mac 應用程式。不需要電話號碼或電子郵件地址。"
     },
     "schema": {
-        "description": "下載 White Noise 私密通訊軟體，適用於 iPhone 和 Android。"
+        "description": "下載適用於 iPhone 或 Android 的 White Noise，或從原始碼建置 Mac 應用程式。"
     },
     "intro": {
         "title": "下載 White Noise",
@@ -18,10 +18,15 @@
         "android": {
             "name": "Android",
             "requires": "需要 Android 11 或更新版本。"
+        },
+        "mac": {
+            "name": "Mac",
+            "requires": "在搭載 Apple 晶片且執行 macOS 15.6 或更新版本的 Mac 上從原始碼建置。"
         }
     },
     "stores": {
-        "githubRelease": "GitHub 發行版本"
+        "githubRelease": "GitHub 發行版本",
+        "macSource": "GitHub 上的原始碼"
     },
     "setUp": "在 {platform} 上設定",
     "firstMessage": {
@@ -38,6 +43,7 @@
         },
         "iphone": "在 iPhone 上開始第一次聊天",
         "android": "在 Android 上開始第一次聊天",
+        "mac": "在 Mac 上開始第一次聊天",
         "faq": "查看所有問題"
     }
 }

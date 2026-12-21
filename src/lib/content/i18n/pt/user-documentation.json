@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "Controles de privacidade",
         "description": "Use o bloqueio do cofre no Linux, os controles de links e mapas, as prévias de notificações, o bloqueio de contatos e as configurações de proxy sem presumir criptografia da pasta inteira."
+    },
+    "settings/macos": {
+        "title": "Configurações do macOS",
+        "description": "Encontre uma configuração do White Noise no Mac e veja o que ela muda."
+    },
+    "settings/macos/diagnostics": {
+        "title": "Diagnóstico e logs locais do macOS",
+        "description": "Escolha quais dados de diagnóstico o White Noise para macOS compartilha. Envie, apague ou exporte os logs do Mac."
+    },
+    "get-started/install/macos": {
+        "title": "Instalar e configurar o White Noise",
+        "description": "Instale o White Noise em um Mac com chip da Apple. Depois crie um perfil ou faça login."
+    },
+    "get-started/first-message/macos": {
+        "title": "Enviar uma mensagem",
+        "description": "Encontre uma pessoa, inicie uma conversa e responda a convites no White Noise no Mac."
+    },
+    "using/profiles/macos": {
+        "title": "Seu perfil",
+        "description": "Edite e compartilhe seu perfil, alterne entre perfis, saia da conta ou exclua um perfil no Mac."
+    },
+    "using/contacts/macos": {
+        "title": "Contatos",
+        "description": "Veja quem você segue, salve apelidos, adicione pessoas a grupos e bloqueie ou denuncie alguém no Mac."
+    },
+    "using/groups/macos": {
+        "title": "Grupos",
+        "description": "Crie um grupo, gerencie membros e admins, saia do grupo ou encerre-o e cuide das denúncias no Mac."
+    },
+    "using/messages/macos": {
+        "title": "Mensagens",
+        "description": "Responda, reaja, edite, encaminhe, traduza, pesquise, exclua e denuncie mensagens no Mac."
+    },
+    "using/media/macos": {
+        "title": "Mídia e downloads",
+        "description": "Envie arquivos, mensagens de voz, GIFs e figurinhas. Abra e salve mídias e gerencie downloads e armazenamento no Mac."
+    },
+    "using/notifications/macos": {
+        "title": "Notificações",
+        "description": "Permita notificações, ative-as por perfil e escolha o que elas mostram no Mac."
+    },
+    "using/recovery/macos": {
+        "title": "Faça backup e recupere sua conta",
+        "description": "Faça backup da chave privada, entre com ela e vincule seu Mac aos outros dispositivos."
+    },
+    "using/privacy/macos": {
+        "title": "Configurações de privacidade e segurança",
+        "description": "Controle conteúdo remoto e diagnósticos, gerencie usuários bloqueados e apague dados do app no Mac."
     }
 }

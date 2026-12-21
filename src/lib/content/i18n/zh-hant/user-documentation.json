@@ -230,5 +230,53 @@
     "using/privacy/linux": {
         "title": "隱私控制",
         "description": "使用 Linux 的保管庫鎖定、連結與地圖控制、通知預覽、聯絡人封鎖和代理設定，且不假設整個資料夾都已加密。"
+    },
+    "settings/macos": {
+        "title": "macOS 設定",
+        "description": "在 Mac 上找到 White Noise 的各項設定，了解它們的作用。"
+    },
+    "settings/macos/diagnostics": {
+        "title": "macOS 診斷和本機記錄",
+        "description": "選擇 White Noise 在 macOS 上分享的診斷資料，並上傳、清除或匯出 Mac 上的記錄。"
+    },
+    "get-started/install/macos": {
+        "title": "安裝並設定 White Noise",
+        "description": "在搭載 Apple 晶片的 Mac 上安裝 White Noise，然後建立個人檔案或登入。"
+    },
+    "get-started/first-message/macos": {
+        "title": "傳送訊息",
+        "description": "在 Mac 上的 White Noise 找到聯絡人、發起聊天並回應邀請。"
+    },
+    "using/profiles/macos": {
+        "title": "你的個人檔案",
+        "description": "在 Mac 上編輯與分享個人檔案、切換個人檔案、登出或刪除個人檔案。"
+    },
+    "using/contacts/macos": {
+        "title": "聯絡人",
+        "description": "在 Mac 上查看追蹤對象、儲存暱稱、將聯絡人加入群組，或封鎖及檢舉他人。"
+    },
+    "using/groups/macos": {
+        "title": "群組",
+        "description": "在 Mac 上建立群組、管理成員和管理員、退出或結束群組，以及處理檢舉。"
+    },
+    "using/messages/macos": {
+        "title": "訊息",
+        "description": "在 Mac 上回覆訊息及加上表情回應，也能編輯、轉寄、翻譯、搜尋、刪除和檢舉訊息。"
+    },
+    "using/media/macos": {
+        "title": "媒體與下載",
+        "description": "在 Mac 上傳送檔案、語音訊息、GIF 和貼圖，開啟和儲存媒體，管理下載和儲存空間。"
+    },
+    "using/notifications/macos": {
+        "title": "通知",
+        "description": "在 Mac 上允許通知、依個人檔案開啟通知，並選擇通知顯示的內容。"
+    },
+    "using/recovery/macos": {
+        "title": "備份與復原你的帳號",
+        "description": "備份私密金鑰、用它登入，並將 Mac 連結至其他裝置。"
+    },
+    "using/privacy/macos": {
+        "title": "隱私與安全設定",
+        "description": "在 Mac 上管理遠端內容、封鎖清單和診斷資料，或清除應用程式資料。"
     }
 }

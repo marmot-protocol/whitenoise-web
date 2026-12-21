@@ -2,14 +2,15 @@
 
 Una buona segnalazione descrive cosa è successo, dove è successo e cosa ti aspettavi. Includi il minimo indispensabile di dati delle conversazioni.
 
-**Prima di tutto la privacy.** Screenshot e log possono esporre i nomi e le chiavi dei tuoi contatti. I messaggi copiati espongono anche le loro parole. Ritaglia o oscura i dati delle altre persone, e chiedi loro il permesso prima di condividere qualcosa che hanno scritto. La condivisione dei log diagnostici dei gruppi si attiva separatamente, su tua scelta. Questi log includono identificatori di gruppi e messaggi. Su iOS e Android, attivare la condivisione dei log carica automaticamente i log idonei a IPF.
+**Prima di tutto la privacy.** Screenshot e log possono esporre i nomi e le chiavi dei tuoi contatti. I messaggi copiati espongono anche le loro parole. Ritaglia o oscura i dati delle altre persone, e chiedi loro il permesso prima di condividere qualcosa che hanno scritto. La condivisione dei log diagnostici dei gruppi si attiva separatamente, su tua scelta. Questi log includono identificatori di gruppi e messaggi. Su iOS e Android, attivare la condivisione dei log carica automaticamente i log idonei a IPF. Su macOS, attivando l’opzione potresti inviare anche i log già salvati sul Mac.
 
 ## Dove segnalare
 
-Su Android, apri **Impostazioni > Aiuto e supporto > Chatta con l'assistenza**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Entrambe aprono l'aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
+Su Android, apri **Impostazioni > Aiuto e supporto > Chatta con l'assistenza**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Su macOS, apri le impostazioni, vai su **Supporto** e fai clic su **Inizia chat** o **Apri chat**. Tutte e tre le opzioni aprono l’aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
 
 - [Issue di Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issue di iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [Issue di macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Issue di Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issue del connettore per agenti](https://github.com/marmot-protocol/mdk/issues)
 - [Issue del sito web](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Apri **Impostazioni > Aiuto e supporto > Aiuto > Segnala un bug**. Prima, White 
 
 ## Prima di segnalare
 
-Per i controlli dei log su Linux e i loro limiti di privacy, vedi [Diagnostica di Linux e log locali](/docs/settings/linux/diagnostics).
+Per i controlli dei log su Linux e i loro limiti di privacy, vedi [Diagnostica di Linux e log locali](/docs/settings/linux/diagnostics). Su macOS, vedi [Diagnostica di macOS e log locali](/docs/settings/macos/diagnostics).
 
 1. Annota la tua piattaforma e il tuo dispositivo. Aggiungi anche la versione di White Noise; [Compatibilità](/docs/compatibility#find-your-version) spiega dove compare.
 2. Scrivi i passaggi che hanno portato al problema e quando è successo. Se è comparso un errore, copia anche il testo esatto.

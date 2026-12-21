@@ -2,7 +2,7 @@
 
 Profiilisi tunnistetaan avainparista. Jaa **julkinen avaimesi**, jotta ihmiset löytävät sinut ja voivat ottaa sinuun yhteyttä. Jokainen, jolla on **yksityinen avaimesi**, voi käyttää profiiliasi, eikä White Noise voi palauttaa sitä sinulle.
 
-Alla olevat ohjeet koskevat Androidia ja iOS:ää. Linuxissa käytä oppaita [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/linux) holvin salasanoja, identiteetin avaimia ja varmuuskopioiden rajoituksia varten sekä [Profiilisi](/docs/using/profiles/linux) tilin poistamista varten. Älä käytä puhelimen varmuuskopiointiohjetta Linux-holvin palauttamiseen.
+Alla olevat ohjeet koskevat Androidia ja iOS:ää. Linuxissa käytä oppaita [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/linux) holvin salasanoja, identiteetin avaimia ja varmuuskopioiden rajoituksia varten sekä [Profiilisi](/docs/using/profiles/linux) tilin poistamista varten. Älä käytä puhelimen varmuuskopiointiohjetta Linux-holvin palauttamiseen. Katso macOS:lle [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/macos) ja [Profiilisi](/docs/using/profiles/macos#sign-out).
 
 > **Tärkeää:** Yksityinen avaimesi palauttaa vain identiteettisi. Tyhjennyksen jälkeen aiemmat ryhmät, viestit ja media ovat poissa kyseiseltä laitteelta, vaikka kirjautuisit uudelleen samalla avaimella, ja tarvitset uudet kutsut ryhmiin liittymiseen. Katso Palautus: [Android](/docs/using/recovery/android) tai [iOS](/docs/using/recovery/ios).
 
