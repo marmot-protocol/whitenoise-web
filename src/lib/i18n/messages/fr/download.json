@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Télécharger",
-        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store ou sur Android depuis Zapstore, Google Play ou GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
+        "description": "Téléchargez White Noise gratuitement sur iPhone depuis l’App Store, sur Android depuis Zapstore, Google Play ou GitHub, et sur Windows et Linux depuis GitHub. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
     },
     "schema": {
-        "description": "Téléchargez White Noise, la messagerie privée pour iPhone et Android."
+        "description": "Téléchargez White Noise, la messagerie privée pour iPhone, Android, Windows et Linux."
     },
     "intro": {
         "title": "Télécharger White Noise",
@@ -18,10 +18,19 @@
         "android": {
             "name": "Android",
             "requires": "Nécessite Android 11 ou une version ultérieure."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Nécessite Windows 10+ (x86-64)."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage, Flatpak et archives tarball."
         }
     },
     "stores": {
-        "githubRelease": "Version GitHub"
+        "githubRelease": "Version GitHub",
+        "download": "Télécharger"
     },
     "setUp": "Installation sur {platform}",
     "firstMessage": {
@@ -38,6 +47,7 @@
         },
         "iphone": "Première discussion sur iPhone",
         "android": "Première discussion sur Android",
+        "desktop": "Première discussion sur Windows ou Linux",
         "faq": "Voir toutes les questions"
     }
 }

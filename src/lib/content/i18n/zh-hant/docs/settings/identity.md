@@ -2,7 +2,7 @@
 
 你的個人檔案由一組金鑰對識別。分享你的 **公鑰**，別人才能找到你並與你聯絡。任何擁有你 **私鑰** 的人都可以使用你的個人檔案，而 White Noise 無法替你找回它。
 
-以下程序涵蓋 Android 和 iOS。在 Linux 上，關於保管庫密碼、身分金鑰和備份限制，請使用[備份並復原你的帳號](/docs/using/recovery/linux)；關於移除帳號，請使用[你的個人檔案](/docs/using/profiles/linux)。請不要用手機的備份程序來復原 Linux 保管庫。
+以下程序涵蓋 Android 和 iOS。在 Windows 和 Linux 上，關於保管庫密碼、身分金鑰和備份限制，請使用[備份與復原你的帳號](/docs/using/recovery/linux)；關於登出或清除帳號，請使用[你的個人檔案](/docs/using/profiles/linux)。請不要用手機的備份程序來復原 Windows 或 Linux 保管庫。
 
 > **重要：** 你的私鑰只能還原你的身分。清除之後，過去的群組、訊息和媒體都會從該裝置上消失，即使你用同一把金鑰重新登入也一樣，而且你需要新的邀請才能重新加入群組。請參閱復原說明：[Android](/docs/using/recovery/android) 或 [iOS](/docs/using/recovery/ios)。
 

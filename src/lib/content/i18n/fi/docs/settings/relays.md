@@ -9,7 +9,7 @@ Releiden avulla profiilisi voi julkaista tietoja, vastaanottaa keskustelukutsuja
 | Julkaisu | Missä julkaisen (Profiili) | Tilin releet | Julkaisee profiilisi ja tiedot siitä, miten sinut tavoittaa. Muokkaukset julkaistaan NIP-65-relelistanasi. |
 | Vastaanotto | Missä vastaanotan (Inbox) | Saapuvien viestien releet | Paikka, johon ihmiset lähettävät sinulle keskustelu- ja ryhmäkutsuja. Muokkaukset julkaistaan saapuvien viestien relelistanasi. |
 
-Alla olevat Androidin ja iOS:n relehallintalaitteet vaativat wss://-URL-osoitteita. Linuxin relehallintalaitteista kerrotaan oppaassa [Linuxin asetukset](/docs/settings/linux).
+Alla olevat Androidin ja iOS:n relehallintalaitteet vaativat wss://-URL-osoitteita. Windowsin ja Linuxin relehallintalaitteista kerrotaan oppaassa [Linuxin ja Windowsin asetukset](/docs/settings/linux).
 
 ## Android
 
@@ -68,4 +68,4 @@ Kun kirjaudut sisään, White Noise tarkistaa tämän profiilin relelistat ja vo
 
 ## Kutsuavaimet
 
-Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissä, jotta muut voivat lisätä sinut ryhmiin. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity) ja Ryhmät: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) tai [Linux](/docs/using/groups/linux).
+Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissä, jotta muut voivat lisätä sinut ryhmiin. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity) ja Ryhmät: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) tai [Windows ja Linux](/docs/using/groups/linux).

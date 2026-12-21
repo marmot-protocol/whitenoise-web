@@ -33,7 +33,7 @@
             "ios": "以 Swift 開發的原生 iPhone 應用程式。",
             "android": "以 Kotlin 開發的原生 Android 應用程式。",
             "macos": "以 Swift 開發的原生 Mac 應用程式。",
-            "linux": "以 Odin 開發的原生 Linux 應用程式。"
+            "linux": "以 Odin 開發的 Linux 和 Windows 桌面應用程式。"
         }
     }
 }

@@ -6,11 +6,11 @@ Una buona segnalazione descrive cosa è successo, dove è successo e cosa ti asp
 
 ## Dove segnalare
 
-Su Android, apri **Impostazioni > Aiuto e supporto > Parla con il team di White Noise**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Entrambe aprono l'aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
+Su Android, apri **Impostazioni > Aiuto e supporto > Parla con il team di White Noise**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Su Windows e Linux, apri **Impostazioni > Aiuto e informazioni > Contatta l'assistenza**. Ognuna di queste opzioni apre l'aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
 
 - [Issue di Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issue di iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Issue di Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Issue di Windows e Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issue del connettore per agenti](https://github.com/marmot-protocol/mdk/issues)
 - [Issue del sito web](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Apri **Impostazioni > Aiuto e supporto > Aiuto > Segnala un bug**. Prima, White 
 
 ## Prima di segnalare
 
-Per i controlli dei log su Linux e i loro limiti di privacy, vedi [Diagnostica di Linux e log locali](/docs/settings/linux/diagnostics).
+Per i controlli dei log su Windows e Linux e i loro limiti di privacy, vedi [Diagnostica e log locali per Linux e Windows](/docs/settings/linux/diagnostics).
 
 1. Annota la tua piattaforma e il tuo dispositivo. Aggiungi anche la versione di White Noise; [Compatibilità](/docs/compatibility#find-your-version) spiega dove compare.
 2. Scrivi i passaggi che hanno portato al problema e quando è successo. Se è comparso un errore, copia anche il testo esatto.

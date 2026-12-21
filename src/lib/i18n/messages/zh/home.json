@@ -11,12 +11,12 @@
         "lead": "给一个人发消息，或发起群聊。无需电子邮箱。",
         "download": "下载",
         "firstChat": "了解如何开始聊天",
-        "note": "免费、开源、无广告。"
+        "note": "免费、开源、无广告。支持 iPhone、Android、Windows 和 Linux。"
     },
     "features": {
         "privateMessages": {
             "title": "私密消息。\n私密群聊。",
-            "description": "和一个人或整个群组分享消息、照片、语音和文件。它们离开你的手机之前就经过端到端加密，只有聊天参与者能查看。",
+            "description": "和一个人或整个群组分享消息、照片、语音和文件。它们离开你的设备之前就经过端到端加密，只有聊天参与者能查看。",
             "link": "隐私为何重要"
         },
         "profiles": {

@@ -1,6 +1,6 @@
 # 兼容性
 
-本页列出这些指南所核对的发布版本和源码基线。其他指南会链接到这里，以便把版本细节集中在一处。移动应用请前往[下载](/download)。Linux 软件包请参阅[安装并设置 White Noise](/docs/get-started/install/linux)。
+这里列出了用于核对指南的版本和源代码。其他指南会链接到本页的版本说明。要获取 iPhone、Android、Windows 和 Linux 软件包，请参阅[下载](/download)。
 
 ## 平台基线
 
@@ -26,17 +26,17 @@
 
 其他语言的 Android 设备截图使用 [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) 的 CI 预览构建和合成测试数据。
 
-### Linux
+<a id="linux"></a>
 
-提供 x86-64 软件包，以及适用于 ARM64 的便携压缩包。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供 AppImage、Flatpak 和便携压缩包。便携压缩包需要 glibc 2.39 或更高版本。
+### Linux 和 Windows
 
-- 最新公开版本：`v2026.10.6-build.1`。
-- 已审阅源码：`7d961e3526b534bd7283e5d409677806c5c64f2c`。
-- 截图源码：已发布构建 `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`。
-- 依据：x86-64 便携压缩包已核对校验和，并使用 SDL 的 dummy 视频驱动、合成账号和禁用网络的方式启动并操作。截图保留了应用渲染出的原始像素；说明文字会区分草稿和已发送的消息。
-- 尚未检查：AppImage 和 Flatpak 安装、远程签名器、完整恢复、桌面通知集成以及跨客户端送达。这些截图无法确定哪些较新的源码控件已包含在发布版本中。
+桌面应用支持 Windows 10 或更高版本以及 Linux。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供适用于 x86-64 的 Windows 安装程序和便携版 zip、适用于 x86-64 的 AppImage 和 Flatpak，以及适用于 x86-64 和 ARM64 的便携版 tar 包。便携版 tar 包需要 glibc 2.39 或更高版本。请参阅[安装并设置 White Noise](/docs/get-started/install/linux)。
 
-这些基线之间的新建聊天控件有所不同。已发布的构建会打开一个包含地址和群组名称的表单，并允许创建没有其他成员的群组。已审阅的源码使用联系人选择器，随后是 **New group**，并要求至少有一名成员。指南描述的是已审阅的源码；截图则放在该次截图所用发布版本中已有的控件旁边。
+- 最新稳定版：`v2026.11.27-build.2`，于 2026 年 11 月 27 日发布。（GitHub Releases 上还发布了较新的预发布版 `v2026.11.28-build.1`，部分本地化截图取自该版本。）
+- 核对使用的源代码：发布提交 `084ac37092f613167f255546fb26e331540aeb98`。
+- 截图来源：较早的 `v2026.10.6-build.1` 版本，构建 `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`。我们核对了 x86-64 便携版 tar 包的校验和，用 SDL 的虚拟视频驱动启动并浏览了应用，使用模拟账号，并关闭网络。图注标出了与当前版本的差别。
+- Windows 核对依据：发布文件清单、`SHA256SUMS.txt`、无代码签名的安装程序文件头和便携版 zip 的文件清单。安装位置、数据文件夹、更新和卸载行为以应用源代码及其 Velopack 1.2.158 更新程序为准。
+- 尚未验证：运行任一 Windows 软件包、安装 AppImage 和 Flatpak、远程签名器、关联设备、完整恢复、桌面通知集成、跨客户端消息送达。
 
 ### 代理连接器电脑
 
@@ -45,11 +45,11 @@
 ## 这意味着什么
 
 - iOS 和 Android 的说明使用上面列出的已审阅源码。已审阅的 iOS 源码比 App Store 版本新。iOS 截图来自三个分别标明的本地构建，其中包括 14 张来自已审阅的 2026.12.18 (61) 构建的截图。如果某个控件与你看到的不同，请对照你的应用版本和对应平台基线，并在有新版本时更新应用。
-- Linux 的说明使用上面的已审阅源码，其中可能包含比公开版本更新的控件。Linux 应用使用密码加密的保险库，并有自己的备份流程；手机上的恢复说明不适用于该保险库。
+- Linux 和 Windows 的说明依据最新稳定版。桌面应用使用密码加密的保险库，并有自己的备份步骤。手机端的恢复步骤不适用于该保险库。
 - 设备截图使用合成测试数据，展示如何在应用中操作。真实设备间的消息传递不在截图验证范围内。其他应用插图来自 Android 项目提交的 2026.11.17 版界面参考图，只用于说明控件，未验证这些功能在设备上的运行情况。
 - 这些指南已对照上述来源核对过，但尚未在每个版本上做端到端测试。
 - 混合使用不同应用版本和不同客户端的整体情况仍未测试。
-- 在 Android 和已审阅的 iOS 源码中，关联设备后可以在多台设备上使用同一账号；关联设备可以加入兼容的聊天，这些聊天也可以共享较早的消息（参阅 Android 上的[已关联设备](/docs/using/devices/android)和 iOS 上的[设备](/docs/settings/ios#devices)）。其他平台的多设备同步取决于各平台的发布基线。
+- 在 Android 和已审阅的 iOS 源码中，关联设备后可以在多台设备上使用同一账号；关联设备可以加入兼容的聊天，这些聊天也可以共享较早的消息（参阅 Android 上的[已关联设备](/docs/using/devices/android)和 iOS 上的[设备](/docs/settings/ios#devices)）。关联设备也是 Linux 和 Windows 应用的新功能，本指南尚未测试；设备不关联时，第二个安装实例不会同步历史记录。
 - 代理连接器运行在你的 Mac 或 Linux 电脑上，与手机应用相互独立。
 
 关于固定的 MDK 源码、Rust 工具链和重点测试结果，请参阅[构建快速入门](/docs/build/quickstart)。
@@ -58,7 +58,7 @@
 
 在 iPhone 上，打开“设置”，然后依次进入“通用”和“iPhone 储存空间”，选择 White Noise 即可查看已安装的版本。在 Android 上，打开 **设置 > 帮助和支持 > 帮助 > 关于与许可证**。**版本**和**版本号**分别显示当前安装的版本和构建号。请把它们与 GitHub Releases 上的发布名称对照，例如 `android-v2026.11.17`。Android 系统中 White Noise 的应用详情也会显示版本。
 
-在 Linux 上，打开 **Settings > About**，并把版本与 Linux 的 GitHub 发布标签对照。
+在 Windows 和 Linux 上，打开 **Settings > Help & about**，将显示的版本与桌面应用的 GitHub 发布标签对照。
 
 ## 报告问题
 

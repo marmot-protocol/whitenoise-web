@@ -2,7 +2,7 @@
 
 Il tuo profilo è identificato da una coppia di chiavi. Condividi la tua **chiave pubblica** così le persone possono trovarti e connettersi con te. Chiunque abbia la tua **chiave privata** può usare il tuo profilo, e White Noise non può recuperarla per te.
 
-Le procedure qui sotto riguardano Android e iOS. Su Linux usa [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) per le password della cassaforte, le chiavi di identità e i limiti dei backup, e [Il tuo profilo](/docs/using/profiles/linux) per la rimozione dell'account. Non usare la procedura di backup del telefono per ripristinare una cassaforte di Linux.
+Le procedure qui sotto riguardano Android e iOS. Su Windows e Linux usa [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) per le password della cassaforte, le chiavi di identità e i limiti dei backup, e [Il tuo profilo](/docs/using/profiles/linux) per disconnetterti o cancellare un account. Non usare la procedura di backup del telefono per ripristinare una cassaforte di Windows o Linux.
 
 > **Importante:** la tua chiave privata ripristina solo la tua identità. Dopo una cancellazione, i gruppi, i messaggi e i contenuti multimediali passati non ci sono più su quel dispositivo, anche se accedi di nuovo con la stessa chiave, e ti servono nuovi inviti per rientrare nei gruppi. Vedi la guida al recupero per [Android](/docs/using/recovery/android) o [iOS](/docs/using/recovery/ios).
 

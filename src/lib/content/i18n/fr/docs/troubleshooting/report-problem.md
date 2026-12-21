@@ -6,11 +6,11 @@ Un bon signalement décrit ce qui s’est passé et où, puis le compare à ce q
 
 ## Où signaler
 
-Sur Android, ouvrez **Paramètres > Aide et assistance > Discutez avec l’équipe de White Noise**. Cette option apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Réglages > Discuter avec l’assistance**. Ces deux options ouvrent l’aide dans White Noise. Pour un bogue reproductible, choisissez le projet concerné :
+Sur Android, ouvrez **Paramètres > Aide et assistance > Discutez avec l’équipe de White Noise**, qui apparaît lorsqu’un profil est actif. Sur iOS, ouvrez **Paramètres > Contacter l’assistance**. Sous Windows et Linux, ouvrez **Settings > Help & about > Reach out to support**. Chacune de ces options ouvre l’aide dans White Noise. Pour un bug reproductible, choisissez le projet concerné :
 
 - [Tickets Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Tickets iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Tickets Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Tickets Windows et Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Tickets du connecteur d’agent](https://github.com/marmot-protocol/mdk/issues)
 - [Tickets du site web](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Ouvrez **Paramètres > Aide et assistance > Aide > Signaler un bug**. White Nois
 
 ## Avant de signaler
 
-Pour les commandes de journaux Linux et leurs limites de confidentialité, voir [Diagnostic Linux et journaux locaux](/docs/settings/linux/diagnostics).
+Pour les commandes de journaux sous Windows et Linux et leurs limites de confidentialité, voir [Diagnostic et journaux locaux sous Linux et Windows](/docs/settings/linux/diagnostics).
 
 1. Notez votre plateforme et votre appareil. Ajoutez aussi votre version de White Noise ; [Compatibilité](/docs/compatibility#find-your-version) explique où elle apparaît.
 2. Notez les étapes qui ont mené au problème et le moment où il s’est produit. Copiez aussi le libellé exact de l’erreur, si l’un est apparu.

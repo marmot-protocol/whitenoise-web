@@ -1,6 +1,6 @@
 # Compatibilidad
 
-Esta página enumera las versiones de las publicaciones y del código fuente con las que se comprobaron estas guías. Las demás guías enlazan aquí para reunir en un solo lugar los detalles de versión. Para las apps móviles, ve a [Descargar](/download). Para los paquetes de Linux, consulta [Instala y configura White Noise](/docs/get-started/install/linux).
+En esta página se indican las versiones y el código fuente con los que se comprobaron estas guías. Las demás guías enlazan aquí para reunir los detalles de las versiones en un solo lugar. Consulta [Descargar](/download) para los paquetes de iPhone, Android, Windows y Linux.
 
 ## Versiones de referencia por plataforma
 
@@ -26,17 +26,17 @@ Requiere Android 11 o posterior. Consíguela en Zapstore (recomendado), Google P
 
 Las capturas de Android en otros idiomas se tomaron con la compilación de vista previa de CI de [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) y datos de prueba sintéticos.
 
-### Linux
+<a id="linux"></a>
 
-Hay paquetes disponibles para x86-64, con un tarball portátil para ARM64. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) ofrece AppImage, Flatpak y tarballs portátiles. Los tarballs portátiles requieren glibc 2.39 o posterior.
+### Linux y Windows
 
-- Última versión pública: `v2026.10.6-build.1`.
-- Código fuente revisado: `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Código fuente de las capturas: compilación publicada `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Evidencia: se verificó la suma de comprobación del tarball portátil para x86-64, se ejecutó y se navegó con el controlador de video ficticio de SDL, cuentas sintéticas y la red desactivada. Las capturas conservan los píxeles representados por la app; los pies de imagen distinguen los borradores de los mensajes enviados.
-- Comprobaciones pendientes: instalación de AppImage y Flatpak, firmantes remotos, recuperación completa, integración de las notificaciones de escritorio y entrega entre clientes. Las capturas no determinan qué controles más recientes del código fuente están en la versión publicada.
+La aplicación de escritorio funciona en Windows 10 o posterior y en Linux. En [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) hay un instalador y un ZIP portátil de Windows para x86-64, un AppImage y un Flatpak para x86-64, y archivos tar portátiles para x86-64 y ARM64. Los archivos tar portátiles requieren glibc 2.39 o posterior. Consulta [Instala y configura White Noise](/docs/get-started/install/linux).
 
-Los controles para crear un chat nuevo difieren entre estas versiones de referencia. La compilación publicada abre un formulario con una dirección y el nombre del grupo, y permite un grupo sin otro miembro. El código fuente revisado usa un selector de contactos, seguido de **New group** (Nuevo grupo), y exige un primer miembro. Las guías describen el código fuente revisado; las capturas se colocan junto a los controles presentes en la versión publicada que se capturó.
+- Última versión estable publicada el 27 de noviembre de 2026: `v2026.11.27-build.2`. (En GitHub Releases también está publicada una versión preliminar más reciente, `v2026.11.28-build.1`, de la que proceden algunas capturas localizadas.)
+- Código fuente revisado: el commit de la versión, `084ac37092f613167f255546fb26e331540aeb98`.
+- Capturas de la versión anterior `v2026.10.6-build.1`, compilación `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Se verificó la suma de comprobación del archivo tar portátil x86-64, se inició la aplicación y se recorrieron sus pantallas con el controlador de vídeo simulado de SDL, cuentas ficticias y la red desactivada. Los pies de foto indican qué ha cambiado en la versión actual.
+- Comprobaciones en Windows: la lista de archivos de la versión y `SHA256SUMS.txt`, el encabezado del instalador, que carece de firma de código, y el contenido del ZIP portátil. La ubicación de la instalación y de los datos, las actualizaciones y la desinstalación se documentaron a partir del código de la aplicación y su actualizador Velopack 1.2.158.
+- Pruebas pendientes: ejecutar los dos paquetes para Windows, instalar AppImage y Flatpak, probar firmantes remotos, dispositivos vinculados, recuperación completa, integración de notificaciones de escritorio y entrega entre clientes.
 
 ### Computadora del conector de agentes
 
@@ -45,11 +45,11 @@ La guía de configuración actual del sitio web menciona Mac y Linux. Se descono
 ## Qué significa esto
 
 - Las instrucciones de iOS y Android usan los códigos fuente revisados indicados arriba. El código fuente revisado de iOS es más reciente que la versión de la App Store. Las capturas de iOS abarcan tres compilaciones locales identificadas por separado, incluidas catorce capturas de la compilación revisada 2026.12.18 (61). Si un control es distinto, compara la versión de tu app con la versión de referencia de su plataforma y actualiza la app cuando haya una versión más reciente.
-- Las instrucciones de Linux usan el código fuente revisado indicado arriba, que puede incluir controles más recientes que la versión pública. La app de Linux usa una bóveda cifrada con contraseña y tiene su propio procedimiento de copia de seguridad; las instrucciones de recuperación del teléfono no se aplican a esa bóveda.
+- Las instrucciones para Linux y Windows corresponden a la última versión estable. La aplicación de escritorio usa una bóveda cifrada con contraseña y tiene su propio procedimiento de copia de seguridad. Las instrucciones de recuperación del teléfono no sirven para esa bóveda.
 - Las capturas de un dispositivo usan datos de prueba sintéticos y muestran cómo navegar por la aplicación. La entrega de mensajes entre dispositivos reales quedó fuera de esa prueba. Las ilustraciones adicionales usan imágenes de referencia de la interfaz guardadas en el repositorio del proyecto Android para la versión 2026.11.17. Muestran los controles sin afirmar que esas funciones se ejecutaron en un dispositivo.
 - Las guías se comprobaron con estos códigos fuente y no se han probado de extremo a extremo en cada versión.
 - Tampoco se ha probado el funcionamiento conjunto de distintas versiones de la app ni de distintos clientes.
-- En Android y en la versión de iOS revisada, puedes vincular dispositivos para usar la misma cuenta en todos ellos; los dispositivos pueden incorporarse a chats compatibles y compartir mensajes anteriores (consulta [Dispositivos vinculados](/docs/using/devices/android) en Android y [Dispositivos](/docs/settings/ios#devices) en iOS). La sincronización entre varios dispositivos en otras plataformas depende de la versión de referencia de cada plataforma.
+- En Android y en la versión de iOS revisada, puedes vincular dispositivos para usar la misma cuenta en todos ellos; los dispositivos pueden incorporarse a chats compatibles y compartir mensajes anteriores (consulta [Dispositivos vinculados](/docs/using/devices/android) en Android y [Dispositivos](/docs/settings/ios#devices) en iOS). Los dispositivos vinculados también son una función nueva en la aplicación para Linux y Windows y aún no se han probado para estas guías; sin vincularlos, una segunda instalación no sincroniza tu historial.
 - Los conectores de agentes se ejecutan en tu Mac o tu computadora Linux, separados de la app del teléfono.
 
 Para el código fuente fijado de MDK, la cadena de herramientas de Rust y el resultado de las pruebas específicas, consulta [Guía rápida para compilar](/docs/build/quickstart).
@@ -58,7 +58,7 @@ Para el código fuente fijado de MDK, la cadena de herramientas de Rust y el res
 
 En iPhone, abre Ajustes, luego General, luego Almacenamiento del iPhone, y selecciona White Noise para ver la versión que tienes instalada. En Android, abre **Configuración > Ayuda y soporte > Ayuda > Acerca de y licencias**. **Versión** y **Compilación** muestran lo que está instalado. Compáralas con los nombres de las versiones en GitHub Releases, como `android-v2026.11.17`. Los detalles de la app White Noise en el sistema de Android también muestran la versión.
 
-En Linux, abre **Settings > About** (Configuración > Acerca de) y compara la versión con la etiqueta de la versión de Linux en GitHub.
+En Windows y Linux, abre **Settings > Help & about** y compara la versión con la etiqueta de la versión de escritorio en GitHub.
 
 ## Informa de un problema
 

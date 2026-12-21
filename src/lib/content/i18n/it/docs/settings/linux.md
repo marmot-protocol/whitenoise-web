@@ -1,88 +1,101 @@
-# Impostazioni di Linux
+# Impostazioni per Linux e Windows
 
-Apri **Impostazioni** dalla barra di navigazione. La pagina iniziale offre attività e categorie; una categoria può avere più pagine. I percorsi qui sotto riportano le etichette dell'app, anche quando restano in inglese.
+Apri **Impostazioni** dalla barra di navigazione. Le pagine delle impostazioni sono divise per categoria. Usa **Cerca nelle impostazioni** per trovare un comando in base al nome. I percorsi qui sotto riportano le diciture dell'app in italiano.
 
-Il testo segue il [sorgente Linux esaminato](/docs/compatibility#linux). Gli screenshot mostrano `v2026.10.6-build.1` con dati sintetici offline. I controlli possono differire; la messaggistica tra client diversi e il ripristino completo non sono stati verificati.
+Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatibilità](/docs/compatibility#linux-and-windows)) e valgono per Windows e Linux, salvo dove specificato. Le schermate mostrano l'app per Linux alla versione `v2026.10.6-build.1` con dati fittizi e senza connessione. L'invio di messaggi tra client diversi e il recupero completo non sono stati verificati.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorie delle impostazioni di Linux, tra cui Aspetto, Generale, Notifiche, Chiavi e identità, Archiviazione e Avanzate." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Scegli una categoria delle impostazioni, poi un'attività o una pagina. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorie delle impostazioni in una versione precedente, tra cui Aspetto, Generale, Notifiche, Chiavi e identità, Archiviazione e Avanzate." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Impostazioni in una versione precedente. Nella versione attuale le categorie sono Account e dispositivi, Aspetto, Notifiche, Chat, Lingua e voce, Privacy e archiviazione, Connessione, Avanzate e Aiuto e informazioni. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
-## Generale e aspetto
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### Generale > Avvio
+## Account e dispositivi
 
-Scegli **Avvia all'accesso**, **Avvia ridotto a icona nell'area di notifica**, **Chiudi nell'area di notifica** e **Ripristina l'ultima chat selezionata all'avvio**. L'avvio ridotto a icona ha effetto al prossimo avvio. Chiudere nell'area di notifica nasconde la finestra invece di uscire.
+- **Profilo e dispositivi**: **Modifica profilo** e **Dispositivi collegati**. Vedi [Il tuo profilo](/docs/using/profiles/linux).
+- **Chiavi e identità**: copia o mostra la tua **Chiave pubblica (npub)**.
+- **Cassaforte del dispositivo**: **Cambia la password della cassaforte** e, per gli account con chiave locale, **Esporta chiave crittografata (ncryptsec)**.
+- **Pacchetti chiavi**: **Pubblica** e **Aggiorna** le chiavi di invito che consentono alle persone di aggiungerti alle chat.
+- **Azioni di sicurezza**: **Sostituisci ora il pacchetto chiavi** invalida il pacchetto attuale e ne carica uno nuovo. Il pacchetto non è un backup dell'account. **Mostra chiave segreta (nsec)** mostra la chiave segreta di un account locale.
 
-### Generale > Lingua
+Da qui non puoi mostrare o esportare le chiavi segrete di un firmatario remoto. Leggi [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) prima di cambiare password, collegare dispositivi o rimuovere account. Dal profilo puoi cambiare account o scegliere **Disconnetti** o **Disconnetti e cancella**.
 
-Imposta **Lingua interfaccia**, **Formato ora** e **Formato data**. Sono disponibili inglese, italiano, tedesco e giapponese.
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### Generale > Messaggistica
+## Aspetto
 
-Configura **Reazioni con un tocco** ed **Emoji personalizzate**, compresa l'importazione dei set di emoji Nostr. Quando visualizzi l'anteprima o importi un set, l'app contatta i server che ospitano le immagini.
-
-### Aspetto > Tema
-
-Sfoglia i temi **Dark** (scuro) e **Light** (chiaro). Passandoci sopra con il mouse si vede l'anteprima di un tema; uscendo o premendo Esc si ripristina la scelta salvata. Fai clic per mantenere un tema.
-
-### Aspetto > Interfaccia
-
-Regola i controlli di lettura e di conversazione:
-
-- **Zoom dell'interfaccia** e **Dimensione del testo dei messaggi**.
-- **Stile delle emoji** e **Velocità di scorrimento**.
-- **Riduci animazioni** e **Conversazione centrata**.
-- **Message line limit** (limite di righe del messaggio). Un limite di righe pari a 0 mantiene i messaggi espansi.
-
-### Aspetto > Avatar
-
-Cambia l'aspetto degli avatar.
-
-**Cartelle** organizza le chat e le loro regole di archiviazione automatica. Vedi [Messaggi](/docs/using/messages/linux) per i controlli quotidiani delle chat. Invio invia i messaggi e Maiusc+Invio inserisce una nuova riga; queste guide non presuppongono che su Linux esista la preferenza mobile per il tasto Invio.
+- **Tema**: scegli **Sistema**, **Chiaro** o **Scuro**, oppure **Sfoglia i temi**. Passa il puntatore sopra un tema per vederne l'anteprima. Sposta il puntatore o premi Esc per tornare alla scelta salvata.
+- **Testo e dimensioni**: **Dimensione del testo dei messaggi** e **Zoom dell'interfaccia**.
+- **Colore accento**.
+- **Interfaccia**: **Filtro disegnato a mano**, **Carattere del tema**, **Stile delle emoji** e **Velocità di scorrimento**.
+- **Disposizione**: **Centra la conversazione**, **Limite di righe dei messaggi** e forma delle immagini del profilo. Con **Mai** i messaggi restano espansi.
+- **Condivisione**: **Condividi questo tema** invia un tema personalizzato a una chat.
+- **Accessibilità**: **Riduci animazioni** e **Aumenta il contrasto**.
 
 ## Notifiche
 
-Apri **Impostazioni > Notifiche**:
+In **Notifiche sul desktop** trovi **Notifiche desktop**, **Suono delle notifiche sul desktop**, **Anteprima dei messaggi** e **Invia una notifica di prova**. I comandi per il suono, le anteprime e la prova funzionano solo quando l'opzione **Notifiche desktop** è attiva. In **Suoni nell’app** trovi **Suoni dei messaggi**. Vedi [Notifiche](/docs/using/notifications/linux).
 
-- **Notifiche desktop** ti avvisa dei nuovi messaggi fuori dalla conversazione che stai guardando attivamente.
-- **Riproduci un suono** controlla il suono delle notifiche.
-- **Suoni dell'interfaccia** riproduce brevi toni quando un messaggio parte, arriva o non riesce a essere inviato.
-- **Mostra anteprima del messaggio** controlla il corpo della notifica. Se disattivi l'opzione, il testo diventa **Nuovo messaggio**. Il titolo della notifica resta visibile.
-- **Invia prova** invia una prova con le scelte attuali di suono e anteprima, anche se Notifiche desktop è disattivato.
+<a id="general--messaging"></a>
 
-L'app deve restare in esecuzione e sbloccata per ricevere messaggi. **Chiudi nell'area di notifica** la mantiene in esecuzione; il blocco chiude le connessioni finché non sblocchi. La visualizzazione delle notifiche desktop dipende anche dal tuo servizio di notifiche di Linux. Vedi [Notifiche](/docs/using/notifications/linux).
+## Chat
 
-## Voce
+- **Personalizza il compositore** permette di scegliere i comandi che compaiono accanto alla bozza.
+- **Reazioni rapide** permette di configurare fino a 16 **Reazioni con un tocco**.
+- **Emoji personalizzate** gestisce le emoji caricate e offre **Sfoglia i set di emoji**. Quando visualizzi l'anteprima di un set o lo importi, l'app contatta i server delle immagini.
+- **Pulsante GM** configura il messaggio che invia il pulsante GM.
+- **Cartelle** organizza le chat e le regole per aggiungerle automaticamente alle cartelle. Vedi [Messaggi](/docs/using/messages/linux).
 
-**Voce > Dettatura** contiene i controlli della trascrizione vocale, e **Voce > Leggi ad alta voce** contiene i controlli di lettura. La trascrizione vocale elabora l'audio in locale dopo che la abiliti; i modelli vocali richiesti potrebbero dover essere scaricati. Vedi [Foto, file e messaggi vocali](/docs/using/media/linux).
+Invio spedisce il messaggio. Maiusc+Invio va a capo.
 
-## Rete e identità
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Rete e relay > Relay** mostra la connettività e i tuoi elenchi pubblicati di relay in uscita e in entrata. **Eventi collegati** imposta i relay per il recupero degli eventi e il client web usato per aprire gli eventi Nostr. Sono elenchi diversi: i relay per il recupero degli eventi non sono le impostazioni dei relay delle tue chat. Vedi [Relay](/docs/settings/relays).
+## Lingua e voce
 
-I controlli del **SOCKS5 proxy** (proxy SOCKS5) richiedono **Salva** e un riavvio dell'app. Usa un indirizzo IP numerico e una porta, non un URL o un nome host. Le credenziali, quando abilitate, sono memorizzate nella cassaforte. I nomi dei relay vengono risolti dal proxy, ma i controlli degli host dei contenuti multimediali usano comunque il DNS locale, e i browser esterni e le altre app non usano questa impostazione.
+- **Lingua e formati**: **Lingua interfaccia**, **Formato ora** e **Formato data**. Il testo dell'app è disponibile in inglese, italiano, tedesco, giapponese e coreano.
+- **Traduzione dei messaggi** traduce i messaggi ricevuti sul tuo dispositivo dopo un download di circa 2,5 GB. Attivando **Abilita la traduzione locale** accetti i termini e le norme sugli usi vietati di Gemma. L'opzione è presente solo nelle build native di Linux come AppImage e Flatpak. Su Windows e negli archivi portatili, la pagina indica **La traduzione dei messaggi è disponibile nelle versioni native per Linux.**
+- **Su questo dispositivo**: **Da voce a testo** e **Leggi ad alta voce**. Attivando **Da voce a testo** compare **Modello di trascrizione**, e attivando **Leggi ad alta voce** compare **Modello vocale**. Ciascuna funzione gira sul tuo dispositivo dopo che ne hai scaricato il modello lì. Vedi [Foto, file e messaggi vocali](/docs/using/media/linux).
 
-**Chiavi e identità** ha tre pagine:
+<a id="storage"></a>
 
-- **Identità**: visualizza e copia la tua **Chiave pubblica (npub)**.
-- **Pacchetti chiavi**: **Pubblica**, **Aggiorna** e **Sostituisci** le chiavi di invito. La sostituzione invalida il pacchetto attuale; non è un backup dell'account.
-- **Sicurezza**: **Cambia la password della cassaforte**, più **Esporta chiave crittografata (ncryptsec)** e **Mostra chiave privata (nsec)** per gli account con chiave locale. Le chiavi private dei firmatari remoti non possono essere mostrate né esportate qui.
+## Privacy e archiviazione
 
-Leggi [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) prima di cambiare le password o rimuovere gli account. Il cambio di account e **Disconnetti** si trovano nelle schermate dell'account e del profilo, non in una pagina Chiavi del profilo come sul mobile.
+- **Messaggi effimeri**: **Timer predefinito per i messaggi effimeri** imposta la durata nelle nuove chat che crei con l'account attuale. Le chat esistenti conservano la propria durata.
+- **Dati di utilizzo**: **Condividi utilizzo e diagnostica** è inizialmente disattivato. Vedi [Diagnostica](/docs/settings/linux/diagnostics).
+- **Cache multimediale**: **Allegati in cache** con **Svuota cache**.
+- **Cartella dei dati**: **Posizione** con **Copia** e **Apri cartella**. Su Windows è `%LOCALAPPDATA%\whitenoise`.
+- **Backup cifrati**: **Esegui il backup dei dati locali**, **Importa un backup** e **Ultimo backup**.
 
-## Archiviazione
+> **Prima di svuotare la cache o importare un backup:** svuotare la cache rimuove gli allegati salvati nella cache locale. Importare un backup sostituisce le impostazioni, le bozze, le emoji personalizzate e i temi su questo dispositivo. I backup non contengono le chiavi degli account, lo stato di cifratura dei gruppi o la cronologia dei messaggi. Conserva un backup separato dell'identità e leggi prima la [guida al recupero](/docs/using/recovery/linux).
 
-**Impostazioni > Archiviazione** mostra **Allegati in cache** e un'azione **Svuota cache**, più **Posizione**, **Crea backup...**, **Importa...** e **Ultimo backup**.
+Su Linux, la cartella dei dati può contenere solo una parte dei file dell'app. Le impostazioni possono trovarsi in una cartella di configurazione separata.
 
-> **Prima di svuotare o importare:** svuotare la cache rimuove gli allegati salvati localmente in cache. Importare un backup sostituisce le impostazioni salvate e gli altri file inclusi. Il backup di Archiviazione non contiene le chiavi dell'account, lo stato di cifratura dei gruppi né la cronologia dei messaggi, nonostante l'etichetta **Esegui il backup di tutto** della riga. Tieni un backup dell'identità separato e leggi prima la [guida al ripristino](/docs/using/recovery/linux).
+## Connessione
 
-Usa **Posizione > Copia** oppure **Apri cartella** per trovare la cartella dei dati dell'app. La cartella delle impostazioni è separata, quindi questa posizione non è un inventario completo dei file dell'app.
+**Stato dei relay** mostra lo stato della connessione. **Relay in uscita pubblicati** e **Relay in entrata pubblicati** sono gli elenchi di relay che hai pubblicato. Puoi pubblicarli di nuovo con **Ripubblica elenchi relay**. I **Relay per il recupero degli eventi** servono ad aprire i link agli eventi Nostr. I relay delle chat sono distinti. Vedi [Relay](/docs/settings/relays).
 
-## Avanzate, agenti IA e Informazioni
+La pagina include anche **Anteprime dei link**, **Siti affidabili per i link**, **Mappe delle posizioni**, **Apri le posizioni in**, **Apri eventi in** e **Apri patch git in**. Vedi [Controlli della privacy](/docs/using/privacy/linux).
 
-**Avanzate > Privacy** contiene **Anteprime dei link**, **Location maps** (mappe delle posizioni), **Open locations in** (apri le posizioni con), **Condividi utilizzo e diagnostica** e **Siti affidabili per i link**. **Avanzate > Log di audit** gestisce i file di log registrati. La condivisione della diagnostica e la registrazione dei log di audit sono disattivate per impostazione predefinita. Vedi [Controlli della privacy](/docs/using/privacy/linux) e [Diagnostica di Linux e log locali](/docs/settings/linux/diagnostics).
+**Proxy SOCKS5**: attiva **Usa un proxy SOCKS5**, inserisci un indirizzo IP numerico e una porta, scegli **Salva** e riavvia White Noise. **Usa nome utente e password** salva le credenziali nella cassaforte. Il proxy risolve i nomi dei relay, mentre i controlli sui server multimediali usano ancora il DNS locale. I browser esterni e le altre app non usano questa impostazione. Su Windows, neanche i controlli degli aggiornamenti la usano. Su Linux, i controlli degli aggiornamenti dell'AppImage sono disattivati mentre è configurato un proxy.
 
-**Avanzate > Sviluppatore > Modalità sviluppatore** espone **Debug** e gli strumenti tecnici dei pacchetti di chiavi. Non serve per la normale messaggistica.
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**AI agents** (Agenti IA) offre prompt di configurazione per i connettori. Controlla un prompt prima di copiarlo in un agente che gestisci tu e di cui ti fidi. Include il npub pubblico dell'account attivo, non la sua chiave privata; White Noise non installa il connettore per te.
+## Avanzate
 
-**Informazioni** mostra la versione dell'app e le informazioni di sessione. Non dare per scontato che i controlli di aggiornamento automatico di Windows siano disponibili su Linux; usa le istruzioni sulla versione o sul pacchetto Linux per la tua installazione.
+- **Log di audit** registra file di audit dei gruppi su questo dispositivo. È inizialmente disattivato. Vedi [Diagnostica](/docs/settings/linux/diagnostics).
+- **Grafica**: **Renderer**. Se la finestra non viene visualizzata correttamente, prova OpenGL o CPU, poi riavvia White Noise.
+- **Avvio**: **Avvia all'accesso**, **Avvia ridotto a icona nell'area di notifica**, **Chiudi nell'area di notifica** e **Ripristina l'ultima chat selezionata all'avvio**. L'avvio ridotto a icona ha effetto dal prossimo avvio. Con **Chiudi nell'area di notifica**, White Noise continua a funzionare nell'area di notifica quando chiudi la finestra.
+- **Agenti IA** offre istruzioni di configurazione da fornire a un agente per usare un connettore. Leggi le istruzioni prima di incollarle in un agente che gestisci e di cui ti fidi. Contengono la chiave npub pubblica dell'account attivo e lasciano fuori la chiave segreta. White Noise non installa il connettore per te.
+- **Sviluppatore**: **Modalità sviluppatore** aggiunge **Debug** e l'**Ispettore KP**. Non serve per inviare o ricevere messaggi normalmente.
+
+Su Windows, **Avvia all'accesso** aggiunge una voce `WhiteNoise` ai programmi di avvio del tuo account utente. Se sposti la cartella portatile, disattiva e riattiva l'impostazione per aggiornare il percorso.
+
+## Aiuto e informazioni
+
+- **Assistenza**: **Contatta l'assistenza** apre una chat privata con l'assistenza di White Noise. **Scorciatoie da tastiera** elenca le scorciatoie.
+- **Risoluzione dei problemi** contiene link per risolvere i problemi più comuni.
+- La versione dell'app e **Aggiornamenti**. Su Windows e nell'AppImage, **Aggiornamenti** mostra lo stato degli aggiornamenti e il comando **Verifica ora**. L'AppImage offre anche **Scarica automaticamente gli aggiornamenti**. Gli altri pacchetti per Linux non mostrano comandi di aggiornamento. Vedi [Aggiorna White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date).

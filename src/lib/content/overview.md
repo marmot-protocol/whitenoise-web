@@ -6,7 +6,7 @@ White Noise is an open-source messenger for private messages, groups, and connec
 
 ## Pages
 
-- [Documentation](https://www.whitenoise.chat/docs): Task guides, Settings and troubleshooting for Android and iOS
+- [Documentation](https://www.whitenoise.chat/docs): Task guides, settings and troubleshooting for Android, iOS, Linux and Windows
 - [Documentation index](https://www.whitenoise.chat/docs/index.json): Guide URLs and platform applicability
 - [Documentation sitemap](https://www.whitenoise.chat/docs/sitemap.xml): Static documentation URLs independent of blog availability
 

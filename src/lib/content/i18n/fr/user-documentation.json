@@ -185,51 +185,51 @@
     },
     "using/profiles/linux": {
         "title": "Votre profil",
-        "description": "Modifiez et partagez votre profil public, changez de compte Linux ou ajoutez-en, et distinguez la déconnexion de la suppression d’un compte."
+        "description": "Modifiez et partagez votre profil public, changez de compte ou ajoutez-en un sous Windows ou Linux, et distinguez la déconnexion de l’effacement d’un compte."
     },
     "using/contacts/linux": {
         "title": "Contacts",
-        "description": "Parcourez et partagez vos contacts, enregistrez des surnoms locaux, importez ou exportez en CSV et JSON, et retirez ou bloquez des personnes sous Linux."
+        "description": "Parcourez et partagez vos contacts, conservez leurs surnoms, notes et photos privés, importez ou exportez des fichiers CSV et JSON, et retirez ou bloquez des contacts sous Windows ou Linux."
     },
     "using/groups/linux": {
         "title": "Groupes",
-        "description": "Créez des groupes Linux et rejoignez-en, modifiez les détails du groupe, invitez des membres, gérez les admins, définissez les messages éphémères et quittez un groupe en toute sécurité."
+        "description": "Créez ou rejoignez des groupes sous Windows ou Linux, modifiez leurs informations, invitez des membres, gérez les administrateurs, réglez les messages éphémères, puis quittez ou supprimez un groupe en toute sécurité."
     },
     "using/messages/linux": {
         "title": "Messages",
-        "description": "Envoyez, répondez, modifiez, transférez, recherchez dans l’historique local, exportez des transcriptions lisibles et supprimez des messages sous Linux."
+        "description": "Envoyez des messages, répondez-y, modifiez-les, transférez-les ou supprimez-les sous Windows ou Linux. Effectuez des recherches dans l’historique local et exportez des conversations sous forme de fichiers lisibles."
     },
     "using/media/linux": {
         "title": "Photos, fichiers et messages vocaux",
-        "description": "Envoyez des fichiers et des enregistrements vocaux, prévisualisez et enregistrez des pièces jointes, transcrivez l’audio localement et contrôlez les aperçus de liens sous Linux."
+        "description": "Envoyez des fichiers, des enregistrements vocaux et des positions géographiques, affichez l’aperçu des pièces jointes et enregistrez-les, transcrivez l’audio localement et gérez les aperçus de liens sous Windows ou Linux."
     },
     "using/notifications/linux": {
         "title": "Notifications",
-        "description": "Réglez les alertes du bureau Linux, la confidentialité des aperçus et les sons, mettez des discussions en sourdine et diagnostiquez les notifications manquantes."
+        "description": "Réglez les alertes de bureau sous Windows ou Linux, choisissez les sons et les informations visibles dans les aperçus, mettez des discussions en sourdine et trouvez la cause des notifications manquantes."
     },
     "settings/linux": {
-        "title": "Paramètres Linux",
-        "description": "Trouvez les paramètres Linux de démarrage, d’apparence, de notifications, de réseau, d’identité, de stockage et de confidentialité, avec les limites de chaque commande de sauvegarde."
+        "title": "Paramètres sous Linux et Windows",
+        "description": "Retrouvez chaque page de paramètres de l’application de bureau White Noise sous Windows et Linux, du compte et des appareils à la connexion et au démarrage."
     },
     "settings/linux/diagnostics": {
-        "title": "Diagnostic Linux et journaux locaux",
-        "description": "Comprenez le partage de diagnostic sous Linux, l’enregistreur de journaux d’audit distinct, la suppression de fichiers et les limites des informations de conservation disponibles."
+        "title": "Diagnostic et journaux locaux sous Linux et Windows",
+        "description": "Découvrez le partage des diagnostics sous Windows et Linux, l’enregistrement distinct des journaux d’audit, la suppression des fichiers et les limites des informations disponibles sur leur conservation."
     },
     "get-started/install/linux": {
         "title": "Installer et configurer White Noise",
-        "description": "Choisissez une AppImage, un Flatpak ou un tarball portable pour Linux, créez le coffre de votre appareil et ajoutez un compte à clé locale ou à signataire distant."
+        "description": "Installez White Noise sous Windows ou Linux, maintenez-le à jour, créez le coffre de votre appareil et créez un compte ou connectez-vous à un compte existant."
     },
     "get-started/first-message/linux": {
         "title": "Envoyer un message",
-        "description": "Vérifiez que vos relais et vos clés d’invitation sont prêts, démarrez une discussion Linux depuis vos contacts ou créez un groupe, envoyez un message et répondez aux invitations."
+        "description": "Vérifiez les relais et les clés d’invitation, ouvrez une discussion ou créez un groupe sous Windows ou Linux, envoyez un message et répondez aux invitations."
     },
     "using/recovery/linux": {
         "title": "Sauvegarder et récupérer votre compte",
-        "description": "Sauvegardez séparément les identités locales ou les signataires distants et les réglages Linux, et comprenez ce que la perte du mot de passe, la déconnexion et la suppression peuvent faire perdre."
+        "description": "Sauvegardez les identités locales ou gérées par un signataire distant sous Windows ou Linux, associez un autre appareil et découvrez ce que la désinstallation, la perte du mot de passe, la déconnexion ou l’effacement peuvent supprimer."
     },
     "using/privacy/linux": {
         "title": "Contrôles de confidentialité",
-        "description": "Utilisez le verrouillage du coffre Linux, les contrôles des liens et des cartes, les aperçus de notifications, le blocage de contacts et les réglages de proxy sans supposer un chiffrement de dossier complet."
+        "description": "Verrouillez le coffre et gérez les liens, les lieux, les aperçus de notifications, le blocage de contacts et le proxy sous Windows ou Linux. Le chiffrement ne couvre pas l’ensemble du dossier de données."
     },
     "using/devices/android": {
         "title": "Appareils associés",

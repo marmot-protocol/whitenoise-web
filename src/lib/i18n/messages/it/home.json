@@ -11,12 +11,12 @@
         "lead": "Scrivi a una persona o avvia una chat di gruppo. Non serve un indirizzo email.",
         "download": "Scarica",
         "firstChat": "Scopri come avviare una chat",
-        "note": "Gratis, open source e senza pubblicità."
+        "note": "Gratis, open source e senza pubblicità. Per iPhone, Android, Windows e Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Messaggi privati.\nGruppi privati.",
-            "description": "Condividi messaggi, foto, messaggi vocali e file con una persona o con tutto il gruppo. Ciascun contenuto è cifrato end-to-end prima di lasciare il telefono, così solo chi partecipa alla chat può leggerlo.",
+            "description": "Condividi messaggi, foto, messaggi vocali e file con una persona o con tutto il gruppo. Ciascun contenuto è cifrato end-to-end prima di lasciare il dispositivo, così solo chi partecipa alla chat può leggerlo.",
             "link": "Perché la privacy conta"
         },
         "profiles": {

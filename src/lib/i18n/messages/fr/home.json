@@ -11,12 +11,12 @@
         "lead": "Envoyez un message à une personne ou lancez une discussion de groupe. Aucune adresse e-mail n’est requise.",
         "download": "Télécharger",
         "firstChat": "Voir comment démarrer une discussion",
-        "note": "Gratuit, open source et sans publicité."
+        "note": "Gratuit, open source et sans publicité. Pour iPhone, Android, Windows et Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Messages privés.\nGroupes privés.",
-            "description": "Partagez des messages, des photos, des messages vocaux et des fichiers avec une personne ou un groupe entier. Tout est chiffré de bout en bout avant de quitter votre téléphone, pour que seuls les participants à la discussion puissent en prendre connaissance.",
+            "description": "Partagez des messages, des photos, des messages vocaux et des fichiers avec une personne ou un groupe entier. Tout est chiffré de bout en bout avant de quitter votre appareil, pour que seuls les participants à la discussion puissent en prendre connaissance.",
             "link": "Pourquoi la vie privée compte"
         },
         "profiles": {

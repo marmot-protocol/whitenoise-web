@@ -48,7 +48,12 @@ export function localizedGuideText(slug: string, locale: Locale) {
         description: translated?.description || page?.description || "",
     };
 }
-const platformLabels = { android: "Android", ios: "iOS", linux: "Linux", shared: "All platforms" };
+const platformLabels = {
+    android: "Android",
+    ios: "iOS",
+    linux: "Linux & Windows",
+    shared: "All platforms",
+};
 export function documentationApplicability(page: Pick<DocumentationPage, "category" | "platform">) {
     if (page.category === "agents") return baseline.connector;
     if (page.category === "build") return baseline.development;

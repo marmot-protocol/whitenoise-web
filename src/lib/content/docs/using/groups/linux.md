@@ -1,18 +1,19 @@
 # Groups
 
-Create a group, review invitations, and manage members in White Noise for Linux.
+How to create and run group chats in White Noise for Windows and Linux.
 
-Text follows the [reviewed Linux source](/docs/compatibility#linux). Screenshots show `v2026.10.6-build.1` with synthetic offline data. Controls can differ; cross-client messaging and full recovery have not been verified.
+Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
 ## Create a group
 
 1. In Chats, open **New chat**, then choose **New group**.
 2. Enter a **Group name**.
-3. Optionally click **Choose image** or **Create from emoji** for the group photo. **Remove** clears a photo you selected during setup.
-4. Under **First member**, search your contacts and select someone, or paste a Nostr address.
-5. If **Look up** appears for an address, complete the lookup, then click **Create group**.
+3. Optionally choose **Choose image** or **Create from emoji** for the group photo. **Remove** clears a photo you selected during setup.
+4. Under **Members**, search your contacts or paste one or more public keys, then choose **Add**. For a Nostr address, choose **Look up** and check the person it finds.
+5. Optionally add a **Description** and choose a **Disappearing messages** timer.
+6. Choose **Create group**.
 
-Linux requires a first member; you cannot use this flow to create an empty group. After creation, use Members to invite more people.
+**Create group** stays unavailable until the group has a name and at least one other member. After creation, use **Members** to invite more people.
 
 ## Accept an invitation
 
@@ -20,11 +21,11 @@ Open the pending conversation and review who invited you before clicking **Accep
 
 ## Open group settings or members
 
-Click the conversation name or avatar, or the header's **Settings** control, to open **Group settings**. The separate **Members** control opens the member list.
+Click the conversation name or avatar, or the header's settings control, to open **Group settings**. The separate **Members** control opens the member list. **Group relays** in Group settings shows the relays the group uses.
 
-Members can view the group's name, description, photo, and disappearing-message timer. Only admins see controls for changing group details, inviting people, and managing admin rights.
+Members can view the group's name, description, photo, and disappearing-message timer. Only admins see the controls for changing group details and managing members and admin rights.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Group settings for the fictional Acorn expedition group, showing its photo, description and Rename control." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Open Group settings to edit a group you administer. The capture uses a fictional one-member group; invitation delivery was not tested. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Group settings for the fictional Acorn expedition group, showing its photo, description and Rename control." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Group settings in an earlier release, for a fictional one-member group. Invitation delivery was not tested. Select the image to enlarge.</figcaption></figure>
 
 ## Edit group details
 
@@ -58,7 +59,7 @@ Members can use **Nickname** on another person's row without admin rights. Enter
 
 As an admin, open Group settings and choose **Off**, **1h**, **1d**, **1w**, or **4w** under **Disappearing messages**. Review the prompt and click **Change timer** to apply it. Non-admins see the current timer without controls to change it.
 
-## Mute, archive, or leave
+## Mute, archive or leave
 
 To mute a conversation, right-click its row in the chat list and choose **Mute**. **Unmute** turns alerts back on. This is separate from the global [notification settings](/docs/using/notifications/linux).
 
@@ -66,11 +67,15 @@ To mute a conversation, right-click its row in the chat list and choose **Mute**
 
 > Leaving stops new messages for you. You need a new invitation to rejoin. If another person needs to manage the group, promote them before leaving or stepping down.
 
-Open Group settings, click **Leave group**, and confirm **Leave**.
+Open Group settings, click **Leave group**, read **Leave this group?**, and confirm **Leave**.
+
+> **Before deleting a group:** If you are the only member left, Group settings shows **Delete group** in place of **Leave group**. Deleting removes the conversation and its messages from this device and cannot be undone. Export anything you want to keep first.
+
+To delete it, choose **Delete group**, read **Delete this group?**, then choose **Delete**.
 
 ## Save a transcript
 
-Group settings includes **Export chat** with **HTML** and **Markdown** options. These produce readable files from the loaded chat window, not a restorable account backup. Read the export warning and steps in [Messages](/docs/using/messages/linux#export-a-conversation).
+Group settings includes **Export chat** with **HTML** and **Markdown** options. These produce readable files from the loaded history, not a restorable account backup. Read the export warning and steps in [Messages](/docs/using/messages/linux#export-a-conversation).
 
 ## Related
 

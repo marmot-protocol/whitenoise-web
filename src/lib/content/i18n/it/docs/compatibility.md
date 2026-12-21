@@ -1,6 +1,6 @@
 # Compatibilità
 
-Questa pagina elenca le versioni e i sorgenti di riferimento con cui sono state verificate queste guide. Le altre guide rimandano qui per tenere in un solo punto i dettagli sulle versioni. Per le app mobili vai a [Download](/download). Per i pacchetti Linux vedi [Installare e configurare White Noise](/docs/get-started/install/linux).
+Questa pagina elenca le versioni e il codice sorgente usati per verificare le guide. Le altre guide rimandano qui per tenere insieme le informazioni sulle versioni. Vedi [Download](/download) per i pacchetti per iPhone, Android, Windows e Linux.
 
 ## Versioni di riferimento per piattaforma
 
@@ -26,17 +26,17 @@ Richiede Android 11 o successivo. Scaricala da Zapstore (consigliato), Google Pl
 
 Gli screenshot Android nelle altre lingue provengono dalla build di anteprima CI di [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289), con dati di prova sintetici.
 
-### Linux
+<a id="linux"></a>
 
-I pacchetti sono disponibili per x86-64, con un tarball portatile per ARM64. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) offre AppImage, Flatpak e tarball portatili. I tarball portatili richiedono glibc 2.39 o successiva.
+### Linux e Windows
 
-- Ultima versione pubblica: `v2026.10.6-build.1`.
-- Sorgente esaminato: `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Sorgente degli screenshot: build rilasciata `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Prove: il tarball portatile x86-64 è stato verificato con il checksum, avviato e navigato con il driver video fittizio di SDL, con account sintetici e rete disattivata. Gli screenshot conservano i pixel renderizzati dall'app; le didascalie distinguono le bozze dai messaggi inviati.
-- Verifiche mancanti: installazione di AppImage e Flatpak, firmatari remoti, ripristino completo, integrazione con le notifiche del desktop e consegna tra client diversi. Gli screenshot non stabiliscono quali controlli più recenti del sorgente siano presenti nella versione rilasciata.
+L'app desktop funziona su Windows 10 o successivo e su Linux. Le [versioni su GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) comprendono un programma di installazione e un archivio ZIP portatile per Windows x86-64. Per Linux trovi un'AppImage e un pacchetto Flatpak per x86-64, oltre ad archivi tar portatili per x86-64 e ARM64. Gli archivi tar richiedono glibc 2.39 o successiva. Vedi [Installa e configura White Noise](/docs/get-started/install/linux).
 
-I controlli per iniziare una nuova chat differiscono tra queste versioni di riferimento. La build rilasciata apre un modulo con indirizzo e nome del gruppo e consente un gruppo senza un altro membro. Il sorgente esaminato usa un selettore di contatti, seguito da **Nuovo gruppo**, e richiede un primo membro. Le guide descrivono il sorgente esaminato; gli screenshot sono posti accanto ai controlli presenti nella versione rilasciata catturata.
+- Ultima versione stabile: `v2026.11.27-build.2`, pubblicata il 27 novembre 2026. (Su GitHub Releases è pubblicata anche una pre-release più recente, `v2026.11.28-build.1`, da cui provengono alcune schermate localizzate.)
+- Codice verificato: il commit della versione, `084ac37092f613167f255546fb26e331540aeb98`.
+- Versione delle schermate: la precedente `v2026.10.6-build.1`, build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Per l'archivio portatile x86-64 sono stati verificati i checksum. L'app è stata avviata ed esplorata con il driver video fittizio di SDL, account fittizi e rete disattivata. Le didascalie indicano dove la versione attuale ha un aspetto diverso.
+- Verifiche per Windows: elenco dei file della versione, `SHA256SUMS.txt`, intestazione del programma di installazione, privo di firma del codice, ed elenco dei file nell'archivio ZIP portatile. Il percorso di installazione, la cartella dei dati e il funzionamento di aggiornamento e disinstallazione sono stati verificati nel codice dell'app e del sistema di aggiornamento Velopack 1.2.158.
+- Verifiche mancanti: esecuzione dei due pacchetti per Windows, installazione di AppImage e Flatpak, firmatari remoti, dispositivi collegati, recupero completo, integrazione delle notifiche del desktop e consegna dei messaggi tra client diversi.
 
 ### Computer del connettore per agenti
 
@@ -45,11 +45,11 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 ## Cosa significa
 
 - Le istruzioni per iOS e Android usano i sorgenti esaminati indicati sopra. Il sorgente iOS esaminato è più recente della versione dell'App Store. Gli screenshot di iOS coprono tre build locali identificate separatamente, comprese quattordici catture della build esaminata 2026.12.18 (61). Se un controllo è diverso, confronta la versione della tua app con quella di riferimento della piattaforma e aggiorna l'app quando è disponibile una versione più recente.
-- Le istruzioni per Linux usano il sorgente esaminato indicato sopra, che può includere controlli più recenti della versione pubblica. L'app Linux usa una cassaforte cifrata con una password e ha una propria procedura di backup; le istruzioni di ripristino per il telefono non si applicano a quella cassaforte.
+- Le istruzioni per Linux e Windows seguono l'ultima versione stabile. L'app desktop usa una cassaforte cifrata da una password e ha una procedura di backup dedicata. Le istruzioni di recupero per il telefono non si applicano alla cassaforte.
 - Le schermate del dispositivo usano dati di prova sintetici e mostrano come muoversi nell’app. La consegna dei messaggi tra dispositivi reali non rientrava nelle prove. Altre illustrazioni usano i rendering di riferimento dell’interfaccia salvati nel repository del progetto Android per la versione 2026.11.17. Mostrano i comandi senza attestare che le funzionalità siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- Su Android e nel sorgente iOS esaminato puoi collegare i dispositivi per usare lo stesso account su tutti; nelle chat compatibili i dispositivi possono entrare e condividere i messaggi precedenti (vedi [Dispositivi collegati](/docs/using/devices/android) su Android e [Dispositivi](/docs/settings/ios#devices) su iOS). La sincronizzazione multi-dispositivo sulle altre piattaforme dipende dalla versione di riferimento di ciascuna piattaforma.
+- Su Android e nel sorgente iOS esaminato puoi collegare i dispositivi per usare lo stesso account su tutti; nelle chat compatibili i dispositivi possono entrare e condividere i messaggi precedenti (vedi [Dispositivi collegati](/docs/using/devices/android) su Android e [Dispositivi](/docs/settings/ios#devices) su iOS). I dispositivi collegati sono una funzione nuova anche nell'app per Linux e Windows e non sono stati verificati per queste guide; senza il collegamento, una seconda installazione non sincronizza la tua cronologia.
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).
@@ -58,7 +58,7 @@ Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, v
 
 Su iPhone apri Impostazioni, poi Generali, poi Spazio iPhone e seleziona White Noise per vedere la versione installata. Su Android apri **Impostazioni > Aiuto e supporto > Aiuto > Informazioni e licenze**. **Versione** e **Numero build** mostrano ciò che è installato. Confrontali con i nomi delle versioni su GitHub Releases, come `android-v2026.11.17`. Anche le informazioni su White Noise nelle impostazioni di Android mostrano la versione.
 
-Su Linux apri **Impostazioni > Informazioni** e confronta la versione con il tag della versione Linux su GitHub.
+Su Windows e Linux, apri **Impostazioni > Aiuto e informazioni** e confronta la versione con il tag dell'app desktop su GitHub.
 
 ## Segnala un problema
 

@@ -1,60 +1,66 @@
 # Controles de privacidade
 
-Os controles de privacidade do Linux abrangem o cofre do dispositivo, as notificações, as requisições de rede e o bloqueio local de contatos. Os chats criptografados não tornam privadas as informações públicas do perfil, os arquivos baixados nem todas as configurações do app.
+Os controles de privacidade do White Noise para Windows e Linux cobrem o cofre do dispositivo, as notificações, as solicitações de rede e o bloqueio local de contatos. As conversas criptografadas protegem o conteúdo das mensagens. Seu perfil público, arquivos baixados e algumas configurações do aplicativo ficam fora dessa proteção.
 
-O texto segue a [fonte revisada do Linux](/docs/compatibility#linux). As capturas de tela mostram `v2026.10.6-build.1` com dados sintéticos offline. Os controles podem variar; a troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
+As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux, salvo quando indicado. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
 ## Bloquear o cofre do dispositivo
 
-Escolha **Lock now** (Bloquear agora) na barra de status, ou pressione **Ctrl+P** e escolha-o na paleta de comandos. Bloquear fecha as conexões do runtime, remove a chave do cofre da sessão, limpa o estado da sessão e volta à tela da senha sem fechar a janela. Digite a senha do cofre e escolha **Unlock** (Desbloquear) para reconectar.
+Escolha **Lock now** na barra de status ou no menu da lista de conversas. Você também pode pressionar **Ctrl+P** e escolher essa opção na lista de comandos. O bloqueio encerra as conexões do aplicativo e limpa da memória a chave do cofre e o estado da sessão. A janela continua aberta na tela de senha. Digite a senha do cofre para se reconectar.
 
-Uma conta com assinador remoto se desconecta quando você bloqueia o cofre ou reinicia o app sem sair da conta. A chave privada da identidade continua no assinador; o cofre do dispositivo guarda a sessão do cliente salva e as chaves locais.
+Uma conta com assinador remoto se desconecta ao bloquear ou reiniciar o White Noise. A chave privada da identidade permanece no assinador. O cofre do dispositivo guarda as chaves de sessão do cliente e as chaves locais.
 
-**Close to tray** (Fechar para a bandeja) apenas oculta a janela. Não é um bloqueio do cofre. Estes guias não comprovam um controle de bloqueio automático por inatividade, de desbloqueio biométrico ou de bloqueio de capturas de tela no Linux. Use também o bloqueio de tela do seu desktop quando sair do computador.
+**Close to tray** só oculta a janela. O cofre continua aberto. Estes guias não cobrem bloqueio automático por inatividade, login biométrico ou bloqueio de capturas de tela. Bloqueie também a tela do computador quando se afastar.
 
-Mantenha a senha do cofre em segurança. Não existe recuperação de senha que preserve os segredos criptografados. Leia [Faça backup e recupere sua conta](/docs/using/recovery/linux) antes de trocar de dispositivo ou de usar uma redefinição que apaga os dados.
+Guarde a senha do cofre em segurança. Se esquecê-la, para voltar a usar o aplicativo no dispositivo você precisará apagar o cofre e os segredos criptografados. Leia [Faça backup e recupere sua conta](/docs/using/recovery/linux) antes de trocar de dispositivo ou redefinir os dados.
 
 ## Entender o que fica armazenado localmente
 
-O cofre protege os segredos da conta e uma chave usada para os armazenamentos locais criptografados, como a fila de envio e o cache de mídia. Não é uma criptografia da pasta inteira. O cliente revisado grava as configurações, incluindo rascunhos, apelidos privados e estado de bloqueio, em um arquivo JSON de configurações separado; os IDs das mensagens ocultas também são armazenados à parte. Não presuma que esses arquivos estejam protegidos pela senha do cofre.
+O cofre protege os segredos da conta e uma chave usada por armazenamentos locais criptografados, como a fila de envios e o cache de mídia. A criptografia cobre esses armazenamentos, não a pasta inteira. O White Noise guarda as configurações, incluindo rascunhos, apelidos privados e o estado de bloqueio, em um arquivo separado. Os identificadores de mensagens ocultas também ficam separados. A senha do cofre não protege esses arquivos.
 
-Os arquivos que você salva ou exporta deliberadamente também ficam fora dessa proteção. Proteja sua conta de usuário do Linux e o armazenamento, e revise os backups antes de compartilhá-los. **Settings > Storage > Location** (Configurações > Armazenamento > Local) mostra a pasta de dados do app, não todos os arquivos de configuração separados.
+Os arquivos que você salva ou exporta ficam fora dessa proteção também. Proteja a conta e o armazenamento do computador e confira os backups antes de compartilhá-los. **Settings > Privacy & storage > Data folder** mostra a pasta de dados do aplicativo. No Linux, alguns arquivos de configuração podem estar em outro local.
+
+No Windows, a pasta de dados é `%LOCALAPPDATA%\whitenoise` tanto para o instalador como para o ZIP portátil. Desinstalar o White Noise ou executar o instalador novamente apaga o conteúdo dessa pasta. Leia primeiro o aviso em [Instalar e configurar o White Noise](/docs/get-started/install/linux#windows).
 
 ## Limitar as requisições automáticas de links
 
-Abra **Settings > Advanced > Privacy** (Configurações > Avançado > Privacidade) e desative **Link previews** (Prévias de links) se não quiser que os links das mensagens sejam buscados automaticamente. Vem ativado por padrão. Os servidores que hospedam as prévias podem ver seu endereço IP, e desativar a opção impede novas solicitações automáticas. As solicitações anteriores já foram enviadas. Ela não impede o download de anexos.
+Abra **Settings > Connection** e desative **Link previews** se não quiser que os links das mensagens sejam acessados automaticamente para criar prévias. A opção vem ativada. Os servidores que fornecem as prévias podem ver seu endereço IP. Desativar a opção interrompe apenas as novas solicitações automáticas de prévia. Ela não afeta solicitações anteriores nem downloads de anexos.
 
 Abrir um link de mensagem pode mostrar **Open this link?** (Abrir este link?) com o site e a URL completa antes de entregá-lo ao seu navegador. Confira os dois antes de escolher **Open** (Abrir). Selecionar **Always open links to this site** (Sempre abrir links deste site) dispensa a confirmação futura para esse site exato. Remova um site em **Trusted link sites** (Sites de links confiáveis) ou use **Forget all** (Esquecer tudo) e depois **Confirm forget all** (Confirmar esquecer tudo) para restaurar a confirmação para a lista.
 
-A confirmação ao abrir links não impede as requisições automáticas de prévia. Desative as prévias separadamente se esse for o seu objetivo.
+A confirmação de abertura de links ainda permite solicitações automáticas de prévia. Desative também a opção de prévias para interrompê-las.
 
-<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Aba Privacy mostrando Link previews ativado e Share usage and diagnostics desativado." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">As prévias de links e o compartilhamento de diagnósticos são controles separados. Os servidores que hospedam as prévias podem receber seu endereço IP. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Aba de privacidade em uma versão anterior, com Link previews ativado e Share usage and diagnostics desativado." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Prévias de links e compartilhamento de diagnóstico em uma versão anterior. Na versão atual, Link previews fica em Settings &gt; Connection e o compartilhamento de diagnóstico em Settings &gt; Privacy &amp; storage. Selecione a imagem para ampliar.</figcaption></figure>
 
-## Cartões de localização
+<a id="location-cards"></a>
 
-O primeiro cartão de localização pergunta antes de carregar os dados do mapa. **Advanced > Privacy > Location maps** (Avançado > Privacidade > Mapas de localização) altera essa escolha depois. Os blocos do mapa vêm do OpenStreetMap, e o Nominatim recebe coordenadas arredondadas para três casas decimais para obter os nomes dos lugares. Desativar Link previews também oculta esses cartões.
+## Localizações
 
-**Open locations in** (Abrir localizações em) escolhe OpenStreetMap, Apple Maps, Kagi Maps ou Google Maps para o link externo do cartão. Abrir esse link envia a localização ao site escolhido; o cartão em si continua usando o OpenStreetMap. O app para Linux revisado exibe as localizações recebidas, mas não compartilha sua localização atual.
+O primeiro cartão de localização pede permissão para carregar dados do mapa. **Settings > Connection > Location maps** permite mudar essa opção depois. As imagens dos mapas vêm do OpenStreetMap, que vê seu endereço IP e a área visualizada. O Nominatim recebe a localização arredondada para cerca de 100 m para buscar nomes de lugares. Desativar **Link previews** também oculta esses cartões.
+
+**Open locations in** permite escolher entre OpenStreetMap, Apple Maps, Kagi Maps e Google Maps para o link externo do cartão. Abrir o link envia a localização ao site escolhido. O cartão continua a usar o OpenStreetMap.
+
+**Send location**, em **More tools** no campo de mensagem, envia para a conversa um ponto que você marca no mapa. O aplicativo só envia quando você escolhe **Send location**. No Linux, **Use current location** pede sua localização ao sistema. No Windows, o aplicativo informa que não conseguiu obter a localização. Marque o ponto no mapa manualmente.
 
 ## Prévias de notificações
 
-Abra **Settings > Notifications** e desative **Show message preview** (Mostrar prévia da mensagem) para substituir o corpo por **New message** (Nova mensagem). O título da notificação ainda é repassado ao desktop, então este não é um modo de notificação anônima. Desative **Desktop notifications** (Notificações da área de trabalho) se essa exposição não for adequada e revise também as configurações de notificação e de tela de bloqueio do seu desktop.
+Abra **Settings > Notifications** e desative **Message previews** para trocar o conteúdo da notificação por **New message**. O título da notificação ainda é enviado ao computador. Se quiser ocultar essa informação também, desative **Desktop notifications** e confira as configurações de notificações e da tela de bloqueio do sistema.
 
-Remetentes bloqueados e conversas silenciadas não disparam as notificações comuns de nova mensagem. Veja [Notificações](/docs/using/notifications/linux) para as outras condições.
+Remetentes bloqueados e conversas silenciadas não geram alertas. Veja as demais condições em [Notificações](/docs/using/notifications/linux).
 
 ## Bloquear um contato
 
-1. Abra a página de contato/perfil da pessoa.
+1. Abra a página de contato da pessoa.
 2. Escolha **Block** (Bloquear), leia **Block this contact?** (Bloquear este contato?) e confirme com **Block**.
 
-O bloqueio é local. O app não publica nada. As mensagens da pessoa continuam no histórico, ocultas até você selecionar Show (Mostrar). A conversa direta com a pessoa fica sem o campo de digitação. Você pode escolher **Unblock** (Desbloquear) na página dela ou no chat direto para voltar a enviar mensagens. Isso não remove a pessoa dos grupos compartilhados nem apaga cópias das mensagens em outros dispositivos.
+O bloqueio é local e não é publicado. As mensagens da pessoa ficam ocultas até você mostrá-las e o campo de mensagem deixa de aparecer na conversa direta. O histórico é mantido. Escolha **Unblock** na página de contato ou na conversa direta para voltar a trocar mensagens. A pessoa continua nos grupos em comum e as cópias das mensagens continuam nos outros dispositivos.
 
-O Linux não oferece nestes controles o fluxo **Block and Report** (Bloquear e denunciar) do celular. Veja [Contatos](/docs/using/contacts/linux) para encontrar uma pessoa e gerenciar seus rótulos locais.
+A opção de bloquear e denunciar dos aplicativos móveis não está disponível no aplicativo para computador. Consulte [Contatos](/docs/using/contacts/linux) para localizar uma pessoa e gerenciar as informações locais dos contatos.
 
 ## Limites do proxy e dos diagnósticos
 
-**Network & relays** (Rede e relays) tem **Use a SOCKS5 proxy** (Usar um proxy SOCKS5). Salve as alterações e reinicie para aplicá-las. Os nomes dos relays são resolvidos pelo proxy, mas as verificações dos hosts de mídia ainda usam o DNS local. Navegadores externos e outros apps não usam essa configuração. Não trate a chave como uma garantia de anonimato em todo o dispositivo.
+Em **Settings > Connection > SOCKS5 proxy**, use **Use a SOCKS5 proxy**. Salve as alterações e reinicie o aplicativo para aplicá-las. Os nomes dos relays são resolvidos pelo proxy, enquanto a verificação de servidores de mídia ainda utiliza o DNS local. Navegadores externos, outros aplicativos e as verificações de atualização no Windows não passam pelo proxy; portanto, a opção vale apenas para as conexões de relay e do aplicativo do White Noise.
 
-**Share usage and diagnostics** (Compartilhar uso e diagnósticos) e **Audit logs** (Logs de auditoria) são controles opcionais separados, ambos inicialmente desativados. As métricas podem incluir um identificador de instalação, detalhes do app e do dispositivo e rótulos de relays, e o coletor delas recebe seu endereço IP. Os logs de auditoria contêm atividade de diagnóstico e identificadores com hash. Estes guias não informam por quanto tempo os servidores retêm os dados do Linux nem como o sistema de auditoria os transmite; veja [Diagnósticos e logs locais do Linux](/docs/settings/linux/diagnostics) antes de ativar ou compartilhar logs.
+**Share usage and diagnostics** e **Audit logs** são opções separadas e vêm desativadas. As métricas podem incluir um identificador da instalação, detalhes sobre o aplicativo e o dispositivo e rótulos dos relays. O serviço de coleta recebe seu endereço IP. Os logs de auditoria incluem atividade de diagnóstico e hashes de identificadores. A retenção no servidor e a forma como os logs são enviados ao serviço de coleta não foram verificadas. Consulte [Diagnóstico e logs locais](/docs/settings/linux/diagnostics) antes de ativar as opções ou compartilhar logs.
 
 Seu perfil Nostr e sua foto de perfil são públicos. Use um nome e uma foto que você se sinta à vontade para publicar; os anexos dos chats criptografados seguem um caminho diferente. Veja [Seu perfil](/docs/using/profiles/linux) e a [política de privacidade](/privacy).

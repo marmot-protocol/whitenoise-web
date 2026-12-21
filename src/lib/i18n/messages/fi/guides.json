@@ -33,7 +33,7 @@
             "ios": "Swiftillä toteutettu natiivi iPhone-sovellus.",
             "android": "Kotlinilla toteutettu natiivi Android-sovellus.",
             "macos": "Swiftillä toteutettu natiivi Mac-sovellus.",
-            "linux": "Odinilla toteutettu natiivi Linux-sovellus."
+            "linux": "Odinilla toteutettu työpöytäsovellus Linuxille ja Windowsille."
         }
     }
 }

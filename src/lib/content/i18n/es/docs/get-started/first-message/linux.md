@@ -2,49 +2,51 @@
 
 Las dos personas necesitan White Noise u otro cliente compatible con Marmot, con una cuenta conectada y claves de invitación publicadas. Una clave pública de Nostr, que empieza por `npub`, identifica a la persona; tener un perfil de Nostr no significa por sí solo que esté lista para recibir invitaciones de chat cifradas.
 
-El texto sigue la [fuente de Linux revisada](/docs/compatibility#linux). Las capturas muestran `v2026.10.6-build.1` con datos sintéticos sin conexión. Los controles pueden variar; no se ha verificado la mensajería entre clientes distintos ni la recuperación completa.
+El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
 ## Comprueba tu configuración
 
-Si Chats muestra **Get started**, revisa primero **Connect to relays** y **Publish your key package**. Usa **Check now** para actualizar una comprobación en espera y luego **Publish** si hace falta. Una fila de paquete de claves completada dice **Key package published**.
+Hasta que inicies tu primer chat, **Chats** muestra una breve lista de comprobaciones. Revisa primero **Connect to relays** y **Publish your key package**. Usa **Check now** para volver a intentar la conexión a los relés, **Check for a key package** para buscar un paquete de claves que ya exista y **Publish** si aún no has publicado ninguno. Cuando esa comprobación se completa, aparece **Key package published**.
 
-Mantén abierto un firmante remoto y aprueba allí las solicitudes si tu cuenta usa uno. Un firmante desconectado puede retrasar operaciones aunque los relays estén conectados.
+Mantén abierto un firmante remoto y aprueba allí las solicitudes si tu cuenta usa uno. Un firmante desconectado puede retrasar operaciones aunque los relés estén conectados.
+
+<a id="start-with-a-nostr-address-instead"></a>
 
 ## Inicia un chat directo
 
-1. Elige **New chat** en Chats o en la lista de **Get started**.
-2. Usa **Search contacts...** para encontrar un contacto guardado.
-3. Selecciona el contacto. White Noise crea y abre la conversación.
+1. Elige **New chat** en **Chats** o en la lista de comprobaciones.
+2. En **Search by name or Nostr address, or paste a public key...**, escribe el nombre de un contacto, una dirección de Nostr como `name@example.com`, o pega su `npub`.
+3. Selecciona a la persona. Tras pegar una clave o encontrar una dirección, aparece **Start chat** o **Open chat** si ya tienes un chat con esa persona. White Noise crea y abre la conversación.
 
-También puedes abrir la página de contacto de una persona y elegir **Start chat**. Consulta [Contactos](/docs/using/contacts/linux) si la persona no está en tu lista de contactos.
+Si la búsqueda muestra **This key has a typo.**, compara cada carácter con la clave original. También puedes abrir la ficha de la persona y elegir **Start chat**. En [Contactos](/docs/using/contacts/linux) se explica cómo guardar a alguien.
 
-## O empieza con una dirección de Nostr
+Confirma una clave pública por un canal de confianza antes de usarla para iniciar un chat. Cualquiera puede publicar un perfil con un nombre y una foto que te resulten familiares.
 
-La búsqueda de contactos de un chat nuevo es un selector de contactos, no la pantalla de entrada de direcciones de la versión móvil. Para crear un grupo con alguien que no está guardado como contacto:
+## Inicia un grupo
 
 1. En **New chat**, elige **New group**.
-2. Escribe un nombre en **Group name**. La foto es opcional.
-3. En **First member**, pega el npub de la persona, o busca y selecciona un contacto.
-4. Elige **Create group**. Si introduces una dirección que debe resolverse, la acción puede decir primero **Look up**; revisa a la persona resuelta antes de crear el grupo.
+2. Escribe un nombre en **Group name**. La foto, la descripción (**Description**) y los mensajes temporales (**Disappearing messages**) son opcionales.
+3. En **Members**, busca contactos o pega una o varias claves públicas y elige **Add**. Para una dirección de Nostr, elige **Look up** y comprueba a quién encuentra.
+4. Elige **Create group**.
 
-Un grupo necesita un primer miembro además de ti. Esto crea un grupo, no una búsqueda especial de chat directo. Consulta [Grupos](/docs/using/groups/linux) para gestionarlo.
+Para crear un grupo hace falta al menos otra persona. Consulta [Grupos](/docs/using/groups/linux) para gestionarlo.
 
-Si la creación falla porque la persona no tiene clave de invitación, pídele que abra su cliente compatible, se conecte a los relays y publique un paquete de claves. Confirma su clave pública por un canal de confianza antes de volver a intentarlo.
+Si no puedes crearlo porque la persona no tiene una clave de invitación, pídele que abra su cliente compatible, se conecte a los relés y publique un paquete de claves.
 
 ## Envía tu primer mensaje
 
-1. Abre la conversación. Un chat vacío dice **No messages yet** y te invita a enviar el primer mensaje.
+1. Abre la conversación. Si está vacía, aparece **No messages yet**.
 2. Escribe en **Send a message...**.
 3. Pulsa **Enter** para enviar. Usa **Shift+Enter** para una línea nueva.
 
-Resultado esperado: tu texto aparece en la conversación. Un resultado de envío local no demuestra que la otra persona lo haya recibido o leído. Los mensajes escritos sin conexión entran en la cola de envío del dispositivo para cuando se restablezca la conexión; no elimines la bóveda ni quites la cuenta para arreglar un problema de conexión.
+Tu texto aparece en la conversación al enviarlo. Que aparezca en tu aplicación no confirma que la otra persona lo haya recibido o leído. Los mensajes que escribas sin conexión esperan en la cola de envío de este dispositivo hasta que se reconecte. Borrar la bóveda o quitar la cuenta no soluciona un problema de conexión y descarta los mensajes que siguen pendientes.
 
-Si ves **You can't send messages to someone you blocked**, comprueba la identidad de la persona y elige **Unblock** solo si quieres reanudar la mensajería directa. Para otros fallos, conserva los detalles del error y consulta [Problemas de entrega](/docs/troubleshooting/delivery) y [Diagnósticos de Linux](/docs/settings/linux/diagnostics).
+Si aparece **You can't send messages to someone you blocked.**, verifica la identidad de la persona y elige **Unblock** solo si quieres volver a intercambiar mensajes directos. Si se produce otro fallo, guarda los detalles del error y consulta [Problemas de entrega](/docs/troubleshooting/delivery) y [Diagnóstico](/docs/settings/linux/diagnostics).
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo de redacción con el borrador ficticio Las ardillas tomaron prestado el orden del día de la reunión, con controles de adjuntos y de micrófono." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Un borrador ficticio en el campo de redacción real. El clip añade adjuntos; el micrófono inicia una grabación. No se envió nada. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Cuadro de redacción con el borrador ficticio The squirrels borrowed the meeting agenda y los controles para adjuntar archivos y grabar audio." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Un borrador ficticio en el cuadro de redacción de una versión anterior. El clip añade adjuntos y el micrófono inicia la grabación. No se envió ningún mensaje. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Responde a una invitación
 
-Una conversación pendiente muestra **You were invited to this group.** Elige **Accept** para unirte o **Decline** para declinarla. Lee la invitación antes de aceptar; no uses la eliminación de la cuenta como forma de rechazarla.
+En una conversación pendiente aparece **You were invited to this chat.** o **You were invited to this group.** Elige **Accept** para unirte o **Decline** para rechazar la invitación. Si la rechazas, el chat desaparece de tu lista y necesitas otra invitación si luego quieres unirte. Lee la invitación antes de aceptarla; no quites la cuenta como forma de rechazarla.
 
-Para compartir tu propia dirección, abre **Settings > Keys & identity > Identity** y usa **Copy** junto a **Public key (npub)**. Comparte el npub, nunca tu clave privada `nsec` ni una contraseña de copia de seguridad.
+Para compartir tu dirección, abre **Settings > Account & devices** y elige **Copy** junto a **Public key (npub)**. Comparte el npub y mantén en secreto tu clave `nsec` y la contraseña de tus copias de seguridad.

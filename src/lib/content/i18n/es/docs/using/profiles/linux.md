@@ -1,26 +1,30 @@
 # Tu perfil
 
-Edita tu perfil público de Nostr y elige qué cuenta usas en White Noise para Linux.
+Edita tu perfil público de Nostr y elige qué cuenta quieres usar en White Noise para Windows y Linux.
 
-El texto sigue la [fuente de Linux revisada](/docs/compatibility#linux). Las capturas muestran `v2026.10.6-build.1` con datos sintéticos sin conexión. Los controles pueden variar; no se ha verificado la mensajería entre clientes distintos ni la recuperación completa.
+El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
-> Los datos y la imagen de tu perfil son públicos. La foto de perfil se sube de forma pública a Blossom, no se envía como un archivo adjunto de chat cifrado. Publica solo la información que quieras que vean los demás.
+> Los datos de tu perfil y tu foto son públicos. La foto de perfil se sube a un servidor público de imágenes Blossom, a diferencia de los adjuntos cifrados de los chats. Publica solo la información que quieras mostrar.
 
 ## Edita tus datos
+
+> **Antes de publicar:** Al publicar, tu nombre visible, tu descripción, tu dirección verificada y tu dirección Lightning quedan visibles en los relés públicos de Nostr.
 
 1. Abre **Your profile** desde la barra de navegación.
 2. Comprueba la cuenta marcada como **ACTIVE** en la lista de cuentas.
 3. Haz clic en **Edit profile**.
-4. Rellena **DISPLAY NAME** y, opcionalmente, **ABOUT**, **NIP-05** (`name@example.com`) y **LIGHTNING** (`you@wallet.com`). Para publicar se necesita un nombre para mostrar.
-5. Haz clic en **Publish changes** o pulsa Enter.
+4. Completa **DISPLAY NAME** y, si quieres, **ABOUT**, **VERIFIED ADDRESS** (una dirección Nostr NIP-05, como `name@example.com`) y **LIGHTNING** (`you@wallet.com`). Necesitas un nombre visible para publicar.
+5. Lee el aviso que aparece encima del botón y elige **Publish text changes**.
 
-Usa Tab para moverte entre los campos. **Cancel** o Escape salen de la edición de texto sin publicar el borrador.
+Pulsa Tab para moverte entre campos. **Cancel text edit** descarta el borrador de texto sin publicarlo.
 
-<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Perfil ficticio de Tame Badger con Edit profile y un código QR de la clave pública." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Edit profile y el uso compartido de la clave pública en una cuenta ficticia y sin conexión. Esto no demuestra la publicación del perfil. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Perfil ficticio Tame Badger con Edit profile y un código QR de clave pública en una versión anterior." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Edición del perfil y código para compartir la clave pública de una cuenta ficticia sin conexión, en una versión anterior. El perfil de la captura no se publicó. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-## Cambia tu imagen
+## Cambia tu foto
 
-Mientras editas tu perfil, haz clic en **Change picture** o en el avatar del perfil y elige una imagen de tu computadora. La aplicación sube y publica la imagen por separado del formulario de texto; cancelar las ediciones de texto no deshace esa subida. Espera a que **Uploading picture** termine.
+> **Antes de cambiar tu foto:** La foto nueva se sube y se publica en cuanto la eliges, por separado del formulario de texto. **Cancel text edit** deja la foto publicada.
+
+Mientras editas el perfil, haz clic en **Change picture** o en el avatar del perfil y elige una imagen de tu equipo. Espera a que termine el proceso indicado por **Uploading and publishing your picture…**.
 
 Si no se puede leer o decodificar el archivo, elige otra imagen. Pueden quedar copias de una imagen ya publicada en otros servidores incluso después de que la cambies.
 
@@ -28,7 +32,7 @@ Si no se puede leer o decodificar el archivo, elige otra imagen. Pueden quedar c
 
 En la tarjeta **IDENTITY** del perfil, haz clic en **Copy** junto a `npub`, o deja que alguien escanee el código QR que se muestra. La clave pública identifica esta cuenta aunque cambies su nombre o su imagen.
 
-Comparte el `npub` público, no un `nsec` privado. Para los controles de la clave privada, consulta la [configuración de Linux](/docs/settings/linux).
+Comparte el `npub` público y mantén en secreto el `nsec`. Los controles para la clave secreta se describen en [Configuración de Linux y Windows](/docs/settings/linux#account--devices).
 
 ## Cambia de cuenta
 
@@ -41,21 +45,25 @@ Comprueba la cuenta activa antes de editar un perfil o enviar un mensaje. Cambia
 ## Añade otra cuenta
 
 1. Haz clic en **Add account** en la lista de cuentas del perfil o en el selector Accounts.
-2. Elige **I have an nsec**, **Generate a new key**, **Connect with a bunker link** o **Pair with a remote signer**.
+2. Elige **Create an account** para crear una identidad nueva o **Use an existing account** para iniciar sesión con **Import a secret key (nsec)**, **Connect with a bunker link** o **Pair with a remote signer**.
 3. Completa el flujo de inicio de sesión. Para un firmante remoto, mantenlo abierto y aprueba allí la conexión y las firmas solicitadas.
 
-La [guía de configuración de Linux](/docs/get-started/install/linux) explica la creación de cuentas y el inicio de sesión. La clave privada de un firmante remoto permanece en ese firmante y no se puede mostrar ni exportar desde White Noise.
+[Instala y configura White Noise](/docs/get-started/install/linux#add-an-account) explica cómo crear una cuenta e iniciar sesión. La clave secreta de un firmante remoto permanece en el firmante y no se puede ver ni exportar desde White Noise.
 
-## Cierra sesión o elimina una cuenta
+<a id="sign-out-or-remove-an-account"></a>
 
-**Sign out** en la página del perfil conserva las claves de una cuenta local en la bóveda de este dispositivo. En una cuenta con firmante remoto, elimina la sesión guardada del firmante e intenta cerrar la sesión remota; mantén el firmante disponible para volver a conectar. Lee la confirmación antes de continuar.
+## Cierra sesión o borra una cuenta
 
-> **Remove account** es diferente: el botón de la papelera elimina de este dispositivo las claves y los chats de esa cuenta. No se puede deshacer. Los demás miembros del grupo siguen viendo la cuenta como miembro; eliminarla no la saca de sus grupos. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) antes de eliminar algo que necesites conservar.
+> **Antes de cerrar sesión:** **Sign out** borra de este dispositivo las notas y fotos privadas de los contactos de la cuenta.
 
-Para eliminar una cuenta, haz clic en su botón de papelera en la lista de cuentas o en el selector Accounts y confirma con **Remove**.
+En la página del perfil, **Sign out** muestra **Sign out of this account?**. Una cuenta local conserva la clave y los chats en la bóveda del dispositivo, así que puedes volver a iniciar sesión sin introducir tu clave secreta. Una cuenta con firmante remoto conserva los chats. Vuelve a conectar el firmante para entrar de nuevo.
+
+> **Antes de borrar la cuenta:** **Sign out and wipe** borra de forma irreversible las claves y los chats de esta cuenta en el dispositivo. Si no hay dispositivos vinculados, el equipo intenta salir de sus chats primero. Los demás dispositivos vinculados conservan sus propios chats. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) y guarda primero una copia de la identidad.
+
+Para borrar una cuenta, elige **Sign out and wipe** en su perfil, lee **Sign out and wipe your profile?** y confirma con **Sign out and wipe**.
 
 ## Relacionado
 
 - [Contactos](/docs/using/contacts/linux)
-- [Configuración de Linux](/docs/settings/linux)
+- [Configuración de Linux y Windows](/docs/settings/linux)
 - [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux)

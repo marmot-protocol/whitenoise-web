@@ -6,11 +6,11 @@
 
 ## Куда сообщать
 
-На Android откройте **Настройки > Помощь и поддержка > Написать команде White Noise**. Пункт появляется, когда профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В обоих случаях поддержка откроется в White Noise. Если ошибку можно воспроизвести, выберите проект, в котором она возникает:
+На Android откройте **Настройки > Помощь и поддержка > Написать команде White Noise**. Пункт появляется, когда профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В Windows и Linux откройте **Settings > Help & about > Reach out to support**. Любой из этих способов открывает помощь внутри White Noise. Для воспроизводимой ошибки выберите затронутый проект:
 
 - [Проблемы Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Проблемы iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Проблемы Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Проблемы Windows и Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Проблемы коннектора агента](https://github.com/marmot-protocol/mdk/issues)
 - [Проблемы сайта](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@
 
 ## Перед отправкой отчёта
 
-Об элементах управления журналами в Linux и их ограничениях по конфиденциальности см. [Диагностика Linux и локальные журналы](/docs/settings/linux/diagnostics).
+Об элементах управления журналами в Windows и Linux и их ограничениях по конфиденциальности см. [Диагностика и локальные журналы в Linux и Windows](/docs/settings/linux/diagnostics).
 
 1. Запишите свою платформу и устройство. Добавьте также версию White Noise; где она находится, объясняет раздел [Совместимость](/docs/compatibility#find-your-version).
 2. Запишите шаги, которые привели к проблеме, и время, когда она произошла. Скопируйте также точный текст ошибки, если она появлялась.

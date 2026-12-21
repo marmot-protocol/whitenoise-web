@@ -193,50 +193,50 @@
     },
     "using/profiles/linux": {
         "title": "Il tuo profilo",
-        "description": "Modifica e condividi il tuo profilo pubblico, cambia o aggiungi account Linux e distingui l'uscita dalla rimozione di un account."
+        "description": "Modifica e condividi il tuo profilo pubblico, cambia o aggiungi account su Windows o Linux e scopri la differenza tra disconnetterti e rimuovere l'account dal dispositivo."
     },
     "using/contacts/linux": {
         "title": "Contatti",
-        "description": "Sfoglia e condividi i contatti, salva soprannomi locali, importa o esporta CSV e JSON, e rimuovi o blocca persone su Linux."
+        "description": "Sfoglia e condividi i contatti, conserva soprannomi, note e foto private, importa o esporta file CSV e JSON e rimuovi o blocca contatti su Windows o Linux."
     },
     "using/groups/linux": {
         "title": "Gruppi",
-        "description": "Crea e unisciti a gruppi su Linux, modifica i dettagli del gruppo, invita membri, gestisci gli admin, imposta i messaggi effimeri e lascia il gruppo in sicurezza."
+        "description": "Crea gruppi o partecipa a quelli esistenti su Windows o Linux, modifica i dettagli, invita membri, gestisci gli amministratori, imposta i messaggi effimeri e scopri come abbandonare o eliminare un gruppo in sicurezza."
     },
     "using/messages/linux": {
         "title": "Messaggi",
-        "description": "Invia, rispondi, modifica, inoltra, cerca nella cronologia locale, esporta trascrizioni leggibili ed elimina messaggi su Linux."
+        "description": "Invia, modifica e inoltra messaggi, rispondi, cerca nella cronologia locale, esporta conversazioni in un formato leggibile ed elimina messaggi su Windows o Linux."
     },
     "using/media/linux": {
         "title": "Foto, file e messaggi vocali",
-        "description": "Invia file e registrazioni vocali, visualizza in anteprima e salva gli allegati, trascrivi l'audio in locale e controlla le anteprime dei link su Linux."
+        "description": "Invia file, registrazioni vocali e posizioni, visualizza e salva gli allegati, trascrivi l'audio in locale e gestisci le anteprime dei link su Windows o Linux."
     },
     "using/notifications/linux": {
         "title": "Notifiche",
-        "description": "Imposta gli avvisi sul desktop Linux, la privacy delle anteprime e i suoni, silenzia le chat e diagnostica le notifiche mancanti."
+        "description": "Imposta le notifiche desktop su Windows o Linux, scegli quali anteprime e suoni attivare, silenzia le chat e scopri perché le notifiche non arrivano."
     },
     "settings/linux": {
-        "title": "Impostazioni di Linux",
-        "description": "Trova le impostazioni di Linux per avvio, aspetto, notifiche, rete, identità, archiviazione e privacy, con i limiti di ogni controllo di backup."
+        "title": "Impostazioni per Linux e Windows",
+        "description": "Trova le impostazioni dell'app desktop di White Noise per Windows e Linux, a partire da quelle per l'account, i dispositivi, la connessione e l'avvio."
     },
     "settings/linux/diagnostics": {
-        "title": "Diagnostica di Linux e log locali",
-        "description": "Capisci la condivisione della diagnostica su Linux, il registratore separato dei log di audit, l'eliminazione dei file e i limiti delle informazioni disponibili sulla conservazione."
+        "title": "Diagnostica e log locali per Linux e Windows",
+        "description": "Scopri come funziona la diagnostica su Windows e Linux, come registrare ed eliminare i log di audit e cosa si sa sulla conservazione dei dati."
     },
     "get-started/install/linux": {
         "title": "Installa e configura White Noise",
-        "description": "Scegli un AppImage, un Flatpak o un tarball portatile per Linux, crea la cassaforte del dispositivo e aggiungi un account con chiave locale o firmatario remoto."
+        "description": "Installa e aggiorna White Noise su Windows o Linux, crea la cassaforte del dispositivo e aggiungi un account nuovo o esistente."
     },
     "get-started/first-message/linux": {
         "title": "Invia un messaggio",
-        "description": "Controlla che relay e chiavi di invito siano pronti, avvia una chat Linux dai contatti o crea un gruppo, invia un messaggio e rispondi agli inviti."
+        "description": "Controlla i relay e le chiavi di invito, avvia una chat diretta o di gruppo su Windows o Linux, invia un messaggio e rispondi agli inviti."
     },
     "using/recovery/linux": {
         "title": "Esegui il backup e recupera il tuo account",
-        "description": "Esegui il backup delle identità locali o dei firmatari remoti separatamente dalle impostazioni di Linux, e capisci cosa possono far perdere la perdita della password, l'uscita e la rimozione."
+        "description": "Esegui il backup delle identità locali o dei firmatari remoti su Windows o Linux, collega un altro dispositivo e scopri quali dati puoi perdere se disinstalli l'app, dimentichi la password, ti disconnetti o rimuovi un account dal dispositivo."
     },
     "using/privacy/linux": {
         "title": "Controlli della privacy",
-        "description": "Usa il blocco della cassaforte su Linux, i controlli di link e mappe, le anteprime delle notifiche, il blocco dei contatti e le impostazioni del proxy senza dare per scontata la cifratura dell'intera cartella."
+        "description": "Gestisci il blocco della cassaforte, i link e le posizioni, le anteprime delle notifiche, il blocco dei contatti e il proxy su Windows o Linux. Scopri cosa copre la cifratura nella cartella dei dati."
     }
 }

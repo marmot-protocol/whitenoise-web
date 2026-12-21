@@ -1,24 +1,26 @@
 # 通知
 
-在 White Noise for Linux 中控制桌面提醒、提示音和消息预览。
+在 Windows 和 Linux 上的 White Noise 中管理桌面提醒、声音和消息预览。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1`，使用合成的离线数据。控件可能有所不同；跨客户端消息传递和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)）。除非另有说明，否则适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
 ## 选择桌面上显示什么
 
 > 桌面通知显示在加密对话之外。你桌面的通知中心或锁屏界面可能会暴露它们。关闭消息预览只会隐藏正文，不会隐藏通知标题。
 
 1. 打开 **Settings > Notifications**（设置 > 通知）。
-2. 在 **Incoming messages**（收到的消息）下，设置 **Desktop notifications**（桌面通知）以开启或关闭消息提醒。
-3. 设置 **Play a sound**（播放提示音）以控制通知音频。
-4. 如果希望正文显示 **New message**（新消息）而不是消息文字，请关闭 **Show message preview**（显示消息预览）。
-5. 使用 **Send a test notification**（发送测试通知）下的 **Send test**（发送测试）来检查当前的提示音和预览选择。
+2. 在 **Desktop alerts** 下，用 **Desktop notifications** 开启或关闭消息提醒。
+3. 用 **Desktop alert sound** 设置通知声音。
+4. 关闭 **Message previews** 可用 **New message** 代替消息正文。
+5. 选择 **Send a test notification** 旁的 **Send test**，检查当前的声音和预览设置。
 
-即使 Desktop notifications 处于关闭状态，测试按钮也会发出提醒，因此你可以在启用之前先查看提醒的效果。在新的配置中，消息预览和通知提示音默认是开启的；在共享屏幕上使用 White Noise 之前，请先检查它们。
+需先开启 **Desktop notifications**，才可使用声音、预览和测试控件。新安装的应用默认开启桌面通知、声音和预览。通过共享屏幕使用 White Noise 前，请先检查这些设置。
 
-**Interface sounds**（界面音效）是一个单独的开关，用于控制消息发出、收到或发送失败时的短促音调。如果你想让这些应用音效也静音，请同样把它关闭。
+**In-app sounds** 下的 **Message tones** 是独立开关，用于控制发出、收到或未能发送消息时的短提示音。若想让应用内的提示音也保持静音，请关闭此开关。
 
-<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="桌面通知、提示音和消息预览的开关，以及“Send test”按钮。" loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">桌面提醒、通知提示音、界面音效和消息预览各有独立的开关。点选图片可放大。</figcaption></figure>
+在 Windows 上，提醒由通知区域的临时 White Noise 图标发出，使用 Windows 的 Asterisk 系统提示音。在 Linux 上，提醒由桌面系统的通知服务显示。
+
+<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="较早版本的桌面通知、提示音、消息预览开关和 Send test 按钮。" loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">较早版本的通知设置。当前版本将这些设置归入 Desktop alerts 和 In-app sounds。选择图片可放大。</figcaption></figure>
 
 ## 将单个对话静音
 
@@ -28,28 +30,28 @@
 
 静音改变的是你的本地偏好，不会改变群组成员关系或其他人的设置。它与为整个应用关闭桌面通知是两回事。
 
-对话标题栏中的铃铛会打开该对话的提及收件箱；它不是静音开关。请使用聊天列表菜单中的 Mute 和 Unmute。
+对话标题栏中的铃铛会打开 **Mentions** 收件箱。要静音或取消静音，请在聊天列表菜单中选择 Mute 或 Unmute。
 
 ## 了解何时会发出提醒
 
-当你正在查看其他聊天，或应用处于后台时，收到的消息可以发出通知。如果 White Noise 窗口处于焦点且你已打开该对话，就不会显示提醒。
+查看其他聊天或应用在后台运行时，收到的消息可能会触发通知。如果 White Noise 窗口处于活动状态，且你正在查看收到消息的对话，则不会发出通知。
 
-已静音的聊天、你自己的消息，以及你已屏蔽的人发来的消息，不会产生收到消息的桌面提醒。编辑、回应、删除和系统行不属于新消息提醒。已连接的账号即使不是你当前正在查看的账号，也可以在后台接收消息。
+已静音的聊天、你自己的消息和被你屏蔽的人发来的消息都不会触发提醒。编辑、回应、删除和系统消息也不会作为新消息提醒。你查看其他账号时，已连接的账号仍可在后台接收消息。
 
-桌面提醒需要应用及其账号连接保持运行。锁定 White Noise 会关闭其消息运行环境，直到你解锁；这不是一项可以脱离应用独立工作的移动推送通知服务。
+桌面提醒需要 White Noise 正在运行，且账号保持连接。使用 **Lock now** 会停止应用收发消息，直到你重新输入保险库密码。应用关闭时，没有推送服务发出通知。
 
 ## 如果提醒或提示音缺失
 
-1. 点击 **Send test**。它无需新消息，就能检查桌面显示以及当前的预览和提示音选择。
-2. 检查你桌面的通知设置、勿扰模式和音频输出。即使 White Noise 请求发出提醒，桌面策略也可能将其隐藏或静音。
-3. 检查该对话没有被静音，并且 Desktop notifications 已启用。
+1. 确认 **Desktop notifications** 已开启，然后选择 **Send test**。在 Linux 上，应用会显示通知服务是否接受了测试通知。在 Windows 上，应用会请你自行查看测试提醒。
+2. 检查系统的通知设置、勿扰或专注模式，以及声音输出。这些设置可能会隐藏通知或将其静音，即使 White Noise 已请求发出通知。
+3. 检查对话是否已静音。
 4. 要检查实时消息，请离开该对话，或把焦点移到另一个窗口。如果你正打开该对话且应用窗口处于焦点，即使收到消息也不会发出提醒。
-5. 如果消息本身没有送达，请检查连接和签名器状态，而不要只检查通知开关。
+5. 如果消息本身尚未送达，除了通知开关，也请检查连接和签名器状态。
 
-如果问题仍然存在，请使用 [Linux 诊断和本地日志](/docs/settings/linux/diagnostics)。在分享日志之前，请删除你不想披露的消息内容和账号详情。
+如果问题持续，请参阅[诊断和本地日志](/docs/settings/linux/diagnostics)。分享日志前，请移除你不想公开的消息内容和账号详情。
 
 ## 相关内容
 
-- [Linux 设置](/docs/settings/linux)
+- [Linux 和 Windows 设置](/docs/settings/linux)
 - [群组](/docs/using/groups/linux)
 - [隐私控制](/docs/using/privacy/linux)

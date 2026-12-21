@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "下载",
-        "description": "从 App Store 免费下载 iPhone 版 White Noise，或从 Zapstore、Google Play 或 GitHub 免费下载 Android 版。无需手机号码或电子邮箱。"
+        "description": "免费下载 White Noise：iPhone 版从 App Store 下载，Android 版从 Zapstore、Google Play 或 GitHub 下载，Windows 和 Linux 版从 GitHub 下载。无需手机号码或电子邮箱。"
     },
     "schema": {
-        "description": "下载 White Noise 私密聊天应用，适用于 iPhone 和 Android。"
+        "description": "下载 White Noise 私密聊天应用，适用于 iPhone、Android、Windows 和 Linux。"
     },
     "intro": {
         "title": "下载 White Noise",
@@ -18,10 +18,19 @@
         "android": {
             "name": "Android",
             "requires": "需要 Android 11 或更高版本。"
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "需要 Windows 10+（x86-64）。"
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "提供 AppImage、Flatpak 和 tarball。"
         }
     },
     "stores": {
-        "githubRelease": "GitHub 发布版本"
+        "githubRelease": "GitHub 发布版本",
+        "download": "下载"
     },
     "setUp": "在 {platform} 上设置",
     "firstMessage": {
@@ -38,6 +47,7 @@
         },
         "iphone": "在 iPhone 上开始首次聊天",
         "android": "在 Android 上开始首次聊天",
+        "desktop": "在 Windows 或 Linux 上开始第一次聊天",
         "faq": "查看所有问题"
     }
 }

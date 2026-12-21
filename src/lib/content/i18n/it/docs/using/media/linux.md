@@ -1,8 +1,8 @@
 # Foto, file e messaggi vocali
 
-Allega file, registra audio e apri i contenuti ricevuti in White Noise per Linux.
+Come inviare e aprire allegati e messaggi vocali in White Noise per Windows e Linux.
 
-Il testo segue la [fonte Linux esaminata](/docs/compatibility#linux). Le schermate mostrano `v2026.10.6-build.1` con dati sintetici offline. I controlli possono differire; la messaggistica tra client diversi e il recupero completo non sono stati verificati.
+Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatibilità](/docs/compatibility#linux-and-windows)) e valgono per Windows e Linux, salvo dove specificato. Le schermate mostrano l'app per Linux alla versione `v2026.10.6-build.1` con dati fittizi e senza connessione. L'invio di messaggi tra client diversi e il recupero completo non sono stati verificati.
 
 ## Inviare foto o file
 
@@ -11,22 +11,22 @@ Il testo segue la [fonte Linux esaminata](/docs/compatibility#linux). Le scherma
 3. Controlla gli allegati preparati sopra il campo messaggio. Fai clic sul controllo di rimozione di un allegato se hai scelto il file sbagliato.
 4. Premi Invio per inviare. Puoi inviare allegati anche senza aggiungere testo.
 
-Puoi anche incollare nel campo messaggio un'immagine copiata o dei file copiati con Ctrl+V. Un'immagine o un file supportato negli appunti diventa un allegato preparato invece di testo incollato.
+Puoi anche incollare un'immagine o dei file nel campo del messaggio con Ctrl+V. Le immagini e i file in un formato supportato vengono aggiunti alla bozza come allegati.
 
 Marmot cifra i contenuti allegati alle chat. Le immagini del profilo vengono pubblicate e sono visibili a tutti. Vedi [Il tuo profilo](/docs/using/profiles/linux).
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo messaggio con la bozza fittizia Gli scoiattoli hanno preso in prestito l'ordine del giorno della riunione, con i controlli per gli allegati e il microfono." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Una bozza fittizia nel vero campo messaggio. La graffetta aggiunge allegati; il microfono avvia la registrazione. Non è stato inviato nulla. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo per scrivere il messaggio, con la bozza fittizia Gli scoiattoli hanno preso in prestito l'ordine del giorno e i comandi per allegare file e usare il microfono." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Una bozza fittizia nel campo per scrivere il messaggio in una versione precedente. La graffetta serve ad aggiungere allegati e il microfono avvia la registrazione. Non è stato inviato alcun messaggio. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Registrare un messaggio vocale
 
-Il pulsante del microfono avvia la registrazione con il dispositivo di ingresso predefinito del tuo sistema. A differenza dei controlli mobili a pressione prolungata, su Linux si inizia con un clic.
+Il pulsante del microfono avvia la registrazione con il dispositivo di ingresso predefinito del sistema. Nell'app desktop basta fare clic. Nell'app mobile occorre tenere premuto.
 
 1. Fai clic sul microfono nel campo messaggio.
-2. Controlla il timer **Registrazione** e l'indicatore del livello di ingresso mentre parli.
+2. Attendi che **Avvio del microfono…** lasci il posto al timer **Registrazione**, poi controlla il timer e l'indicatore del livello di ingresso mentre parli.
 3. Fai clic su **Invia** o premi Invio per fermare e inviare la registrazione come allegato WAV.
 4. Per scartarla, fai invece clic su **Annulla** o premi Esc.
 
-**Invia** invia la registrazione; non inserisce un'anteprima nella bozza per rivederla. Se White Noise non riesce ad aprire il microfono, controlla il dispositivo di ingresso e l'accesso al microfono nelle impostazioni del desktop, poi riprova.
+Con **Invia**, la registrazione parte subito senza passare dalla bozza. Se White Noise non riesce ad aprire il microfono, controlla il dispositivo di ingresso e l'accesso al microfono nelle impostazioni di sistema, poi riprova. Nelle impostazioni di Windows, verifica che l'opzione **Consenti alle app desktop di accedere al microfono** sia attiva in **Privacy e sicurezza > Microfono** (**Privacy > Microfono** su Windows 10).
 
 ## Riprodurre e visualizzare in anteprima gli allegati
 
@@ -34,9 +34,11 @@ Le immagini possono comparire come album, mentre video e audio hanno controlli d
 
 I riquadri e le anteprime dei PDF offrono **Schermo intero**. Riempie la finestra dell'app, non il desktop. Usa i controlli di pagina per scorrere il documento; **Esci da schermo intero** torna all'anteprima, ed Esc la chiude.
 
-Le anteprime GLB mostrano scene statiche. Puoi ruotare la visuale, usare lo zoom e consultare l’ispettore. L'animazione e alcune funzioni di modello compresse o avanzate non sono supportate, e il visualizzatore non recupera le risorse esterne di un modello. Un file che si apre senza queste funzioni non significa che il file originale ne sia privo.
+Le anteprime GLB mostrano scene statiche che puoi ruotare e ingrandire e includono un ispettore. Le animazioni e alcune caratteristiche dei modelli compressi o avanzati non sono supportate. Il visualizzatore non scarica le risorse esterne del modello. Il file originale può contenere elementi che non compaiono nell'anteprima.
 
 Un tipo di file non supportato può comunque essere salvato. Un'anteprima non garantisce che un file sia sicuro da eseguire in un altro programma.
+
+Su Linux, le app webxdc (`.xdc`) si aprono in un visualizzatore separato. Su Windows compaiono come riquadri e non si avviano. Il resto degli allegati funziona come su Linux.
 
 ## Salvare un file fuori da White Noise
 
@@ -48,30 +50,30 @@ Il controllo **File** dell'intestazione della chat apre il browser dei file dell
 
 ## Trascrivere audio o dettare una bozza
 
-1. Apri Impostazioni e trova **Da voce a testo**.
+1. Apri **Impostazioni > Lingua e voce** e trova **Da voce a testo**.
 2. Attivalo e seleziona un **Modello di trascrizione** da scaricare. Attendi che diventi disponibile.
 3. Su un allegato audio, usa **Trascrivi** per trasformare il parlato in testo in locale.
 
 Gli allegati M4A usano la scheda audio e il suo controllo Trascrivi, compresi i file che un altro client etichetta come `video/mp4`. Il download dei modelli richiede una connessione di rete; il riconoscimento vocale vero e proprio viene eseguito sul tuo dispositivo.
 
-Quando il riconoscimento vocale è attivo, **Detta** compare nel campo messaggio. Produce testo di bozza invece di inviare una registrazione vocale. Rivedi quel testo prima di inviarlo. Per inviare la tua voce vera e propria, usa i passaggi di registrazione con il microfono descritti sopra.
+Quando la conversione da voce a testo è attiva, nel campo del messaggio compare **Detta**. Trasforma ciò che dici in una bozza senza inviarla. Rileggi il testo prima di inviarlo. Per inviare la registrazione della tua voce, segui i passaggi per il microfono qui sopra.
 
 ## Link a immagini e privacy
 
 > Le anteprime automatiche dei link contattano host esterni, che possono vedere il tuo indirizzo IP. Il link a un'immagine non equivale a un allegato cifrato inviato tramite la chat.
 
-I link diretti JPG, PNG, GIF e WebP possono mostrare schede di immagini in linea. Per interrompere le nuove richieste automatiche di anteprima, disattiva **Anteprime dei link** in **Impostazioni > Avanzate > Privacy**. Questo non interrompe il download degli allegati delle chat.
+I link diretti a file JPG, PNG, GIF e WebP possono mostrare un'anteprima dell'immagine nella chat. Per interrompere le nuove richieste automatiche, disattiva **Anteprime dei link** in **Impostazioni > Connessione**. Questo non interrompe il download degli allegati della chat.
 
-I link alle mappe possono mostrare anche schede di posizione. La prima scheda chiede conferma prima di caricare i dati della mappa; leggi quella richiesta prima di consentire richieste esterne. Ricevere una scheda mappa non fa sì che l'app Linux condivida la tua posizione. Vedi [Controlli della privacy](/docs/using/privacy/linux).
+I link a mappe possono mostrare riquadri con una posizione. Il primo riquadro chiede il permesso di caricare i dati della mappa. Leggi la richiesta prima di consentire connessioni esterne. Ricevere una mappa non condivide la tua posizione. Per inviare una posizione, usa **Invia posizione** in **Altri strumenti** nel campo del messaggio. Vedi [Controlli della privacy](/docs/using/privacy/linux#locations).
 
 ## Se un file non arriva o non si apre
 
-Se il download di un’immagine o di un altro contenuto non riesce, fai clic sull’immagine o sul banner per riprovare. Per una riga in uscita **non riuscito · tocca per riprovare**, fai clic per riprovare l'invio. Controlla la connessione e leggi il messaggio di stato prima di inviare un'altra copia.
+Fai clic su un'immagine non caricata o sull'avviso che invita a riprovare per riavviare il download. Per un messaggio in uscita indicato come **Non riuscito**, scegli **Riprova**. Controlla la connessione e leggi lo stato prima di inviare un'altra copia.
 
-Per problemi di download ripetuti, vedi [Diagnostica di Linux e log locali](/docs/settings/linux/diagnostics). Evita di includere allegati privati o testo decifrato dei messaggi in una segnalazione di bug pubblica.
+Per problemi ripetuti di download, vedi [Diagnostica e log locali](/docs/settings/linux/diagnostics). Evita di includere allegati privati o testo decifrato dei messaggi in una segnalazione pubblica.
 
 ## Correlati
 
 - [Messaggi](/docs/using/messages/linux)
 - [Controlli della privacy](/docs/using/privacy/linux)
-- [Impostazioni di Linux](/docs/settings/linux)
+- [Impostazioni per Linux e Windows](/docs/settings/linux)

@@ -36,14 +36,16 @@
         "capturedAt": "2026-12-21"
     },
     "linux": {
-        "source": "7d961e3526b534bd7283e5d409677806c5c64f2c",
-        "releaseSource": "acbc3bb812c4676b550b0b42451c8ec2fcc64ec8",
-        "releaseVersion": "v2026.10.6-build.1",
-        "minimumOS": "Linux; portable tarballs require glibc 2.39 or newer",
-        "architectures": ["x86-64", "ARM64 (portable tarball)"],
-        "channel": "GitHub Releases: x86-64 AppImage and Flatpak; x86-64 and ARM64 tarballs",
-        "evidence": "source-reviewed; selected released-app screens rendered and navigated in network isolation",
-        "behaviorQualification": "No cross-client delivery, full recovery, remote-signer or desktop integration qualification; reviewed source can include newer controls"
+        "source": "084ac37092f613167f255546fb26e331540aeb98",
+        "releaseSource": "084ac37092f613167f255546fb26e331540aeb98",
+        "releaseVersion": "v2026.11.27-build.2",
+        "minimumOS": "Windows 10 or newer; Linux, with glibc 2.39 or newer for portable tarballs",
+        "architectures": ["x86-64", "ARM64 (Linux portable tarball)"],
+        "channel": "GitHub Releases: Windows installer and portable zip; Linux x86-64 AppImage and Flatpak; Linux x86-64 and ARM64 tarballs",
+        "evidence": "source-reviewed against the release; Windows packages inspected but not run; selected screens rendered from an earlier Linux release in network isolation",
+        "behaviorQualification": "No Windows runtime, cross-client delivery, full recovery, remote-signer or desktop integration qualification",
+        "captureSource": "acbc3bb812c4676b550b0b42451c8ec2fcc64ec8",
+        "captureVersion": "v2026.10.6-build.1"
     },
     "connector": {
         "hostOS": ["macOS", "Linux"],

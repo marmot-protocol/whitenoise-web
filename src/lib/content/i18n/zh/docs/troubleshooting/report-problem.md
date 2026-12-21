@@ -6,11 +6,11 @@
 
 ## 在哪里报告
 
-在 Android 上，有个人资料处于使用状态时，请打开**设置 > 帮助和支持 > 联系 White Noise 团队**。在 iOS 上，打开**设置 > 与支持人员聊天**。两种方式都会在 White Noise 内打开帮助。如果错误可以复现，请选择受影响的项目：
+在 Android 上，打开 **设置 > 帮助和支持 > 联系 White Noise 团队**，它会在有个人资料处于使用状态时出现。在 iOS 上，打开 **设置 > 与支持人员聊天**。在 Windows 和 Linux 上，打开 **Settings > Help & about > Reach out to support**。以上方式都会在 White Noise 内部打开帮助。对于可以复现的错误，请选择受影响的项目：
 
 - [Android 问题](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 问题](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Linux 问题](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windows 和 Linux 问题](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [智能体连接器问题](https://github.com/marmot-protocol/mdk/issues)
 - [网站问题](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@
 
 ## 报告之前
 
-关于 Linux 的日志控件及其隐私限制，请参阅 [Linux 诊断和本地日志](/docs/settings/linux/diagnostics)。
+关于 Windows 和 Linux 的日志控件及其隐私限制，请参阅 [Linux 和 Windows 诊断与本地日志](/docs/settings/linux/diagnostics)。
 
 1. 记下你的平台和设备。也请加上你的 White Noise 版本；[兼容性](/docs/compatibility#find-your-version)说明了在哪里可以找到它。
 2. 写下导致问题的步骤以及问题发生的时间。如果出现了错误标签，也请原样复制下来。

@@ -1,8 +1,8 @@
 # Contacts
 
-Ouvrez **Contacts** pour parcourir la liste **People**, démarrer une conversation ou déplacer une liste de contacts d’un client à un autre.
+**People**, dans la barre de navigation, affiche vos contacts. Vous pouvez y ouvrir une discussion ou transférer votre liste de contacts d’un client à un autre.
 
-Le texte suit la [source Linux vérifiée](/docs/compatibility#linux). Les captures d’écran montrent `v2026.10.6-build.1` avec des données synthétiques hors ligne. Les commandes peuvent différer ; la messagerie entre clients différents et la récupération complète n’ont pas été vérifiées.
+Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)) et s’appliquent à Windows et à Linux. Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
 ## Ouvrir un contact et démarrer une discussion
 
@@ -16,49 +16,60 @@ Un nom d’affichage n’est pas un identifiant unique. Comparez la clé publiqu
 
 ## Donner un surnom privé à quelqu’un
 
-1. Ouvrez le contact.
+1. Ouvrez la fiche du contact.
 2. Saisissez un surnom dans **Nickname**.
 3. Appuyez sur Entrée pour l’enregistrer.
 
-Le surnom modifie vos étiquettes locales, et non le profil Nostr publié de la personne. Effacez le champ et appuyez sur Entrée pour le supprimer. Les surnoms sont uniquement locaux, mais les exports de contacts les incluent ; ne partagez donc pas un export comme s’il ne contenait que des informations publiques.
+Le surnom change uniquement le libellé sur votre appareil, sans modifier le profil Nostr publié de la personne. Pour le retirer, videz le champ et appuyez sur Entrée. Les surnoms restent sur cet appareil, mais ils figurent dans les exports de contacts. Gardez donc ces exports privés.
+
+## Ajouter une note et une photo privées
+
+> **Avant de vous déconnecter :** la déconnexion du compte supprime les notes et les photos privées de cet appareil. Les sauvegardes des paramètres ne les contiennent pas.
+
+1. Ouvrez la fiche du contact et repérez **PRIVATE NOTE AND PHOTO**.
+2. Choisissez **Edit private note and photo**.
+3. Écrivez dans **Private note** et utilisez **Choose photo** ou **Change photo** pour ajouter une image que vous seul verrez. **Remove private photo** la retire.
+4. Choisissez **Save**.
+
+La note et la photo sont chiffrées avec le coffre de votre appareil. Elles ne sont jamais publiées et ne figurent pas dans les exports de contacts.
 
 ## Copier ou afficher la clé publique d’un contact
 
-Cliquez sur **Copy** à côté de `npub`, ou cliquez sur **Show as QR** pour afficher le code de la personne. Pour partager plutôt votre propre compte, ouvrez [Votre profil](/docs/using/profiles/linux#share-your-public-key).
+Sous **IDENTITY**, cliquez sur **Copy** à côté de `npub` ou laissez quelqu’un scanner le code QR affiché. Pour partager votre propre compte, ouvrez [Votre profil](/docs/using/profiles/linux#share-your-public-key).
 
 ## Exporter des contacts
 
 > Un fichier de contacts exporté est lisible en dehors de White Noise. Il comprend les noms, les clés publiques, vos surnoms privés et l’état de blocage. Enregistrez-le dans un emplacement approprié et vérifiez-le avant de le partager.
 
-1. Ouvrez Contacts.
+1. Ouvrez **People**.
 2. En bas du volet des contacts, cliquez sur **Export CSV** ou **Export JSON**.
 3. Choisissez une destination de fichier dans la boîte de dialogue d’enregistrement.
 
-Ces boutons apparaissent lorsque vous avez des contacts. Il s’agit d’un export de liste de contacts, et non d’une sauvegarde de votre compte, de vos messages ou de l’état de chiffrement des groupes.
+Ces boutons apparaissent une fois que vous avez des contacts. L’export contient la liste de contacts. Il ne sauvegarde ni votre compte, ni vos messages, ni vos notes privées, ni l’état du chiffrement des groupes.
 
-<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Volet People vide avec les commandes Search contacts et Import contacts." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">Le volet People contient la recherche de contacts et Import contacts. Les commandes d’export apparaissent une fois que des contacts existent. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Volet People vide avec la recherche de contacts et la commande Import contacts, dans une version antérieure." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">Volet People dans une version antérieure, avec la recherche de contacts et Import contacts. Les commandes d’export apparaissent après l’ajout de contacts. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Importer des contacts
 
 > L’importation ajoute des personnes à votre liste de contacts Nostr au moyen d’opérations de suivi. Votre liste de contacts publiée n’est pas un carnet d’adresses privé. Les surnoms et l’état de blocage sont restaurés localement pour les enregistrements nouvellement ajoutés.
 
-1. Ouvrez Contacts et cliquez sur **Import contacts** en bas du volet.
+1. Ouvrez **People** et cliquez sur **Import contacts** au bas du volet.
 2. Choisissez un export de contacts `.csv` ou `.json`.
-3. Attendez le résultat. Il indique le nombre de contacts ajoutés, ignorés ou dont l’importation a échoué.
+3. Attendez l’affichage de **Contacts imported:**, suivi des nombres de contacts ajoutés, ignorés et en échec.
 
-Les contacts existants et les clés publiques en double sont ignorés plutôt qu’écrasés. Les noms importés ne remplacent pas le nom de profil publié de la personne, qui est récupéré depuis Nostr.
+L’importation ignore les contacts existants et les clés publiques en double, sans les modifier. Les noms importés ne remplacent pas le nom de profil publié de la personne, récupéré sur Nostr.
 
-Prenez un export de White Noise pour Linux comme format à suivre. Les fichiers CSV exigent exactement l’en-tête `name,npub,nickname,blocked`, avec `true` ou `false` dans la colonne blocked. Les fichiers JSON exigent un tableau d’enregistrements contenant exactement `name`, `npub`, `nickname` (chaînes) et `blocked` (un booléen). Chaque clé publique doit être un `npub` valide.
+Prenez pour modèle un export réalisé dans l’application de bureau White Noise. Les fichiers CSV doivent avoir l’en-tête exact `name,npub,nickname,blocked` et comporter `true` ou `false` dans la colonne blocked. Les fichiers JSON doivent contenir un tableau d’entrées comportant exactement `name`, `npub`, `nickname` (des chaînes de caractères) et `blocked` (un booléen). Chaque clé publique doit être un `npub` valide.
 
-Si une importation échoue, corrigez l’enregistrement indiqué et importez à nouveau. En cas d’erreur de relais, consultez les [réglages Linux](/docs/settings/linux) avant de réessayer ; les contacts déjà ajoutés seront ignorés.
+Si l’importation échoue, corrigez l’entrée signalée et relancez l’importation. En cas d’erreur de relais, vérifiez **Settings > Connection** dans [Paramètres sous Linux et Windows](/docs/settings/linux#connection) avant de réessayer. Les contacts déjà ajoutés seront ignorés.
 
 ## Retirer ou bloquer quelqu’un
 
-> Retirer un contact modifie votre liste de contacts publiée. Cela ne retire ni l’un ni l’autre des groupes que vous partagez déjà.
+> Retirer un contact modifie votre liste de contacts publiée. Vous gardez tous les deux votre place dans les groupes que vous partagez déjà.
 
-Sur la page du contact, choisissez **Remove contact** et confirmez avec **Remove**.
+Sur la fiche du contact, choisissez **Remove contact**, lisez **Remove this contact?**, puis confirmez avec **Remove**.
 
-Le blocage est une action locale distincte. Choisissez **Block** et confirmez pour masquer ses messages et empêcher la messagerie directe avec cette personne. Ce blocage ne publie rien. **Unblock** l’annule. Bloquer ne retire pas la personne d’un groupe partagé et n’efface pas les messages qu’elle a déjà reçus ; consultez [Contrôles de confidentialité](/docs/using/privacy/linux).
+Le blocage est une action locale distincte. Choisissez **Block** et confirmez pour masquer les messages de la personne et arrêter les échanges directs avec elle. Le blocage ne publie rien. **Unblock** l’annule. La personne reste dans les groupes que vous partagez et garde les messages déjà reçus. Voir [Contrôles de confidentialité](/docs/using/privacy/linux).
 
 ## Voir aussi
 

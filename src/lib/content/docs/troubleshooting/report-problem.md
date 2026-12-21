@@ -6,11 +6,11 @@ A good report describes what happened and where, then compares it with what you 
 
 ## Where to report
 
-On Android, open **Settings > Help & support > Talk to the White Noise team**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. Either opens help inside White Noise. For a reproducible bug, choose the affected project:
+On Android, open **Settings > Help & support > Talk to the White Noise team**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. On Windows and Linux, open **Settings > Help & about > Reach out to support**. Any of these opens help inside White Noise. For a reproducible bug, choose the affected project:
 
 - [Android issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS issues](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Linux issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windows and Linux issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Agent connector issues](https://github.com/marmot-protocol/mdk/issues)
 - [Website issues](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Open **Settings > Help & support > Help > Report a bug**. First, White Noise sho
 
 ## Before you report
 
-For Linux log controls and their privacy limits, see [Linux diagnostics and local logs](/docs/settings/linux/diagnostics).
+For Windows and Linux log controls and their privacy limits, see [Linux and Windows diagnostics and local logs](/docs/settings/linux/diagnostics).
 
 1. Note your platform and device. Add your White Noise version too; [Compatibility](/docs/compatibility#find-your-version) explains where it appears.
 2. Write down the steps that led to the problem and when it happened. Copy the exact error label as well, if one appeared.

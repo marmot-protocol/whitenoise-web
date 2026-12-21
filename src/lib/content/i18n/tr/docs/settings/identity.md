@@ -2,7 +2,7 @@
 
 Profiliniz bir anahtar çiftiyle tanımlanır. İnsanların sizi bulup bağlantı kurabilmesi için **açık anahtarınızı** paylaşın. **Özel anahtarınıza** sahip olan herkes profilinizi kullanabilir ve White Noise onu sizin için kurtaramaz.
 
-Aşağıdaki yöntemler Android ve iOS'u kapsar. Linux'ta kasa parolaları, kimlik anahtarları ve yedekleme sınırları için [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu, hesabı kaldırmak için [Profiliniz](/docs/using/profiles/linux) kılavuzunu kullanın. Bir Linux kasasını kurtarmak için telefon yedekleme yöntemini kullanmayın.
+Aşağıdaki yöntemler Android ve iOS'u kapsar. Windows ve Linux'ta kasa parolaları, kimlik anahtarları ve yedekleme sınırları için [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu, oturumu kapatmak veya bir hesabı silmek için [Profiliniz](/docs/using/profiles/linux) kılavuzunu kullanın. Bir Windows veya Linux kasasını kurtarmak için telefon yedekleme yöntemini kullanmayın.
 
 > **Önemli:** Özel anahtarınız yalnızca kimliğinizi geri getirir. Bir silme işleminden sonra, aynı anahtarla yeniden oturum açsanız bile geçmiş gruplar, mesajlar ve medya o cihazdan gitmiştir ve gruplara yeniden katılmak için yeni davetlere ihtiyacınız olur. Kurtarma için bkz. [Android](/docs/using/recovery/android) veya [iOS](/docs/using/recovery/ios).
 

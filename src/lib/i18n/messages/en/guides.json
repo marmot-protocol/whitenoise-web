@@ -33,7 +33,7 @@
             "ios": "The native iPhone app, built in Swift.",
             "android": "The native Android app, built in Kotlin.",
             "macos": "The native Mac app, built in Swift.",
-            "linux": "The native Linux app, built in Odin."
+            "linux": "The desktop app for Linux and Windows, built in Odin."
         }
     }
 }

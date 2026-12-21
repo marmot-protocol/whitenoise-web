@@ -1,88 +1,101 @@
-# Configurações do Linux
+# Configurações para Linux e Windows
 
-Abra **Settings** (Configurações) na barra de navegação. A página inicial oferece tarefas e categorias; uma categoria pode ter várias páginas. Os caminhos abaixo usam os rótulos em inglês.
+Abra **Settings** na barra de navegação. As páginas de configurações são agrupadas por categoria. Use **Search settings** para encontrar uma opção pelo nome. Os caminhos abaixo usam os nomes em inglês que aparecem no aplicativo.
 
-O texto segue o [código-fonte revisado do Linux](/docs/compatibility#linux). As capturas de tela mostram a `v2026.10.6-build.1` com dados sintéticos off-line. Os controles podem ser diferentes; a troca de mensagens entre clientes e a recuperação completa não foram verificadas.
+As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux, salvo quando indicado. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorias de configurações do Linux, incluindo Appearance, General, Notifications, Keys and identity, Storage e Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Escolha uma categoria de configurações e depois uma tarefa ou página. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorias das configurações em uma versão anterior, incluindo Appearance, General, Notifications, Keys and identity, Storage e Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Configurações em uma versão anterior. Na versão atual, as categorias se chamam Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced e Help &amp; about. Selecione a imagem para ampliar.</figcaption></figure>
 
-## Geral e aparência
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### General > Startup
+## Conta e dispositivos
 
-Escolha **Launch at login** (iniciar ao entrar), **Start minimized to tray** (iniciar minimizado na bandeja), **Close to tray** (fechar para a bandeja) e **Restore last selected chat on launch** (restaurar o último chat selecionado ao iniciar). Iniciar minimizado vale a partir da próxima inicialização. Fechar para a bandeja oculta a janela em vez de encerrar o app.
+- **Profile & devices**: **Edit profile** e **Linked devices**. Veja [Seu perfil](/docs/using/profiles/linux).
+- **Keys & identity**: copie ou mostre sua **Public key (npub)**.
+- **Device vault**: **Change vault password** e, para contas com chave local, **Export encrypted key (ncryptsec)**.
+- **Key packages**: use **Publish** e **Refresh** para publicar e atualizar as chaves de convite que permitem que outras pessoas adicionem você às conversas.
+- **Security actions**: **Rotate key package now** invalida o pacote de chaves atual e envia um novo. Essa ação não é um backup da conta. **Reveal secret key (nsec)** mostra a chave secreta de uma conta local.
 
-### General > Language
+Esta tela não mostra nem exporta chaves secretas de assinadores remotos. Leia [Faça backup e recupere sua conta](/docs/using/recovery/linux) antes de mudar senhas, vincular dispositivos ou remover contas. No seu perfil, você pode trocar de conta ou usar **Sign out** e **Sign out and wipe**.
 
-Defina **Interface language** (idioma da interface), **Time format** (formato da hora) e **Date format** (formato da data). Há inglês, italiano, alemão e japonês disponíveis.
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### General > Messaging
+## Aparência
 
-Configure **One-tap reactions** (reações com um toque) e **Custom emoji** (emojis personalizados), incluindo a importação de conjuntos de emojis do Nostr. Ao visualizar ou importar um conjunto, o app contata os servidores que hospedam as imagens.
-
-### Appearance > Theme
-
-Navegue pelos temas **Dark** (escuro) e **Light** (claro). Passar o mouse mostra uma prévia de um tema; sair dele ou pressionar Escape restaura sua escolha salva. Clique para manter um tema.
-
-### Appearance > Interface
-
-Ajuste os controles de leitura e de conversa:
-
-- **Interface zoom** (zoom da interface) e **Message text size** (tamanho do texto das mensagens).
-- **Emoji style** (estilo de emoji) e **Scroll speed** (velocidade de rolagem).
-- **Reduce motion** (reduzir movimento) e **Centred conversation** (conversa centralizada).
-- **Message line limit** (limite de linhas da mensagem). Um limite de linhas igual a 0 mantém as mensagens expandidas.
-
-### Appearance > Avatars
-
-Altere a aparência dos avatares.
-
-**Folders** (pastas) organiza os chats e suas regras automáticas de arquivamento. Veja [Mensagens](/docs/using/messages/linux) para os controles do dia a dia dos chats. Enter envia mensagens e Shift+Enter insere uma nova linha; estes guias não presumem que a preferência da tecla Enter do celular exista no Linux.
+- **Theme**: escolha **System**, **Light**, **Dark** ou **Browse themes**. Passe o cursor sobre um tema para ver a prévia. Afaste o cursor ou pressione Esc para voltar ao tema salvo.
+- **Text & size**: **Message text size** e **Interface zoom**.
+- **Accent color** define a cor de destaque.
+- **Interface**: **Hand-drawn filter**, **Theme font**, **Emoji style** e **Scroll speed**.
+- **Layout**: **Center the conversation**, **Message line limit** e formatos das fotos de perfil. **Never** mantém as mensagens expandidas.
+- **Sharing**: **Share this theme** envia um tema personalizado para uma conversa.
+- **Accessibility**: **Reduce motion** e **Increase contrast**.
 
 ## Notificações
 
-Abra **Settings > Notifications** (Configurações > Notificações):
+Em **Desktop alerts**, você encontra **Desktop notifications**, **Desktop alert sound**, **Message previews** e **Send a test notification**. Os controles de som, prévia e teste exigem que **Desktop notifications** esteja ativado. Em **In-app sounds**, você encontra **Message tones**. Veja [Notificações](/docs/using/notifications/linux).
 
-- **Desktop notifications** (notificações da área de trabalho) avisa sobre novas mensagens fora da conversa que você está vendo no momento.
-- **Play a sound** (tocar um som) controla o som das notificações.
-- **Interface sounds** (sons da interface) toca tons curtos quando uma mensagem sai, chega ou falha ao ser enviada.
-- **Show message preview** (mostrar prévia da mensagem) controla o corpo da notificação. Se você desativar a opção, o texto passa a ser **New message** (nova mensagem). O título da notificação continua visível.
-- **Send test** (enviar teste) envia um teste com as escolhas atuais de som e de prévia, mesmo que Desktop notifications esteja desativado.
+<a id="general--messaging"></a>
 
-O app precisa continuar em execução e desbloqueado para receber mensagens. **Close to tray** o mantém em execução; bloquear fecha as conexões até você desbloquear. A exibição das notificações da área de trabalho também depende do serviço de notificações do seu Linux. Veja [Notificações](/docs/using/notifications/linux).
+## Conversas
 
-## Fala
+- **Customize composer** permite escolher os atalhos que aparecem ao lado do seu rascunho.
+- **Quick reactions** permite configurar até 16 **One-tap reactions**.
+- **Custom emoji** gerencia os emojis enviados e oferece **Browse emoji sets**. Ao visualizar ou importar conjuntos, o aplicativo se conecta aos servidores das imagens.
+- **GM button** define o que o botão GM envia.
+- **Folders** organiza as conversas e as regras para adicioná-las automaticamente às pastas. Veja [Mensagens](/docs/using/messages/linux).
 
-**Speech > Dictation** (Fala > Ditado) contém os controles de fala para texto, e **Speech > Read aloud** (Fala > Ler em voz alta) contém os controles de leitura. A fala para texto processa o áudio localmente depois que você a ativa; os modelos de fala necessários podem precisar ser baixados. Veja [Fotos, arquivos e mensagens de voz](/docs/using/media/linux).
+Pressione Enter para enviar uma mensagem ou Shift+Enter para inserir uma nova linha.
 
-## Rede e identidade
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Network & relays > Relays** (Rede e relays > Relays) mostra a conectividade e suas listas publicadas de saída e de entrada. **Linked events** (eventos vinculados) define os relays de busca de eventos e o cliente web usado para abrir eventos do Nostr. São listas diferentes: os relays de busca de eventos não são as configurações de relays dos seus chats. Veja [Relays](/docs/settings/relays).
+## Idioma e fala
 
-Os controles de **SOCKS5 proxy** (proxy SOCKS5) exigem **Save** (salvar) e a reinicialização do app. Use um endereço IP numérico e uma porta, não uma URL nem um nome de host. As credenciais, quando ativadas, são guardadas no cofre. Os nomes dos relays são resolvidos pelo proxy, mas as verificações dos hosts de mídia ainda usam o DNS local, e navegadores externos e outros apps não usam esta configuração.
+- **Language and formats**: **Interface language**, **Time format** e **Date format**. O texto do aplicativo está disponível em inglês, italiano, alemão, japonês e coreano.
+- **Message translation** traduz as mensagens recebidas no seu dispositivo após um download de cerca de 2,5 GB. Ativar **Enable local translation** aceita os termos e a política de usos proibidos do Gemma. A opção está disponível apenas nas versões nativas para Linux, como AppImage e Flatpak. No Windows e nos tarballs portáteis, a página mostra **Message translation is available in native Linux builds.**
+- **On this device**: **Speech to text** e **Read aloud**. Ativar **Speech to text** adiciona **Transcription model**, e ativar **Read aloud** adiciona **Speech model**. Cada recurso funciona no seu dispositivo depois que você baixa o modelo correspondente nele. Veja [Fotos, arquivos e mensagens de voz](/docs/using/media/linux).
 
-**Keys & identity** (Chaves e identidade) tem três páginas:
+<a id="storage"></a>
 
-- **Identity** (identidade): veja e copie sua **Public key (npub)** (chave pública).
-- **Key packages** (pacotes de chaves): **Publish** (publicar), **Refresh** (atualizar) e **Rotate** (renovar) as chaves de convite. A renovação invalida o pacote atual; não é um backup da conta.
-- **Security** (segurança): **Change vault password** (alterar a senha do cofre), além de **Export encrypted key (ncryptsec)** (exportar chave criptografada) e **Reveal private key (nsec)** (mostrar chave privada) para contas com chave local. As chaves privadas de identidades gerenciadas por assinadores remotos não podem ser reveladas nem exportadas aqui.
+## Privacidade e armazenamento
 
-Leia [Fazer backup e recuperar sua conta](/docs/using/recovery/linux) antes de alterar senhas ou remover contas. A troca de conta e **Sign out** (sair) ficam nas telas de conta/perfil, e não em uma página de Chaves do perfil como no celular.
+- **Disappearing messages**: **Default disappearing messages** define a duração das mensagens nas novas conversas que você cria na conta atual. As conversas existentes mantêm suas durações.
+- **Usage reporting**: **Share usage and diagnostics** vem desativado. Veja [Diagnóstico](/docs/settings/linux/diagnostics).
+- **Media cache**: **Cached attachments** com **Clear cache**.
+- **Data folder**: **Location** com **Copy** e **Open folder**. No Windows, a pasta é `%LOCALAPPDATA%\whitenoise`.
+- **Encrypted backups**: **Back up local data**, **Import a backup** e **Last backup**.
 
-## Armazenamento
+> **Antes de limpar o cache ou importar um backup:** limpar o cache apaga os anexos em cache no dispositivo. Importar um backup substitui configurações, rascunhos, emojis personalizados e temas neste dispositivo. Os backups não incluem chaves de contas, o estado de criptografia dos grupos ou o histórico de mensagens. Mantenha um backup separado da identidade e leia primeiro o [guia de recuperação](/docs/using/recovery/linux).
 
-**Settings > Storage** (Configurações > Armazenamento) mostra **Cached attachments** (anexos em cache) e uma ação **Clear cache** (limpar cache), além de **Location** (local), **Create backup...** (criar backup), **Import...** (importar) e **Last backup** (último backup).
+No Linux, a pasta de dados pode conter apenas parte dos arquivos do aplicativo. As configurações podem estar em uma pasta separada.
 
-> **Antes de limpar ou importar:** Limpar o cache remove a cópia local dos anexos em cache. Importar um backup substitui as configurações salvas e outros arquivos incluídos. O backup de Storage não contém chaves de conta, o estado de criptografia dos grupos nem o histórico de mensagens, apesar do rótulo **Back up everything** (fazer backup de tudo) da linha. Mantenha um backup de identidade separado e leia antes o [guia de recuperação](/docs/using/recovery/linux).
+## Conexão
 
-Use **Location > Copy** (copiar) ou **Open folder** (abrir pasta) para encontrar o diretório de dados do app. O diretório de configurações é separado, então esse local não contém todos os arquivos do app.
+**Relay status** mostra o estado da conexão. **Published outbox relays** e **Published inbox relays** são suas listas de relays publicadas. Use **Republish relay lists** para publicá-las novamente. Os **Event fetch relays** são usados para abrir eventos Nostr vinculados e não são os relays das suas conversas. Veja [Relays](/docs/settings/relays).
 
-## Avançado, agentes de IA e Sobre
+Esta página também inclui **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** e **Open git patches in**. Veja [Controles de privacidade](/docs/using/privacy/linux).
 
-**Advanced > Privacy** (Avançado > Privacidade) contém **Link previews** (prévias de links), **Location maps** (mapas de localização), **Open locations in** (abrir locais em), **Share usage and diagnostics** (compartilhar uso e diagnóstico) e **Trusted link sites** (sites de links confiáveis). **Advanced > Audit logs** (registros de auditoria) gerencia os arquivos de log gravados. O compartilhamento de diagnóstico e o registro de auditoria começam desativados. Veja [Controles de privacidade](/docs/using/privacy/linux) e [Diagnóstico e logs locais do Linux](/docs/settings/linux/diagnostics).
+**SOCKS5 proxy**: ative **Use a SOCKS5 proxy**, digite um endereço IP numérico e uma porta, escolha **Save** e reinicie o White Noise. **Use username and password** guarda as credenciais no cofre. Os nomes dos relays são resolvidos pelo proxy, enquanto a verificação de servidores de mídia ainda utiliza o DNS local. Navegadores externos e outros aplicativos não usam essa opção. No Windows, a verificação de atualizações também não a usa. No Linux, o AppImage deixa de verificar atualizações enquanto houver um proxy configurado.
 
-**Advanced > Developer > Developer mode** (modo de desenvolvedor) expõe **Debug** (depuração) e ferramentas técnicas de pacotes de chaves. Não é necessário para a troca de mensagens comum.
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**AI agents** (agentes de IA) oferece prompts de configuração para conectores. Revise um prompt antes de copiá-lo para um agente que você executa e em que confia. Ele inclui o npub público da conta ativa, não a chave privada; o White Noise não instala o conector para você.
+## Avançado
 
-**About** (sobre) mostra a versão do app e as informações da sessão. Não presuma que os controles de atualização automática do Windows estejam disponíveis no Linux; use as instruções de versão/pacote do Linux para a sua instalação.
+- **Audit logs** grava arquivos de auditoria dos grupos neste dispositivo e vem desativado. Veja [Diagnóstico](/docs/settings/linux/diagnostics).
+- **Graphics**: **Renderer**. Se a janela não for exibida corretamente, experimente OpenGL ou CPU e reinicie o White Noise.
+- **Startup**: **Launch at login**, **Start minimized to tray**, **Close to tray** e **Restore last selected chat on launch**. Iniciar minimizado tem efeito na próxima vez que você abrir o aplicativo. Com **Close to tray**, fechar a janela mantém o White Noise em execução na área de notificação.
+- **AI agents** oferece instruções para configurar conectores de agentes. Leia as instruções antes de colá-las em um agente que você executa e em que confia. Elas incluem o npub público da conta ativa e não incluem a chave secreta. O White Noise não instala o conector para você.
+- **Developer**: **Developer mode** adiciona **Debug** e **KP inspector**. O modo não é necessário para trocar mensagens.
+
+No Windows, **Launch at login** adiciona uma entrada `WhiteNoise` aos programas de inicialização da sua conta de usuário. Se mover a pasta portátil, desative e reative a opção para atualizar o caminho.
+
+## Ajuda e informações
+
+- **Support**: **Reach out to support** abre uma conversa privada com o suporte do White Noise. **Keyboard shortcuts** lista os atalhos de teclado.
+- **Troubleshooting** aponta para instruções sobre problemas comuns.
+- Versão do aplicativo e **Updates**. No Windows e no AppImage, **Updates** mostra o estado das atualizações e oferece **Check now**. O AppImage também inclui **Automatically download updates**. Os outros pacotes para Linux não exibem controles de atualização. Veja [Mantenha o White Noise atualizado](/docs/get-started/install/linux#keep-white-noise-up-to-date).

@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Welche Geräte kann ich nutzen?",
-                    "answer": "White Noise gibt es für iPhone im App Store und auch für Android. Für Android empfehlen wir Zapstore. Die App ist außerdem über Google Play und zum Download auf GitHub verfügbar.",
+                    "answer": "White Noise läuft auf iPhone, Android, Windows und Linux. Für iPhone gibt es die App im App Store. Für Android empfehlen wir Zapstore; die App ist außerdem über Google Play und zum Download auf GitHub verfügbar. Die App für Windows und Linux lädst du von GitHub herunter.",
                     "link": "Download-Optionen ansehen"
                 },
                 "startChat": {
@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Kann ich dieselbe Identität auf mehreren Geräten nutzen?",
-                    "answer": "Mit demselben privaten Schlüssel kannst du dich auf einem anderen Handy anmelden und dein Profil mitnehmen. Chats und Gruppenmitgliedschaften bleiben auf dem Gerät, auf dem sie entstanden sind. Die Mitglieder müssen dich deshalb auf dem neuen Gerät erneut einladen. Die Verknüpfung von Geräten zur Synchronisierung von Chats wird im Marmot-Protokoll derzeit entwickelt.",
-                    "link": "Mehr zur Entwicklung für mehrere Geräte"
+                    "answer": "Mit demselben privaten Schlüssel kannst du dich auf einem anderen Handy oder Computer anmelden und dort dein Profil nutzen. Bei einer bloßen Anmeldung bleiben Chats und Gruppenmitgliedschaften auf dem bisherigen Gerät. Die App für Windows und Linux kann Geräte für Chats verknüpfen, die diese Funktion unterstützen.",
+                    "link": "Mehr über verknüpfte Geräte"
                 }
             }
         },

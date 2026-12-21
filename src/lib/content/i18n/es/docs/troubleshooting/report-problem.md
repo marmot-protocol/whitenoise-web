@@ -6,11 +6,11 @@ Un buen informe describe qué ocurrió y dónde, y lo compara con lo que esperab
 
 ## Dónde informar
 
-En Android, abre **Configuración** > **Ayuda y soporte** > **Habla con el equipo de White Noise**. Esta opción aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. Ambas opciones abren la ayuda dentro de White Noise. Para un error que puedas reproducir, elige el proyecto afectado.
+En Android, abre **Configuración > Ayuda y soporte > Habla con el equipo de White Noise**, que aparece mientras hay un perfil activo. En iOS, abre **Configuración > Chatear con soporte**. En Windows y Linux, abre **Settings > Help & about > Reach out to support**. Cualquiera de estas opciones abre la ayuda dentro de White Noise. Para un error reproducible, elige el proyecto afectado:
 
 - [Incidencias de Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Incidencias de iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Incidencias de Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Incidencias de Windows y Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Incidencias del conector de agentes](https://github.com/marmot-protocol/mdk/issues)
 - [Incidencias del sitio web](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Abre **Configuración > Ayuda y soporte > Ayuda > Informar de un error**. Primer
 
 ## Antes de informar
 
-Para los controles de registros de Linux y sus límites de privacidad, consulta [Diagnósticos y registros locales de Linux](/docs/settings/linux/diagnostics).
+Para los controles de registros de Windows y Linux y sus límites de privacidad, consulta [Registros locales y diagnósticos en Linux y Windows](/docs/settings/linux/diagnostics).
 
 1. Anota tu plataforma y tu dispositivo. Añade también tu versión de White Noise; [Compatibilidad](/docs/compatibility#find-your-version) explica dónde aparece.
 2. Escribe los pasos que llevaron al problema y cuándo ocurrió. Copia también la etiqueta exacta del error, si apareció alguna.

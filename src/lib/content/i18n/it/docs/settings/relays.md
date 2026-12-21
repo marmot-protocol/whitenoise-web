@@ -9,7 +9,7 @@ I relay permettono al tuo profilo di pubblicare informazioni, ricevere inviti al
 | Pubblicazione | Dove pubblico (Profilo) | Relay dell’account | Pubblica il tuo profilo e le informazioni di connessione. Le modifiche vengono pubblicate come tuo elenco di relay NIP-65. |
 | Ricezione | Dove ricevo (In arrivo) | Relay della posta in arrivo | Dove le persone ti inviano gli inviti a chat e gruppi. Le modifiche vengono pubblicate come tuo elenco di relay della posta in arrivo. |
 
-I controlli dei relay di Android e iOS qui sotto richiedono URL wss://. Per i controlli dei relay su Linux, vedi [Impostazioni di Linux](/docs/settings/linux).
+I controlli dei relay di Android e iOS qui sotto richiedono URL wss://. Per i controlli dei relay su Windows e Linux, vedi [Impostazioni per Linux e Windows](/docs/settings/linux).
 
 ## Android
 
@@ -68,4 +68,4 @@ Quando accedi, White Noise controlla gli elenchi di relay di questo profilo e pu
 
 ## Chiavi di invito
 
-Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui relay così gli altri possono aggiungerti ai gruppi. Vedi [Identità e chiavi](/docs/settings/identity) e i gruppi per [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) o [Linux](/docs/using/groups/linux).
+Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui relay così gli altri possono aggiungerti ai gruppi. Vedi [Identità e chiavi](/docs/settings/identity) e i gruppi per [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) o [Windows e Linux](/docs/using/groups/linux).

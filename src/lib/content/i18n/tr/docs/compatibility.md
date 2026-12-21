@@ -1,6 +1,6 @@
 # Uyumluluk
 
-Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. Mobil uygulamalar için [İndir](/download) sayfasına gidin. Linux paketleri için [White Noise'ı yükleme ve kurma](/docs/get-started/install/linux) kılavuzuna bakın.
+Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. iPhone, Android, Windows ve Linux paketleri için [İndir](/download) sayfasına bakın.
 
 ## Platform temelleri
 
@@ -26,17 +26,17 @@ Android 11 veya daha yenisi gerekir. Zapstore (önerilir), Google Play veya GitH
 
 Diğer dillerdeki Android ekran görüntüleri, [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) için hazırlanan CI önizleme yapısında yapay test verileriyle alındı.
 
-### Linux
+<a id="linux"></a>
 
-Paketler x86-64 için sunulur, ARM64 için taşınabilir bir tarball vardır. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) AppImage, Flatpak ve taşınabilir tarball'lar sağlar. Taşınabilir tarball'lar glibc 2.39 veya daha yenisini gerektirir.
+### Linux ve Windows
 
-- Son herkese açık sürüm: `v2026.10.6-build.1`.
-- İncelenen kaynak: `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Ekran görüntüsü kaynağı: yayımlanmış yapı `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Kanıt: x86-64 taşınabilir tarball'ın sağlama toplamı denetlendi; SDL'nin sahte (dummy) video sürücüsüyle, yapay hesaplarla ve ağ kapalıyken başlatılıp içinde gezinildi. Ekran görüntüleri uygulamanın çizdiği pikselleri korur; alt yazılar taslakları gönderilmiş mesajlardan ayırır.
-- Eksik denetimler: AppImage ve Flatpak kurulumu, uzak imzalayıcılar, tam kurtarma, masaüstü bildirim entegrasyonu ve istemciler arası teslim. Ekran görüntüleri, daha yeni kaynaktaki hangi denetimlerin sürümde bulunduğunu belirlemez.
+Masaüstü uygulaması Windows 10 ve sonrasında, ayrıca Linux'ta çalışır. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases), x86-64 için Windows yükleyicisi ve taşınabilir ZIP, x86-64 için AppImage ve Flatpak, x86-64 ve ARM64 için taşınabilir tar arşivleri sunar. Taşınabilir tar arşivleri glibc 2.39 veya üstünü gerektirir. Bkz. [White Noise'u yükleme ve kurma](/docs/get-started/install/linux).
 
-Yeni sohbet denetimleri bu temeller arasında farklıdır. Yayımlanmış yapı, adres ve grup adı formu açar ve başka bir üye olmadan grup kurmaya izin verir. İncelenen kaynak bir kişi seçici kullanır, ardından **New group** (Yeni grup) gelir ve ilk üyeyi zorunlu kılar. Kılavuzlar incelenen kaynağı anlatır; ekran görüntüleri, yakalanan sürümde bulunan denetimlerin yanına yerleştirilmiştir.
+- En son kararlı sürüm: 27 Kasım 2026'da yayımlanan `v2026.11.27-build.2`. (GitHub Releases üzerinde daha yeni bir ön sürüm olan `v2026.11.28-build.1` de yayımlanmıştır ve seçili yerelleştirilmiş ekran görüntülerini sağlar.)
+- İncelenen kaynak: sürümün `084ac37092f613167f255546fb26e331540aeb98` commit'i.
+- Ekran görüntülerinin kaynağı: önceki `v2026.10.6-build.1` sürümünün `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8` yapısı. x86-64 taşınabilir tar arşivinin sağlama toplamı doğrulandı. SDL'nin sahte görüntü sürücüsüyle, yapay hesaplarla ve ağ kapalıyken uygulama açıldı ve ekranlar incelendi. Görsel açıklamaları güncel sürümde nerelerin farklı olduğunu belirtir.
+- Windows için incelenenler: sürüm dosyalarının listesi, `SHA256SUMS.txt`, kod imzası taşımayan yükleyicinin dosya başlığı ve taşınabilir ZIP'in içerik listesi. Kurulum konumu, veri klasörü, güncellemeler ve kaldırma davranışı uygulama kaynak koduna ve Velopack 1.2.158 güncelleyicisine dayanır.
+- Yapılmayan kontroller: Windows paketlerinden herhangi birini çalıştırma, AppImage ve Flatpak kurulumu, uzak imzalayıcılar, bağlı cihazlar, tam kurtarma, masaüstü bildirim entegrasyonu ve istemciler arası teslim.
 
 ### Ajan bağlayıcısının çalıştığı bilgisayar
 
@@ -45,11 +45,11 @@ Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows deste
 ## Bunun anlamı
 
 - iOS ve Android talimatları yukarıdaki incelenen kaynakları kullanır. İncelenen iOS kaynağı App Store sürümünden yenidir. iOS ekran görüntüleri, incelenen 2026.12.18 (61) yapısından on dört yakalama dahil olmak üzere ayrı ayrı tanımlanmış üç yerel yapıya yayılır. Bir denetim farklıysa uygulama sürümünüzü kendi platform temeliyle karşılaştırın ve daha yeni bir sürüm varsa uygulamayı güncelleyin.
-- Linux talimatları, herkese açık sürümden daha yeni denetimler içerebilen yukarıdaki incelenen kaynağı kullanır. Linux uygulaması parolayla şifrelenmiş bir kasa kullanır ve kendi yedekleme yöntemi vardır; telefon kurtarma talimatları bu kasa için geçerli değildir.
+- Linux ve Windows talimatları en son kararlı sürümü temel alır. Masaüstü uygulaması parolayla şifrelenmiş bir kasa kullanır ve kendine özgü bir yedekleme yöntemi vardır. Telefona yönelik kurtarma talimatları bu kasa için geçerli değildir.
 - Cihaz ekran görüntüleri sentetik test verileri kullanır ve uygulamada nasıl gezinileceğini gösterir. Gerçek cihazlar arasında mesaj teslimi bu çalışmanın kapsamı dışındaydı. Diğer uygulama görselleri, Android projesinin kaynak deposundaki 2026.11.17 sürümüne ait arayüz çizimlerini kullanır. Bu görseller denetimleri gösterir ancak özelliklerin cihazda çalıştırıldığını belgelemez.
 - Kılavuzlar bu kaynaklara göre denetlendi ve her sürümde uçtan uca test edilmiş değildir.
 - Karışık uygulama sürümleri ve karışık istemciler bir bütün olarak birlikte test edilmemiştir.
-- Android’de ve incelenen iOS kaynağında aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayabilirsiniz; uyumlu sohbetler katılabilir ve önceki mesajları paylaşabilir (bkz. Android’de [Bağlı cihazlar](/docs/using/devices/android) ve iOS’ta [Cihazlar](/docs/settings/ios#devices)). Diğer platformlarda çoklu cihaz eşitlemesi her platformun sürüm temeline bağlıdır.
+- Android’de ve incelenen iOS kaynağında aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayabilirsiniz; uyumlu sohbetler katılabilir ve önceki mesajları paylaşabilir (bkz. Android’de [Bağlı cihazlar](/docs/using/devices/android) ve iOS’ta [Cihazlar](/docs/settings/ios#devices)). Bağlı cihazlar, Linux ve Windows uygulamasında da yeni bir özelliktir ve bu kılavuzlar için test edilmemiştir; cihazları bağlamadığınız sürece ikinci bir kurulum geçmişinizi eşitlemez.
 - Ajan bağlayıcıları Mac veya Linux bilgisayarınızda, telefon uygulamasından ayrı çalışır.
 
 Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Derleme hızlı başlangıcı](/docs/build/quickstart) sayfasına bakın.
@@ -58,7 +58,7 @@ Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Der
 
 iPhone'da Ayarlar'ı, ardından Genel'i, ardından iPhone Depolama Alanı'nı açın ve yüklü sürümü görmek için White Noise'ı seçin. Android'de **Ayarlar > Yardım ve destek > Yardım > Hakkında ve lisanslar** yolunu açın. **Sürüm** ve **Yapı** neyin yüklü olduğunu gösterir. Bunları GitHub Releases üzerindeki sürüm adlarıyla, örneğin `android-v2026.11.17` ile karşılaştırın. Android'in White Noise için sistem uygulama ayrıntıları da sürümü gösterir.
 
-Linux'ta **Settings > About** (Ayarlar > Hakkında) yolunu açın ve sürümü Linux GitHub sürüm etiketiyle karşılaştırın.
+Windows ve Linux'ta **Settings > Help & about** yolunu açın ve sürümü masaüstü uygulamasının GitHub sürüm etiketiyle karşılaştırın.
 
 ## Sorun bildirin
 

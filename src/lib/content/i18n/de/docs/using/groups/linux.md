@@ -1,18 +1,19 @@
 # Gruppen
 
-Erstelle eine Gruppe, prüfe Einladungen und verwalte Mitglieder in White Noise für Linux.
+So erstellst und verwaltest du Gruppenchats in White Noise für Windows und Linux.
 
-Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; der Nachrichtenaustausch zwischen verschiedenen Apps und die vollständige Wiederherstellung wurden nicht überprüft.
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
 ## Gruppe erstellen
 
 1. Öffne in Chats **Neuer Chat** und wähle dann **Neue Gruppe**.
 2. Gib einen **Gruppenname** ein.
-3. Klicke optional auf **Bild wählen** oder **Aus Emoji erstellen**, um ein Gruppenfoto festzulegen. **Entfernen** löscht ein Foto, das du bei der Einrichtung ausgewählt hast.
-4. Suche unter **First member** (Erstes Mitglied) in deinen Kontakten und wähle jemanden aus, oder füge eine Nostr-Adresse ein.
-5. Wenn für eine Adresse **Nachschlagen** erscheint, schließe die Suche ab und klicke dann auf **Create group** (Gruppe erstellen).
+3. Wähle für das optionale Gruppenfoto **Bild wählen** oder **Aus Emoji erstellen**. Mit **Entfernen** löschst du ein Foto, das du bei der Einrichtung ausgewählt hast.
+4. Suche unter **Mitglieder** nach Kontakten oder füge einen oder mehrere öffentliche Schlüssel ein und wähle **Hinzufügen**. Wähle bei einer Nostr-Adresse **Nachschlagen** und prüfe die gefundene Person.
+5. Bei Bedarf kannst du eine **Beschreibung** ergänzen und unter **Selbstlöschende Nachrichten** eine Frist wählen.
+6. Wähle **Gruppe erstellen**.
 
-Unter Linux ist ein erstes Mitglied erforderlich; mit diesem Ablauf kannst du keine leere Gruppe erstellen. Nach dem Erstellen kannst du über Mitglieder weitere Personen einladen.
+**Gruppe erstellen** bleibt deaktiviert, bis die Gruppe einen Namen und mindestens ein weiteres Mitglied hat. Nach dem Erstellen kannst du über **Mitglieder** weitere Personen einladen.
 
 ## Einladung annehmen
 
@@ -20,11 +21,11 @@ Unter Linux ist ein erstes Mitglied erforderlich; mit diesem Ablauf kannst du ke
 
 ## Gruppeneinstellungen oder Mitglieder öffnen
 
-Klicke auf den Namen oder Avatar der Unterhaltung oder auf das Bedienelement **Einstellungen** in der Kopfzeile, um **Gruppeneinstellungen** zu öffnen. Das separate Bedienelement **Mitglieder** öffnet die Mitgliederliste.
+Klicke auf den Namen der Unterhaltung, auf den Avatar oder auf die Schaltfläche für Einstellungen im Kopfbereich, um **Gruppeneinstellungen** zu öffnen. Die separate Schaltfläche **Mitglieder** öffnet die Mitgliederliste. **Group relays** (Gruppen-Relays) in den Gruppeneinstellungen zeigt die Relays der Gruppe.
 
-Mitglieder können Name, Beschreibung, Foto und den Timer für verschwindende Nachrichten der Gruppe sehen. Nur Admins sehen Bedienelemente zum Ändern der Gruppendetails, zum Einladen von Personen und zum Verwalten von Adminrechten.
+Mitglieder sehen den Namen, die Beschreibung, das Foto und den Timer für selbstlöschende Nachrichten. Nur Admins sehen die Einstellungen zum Bearbeiten der Gruppendetails und zum Verwalten von Mitgliedern und Adminrechten.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Gruppeneinstellungen der fiktiven Gruppe Acorn expedition mit Foto, Beschreibung und dem Bedienelement Umbenennen." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Öffne die Gruppeneinstellungen, um eine Gruppe zu bearbeiten, die du verwaltest. Die Aufnahme zeigt eine fiktive Gruppe mit einem Mitglied; die Zustellung von Einladungen wurde nicht getestet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Einstellungen der fiktiven Gruppe Acorn expedition mit Foto, Beschreibung und der Schaltfläche Umbenennen." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Gruppeneinstellungen einer früheren Version für eine fiktive Gruppe mit einem Mitglied. Die Zustellung von Einladungen wurde nicht getestet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Gruppendetails bearbeiten
 
@@ -56,9 +57,9 @@ Mitglieder können **Spitzname** in der Zeile einer anderen Person auch ohne Adm
 
 > Wenn du den Timer änderst, betrifft das sowohl bereits im Chat vorhandene als auch neue Nachrichten. Er gilt für alle. Ein Timer kann Kopien nicht entfernen, die jemand gespeichert, exportiert, weitergeleitet oder per Screenshot festgehalten hat.
 
-Öffne als Admin die Gruppeneinstellungen und wähle unter **Selbstlöschende Nachrichten** eine der Optionen **Aus**, **1h**, **1d**, **1w** oder **4w**. Prüfe die Rückfrage und klicke auf **Change timer** (Timer ändern), um die Änderung anzuwenden. Personen ohne Adminrechte sehen den aktuellen Timer ohne Bedienelemente zum Ändern.
+Öffne als Admin die Gruppeneinstellungen und wähle unter **Selbstlöschende Nachrichten** eine der Optionen **Aus**, **1h**, **1d**, **1w** oder **4w**. Prüfe die Rückfrage und klicke auf **Timer ändern**, um die Änderung anzuwenden. Personen ohne Adminrechte sehen den aktuellen Timer ohne Bedienelemente zum Ändern.
 
-## Stummschalten, archivieren oder verlassen
+## Gruppe stummschalten, archivieren oder verlassen
 
 Um eine Unterhaltung stummzuschalten, klicke in der Chatliste mit der rechten Maustaste auf ihre Zeile und wähle **Stummschalten**. **Stummschaltung aufheben** schaltet die Benachrichtigungen wieder ein. Das ist getrennt von den globalen [Benachrichtigungseinstellungen](/docs/using/notifications/linux).
 
@@ -66,11 +67,15 @@ Um eine Unterhaltung stummzuschalten, klicke in der Chatliste mit der rechten Ma
 
 > Wenn du die Gruppe verlässt, erhältst du keine neuen Nachrichten mehr. Für einen erneuten Beitritt brauchst du eine neue Einladung. Wenn eine andere Person die Gruppe verwalten muss, ernenne sie, bevor du die Gruppe verlässt oder zurücktrittst.
 
-Öffne die Gruppeneinstellungen, klicke auf **Gruppe verlassen** und bestätige mit **Verlassen**.
+Öffne die Gruppeneinstellungen, klicke auf **Gruppe verlassen**, lies **Diese Gruppe verlassen?** und bestätige mit **Verlassen**.
+
+> **Vor dem Löschen einer Gruppe:** Wenn du das letzte Mitglied bist, steht in den Gruppeneinstellungen **Gruppe löschen** statt **Gruppe verlassen**. Beim Löschen verschwinden die Unterhaltung und ihre Nachrichten unwiderruflich von diesem Gerät. Exportiere vorher, was du behalten möchtest.
+
+Zum Löschen wähle **Gruppe löschen**, lies **Diese Gruppe löschen?** und wähle **Löschen**.
 
 ## Transkript speichern
 
-Die Gruppeneinstellungen enthalten **Chat exportieren** mit den Optionen **HTML** und **Markdown**. Damit entstehen lesbare Dateien aus dem geladenen Chatfenster, keine wiederherstellbare Kontosicherung. Lies die Warnung und die Schritte zum Export unter [Nachrichten](/docs/using/messages/linux#export-a-conversation).
+In den Gruppeneinstellungen kannst du **Chat exportieren** und dann **HTML** oder **Markdown** wählen. Beide Optionen erzeugen lesbare Dateien aus dem geladenen Verlauf. Das Konto lässt sich damit nicht wiederherstellen. Lies die Warnung und die Schritte zum Export unter [Nachrichten](/docs/using/messages/linux#export-a-conversation).
 
 ## Siehe auch
 

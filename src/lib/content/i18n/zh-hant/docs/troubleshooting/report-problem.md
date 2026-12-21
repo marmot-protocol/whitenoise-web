@@ -6,11 +6,11 @@
 
 ## 回報管道
 
-在 Android 上，有個人檔案正在使用時，請開啟**設定 > 說明與支援 > 聯絡 White Noise 團隊**。在 iOS 上，請開啟**設定 > 與支援人員聊天**。兩種方式都會在 White Noise 內開啟說明。如果能重現錯誤，請選擇受影響的項目：
+在 Android 上，開啟 **設定 > 說明與支援 > 聯絡 White Noise 團隊**，此選項會在有使用中的個人檔案時出現。在 iOS 上，開啟 **設定 > 與支援人員聊天**。在 Windows 和 Linux 上，開啟 **Settings > Help & about > Reach out to support**。以上方式都會在 White Noise 內開啟說明。如果是可重現的錯誤，請選擇受影響的專案：
 
 - [Android 問題](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 問題](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Linux 問題](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windows 和 Linux 問題](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [代理程式連接器問題](https://github.com/marmot-protocol/mdk/issues)
 - [網站問題](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@
 
 ## 回報之前
 
-關於 Linux 的記錄控制及其隱私限制，請參閱 [Linux 診斷和本機記錄](/docs/settings/linux/diagnostics)。
+關於 Windows 和 Linux 的記錄控制及其隱私限制，請參閱 [Linux 和 Windows 診斷與本機記錄](/docs/settings/linux/diagnostics)。
 
 1. 記下你的平台和裝置。也請加上你的 White Noise 版本；[相容性](/docs/compatibility#find-your-version)說明了版本顯示的位置。
 2. 寫下導致問題的步驟以及發生的時間。如果出現了錯誤標籤，也請完整複製。

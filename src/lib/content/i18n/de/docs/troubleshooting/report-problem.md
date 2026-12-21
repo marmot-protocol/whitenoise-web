@@ -6,11 +6,11 @@ Ein guter Bericht beschreibt, was passiert ist und wo, und vergleicht es dann mi
 
 ## Wo du Probleme meldest
 
-Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem White-Noise-Team chatten**. Der Eintrag erscheint, wenn ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Beides öffnet die Hilfe in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt aus:
+Öffne unter Android **Einstellungen > Hilfe & Support > Mit dem White-Noise-Team chatten**. Dieser Eintrag erscheint, solange ein Profil aktiv ist. Öffne unter iOS **Einstellungen > Mit dem Support chatten**. Öffne unter Windows und Linux **Einstellungen > Hilfe & Info > Support kontaktieren**. Jede dieser Optionen öffnet die Hilfe direkt in White Noise. Wähle bei einem reproduzierbaren Fehler das betroffene Projekt:
 
 - [Android-Issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS-Issues](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Linux-Issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windows- und Linux-Issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issues zum Agent-Connector](https://github.com/marmot-protocol/mdk/issues)
 - [Website-Issues](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Ein guter Bericht beschreibt, was passiert ist und wo, und vergleicht es dann mi
 
 ## Bevor du ein Problem meldest
 
-Zu den Protokollfunktionen unter Linux und ihren Datenschutzgrenzen siehe [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics).
+Zu den Protokollfunktionen unter Windows und Linux und ihren Datenschutzgrenzen siehe [Diagnose und lokale Protokolle unter Linux und Windows](/docs/settings/linux/diagnostics).
 
 1. Notiere deine Plattform und dein Gerät. Füge auch deine White-Noise-Version hinzu; [Kompatibilität](/docs/compatibility#find-your-version) erklärt, wo sie erscheint.
 2. Schreibe die Schritte auf, die zum Problem geführt haben, und wann es passiert ist. Kopiere auch die genaue Fehlermeldung, falls eine erschienen ist.
