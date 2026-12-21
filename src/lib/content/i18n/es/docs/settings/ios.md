@@ -40,9 +40,9 @@ Ambos dispositivos necesitan una versión actualizada de White Noise y deben est
 2. En el dispositivo nuevo, abre **Configuración > Dispositivos**, toca **Vincular a otro dispositivo** y luego **Empezar a vincular**. La solicitud caduca después de 10 minutos.
 3. En el dispositivo que tiene tus chats, toca el aviso Un dispositivo quiere vincularse en la lista de chats, o la solicitud en **Solicitudes de vinculación** de **Configuración > Dispositivos**.
 4. **¿Iniciaste esto tú?** te pide que confirmes que iniciaste la vinculación y que tienes delante el dispositivo nuevo. Si ambas cosas son ciertas, toca **Tengo el dispositivo nuevo conmigo**. Este botón se activa al cabo de unos segundos, o tras una espera más larga si estás en una llamada.
-5. Toca **Desbloquear para mostrar emojis** y usa Face ID, Touch ID o tu código de acceso.
+5. Toca el botón para mostrar los emojis y autentícate con Face ID, Touch ID o tu código de acceso.
 6. Comprueba que ambos dispositivos muestran los mismos emojis, en el mismo orden. En el dispositivo nuevo, toca **Coinciden**.
-7. En el dispositivo que tiene tus chats, puedes cambiar el nombre del dispositivo nuevo y los interruptores **Añadir a todos mis chats** y **Traer historial de chats**. Ambos están activados de forma predeterminada. Después toca **Coinciden — Vincular dispositivo**.
+7. En el dispositivo que tiene tus chats, puedes cambiar el nombre del dispositivo nuevo y los interruptores **Añadir a todos mis chats** y **Traer historial de chats**. Ambos están activados de forma predeterminada. Después confirma que los emojis coinciden para vincular el dispositivo.
 
 El dispositivo nuevo muestra entonces **Dispositivo vinculado**, y puedes ponerle nombre allí con **Guardar nombre**. Los chats aparecen en él a medida que tu otro dispositivo lo añade. Los chats que requieren una actualización se activan cuando todos sus participantes actualizan White Noise. Consulta [Dispositivos vinculados en un chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Si otro de tus dispositivos quita este, aparece **Dispositivo desvinculado**, y 
 
 **Inicios de sesión por revisar** enumera los inicios de sesión en este perfil que este dispositivo no reconoce. Toca **Comprobar ahora** para volver a buscar.
 
-- Si un inicio de sesión es tuyo, tócalo, o abre su menú de acciones y elige **This Was Me — Link Device…** (fui yo: vincular dispositivo). Después sigue los pasos en ese dispositivo.
+- Si un inicio de sesión es tuyo, tócalo o elige en su menú de acciones la opción para confirmarlo y vincular el dispositivo. Después sigue los pasos en ese dispositivo.
 - **Ahora no** lo deja para más tarde.
 - **No fui yo** pregunta **¿Marcar el inicio de sesión como no tuyo?**. Tus dispositivos se negarán entonces a vincular ese inicio de sesión y te avisarán de él. Es difícil de deshacer, así que úsalo solo si no iniciaste sesión allí.
 - **No, empezar de cero** deja de preguntar por inicios de sesión anteriores. Después de eso, en este dispositivo solo aparecen los chats a los que te inviten a partir de entonces. Aún puedes vincularlo más tarde a uno de tus otros dispositivos.

@@ -40,9 +40,9 @@ Les deux appareils doivent disposer d’une version à jour de White Noise et ê
 2. Sur le nouvel appareil, ouvrez **Paramètres > Appareils**, touchez **Associer à un autre appareil**, puis **Commencer l’association**. La demande expire au bout de 10 minutes.
 3. Sur l’appareil qui contient vos discussions, touchez la bannière « Un appareil souhaite être associé » dans la liste des discussions, ou la demande sous **Demandes d’association** dans **Paramètres > Appareils**.
 4. **Avez-vous lancé cette demande ?** vous demande de confirmer que vous avez lancé l’association et que le nouvel appareil est devant vous. Si c’est bien le cas, touchez **Le nouvel appareil est avec moi**. Ce bouton devient disponible au bout de quelques secondes, ou après une attente plus longue si vous êtes en communication téléphonique.
-5. Touchez **Déverrouiller pour afficher les emojis** et utilisez Face ID, Touch ID ou votre code.
+5. Touchez le bouton qui affiche les emojis et authentifiez-vous avec Face ID, Touch ID ou votre code.
 6. Vérifiez que les deux appareils affichent les mêmes emojis, dans le même ordre. Sur le nouvel appareil, touchez **Ils correspondent**.
-7. Sur l’appareil qui contient vos discussions, vous pouvez modifier le nom du nouvel appareil ainsi que les commutateurs **Ajouter à toutes mes discussions** et **Transférer l’historique des discussions**. Les deux sont activés par défaut. Touchez ensuite **Ils correspondent — Associer l’appareil**.
+7. Sur l’appareil qui contient vos discussions, vous pouvez modifier le nom du nouvel appareil ainsi que les commutateurs **Ajouter à toutes mes discussions** et **Transférer l’historique des discussions**. Les deux sont activés par défaut. Confirmez ensuite que les emojis correspondent pour associer l’appareil.
 
 Le nouvel appareil affiche alors **Appareil associé**, et vous pouvez l’y nommer avec **Enregistrer le nom**. Les discussions y apparaissent à mesure que votre autre appareil l’y ajoute. Les discussions qui nécessitent une mise à jour s’activent dès que tous leurs participants ont mis à jour White Noise. Voir [Appareils associés dans une discussion](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Si un autre de vos appareils retire celui-ci, **Appareil dissocié** apparaît, 
 
 **Connexions à examiner** liste les connexions à ce profil que cet appareil ne reconnaît pas. Touchez **Vérifier maintenant** pour vérifier à nouveau.
 
-- Si une connexion vient de vous, touchez-la, ou ouvrez son menu d’actions et choisissez **This Was Me — Link Device…** (C’était moi — Associer l’appareil). Poursuivez sur l’appareil à l’origine de cette connexion.
+- Si une connexion vient de vous, touchez-la ou choisissez dans son menu d’actions l’option qui permet de la confirmer et d’associer l’appareil. Poursuivez sur l’appareil à l’origine de cette connexion.
 - **Pas maintenant** la laisse pour plus tard.
 - **Ce n’était pas moi** demande **Indiquer que cette connexion n’est pas de vous ?**. Vos appareils refuseront alors d’associer cette connexion et vous avertiront à son sujet. C’est difficile à annuler : ne l’utilisez que si vous n’êtes pas à l’origine de cette connexion.
 - **Non, repartir de zéro** cesse de vous interroger sur les connexions précédentes. Ensuite, seules les discussions auxquelles vous êtes invité à partir de ce moment apparaissent sur cet appareil. Vous pouvez toujours l’associer plus tard à l’un de vos autres appareils.
