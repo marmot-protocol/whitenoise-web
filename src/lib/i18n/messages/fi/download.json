@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Vaatii Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Notarisoitu lataus, jossa on automaattiset päivitykset."
+            "requires": "Vaatii macOS 15.6+ -version (vain Apple Silicon)."
         }
     },
     "stores": {
         "githubRelease": "GitHub-julkaisu",
-        "macDmg": "Lataa (.dmg)"
+        "download": "Lataa"
     },
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {

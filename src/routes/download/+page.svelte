@@ -51,13 +51,8 @@ const options: {
         setup: "/docs/get-started/install/macos",
         downloads: [
             {
-                message: "stores.macDmg",
+                message: "stores.download",
                 href: "https://github.com/marmot-protocol/whitenoise-mac/releases/latest/download/White-Noise-macOS-arm64.dmg",
-            },
-            {
-                message: "stores.githubRelease",
-                href: "https://github.com/marmot-protocol/whitenoise-mac/releases/latest",
-                variant: "secondary",
             },
         ],
     },

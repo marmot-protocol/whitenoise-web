@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Erfordert einen Mac mit Apple-Chip und macOS 15.6 oder neuer. Notarisierter Download mit automatischen Updates."
+            "requires": "Erfordert macOS 15.6+ (nur für Apple Silicon)."
         }
     },
     "stores": {
         "githubRelease": "GitHub-Release",
-        "macDmg": "Download (.dmg)"
+        "download": "Herunterladen"
     },
     "setUp": "Für {platform} einrichten",
     "firstMessage": {

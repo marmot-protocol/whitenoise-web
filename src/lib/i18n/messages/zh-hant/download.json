@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "需要搭載 Apple 晶片且執行 macOS 15.6 或更新版本的 Mac。經公證的下載檔，支援自動更新。"
+            "requires": "需要 macOS 15.6+（僅支援 Apple Silicon）。"
         }
     },
     "stores": {
         "githubRelease": "GitHub 發行版本",
-        "macDmg": "下載 (.dmg)"
+        "download": "下載"
     },
     "setUp": "在 {platform} 上設定",
     "firstMessage": {

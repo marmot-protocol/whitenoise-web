@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Nécessite un Mac doté d’une puce Apple sous macOS 15.6 ou une version plus récente. Téléchargement notarié avec mises à jour automatiques."
+            "requires": "Nécessite macOS 15.6+ (Apple Silicon uniquement)."
         }
     },
     "stores": {
         "githubRelease": "Version GitHub",
-        "macDmg": "Télécharger (.dmg)"
+        "download": "Télécharger"
     },
     "setUp": "Installation sur {platform}",
     "firstMessage": {

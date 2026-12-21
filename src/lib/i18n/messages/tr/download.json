@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü bir Mac gerekir. Otomatik güncellemeli, noter onaylı indirme."
+            "requires": "macOS 15.6+ gerekir (yalnızca Apple Silicon)."
         }
     },
     "stores": {
         "githubRelease": "GitHub sürümü",
-        "macDmg": "İndir (.dmg)"
+        "download": "İndir"
     },
     "setUp": "{platform} kurulumu",
     "firstMessage": {

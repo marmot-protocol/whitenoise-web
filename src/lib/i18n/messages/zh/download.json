@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "需要搭载 Apple 芯片且运行 macOS 15.6 或更新版本的 Mac。经公证的下载包，支持自动更新。"
+            "requires": "需要 macOS 15.6+（仅支持 Apple Silicon）。"
         }
     },
     "stores": {
         "githubRelease": "GitHub 发布版本",
-        "macDmg": "下载 (.dmg)"
+        "download": "下载"
     },
     "setUp": "在 {platform} 上设置",
     "firstMessage": {

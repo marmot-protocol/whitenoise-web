@@ -21,12 +21,12 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Требуется Mac с чипом Apple и macOS 15.6 или новее. Нотаризованная сборка с автоматическими обновлениями."
+            "requires": "Требуется macOS 15.6+ (только для Apple Silicon)."
         }
     },
     "stores": {
         "githubRelease": "Выпуск на GitHub",
-        "macDmg": "Скачать (.dmg)"
+        "download": "Скачать"
     },
     "setUp": "Настройка на {platform}",
     "firstMessage": {
