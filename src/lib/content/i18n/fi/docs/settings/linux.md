@@ -57,7 +57,7 @@ Enter lähettää viestin ja Shift+Enter lisää rivinvaihdon.
 
 - **Language and formats** sisältää asetukset **Interface language**, **Time format** ja **Date format**. Sovelluksen käyttöliittymä on saatavilla englanniksi, italiaksi, saksaksi, japaniksi ja koreaksi.
 - **Message translation** kääntää saapuvat viestit laitteellasi noin 2,5 Gt:n latauksen jälkeen. Kun otat **Enable local translation** -asetuksen käyttöön, hyväksyt Gemman käyttöehdot ja kiellettyä käyttöä koskevan käytännön. Toiminto on saatavilla vain natiiveissa Linux-koontiversioissa, kuten AppImagessa ja Flatpakissa. Windowsissa ja siirrettävissä tar-paketeissa sivulla lukee **Message translation is available in native Linux builds.**
-- **Speech** sisältää toiminnot **Speech to text** ja **Read aloud**. Molemmat toimivat laitteellasi, kun olet ladannut niiden mallit. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
+- **Speech to text** ja **Read aloud** toimivat laitteellasi, kun olet ladannut niiden mallit. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
 
 <a id="storage"></a>
 

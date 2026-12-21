@@ -57,7 +57,7 @@
 
 - **Language and formats** 提供 **Interface language**、**Time format** 和 **Date format**。應用程式介面支援英語、意大利語、德語、日語和韓語。
 - **Message translation** 下載約 2.5 GB 的內容後，可在此裝置上翻譯收到的訊息。開啟 **Enable local translation** 即表示你接受 Gemma 條款及禁止使用政策。此功能只在 AppImage 和 Flatpak 等原生 Linux 組建中提供。在 Windows 和可攜式 tarball中，頁面會顯示 **Message translation is available in native Linux builds.**。
-- **Speech** 提供 **Speech to text** 和 **Read aloud**。下載各自的模型後，兩項功能都在裝置上執行。參閱[照片、檔案和語音訊息](/docs/using/media/linux)。
+- 下載各自的模型後，**Speech to text** 和 **Read aloud** 都在裝置上執行。參閱[照片、檔案和語音訊息](/docs/using/media/linux)。
 
 <a id="storage"></a>
 

@@ -57,7 +57,7 @@ Enter отправляет сообщение, а Shift+Enter добавляет
 
 - В **Language and formats** находятся **Interface language**, **Time format** и **Date format**. Интерфейс приложения доступен на английском, итальянском, немецком, японском и корейском.
 - **Message translation** переводит полученные сообщения на вашем устройстве после загрузки примерно 2,5 ГБ. Включая **Enable local translation**, вы принимаете условия использования Gemma и правила о запрещённых способах использования. Функция доступна только в нативных сборках Linux, таких как AppImage и Flatpak. В Windows и переносимых tar-архивах на странице отображается **Message translation is available in native Linux builds.**
-- В **Speech** находятся **Speech to text** и **Read aloud**. Обе функции работают на устройстве после загрузки моделей. См. [Фото, файлы и голосовые сообщения](/docs/using/media/linux).
+- **Speech to text** и **Read aloud** работают на устройстве после загрузки моделей. См. [Фото, файлы и голосовые сообщения](/docs/using/media/linux).
 
 <a id="storage"></a>
 

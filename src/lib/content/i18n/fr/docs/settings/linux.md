@@ -57,7 +57,7 @@ La touche Entrée envoie le message. Maj+Entrée insère un saut de ligne.
 
 - **Language and formats** regroupe **Interface language**, **Time format** et **Date format**. L’interface de l’application est disponible en anglais, italien, allemand, japonais et coréen.
 - **Message translation** traduit les messages reçus sur votre appareil après un téléchargement d’environ 2,5 Go. En activant **Enable local translation**, vous acceptez les conditions de Gemma et ses règles sur les utilisations interdites. Cette fonction est réservée aux versions Linux natives, dont l’AppImage et le Flatpak. Sous Windows et avec les archives tar portables, la page affiche **Message translation is available in native Linux builds.**
-- **Speech** regroupe **Speech to text** et **Read aloud**. Les deux fonctionnent sur votre appareil après le téléchargement de leurs modèles. Voir [Photos, fichiers et messages vocaux](/docs/using/media/linux).
+- **Speech to text** et **Read aloud** fonctionnent sur votre appareil après le téléchargement de leurs modèles. Voir [Photos, fichiers et messages vocaux](/docs/using/media/linux).
 
 <a id="storage"></a>
 

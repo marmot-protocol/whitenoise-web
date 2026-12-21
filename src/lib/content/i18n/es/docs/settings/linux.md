@@ -57,7 +57,7 @@ Intro envía el mensaje y Mayús+Intro inserta una línea nueva.
 
 - En **Language and formats** están **Interface language**, **Time format** y **Date format**. La interfaz está disponible en inglés, italiano, alemán, japonés y coreano.
 - **Message translation** traduce los mensajes recibidos en tu dispositivo tras descargar unos 2,5 GB. Al activar **Enable local translation**, aceptas los términos y la política de usos prohibidos de Gemma. Solo se ofrece en compilaciones nativas de Linux, como AppImage y Flatpak. En Windows y en los archivos tar portátiles, aparece **Message translation is available in native Linux builds.**
-- En **Speech** están **Speech to text** y **Read aloud**. Los dos funcionan en tu dispositivo una vez que descargas sus modelos. Consulta [Fotos, archivos y mensajes de voz](/docs/using/media/linux).
+- **Speech to text** y **Read aloud** funcionan en tu dispositivo una vez que descargas sus modelos. Consulta [Fotos, archivos y mensajes de voz](/docs/using/media/linux).
 
 <a id="storage"></a>
 

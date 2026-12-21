@@ -57,7 +57,7 @@ Enter mesajı gönderir, Shift+Enter yeni satır ekler.
 
 - **Language and formats**: **Interface language**, **Time format** ve **Date format**. Uygulama arayüzü İngilizce, İtalyanca, Almanca, Japonca ve Korece kullanılabilir.
 - **Message translation**, yaklaşık 2,5 GB'lık indirmeden sonra gelen mesajları cihazınızda çevirir. **Enable local translation** ayarını açmak, Gemma şartlarını ve yasak kullanım politikasını kabul eder. Bu özellik AppImage ve Flatpak gibi yerel Linux yapılarında bulunur. Windows'ta ve taşınabilir tar arşivlerinde sayfa **Message translation is available in native Linux builds.** mesajını gösterir.
-- **Speech**: **Speech to text** ve **Read aloud**. İlgili modelleri indirdikten sonra iki özellik de cihazınızda çalışır. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
+- **Speech to text** ve **Read aloud**, ilgili modelleri indirdikten sonra cihazınızda çalışır. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
 
 <a id="storage"></a>
 

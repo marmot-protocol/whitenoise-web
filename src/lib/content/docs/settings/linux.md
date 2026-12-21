@@ -57,7 +57,7 @@ Enter sends messages and Shift+Enter inserts a new line.
 
 - **Language and formats**: **Interface language**, **Time format** and **Date format**. The app's own text is available in English, Italian, German, Japanese and Korean.
 - **Message translation** translates received messages on your device after a download of about 2.5 GB. Turning on **Enable local translation** accepts the Gemma terms and prohibited use policy. It is only in native Linux builds such as the AppImage and Flatpak. On Windows and in the portable tarballs, the page says **Message translation is available in native Linux builds.**
-- **Speech**: **Speech to text** and **Read aloud**. Both run on your device after you download their models. See [Photos, files and voice messages](/docs/using/media/linux).
+- **Speech to text** and **Read aloud** run on your device after you download their models. See [Photos, files and voice messages](/docs/using/media/linux).
 
 <a id="storage"></a>
 

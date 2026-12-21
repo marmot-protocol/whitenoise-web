@@ -57,7 +57,7 @@ Die Eingabetaste sendet die Nachricht. Umschalt+Eingabe fügt einen Zeilenumbruc
 
 - **Sprache und Formate** enthält **Oberflächensprache**, **Zeitformat** und **Datumsformat**. Die App-Oberfläche ist auf Englisch, Italienisch, Deutsch, Japanisch und Koreanisch verfügbar.
 - **Nachrichtenübersetzung** übersetzt empfangene Nachrichten nach einem Download von etwa 2,5 GB auf deinem Gerät. Mit **Lokale Übersetzung aktivieren** stimmst du den Nutzungsbedingungen und der Richtlinie zu unzulässigen Nutzungen von Gemma zu. Die Funktion gibt es nur in nativen Linux-Versionen wie AppImage und Flatpak. Unter Windows und in portablen Tarballs steht auf der Seite **Die Nachrichtenübersetzung ist in nativen Linux-Versionen verfügbar.**
-- **Sprachfunktionen** umfassen **Sprache zu Text** und **Vorlesen**. Beide laufen nach dem Download ihrer Modelle auf deinem Gerät. Siehe [Fotos, Dateien und Sprachnachrichten](/docs/using/media/linux).
+- **Sprache zu Text** und **Vorlesen** laufen nach dem Download ihrer Modelle auf deinem Gerät. Siehe [Fotos, Dateien und Sprachnachrichten](/docs/using/media/linux).
 
 <a id="storage"></a>
 
