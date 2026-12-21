@@ -5,11 +5,11 @@ White Noise para iOS funciona en iOS 18 o posterior. Después de instalarlo, pue
 ## Consigue la aplicación
 
 1. Ve a [Descarga](/download) y sigue la opción de iOS que aparece en esa página.
-2. Abre White Noise. La primera vez, la pantalla de bienvenida enlaza los Términos del servicio y la Política de uso aceptable. Revísalos y toca **Aceptar y continuar** para aceptarlos.
+2. Abre White Noise. La primera vez, la pantalla de bienvenida enlaza los Términos del servicio y la Política de uso aceptable encima de sus botones. Revísalos primero, porque al tocar **Iniciar sesión** o **Registrarse** los aceptas.
 
 **Resultado esperado:** la pantalla de bienvenida muestra **Registrarse** e **Iniciar sesión**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenida a White Noise con Aceptar y continuar." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Revisa los términos enlazados antes de elegir Aceptar y continuar. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenida a White Noise con Aceptar y continuar." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Compilación anterior 2026.11.10 (48), que tenía un botón Aceptar y continuar. Ahora, al tocar Iniciar sesión o Registrarse aceptas los términos enlazados. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Crea un perfil nuevo
 
@@ -39,11 +39,11 @@ Tu llave pública (npub) es la dirección que compartes con los demás, y tu lla
 
 Después de iniciar sesión, una lista de comprobación **Preparando todo para chatear** comprueba tu perfil, las personas a las que sigues, los relays, la bandeja de mensajes, los chats de este dispositivo y la mensajería segura. Toca **Revisar y continuar** en cualquier elemento que necesite tu atención y comprueba cada propuesta antes de aprobarla. Cuando todo esté listo, toca **Abrir chats**.
 
-**Tu perfil.** Si White Noise no encuentra ningún perfil, o encuentra uno que necesita que revises, muestra un formulario **Tu perfil**. Toca **Guardar** para publicarlo o **Ahora no** para omitirlo. Si el paso falla, toca **Reintentar**. Cuando no puede continuar, aquí también aparece **Cancelar inicio de sesión**.
+**Tu perfil.** Si White Noise no encuentra ningún perfil, o encuentra uno que necesita que revises, el formulario del perfil se abre solo. Si no hay perfil, su título es **Añade tu perfil**, y puedes añadir un nombre y una foto ahora o más tarde en Configuración. Toca **Guardar** para publicarlo o **Ahora no** para omitirlo. Si el paso falla, toca **Reintentar**. Cuando no puede continuar, aquí también aparece **Cancelar inicio de sesión**.
 
 **Relés.** Los relays de entrada reciben invitaciones a chats y grupos nuevos. Si White Noise no encuentra una lista de relays utilizable, ofrece relays predeterminados o una búsqueda en un relay que hayas usado con este perfil. La búsqueda solo lee de ese relay. Al elegir **Reemplazar por relays predeterminados**, primero se te pide confirmación. Si ya tienes una lista de relays de entrada, los predeterminados la sustituyen y los relays que dejes fuera dejan de recibir tus invitaciones. Revisas el cambio antes de que se publique nada.
 
-**Chats en este dispositivo.** Cada inicio de sesión tiene su propio historial de chats. Los chats de otra aplicación o de otro dispositivo se quedan allí y no aparecen aquí. Cuando alguien inicia un chat nuevo contigo, puede llegar a cualquiera de las dos aplicaciones. Toca **Continuar** para aceptarlo, o **Continuar de todos modos** si White Noise encontró llaves de mensajería de otra aplicación o no pudo comprobarlo.
+**Chats en este dispositivo.** Cada inicio de sesión empieza con su propio historial de chats. Los chats de otra aplicación o de otro dispositivo se quedan allí y no aparecen aquí. Cuando alguien inicia un chat nuevo contigo, puede llegar a cualquiera de las dos aplicaciones. Al iniciar sesión, White Noise suele aceptar este paso por ti y solo lo muestra si hay algo que revisar. En ese caso, toca **Continuar**, o **Continuar de todos modos** si White Noise encontró llaves de mensajería de otra aplicación o no pudo comprobarlo. Después de la configuración, puedes [vincular este iPhone](#link-this-iphone) a otro dispositivo en el que hayas iniciado sesión con el mismo perfil.
 
 La configuración puede detenerse en algunos puntos:
 
@@ -52,6 +52,29 @@ La configuración puede detenerse en algunos puntos:
 - **Este inicio de sesión no puede continuar:** toca **Cancelar inicio de sesión** y confirma. Después vuelves a iniciar sesión; los cambios ya publicados se conservan.
 - **Se rechaza tu llave:** comprueba que no le falten caracteres ni le sobren.
 - **Un código escaneado contiene algo distinto de una llave privada:** toca **Reintentar** y escanea el código correcto.
+- **Otro de tus dispositivos desvinculó este:** White Noise pregunta **¿Quitar el perfil desvinculado?** Quitarlo elimina la copia de los chats de ese perfil que hay en este dispositivo. Toca **Quitar e iniciar sesión** para quitarlo y volver a iniciar sesión, y después vincula este dispositivo de nuevo. Toca **Cancelar** para conservarlo.
+
+## Vincula este iPhone
+
+La vinculación trae los chats a este iPhone desde un dispositivo en el que ya has iniciado sesión con el mismo perfil. Primero inicia sesión en este iPhone con la llave privada del perfil. Ambos dispositivos necesitan una versión actualizada de White Noise.
+
+Si White Noise detecta que este perfil ya había iniciado sesión en otro dispositivo antes que en este, la lista de chats pregunta **¿Has iniciado sesión en otro dispositivo?** una vez después de la configuración. Toca **Vincular este iPhone** para empezar, o **Ahora no** para omitirlo. Para vincularlo más tarde, abre **Configuración**, toca **Dispositivos** y luego **Vincular a otro dispositivo**.
+
+1. En la pantalla **Vincular este dispositivo**, toca **Empezar a vincular** si aparece. Si empiezas desde la lista de chats, la vinculación comienza de inmediato.
+2. Abre White Noise en tu otro dispositivo. Necesita estar en línea. La solicitud aparece allí y caduca después de 10 minutos.
+3. Comprueba que ambos dispositivos muestran los mismos siete emojis en el mismo orden. Toca **Coinciden** solo si es así.
+4. Confirma en tu otro dispositivo. Mantén White Noise abierto en ambos dispositivos mientras añade este.
+5. Cuando aparezca **Dispositivo vinculado**, puedes escribir un nombre en **Pon nombre a este iPhone** y tocar **Guardar nombre**. Toca **Listo**.
+
+Si los emojis no coinciden, toca **No coinciden**. Los dispositivos no se vinculan. Si no esperabas emojis distintos, puede que otra persona tenga tu llave privada. La misma advertencia aparece cuando los dispositivos no pueden verificarse entre sí.
+
+Si la vinculación se detiene, la pantalla explica el motivo, por ejemplo cuando tardó demasiado o el otro dispositivo necesita una actualización. Toca **Reintentar** con ambos dispositivos abiertos, o **Cerrar**.
+
+Los chats que están listos aparecen a medida que tu otro dispositivo añade este. Los chats anteriores se quedan en tu otro dispositivo hasta que todos actualicen White Noise, y después se activan automáticamente. Toca **¿Por qué no están mis chats aquí?** en una lista de chats vacía, o **Más información** en el aviso **¿Faltan chats anteriores?**, para saber más.
+
+Si prefieres no vincularlo, puedes empezar de cero. White Noise deja entonces de preguntarte por tus inicios de sesión anteriores, y aquí solo aparecen los chats a los que te inviten a partir de ahora. Aún puedes vincular este dispositivo más tarde. Abre **Configuración** → **Dispositivos**, toca **No, empezar de cero** en **Inicios de sesión por revisar** y confirma.
+
+En iPad, los mismos pasos usan **Vincular este iPad**. Para aprobar una vinculación en tu otro dispositivo, quitar un dispositivo o revisar inicios de sesión, consulta [Dispositivos](/docs/settings/ios#devices).
 
 ## Recupera una configuración sin terminar
 

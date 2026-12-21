@@ -16,6 +16,8 @@
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="“新聊天”界面，包含“新建群组”、“扫码”和名称或 npub 搜索栏。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">在底部按名称或 npub 搜索，或选择“扫码”。此示例中没有已有联系人。点选图片可放大。</figcaption></figure>
 
+在 iPad 上，聊天列表和已打开的聊天可并排显示。选择聊天前，右侧会显示 **选择一个聊天**。
+
 ## 发送你的第一条消息
 
 1. 打开新聊天，找到提示你发送第一条消息的内容。

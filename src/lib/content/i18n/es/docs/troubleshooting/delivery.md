@@ -8,7 +8,7 @@ En Android, tus propios mensajes muestran **Enviando…**, **Enviado** o **Fall�
 
 ## Diagnosticar
 
-1. Comprueba el estado en tu dispositivo. Un mensaje atascado en **Enviando…** suele apuntar a un problema de conexión o de relés, así que sigue primero [Conexión](/docs/troubleshooting/connection).
+1. Comprueba el estado en tu dispositivo. Un mensaje atascado en **Enviando…** suele apuntar a un problema de conexión o de relés, así que sigue primero [Conexión](/docs/troubleshooting/connection). En iOS, si aparece **No se puede usar ninguno de los relays de este chat, así que no se envió nada.**, abre la información del chat y revisa **Relés**.
 2. Un mensaje fallido ofrece **Descartar mensaje fallido**, que lo quita del chat. Si no, pregunta al destinatario si llegó, en la conversación o por otro canal de confianza. La entrega se retrasa mientras un participante está sin conexión o mientras los participantes no tienen un relé al que todos puedan acceder.
 3. Antes de reenviar, averigua si llegó el original, ya que los duplicados saturan un grupo y pueden hacer que un agente repita una acción. Conserva el texto exacto del mensaje junto con su etiqueta de error.
 4. Confirma que el destinatario sigue siendo miembro del grupo. Cuando una expulsión surte efecto, el miembro expulsado pierde la capacidad de descifrar los mensajes nuevos.

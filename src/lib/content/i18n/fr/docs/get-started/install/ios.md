@@ -5,11 +5,11 @@ White Noise pour iOS fonctionne sous iOS 18 ou version ultérieure. Une fois l�
 ## Obtenir l’application
 
 1. Rendez-vous sur [Téléchargement](/download) et suivez l’option iOS indiquée sur cette page.
-2. Ouvrez White Noise. La première fois, l’écran de bienvenue renvoie vers les Conditions d’utilisation et la Politique d’utilisation acceptable. Lisez-les, puis touchez **Accepter et continuer** pour les accepter.
+2. Ouvrez White Noise. La première fois, l’écran de bienvenue renvoie, au-dessus de ses boutons, vers les Conditions d’utilisation et la Politique d’utilisation acceptable. Lisez-les d’abord, car toucher **Se connecter** ou **S’inscrire** vaut acceptation.
 
 **Résultat attendu :** l’écran de bienvenue affiche **S’inscrire** et **Se connecter**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenue dans White Noise avec Accepter et continuer." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Lisez les conditions liées avant de choisir Accepter et continuer. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenue dans White Noise avec Accepter et continuer." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Version antérieure 2026.11.10 (48), qui comportait un bouton Accepter et continuer. Désormais, toucher Se connecter ou S’inscrire vaut acceptation des conditions liées. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Créer un nouveau profil
 
@@ -39,11 +39,11 @@ Votre clé publique (npub) est l’adresse que vous partagez avec les autres, et
 
 Après votre connexion, une liste **Préparation de vos discussions** vérifie votre profil, les personnes que vous suivez, les relais, la boîte de réception des messages, les discussions sur cet appareil et la messagerie sécurisée. Touchez **Examiner et continuer** pour tout élément qui demande votre attention, et vérifiez chaque proposition avant de l’approuver. Lorsque tout est prêt, touchez **Ouvrir les discussions**.
 
-**Votre profil.** Si White Noise ne trouve aucun profil, ou un profil que vous devez examiner, il affiche un formulaire **Votre profil**. Touchez **Enregistrer** pour le publier, ou **Pas maintenant** pour l’ignorer. Si l’étape échoue, touchez **Réessayer**. Lorsqu’elle ne peut pas continuer, **Annuler la connexion** apparaît aussi ici.
+**Votre profil.** Si White Noise ne trouve aucun profil, ou un profil que vous devez examiner, le formulaire de profil s’ouvre de lui-même. Sans profil, il s’intitule **Ajoutez votre profil**, et vous pouvez ajouter un nom et une photo maintenant ou plus tard dans les Paramètres. Touchez **Enregistrer** pour le publier, ou **Pas maintenant** pour l’ignorer. Si l’étape échoue, touchez **Réessayer**. Lorsqu’elle ne peut pas continuer, **Annuler la connexion** apparaît aussi ici.
 
 **Relais.** Les relais de réception reçoivent les invitations à de nouvelles discussions et à des groupes. Si White Noise ne trouve aucune liste de relais utilisable, il propose des relais par défaut ou la recherche d’un relais que vous avez utilisé avec ce profil. La recherche ne fait que lire depuis ce relais. Choisir **Remplacer par les relais par défaut** vous demande d’abord de confirmer. Si vous avez déjà une liste de relais de réception, les relais par défaut la remplacent et les relais que vous omettez cessent de recevoir vos invitations. Vous examinez la modification avant que quoi que ce soit ne soit publié.
 
-**Discussions sur cet appareil.** Chaque connexion a son propre historique de discussions. Les discussions d’une autre application ou d’un autre appareil y restent et n’apparaissent pas ici. Lorsque quelqu’un démarre une nouvelle discussion avec vous, elle peut arriver dans l’une ou l’autre application. Touchez **Continuer** pour l’accepter, ou **Continuer quand même** si White Noise a trouvé des clés de messagerie provenant d’une autre application ou n’a pas pu vérifier.
+**Discussions sur cet appareil.** Chaque connexion démarre avec son propre historique de discussions. Les discussions d’une autre application ou d’un autre appareil y restent et n’apparaissent pas ici. Lorsque quelqu’un démarre une nouvelle discussion avec vous, elle peut arriver dans l’une ou l’autre application. Lors de la connexion, White Noise valide généralement cette étape à votre place et ne l’affiche que si quelque chose mérite votre attention. Touchez alors **Continuer**, ou **Continuer quand même** si White Noise a trouvé des clés de messagerie provenant d’une autre application ou n’a pas pu vérifier. Une fois la configuration terminée, vous pouvez [associer cet iPhone](#link-this-iphone) à un autre appareil sur lequel vous êtes connecté au même profil.
 
 La configuration peut s’arrêter à quelques endroits :
 
@@ -52,6 +52,29 @@ La configuration peut s’arrêter à quelques endroits :
 - **Cette connexion ne peut pas continuer :** touchez **Annuler la connexion**, puis confirmez. Vous vous reconnectez ensuite ; les modifications déjà publiées sont conservées.
 - **Votre clé est rejetée :** vérifiez qu’il n’y a pas de caractères manquants ou en trop.
 - **Un code scanné contient autre chose qu’une clé privée :** touchez **Réessayer** et scannez le bon code.
+- **Un autre de vos appareils a dissocié celui-ci :** White Noise demande **Supprimer le profil dissocié ?** La suppression efface la copie des discussions de ce profil présente sur cet appareil. Touchez **Supprimer et se connecter** pour le supprimer et vous reconnecter, puis associez de nouveau cet appareil. Touchez **Annuler** pour le conserver.
+
+## Associer cet iPhone
+
+L’association transfère les discussions sur cet iPhone depuis un appareil sur lequel vous êtes déjà connecté au même profil. Connectez-vous d’abord sur cet iPhone avec la clé privée du profil. Les deux appareils doivent disposer d’une version à jour de White Noise.
+
+Si White Noise constate que ce profil était connecté sur un autre appareil avant celui-ci, la liste des discussions demande une fois, après la configuration, **Déjà connecté sur un autre appareil ?** Touchez **Associer cet iPhone** pour commencer, ou **Pas maintenant** pour passer. Pour l’associer plus tard, ouvrez **Paramètres**, touchez **Appareils**, puis **Associer à un autre appareil**.
+
+1. Sur l’écran **Associer cet appareil**, touchez **Commencer l’association** s’il apparaît. Depuis la liste des discussions, l’association démarre immédiatement.
+2. Ouvrez White Noise sur votre autre appareil. Il doit être en ligne. La demande y apparaît et expire au bout de 10 minutes.
+3. Vérifiez que les deux appareils affichent les mêmes sept emojis, dans le même ordre. Ne touchez **Ils correspondent** que si c’est le cas.
+4. Confirmez sur votre autre appareil. Gardez White Noise ouvert sur les deux appareils pendant qu’il ajoute celui-ci.
+5. Lorsque **Appareil associé** apparaît, vous pouvez saisir un nom sous **Nommer cet iPhone** et toucher **Enregistrer le nom**. Touchez **Terminé**.
+
+Si les emojis ne correspondent pas, touchez **Ils ne correspondent pas**. Les appareils ne sont pas associés. Si vous ne vous attendiez pas à des emojis différents, quelqu’un d’autre a peut-être votre clé privée. Le même avertissement apparaît lorsque les appareils ne peuvent pas se vérifier mutuellement.
+
+Si l’association s’interrompt, l’écran en explique la raison, par exemple lorsqu’elle a pris trop de temps ou que l’autre appareil doit être mis à jour. Touchez **Réessayer** avec les deux appareils ouverts, ou **Fermer**.
+
+Les discussions prêtes apparaissent à mesure que votre autre appareil ajoute celui-ci. Les discussions plus anciennes restent sur votre autre appareil jusqu’à ce que tout le monde ait mis à jour White Noise, puis s’activent automatiquement. Touchez **Pourquoi mes discussions ne sont-elles pas ici ?** sur une liste de discussions vide, ou **Plus d’infos** sur la bannière **Des discussions anciennes manquent ?**, pour en savoir plus.
+
+Si vous préférez ne pas associer cet appareil, vous pouvez repartir de zéro. White Noise cesse alors de vous interroger sur vos connexions précédentes, et seules les discussions auxquelles vous êtes invité à partir de maintenant apparaissent ici. Vous pouvez toujours associer cet appareil plus tard. Ouvrez **Paramètres** → **Appareils**, touchez **Non, repartir de zéro** sous **Connexions à examiner**, puis confirmez.
+
+Sur iPad, les mêmes étapes utilisent **Associer cet iPad**. Pour approuver une association sur votre autre appareil, retirer un appareil ou examiner les connexions, voir [Appareils](/docs/settings/ios#devices).
 
 ## Récupérer une configuration inachevée
 

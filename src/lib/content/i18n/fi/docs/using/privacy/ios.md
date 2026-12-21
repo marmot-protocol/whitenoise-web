@@ -8,7 +8,30 @@ Suurin osa näistä asetuksista on Asetuksissa kohdassa **Yksityisyys ja suojaus
 - **Vaadi Face ID**, **Vaadi Touch ID**, **Vaadi Optic ID** tai **Vaadi pääsykoodi** lukitsee White Noisen, kun poistut siitä. Kytkimen nimi kertoo iPhonesi käyttämän tavan, ja iPhonen pääsykoodi on varavaihtoehto. Aseta ensin iPhonen pääsykoodi, tai muuten kytkin ei ole käytettävissä.
 - **Automaattinen lukitus** tulee näkyviin, kun lukitus on päällä, ja määrittää, milloin White Noise lukittuu. Käytettävissä olevat viiveet löytyvät sivulta [iOS:n asetukset](/docs/settings/ios#privacy--security).
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Yksityisyys ja suojaus, jossa Piilota arkaluonteinen sisältö ja Vaadi Face ID ovat pois päältä, sekä diagnostiikka ja Tyhjennä sovelluksen tiedot." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Tässä esimerkissä Piilota arkaluonteinen sisältö ja sovelluksen lukitus eivät ole käytössä. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Yksityisyys ja suojaus, jossa Piilota arkaluonteinen sisältö ja Vaadi Face ID ovat pois päältä, sekä diagnostiikka ja Tyhjennä sovelluksen tiedot." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), ennen kuin Media & External Content lisättiin. Tässä esimerkissä Piilota arkaluonteinen sisältö ja sovelluksen lukitus eivät ole käytössä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+## Media ja ulkoinen sisältö
+
+Kuvan, linkin esikatselun tai GIFin lataaminen jonkun toisen palvelimelta voi paljastaa IP-osoitteesi kyseiselle palvelimelle. Valitse kohdassa **Yksityisyys ja suojaus > Media & External Content** (media ja ulkoinen sisältö), kuka voi käynnistää automaattisen latauksen:
+
+| Rivi | Mitä se säätää |
+|---|---|
+| Chat Avatars | Profiilikuvat sekä se, milloin profiili- ja ryhmäkuvat näkyvät ilman napautusta. Estetyt profiilit ja hyväksymättömät kutsut pysyvät piilossa. |
+| Chat Attachments | Keneltä kuvat, äänet, videot ja tiedostot noudattavat **Data & Storage** -kohdan Automaattinen lataus -asetuksia. |
+| Link Previews | Keneltä linkkien esikatselut latautuvat keskusteluissa automaattisesti. Esikatselu jakaa IP-osoitteesi linkitetylle verkkosivustolle ja kuvapalvelimelle. |
+| Remote GIFs | Keneltä GIFit latautuvat automaattisesti. GIFin lataaminen jakaa IP-osoitteesi ja pyydetyn GIFin GIPHYlle. |
+
+Jokaisessa rivissä on vaihtoehdot **Pois** (lataa napauttamalla), **Contacts** (yhteystiedot: seuraamasi ihmiset ja hyväksytyt kahdenkeskiset keskustelut) ja **Accepted Chats** (hyväksytyt keskustelut: yhteystiedot sekä kaikki hyväksytyt keskustelut ja ryhmät). Odottavat kutsut odottavat aina napautusta. Muutos tulee voimaan heti. **Reset to Defaults** (palauta oletukset) tulee näkyviin, kun muutat jotakin riviä, ja se palauttaa kaikki neljä. Jos olit kytkenyt vanhemman linkkien esikatselu- tai etä-GIF-asetuksen päälle tai pois, valintasi siirtyy muodossa **Accepted Chats** tai **Pois**.
+
+## Lukitustila
+
+Kun iOS:n lukitustila on päällä, White Noise asettaa kaikkien neljän rivin oletukseksi **Pois** ja näyttää niiden yläpuolella Lockdown Mode Is On -ilmoituksen (lukitustila on päällä). Rivit, joita et ole muuttanut, lataavat silloin kuvat, liitteet, linkkien esikatselut ja GIFit vain, kun napautat niitä. Ilman lukitustilaa oletus on **Accepted Chats**.
+
+Itse asettamasi rivi säilyttää valintasi riippumatta siitä, onko lukitustila päällä vai ei, joten lukitustilan käyttöönotto ei kumoa aiemmin tekemääsi valintaa. Kun lukitustila on päällä, palautuspainikkeessa lukee **Reset to Lockdown Mode Defaults** (palauta lukitustilan oletukset). Myös **Data & Storage** kertoo, että automaattiset lataukset ovat oletuksena pois päältä, kun lukitustila on päällä.
+
+## Yhdistetyt laitteet
+
+Jokainen profiiliisi yhdistetty laite voi lukea ja lähettää viestejä nimissäsi. Hyväksy yhdistäminen vain, jos aloitit sen itse ja uusi laite on mukanasi. White Noise ei koskaan ota sinuun yhteyttä pyytääkseen yhdistämään laitteen tai vertaamaan emojeja. Jos **Jollakulla muulla voi olla yksityinen avaimesi** näkyy keskustelulistalla tai kohdassa **Asetukset > Laitteet**, tarkista siellä **Tarkistettavat kirjautumiset**. Katso [Laitteet](/docs/settings/ios#devices).
 
 ## Diagnostiikka
 
@@ -16,7 +39,7 @@ Avaa **Diagnostiikka ja parannukset** valitaksesi, mitä jaat, määrittääkses
 
 ## Estetyt käyttäjät
 
-Estäminen piilottaa henkilön viestit ja estää sinua lähettämästä hänelle suorissa keskusteluissa. Aiempi historia säilyy.
+Estäminen piilottaa henkilön viestit ja estää sinua lähettämästä hänelle suorissa keskusteluissa. Aiempi historia säilyy. **Estetyt käyttäjät** näyttää vain nimikirjaimet, joten sen avaaminen ei lataa estettyjen henkilöiden profiilikuvia.
 
 1. Avaa **Estetyt käyttäjät** kohdasta **Yksityisyys ja suojaus**.
 2. Pyyhkäise henkilön riviä ja napauta **Poista esto**.
@@ -27,7 +50,7 @@ Odotettu tulos: henkilön viestit näkyvät taas ja voit lähettää hänelle.
 ## Ilmoitukset ja linkkien esikatselut
 
 - **Ilmoitukset**-kohdassa **Push-ilmoitukset** käyttää yleistä herätesignaalia uusien viestien tarkistamiseen. Viestien tiedot pysyvät tällä iPhonella. Jos käytössä on vain **Paikalliset ilmoitukset**, viestit saattavat saapua vasta, kun White Noise on aktiivinen.
-- **Ulkoasu**-kohdassa linkkien esikatselut näyttävät linkin otsikon ja kuvan. Esikatselun lataaminen paljastaa IP-osoitteesi linkitetylle verkkosivustolle ja sivustolle, joka isännöi sen kuvaa.
+- Linkkien esikatselut näyttävät linkin otsikon ja kuvan. Esikatselun lataaminen paljastaa IP-osoitteesi linkitetylle verkkosivustolle ja sivustolle, joka isännöi sen kuvaa. Valitse kohdassa **Yksityisyys ja suojaus > Media & External Content**, keneltä esikatselut latautuvat; katso [Media ja ulkoinen sisältö](#media-and-external-content).
 
 ## Profiilisi on julkinen
 

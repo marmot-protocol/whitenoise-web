@@ -1,6 +1,6 @@
 # Mensajes
 
-Inicia chats y envía texto, emoji personalizados, stickers, mensajes de voz y encuestas.
+Inicia chats y envía texto, emoji personalizados, stickers, mensajes de voz, perfiles y encuestas.
 
 ## Iniciar un chat
 
@@ -14,19 +14,23 @@ Un chat nuevo muestra **Envía el primer mensaje para comenzar.** En un grupo qu
 
 Toca el campo de mensaje para escribir y luego toca **Enviar**. Intro añade una nueva línea. Para responder, elige **Responder** en las acciones del mensaje; aparece una vista previa de la respuesta sobre el campo de mensaje, y **Cancelar respuesta** la quita. Para fotos, video, GIF y archivos, consulta [Contenido multimedia y descargas](/docs/using/media/ios).
 
+Si el texto es demasiado largo para enviarlo, el campo de mensaje indica cuántos caracteres debes quitar, por ejemplo **12 characters over** (12 caracteres de más). Acorta el mensaje y envíalo.
+
+Los mensajes pueden incluir formato Markdown. Un bloque de código en un mensaje tiene un botón **Copiar** que copia su código.
+
 ### Mantener pulsado para dictar
 
 En **iOS 26 o posterior**, puedes convertir tu voz en un mensaje de texto sin abrir el teclado. Esto es distinto de enviar una grabación de tu voz.
 
 > **Al soltar se envía:** al soltar se envía el texto reconocido, incluido cualquier texto, adjunto o respuesta que ya esté en el campo de mensaje. Si quieres revisarlo antes de enviarlo, toca el campo para escribir. Desliza hacia la izquierda mientras mantienes pulsado para cancelar.
 
-1. Con el teclado oculto, mantén pulsado el campo con la etiqueta **Toca para escribir, mantén para dictar**. Permite el acceso al micrófono si se te pide.
-2. Habla mientras mantienes pulsado. Desliza hacia arriba para bloquear el dictado si quieres seguir escuchando sin mantener pulsada la pantalla.
+1. Con el teclado oculto, mantén pulsado el campo con la etiqueta **Toca para escribir, mantén para dictar** y permite el acceso al micrófono si se te pide.
+2. Habla mientras mantienes pulsado el campo. Para seguir escuchando sin mantener pulsada la pantalla, desliza hacia arriba para bloquear el dictado.
 3. Suelta para enviar o, tras bloquear, toca **Enviar**. **Cancelar dictado** descarta el dictado. Cada pulsación prolongada escucha hasta dos minutos.
 
 <figure><a href="/docs/ios/composer.svg"><img src="/docs/ios/composer.svg" alt="Campo de mensaje de iOS con el signo más, Toca para escribir, mantén para dictar y la forma de onda del mensaje de voz." loading="lazy" width="1206" height="220" /></a><figcaption class="type-small">Toca el campo de mensaje para escribir, o mantenlo pulsado con el teclado oculto para dictar. Al soltar un dictado completado, se envía. Esta imagen muestra el control en reposo, no una transcripción. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-Si el reconocimiento se detiene antes de tiempo, estás editando un mensaje o el campo de mensaje cambia durante la pulsación, el texto reconocido permanece en el borrador para que lo revises y lo envíes o lo guardes tú. **El dictado se detuvo antes de tiempo** te pide que revises el mensaje antes de enviarlo.
+El texto reconocido espera en el borrador cuando el reconocimiento se detiene antes de tiempo, cuando estás editando un mensaje o cuando el campo de mensaje cambia durante la pulsación. Revísalo y luego envíalo o guárdalo tú. **El dictado se detuvo antes de tiempo** te pide que revises el mensaje antes de enviarlo. Si los adjuntos del borrador aún se están preparando cuando sueltas, aparece **Mensaje aún no enviado**; envía el mensaje cuando terminen.
 
 En **Configuración > Apariencia > Dictado**, **Mantener para dictar** está activado de forma predeterminada. **Modelo de voz** muestra si el modelo está listo; usa **Descargar modelo de voz** si se ofrece. Es posible que iOS tenga que descargar primero un modelo de Apple. Espera a que termine y vuelve a intentarlo. No todos los idiomas son compatibles; la función no se ofrece en versiones anteriores de iOS.
 
@@ -50,29 +54,45 @@ El selector incluye emoji integrados, conjuntos de emoji instalados y emoji pers
 
 Abre **Conjuntos de emojis** junto al campo de búsqueda del selector. Explora **Descubrir**, busca un conjunto o pega el `npub` de un autor. **Añadir con enlace** acepta el `naddr` o la dirección de un conjunto de emoji; toca **Abrir enlace**. **De tu lista de emojis** muestra sugerencias cuando las hay.
 
-Abre un conjunto y toca **Instalar**. Sus emoji quedan disponibles en el selector después de la instalación. Puedes **Cancelar** una instalación, **Actualizar** un conjunto cuando se ofrezca una actualización, o **Eliminar** el conjunto. Si una vista previa de imagen falla, toca **Reintentar**.
+Abre un conjunto y toca **Instalar**. Sus emoji quedan disponibles en el selector después de la instalación. Puedes **Cancelar** una instalación y **Eliminar** un conjunto. **Actualizar** aparece cuando hay una versión más reciente del conjunto. Si una vista previa de imagen falla, toca **Reintentar**.
 
 ## Stickers
 
-Toca **+**, luego **Stickers**, y elige un paquete instalado. **Al tocar un sticker se envía de inmediato**, en lugar de añadirse a un borrador. Los stickers no se ofrecen mientras editas un mensaje.
+Toca **+** y luego **Stickers**. Elige un paquete instalado. **Al tocar un sticker se envía de inmediato**; no espera en tu borrador. Los stickers no se ofrecen mientras editas un mensaje.
 
-Los paquetes predeterminados pueden llegar tras la primera sincronización con los relés de White Noise. Si el selector muestra **No hay stickers**, toca **Explorar paquetes de stickers**; de lo contrario, usa **Paquetes de stickers** en la barra de herramientas del selector. Explora **Descubrir**, busca, o usa **Añadir con enlace > Abrir enlace** con un enlace de paquete de stickers de Sonar o un `naddr`. Abre un paquete y toca **Añadir**. Desliza un paquete instalado para eliminarlo, o usa **Eliminar** en sus detalles.
+Los paquetes predeterminados pueden llegar tras la primera sincronización con los relés de White Noise. Si el selector muestra **No hay stickers**, toca **Explorar paquetes de stickers**; de lo contrario, usa **Paquetes de stickers** en la barra de herramientas del selector. Explora **Descubrir** o busca un paquete. Para añadir uno desde un enlace, usa **Añadir con enlace > Abrir enlace** con un enlace de paquete de stickers de Sonar o un `naddr`. Abre un paquete y toca **Añadir**. Desliza un paquete instalado para eliminarlo, o usa **Eliminar** en sus detalles.
 
 > Los stickers se cargan desde los servidores que eligió el autor de cada paquete. Esos servidores pueden ver tu dirección IP. Explorar nombres y recuentos no carga imágenes, pero abrir la vista previa de un paquete o cargar un sticker sí.
 
 <figure><a href="/docs/ios/stickers.svg"><img src="/docs/ios/stickers.svg" alt="Selector de stickers de iOS con el paquete Marmot, Cancelar, el botón de añadir paquete y el aviso de privacidad del servidor de imágenes." loading="lazy" width="1206" height="1350" /></a><figcaption class="type-small">El paquete de stickers Marmot instalado. Al tocar un sticker se envía de inmediato; el signo más abre Paquetes de stickers. No se envió ningún sticker en esta captura. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-Los stickers recibidos pueden mostrar **Toca para cargar el sticker** o **Toca para reintentar**. La carga automática depende de que el paquete esté instalado y de tus ajustes de descarga automática de fotos; consulta [Contenido multimedia y descargas](/docs/using/media/ios#data-usage-settings).
+Los stickers recibidos pueden mostrar **Toca para cargar el sticker** o **Toca para reintentar**. La carga automática depende de que el paquete esté instalado y de tus ajustes de descarga automática de fotos y de adjuntos del chat; consulta [Contenido multimedia y descargas](/docs/using/media/ios#data-usage-settings).
+
+## Compartir un perfil
+
+Toca **+** y luego **User** (usuario). Elige a alguien en **Personas**, o busca con **Name, npub, or NIP-05** (nombre, npub o NIP-05). **Al seleccionar a una persona, su tarjeta de perfil se envía de inmediato.** La tarjeta contiene el nombre de su perfil público y su `npub`; los apodos que hayas puesto en privado no se incluyen. Toca una tarjeta de perfil en un chat para abrir ese perfil.
+
+Una tarjeta de contacto (vCard) que alguien envía muestra el nombre y los datos del contacto en el mensaje. Tócala para ver los números de teléfono y las direcciones de correo que contiene. Para compartir un contacto de tu teléfono, toca **+**, luego **Contacto**, y elige el contacto. Su tarjeta se añade a tu borrador hasta que la envíes.
 
 ## Grabar un mensaje de voz
 
 > **Al soltar se envía:** un mensaje de voz envía audio grabado, no texto dictado. Al soltar se envía la grabación junto con todo lo que ya esté en el campo de mensaje.
 
 1. Mantén pulsado **Mensaje de voz**, el botón con la forma de onda a la derecha del campo de mensaje. La grabación empieza tras una pulsación corta; un toque rápido no inicia la grabación.
-2. Suelta para enviar. Para una grabación más larga, desliza hacia arriba para bloquearla y luego toca **Enviar**, la flecha hacia arriba.
+2. Suelta para enviar. Para una grabación más larga, desliza hacia arriba para bloquearla. Toca **Enviar**, la flecha hacia arriba, para enviarla. Para escucharla primero, toca **Detener**; la grabación pasa a tu borrador.
 3. Desliza hacia la izquierda para cancelar mientras mantienes pulsado, o toca **Cancelar grabación** después de bloquearla.
 
-Si estás editando o el campo de mensaje cambia durante la grabación, la grabación permanece en el borrador. Revísala antes de enviarla, o toca **Quitar archivo adjunto** para descartarla.
+Una grabación puede durar hasta 10 minutos. Al llegar a ese límite, la grabación se detiene y espera en el borrador. Si estás editando o el campo de mensaje cambia durante la grabación, la grabación también permanece en el borrador. Escúchala y luego envíala, o toca **Quitar archivo adjunto** para descartarla.
+
+### Escuchar mensajes de voz
+
+Toca un mensaje de voz para reproducirlo. Cuando termina, también se reproduce el siguiente mensaje de voz que esté justo debajo, si esa grabación ya se descargó o tus ajustes de descarga lo permiten. La reproducción se detiene en el primer mensaje que no sea un mensaje de voz.
+
+En **iOS 26 o posterior**, puedes convertir en texto un mensaje de voz que te haya enviado alguien. Mantenlo pulsado y elige **Transcribir**. La transcripción aparece debajo de la grabación, marcada como **Transcripción**. Usa **Ocultar transcripción**, **Mostrar transcripción** o **Copiar transcripción** desde las mismas acciones.
+
+- La transcripción se hace en este dispositivo y necesita que ya esté instalado un modelo de voz para el idioma de la grabación. Si no lo hay, la app muestra **No hay ningún modelo de reconocimiento de voz disponible en el dispositivo para este idioma.**
+- Descarga primero la grabación. **Descarga la grabación antes de transcribirla.** significa que todavía no está en este dispositivo.
+- Las transcripciones no se envían ni se guardan. Se borran cuando sales del chat o cuando White Noise pasa a segundo plano.
 
 ## Acciones del mensaje
 
@@ -83,20 +103,36 @@ Mantén pulsado un mensaje para abrir sus acciones. La lista depende del mensaje
 - **Editar**: cambia el texto y toca **Guardar**; después, el mensaje conserva un **Historial de edición** con las versiones **Original** y **Actual**.
 - **Reenviar**: elige un chat al que enviar una copia, y toca **Reintentar** si los chats no se cargan.
 - **Información del mensaje**: muestra **Estado**, **Enviado**, **Recibido** y **Caduca**, junto con las **Reacciones** del mensaje.
+- **Leer en voz alta**: en un mensaje de texto que te haya enviado alguien, el dispositivo lo lee en voz alta. **Detener lectura** lo detiene.
+- **Transcribir**: en un mensaje de voz que te haya enviado alguien, lo convierte en texto en este dispositivo. Consulta [Escuchar mensajes de voz](#listen-to-voice-messages).
 
 Con varios mensajes seleccionados, están disponibles **Eliminar mensajes seleccionados** y **Copiar mensajes seleccionados**, y **Reenviar mensajes seleccionados** los envía a otro chat.
 
 Tocar un enlace de un mensaje abre una hoja de opciones, así que comprueba adónde lleva el enlace antes de abrirlo; **Cancelar** cierra la hoja.
 
+## Reacciones
+
+Toca dos veces un mensaje para reaccionar con tu reacción predeterminada, 👍 salvo que la cambies. Vuelve a tocar dos veces para quitarla. Si también has añadido otras reacciones a ese mensaje, el segundo doble toque abre los detalles de las reacciones. Para elegir otro emoji predeterminado, abre **Configuración > Apariencia > Reacción al tocar dos veces**; consulta [Configuración](/docs/settings/ios).
+
+Las reacciones aparecen como pequeñas píldoras debajo del mensaje. Toca una píldora para ver quién reaccionó. Mantén pulsada una píldora para abrir el selector de reacciones. En los detalles de las reacciones, **Eliminar todas mis reacciones** quita todas las reacciones que añadiste a ese mensaje.
+
+## Mensajes no leídos y menciones
+
+Cuando un chat tiene mensajes no leídos que te mencionan, aparece un botón **@** con el número de menciones encima del botón para desplazarte al final. Tócalo para saltar a la mención no leída más antigua; vuelve a tocarlo para ir a la siguiente.
+
+Para volver a un chat más tarde, deslízalo en la lista de chats y toca **Marcar como no leído**. El chat sigue marcado hasta que lo abras.
+
 ## Crear una encuesta
 
 > **Antes de enviar o votar:** los votos no son anónimos, y todos los miembros del grupo pueden ver quién votó por cada opción.
 
-1. Abre **Nueva encuesta** desde el campo de mensaje para iniciar una encuesta en este chat.
+1. Toca **+** junto al campo de mensaje y luego **Encuesta**. Se abre la pantalla **Nueva encuesta**.
 2. Escribe una **Pregunta** y luego toca **Añadir opción** una vez por cada alternativa que quieras ofrecer.
 3. Ajusta **Permitir varias respuestas** y **Termina** según la encuesta, y luego toca **Enviar**.
 
-**Votos** enumera quién eligió cada opción. Muestra **Aún no hay votos** hasta que alguien vota, y **Encuesta no disponible** si la encuesta se eliminó.
+**Termina** ofrece **Nunca**, **1 hora**, **1 día**, **1 semana** y **Tiempo personalizado**. Con **Tiempo personalizado**, introduce una **Duración** y elige una unidad; una encuesta puede durar de 1 segundo a 30 días.
+
+Debajo de una encuesta, el pie muestra el número de votos, **Elige una** o **Elige una o más**, y cuándo termina la encuesta. Una encuesta cerrada muestra **Encuesta cerrada**. **Votos** enumera quién eligió cada opción. Muestra **Aún no hay votos** hasta que alguien vota, y **Encuesta no disponible** si la encuesta se eliminó.
 
 ## Denunciar un mensaje
 
@@ -114,9 +150,25 @@ Los administradores del grupo revisan las denuncias del grupo en [Moderación](/
 
 El aviso de eliminación pregunta si quieres quitar el mensaje solo de este dispositivo o para todos. Algunos mensajes solo se pueden quitar de este dispositivo, mientras que los administradores del grupo pueden quitar un mensaje para todos.
 
+## Chatear con un agente
+
+Un agente de IA puede unirse a un chat cuando configures uno; consulta [Agentes de IA](/docs/settings/ios#ai-agents). Escríbele como a cualquier otro miembro del chat. Sus pasos, planes y resultados aparecen como elementos en el chat.
+
+- **Comandos con barra:** escribe `/` en el campo de mensaje para ver los comandos del agente y toca uno para insertarlo.
+- **Controles del agente:** cuando el agente inicia una sesión, toca el botón de controles deslizantes de la esquina superior derecha del chat para abrir **Sesión del agente**. Enumera la **Configuración** y los **Comandos con barra** del agente. **Nueva sesión** empieza de nuevo. En **Permisos**, **Quién puede consultar** y **Quién puede aprobar** definen qué miembros pueden darle trabajo al agente y aprobar sus acciones. Solo el **Propietario** de la sesión puede cambiarlos.
+- **Barra de actividad:** mientras el agente trabaja, una barra encima del campo de mensaje muestra su estado. Toca **Detener** para terminar el turno actual.
+- **Aprobaciones y preguntas:** un elemento marcado como **Requiere tu atención** espera tu respuesta. Toca una de las opciones que ofrece, o escribe en **Escribe tu respuesta…** y toca **Enviar respuesta**. Una pregunta secreta muestra **Escribe una respuesta secreta…** en un chat en el que solo participan tú y el agente. La respuesta no se muestra en el chat. En un grupo, la app muestra en su lugar **Respóndelo en la terminal**.
+- **Subagentes:** cuando el agente pasa trabajo a un subagente, toca **Abrir hilo** para seguir sus pasos. Los mensajes que envías desde un hilo van al chat principal. Toca **Volver al chat principal** para regresar.
+
+## Usar White Noise en iPad
+
+En iPad, la lista de chats permanece junto al chat abierto. **Selecciona un chat** aparece hasta que eliges uno. Con un teclado físico, Comando-N inicia un mensaje nuevo, Comando-F busca en los chats, Opción-Flecha arriba y Opción-Flecha abajo pasan al chat anterior o siguiente, y Comando-W cierra el chat.
+
 ## Cuando algo sale mal
 
 - **No entregado. Toca para ver opciones.**: toca el mensaje y luego **Reintentar**; **Eliminar** descarta el mensaje no enviado.
+- **No se puede usar ninguno de los relays de este chat, así que no se envió nada.**: vuelve a intentarlo más tarde. Tu mensaje no se envió a nadie.
+- **Este chat se actualizó a cifrado resistente a la computación cuántica. Los mensajes nuevos están desactivados aquí.**: es la copia antigua de un chat actualizado. Continúa en el chat actualizado. Consulta [Cifrado resistente a la computación cuántica](/docs/using/groups/ios#quantum-safe-encryption).
 - Conflicto de borrador: el borrador guardado cambió mientras escribías, y tu texto se conserva. Elige **Conservar mi borrador**, o toca **Usar borrador guardado** para reemplazar tu texto.
 - **Has bloqueado a este usuario. Desbloquéalo para enviar mensajes.**: toca **Desbloquear**, o toca **Ver perfil**.
 - **No se pudo cargar la conversación**: toca **Reintentar**.

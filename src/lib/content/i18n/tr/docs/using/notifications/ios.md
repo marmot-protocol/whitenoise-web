@@ -30,7 +30,9 @@ White Noise arka plandayken uyarı almak için iki anahtarı da açın. **Native
 
 ## Kilit Ekranı önizlemeleri
 
-**Bu Cihazdaki Tüm Profiller** altında **Bildirim önizlemesi** her profil için geçerlidir. **Gönderen ve mesaj**, **Yalnızca gönderen** veya **Genel**'i seçin; örnek satır her modun neyi gösterdiğini belirtir. Başkaları telefonunuzu görebiliyorsa daha az ayrıntılı bir önizleme seçin.
+**Bu Cihazdaki Tüm Profiller** altında **Bildirim önizlemesi** her profil için geçerlidir. **Gönderen ve mesaj**, **Yalnızca gönderen** veya **Genel**'i seçin; örnek satır her modun neyi gösterdiğini belirtir. Başkaları telefonunuzu görebiliyorsa daha az ayrıntılı bir önizleme seçin. Önizlemede birinden bahsedildiğinde adı, adı bilinmiyorsa kısa npub değeri görünür.
+
+Bu iPhone’un bir profille bağlantısı kaldırıldığında White Noise, o profilin bildirimlerini iPhone’dan kaldırır. Diğer profillerinizin bildirimleri kalır.
 
 Önizleme ve bahsetme seçenekleri, **Yerel bildirimler** açılana ve iOS bildirimlerine izin verilene kadar kullanılamaz kalır.
 

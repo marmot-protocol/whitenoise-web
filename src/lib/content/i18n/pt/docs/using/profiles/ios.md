@@ -29,8 +29,7 @@ Um indicador de progresso aparece enquanto o White Noise prepara a foto do perfi
 Abra **Configurações**. A linha de gerenciamento de perfis abaixo do cartão de perfil depende de quantos outros perfis estão conectados neste dispositivo:
 
 - Com apenas o seu perfil atual, a linha diz **Adicionar perfil**. Toque nela para adicionar outro perfil.
-- Com exatamente mais um perfil conectado, a linha mostra a foto e o nome desse perfil. Toque nela para abrir **Trocar de perfil**, onde você pode passar para o outro perfil ou adicionar um novo.
-- Com vários outros perfis, a linha diz **Trocar de perfil**. Toque nela e depois escolha um perfil conectado ou toque em **Adicionar perfil**.
+- Com um ou mais outros perfis, a linha mostra as fotos deles e diz **Trocar de perfil**. Toque nela e depois escolha um perfil conectado ou toque em **Adicionar perfil**.
 
 ## Sair
 
@@ -39,7 +38,7 @@ Abra **Configurações**. A linha de gerenciamento de perfis abaixo do cartão d
 
 Resultado esperado: você sai da conta, e este perfil e as conversas dele permanecem neste dispositivo. Se outros perfis estiverem conectados, escolha um para continuar ou toque em **Adicionar perfil**. Quando você abrir **Entrar** na tela de boas-vindas mais tarde, este perfil aparece em **Pronto para iniciar sessão**. O botão **Entrar** dele ainda exige a chave privada do perfil. Toque em **Iniciar sessão com outra conta** para usar uma chave diferente.
 
-Para apagar também as conversas, a mídia e a chave secreta deste perfil neste dispositivo, ative **Apagar dados locais**, digite o nome do perfil em **Nome do perfil** e toque em **Terminar sessão e eliminar dados**. Você sai dos seus grupos e precisa de novos convites para voltar. Sair das conversas pode levar até um minuto, então mantenha o White Noise aberto até terminar. Se parte dos dados não puder ser removida, **Detalhes da limpeza** lista o que foi removido e o que pode restar.
+Para apagar também as conversas, a mídia e a chave secreta deste perfil neste dispositivo, ative **Apagar dados locais**, digite o nome do perfil em **Nome do perfil** e toque em **Terminar sessão e eliminar dados**. Sem outros dispositivos vinculados, você sai dos seus grupos e precisa de novos convites para voltar. Se este perfil tiver outros dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai apenas das demais conversas. Sair das conversas pode levar até um minuto, ou cerca de 30 segundos com dispositivos vinculados, então mantenha o White Noise aberto até terminar. Se parte dos dados não puder ser removida, **Detalhes da limpeza** lista o que foi removido e o que pode restar.
 
 ## Excluir um perfil
 
@@ -49,7 +48,7 @@ Para apagar também as conversas, a mídia e a chave secreta deste perfil neste 
 2. Abra **Configurações** e toque em **Eliminar perfil**.
 3. Leia o resumo do que será excluído.
 4. Em **Nome do perfil**, digite o nome do perfil exatamente como aparece.
-5. Toque em **Eliminar perfil** e mantenha o White Noise aberto. Sair das conversas pode levar até um minuto.
+5. Toque em **Eliminar perfil** e mantenha o White Noise aberto. Sair das conversas pode levar até um minuto, ou cerca de 30 segundos quando seus outros dispositivos vinculados terminam de remover este.
 
 Resultado esperado: o perfil some deste dispositivo. Se a limpeza estiver incompleta, **Detalhes da limpeza** mostra o que pode restar.
 

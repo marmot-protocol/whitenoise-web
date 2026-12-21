@@ -19,7 +19,11 @@ Risultato atteso: il nuovo gruppo compare tra le tue chat. Toccalo per aprirlo. 
 
 ## Aprire le info del gruppo
 
-Apri la conversazione e tocca la sua intestazione. **Info gruppo** mostra **Gruppo · N membri** e azioni rapide per **Informazioni**, **Silenzia**, **Effimeri** e **Cerca**. Chi non è admin vede **Solo gli amministratori possono aggiungere o gestire i membri.**
+Apri la conversazione e tocca la sua intestazione. **Info gruppo** mostra **Gruppo · N membri** e azioni rapide per **Silenzia**, **Effimeri** e **Cerca**. Sotto ci sono lo [stato della cifratura](#quantum-safe-encryption) della chat e lo stato dei suoi [dispositivi collegati](#linked-devices-in-a-chat). Chi non è admin vede **Solo gli amministratori possono aggiungere o gestire i membri.**
+
+**Media condivisi** mostra un'anteprima delle foto e dei video recenti; tocca **Vedi media condivisi** per vedere tutto. Se la chat non ha foto o video, la riga può mostrare invece un conteggio come **3 files**, **2 links** o **4 voice messages** (file, link, messaggi vocali). La sezione è nascosta quando non è stato condiviso nulla.
+
+Con **Strumenti di sviluppo** attivo, Info gruppo offre anche **Strumenti di sviluppo della chat**. Il suo **Copia elenco membri** copia negli appunti, in formato CSV, l'npub, i nomi e lo stato di amministratore di ogni membro.
 
 ## Modificare i dettagli del gruppo
 
@@ -35,13 +39,15 @@ Per cambiare l'immagine, tocca la foto del gruppo. Se un aggiornamento non riesc
 
 > I membri rimossi perdono l'accesso ai nuovi messaggi. La rimozione non può cancellare i messaggi che hanno già ricevuto.
 
-- **Aggiungere:** tocca **Aggiungi persone**, poi tocca **Invita** dopo aver selezionato le persone.
+> Gli admin invitati possono gestire i membri, modificare le info del gruppo e cambiare le impostazioni del gruppo.
+
+- **Aggiungere:** tocca **Aggiungi persone**, seleziona le persone, poi tocca **Avanti**. In **Verifica invito**, imposta il **Ruolo** di ogni persona su **Membro** o **Amministratore**, poi tocca **Invita**. Scorri una persona e tocca **Rimuovi** per toglierla dall'elenco.
 - **Rimuovere:** apri le azioni di un membro e scegli **Rimuovi**.
 - **Cambiare i ruoli:** nelle stesse azioni, scegli **Rendi amministratore** o **Rimuovi amministratore**.
 - **Dimettersi:** tocca **Dimettiti dalla carica di amministratore**. Se sei l'unico admin, rendi prima admin qualcun altro.
-- **Da un profilo:** sotto **Gruppi in comune**, tocca **Aggiungi a un gruppo**. Vedrai i gruppi che amministri e a cui la persona non partecipa ancora.
+- **Da un profilo:** sotto **Gruppi in comune**, tocca **Aggiungi al gruppo**. Vedrai i gruppi che amministri e a cui la persona non partecipa ancora. Scegli un gruppo, scegli un **Ruolo**, poi tocca **Invita**.
 
-Gli admin sono indicati con **Amministratore** e compaiono per primi. Se un'azione non riesce, controlla la connessione e riprovala.
+Gli admin sono indicati con **Amministratore** e compaiono per primi. Se un'azione non riesce, controlla la connessione e riprovala. Quando avvii una seconda chat con qualcuno tramite **Inizia una nuova conversazione**, siete entrambi admin di quella chat.
 
 Se la chat si sta ancora sincronizzando, o l'ultima modifica del gruppo non è arrivata a tutti i suoi relay, White Noise ti avvisa prima che tu modifichi il gruppo o inviti delle persone. L'avviso dice **Questa chat potrebbe non essere aggiornata** oppure **Ultima modifica del gruppo non consegnata**. Tocca **Attendi** e riprova più tardi. Se tocchi **Continua comunque**, la modifica può dividere il gruppo, oppure alcuni membri potrebbero non riuscire a seguirlo.
 
@@ -67,11 +73,13 @@ Tocca **Notifiche**. Sotto **Notificami per**, scegli **Tutti i messaggi**, **So
 2. Scegli un'opzione predefinita o **Personalizzato**, poi tocca **Salva**.
 3. Tocca **Imposta timer** per confermare.
 
+Chi non è admin vede il timer attuale in sola lettura, con un lucchetto e **Solo gli amministratori possono modificare questa impostazione.**
+
 ## Lasciare o rimuovere un gruppo
 
 > Dopo l'uscita dal gruppo non ricevi più i nuovi messaggi. La cronologia resta su questo dispositivo finché non la elimini.
 
-- **Lasciare:** in Info gruppo, tocca **Lascia il gruppo**, poi conferma con **Lascia** in **Lasciare questo gruppo?** Se sei l'unico admin, l'uscita è bloccata finché non rendi admin un altro membro; se un'uscita è già bloccata per questo motivo, tocca **Annulla uscita**. Nell'elenco delle chat puoi anche scegliere **Esci dalla chat**. La riga mostra poi **Chat abbandonata**, oppure **Rimosso dalla chat** se qualcuno ti ha rimosso. **Filtro** trova queste chat.
+- **Lasciare:** in Info gruppo, tocca **Lascia il gruppo**, poi conferma con **Lascia** in **Lasciare questo gruppo?** Se sei l'unico admin, l'uscita è bloccata finché non rendi admin un altro membro; se un'uscita è già bloccata per questo motivo, tocca **Annulla uscita**. Se sei l'unico membro rimasto, Info gruppo suggerisce **Termina gruppo** e poi **Elimina copia locale**, oppure **Archivia** quando non puoi terminare il gruppo. Nell'elenco delle chat puoi anche scegliere **Esci dalla chat**. La riga mostra poi **Chat abbandonata**, oppure **Rimosso dalla chat** se qualcuno ti ha rimosso. **Filtro** trova queste chat.
 - **Archiviare:** tocca **Archivia**. Nasconde la chat dall'elenco principale e non avvisa nessuno.
 
 > L'eliminazione rimuove definitivamente la chat e i suoi messaggi da questo dispositivo. Accedere di nuovo non li ripristinerà.
@@ -80,7 +88,52 @@ Tocca **Notifiche**. Sotto **Notificami per**, scegli **Tutti i messaggi**, **So
 
 > Terminare un gruppo rimuove tutti in modo definitivo. Dopo nessuno può inviare messaggi o fare modifiche.
 
-- **Terminare (admin):** tocca **Termina gruppo** e conferma. Durante l'elaborazione compare **Chiusura del gruppo…**, poi **Gruppo terminato**.
+- **Terminare (admin):** tocca **Termina gruppo** e conferma in **Terminare questo gruppo?** Durante l'elaborazione compare **Chiusura del gruppo…**, poi **Gruppo terminato**. La chat mostra **Hai terminato il gruppo**, e gli altri membri vedono che l'hai terminato tu.
+
+**Termina gruppo** resta non disponibile finché alcuni membri usano una versione precedente di White Noise, per esempio con **Membri che devono aggiornare White Noise prima che tu possa terminare questo gruppo: 2**. **In attesa di:** indica i loro nomi. Se compare **Uno dei tuoi dispositivi deve aggiornare White Noise.**, aggiorna prima White Noise sull'altro dispositivo.
+
+## Crittografia quantum-safe
+
+Info gruppo, e Info chat in una chat diretta, mostrano lo stato della cifratura della chat:
+
+- **Quantum-safe**: la chat usa la crittografia quantum-safe, o è stata aggiornata a questa crittografia.
+- **Crittografia standard**: la chat non è ancora stata aggiornata. Si aggiorna automaticamente quando tutti aggiornano White Noise.
+- **Aggiornamento a quantum-safe…**: la chat è in attesa che arrivi la chat aggiornata.
+- **Aggiornata alla crittografia quantum-safe**: questa chat è stata sostituita da una chat aggiornata, oppure la chat aggiornata non è arrivata.
+
+Dopo un aggiornamento, la cronologia mostra **Questa chat è stata aggiornata alla crittografia quantum-safe**. La chat precedente diventa di sola lettura: **Questa chat è stata aggiornata alla crittografia quantum-safe. I nuovi messaggi sono disattivati qui.** Se la chat aggiornata non arriva, la conversazione mostra **Upgraded chat didn’t arrive** (la chat aggiornata non è arrivata) e la cronologia salvata resta di sola lettura. Tocca **Ignora** per nascondere l'avviso.
+
+### Avvisi sulla chiave di sicurezza
+
+Quando la chiave quantum-safe di un contatto manca o è cambiata, la chat e il profilo del contatto mostrano **La chiave quantum-safe di Nome manca** o **Name’s security key changed** (la chiave di sicurezza di Nome è cambiata). Una chiave cambiata può significare che qualcun altro ha la sua chiave, oppure che ha reimpostato il dispositivo. Gli inviti da o verso quel contatto restano in pausa finché non confermi.
+
+> Conferma solo dopo aver verificato con il contatto tramite un altro canale di cui ti fidi.
+
+1. Chiedi al contatto se ha reimpostato il dispositivo o perso la sua chiave.
+2. Tocca **Confirm Without Key** (conferma senza chiave) o **Confirm New Key** (conferma la nuova chiave), poi conferma.
+
+Altrimenti tocca **Ignora** per chiudere l'avviso. Se compare **Couldn’t update key alert** (impossibile aggiornare l'avviso sulla chiave), riprova.
+
+## Dispositivi collegati in una chat
+
+Quando colleghi un altro dispositivo in [Impostazioni > Dispositivi](/docs/settings/ios#devices), può entrare solo nelle chat in cui i dispositivi collegati sono attivati. Info gruppo mostra lo stato di ogni chat sotto **Dispositivi collegati**:
+
+- **Attive**: i membri possono aggiungere i loro altri dispositivi a questa chat.
+- **Attivazione automatica in corso**: le app di tutti sono pronte, e i dispositivi collegati si attiveranno a breve.
+- **In attesa di aggiornamenti dell’app**: alcuni membri devono aggiornare White Noise.
+- **Un dispositivo deve rientrare**: un dispositivo deve lasciare la chat ed essere aggiunto di nuovo.
+- **Limite di dispositivi raggiunto**: un membro ha troppi dispositivi in questa chat. Rimuovere un dispositivo in più permette di attivare i dispositivi collegati.
+- **Dispositivi collegati non disponibili**: questa chat meno recente non può usare i dispositivi collegati. Avvia una nuova chat con contatti che hanno aggiornato l'app per usarvi i tuoi dispositivi collegati.
+
+Se il problema è dalla tua parte, la sezione lo indica, per esempio con **Uno dei tuoi dispositivi deve aggiornare White Noise.** Gli admin vedono anche quali membri stanno bloccando l'attivazione, con un motivo per ciascuno; se sono più di tre, tocca **In attesa di**.
+
+> L'attivazione dei dispositivi collegati non può essere annullata.
+
+Mentre lo stato è **Attivazione automatica in corso**, un admin può toccare **Attiva ora**, poi di nuovo **Attiva ora** in **Attivare i dispositivi collegati ora?** **Dispositivi collegati in sospeso** significa che la modifica è salvata ma non ancora confermata.
+
+Per vedere tutte le chat in cui i tuoi dispositivi collegati non possono ancora entrare, apri **Impostazioni > Dispositivi > Chat non ancora pronte per i dispositivi collegati**. La schermata **Chat non sincronizzate** le raggruppa per motivo, come **Formato chat precedente** o **Limite di 20 dispositivi raggiunto**. Tocca una chat per aprirla. Tocca il pulsante delle informazioni per **Come funzionano le chat multi-dispositivo**.
+
+Quando i messaggi precedenti arrivano dall'altro tuo dispositivo, la conversazione mostra **Stiamo portando i messaggi precedenti dall’altro dispositivo…**, poi un separatore come **I messaggi sopra provengono da un altro dispositivo**.
 
 ## Avanzate: recuperare un gruppo
 

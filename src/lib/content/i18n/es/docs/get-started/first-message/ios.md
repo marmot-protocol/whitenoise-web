@@ -16,6 +16,8 @@ Si ya tienes un chat con esa persona, White Noise te pide que elijas una convers
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Pantalla Nuevo chat con Nuevo grupo, Escanear código QR y un campo de búsqueda de nombre o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Busca por nombre o npub en la parte inferior, o elige Escanear código QR. Este ejemplo no tiene contactos existentes. Selecciona la imagen para ampliarla.</figcaption></figure>
 
+En iPad, la lista de chats y el chat abierto pueden mostrarse uno al lado del otro. Hasta que elijas un chat, el lado derecho muestra **Selecciona un chat**.
+
 ## Envía tu primer mensaje
 
 1. Abre el chat nuevo y busca el aviso que te invita a enviar el primer mensaje.

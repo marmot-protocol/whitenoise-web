@@ -16,6 +16,8 @@ O kişiyle zaten bir sohbetiniz varsa White Noise sizden var olan bir görüşme
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Yeni grup, QR kodu tara ve ad veya npub arama alanı bulunan Yeni sohbet ekranı." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Altta ad veya npub ile arayın ya da QR kodu tara'yı seçin. Bu örnekte kayıtlı kişi yoktur. Büyütmek için görsele dokunun.</figcaption></figure>
 
+iPad’de sohbet listesi ve açık sohbet yan yana durabilir. Bir sohbet seçene kadar sağda **Bir sohbet seçin** görünür.
+
 ## İlk mesajınızı gönderin
 
 1. Yeni sohbeti açın ve ilk mesajı göndermeye davet eden istemi bulun.

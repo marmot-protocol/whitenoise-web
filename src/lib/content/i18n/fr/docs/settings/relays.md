@@ -58,6 +58,8 @@ Pour supprimer un relais, balayez-le vers la gauche et supprimez-le, ou touchez 
 
 **Listes de relais publiées** comporte des lignes dépliables **NIP-65** et **Boîte de réception** avec les relais publiés dans chaque liste et un compteur. Le pied de page indique **Toutes les listes de relais sont publiées.**, ou nomme les listes manquantes et vous demande d’ajouter un relais pour les publier. Si l’écran ne se charge pas, touchez **Réessayer**.
 
+Lors de la connexion, White Noise vérifie les listes de relais de ce profil et peut proposer des modifications avant que vous ne continuiez. Un relais dont la suppression est proposée peut en indiquer la raison : « Ce relais est payant. », « Ce relais demande une connexion que White Noise ne peut pas lui fournir. » ou « Ce relais n’est plus en service. » Lorsque la vérification est incomplète, l’enregistrement de la proposition demande **Enregistrer sans vérification complète ?**. **Enregistrer quand même** publie la modification, et des relais défaillants qu’elle contient pourraient empêcher d’autres personnes de vous trouver ou d’atteindre votre boîte de réception. Si un relais limite la vérification, patientez un instant et réessayez.
+
 ## Clés d’invitation
 
 Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur des relais pour que d’autres personnes puissent vous ajouter à des groupes. Voir [Identité et clés](/docs/settings/identity) et Groupes pour [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) ou [Linux](/docs/using/groups/linux).

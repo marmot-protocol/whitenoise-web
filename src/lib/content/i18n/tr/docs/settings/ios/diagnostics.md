@@ -44,7 +44,7 @@ Dışa aktarmalar, olay ayrıntıları dahil eksiksiz özgün JSONL'yi korur ve 
 
 ## Diğer araçlar
 
-**Geliştirici araçları** açıkken **Sohbet hata ayıklama modu** teknik sohbet ayrıntıları ekler; **Anahtar paketleri** ve **Başlangıç Tanılaması** test için teknik bilgiler gösterir. **Günlük gönderimi**, bu profilin günlük yüklemelerinin durumunu gösterir. Gönderim duraklarsa **Gönderime devam et** yeniden dener. **Kullanım ve tanılama**, paylaşım tercihinizi yeniden yükleyen bir **Yenile** eylemine sahiptir.
+**Geliştirici araçları** açıkken **Sohbet hata ayıklama modu** teknik sohbet ayrıntıları ekler; **Anahtar paketleri** ve **Başlangıç Tanılaması** test için teknik bilgiler gösterir. **Günlük gönderimi**, bu profilin günlük yüklemelerinin durumunu gösterir. Gönderim duraklarsa **Gönderime devam et** yeniden dener. **Kullanım ve tanılama**, paylaşım tercihinizi yeniden yükleyen bir **Yenile** eylemine sahiptir. **Simulate Lockdown Mode** (Kilit Modu’nu simüle et), [Kilit Modu](/docs/using/privacy/ios#lockdown-mode) için varsayılan medya, avatar, bağlantı önizleme ve GIF ayarlarını bu cihazda deneme amacıyla uygular.
 
 ## Sorun bildirme
 

@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS 设置",
-        "description": "查找 iPhone 上的 White Noise 设置，了解它会改变什么。"
+        "description": "查找 iPhone 上的 White Noise 设置，关联你的设备，并了解每个设置的作用。"
     },
     "settings/android/diagnostics": {
         "title": "Android 诊断和本地日志",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "安装并设置 White Noise",
-        "description": "在 iPhone 上安装 White Noise 并创建个人资料。"
+        "description": "在 iPhone 上安装 White Noise，创建个人资料，并将 iPhone 关联到你的另一台设备。"
     },
     "get-started/first-message/android": {
         "title": "发送消息",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "群组",
-        "description": "在 iPhone 上创建群组、管理成员和设置、退出或删除群组，并恢复停止同步的群组。"
+        "description": "在 iPhone 上创建群组、管理成员和设置、查看加密状态、退出或删除群组，以及恢复已停止同步的群组。"
     },
     "using/messages/android": {
         "title": "消息",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "消息",
-        "description": "在 iPhone 上发送文字、听写消息，并使用自定义表情、贴纸、语音消息和投票。"
+        "description": "在 iPhone 上发送文字、听写消息、添加回应、分享个人资料、与代理聊天，并使用自定义表情符号、贴纸、语音消息和投票。"
     },
     "using/media/android": {
         "title": "媒体和下载",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "隐私和安全设置",
-        "description": "iPhone 上的应用切换器隐私、自动锁定、屏蔽、通知、链接预览和抹除应用数据。"
+        "description": "了解 iPhone 上的应用切换器隐私、自动锁定、屏蔽、媒体和链接加载、锁定模式以及如何清除应用数据。"
     },
     "troubleshooting/access": {
         "title": "账号访问",

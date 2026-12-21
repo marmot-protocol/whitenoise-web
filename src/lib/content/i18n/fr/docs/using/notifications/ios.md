@@ -30,7 +30,9 @@ Lorsque **Mentions dans les discussions en sourdine** est activé, vous continue
 
 ## Aperçus sur l’écran verrouillé
 
-Sous **Tous les profils sur cet appareil**, **Aperçu des notifications** s’applique à chaque profil. Choisissez **Expéditeur et message**, **Expéditeur uniquement** ou **Générique** ; la ligne d’exemple montre ce que chaque mode affiche. Choisissez un aperçu plus réduit si d’autres personnes peuvent voir votre téléphone.
+Sous **Tous les profils sur cet appareil**, **Aperçu des notifications** s’applique à chaque profil. Choisissez **Expéditeur et message**, **Expéditeur uniquement** ou **Générique** ; la ligne d’exemple montre ce que chaque mode affiche. Choisissez un aperçu plus réduit si d’autres personnes peuvent voir votre téléphone. Une mention dans un aperçu affiche le nom de la personne, ou un npub abrégé lorsque le nom est inconnu.
+
+Lorsque cet iPhone est dissocié d’un profil, White Noise supprime les notifications de ce profil de cet iPhone. Les notifications de vos autres profils restent.
 
 Les réglages d’aperçu et de mentions ne sont disponibles que si **Notifications locales** est activé et si les notifications sont autorisées dans iOS.
 

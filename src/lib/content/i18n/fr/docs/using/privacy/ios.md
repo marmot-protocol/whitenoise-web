@@ -8,7 +8,30 @@ La plupart de ces réglages se trouvent dans Paramètres, sous **Confidentialit�
 - **Exiger Face ID**, **Exiger Touch ID**, **Exiger Optic ID** ou **Exiger le code** verrouille White Noise lorsque vous le quittez. L’interrupteur porte le nom de la méthode dont dispose votre iPhone, et le code de votre iPhone sert de solution de repli. Définissez d’abord un code sur votre iPhone, sinon l’interrupteur est indisponible.
 - **Verrouillage automatique** apparaît une fois le verrouillage activé et détermine quand White Noise se verrouille. Consultez les [réglages iOS](/docs/settings/ios#privacy--security) pour les délais disponibles.
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Confidentialité et sécurité avec Masquer le contenu sensible et Exiger Face ID désactivés, ainsi que le diagnostic et Effacer les données de l’app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Ni Masquer le contenu sensible ni le verrouillage de l’application ne sont activés dans cet exemple. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Confidentialité et sécurité avec Masquer le contenu sensible et Exiger Face ID désactivés, ainsi que le diagnostic et Effacer les données de l’app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Version antérieure 2026.11.10 (48), avant l’ajout de Media & External Content. Ni Masquer le contenu sensible ni le verrouillage de l’application ne sont activés dans cet exemple. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
+## Médias et contenu externe
+
+Charger une image, un aperçu de lien ou un GIF depuis le serveur de quelqu’un d’autre peut révéler votre adresse IP à ce serveur. Sous **Confidentialité et sécurité > Media & External Content** (Médias et contenu externe), choisissez qui peut déclencher le chargement automatique :
+
+| Ligne | Ce qu’elle contrôle |
+|---|---|
+| Chat Avatars (Avatars des discussions) | Les photos de profil, et le moment où les photos de profil et de groupe s’affichent sans que vous ayez à toucher. Les profils bloqués et les invitations non acceptées restent masqués. |
+| Chat Attachments (Pièces jointes des discussions) | De qui les photos, l’audio, les vidéos et les fichiers suivent vos réglages de Téléchargement automatique dans **Data & Storage** (Données et stockage). |
+| Link Previews (Aperçus de liens) | De qui les aperçus de liens se chargent automatiquement dans les discussions. Un aperçu communique votre adresse IP au site lié et à l’hébergeur de l’image. |
+| Remote GIFs (GIF distants) | De qui les GIF se chargent automatiquement. Charger un GIF communique votre adresse IP et le GIF demandé à GIPHY. |
+
+Chaque ligne propose **Désactivé** (touchez pour charger manuellement), **Contacts** (les personnes que vous suivez et les discussions individuelles acceptées) ou **Accepted Chats** (Discussions acceptées : vos contacts, plus toutes les discussions et tous les groupes acceptés). Les invitations en attente attendent toujours que vous touchiez. Une modification s’applique immédiatement. **Reset to Defaults** (Rétablir les valeurs par défaut) apparaît après que vous avez modifié une ligne et rétablit les quatre. Si vous aviez activé ou désactivé l’ancien réglage d’aperçu des liens ou de GIF distants, ce choix est repris sous la forme **Accepted Chats** ou **Désactivé**.
+
+## Mode Isolement
+
+Lorsque le mode Isolement d’iOS est activé, White Noise règle par défaut les quatre lignes sur **Désactivé** et affiche au-dessus une bannière « Lockdown Mode Is On » (Le mode Isolement est activé). Les lignes que vous n’avez pas modifiées ne chargent alors les images, les pièces jointes, les aperçus de liens et les GIF que lorsque vous les touchez. Sans le mode Isolement, la valeur par défaut est **Accepted Chats**.
+
+Une ligne que vous avez réglée vous-même conserve votre choix, que le mode Isolement soit activé ou non ; activer le mode Isolement n’annule donc pas un choix fait auparavant. Lorsque le mode Isolement est activé, le bouton de réinitialisation indique **Reset to Lockdown Mode Defaults** (Rétablir les valeurs par défaut du mode Isolement). **Data & Storage** indique aussi que les téléchargements automatiques sont désactivés par défaut lorsque le mode Isolement est activé.
+
+## Appareils associés
+
+Chaque appareil associé à votre profil peut lire et envoyer des messages en votre nom. N’approuvez une association que si vous l’avez lancée et que le nouvel appareil est avec vous. White Noise ne vous contacte jamais pour vous demander d’associer un appareil ou de comparer des emojis. Si **Quelqu’un d’autre a peut-être votre clé privée** apparaît dans la liste des discussions ou dans **Paramètres > Appareils**, examinez **Connexions à examiner** à cet endroit. Voir [Appareils](/docs/settings/ios#devices).
 
 ## Diagnostic
 
@@ -16,7 +39,7 @@ Ouvrez **Diagnostic et améliorations** pour choisir ce que vous partagez, défi
 
 ## Utilisateurs bloqués
 
-Bloquer masque les messages d’une personne et vous empêche de lui écrire dans les discussions directes. L’historique existant est conservé.
+Bloquer masque les messages d’une personne et vous empêche de lui écrire dans les discussions directes. L’historique existant est conservé. **Utilisateurs bloqués** n’affiche que les initiales : l’ouvrir ne charge donc pas les photos de profil des personnes bloquées.
 
 1. Ouvrez **Utilisateurs bloqués** depuis **Confidentialité et sécurité**.
 2. Faites glisser la ligne de la personne et touchez **Débloquer**.
@@ -27,7 +50,7 @@ Résultat attendu : ses messages réapparaissent et vous pouvez lui écrire.
 ## Notifications et aperçus de liens
 
 - Dans **Notifications**, **Native Push** utilise un signal de réveil générique pour vérifier les nouveaux messages. Les détails des messages restent sur cet iPhone. Avec seulement **Notifications locales**, la distribution peut attendre que White Noise soit actif.
-- Dans **Apparence**, les aperçus de liens affichent le titre et l’image d’un lien. Charger un aperçu révèle votre adresse IP au site web lié et au site qui héberge son image.
+- Les aperçus de liens affichent le titre et l’image d’un lien. Charger un aperçu révèle votre adresse IP au site web lié et au site qui héberge son image. Choisissez de qui les aperçus se chargent sous **Confidentialité et sécurité > Media & External Content** ; voir [Médias et contenu externe](#media-and-external-content).
 
 ## Votre profil est public
 

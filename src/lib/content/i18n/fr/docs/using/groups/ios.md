@@ -19,7 +19,11 @@ Résultat attendu : le nouveau groupe apparaît dans vos discussions. Touchez-l
 
 ## Ouvrir les infos du groupe
 
-Ouvrez la conversation et touchez son en-tête. **Infos du groupe** affiche **Groupe · N membres** et des actions rapides : **À propos**, **Mettre en sourdine**, **Éphémère** et **Rechercher**. Les non-admins voient **Seuls les administrateurs peuvent ajouter ou gérer des membres.**
+Ouvrez la conversation et touchez son en-tête. **Infos du groupe** affiche **Groupe · N membres** et des actions rapides : **Mettre en sourdine**, **Éphémère** et **Rechercher**. En dessous figurent l’[état du chiffrement](#quantum-safe-encryption) de la discussion et l’état de ses [appareils associés](#linked-devices-in-a-chat). Les non-admins voient **Seuls les administrateurs peuvent ajouter ou gérer des membres.**
+
+**Médias partagés** donne un aperçu des photos et vidéos récentes ; touchez **Voir les médias partagés** pour tout afficher. Si la discussion ne contient ni photos ni vidéos, la ligne peut afficher à la place un nombre comme **3 files** (3 fichiers), **2 links** (2 liens) ou **4 voice messages** (4 messages vocaux). La section est masquée lorsque rien n’a été partagé.
+
+Lorsque les **Outils de développement** sont activés, les infos du groupe proposent aussi **Outils de développement du chat**. Son action **Copier la liste des membres** copie dans le presse-papiers, au format CSV, le npub, les noms et le statut d’administrateur de chaque membre.
 
 ## Modifier les détails du groupe
 
@@ -35,13 +39,15 @@ Pour changer l’image, touchez la photo du groupe. Si une mise à jour échoue,
 
 > Les membres retirés perdent l’accès aux nouveaux messages. Le retrait ne peut pas effacer les messages qu’ils ont déjà reçus.
 
-- **Ajouter :** touchez **Ajouter des personnes**, puis **Inviter** après avoir sélectionné des personnes.
+> Les admins invités peuvent gérer les membres, modifier les infos du groupe et changer les réglages du groupe.
+
+- **Ajouter :** touchez **Ajouter des personnes**, sélectionnez des personnes, puis touchez **Suivant**. Sur **Vérifier l’invitation**, réglez le **Rôle** de chaque personne sur **Membre** ou **Administrateur**, puis touchez **Inviter**. Balayez une personne et touchez **Supprimer** pour la retirer de la liste.
 - **Retirer :** ouvrez les actions d’un membre et choisissez **Supprimer**.
 - **Changer les rôles :** dans les mêmes actions, choisissez **Nommer administrateur** ou **Retirer les droits d’administrateur**.
 - **Démissionner :** touchez **Démissionner en tant qu'administrateur**. Si vous êtes le seul admin, nommez d’abord quelqu’un d’autre admin.
-- **Depuis un profil :** sous **Groupes en commun**, touchez **Ajouter au groupe**. La liste contient les groupes que vous administrez et que la personne n’a pas encore rejoints.
+- **Depuis un profil :** sous **Groupes en commun**, touchez **Ajouter au groupe**. La liste contient les groupes que vous administrez et que la personne n’a pas encore rejoints. Choisissez un groupe, choisissez un **Rôle**, puis touchez **Inviter**.
 
-Les admins sont signalés par **Administrateur** et listés en premier. Si une action échoue, vérifiez votre connexion et recommencez.
+Les admins sont signalés par **Administrateur** et listés en premier. Si une action échoue, vérifiez votre connexion et recommencez. Lorsque vous démarrez une deuxième discussion avec quelqu’un via **Démarrer une nouvelle conversation**, vous en êtes tous les deux admins.
 
 Si la discussion est encore en cours de synchronisation, ou si la dernière modification du groupe n’est pas parvenue à tous ses relais, White Noise vous avertit avant que vous ne modifiiez le groupe ou n’invitiez des personnes. L’alerte indique **Cette discussion n’est peut-être pas à jour** ou **Dernière modification du groupe non distribuée**. Touchez **Attendre** et réessayez plus tard. Si vous touchez **Continuer quand même**, la modification peut scinder le groupe ou empêcher certains membres de suivre ses changements.
 
@@ -67,11 +73,13 @@ Touchez **Notifications**. Sous **Me notifier pour**, choisissez **Tous les mess
 2. Choisissez un préréglage ou **Personnalisé**, puis touchez **Enregistrer**.
 3. Touchez **Régler le minuteur** pour confirmer.
 
+Les non-admins voient la minuterie actuelle en lecture seule, avec un cadenas et **Seuls les administrateurs peuvent modifier ce réglage.**
+
 ## Quitter ou supprimer un groupe
 
 > Après avoir quitté le groupe, vous ne recevrez plus de nouveaux messages. L’historique reste sur cet appareil jusqu’à ce que vous le supprimiez.
 
-- **Quitter :** dans les infos du groupe, touchez **Quitter le groupe**, puis confirmez avec **Quitter** sous **Quitter ce groupe ?** Si vous êtes le seul admin, la sortie est bloquée tant que vous n’avez pas nommé un autre membre admin ; si une sortie est déjà bloquée pour cette raison, touchez **Annuler le départ**. Dans la liste des discussions, vous pouvez aussi choisir **Quitter la discussion**. La ligne affiche alors **Discussion quittée**, ou **Retiré de la discussion** si quelqu’un vous a retiré. **Filtre** permet de retrouver ces discussions.
+- **Quitter :** dans les infos du groupe, touchez **Quitter le groupe**, puis confirmez avec **Quitter** sous **Quitter ce groupe ?** Si vous êtes le seul admin, la sortie est bloquée tant que vous n’avez pas nommé un autre membre admin ; si une sortie est déjà bloquée pour cette raison, touchez **Annuler le départ**. Si vous êtes le dernier membre restant, les infos du groupe proposent **Mettre fin au groupe** puis **Supprimer la copie locale**, ou **Archiver** lorsque vous ne pouvez pas mettre fin au groupe. Dans la liste des discussions, vous pouvez aussi choisir **Quitter la discussion**. La ligne affiche alors **Discussion quittée**, ou **Retiré de la discussion** si quelqu’un vous a retiré. **Filtre** permet de retrouver ces discussions.
 - **Archiver :** touchez **Archiver**. La discussion est masquée de votre liste principale et personne n’est prévenu.
 
 > La suppression retire définitivement la discussion et ses messages de cet appareil. Se reconnecter ne les restaurera pas.
@@ -80,7 +88,52 @@ Touchez **Notifications**. Sous **Me notifier pour**, choisissez **Tous les mess
 
 > Mettre fin à un groupe retire tout le monde définitivement. Personne ne peut ensuite envoyer de messages ni faire de modifications.
 
-- **Mettre fin au groupe (admins) :** touchez **Mettre fin au groupe** et confirmez. **Fermeture du groupe…** s’affiche pendant le traitement, puis **Groupe terminé**.
+- **Mettre fin au groupe (admins) :** touchez **Mettre fin au groupe** et confirmez sous **Mettre fin à ce groupe ?** **Fermeture du groupe…** s’affiche pendant le traitement, puis **Groupe terminé**. La discussion affiche **Vous avez mis fin au groupe**, et les autres membres voient que vous y avez mis fin.
+
+**Mettre fin au groupe** reste indisponible tant que certains membres utilisent une ancienne version de White Noise, par exemple avec **Membres devant mettre à jour White Noise avant que vous puissiez mettre fin à ce groupe : 2**. **En attente de :** les nomme. Si **L’un de vos appareils doit mettre à jour White Noise.** apparaît, mettez d’abord à jour White Noise sur votre autre appareil.
+
+## Chiffrement résistant au quantique
+
+Les infos du groupe, et Infos du chat dans une discussion directe, affichent l’état du chiffrement de la discussion :
+
+- **Résistant au quantique** : la discussion utilise le chiffrement résistant au quantique, ou y a été mise à niveau.
+- **Chiffrement standard** : la discussion n’a pas encore été mise à niveau. Elle le sera automatiquement dès que tout le monde aura mis à jour White Noise.
+- **Mise à niveau vers le chiffrement résistant au quantique…** : la discussion attend l’arrivée de la discussion mise à jour.
+- **Mis à niveau vers le chiffrement résistant au quantique** : cette discussion a été remplacée par une discussion mise à niveau, ou la discussion mise à jour n’est pas arrivée.
+
+Après une mise à niveau, la chronologie affiche **Cette discussion a été mise à niveau vers le chiffrement résistant au quantique**. L’ancienne discussion passe en lecture seule : **Cette discussion a été mise à niveau vers le chiffrement résistant au quantique. Les nouveaux messages sont désactivés ici.** Si la discussion mise à jour n’arrive pas, la conversation affiche **Upgraded chat didn’t arrive** (La discussion mise à niveau n’est pas arrivée) et votre historique enregistré reste en lecture seule. Touchez **Ignorer** pour masquer l’avis.
+
+### Avertissements sur les clés de sécurité
+
+Lorsque la clé résistante au quantique d’un contact est manquante ou a changé, la discussion et le profil du contact affichent **La clé résistante au quantique de Nom est manquante** ou **Name’s security key changed** (La clé de sécurité de Nom a changé). Une clé modifiée peut signifier que quelqu’un d’autre possède sa clé, ou que la personne a réinitialisé son appareil. Les invitations provenant de ce contact ou qui lui sont destinées sont suspendues jusqu’à votre confirmation.
+
+> Ne confirmez qu’après avoir vérifié auprès du contact par un autre canal de confiance.
+
+1. Demandez au contact s’il a réinitialisé son appareil ou perdu sa clé.
+2. Touchez **Confirm Without Key** (Confirmer sans clé) ou **Confirm New Key** (Confirmer la nouvelle clé), puis confirmez.
+
+Touchez **Ignorer** pour fermer l’avertissement à la place. Si **Couldn’t update key alert** (Impossible de mettre à jour l’alerte de clé) apparaît, réessayez.
+
+## Appareils associés dans une discussion
+
+Lorsque vous associez un autre appareil dans [Paramètres > Appareils](/docs/settings/ios#devices), il ne peut rejoindre que les discussions où les appareils associés sont activés. Les infos du groupe affichent l’état de chaque discussion sous **Appareils associés** :
+
+- **Activées** : les membres peuvent ajouter leurs autres appareils à cette discussion.
+- **Activation automatique en cours** : l’application de chacun est prête, et les appareils associés seront bientôt activés.
+- **En attente de mises à jour** : certains membres doivent mettre à jour White Noise.
+- **Un appareil doit rejoindre à nouveau** : un appareil doit quitter la discussion et y être ajouté de nouveau.
+- **Limite d’appareils atteinte** : un membre a trop d’appareils dans cette discussion. Retirer un appareil en trop permet d’activer les appareils associés.
+- **Appareils associés indisponibles** : cette ancienne discussion ne peut pas utiliser les appareils associés. Démarrez une nouvelle discussion avec des contacts à jour pour y utiliser vos appareils associés.
+
+Si le problème vient de votre côté, la section l’indique, par exemple **L’un de vos appareils doit mettre à jour White Noise.** Les admins voient aussi quels membres bloquent l’activation, avec une raison pour chacun ; s’il y en a plus de trois, touchez **En attente de**.
+
+> L’activation des appareils associés est irréversible.
+
+Tant que l’état est **Activation automatique en cours**, un admin peut toucher **Activer maintenant**, puis de nouveau **Activer maintenant** sous **Activer les appareils associés maintenant ?** **Appareils associés en attente** signifie que la modification est enregistrée, mais pas encore confirmée.
+
+Pour voir toutes les discussions que vos appareils associés ne peuvent pas encore rejoindre, ouvrez **Paramètres > Appareils > Discussions non prêtes pour les appareils associés**. L’écran **Discussions non synchronisées** les regroupe par raison, comme **Ancien format de discussion** ou **Limite de 20 appareils atteinte**. Touchez une discussion pour l’ouvrir. Touchez le bouton d’informations pour **Fonctionnement des discussions multi-appareils**.
+
+Lorsque des messages précédents proviennent de votre autre appareil, la conversation affiche **Récupération des messages précédents depuis votre autre appareil…**, puis un séparateur comme **Les messages ci-dessus proviennent d’un autre appareil**.
 
 ## Avancé : récupérer un groupe
 

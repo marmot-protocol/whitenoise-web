@@ -30,7 +30,9 @@ Com **Menções em chats silenciados** ativado, você continua recebendo notific
 
 ## Pré-visualizações na tela de bloqueio
 
-Em **Todos os perfis neste dispositivo**, **Pré-visualização de notificações** vale para todos os perfis. Escolha **Remetente e mensagem**, **Apenas o remetente** ou **Genérico**; a linha de exemplo mostra o que cada modo exibe. Escolha uma pré-visualização com menos detalhes se outras pessoas puderem ver seu celular.
+Em **Todos os perfis neste dispositivo**, **Pré-visualização de notificações** vale para todos os perfis. Escolha **Remetente e mensagem**, **Apenas o remetente** ou **Genérico**; a linha de exemplo mostra o que cada modo exibe. Escolha uma pré-visualização com menos detalhes se outras pessoas puderem ver seu celular. Uma menção em uma pré-visualização mostra o nome da pessoa, ou um npub abreviado quando o nome é desconhecido.
+
+Quando este iPhone é desvinculado de um perfil, o White Noise remove deste iPhone as notificações desse perfil. As notificações dos seus outros perfis continuam.
 
 As opções de pré-visualização e de menções ficam indisponíveis até que **Notificações locais** esteja ativado e as notificações do iOS estejam permitidas.
 

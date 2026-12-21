@@ -4,8 +4,8 @@ Invia foto, video, messaggi vocali, GIF e sticker, guarda ciò che ricevi e cont
 
 ## Prima di condividere
 
-- I metadati identificativi delle foto, come la posizione, vengono sempre rimossi prima dell'invio. Controlla video e file per eventuali dettagli incorporati prima di inviarli.
-- La ricerca di GIF invia a GIPHY la tua ricerca e il tuo indirizzo IP. Anche aprire una GIF ricevuta contatta GIPHY.
+- I metadati identificativi, come la posizione, vengono rimossi da foto e video prima dell'invio. Gli altri file vengono inviati così come sono, quindi controlla prima che non contengano dettagli incorporati.
+- La ricerca di GIF invia a GIPHY la tua ricerca e il tuo indirizzo IP. Anche caricare una GIF ricevuta contatta GIPHY. Per impostazione predefinita, le GIF nelle chat accettate si caricano automaticamente; vedi [Impostazioni di Utilizzo dati](#data-usage-settings).
 - I pacchetti di sticker e i set di emoji possono caricare le immagini da server scelti dai loro autori. Quei server possono vedere il tuo indirizzo IP. Vedi [Emoji personalizzate](/docs/using/messages/ios#custom-emoji) e [Sticker](/docs/using/messages/ios#stickers).
 - Condividere un contenuto con un'altra app dà a quell'app il contenuto che scegli.
 
@@ -19,7 +19,11 @@ Se vedi **L’accesso alla fotocamera è disattivato**, tocca **Apri Impostazion
 
 ## Aggiungere una GIF o un altro allegato
 
-Tocca **+** accanto al campo messaggio e scegli **Foto e video** o **File**. Nelle versioni che offrono la ricerca di GIF (**Con tecnologia** GIPHY), l'informativa sulla privacy qui sopra compare prima della ricerca. **Annulla** chiude la ricerca. Questi allegati restano nella bozza finché non invii; tocca **Rimuovi allegato** per eliminarne uno. Video e file devono essere ciascuno inferiori a 512 MiB.
+Tocca **+** accanto al campo messaggio e scegli **Foto e video**, **File** o **GIF**. Nelle versioni che offrono la ricerca di GIF (**Con tecnologia** GIPHY), l'informativa sulla privacy qui sopra compare prima della ricerca. **Annulla** chiude la ricerca. Questi allegati restano nella bozza finché non invii; tocca **Rimuovi allegato** per eliminarne uno. Video e file devono essere ciascuno inferiori a 512 MiB.
+
+Puoi anche incollare foto o file copiati nel campo del messaggio. Vengono aggiunti alla bozza come allegati. Un messaggio può contenere fino a 10 allegati e un file audio; se incolli altro audio, White Noise tiene solo il primo.
+
+Per inviare un file da un'altra app, apri il foglio di condivisione di iOS o il menu Apri in dell'app e scegli White Noise. Scegli una chat sotto **Invia a**. La chat si apre con il file nella bozza, così puoi aggiungere del testo e controllarlo prima di inviarlo.
 
 **Sticker** ed **Emoji personalizzate** si trovano nello stesso menu ma si comportano in modo diverso: uno sticker viene inviato subito quando lo selezioni, mentre le emoji personalizzate inseriscono uno shortcode nella bozza di testo. Vedi [Messaggi](/docs/using/messages/ios#custom-emoji) per pacchetti, set e informative sulla privacy. Le emoji personalizzate devono essere inviate separatamente da foto e file.
 
@@ -28,19 +32,24 @@ Tocca **+** accanto al campo messaggio e scegli **Foto e video** o **File**. Nel
 **Lasciare il pulsante invia la registrazione**, insieme a tutto ciò che è già nel campo messaggio. Questo invia audio, a differenza della [pressione prolungata per dettare](/docs/using/messages/ios#hold-to-dictate), che invia testo.
 
 1. Tocca e tieni premuto **Messaggio vocale**, il pulsante a forma d'onda, finché non inizia la registrazione; un tocco rapido lascia il registratore inattivo.
-2. Rilascia per inviare. Per una registrazione più lunga, scorri verso l’alto per continuare a registrare anche dopo aver rilasciato il pulsante. Poi tocca **Invia**, la freccia rivolta verso l'alto.
+2. Rilascia per inviare. Per una registrazione più lunga, scorri verso l’alto per continuare a registrare anche dopo aver rilasciato il pulsante. Tocca **Invia**, la freccia rivolta verso l'alto, per inviarla, oppure tocca **Interrompi** per riascoltarla prima dalla bozza.
 3. Scorri a sinistra durante la pressione per annullare, oppure usa **Annulla registrazione** dopo aver attivato il blocco.
 
-Se stai modificando o il campo messaggio cambia durante la registrazione, la registrazione terminata resta invece nella bozza per essere rivista. **Rimuovi allegato** scarta quella registrazione nella bozza.
+Le registrazioni si fermano a 10 minuti e restano nella bozza. Se stai modificando o il campo messaggio cambia durante la registrazione, anche la registrazione terminata resta nella bozza. **Rimuovi allegato** scarta quella registrazione nella bozza. Per riprodurre, trascrivere o ascoltare più messaggi vocali di seguito, vedi [Ascoltare i messaggi vocali](/docs/using/messages/ios#listen-to-voice-messages).
 
 ## Vedere, riprodurre e salvare i contenuti
 
-- Tocca un contenuto in un messaggio per aprirlo a schermo intero. Usa **Salva**, **Vai al messaggio** o **Di più** per altre azioni.
+- Tocca una foto o un video in un messaggio per aprirlo a schermo intero. Usa **Condividi** o **Inoltra**, oppure apri **Di più** per **Salva** e **Vai al messaggio**. Le immagini WebP animate si riproducono nella chat e in questa vista.
 - Video e messaggi vocali hanno un controllo **Velocità di riproduzione**.
-- Per i file, tocca **Apri allegato**.
+- Per i file, tocca **Apri allegato**. PDF, testo semplice, Markdown e schede contatto si aprono in un'anteprima dentro White Noise. I link in un'anteprima offrono **Apri** e **Copia**. Tocca **Condividi** per passare il file a un'altra app, oppure **Fine** per chiudere l'anteprima. Gli altri file, e quelli troppo grandi per l'anteprima, si aprono nel foglio di condivisione di iOS.
 - Se un contenuto non si carica, usa la sua azione **Riprova** per provare a caricare di nuovo quell'elemento.
+- **Allegato non supportato.** significa che questa versione di White Noise non può mostrare quell'allegato.
 
-Per riprovare un messaggio non inviato, tocca il suo avviso di consegna e scegli **Riprova** dalle opzioni. Scegli **Elimina** per scartare invece quel messaggio non inviato.
+**Salva** aggiunge la foto o il video alla tua libreria di Foto, e **Salvato in Foto** lo conferma. Se vedi **Consenti l’accesso a Foto**, tocca **Apri Impostazioni** e permetti a White Noise di aggiungere elementi alla tua libreria di foto. **Impossibile salvare in Foto** significa che lo spazio del dispositivo è esaurito, oppure che Foto non può accettare quel file; nel secondo caso, usa **Condividi**, poi **Salva su File**.
+
+> **Prima di passare un file a un'altra app:** alcuni file, quando vengono aperti, possono installare software, eseguire codice o cambiare impostazioni. Quando apri o condividi un file di questo tipo, o uno il cui nome non corrisponde al contenuto, compare **Attenzione a questo file**. Tocca **Continua comunque** solo se ti fidi del mittente e ti aspettavi il file; altrimenti tocca **Annulla**.
+
+Per riprovare un messaggio non inviato, tocca il suo avviso di consegna e scegli **Riprova** dalle opzioni. Foto e file vengono inviati di nuovo dalla copia conservata da White Noise, quindi non devi sceglierli di nuovo. Scegli **Elimina** per scartare quel messaggio non inviato.
 
 ## Sfogliare i contenuti condivisi
 
@@ -58,23 +67,39 @@ Se White Noise mostra **Spazio insufficiente**, libera spazio su questo disposit
 
 ## Impostazioni di Utilizzo dati
 
-Apri **Impostazioni**, poi **Utilizzo dati**.
+La schermata **Utilizzo dati** ora si chiama **Data & Storage** (dati e archiviazione). Apri **Impostazioni**, poi **Data & Storage**. Per tutte le impostazioni, vedi [Impostazioni](/docs/settings/ios).
 
-- **Download automatico**: scegli **Mai**, **Solo Wi-Fi** o **Wi-Fi e cellulare** separatamente per **Foto**, **Audio**, **Video** e **File**. Solo Wi-Fi esclude gli hotspot personali e la modalità Dati ridotti. Gli altri contenuti mostrano un pulsante di download. **Ripristina le impostazioni di download automatico** compare quando le tue scelte differiscono da quelle predefinite.
-- **Carica automaticamente le GIF remote**: quando è attivo, aprire una conversazione può comunicare a GIPHY il tuo indirizzo IP e quale GIF è stata richiesta. Quando è disattivato, le GIF ricevute si caricano solo quando le tocchi.
-- **Qualità dei media inviati**: scegli **Standard** o **Alta** per **Foto e messaggi vocali**. I metadati identificativi delle foto vengono rimossi a entrambi i livelli. I video vengono inviati senza modifiche, quindi controlla tu stesso che non contengano dettagli identificativi.
+- **Chat Attachments** (allegati delle chat): scegli di chi sono i contenuti multimediali che si scaricano automaticamente. **Disattivato** non scarica nulla automaticamente. **Contacts** (contatti) comprende le persone che segui e le chat dirette accettate. **Accepted Chats** (chat accettate), il valore predefinito, aggiunge tutte le chat e i gruppi accettati. I contenuti di chiunque altro si scaricano quando li tocchi.
+- **Download automatico**: scegli **Mai**, **Solo Wi-Fi** o **Wi-Fi e cellulare** separatamente per **Foto**, **Audio**, **Video** e **File**. Solo Wi-Fi esclude gli hotspot personali e la modalità Dati ridotti. **Ripristina le impostazioni di download automatico** compare quando le tue scelte differiscono da quelle predefinite.
+- **Qualità dei media inviati**: scegli **Standard** o **Alta** per **Foto e messaggi vocali**. I metadati identificativi delle foto, compresa la posizione, vengono rimossi a entrambi i livelli. I video vengono inviati alla qualità originale, senza i metadati di posizione, dispositivo e data.
+- **Gestisci spazio**: vedi [Gestire lo spazio](#manage-storage).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Utilizzo dati con le scelte di download automatico per Foto, Audio, Video e File, caricamento delle GIF remote disattivato e Qualità dei media inviati Standard." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Controlli attuali di Utilizzo dati: download automatici, caricamento delle GIF remote disattivato e Qualità dei media inviati. La vecchia riga Archiviazione download non c'è più. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+I contenuti negli inviti che non hai accettato aspettano sempre un tocco. Mentre la modalità di isolamento (Lockdown Mode) di iOS è attiva, i download automatici partono da **Disattivato**; vedi [Modalità di isolamento](/docs/using/privacy/ios#lockdown-mode).
+
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Utilizzo dati con le scelte di download automatico per Foto, Audio, Video e File, caricamento delle GIF remote disattivato e Qualità dei media inviati Standard." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Build precedente 2026.11.16 (52): allora la schermata si chiamava Utilizzo dati e aveva un interruttore per le GIF remote. Ora è Data & Storage, come descritto sopra. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+
+### Immagini, anteprime dei link e GIF
+
+Apri **Impostazioni > Privacy e sicurezza**. Sotto **Media & External Content** (contenuti multimediali ed esterni), scegli **Disattivato**, **Contacts** o **Accepted Chats** per ciascuna di queste righe:
+
+- **Chat Avatars** (avatar delle chat): le immagini dei profili e dei gruppi.
+- **Chat Attachments**: la stessa scelta presente in Data & Storage.
+- **Link Previews** (anteprime dei link): caricare un'anteprima condivide il tuo indirizzo IP con il sito collegato e con chi ospita l'immagine.
+- **Remote GIFs** (GIF remote): caricare una GIF condivide con GIPHY il tuo indirizzo IP e la GIF richiesta. Quando è disattivato, tocca una GIF per caricarla.
+
+Ciascuna parte da **Accepted Chats**, oppure da **Disattivato** mentre la modalità di isolamento è attiva. Le scelte fatte nelle versioni precedenti vengono mantenute. **Reset to Defaults** (ripristina i valori predefiniti) ripristina i valori predefiniti.
+
+Quando le immagini non vengono caricate, l'immagine della chat in cima alla conversazione mostra un piccolo badge. Toccalo per caricare le immagini dei profili e dei gruppi in quella chat.
 
 ## Archiviazione download
 
-La versione esaminata non ha più una schermata **Archiviazione download**. Le versioni precedenti offrivano qui una riserva di spazio libero e limiti di dimensione per il download automatico. Se la tua app mostra ancora questa schermata, modifica i limiti e tocca **Salva**. Per le scelte di download attuali, usa **Utilizzo dati > Download automatico**; per recuperare spazio, usa **Gestisci spazio** qui sotto.
+La versione esaminata non ha più una schermata **Archiviazione download**. Le versioni precedenti offrivano qui una riserva di spazio libero e limiti di dimensione per il download automatico. Se la tua app mostra ancora questa schermata, modifica i limiti e tocca **Salva**. Per le scelte di download attuali, usa **Data & Storage > Download automatico**; per recuperare spazio, usa **Gestisci spazio** qui sotto.
 
 <figure><a href="/docs/ios/download-storage.svg"><img src="/docs/ios/download-storage.svg" alt="Schermata Archiviazione download di una versione iOS precedente, con limiti di spazio libero e di download automatico." loading="lazy" width="1206" height="1300" /></a><figcaption class="type-small">Solo versione precedente 2026.11.10 (48): questa schermata è stata rimossa nella versione esaminata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Gestire lo spazio
 
-Apri **Impostazioni**, poi **Gestisci spazio**. **Spazio utilizzato** mostra cosa conserva questo profilo su questo dispositivo.
+Apri **Impostazioni > Data & Storage**, poi tocca **Gestisci spazio**. **Spazio utilizzato** mostra cosa conserva questo profilo su questo dispositivo.
 
 <figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gestisci spazio senza allegati, Conserva media impostato su Per sempre e controlli della cache vuoti." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Lo spazio è conteggiato per profilo. Questo profilo non ha allegati; per l'acquisizione non è stata usata alcuna azione di rimozione. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 

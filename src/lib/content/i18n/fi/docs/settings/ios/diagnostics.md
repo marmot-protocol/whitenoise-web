@@ -44,7 +44,7 @@ Viennit säilyttävät täydellisen alkuperäisen JSONL-tiedoston, tapahtumien t
 
 ## Muut työkalut
 
-Kun **Kehittäjätyökalut** on päällä, **Keskustelujen vianetsintätila** lisää teknisiä keskustelutietoja, ja **Avainpaketit** ja **Käynnistyksen diagnostiikka** näyttävät teknisiä testaustietoja. **Audit-toimitus** näyttää tämän profiilin lokilähetysten tilan. Jos toimitus keskeytyy, **Jatka toimitusta** yrittää uudelleen. **Käyttö ja diagnostiikka** -kohdassa on **Päivitä**-toiminto, joka lataa jakamisvalintasi uudelleen.
+Kun **Kehittäjätyökalut** on päällä, **Keskustelujen vianetsintätila** lisää teknisiä keskustelutietoja, ja **Avainpaketit** ja **Käynnistyksen diagnostiikka** näyttävät teknisiä testaustietoja. **Simulate Lockdown Mode** (simuloi lukitustilaa) ottaa tällä laitteella testausta varten käyttöön [lukitustilan](/docs/using/privacy/ios#lockdown-mode) median, profiilikuvien, linkkien esikatselujen ja GIF-kuvien oletusasetukset. **Audit-toimitus** näyttää tämän profiilin lokilähetysten tilan. Jos toimitus keskeytyy, **Jatka toimitusta** yrittää uudelleen. **Käyttö ja diagnostiikka** -kohdassa on **Päivitä**-toiminto, joka lataa jakamisvalintasi uudelleen.
 
 ## Ilmoita ongelmasta
 

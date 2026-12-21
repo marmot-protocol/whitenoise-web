@@ -57,17 +57,19 @@ Abra **Configurações > Chaves do perfil**. **Chave pública** mostra somente s
 
 Em **Faça uma cópia da sua chave privada**:
 
-- **Fazer backup com senha** abre a janela **Chave privada encriptada**. Digite a senha em **Palavra-passe**, repita em **Confirmar palavra-passe** e toque em **Exportar** para compartilhar um backup ncryptsec1. O White Noise nunca armazena a senha.
+- **Fazer backup com senha** abre a janela **Chave privada encriptada**. Digite em **Palavra-passe** uma senha de pelo menos 12 caracteres, repita-a em **Confirmar palavra-passe** e toque em **Exportar** para compartilhar um backup ncryptsec1. Você precisa dessa senha para abrir o backup, e o White Noise nunca a armazena. Um medidor classifica a senha como **Fraca**, **Razoável** ou **Forte**, como uma indicação aproximada. **Exportar** fica indisponível até que a senha seja longa o bastante e os dois campos sejam iguais.
 - **Fazer backup sem senha** pergunta **Exportar sem palavra-passe?**. Toque em **Exportar chave** para compartilhar a chave em claro e marcá-la permanentemente como tratada de forma insegura.
 
 ## iOS: sair da conta e excluir o perfil
 
 As duas ações ficam na parte inferior da tela principal de Configurações e se aplicam ao perfil ativo.
 
-- **Sair** abre uma janela. Com **Apagar dados locais** desativado, este perfil e os dados locais dele permanecem neste dispositivo, e o botão **Entrar** dele, na lista **Pronto para iniciar sessão** da tela de boas-vindas, ainda exige a chave privada. **Iniciar sessão com outra conta** usa uma chave diferente. Com **Apagar dados locais** ativado, as conversas, a mídia e a chave secreta deste perfil são apagados deste dispositivo e você sai dos seus grupos; digite o nome do perfil e toque em **Terminar sessão e eliminar dados**.
+- **Sair** abre uma janela. Com **Apagar dados locais** desativado, este perfil e os dados locais dele permanecem neste dispositivo, e o botão **Entrar** dele, na lista **Pronto para iniciar sessão** da tela de boas-vindas, ainda exige a chave privada. **Iniciar sessão com outra conta** usa uma chave diferente. Com **Apagar dados locais** ativado, as conversas, a mídia e a chave secreta deste perfil são apagadas deste dispositivo. Se você tiver [dispositivos vinculados](/docs/settings/ios#devices), eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. Sem dispositivos vinculados, você sai dos seus grupos. Digite o nome do perfil e toque em **Terminar sessão e eliminar dados**.
 - **Eliminar perfil** é o equivalente no iOS de Sair & apagar do Android. Ele tira você da conta e remove permanentemente deste dispositivo as conversas, a mídia, os rascunhos, a chave secreta e as configurações locais deste perfil. Você sai dos seus grupos, e seus outros perfis não são afetados. Digite o nome do perfil exatamente para confirmar. Se falhar, a tela diz Não foi possível apagar o perfil.
 
-Sair dos chats pode levar até um minuto, então mantenha o White Noise aberto até terminar. Se **Detalhes da limpeza** aparecer, alguma etapa da limpeza não terminou e a tela lista o que foi removido e o que pode ter ficado.
+Sair dos chats pode levar até um minuto, então mantenha o White Noise aberto até terminar. Com dispositivos vinculados, seus outros dispositivos terminam de remover este em cerca de 30 segundos. Se **Detalhes da limpeza** aparecer, alguma etapa da limpeza não terminou e a tela lista o que foi removido e o que pode ter ficado. Quando não for possível alcançar seus outros dispositivos, eles podem continuar listando este dispositivo até que você o remova em um deles.
+
+Outro dos seus dispositivos pode desvincular este, e então este dispositivo deixa de receber as mensagens do perfil; veja [Dispositivos](/docs/settings/ios#devices). Ao entrar de novo nesse perfil neste dispositivo, o app pergunta **Remover o perfil desvinculado?**. **Remover e entrar** exclui a cópia das conversas do perfil neste dispositivo e faz você entrar de novo, e depois você pode vincular este dispositivo outra vez.
 
 > **Atenção:** Depois de excluir um perfil ou apagar os dados locais dele, entrar de novo com a mesma chave mantém sua identidade, mas não restaura os grupos, as mensagens nem a mídia anteriores. Você precisará de novos convites de grupo. As mensagens criptografadas já entregues a outros membros e as cópias mantidas por relays independentes continuam onde estão.
 

@@ -16,6 +16,8 @@ Si vous avez déjà une discussion avec cette personne, White Noise vous demande
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Écran Nouvelle discussion avec Nouveau groupe, Scanner le code QR et un champ de recherche de nom ou de npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Cherchez par nom ou npub en bas, ou choisissez Scanner le code QR. Cet exemple n’a aucun contact existant. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
+Sur iPad, la liste des discussions et la discussion ouverte peuvent s’afficher côte à côte. Tant que vous n’avez pas choisi de discussion, la partie droite affiche **Sélectionner une discussion**.
+
 ## Envoyer votre premier message
 
 1. Ouvrez la nouvelle discussion et repérez l’invitation à envoyer le premier message.

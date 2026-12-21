@@ -4,7 +4,7 @@ Sua chave privada (nsec) é o que permite voltar a este perfil. Faça o backup d
 
 ## O que um backup da chave restaura
 
-Um backup da chave privada restaura sua identidade: seu perfil e a capacidade de entrar como você mesmo. O histórico de mensagens e o estado da criptografia dos grupos (MLS) ficam no dispositivo onde foram criados e não entram no backup. Se você mudar para um iPhone novo só com a sua chave, sua identidade vai com você e suas conversas permanecem no dispositivo antigo. Para voltar aos grupos a partir de um dispositivo novo, peça aos membros que convidem você de novo.
+Um backup da chave privada restaura sua identidade: seu perfil e a capacidade de entrar como você mesmo. O histórico de mensagens e o estado da criptografia dos grupos (MLS) ficam no dispositivo onde foram criados e não entram no backup. Se você mudar para um iPhone novo só com a sua chave, sua identidade vai com você e suas conversas permanecem no dispositivo antigo. Enquanto o dispositivo antigo ainda tiver o White Noise com a sessão deste perfil aberta, você pode [vincular o novo iPhone](/docs/get-started/install/ios#link-this-iphone) a ele para trazer as conversas. As conversas mais antigas são ativadas quando todos atualizarem o White Noise. Sem um dispositivo vinculado, peça aos membros que convidem você de novo para voltar aos grupos.
 
 ## Importação de backup criptografado
 
@@ -20,7 +20,7 @@ Abra **Configurações > Chaves do perfil**. Em **Faça uma cópia da sua chave 
 2. Na janela **Chave privada encriptada**, digite a senha em **Palavra-passe**, repita em **Confirmar palavra-passe** e toque em **Exportar**.
 3. A painel de compartilhamento abre com seu backup criptografado no formato de texto ncryptsec1. Escolha um destino seguro, como um gerenciador de senhas, e conclua o salvamento ali.
 
-Resultado esperado: o texto ncryptsec1 fica armazenado no local que você escolheu. Tocar em **Exportar** apenas entrega o texto à painel de compartilhamento, então abra o destino e confira se o backup chegou. O White Noise nunca guarda a senha. Use uma senha longa e única e guarde-a em segurança e separada do backup, porque você precisa dos dois para restaurar.
+Resultado esperado: o texto ncryptsec1 fica armazenado no local que você escolheu. Tocar em **Exportar** apenas entrega o texto à painel de compartilhamento, então abra o destino e confira se o backup chegou. O White Noise nunca guarda a senha. Ela precisa ter pelo menos 12 caracteres, e **Exportar** fica desativado até que os dois campos sejam iguais. Um medidor **Fraca**, **Razoável** ou **Forte** aparece enquanto você digita; ele é apenas uma indicação aproximada. Guarde a senha em segurança e separada do backup, porque você precisa dos dois para restaurar.
 
 **Sem uma senha**
 
@@ -48,7 +48,7 @@ A tela **Recuperação do início de sessão** também tem **Remover perfil dest
 
 ## Sair
 
-Em Configurações, toque em **Sair**. Deixe **Apagar dados locais** desativado e toque em **Sair** para manter este perfil e as conversas dele neste dispositivo. Depois disso, o perfil aparece em **Pronto para iniciar sessão**, e o botão **Entrar** dele ainda pede a chave privada. Toque em **Iniciar sessão com outra conta** para usar uma chave diferente. Ativar **Apagar dados locais** apaga deste dispositivo as conversas e a mídia deste perfil, além da chave secreta dele, então faça antes o backup da sua chave. A exclusão pode levar até um minuto; mantenha o White Noise aberto. Se **Detalhes da limpeza** aparecer, a exclusão foi parcial. A tela mostra quais dados podem ter ficado.
+Em Configurações, toque em **Sair**. Deixe **Apagar dados locais** desativado e toque em **Sair** para manter este perfil e as conversas dele neste dispositivo. Depois disso, o perfil aparece em **Pronto para iniciar sessão**, e o botão **Entrar** dele ainda pede a chave privada. Toque em **Iniciar sessão com outra conta** para usar uma chave diferente. Ativar **Apagar dados locais** apaga deste dispositivo as conversas e a mídia deste perfil, além da chave secreta dele, então faça antes o backup da sua chave. Se este perfil tiver outros dispositivos vinculados, eles mantêm as conversas de que participam e terminam de remover este dispositivo delas, e você sai das demais conversas. A exclusão pode levar até um minuto, ou cerca de 30 segundos com dispositivos vinculados; mantenha o White Noise aberto. Se **Detalhes da limpeza** aparecer, a exclusão foi parcial. A tela mostra quais dados podem ter ficado. A seção **Seus outros dispositivos** dela informa se não foi possível alcançar seus outros dispositivos. Eles podem continuar listando este dispositivo até que você o remova em um deles.
 
 ## Excluir um perfil
 
@@ -60,6 +60,14 @@ Em Configurações, toque em **Sair**. Deixe **Apagar dados locais** desativado 
 4. Em **Nome do perfil**, digite o nome do perfil exatamente e depois toque em **Eliminar perfil**. Isso pode levar até um minuto, então mantenha o White Noise aberto.
 
 Resultado esperado: o perfil fica desconectado e os dados locais dele são removidos deste iPhone. Se **Detalhes da limpeza** aparecer, a exclusão foi parcial. A tela mostra quais dados podem ter ficado.
+
+Se este perfil tiver outros dispositivos vinculados, o aviso informa isso: esses dispositivos mantêm as conversas de que participam e terminam de remover este delas.
+
+## Quando outro dispositivo desvincula este
+
+Se outro dos seus dispositivos remover este iPhone, o White Noise mostra **Dispositivo desvinculado**. Este iPhone sai desse perfil e deixa de receber as mensagens dele. **Remover deste dispositivo** exclui o perfil e as conversas dele deste iPhone. Toque nessa opção para removê-los, ou em **Mais tarde** para manter a cópia local por enquanto.
+
+Se depois você entrar de novo com a mesma chave, o White Noise pergunta **Remover o perfil desvinculado?** Remover exclui a cópia das conversas do perfil neste dispositivo. Toque em **Remover e entrar** para continuar e, em seguida, [vincule este iPhone](/docs/get-started/install/ios#link-this-iphone) de novo se quiser suas conversas aqui. Toque em **Cancelar** para parar.
 
 Para remover todos os perfis e todos os dados do White Noise de uma só vez, use **Apagar dados do app**, descrito em Configurações de privacidade e segurança.
 

@@ -8,7 +8,30 @@ La mayoría de estos controles están en Configuración, en **Privacidad y segur
 - **Requerir Face ID**, **Requerir Touch ID**, **Requerir Optic ID** o **Requerir código** bloquea White Noise cuando sales de la aplicación. El interruptor indica el método que tiene tu iPhone, y el código de tu iPhone es la alternativa. Configura primero un código en el iPhone, o el interruptor no estará disponible.
 - **Bloqueo automático** aparece cuando el bloqueo está activado y define cuándo se bloquea White Noise. Consulta la [configuración de iOS](/docs/settings/ios#privacy--security) para ver los retrasos disponibles.
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacidad y seguridad con Ocultar contenido sensible y Requerir Face ID desactivados, además del diagnóstico y Borrar datos de la app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">En este ejemplo, ni Ocultar contenido sensible ni el bloqueo de la aplicación están activados. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacidad y seguridad con Ocultar contenido sensible y Requerir Face ID desactivados, además del diagnóstico y Borrar datos de la app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Compilación anterior 2026.11.10 (48), antes de que se añadiera Media & External Content. En este ejemplo, ni Ocultar contenido sensible ni el bloqueo de la aplicación están activados. Selecciona la imagen para ampliarla.</figcaption></figure>
+
+## Multimedia y contenido externo
+
+Cargar una imagen, una vista previa de enlace o un GIF desde el servidor de otra persona puede revelar tu dirección IP a ese servidor. En **Privacidad y seguridad > Media & External Content** (multimedia y contenido externo), elige quién puede activar la carga automática:
+
+| Fila | Qué controla |
+|---|---|
+| Chat Avatars (avatares del chat) | Las fotos de perfil, y cuándo aparecen las fotos de perfil y de grupo sin tocarlas. Los perfiles bloqueados y las invitaciones no aceptadas siguen ocultos. |
+| Chat Attachments (adjuntos del chat) | De quién se descargan las fotos, el audio, los videos y los archivos según tus ajustes de Descarga automática en **Data & Storage** (Datos y almacenamiento). |
+| Link Previews (vistas previas de enlaces) | De quién se cargan automáticamente las vistas previas de enlaces en los chats. Una vista previa comparte tu dirección IP con el sitio web enlazado y con el que aloja la imagen. |
+| Remote GIFs (GIFs remotos) | De quién se cargan automáticamente los GIFs. Cargar un GIF comparte tu dirección IP y el GIF solicitado con GIPHY. |
+
+Cada fila ofrece **Desactivado** (toca para cargar manualmente), **Contacts** (contactos: las personas a las que sigues y los chats 1 a 1 aceptados) o **Accepted Chats** (chats aceptados: los contactos, más todos los chats y grupos aceptados). Las invitaciones pendientes siempre esperan a que toques. Un cambio se aplica de inmediato. **Reset to Defaults** (restablecer valores predeterminados) aparece después de cambiar una fila y restablece las cuatro. Si habías activado o desactivado el antiguo ajuste de vistas previas de enlaces o de GIFs remotos, esa elección se mantiene como **Accepted Chats** o **Desactivado**.
+
+## Modo de aislamiento
+
+Cuando el modo de aislamiento (Lockdown Mode) de iOS está activado, White Noise establece **Desactivado** como valor predeterminado de las cuatro filas y muestra encima de ellas un aviso Lockdown Mode Is On (el modo de aislamiento está activado). Las filas que no hayas cambiado solo cargan entonces imágenes, adjuntos, vistas previas de enlaces y GIFs cuando los tocas. Sin el modo de aislamiento, el valor predeterminado es **Accepted Chats**.
+
+Una fila que hayas configurado tú mantiene tu elección tanto si el modo de aislamiento está activado como si no, así que activarlo no deshace una elección que hiciste antes. Mientras el modo de aislamiento está activado, el botón de restablecer dice **Reset to Lockdown Mode Defaults** (restablecer los valores predeterminados del modo de aislamiento). **Data & Storage** también indica que las descargas automáticas están desactivadas de forma predeterminada mientras el modo de aislamiento está activado.
+
+## Dispositivos vinculados
+
+Todos los dispositivos vinculados a tu perfil pueden leer y enviar mensajes en tu nombre. Aprueba una vinculación solo si la iniciaste tú y tienes contigo el dispositivo nuevo. White Noise nunca se pone en contacto contigo para pedirte que vincules un dispositivo o que compares emojis. Si aparece **Puede que otra persona tenga tu clave privada** en la lista de chats o en **Configuración > Dispositivos**, revisa allí **Inicios de sesión por revisar**. Consulta [Dispositivos](/docs/settings/ios#devices).
 
 ## Diagnóstico
 
@@ -16,7 +39,7 @@ Abre **Diagnóstico y mejoras** para elegir qué compartes, definir cuánto tiem
 
 ## Usuarios bloqueados
 
-Bloquear oculta los mensajes de una persona y te impide escribirle en chats directos. El historial existente se conserva.
+Bloquear oculta los mensajes de una persona y te impide escribirle en chats directos. El historial existente se conserva. **Usuarios bloqueados** solo muestra iniciales, así que abrirlo no carga las fotos de perfil de las personas bloqueadas.
 
 1. Abre **Usuarios bloqueados** desde **Privacidad y seguridad**.
 2. Desliza la fila de la persona y toca **Desbloquear**.
@@ -27,7 +50,7 @@ Resultado esperado: sus mensajes vuelven a aparecer y puedes escribirle.
 ## Notificaciones y vistas previas de enlaces
 
 - En **Notificaciones**, **Native Push** usa una señal de activación genérica para comprobar si hay mensajes nuevos. Los detalles de los mensajes se quedan en este iPhone. Si solo usas **Notificaciones locales**, la entrega puede esperar hasta que White Noise esté activo.
-- En **Apariencia**, las vistas previas de enlaces muestran el título y la imagen de un enlace. Cargar una vista previa revela tu dirección IP al sitio web enlazado y al sitio que aloja su imagen.
+- Las vistas previas de enlaces muestran el título y la imagen de un enlace. Cargar una vista previa revela tu dirección IP al sitio web enlazado y al sitio que aloja su imagen. Elige de quién se cargan las vistas previas en **Privacidad y seguridad > Media & External Content**; consulta [Multimedia y contenido externo](#media-and-external-content).
 
 ## Tu perfil es público
 

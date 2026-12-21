@@ -10,11 +10,13 @@ Kahdenkeskisen keskustelun voi aloittaa kohdasta **Uusi viesti** henkilön Nostr
 
 1. Napauta **Keskustelut**-näkymässä **Uusi viesti**, niin **Uusi keskustelu** -näkymä aukeaa.
 2. Kirjoita henkilön Nostr-osoite tai npub tai napauta **Skannaa QR-koodi**, jos haluat skannata hänen profiilikoodinsa.
-3. Valitse henkilö tuloksista. **Vahvistettu**-merkki tarkoittaa, että hänen osoitteensa on vahvistettu.
+3. Valitse henkilö tuloksista ja tarkista **Vahvistettu**-merkistä, onko hänen osoitteensa vahvistettu.
 
-Jos sinulla on jo keskustelu kyseisen henkilön kanssa, White Noise pyytää valitsemaan olemassa olevan keskustelun tai napauttamaan **Aloita uusi keskustelu**. Jos haku ei löydä profiilia, varmista osoite henkilöltä itseltään. Jos haku tai keskustelun luominen epäonnistuu, tarkista yhteytesi ja napauta **Yritä uudelleen**.
+Jos sinulla on jo keskustelu kyseisen henkilön kanssa, White Noise pyytää valitsemaan olemassa olevan keskustelun tai napauttamaan **Aloita uusi keskustelu**. Profiilin puuttuessa hakutuloksista varmista osoite henkilöltä itseltään. Jos haku tai keskustelun luominen epäonnistuu, tarkista yhteytesi ja napauta **Yritä uudelleen**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Uusi keskustelu -näkymä, jossa on Uusi ryhmä, Skannaa QR-koodi ja nimen tai npub-avaimen hakukenttä." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Hae nimellä tai npub-avaimella alareunassa tai valitse Skannaa QR-koodi. Tässä esimerkissä ei ole vielä yhteystietoja. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+iPadilla keskusteluluettelo ja avoin keskustelu voivat olla rinnakkain. Kunnes valitset keskustelun, oikealla puolella näkyy **Valitse keskustelu**.
 
 ## Lähetä ensimmäinen viesti
 
@@ -23,7 +25,7 @@ Jos sinulla on jo keskustelu kyseisen henkilön kanssa, White Noise pyytää val
 
 **Odotettu tulos:** tekstisi näkyy keskustelussa. Paikallinen lähetystila kertoo etenemisestä vain laitteellasi, eikä vastaanottaja välttämättä ole vielä verkossa tai lukenut viestiä.
 
-Jos viestin kohdalla lukee **Ei toimitettu**, napauta sitä ja valitse **Yritä uudelleen**, jos haluat lähettää sen uudelleen, tai **Poista**, jos haluat hylätä sen. Jos White Noise kertoo, että olet estänyt tämän henkilön, tarkista napauttamalla **Näytä profiili**, kuka hän on, ja napauta sitten **Poista esto**, jotta voit lähettää viestejä. Jos keskustelun synkronointi on yhä kesken, odota hetki ja napauta **Yritä uudelleen**. Jos viestien lähetys epäonnistuu toistuvasti, katso [Toimitusongelmat](/docs/troubleshooting/delivery).
+Jos viestin kohdalla lukee **Ei toimitettu**, napauta sitä ja valitse **Yritä uudelleen**, jos haluat lähettää sen uudelleen, tai **Poista**, jos haluat hylätä sen. Jos White Noise kertoo, että olet estänyt tämän henkilön, tarkista napauttamalla **Näytä profiili**, kuka hän on, ja napauta sitten **Poista esto**, jotta voit lähettää viestejä. Keskustelun synkronoinnin ollessa kesken odota hetki ja napauta **Yritä uudelleen**. Jos viestien lähetys epäonnistuu toistuvasti, katso [Toimitusongelmat](/docs/troubleshooting/delivery).
 
 ## Kutsu uusi henkilö
 

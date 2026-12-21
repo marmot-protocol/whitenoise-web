@@ -8,7 +8,7 @@ Android'de kendi mesajlarınız **Gönderiliyor…**, **Gönderildi** veya **Ba�
 
 ## Teşhis
 
-1. Cihazınızdaki durumu kontrol edin. **Gönderiliyor…** durumunda takılan bir mesaj genellikle bir bağlantı veya röle sorununa işaret eder; bu yüzden önce [Bağlantı](/docs/troubleshooting/connection) kılavuzunu izleyin.
+1. Cihazınızdaki durumu kontrol edin. **Gönderiliyor…** durumunda takılan bir mesaj genellikle bir bağlantı veya röle sorununa işaret eder; bu yüzden önce [Bağlantı](/docs/troubleshooting/connection) kılavuzunu izleyin. iOS’ta **Bu sohbetin rölelerinin hiçbiri kullanılamıyor, bu yüzden hiçbir şey gönderilmedi.** görünürse sohbet bilgilerini açıp **Röleler** bölümünü kontrol edin.
 2. Başarısız bir mesaj için **Başarısız mesajı sil** seçeneği sunulur; bu, mesajı sohbetten kaldırır. Aksi halde alıcıya mesajın ulaşıp ulaşmadığını, sohbette ya da güvendiğiniz başka bir kanaldan sorun. Bir katılımcı çevrimdışıyken veya katılımcıların hepsinin ulaşabildiği ortak bir röle yokken teslim yavaşlar.
 3. Yeniden göndermeden önce asıl mesajın ulaşıp ulaşmadığını öğrenin; çünkü yinelenen mesajlar grubu kalabalıklaştırır ve bir ajanın aynı işlemi tekrarlamasına yol açabilir. Mesajın tam metnini hata etiketiyle birlikte saklayın.
 4. Alıcının hâlâ grubun üyesi olduğunu doğrulayın. Bir çıkarma işlemi yürürlüğe girdikten sonra çıkarılan üye yeni mesajların şifresini çözme yetisini kaybeder.

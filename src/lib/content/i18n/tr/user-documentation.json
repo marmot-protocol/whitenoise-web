@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS ayarları",
-        "description": "iPhone'da bir White Noise ayarını bulun ve neyi değiştirdiğini görün."
+        "description": "iPhone’da White Noise ayarlarını bulun, cihazlarınızı bağlayın ve her ayarın neyi değiştirdiğini öğrenin."
     },
     "settings/android/diagnostics": {
         "title": "Android tanılama ve yerel günlükler",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "White Noise'u kurun ve ayarlayın",
-        "description": "White Noise'u iPhone'a kurun ve bir profil oluşturun."
+        "description": "White Noise’u iPhone’a yükleyin, bir profil oluşturun ve iPhone’u diğer cihazlarınızdan birine bağlayın."
     },
     "get-started/first-message/android": {
         "title": "Mesaj gönderin",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Gruplar",
-        "description": "Bir grup oluşturun, üyeleri ve ayarları yönetin, gruptan ayrılın veya grubu silin ve iPhone'da eşitlenmeyi bırakan bir grubu kurtarın."
+        "description": "iPhone’da grup oluşturun, üyeleri ve ayarları yönetin, şifrelemeyi kontrol edin, gruptan ayrılın veya grubu silin ve eşzamanlanmayan bir grubu kurtarın."
     },
     "using/messages/android": {
         "title": "Mesajlar",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Mesajlar",
-        "description": "iPhone'da metin gönderin, mesaj dikte edin; özel emoji, çıkartma, sesli mesaj ve anket kullanın."
+        "description": "iPhone’da metin gönderin, mesaj dikte edin, tepki verin, profil paylaşın, bir aracıyla sohbet edin ve özel emojiler, çıkartmalar, sesli mesajlar ve anketler kullanın."
     },
     "using/media/android": {
         "title": "Medya ve indirmeler",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Gizlilik ve güvenlik ayarları",
-        "description": "iPhone'da uygulama değiştirici gizliliği, Otomatik Kilit, engelleme, bildirimler, bağlantı önizlemeleri ve uygulama verilerini silme."
+        "description": "iPhone’da uygulama değiştirici gizliliği, otomatik kilit, engelleme, medya ve bağlantı yükleme, Kilit Modu ve uygulama verilerini silme."
     },
     "troubleshooting/access": {
         "title": "Hesap erişimi",

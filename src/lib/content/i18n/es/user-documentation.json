@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "Configuración de iOS",
-        "description": "Encuentra un ajuste de White Noise en iPhone y mira qué cambia."
+        "description": "Encuentra un ajuste de White Noise en iPhone, vincula tus dispositivos y mira qué cambia cada ajuste."
     },
     "settings/android/diagnostics": {
         "title": "Diagnósticos de Android y registros locales",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "Instala y configura White Noise",
-        "description": "Instala White Noise en iPhone y crea un perfil."
+        "description": "Instala White Noise en iPhone, crea un perfil y vincúlalo a otro de tus dispositivos."
     },
     "get-started/first-message/android": {
         "title": "Enviar un mensaje",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Grupos",
-        "description": "Crea un grupo, gestiona miembros y ajustes, sal de él o elimínalo, y recupera un grupo que deja de sincronizarse en iPhone."
+        "description": "Crea un grupo, gestiona miembros y ajustes, comprueba su cifrado, sal de él o elimínalo, y recupera un grupo que deja de sincronizarse en iPhone."
     },
     "using/messages/android": {
         "title": "Mensajes",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Mensajes",
-        "description": "Envía texto, dicta un mensaje y usa emoji personalizados, stickers, mensajes de voz y encuestas en iPhone."
+        "description": "Envía texto, dicta un mensaje, reacciona, comparte perfiles, chatea con un agente y usa emoji personalizados, stickers, mensajes de voz y encuestas en iPhone."
     },
     "using/media/android": {
         "title": "Contenido multimedia y descargas",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Ajustes de privacidad y seguridad",
-        "description": "Privacidad del selector de aplicaciones, bloqueo automático, bloqueo de personas, notificaciones, vistas previas de enlaces y borrado de los datos de la aplicación en iPhone."
+        "description": "Privacidad del selector de aplicaciones, bloqueo automático, bloqueo de personas, carga de multimedia y enlaces, modo de aislamiento y borrado de los datos de la aplicación en iPhone."
     },
     "troubleshooting/access": {
         "title": "Acceso a la cuenta",

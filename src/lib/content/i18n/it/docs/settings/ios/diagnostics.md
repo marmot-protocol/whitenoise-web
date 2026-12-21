@@ -44,7 +44,7 @@ Le esportazioni mantengono il JSONL originale completo, inclusi i dettagli degli
 
 ## Altri strumenti
 
-Con **Strumenti di sviluppo** attivo, **Modalità debug chat** aggiunge dettagli tecnici alle conversazioni, e **Pacchetti chiavi** e **Diagnostica di avvio** mostrano informazioni tecniche per i test. **Invio dei log** mostra lo stato dei caricamenti dei log di questo profilo. Se l'invio va in pausa, **Riprendi invio** riprova. **Utilizzo e diagnostica** ha un'azione **Aggiorna** che ricarica la tua scelta di condivisione.
+Con **Strumenti di sviluppo** attivo, **Modalità debug chat** aggiunge dettagli tecnici alle conversazioni, e **Pacchetti chiavi** e **Diagnostica di avvio** mostrano informazioni tecniche per i test. **Simulate Lockdown Mode** (simula la modalità di isolamento) applica su questo dispositivo, a scopo di test, le impostazioni predefinite della [modalità di isolamento](/docs/using/privacy/ios#lockdown-mode) per contenuti multimediali, avatar, anteprime dei link e GIF. **Invio dei log** mostra lo stato dei caricamenti dei log di questo profilo. Se l'invio va in pausa, **Riprendi invio** riprova. **Utilizzo e diagnostica** ha un'azione **Aggiorna** che ricarica la tua scelta di condivisione.
 
 ## Segnala un problema
 

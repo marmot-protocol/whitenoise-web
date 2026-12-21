@@ -4,8 +4,8 @@ Envie fotos, vídeos, mensagens de voz, GIFs e figurinhas, veja o que você rece
 
 ## Antes de compartilhar
 
-- Os metadados das fotos que podem revelar dados pessoais, como a localização, são sempre removidos antes do envio. Verifique se há detalhes incorporados em vídeos e arquivos antes de enviá-los.
-- A pesquisa de GIFs envia sua busca e seu endereço IP ao GIPHY. Abrir um GIF recebido também contata o GIPHY.
+- Metadados que podem identificar você, como a localização, são removidos de fotos e vídeos antes do envio. Outros arquivos são enviados como estão, então verifique primeiro se contêm dados incorporados.
+- A pesquisa de GIFs envia sua busca e seu endereço IP ao GIPHY. Carregar um GIF recebido também contata o GIPHY. Por padrão, os GIFs de conversas aceitas carregam automaticamente. Veja [Configurações de uso de dados](#data-usage-settings).
 - Pacotes de figurinhas e conjuntos de emojis podem carregar imagens de servidores escolhidos por seus autores. Esses servidores podem ver seu endereço IP. Veja [Emojis personalizados](/docs/using/messages/ios#custom-emoji) e [Figurinhas](/docs/using/messages/ios#stickers).
 - Compartilhar mídia com outro app entrega a esse app o conteúdo que você escolher.
 
@@ -19,7 +19,11 @@ Se aparecer **O acesso à câmera está desativado**, toque em **Abrir Configura
 
 ## Adicionar um GIF ou outro anexo
 
-Toque em **+** ao lado do campo de mensagem e escolha **Fotos e vídeos** ou **Arquivos**. Nas versões com pesquisa de GIFs (**Fornecido por** GIPHY), o aviso de privacidade acima aparece antes de você pesquisar. **Cancelar** fecha a pesquisa. Esses anexos ficam aguardando no rascunho até você enviar; toque em **Remover anexo** para descartar um. Vídeos e arquivos devem ter menos de 512 MiB cada.
+Toque em **+** ao lado do campo de mensagem e escolha **Fotos e vídeos**, **Arquivos** ou **GIFs**. Nas versões com pesquisa de GIFs (**Fornecido por** GIPHY), o aviso de privacidade acima aparece antes da pesquisa. **Cancelar** fecha a pesquisa. Os anexos ficam no rascunho até você enviar a mensagem. Toque em **Remover anexo** para descartar um deles. Cada vídeo ou arquivo deve ter menos de 512 MiB.
+
+Você também pode colar fotos ou arquivos copiados no campo de mensagem. Eles entram no rascunho como anexos. Uma mensagem comporta até 10 anexos e um arquivo de áudio. Se você colar mais áudios, o White Noise mantém apenas o primeiro.
+
+Para enviar um arquivo de outro app, abra o painel de compartilhamento do iOS ou o menu para abrir em outro app e escolha White Noise. Selecione uma conversa em **Enviar para**. A conversa abre com o arquivo no rascunho, onde você pode adicionar texto e conferir a mensagem antes de enviar.
 
 **Figurinhas** e **Emojis personalizados** ficam no mesmo menu, mas se comportam de forma diferente: uma figurinha é enviada imediatamente ao ser selecionada, enquanto os emojis personalizados inserem um código curto no seu rascunho de texto. Veja [Mensagens](/docs/using/messages/ios#custom-emoji) para pacotes, conjuntos e avisos de privacidade. Emojis personalizados precisam ser enviados separadamente de fotos e arquivos.
 
@@ -27,20 +31,25 @@ Toque em **+** ao lado do campo de mensagem e escolha **Fotos e vídeos** ou **A
 
 **Soltar envia a gravação**, junto com tudo o que já estiver no campo de mensagem. Isso envia áudio, ao contrário de [manter pressionado para ditar](/docs/using/messages/ios#hold-to-dictate), que envia texto.
 
-1. Mantenha pressionado **Mensagem de voz**, o botão de forma de onda, até a gravação começar; um toque rápido deixa o gravador parado.
-2. Solte para enviar. Para uma gravação mais longa, deslize para cima para continuar gravando sem manter o botão pressionado. Depois, toque em **Enviar**, a seta para cima.
+1. Mantenha pressionado **Mensagem de voz**, o botão em forma de onda, até a gravação começar. Um toque rápido deixa o gravador parado.
+2. Solte para enviar. Para gravar por mais tempo, deslize para cima e continue sem manter o botão pressionado. Toque em **Enviar**, a seta para cima, para enviar, ou em **Parar** para ouvir a gravação primeiro no rascunho.
 3. Deslize para a esquerda durante o toque para cancelar, ou use **Cancelar gravação** depois de travar a gravação.
 
-Se você estiver editando ou o campo de mensagem mudar durante a gravação, a gravação concluída permanece no rascunho para revisão, em vez de ser enviada. **Remover anexo** descarta essa gravação do rascunho.
+A gravação para após 10 minutos e fica no rascunho. Se você estiver editando uma mensagem ou se o campo de mensagem mudar durante a gravação, ela também fica no rascunho. Toque em **Remover anexo** para descartá-la. Para reproduzir, transcrever ou ouvir várias mensagens de voz em sequência, veja [Ouvir mensagens de voz](/docs/using/messages/ios#listen-to-voice-messages).
 
 ## Ver, reproduzir e salvar mídia
 
-- Toque na mídia em uma mensagem para abri-la em tela cheia. Use **Salvar**, **Ir para a mensagem** ou **Mais** para outras ações.
+- Toque em uma foto ou um vídeo na mensagem para abrir em tela cheia. Use **Compartilhar** ou **Encaminhar**, ou abra **Mais** para usar **Salvar** e **Ir para a mensagem**. Imagens WebP animadas são reproduzidas na conversa e em tela cheia.
 - Vídeos e mensagens de voz têm um controle de **Velocidade de reprodução**.
-- Para arquivos, toque em **Abrir anexo**.
-- Se a mídia não carregar, use a ação **Tentar novamente** dela para tentar carregar esse item de novo.
+- Para arquivos, toque em **Abrir anexo**. PDFs, texto simples, Markdown e cartões de contato abrem em uma prévia no White Noise. Links na prévia oferecem **Abrir** e **Copiar**. Toque em **Compartilhar** para passar o arquivo para outro app ou em **Concluído** para fechar a prévia. Outros arquivos, inclusive os grandes demais para a prévia, abrem no painel de compartilhamento do iOS.
+- Se a mídia não carregar, use **Tentar novamente** para tentar recarregar o item.
+- **Anexo não suportado.** significa que esta versão do White Noise não consegue exibir o anexo.
 
-Para tentar reenviar uma mensagem não enviada, toque no aviso de entrega dela e escolha **Tentar novamente** nas opções. Escolha **Excluir** para descartar essa mensagem não enviada.
+**Salvar** adiciona a foto ou o vídeo à sua fototeca. O aviso **Salvo em Fotos** confirma que o arquivo foi salvo. Se aparecer **Permitir acesso a Fotos**, toque em **Abrir Configurações** e permita que o White Noise adicione itens à fototeca. **Não foi possível salvar em Fotos** indica que o dispositivo está sem espaço ou que o app Fotos não aceita o arquivo. No segundo caso, toque em **Compartilhar** e depois em **Salvar em Arquivos**.
+
+> **Antes de passar um arquivo para outro app:** alguns arquivos podem instalar programas, executar código ou alterar configurações ao serem abertos. Ao abrir ou compartilhar um arquivo desse tipo ou um cujo nome não corresponda ao conteúdo, aparece **Cuidado com este arquivo**. Toque em **Continuar mesmo assim** apenas se você confiar em quem enviou e se já esperava receber o arquivo. Caso contrário, toque em **Cancelar**.
+
+Para tentar reenviar uma mensagem que não foi enviada, toque no aviso de entrega e escolha **Tentar novamente**. O White Noise reenvia fotos e arquivos a partir da cópia que guardou, sem precisar selecionar os anexos novamente. Escolha **Excluir** para descartar a mensagem que não foi enviada.
 
 ## Navegar pela mídia compartilhada
 
@@ -58,23 +67,39 @@ Se o White Noise mostrar **Espaço insuficiente**, libere espaço neste disposit
 
 ## Configurações de Uso de dados
 
-Abra **Configurações** e depois **Uso de dados**.
+A tela **Uso de dados** agora se chama **Data & Storage** (dados e armazenamento). Abra **Configurações** e depois **Data & Storage**. Veja todas as opções em [Configurações](/docs/settings/ios).
 
-- **Download automático**: escolha **Nunca**, **Somente Wi-Fi** ou **Wi-Fi e dados móveis** separadamente para **Fotos**, **Áudio**, **Vídeos** e **Arquivos**. Somente Wi-Fi exclui pontos de acesso pessoais e o Modo de Dados Reduzidos. As outras mídias mostram um botão de download. **Redefinir as configurações de download automático** aparece quando suas escolhas diferem dos padrões.
-- **Carregar GIFs remotos automaticamente**: quando ativado, abrir uma conversa pode informar ao GIPHY seu endereço IP e qual GIF foi solicitado. Quando desativado, os GIFs recebidos só são carregados quando você toca neles.
-- **Qualidade da mídia enviada**: escolha **Padrão** ou **Alta** para **Fotos e mensagens de voz**. Os metadados das fotos que podem revelar dados pessoais são removidos nos dois níveis. Os vídeos são enviados sem alterações, então verifique você mesmo se há detalhes identificáveis.
+- **Chat Attachments** (anexos nas conversas): escolha de quem a mídia é baixada automaticamente. **Desativado** impede downloads automáticos. **Contacts** (contatos) inclui as pessoas que você segue e as conversas individuais aceitas. **Accepted Chats** (conversas aceitas), a opção padrão, inclui também todas as conversas e grupos aceitos. A mídia das demais pessoas só é baixada quando você toca nela.
+- **Download automático**: escolha entre **Nunca**, **Somente Wi-Fi** ou **Wi-Fi e dados móveis** separadamente para **Fotos**, **Áudio**, **Vídeos** e **Arquivos**. Somente Wi-Fi exclui pontos de acesso pessoais e o Modo de Dados Reduzidos. **Redefinir as configurações de download automático** aparece quando suas escolhas diferem dos padrões.
+- **Qualidade da mídia enviada**: escolha **Padrão** ou **Alta** para **Fotos e mensagens de voz**. Metadados que podem identificar você, como a localização, são removidos das fotos nos dois níveis. Vídeos são enviados com a qualidade original e sem metadados de localização, dispositivo ou data.
+- **Gerenciar armazenamento**: veja [Gerenciar armazenamento](#manage-storage).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Uso de dados com as opções de download automático de Fotos, Áudio, Vídeos e Arquivos, carregamento de GIFs remotos desativado e Qualidade da mídia enviada em Padrão." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Controles atuais de Uso de dados: downloads automáticos, carregamento de GIFs remotos desativado e Qualidade da mídia enviada. A linha mais antiga Armazenamento de downloads não existe mais. Selecione a imagem para ampliá-la.</figcaption></figure>
+A mídia de convites que você ainda não aceitou sempre aguarda um toque. Enquanto o Modo de Isolamento do iOS estiver ativo, os downloads automáticos começam em **Desativado**. Veja [Modo de Isolamento](/docs/using/privacy/ios#lockdown-mode).
+
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Uso de dados com as opções de download automático de Fotos, Áudio, Vídeos e Arquivos, carregamento de GIFs remotos desativado e Qualidade da mídia enviada em Padrão." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Versão anterior 2026.11.16 (52), quando a tela se chamava Uso de dados e tinha um controle para GIFs remotos. Agora a tela é Data & Storage, descrita acima. Selecione a imagem para ampliá-la.</figcaption></figure>
+
+### Imagens, prévias de links e GIFs
+
+Abra **Configurações > Privacidade e segurança**. Em **Media & External Content** (mídia e conteúdo externo), escolha **Desativado**, **Contacts** ou **Accepted Chats** para cada uma destas opções:
+
+- **Chat Avatars** (avatares nas conversas): fotos de perfil e de grupo.
+- **Chat Attachments**: a mesma opção de Data & Storage.
+- **Link Previews** (prévias de links): carregar uma prévia informa seu endereço IP ao site vinculado e ao servidor da imagem.
+- **Remote GIFs** (GIFs remotos): carregar um GIF informa ao GIPHY seu endereço IP e qual GIF foi solicitado. Quando a opção está desativada, toque em um GIF para carregá-lo.
+
+Cada opção começa em **Accepted Chats**, ou **Desativado** enquanto o Modo de Isolamento estiver ativo. As escolhas feitas em versões anteriores são mantidas. **Reset to Defaults** (restaurar padrões) restaura os valores padrão.
+
+Quando as imagens ainda não foram carregadas, aparece um pequeno selo na imagem no topo da conversa. Toque nela para carregar as fotos de perfil e de grupo da conversa.
 
 ## Armazenamento de downloads
 
-A versão revisada não tem mais uma tela de **Armazenamento de downloads**. As versões anteriores ofereciam aqui uma reserva de espaço livre e limites de tamanho para downloads automáticos. Se o seu app ainda mostrar essa tela, altere os limites e toque em **Salvar**. Para as opções atuais de download, use **Uso de dados > Download automático**; para recuperar espaço, use **Gerenciar armazenamento**, abaixo.
+A versão revisada não tem mais a tela **Armazenamento de downloads**. Versões anteriores ofereciam aqui uma reserva de espaço livre e limites de tamanho para downloads automáticos. Se o seu app ainda mostrar essa tela, altere os limites e toque em **Salvar**. Para as opções atuais, use **Data & Storage > Download automático**. Para recuperar espaço, use **Gerenciar armazenamento**, abaixo.
 
 <figure><a href="/docs/ios/download-storage.svg"><img src="/docs/ios/download-storage.svg" alt="Tela Armazenamento de downloads de uma versão mais antiga do iOS, com limites de espaço livre e de download automático." loading="lazy" width="1206" height="1300" /></a><figcaption class="type-small">Somente na versão anterior 2026.11.10 (48): esta tela foi removida na versão revisada. Selecione a imagem para ampliá-la.</figcaption></figure>
 
 ## Gerenciar armazenamento
 
-Abra **Configurações** e depois **Gerenciar armazenamento**. **Armazenamento usado** mostra o que este perfil mantém neste dispositivo.
+Abra **Configurações > Data & Storage** e toque em **Gerenciar armazenamento**. **Armazenamento usado** mostra o que este perfil mantém neste dispositivo.
 
 <figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gerenciar armazenamento sem anexos, Manter mídia em Para sempre e controles de cache vazios." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">O armazenamento é contado por perfil. Este perfil não tem anexos; nenhuma ação de remoção foi usada na captura. Selecione a imagem para ampliá-la.</figcaption></figure>
 

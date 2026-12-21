@@ -58,6 +58,8 @@ Um ein Relay zu entfernen, wische es nach links und lösche es, oder tippe auf *
 
 **Veröffentlichte Relay-Listen** enthält die aufklappbaren Zeilen **NIP-65** und **Posteingang** mit den in der jeweiligen Liste veröffentlichten Relays und ihrer Anzahl. In der Fußzeile steht **Alle Relay-Listen sind veröffentlicht.**, oder sie nennt die fehlenden Listen und bittet dich, ein Relay hinzuzufügen, um sie zu veröffentlichen. Wenn der Bildschirm nicht geladen werden kann, tippe auf **Erneut versuchen**.
 
+Wenn du dich anmeldest, prüft White Noise die Relay-Listen dieses Profils und kann Änderungen vorschlagen, bevor du fortfährst. Bei einem Relay, das zum Entfernen vorgeschlagen wird, kann der Grund stehen: Dieses Relay ist kostenpflichtig., Dieses Relay verlangt eine Anmeldung, die White Noise nicht geben kann. oder Dieses Relay ist nicht mehr in Betrieb. Wenn die Prüfung unvollständig war, fragt das Speichern des Vorschlags **Ohne vollständige Prüfung speichern?**. **Trotzdem speichern** veröffentlicht die Änderung, und fehlerhafte Relays darin könnten verhindern, dass andere dich finden oder deinen Posteingang erreichen. Wenn ein Relay die Prüfung begrenzt, warte einen Moment und versuche es erneut.
+
 ## Einladungsschlüssel
 
 Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Siehe [Identität und Schlüssel](/docs/settings/identity) sowie Gruppen für [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) oder [Linux](/docs/using/groups/linux).

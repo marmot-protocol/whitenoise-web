@@ -16,6 +16,8 @@
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="「新聊天」畫面，有「新增群組」、「掃描 QR 碼」和名稱或 npub 搜尋欄位。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">在底部以名稱或 npub 搜尋，或選擇「掃描 QR 碼」。此範例中沒有現有聯絡人。選取圖片可放大檢視。</figcaption></figure>
 
+在 iPad 上，聊天列表和已開啟的聊天可以並排顯示。選擇聊天前，右側會顯示 **選擇一個聊天**。
+
 ## 傳送你的第一則訊息
 
 1. 開啟新的聊天，找到邀請你傳送第一則訊息的提示。

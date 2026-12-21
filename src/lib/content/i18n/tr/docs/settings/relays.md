@@ -58,6 +58,8 @@ Bir röleyi kaldırmak için onu sola kaydırıp silin veya **Düzenle**'ye doku
 
 **Yayınlanan Aktarma Listeleri**, her listede yayımlanan rölelerle ve bir sayıyla birlikte genişletilebilir **NIP-65** ve **Gelen kutusu** satırlarına sahiptir. Alt bilgi **Tüm aktarma listeleri yayınlanır.** der veya eksik listeleri adlandırır ve yayımlamak için bir röle eklemenizi ister. Ekran yüklenemezse **Yeniden dene**'ye dokunun.
 
+Oturum açtığınızda White Noise bu profilin röle listelerini denetler ve devam etmeden önce değişiklik önerebilir. Kaldırılması önerilen bir röle için şu gerekçelerden biri görünebilir: “Bu röle ödeme gerektiriyor.”, “Bu röle, White Noise’un sağlayamadığı bir oturum açma istiyor.” veya “Bu röle artık çalışmıyor.” Denetim tamamlanmadıysa, öneriyi kaydederken **Tam Kontrol Olmadan Kaydedilsin mi?** sorusu çıkar. **Yine de Kaydet** değişikliği yayımlar. Listede çalışmayan röleler kalırsa başkaları sizi bulamayabilir veya gelen kutunuza ulaşamayabilir. Bir röle denetimi sınırlandırıyorsa biraz bekleyip yeniden deneyin.
+
 ## Davet anahtarları
 
 Davet anahtarları, diğer adıyla anahtar paketleri, başkalarının sizi gruplara ekleyebilmesi için rölelere yayımlanır. Bkz. [Kimlik ve anahtarlar](/docs/settings/identity) ve Gruplar kılavuzu: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) veya [Linux](/docs/using/groups/linux).

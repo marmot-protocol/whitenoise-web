@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "Paramètres iOS",
-        "description": "Trouvez un paramètre de White Noise sur iPhone et voyez ce qu’il modifie."
+        "description": "Trouvez un paramètre de White Noise sur iPhone, associez vos appareils et voyez ce que chaque paramètre modifie."
     },
     "settings/android/diagnostics": {
         "title": "Diagnostic Android et journaux locaux",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "Installer et configurer White Noise",
-        "description": "Installez White Noise sur iPhone et créez un profil."
+        "description": "Installez White Noise sur iPhone, créez un profil et associez-le à un autre de vos appareils."
     },
     "get-started/first-message/android": {
         "title": "Envoyer un message",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Groupes",
-        "description": "Créez un groupe, gérez les membres et les réglages, quittez-le ou supprimez-le, et récupérez un groupe qui cesse de se synchroniser sur iPhone."
+        "description": "Créez un groupe, gérez les membres et les réglages, vérifiez son chiffrement, quittez-le ou supprimez-le, et récupérez un groupe qui cesse de se synchroniser sur iPhone."
     },
     "using/messages/android": {
         "title": "Messages",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Messages",
-        "description": "Envoyez du texte, dictez un message et utilisez les emojis personnalisés, les autocollants, les messages vocaux et les sondages sur iPhone."
+        "description": "Envoyez du texte, dictez un message, réagissez, partagez des profils, discutez avec un agent et utilisez les emojis personnalisés, les autocollants, les messages vocaux et les sondages sur iPhone."
     },
     "using/media/android": {
         "title": "Médias et téléchargements",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Paramètres de confidentialité et de sécurité",
-        "description": "Confidentialité du sélecteur d’applications, verrouillage automatique, blocage, notifications, aperçus de liens et effacement des données de l’app sur iPhone."
+        "description": "Confidentialité du sélecteur d’applications, verrouillage automatique, blocage, chargement des médias et des liens, mode Isolement et effacement des données de l’app sur iPhone."
     },
     "troubleshooting/access": {
         "title": "Accès au compte",
