@@ -27,7 +27,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 - **Oturum açıldığında White Noise’u başlat**, Mac’inizde oturum açtığınızda White Noise penceresini açar. macOS onay isterse **Oturum açma öğeleri ayarlarını aç** düğmesini tıklayın ve White Noise’a oradan izin verin.
 - **Son seçilen sohbeti geri yükle**, uygulamayı başlattığınızda veya profil değiştirdiğinizde en son açık olan görüşmeyi yeniden açar.
 
-**Hızlı tepkiler**, mesaj işlemlerinde gösterilen emojileri belirler. Bir tepkiyi değiştirmek için üzerine tıklayın. Yerini değiştirmek için Kontrol tuşuna basılı tutarak tıklayın. **Varsayılanları geri yükle** ilk emoji grubunu geri getirir.
+**Hızlı tepkiler**, mesaj işlemlerinde gösterilen emojileri belirler. Bir tepkiyi değiştirmek için üzerine tıklayın. Yerini değiştirmek için Kontrol tuşunu basılı tutarak tıklayın. **Varsayılanları geri yükle** ilk emoji grubunu geri getirir.
 
 ## Çeviri
 
@@ -68,4 +68,4 @@ Denetim kaydını dışa aktarma, **Anahtar paketleri** ve **Karantinadaki Grupl
 
 ## Sürümünüzü bulun
 
-Sürüm, Ayarlar’ın kenar çubuğunun altında **White Noise ·** ifadesinden sonra görünür. Köşeli parantez içinde derleme numarası yer alır. Sorun bildirirken ikisini de belirtin.
+Sürüm, Ayarlar’ın kenar çubuğunun altında **White Noise ·** ifadesinden sonra görünür. Derleme numarası parantez içinde sürümün yanında yer alır. Sorun bildirirken ikisini de belirtin.

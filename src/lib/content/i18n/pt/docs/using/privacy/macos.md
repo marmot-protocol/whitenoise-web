@@ -2,7 +2,7 @@
 
 A maioria desses controles fica nas configurações, em **Privacidade e segurança**.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Seu perfil é público
 

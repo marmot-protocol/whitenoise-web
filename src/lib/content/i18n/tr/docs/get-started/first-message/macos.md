@@ -12,7 +12,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 White Noise kişiyi ararken panelde **Ağınızda aranıyor...** yazar. **Eşleşme yok** yazarsa adresi kişiyle doğrulayın. **Arama tamamlanamadı.** uyarısını görürseniz bağlantınızı kontrol edin ve **Yeniden dene** düğmesini tıklayın.
 
-Bu kişiyle zaten bir sohbetiniz varsa White Noise, kişinin adını içeren **… ile yapılan görüşmeler** başlığını gösterir. Devam etmek için bir görüşme seçin veya **Yeni görüşme başlat** düğmesini tıklayın.
+Bu kişiyle zaten bir sohbetiniz varsa White Noise, **… ile yapılan görüşmeler** başlığında kişinin adını gösterir. Bir görüşmeyi sürdürmek için listeden seçin veya **Yeni görüşme başlat** düğmesini tıklayın.
 
 ## İlk mesajınızı gönderin
 
@@ -27,7 +27,7 @@ Görüşmede **Bu kullanıcıyı engellediniz** yazıyorsa engeli kaldırana kad
 
 ## Yeni birini davet edin
 
-Seçtiğiniz kişi henüz White Noise kullanmıyorsa bir uyarı çıkar ve **Davet etmek** seçeneği sunulur. Bu seçeneği tıklayın ve uygulamayı indirme davetini nasıl paylaşacağınızı seçin.
+Seçtiğiniz kişi henüz White Noise kullanmıyorsa bir uyarıyla birlikte **Davet etmek** seçeneği görünür. Bu seçeneği tıklayın ve kişiyi uygulamayı indirmeye nasıl davet edeceğinizi seçin.
 
 ## Daveti kabul edin veya reddedin
 

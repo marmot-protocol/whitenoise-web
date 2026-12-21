@@ -2,11 +2,11 @@
 
 Use sua chave privada (nsec) para recuperar o acesso ao perfil. Faça um backup da chave antes de sair da conta, excluir o perfil, apagar os dados do app ou mudar de Mac.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## O que o backup da chave recupera
 
-O backup da chave privada recupera sua identidade: o perfil e o acesso à conta. Suas conversas ficam fora desse backup. O histórico de mensagens e o estado de criptografia dos grupos (MLS) ficam nos dispositivos. Ao entrar em um Mac novo só com a chave, suas conversas existentes continuam no dispositivo antigo. Para trazê-las, [vincule o Mac a outro dispositivo](#link-this-mac-to-another-device) que ainda tenha as conversas. Se não puder fazer isso, peça aos membros dos seus grupos um novo convite.
+O backup da chave privada recupera sua identidade: o perfil e o acesso à conta. Suas conversas ficam fora desse backup. O histórico de mensagens e o estado de criptografia dos grupos (MLS) ficam nos dispositivos. Ao entrar em um Mac novo só com a chave, você começa sem suas conversas anteriores. Para trazê-las, [vincule o Mac a outro dispositivo](#link-this-mac-to-another-device) que ainda tenha as conversas. Se não puder fazer isso, peça aos membros dos seus grupos um novo convite.
 
 ## Fazer backup da chave privada
 
@@ -40,7 +40,7 @@ Se o White Noise não conseguir recuperar o andamento da configuração salva pa
 
 ## Vincular este Mac a outro dispositivo
 
-Ao vincular um dispositivo, você o adiciona ao perfil. Ao aprovar a solicitação, pode dar ao dispositivo acesso às conversas existentes e ao histórico delas. O White Noise precisa estar online e com a vinculação de dispositivos ativada nos dois aparelhos. Abra as configurações e selecione **Dispositivos**. Escolha **Adicionar dispositivo…** para aprovar um pedido de outro dispositivo, ou **Vincular este Mac…** se este Mac for o dispositivo novo.
+Ao vincular um dispositivo, você o adiciona ao perfil. Ao aprovar a solicitação, pode dar ao dispositivo acesso às conversas existentes e ao histórico delas. Os dois dispositivos precisam estar online, com o White Noise instalado e a vinculação de dispositivos ativada. Abra as configurações e selecione **Dispositivos**. Escolha **Adicionar dispositivo…** para aprovar um pedido de outro dispositivo, ou **Vincular este Mac…** se este Mac for o dispositivo novo.
 
 **Quando este Mac é o dispositivo novo**
 

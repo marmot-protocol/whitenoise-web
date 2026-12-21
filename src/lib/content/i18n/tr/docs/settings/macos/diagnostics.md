@@ -15,20 +15,20 @@ Ayarlar’ı, ardından **Gizlilik ve güvenlik** bölümünü açın. Paylaşı
 | Ayar | Yüklenen veriler |
 |---|---|
 | Kullanım ve telemetri verilerini paylaş | Özellik kullanım sayıları ve uygulamanın performans ölçümleri. Kullanım verilerinde geçici oturum tanımlayıcıları, telemetride ise sıfırlanabilir bir kurulum tanımlayıcısı kullanılır. İkisinde de hesap veya grup tanımlayıcısı bulunmaz. |
-| Grup tanılama günlüklerini paylaş | Grup ve mesaj tanımlayıcıları, zaman damgaları ve üyelik değişiklikleri içeren teknik günlükler. Üyeler yalnızca özet değeriyle temsil edilen referanslarla tanımlanır. Bu günlükler mesaj içeriklerini, profil adlarını, grup adlarını veya özel anahtarları içermez. |
+| Grup tanılama günlüklerini paylaş | Grup ve mesaj tanımlayıcıları, zaman damgaları ve üyelik değişiklikleri içeren teknik günlükler. Üyeleri tanımlamak için yalnızca üye referanslarının karma (hash) değerleri kullanılır. Bu günlükler mesaj içeriklerini, profil adlarını, grup adlarını veya özel anahtarları içermez. |
 
 > **Günlük paylaşımını açmadan önce**, bu Mac’te daha önce kaydedilen günlüklerin de yüklenebileceğini unutmayın.
 
-Kullanım verilerinin paylaşımı açıkken **Kullanım** ve **Telemetri**, ilgili verilerin gönderilip gönderilemeyeceğini gösterir. Örneğin **Paylaşmaya hazır** veya **Yapılandırılmadı** yazabilir.
+Kullanım ve telemetri paylaşımı açıkken **Kullanım** ve **Telemetri**, ilgili verilerin gönderilip gönderilemeyeceğini gösterir. Örneğin **Paylaşmaya hazır** veya **Yapılandırılmadı** yazabilir.
 
-White Noise sunucuları grup tanılama günlüklerini 30 gün, telemetriyi 90 gün, ürün analiz verilerini ise 180 gün sonra siler. Paylaşımı kapattığınızda yeni kayıt ve otomatik yükleme durur. Yüklenmekte olan bir paket tamamlanabilir. Bu Mac’te veya sunucularda önceden saklanan veriler silinmez.
+White Noise sunucuları grup tanılama günlüklerini 30 gün, telemetriyi 90 gün, ürün analiz verilerini ise 180 gün sonra siler. Paylaşımı kapattığınızda yeni kayıt yapılmaz ve yeni otomatik yükleme başlatılmaz. Başlamış bir yükleme tamamlanabilir. Bu Mac’te veya sunucularda önceden saklanan veriler silinmez.
 
 ## Saklanan günlükler
 
 **Saklanan teşhis kayıtları** bölümü, **Bu Mac’te** ne kadar kayıt tutulduğunu gösterir. Hiç kayıt yoksa **Bu Mac’te saklanan kayıt yok** yazar.
 
 - **Şimdi yükle**, sonraki otomatik yüklemeyi beklemeden saklanan günlükleri gönderir.
-- **Kayıtları temizle…** düğmesi **Teşhis kayıtları temizlensin mi?** onayını açar. Bu Mac’te kayıtlı tüm tanılama verilerini kalıcı olarak kaldırmak için **Kayıtları temizle** düğmesini tıklayın. Paylaşım ayarınız değişmez ve daha önce yüklenen kopyalar sunucularda kalır.
+- **Kayıtları temizle…** düğmesi **Teşhis kayıtları temizlensin mi?** onayını açar. Bu Mac’teki tüm tanılama kayıtlarını kalıcı olarak kaldırmak için **Kayıtları temizle** düğmesini tıklayın. Paylaşım ayarınız değişmez ve daha önce yüklenen kopyalar sunucularda kalır.
 
 **Kayıt saklama** bölümünde **Kayıtları sakla**, günlüklerin bu Mac’te kaç gün kalacağını belirler. **Hesap başına depolama sınırı** günlüklerin kaplayabileceği alanı sınırlar. Eski günlükler otomatik olarak silinir. Depolama sınırı aşıldığında önce en eski gönderilmiş günlükler ve gönderilecek yeri olmayan en eski günlükler silinir. Gönderilmeyi bekleyen günlükler, saklama sürelerinin sonuna kadar korunur.
 

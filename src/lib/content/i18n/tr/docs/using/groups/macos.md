@@ -11,7 +11,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 3. **Grubu Ayarla** bölümünde **Grup adı (gerekli)** alanını doldurun. İsterseniz **Kaybolan mesajlar** ayarını belirleyin.
 4. **Oluştur** düğmesini tıklayın.
 
-Seçtiğiniz biri henüz White Noise kullanmıyorsa uygulama, kişinin bu gruba eklenmeyeceğini belirtir ve **Davet etmek** seçeneğini sunar. Kişiyi davet edin, uygulamayı kurduktan sonra da gruba ekleyin.
+Seçtiğiniz biri henüz White Noise kullanmıyorsa uygulama, kişinin bu gruba eklenmeyeceğini belirtir ve **Davet etmek** seçeneğini sunar. Kişiyi davet edin. Kurulumu tamamladığında onu gruba ekleyin.
 
 Grup açılır ve White Noise, seçtiğiniz kişilere davet gönderir.
 
@@ -58,7 +58,7 @@ Grup sonlandırıldıktan sonra grup bilgilerinde **Bu cihazdan kaldır…** se�
 
 Yöneticiler ayrıca **Yerel Grubu Sil…** seçeneğini görür. Bu seçenek grubun geçmişini ve durumunu bu Mac’ten siler. Grup üyeliğiniz devam eder ve diğer üyeler için grup açık kalır. Bu Mac’te gruba yeniden katılmak için yeni davet gerekir.
 
-## Bildirimler
+## Bildirilen mesajlar
 
 Birisi gruptaki bir mesajı bildirdiğinde bildirim grup içinde paylaşılır ve grup üyeleri bunu okuyabilir. [Mesajlar](/docs/using/messages/macos#report-a-message) kılavuzuna bakın. Yöneticiler grup bilgilerindeki **Bildirimler** bölümünde bu bildirimleri inceler. **Bildirimi Reddet**, bildirimi listeden kaldırır.
 

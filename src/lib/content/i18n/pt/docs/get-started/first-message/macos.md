@@ -2,7 +2,7 @@
 
 As duas pessoas precisam do White Noise ou de outro cliente compatível com Marmot, configurado e conectado. A chave pública Nostr, um endereço que começa com `npub`, identifica a pessoa. O app dela também precisa publicar chaves de convite para que você possa iniciar a conversa. Se isso falhar, veja [Problemas com convites](/docs/troubleshooting/invitations).
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Iniciar uma conversa
 
@@ -31,6 +31,6 @@ Se a pessoa selecionada ainda não usa o White Noise, aparece um aviso com a op�
 
 ## Aceitar ou recusar um convite
 
-Quando alguém convida você, a conversa aparece na lista com **Convite pendente**. Ao abrir, você vê a mensagem **Alguém convidou você para uma conversa segura.**. Clique em **Aceitar** para participar ou em **Recusar** para recusar. Se você recusar, a conversa desaparece da lista. Para ver só os convites, escolha **Convites** no filtro da lista de conversas.
+Quando alguém convida você, a conversa aparece na lista com **Convite pendente**. Ao abri-la, você vê um aviso como **Alguém convidou você para uma conversa segura.** Clique em **Aceitar** para participar ou em **Recusar**. Se você recusar, a conversa desaparece da lista. Para ver só os convites, escolha **Convites** no filtro da lista de conversas.
 
 Veja [Problemas com convites](/docs/troubleshooting/invitations) se precisar de ajuda.

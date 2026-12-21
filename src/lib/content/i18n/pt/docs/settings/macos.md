@@ -2,7 +2,7 @@
 
 Abra **White Noise > Configurações…** ou pressione Command + vírgula. As configurações abrem na janela principal, com as páginas na barra lateral. Digite em **Buscar**, no alto da barra lateral, para encontrar uma configuração pelo nome.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do perfil**, **Dispositivos**, **Notificações**, **Aparência**, **Privacidade e segurança**, **Uso de dados**, **Relays** e **Agentes de IA**. O segundo reúne os ajustes do app: **Preferências**, **Suporte**, **Doar** e **Ferramentas de desenvolvedor**. **Dispositivos** só aparece quando a vinculação de dispositivos está disponível. **Eliminar perfil** e **Sair…** ficam na parte inferior da barra lateral, acima da versão e do número de compilação.
 
@@ -25,7 +25,7 @@ O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do
 **Inicialização**
 
 - **Abrir o White Noise ao fazer login** abre a janela do White Noise quando você inicia a sessão no Mac. Se o macOS pedir aprovação, clique em **Abrir configurações de itens de início** e autorize o White Noise lá.
-- **Restaurar a última conversa selecionada** reabre a última conversa que você tinha aberto ao iniciar o app ou trocar de perfil.
+- Ao iniciar o app ou trocar de perfil, **Restaurar a última conversa selecionada** reabre a conversa que você estava vendo.
 
 **Reações rápidas** define os emojis que aparecem nas ações da mensagem. Clique em uma reação para substituí-la. Para movê-la, pressione Control ao clicar. **Restaurar padrões** recupera o conjunto original.
 
@@ -33,7 +33,7 @@ O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do
 
 Em **Preferências > Tradução**, escolha um idioma em **Traduzir para**. **Igual ao idioma do app** usa o idioma que você escolheu em **Idioma**.
 
-Para traduzir uma mensagem recebida, escolha **Traduzir** no menu dela. A tradução da Apple funciona neste Mac e baixa o idioma assim que precisar dele pela primeira vez. A seção avisa se o recurso não estiver disponível no seu Mac.
+Para traduzir uma mensagem recebida, escolha **Traduzir** no menu dela. O Apple Translation traduz no próprio Mac e baixa um idioma na primeira vez em que você precisa dele. A seção avisa se o recurso não estiver disponível no seu Mac.
 
 ## Ditado
 
@@ -55,7 +55,7 @@ Veja [Relays](/docs/settings/relays) para saber como eles funcionam.
 
 Um agente roda em uma máquina ou servidor seu, usa uma conta separada e aparece como qualquer outro contato. Use apenas um agente em que você confia.
 
-Em **Conectores**, clique em **Pré-visualizar prompt** para ler o prompt de configuração. Depois, clique em **Copiar prompt** e cole o texto no seu agente. O prompt inclui seu npub, que é público, e mantém sua chave privada em segredo. Em **Configuração manual**, você pode usar **Copiar chave pública** e abrir a **Documentação do conector de agentes**.
+Em **Conectores**, clique em **Pré-visualizar prompt** para ler o prompt de configuração. Depois, clique em **Copiar prompt** e cole o texto no seu agente. A única chave incluída no prompt é a pública (npub). Em **Configuração manual**, você pode usar **Copiar chave pública** e abrir a **Documentação do conector de agentes**.
 
 ## Suporte e doações
 
@@ -68,4 +68,4 @@ Ative **Modo de desenvolvedor** para usar as ferramentas de diagnóstico, entre 
 
 ## Encontrar sua versão
 
-No fim da barra lateral das configurações, **White Noise ·** aparece seguido da versão e do número de compilação entre colchetes. Inclua os dois quando relatar um problema.
+No fim da barra lateral das configurações, **White Noise ·** aparece seguido da versão e do número de compilação entre parênteses. Inclua os dois quando relatar um problema.

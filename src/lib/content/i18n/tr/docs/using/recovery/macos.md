@@ -36,7 +36,7 @@ Uzak imzalayıcıyla oturum açtıysanız **Özel anahtar** satırında **Bu Mac
 2. Anahtarınızı **Özel anahtar** alanına yapıştırın. Anahtar nsec ile başlar.
 3. **Oturum aç** düğmesini tıklayın ve kurulum listesindeki adımları tamamlayın.
 
-Kurulum, profilin kayıtlı oturum açma ilerlemesini geri yükleyemezse White Noise **Giriş kurulumunu kurtar** seçeneğini sunar. Bu işlem profilin oturumunu kapatır ve okunamayan kurulum verilerinin yerini alır. Rölelerde daha önce yayımlanan hiçbir şeyi geri almaz. Yeniden oturum açmak için özel anahtarınıza veya uzak imzalayıcınıza ihtiyacınız olur.
+White Noise, bir profilin kayıtlı oturum açma adımlarını geri yükleyemezse **Giriş kurulumunu kurtar** seçeneğini sunar. Bu işlem profilin oturumunu kapatır ve okunamayan kurulum verilerini yenileriyle değiştirir. Rölelerde daha önce yayımlanan bilgiler kalır. Yeniden oturum açmak için özel anahtarınıza veya uzak imzalayıcınıza ihtiyacınız olur.
 
 ## Bu Mac’i başka bir cihaza bağlayın
 
@@ -52,7 +52,7 @@ Cihaz bağlamak, profilinize bir cihaz ekler. İsteği onayladığınızda cihaz
 
 **Yeni cihaz başka bir cihaz ise**
 
-1. Yeni cihazda, özel anahtarıyla bu profilde oturum açın.
+1. Yeni cihazda bu profilin özel anahtarıyla oturum açın.
 2. O cihazda Ayarlar’ı, ardından **Cihazlar** bölümünü açın ve bağlama isteği gönderin.
 3. Bu Mac’te **Cihaz Ekle…** düğmesini tıklayın. İstek burada görünür.
 4. İki ekrandaki emojileri karşılaştırın. Yalnızca aynı emojiler aynı sıradaysa **Eşleşiyor** düğmesini tıklayın. Aksi halde **Eşleşmiyor** düğmesini tıklayın.

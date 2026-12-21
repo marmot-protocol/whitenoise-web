@@ -2,7 +2,7 @@
 
 O White Noise para macOS mostra notificações de mensagens no Mac enquanto o app está aberto. Quando você fecha o White Noise, os avisos param porque o app não oferece notificações push. Abra as configurações e selecione **Notificações**.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Permitir notificações
 
@@ -34,14 +34,14 @@ Em **Pré-visualização**, escolha:
 - A conversa que você está vendo.
 - Conversas silenciadas. Para silenciar, clique com o botão direito na conversa da lista e escolha **Silenciar**, ou use **Silenciar** nas informações da conversa.
 - Conversas arquivadas.
-- Mensagens de um convite que você ainda não aceitou. O próprio convite gera um aviso.
+- Mensagens de um convite que você ainda não aceitou. O convite em si gera uma única notificação.
 
 Quando as notificações são permitidas, o ícone do White Noise no Dock mostra a contagem de mensagens não lidas.
 
 ## Se as notificações não aparecerem
 
 1. Confirme nos Ajustes do Sistema que as notificações do White Noise estão permitidas.
-2. Verifique se **Notificações locais** está ativado para o perfil atual.
+2. Verifique se a opção **Notificações locais** está ativada para o perfil atual.
 3. Veja se a conversa está silenciada ou arquivada.
 4. Mantenha o White Noise aberto. O app verifica se há mensagens quando você o abre.
 

@@ -2,7 +2,7 @@
 
 O White Noise para macOS tem duas opções de compartilhamento. Ambas são opcionais e se aplicam a todas as contas deste Mac. Os envios só começam depois que você ativa o compartilhamento. Você também pode definir por quanto tempo os logs ficam no Mac, apagá-los e exportar logs de auditoria. Veja a [política de privacidade](/privacy).
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 Na primeira vez que você abre a lista de conversas, o painel **Ajude a melhorar o White Noise** mostra essas duas opções. Ambas vêm desativadas. Se você fechar o painel sem ativar nenhuma, as duas ficam marcadas como desativadas. Você pode mudar a escolha depois.
 
@@ -14,14 +14,14 @@ Abra as configurações e selecione **Privacidade e segurança**. As opções de
 
 | Opção | Dados enviados |
 |---|---|
-| Compartilhar uso e telemetria | Contagens de uso dos recursos e métricas de desempenho do app. Os dados de uso usam identificadores temporários de sessão. A telemetria usa um identificador de instalação que pode ser redefinido. Nenhum desses dados inclui identificadores de contas ou grupos. |
+| Compartilhar uso e telemetria | Contagens de uso dos recursos e métricas de desempenho do app. Os dados de uso são associados a identificadores temporários de sessão. A telemetria usa um identificador de instalação que pode ser redefinido. Nenhum desses dados inclui identificadores de contas ou grupos. |
 | Compartilhar registros de diagnóstico de grupos | Logs técnicos com identificadores de grupos e mensagens, data e hora e mudanças de membros. Os membros são identificados apenas por referências transformadas em hashes. Os logs nunca incluem conteúdo de mensagens, nomes de perfis ou grupos, nem chaves privadas. |
 
 > **Antes de ativar o compartilhamento de logs:** Os logs que já estão armazenados neste Mac também podem ser enviados.
 
 Com o compartilhamento de dados de uso ativado, **Uso** e **Telemetria** mostram se cada tipo de dado pode ser enviado, por exemplo, **Pronto para compartilhar** ou **Não configurado**.
 
-Os servidores do White Noise apagam os logs de diagnóstico de grupos após 30 dias, a telemetria após 90 dias e os dados de análise de uso do produto após 180 dias. Desativar o compartilhamento interrompe os novos registros e envios automáticos. Um lote que já estiver sendo enviado pode chegar ao destino. Os dados já armazenados no Mac ou nos servidores permanecem.
+Os servidores do White Noise apagam os logs de diagnóstico de grupos após 30 dias, a telemetria após 90 dias e os dados de análise de uso do produto após 180 dias. Desativar o compartilhamento interrompe os novos registros e envios automáticos. Um envio que já estiver em andamento pode ser concluído. Os dados já armazenados no Mac ou nos servidores permanecem.
 
 ## Logs armazenados
 

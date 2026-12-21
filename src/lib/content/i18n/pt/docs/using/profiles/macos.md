@@ -1,8 +1,8 @@
 # Seu perfil
 
-Seu perfil contém nome, foto, endereço Nostr e uma descrição curta. Outras pessoas veem essas informações quando encontram seu perfil ou conversam com você. Qualquer pessoa com acesso à rede, inclusive por outros apps, pode vê-las. As fotos podem continuar na internet mesmo depois que você as remove do perfil.
+Seu perfil contém nome, foto, endereço Nostr e uma descrição curta. Outras pessoas veem essas informações quando encontram seu perfil ou conversam com você. Trate esses dados como públicos. Qualquer pessoa na mesma rede pode vê-los, inclusive quem usa outros apps. As fotos podem continuar na internet mesmo depois que você as remove do perfil.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos). Para abrir as configurações, escolha **White Noise > Configurações…** ou pressione Command + vírgula.
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos). Para abrir as configurações, escolha **White Noise > Configurações…** ou pressione Command + vírgula.
 
 ## Editar suas informações
 

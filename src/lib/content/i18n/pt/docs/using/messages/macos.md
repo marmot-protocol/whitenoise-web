@@ -1,8 +1,8 @@
 # Mensagens
 
-Escreva, responda, reaja, edite e organize mensagens no White Noise para macOS. Para arquivos, GIFs e figurinhas, veja [Mídia e downloads](/docs/using/media/macos).
+Escreva, edite e organize mensagens no White Noise para macOS. Você também pode responder a mensagens e reagir a elas. Para arquivos, GIFs e figurinhas, veja [Mídia e downloads](/docs/using/media/macos).
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Escrever e enviar
 
@@ -25,7 +25,7 @@ Passe o cursor sobre uma mensagem para ver **Reagir**, **Responder** e **Mais**.
 - **Copiar texto** copia o texto da mensagem.
 - **Encaminhar…** abre **Encaminhar para**. Escolha uma ou mais conversas. Use **Pesquisar chats** para filtrar a lista.
 - **Informações da mensagem…** mostra quem enviou a mensagem, quando ela foi enviada, seu status e quando expira.
-- **Traduzir** traduz a mensagem para o idioma escolhido neste Mac. Veja [Configurações do macOS](/docs/settings/macos#translation). Clique em **Mostrar original** para voltar ao original.
+- **Traduzir** mostra a mensagem no idioma escolhido. A tradução acontece neste Mac. Veja [Configurações do macOS](/docs/settings/macos#translation). Clique em **Mostrar original** para voltar ao original.
 
 ## Editar uma mensagem
 
@@ -38,11 +38,11 @@ Uma mensagem editada mostra **Editado**. Clique nessa marca para abrir **Histór
 > **Aviso:** **Excluir para todos** remove a mensagem para todos os membros da conversa.
 
 1. Escolha **Excluir…** no menu da mensagem.
-2. Em **Excluir a mensagem?**, clique em **Excluir deste dispositivo** para ocultar a mensagem só neste Mac ou em **Excluir para todos** para excluir para todos.
+2. Em **Excluir a mensagem?**, clique em **Excluir deste dispositivo** para ocultar a mensagem só neste Mac ou em **Excluir para todos** para removê-la para todos os membros.
 
 Uma mensagem que nunca foi entregue é removida só deste Mac, pois ninguém a recebeu.
 
-Para agir em várias mensagens de uma vez, escolha **Selecionar** no menu de uma mensagem, marque as outras e clique em **Encaminhar** ou **Excluir** na barra que aparece. Clique em **Cancelar seleção** para sair da seleção.
+Para encaminhar ou excluir várias mensagens de uma vez, escolha **Selecionar** no menu de uma mensagem, marque as outras e clique em **Encaminhar** ou **Excluir** na barra que aparece. Clique em **Cancelar seleção** para sair da seleção.
 
 ## Enquetes
 

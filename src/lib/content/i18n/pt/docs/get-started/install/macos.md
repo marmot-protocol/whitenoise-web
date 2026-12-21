@@ -1,8 +1,8 @@
 # Instalar e configurar o White Noise
 
-O White Noise para macOS funciona em um Mac com Apple silicon e macOS 15.6 ou posterior. Crie um perfil ou entre com uma identidade Nostr que você já usa.
+O White Noise para macOS funciona em um Mac com Apple silicon e macOS 15.6 ou posterior. Crie um perfil ou entre com uma identidade Nostr que você já tem.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos). Os guias deste app ainda não têm capturas de tela.
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos). Os guias deste app ainda não têm capturas de tela.
 
 ## Obter o app
 
@@ -46,12 +46,12 @@ Com um assinador remoto, a chave privada fica no assinador e o White Noise pede 
 
 Depois que você entra, o White Noise passa por **Seu perfil**, **Pessoas que você segue**, **Seus relays**, **Caixa de mensagens**, **Conversas neste Mac** e **Mensagens seguras**. Ao lado de cada item, aparece **Aguardando**, **Verificando…**, **Concluído** ou **Ignorado**. Se aparecer **Revisar ou pular** ou **Corrija para continuar**, clique em **Revisar e continuar** para ver o que precisa fazer.
 
-**Antes de salvar uma lista de relays:** Ao salvar, você publica a lista e substitui a anterior. Os endereços que ficaram de fora são removidos. Confira cada endereço antes de aprovar.
+**Antes de salvar uma lista de relays:** Ao salvar, você publica a lista como sua lista pública de relays e substitui a anterior. Os endereços que ficaram de fora são removidos. Confira cada endereço antes de aprovar.
 
 - Em **Seu perfil**, se o White Noise não encontrar um perfil, ele pede que você crie um. Clique em **Salvar** para publicá-lo ou em **Agora não** para pular.
 - Em **Seus relays** e **Caixa de mensagens**, os relays da caixa de entrada recebem convites para novas conversas e grupos. Se o White Noise não encontrar uma lista que possa usar, escolha **Usar relays padrão** ou clique em **Encontrar meus relays** para buscar em um relay que você já usou com esse perfil. A busca não publica nada. As funções de leitura e gravação são definidas por relay. Mantenha pelo menos um relay de gravação. Clique em **Revisar alterações** para conferir a lista antes de publicá-la.
 - Em **Conversas neste Mac**, entrar com o perfil por si só não restaura suas conversas ou mensagens. Se usar outro dispositivo, mantenha o app e os dados nele até conferir as conversas neste Mac. Para trazer conversas de outro dispositivo, veja [Vincular este Mac a outro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
-- **Mensagens seguras** precisa estar pronto antes que você possa abrir a lista de conversas.
+- O item **Mensagens seguras** precisa estar pronto para você abrir a lista de conversas.
 
 Quando aparecer **Tudo pronto para conversar**, clique em **Abrir conversas**. Se uma etapa falhar, clique em **Tentar novamente**. Para interromper o processo, clique em **Cancelar início de sessão**. O perfil fica desconectado neste Mac e mantém as alterações já feitas.
 

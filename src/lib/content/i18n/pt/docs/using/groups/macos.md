@@ -2,7 +2,7 @@
 
 Um grupo é uma conversa criptografada com vários membros. Para você adicionar alguém, essa pessoa já precisa usar o White Noise ou outro cliente compatível com Marmot.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Criar um grupo
 
@@ -37,14 +37,14 @@ Todos os membros veem o nome e a descrição. Para remover a descrição, deixe 
 ## Gerenciar membros
 
 - Para adicionar pessoas, clique em **Adicionar membros…** em **Membros**, selecione as pessoas em **Nome ou npub** e clique em **Convidar**.
-- Para encontrar alguém em um grupo grande, use **Pesquisar membros** ou clique em **Ver todos os … membros** para mostrar todos os membros.
+- Para encontrar alguém em um grupo grande, use **Pesquisar membros** ou clique em um botão como **Ver todos os 9 membros** para abrir a lista completa.
 - Clique em um membro para abrir as informações dele. Os administradores também veem **Tornar administrador**, **Remover administrador** e **Remover do grupo…**.
 
 ## Deixar de administrar ou sair
 
 **Renunciar como administrador…** permite deixar de ser administrador e continuar no grupo. Para recuperar a função, outro administrador precisa concedê-la a você. Torne outro membro administrador antes de renunciar.
 
-**Sair do grupo…** faz com que esta conta pare de receber mensagens do grupo. Se você for o único administrador, o White Noise pede que você use **Escolha um novo administrador** para selecionar alguém e clique em **Tornar administrador e sair**. Depois de sair, você ainda pode ler o histórico, mas não pode enviar mensagens novas.
+**Sair do grupo…** faz com que esta conta pare de receber mensagens do grupo. Se você for o único administrador, selecione alguém em **Escolha um novo administrador** e clique em **Tornar administrador e sair**. Depois de sair, você ainda pode ler o histórico, mas não pode enviar mensagens novas.
 
 ## Encerrar um grupo
 

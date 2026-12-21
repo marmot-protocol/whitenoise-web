@@ -6,7 +6,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 ## Profiliniz herkese açıktır
 
-Aynı ağda başka uygulamalar kullananlar da dahil olmak üzere herkes adınızı, fotoğrafınızı ve hakkınızdaki açıklamayı görebilir. Ad olarak takma ad kullanabilirsiniz. Fotoğraflar, profilinizden kaldırdıktan sonra da internette kalabilir.
+Aynı ağda başka uygulamalar kullananlar da dahil olmak üzere herkes adınızı, fotoğrafınızı ve hakkınızdaki açıklamayı görebilir. Ad olarak takma ad kullanabilirsiniz. Profilinizden kaldırdığınız fotoğraflar internette kalabilir.
 
 ## Tanılama
 
@@ -16,9 +16,9 @@ Aynı ağda başka uygulamalar kullananlar da dahil olmak üzere herkes adınız
 
 Bazı içerikler sohbetlerinizin dışındaki sunuculardan yüklenir. İçerik yüklendiğinde bu sunucular IP adresinizi öğrenir. **Uzak İçerik** bölümünde şu ayarlar bulunur.
 
-- **Uzak GIF’leri otomatik yükle** açıkken, bir görüşme açtığınızda IP adresiniz ve istenen GIF GIPHY’ye iletilebilir. Ayar kapalıyken gelen GIF’ler ancak üzerlerine tıkladığınızda yüklenir.
-- **Çıkartmaları otomatik yükle** açıkken, bir görüşme açtığınızda IP adresiniz ve istenen çıkartma, çıkartma paketinin sunucusuna iletilebilir. Ayar kapalıyken yüklemediğiniz paketlerdeki çıkartmalar ancak üzerlerine tıkladığınızda yüklenir.
-- **Bağlantı önizlemelerini göster**, sohbetlerdeki bağlantıların başlığını ve görselini ve bağlantıların yönlendirdiği Nostr gönderilerini gösterir. Önizleme yüklendiğinde IP adresiniz bağlantıdaki siteye, görsellerini barındıran sitelere ve gönderinin alındığı rölelere ve arama hizmetlerine iletilir.
+- **Uzak GIF’leri otomatik yükle** açıkken bir sohbeti açtığınızda GIPHY, IP adresinizi ve hangi GIF’in istendiğini görebilir. Ayar kapalıyken gelen GIF’ler ancak üzerlerine tıkladığınızda yüklenir.
+- **Çıkartmaları otomatik yükle** açıkken bir sohbeti açtığınızda paket sunucusu, IP adresinizi ve hangi çıkartmanın istendiğini görebilir. Ayar kapalıyken yüklemediğiniz paketlerdeki çıkartmalar ancak üzerlerine tıkladığınızda yüklenir.
+- **Bağlantı önizlemelerini göster**, sohbetlerdeki bağlantıların başlık ve görsellerinin yanı sıra bağlantıların yönlendirdiği Nostr gönderilerini de gösterir. Önizleme yüklendiğinde IP adresinizi bağlantının yönlendirdiği site, görselleri barındıran siteler ve gönderiyi bulup getirmek için kullanılan röleler ile arama hizmetleri görür.
 
 Göndermek üzere GIPHY’de GIF aradığınızda veya web’de profil fotoğrafı aradığınızda da arama sorgunuz ilgili hizmete iletilir.
 
@@ -33,7 +33,7 @@ Kişinin mesajları yeniden görünür ve ona mesaj gönderebilirsiniz. Birini e
 
 ## Uygulama verilerini silin
 
-> **Uygulama verilerini sil…** tüm hesapların oturumunu kapatır ve sohbetler ile mesajlar dahil tüm White Noise verilerini bu Mac’ten kalıcı olarak kaldırır. White Noise yeni kurulmuş durumuna döner. İşlem geri alınamaz. Önce her profilin özel anahtarını yedekleyin ve tüm yedeklerin kaydedildiğini doğrulayın.
+> **Uygulama verilerini sil…** tüm hesapların oturumunu kapatır ve sohbetler ile mesajlar dahil tüm White Noise verilerini bu Mac’ten kalıcı olarak kaldırır. Uygulama ilk kurulduğu duruma döner. İşlem geri alınamaz. Önce her profilin özel anahtarını yedekleyin ve tüm yedeklerin kaydedildiğini doğrulayın.
 
 1. **Gizlilik ve güvenlik** bölümündeki **Cihaz verileri** altında **Uygulama verilerini sil…** düğmesini tıklayın.
 2. **Uygulama verileri silinsin mi?** sorusu göründüğünde **Uygulama verilerini sil** düğmesini tıklayın.

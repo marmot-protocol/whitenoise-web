@@ -1,12 +1,12 @@
 # Bildirimler
 
-macOS için White Noise, uygulama çalışırken Mac’inizde mesaj bildirimleri oluşturur. Mac uygulamasında push ayarı yoktur. Bu nedenle White Noise kapalıyken hiçbir bildirim gelmez. Ayarlar’ı, ardından **Bildirimler** bölümünü açın.
+macOS için White Noise, uygulama çalışırken Mac’inizde mesaj bildirimleri gösterir. Mac uygulamasında anlık bildirim (push) ayarı bulunmadığı için White Noise kapalıyken bildirim gelmez. Ayarlar’ı, ardından **Bildirimler** bölümünü açın.
 
 Metin [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 ## Bildirimlere izin verin
 
-macOS henüz sormadıysa sayfada **Bildirimlere henüz izin verilmedi** mesajı ve **Bildirimlere izin ver** düğmesi görünür.
+macOS henüz bildirim izni istemediyse sayfada **Bildirimlere henüz izin verilmedi** mesajı ve **Bildirimlere izin ver** düğmesi görünür.
 
 1. **Bildirimlere izin ver** düğmesini tıklayın.
 2. macOS isteminde **İzin Ver** düğmesini tıklayın.
@@ -43,7 +43,7 @@ Bildirimlere izin verildiğinde Dock’taki White Noise simgesi okunmamış mesa
 1. Sistem Ayarları’nda White Noise için bildirimlere izin verildiğini doğrulayın.
 2. Geçerli profil için **Yerel bildirimler** seçeneğinin açık olduğunu kontrol edin.
 3. Sohbetin sessize alınmadığını veya arşivlenmediğini kontrol edin.
-4. White Noise’u çalışır durumda tutun. Uygulama, siz açtığınızda mesajları kontrol eder.
+4. White Noise’u açık tutun. Uygulama açıldığında yeni mesaj olup olmadığını kontrol eder.
 
 ## İlgili
 

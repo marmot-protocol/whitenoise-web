@@ -63,7 +63,7 @@ Oy vermek için bir seçeneği tıklayın. **Oyları Gör…** düğmesi kimin h
 Sohbet listesinin üstündeki filtrede **Sohbetler**, **Okunmadı**, **Davetler**, **Arşivlenmiş** ve **Ayrılınan Sohbetler** seçenekleri görünür. Aşağıdaki işlemler için listedeki bir sohbete sağ tıklayın.
 
 - **Okunmadı olarak işaretle**, **Sabitle** ve **Arşivle**.
-- **Sessize al** ile 1 saat, 8 saat, 1 gün, 1 hafta veya **Her zaman** seçeneklerinden birini seçin. **Sesi aç** bildirimi yeniden etkinleştirir.
+- **Sessize al** ile 1 saat, 8 saat, 1 gün, 1 hafta veya **Her zaman** seçeneklerinden birini seçin. **Sesi aç**, sohbetin bildirimlerini yeniden etkinleştirir.
 - **Sohbetten Ayrıl…**, bu hesabın sohbetten gelen mesajları almasını durdurur.
 - **Bu cihazdan sil…**, görüşmeyi yalnızca bu Mac’ten kaldırır.
 

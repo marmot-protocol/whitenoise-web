@@ -1,8 +1,8 @@
 # Contatos
 
-No Mac, seus contatos são as pessoas que você segue. Elas aparecem em **Contatos** quando você inicia uma conversa. Cada pessoa tem um painel de informações em que você pode enviar uma mensagem, seguir, dar um apelido ou bloquear.
+No Mac, seus contatos são as pessoas que você segue. Elas aparecem em **Contatos** quando você inicia uma conversa. No painel de informações de cada pessoa, você pode enviar uma mensagem a ela, segui-la, dar um apelido ou bloqueá-la.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Encontrar uma pessoa
 

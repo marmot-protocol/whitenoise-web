@@ -1,6 +1,6 @@
 # Profiliniz
 
-Profiliniz adınızı, fotoğrafınızı, Nostr adresinizi ve kısa bir açıklamayı içerir. Sizi bulan veya sizinle sohbet eden kişiler bu bilgileri görür. Bunları herkese açık bilgiler olarak değerlendirin. Aynı ağda başka uygulamalar kullananlar da dahil olmak üzere herkes bu bilgileri görebilir. Fotoğraflar, profilinizden kaldırdıktan sonra da internette kalabilir.
+Profiliniz adınızı, fotoğrafınızı, Nostr adresinizi ve kısa bir açıklamayı içerir. Sizi bulan veya sizinle sohbet eden kişiler bu bilgileri görür. Bu bilgiler, aynı ağdaki başka uygulamaları kullananlar dahil herkese açıktır. Profilinizden kaldırdığınız fotoğraflar internette kalabilir.
 
 Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır. Ayarlar’ı açmak için **White Noise > Ayarlar…** komutunu seçin veya Komut ve virgül tuşlarına birlikte basın.
 
@@ -29,11 +29,11 @@ White Noise bu Mac’te birden fazla profilin oturumunu açık tutabilir. Her pr
 1. Ayarlar’da kenar çubuğunun en altındaki **Oturumu kapat…** seçeneğini tıklayın.
 2. **Bu Mac’teki verileri sil** seçeneğini kapalı bırakın ve **Oturumu kapat** düğmesini tıklayın.
 
-Oturumunuz kapanır. Hesap ve yerel verileri bu Mac’te kalır. Daha sonra özel anahtarınızla yeniden oturum açabilirsiniz.
+Oturumunuz kapanır. Hesap bu Mac’te yerel verileriyle birlikte kalır. Daha sonra özel anahtarınızla yeniden oturum açabilirsiniz.
 
 > **Bu Mac’teki verileri sil** seçeneğini açmak, bu hesabı ve hesabın tüm yerel verilerini bu Mac’ten kaldırır. İşlem geri alınamaz. Önce özel anahtarınızı yedekleyin.
 
-Oturumu kapatırken verileri silmek için **Bu Mac’teki verileri sil** seçeneğini açın, **Profil adı** alanına profil adını yazın ve **Oturumu kapat ve verileri sil** düğmesini tıklayın. Bu Mac diğer cihazlarınıza bağlıysa o cihazlar bulundukları sohbetleri korur ve bu Mac’i sohbetlerden çıkarmayı tamamlar. Bu işlem yaklaşık 30 saniye sürebilir.
+Oturumu kapatırken verileri silmek için **Bu Mac’teki verileri sil** seçeneğini açın, **Profil adı** alanına profil adını yazın ve **Oturumu kapat ve verileri sil** düğmesini tıklayın. Bu Mac diğer cihazlarınıza bağlıysa o cihazlar katıldıkları sohbetleri korur ve bu Mac’i sohbetlerden çıkarır. Bu işlem yaklaşık 30 saniye sürebilir.
 
 ## Profili silin
 

@@ -14,7 +14,7 @@ White Noise açıldığında karşılama ekranında **Oturum aç** ve **Kayıt O
 
 ## Yeni bir profil oluşturun
 
-**Profiliniz herkese açıktır.** Aynı ağdaki başka uygulamaları kullananlar da dahil olmak üzere herkes adınızı, fotoğrafınızı ve hakkınızdaki açıklamayı görebilir. Ad olarak takma ad kullanabilirsiniz. Fotoğraflar, profilinizden kaldırdıktan sonra da internette kalabilir.
+**Profiliniz herkese açıktır.** Aynı ağdaki başka uygulamaları kullananlar da dahil olmak üzere herkes adınızı, fotoğrafınızı ve hakkınızdaki açıklamayı görebilir. Ad olarak takma ad kullanabilirsiniz. Profilinizden kaldırdığınız fotoğraflar internette kalabilir.
 
 1. Karşılama ekranında **Kayıt Ol** düğmesini tıklayın.
 2. **Profilinizi Oluşturun** bölümünde **Ad** alanını doldurun. **Hakkında** alanı ve fotoğraf isteğe bağlıdır.
@@ -49,11 +49,11 @@ Oturum açtıktan sonra White Noise **Profilin**, **Takip Ettiğin Kişiler**, *
 **Röle listesini kaydetmeden önce** her adresi kontrol edin. Kaydettiğinizde liste herkese açık röle listeniz olarak yayımlanır ve önceki listenin yerini alır. Dışarıda bıraktığınız kayıtlar kaldırılır.
 
 - White Noise **Profilin** adımında bir profil bulamazsa sizden bir profil oluşturmanızı ister. Profili yayımlamak için **Kaydet**, adımı atlamak için **Şimdi Değil** düğmesini tıklayın.
-- **Rölelerin** ve **Mesaj Gelen Kutusu** adımlarında, gelen kutusu röleleri yeni sohbet ve grup davetlerini alır. Kullanılabilir bir röle listesi bulunamazsa **Varsayılan Aktarıcıları Kullan** seçeneğini seçebilir ya da **Rölelerimi Bul** ile bu profilde daha önce kullandığınız bir rölede arama yapabilirsiniz. Arama sırasında hiçbir şey yayımlanmaz. Okuma ve yazma rolleri her röle için ayrı ayrı belirlenir. En az bir yazma rölesi bırakın. Liste yayımlanmadan önce kontrol etmek için **Değişiklikleri Gözden Geçir** düğmesini tıklayın.
+- **Rölelerin** ve **Mesaj Gelen Kutusu** adımları, yeni sohbet ve grup davetlerini alan gelen kutusu röleleriyle ilgilidir. Kullanılabilir bir röle listesi bulunamazsa **Varsayılan Aktarıcıları Kullan** seçeneğini seçebilir ya da **Rölelerimi Bul** ile bu profilde daha önce kullandığınız bir rölede arama yapabilirsiniz. Arama sırasında hiçbir şey yayımlanmaz. Okuma ve yazma rolleri her röle için ayrı ayrı belirlenir. En az bir yazma rölesi bırakın. Listeyi yayımlamadan önce kontrol etmek için **Değişiklikleri Gözden Geçir** düğmesini tıklayın.
 - **Bu Mac’teki Sohbetler** adımında, yalnızca oturum açmak mevcut sohbetlerinizi ve mesajlarınızı geri getirmez. Başka bir cihaz kullanıyorsanız bu Mac’te sohbetlerinizi kontrol edene kadar o cihazdaki uygulamayı ve verilerini saklayın. Başka bir cihazdan sohbetleri aktarmak için [Bu Mac’i başka bir cihaza bağlayın](/docs/using/recovery/macos#link-this-mac-to-another-device) bölümüne bakın.
 - Sohbetleri açabilmeniz için **Güvenli Mesajlaşma** adımının tamamlanması gerekir.
 
-Listede **Sohbete Hazırsınız** yazdığında **Sohbetleri aç** düğmesini tıklayın. Bir adım başarısız olursa **Tekrar dene** düğmesini tıklayın. Durdurmak için **Oturum Açmayı İptal Et** düğmesini tıklayın. Profilin bu Mac’te oturumu açılmaz ve daha önce yapılan değişiklikler korunur.
+Listede **Sohbete Hazırsınız** yazdığında **Sohbetleri aç** düğmesini tıklayın. Bir adım başarısız olursa **Tekrar dene** düğmesini tıklayın. Durdurmak için **Oturum Açmayı İptal Et** düğmesini tıklayın. Bu Mac’te o profille oturum açılmaz. Profilde daha önce yaptığınız değişiklikler korunur.
 
 ## Neleri paylaşacağınızı seçin
 

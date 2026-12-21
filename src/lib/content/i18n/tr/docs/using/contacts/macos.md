@@ -10,7 +10,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 2. **Ad veya npub** alanına bir ad yazın ya da bir Nostr adresi, npub veya profil bağlantısı yapıştırın.
 3. Kişiyi **Kişiler** başlıklı iki listeden birinde seçin. **Doğrulandı** işareti, White Noise’un kişinin Nostr adresini doğruladığını belirtir.
 
-Kişi henüz White Noise kullanmıyorsa uygulamayı indirme davetini paylaşmak için **Davet etmek** seçeneğini tıklayın.
+Kişi henüz White Noise kullanmıyorsa onu uygulamayı indirmeye davet etmek için **Davet etmek** seçeneğini tıklayın.
 
 ## Kişinin bilgilerini açın
 
@@ -21,7 +21,7 @@ Panel kişinin adını ve açık anahtarını gösterir. **npub’u kopyala** an
 
 ## Takma ad belirleyin
 
-Takma ad, kişinin profil adının yerine sohbetlerinizde görünür. Bu Mac’te takma adı yalnızca siz görürsünüz.
+Takma ad, sohbetlerinizde kişinin profil adı yerine görünür. Bu takma adı yalnızca siz görebilirsiniz ve yalnızca bu Mac’te görünür.
 
 1. Kişinin bilgi panelinde **Takma ad** satırını tıklayın.
 2. Bir takma ad yazın ve **Kaydet** düğmesini tıklayın.

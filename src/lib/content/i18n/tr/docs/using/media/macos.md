@@ -29,7 +29,7 @@ Bir sohbette paylaşılan her şeyi görmek için Kontrol-Komut-I tuşlarıyla s
 
 Kayıt yapmak için **Mesaj** alanının yanındaki **Sesli mesaj** düğmesini tıklayın. **Kaydı bitir** düğmesini tıklayın, isterseniz kaydı dinleyin ve ardından **Gönder** düğmesini tıklayın. **Kaydı sil** kaydı kaldırır.
 
-Gelen bir sesli mesajı daha hızlı dinlemek için **Oynatma hızı** ayarını kullanın. Sesi bu Mac’te yazıya çevirmek için **Metne dönüştür** düğmesini tıklayın. İlk seferde **Konuşma modelini indir** düğmesini tıklamanız gerekebilir. **Dökümü göster** ve **Dökümü gizle** seçenekleri metnin görünüp görünmeyeceğini belirler.
+Gelen bir sesli mesajı daha hızlı dinlemek için **Oynatma hızı** ayarını kullanın. Sesi bu Mac’te yazıya çevirmek için **Metne dönüştür** düğmesini tıklayın. İlk seferde **Konuşma modelini indir** düğmesini tıklamanız gerekebilir. Metni **Dökümü göster** ve **Dökümü gizle** seçenekleriyle açıp kapatabilirsiniz.
 
 ## GIF’ler
 
@@ -59,7 +59,7 @@ Bu ayarlar yalnızca geçerli profili etkiler. Ayarlar’ı ve ardından **Veri 
 
 - **İndirmeleri şuraya kaydet** indirme klasörünü gösterir. Başka klasör seçmek için **Klasörü değiştir…** düğmesini tıklayın veya **Her zaman nereye kaydedileceğini sor** ayarını açın.
 - **İndirme depolama sınırı**, **Boş disk alanını koru** ve **Otomatik indirme boyutu sınırı** White Noise’un ne kadar veri saklayacağını belirler. Depolama alanı dolduğunda indirmeler duraklatılır ve mevcut dosyalar korunur.
-- **Depolama alanını yönet**, **En büyük ekler** listesini gösterir. **Eski ekleri kaldır** ve her sohbet için **Tüm ekleri kaldır…** seçeneklerini sunar. Kaldırılan ekler mesajlarında kalır ve erişilebilir oldukları sürece yeniden indirilebilir.
+- **Depolama alanını yönet**, **En büyük ekler** listesini gösterir. **Eski ekleri kaldır** ve her sohbet için **Tüm ekleri kaldır…** seçeneklerini sunar. Yerel kopyalarını kaldırdığınız ekler mesajlarda görünmeye devam eder. Erişilebilir oldukları sürece ekleri yeniden indirebilirsiniz.
 - **Medya önbelleği**, eklerin şifreli kopyalarını bu Mac’te tutar. **Önbelleği temizle…** bu kopyaları kaldırır. Hesaplar, mesajlar, taslaklar ve ayarlar korunur.
 
 ## İlgili konular

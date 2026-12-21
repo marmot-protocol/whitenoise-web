@@ -2,7 +2,7 @@
 
 Envie arquivos, fotos, mensagens de voz, GIFs e figurinhas e escolha onde o Mac guarda os downloads.
 
-O texto segue o [código-fonte do macOS revisado](/docs/compatibility#macos).
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
 ## Enviar arquivos e fotos
 
@@ -16,14 +16,14 @@ Você pode anexar até 10 arquivos por mensagem. Se um arquivo exceder o tamanho
 
 ## Abrir e salvar a mídia recebida
 
-O White Noise pode baixar automaticamente a mídia recebida até o valor de **Tamanho máximo de download automático** em Uso de dados. Na mídia que ainda não foi baixada, clique em **Baixar** para obter o arquivo. Se falhar, clique em **Tentar download novamente**.
+O White Noise pode baixar automaticamente a mídia recebida dentro do limite definido em **Tamanho máximo de download automático**, em Uso de dados. Na mídia que ainda não foi baixada, clique em **Baixar** para obter o arquivo. Se falhar, clique em **Tentar download novamente**.
 
 **Antes de abrir um arquivo:** Apps, scripts e instaladores podem executar programas ou alterar configurações no Mac. Para esses arquivos, o White Noise pergunta se você quer abrir e oferece **Abrir mesmo assim**. Só abra arquivos que você estava esperando e que vieram de alguém de confiança.
 
 - Clique em uma foto para vê-la. Use **Imagem anterior** e **Próxima imagem** para percorrer as fotos da conversa, ou **Salvar como…** para guardar uma cópia.
 - Clique em um arquivo para abri-lo. Quando um download termina, um aviso oferece **Mostrar no Finder**.
 
-Para ver todos os arquivos compartilhados em uma conversa, abra as informações com Control + Command + I e clique em **Ver mídia compartilhada**. Há abas para **Mídia** e **Arquivos**.
+Para ver as mídias e os arquivos compartilhados em uma conversa, abra as informações com Control + Command + I e clique em **Ver mídia compartilhada**. Há abas para **Mídia** e **Arquivos**.
 
 ## Mensagens de voz
 
