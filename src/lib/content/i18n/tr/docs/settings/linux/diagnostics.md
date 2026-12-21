@@ -32,7 +32,7 @@ Sayfa, mobildeki **Son denetim günlüklerini dışa aktar** veya **Grup tanıla
 
 İstemci, ayarlar değiştirilmedikçe denetim günlüklerini toplamak için `https://otlp.whitenoise.chat/v1/logs` adresini yapılandırır. Uygulama ekranları bu hizmete hangi koşullarda yükleme yapıldığını veya saklama politikasını doğrulamaz. Yerel günlük listesinin bulunması günlüklerin hiçbir zaman gönderilemeyeceği anlamına gelmez. Ölçüm akışından çıkarılan tanımlayıcıların denetim günlüklerinden de çıkarıldığını varsaymayın.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Önceki bir sürümde kayıt kapalıyken Refresh düğmesini ve boş dosya listesini gösteren Audit logs ayarları." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Denetim kaydı, tanılama paylaşımından ayrı yönetilir. Bu yalıtılmış hesapta denetim dosyası kaydedilmedi. Büyütmek için görseli seçin.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Önceki bir sürümde kayıt kapalıyken Refresh düğmesini ve boş dosya listesini gösteren Audit logs ayarları." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Advanced bölümünün sekmeler kullandığı önceki bir sürümden (v2026.10.6-build.1) gösterilmiştir. Güncel sürümde Audit logs doğrudan Settings > Advanced altında yer alır. Denetim kaydı, tanılama paylaşımından ayrı yönetilir ve bu yalıtılmış hesapta denetim dosyası kaydedilmemiştir. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Bir günlüğü silme
 

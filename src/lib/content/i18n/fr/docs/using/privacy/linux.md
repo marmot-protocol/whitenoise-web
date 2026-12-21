@@ -59,7 +59,7 @@ Le parcours **Block and Report** des applications mobiles n’existe pas dans l�
 
 ## Limites du proxy et des diagnostics
 
-**Settings > Connection > SOCKS5 proxy** propose **Use a SOCKS5 proxy**. Enregistrez les modifications et redémarrez pour les appliquer. Le proxy résout les noms des relais, mais les vérifications des hébergeurs de médias utilisent le DNS local. Ce réglage couvre uniquement les connexions de White Noise. Il ne concerne ni les navigateurs externes, ni les autres applications, ni les vérifications des mises à jour sous Windows.
+**Settings > Connection > SOCKS5 proxy** propose **Use a SOCKS5 proxy**. Enregistrez les modifications et redémarrez pour les appliquer. Le proxy résout les noms des relais, mais les vérifications des hébergeurs de médias utilisent le DNS local. Les navigateurs externes, les autres applications et les vérifications des mises à jour sous Windows contournent le proxy ; ce réglage couvre donc uniquement les connexions de l’application et des relais de White Noise.
 
 **Share usage and diagnostics** et **Audit logs** sont des options indépendantes, désactivées par défaut. Les métriques peuvent inclure un identifiant d’installation, des informations sur l’application et l’appareil, ainsi que des libellés de relais. Leur collecteur reçoit votre adresse IP. Les journaux d’audit contiennent des données de diagnostic et des identifiants hachés. La conservation côté serveur et le mode de transmission au collecteur d’audit n’ont pas été vérifiés. Consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics) avant d’activer l’une de ces options ou de partager des journaux.
 

@@ -9,7 +9,7 @@
 | 發布 | 我發布到哪裡（個人檔案） | 帳戶中繼 | 發布你的個人檔案和連線資訊。編輯內容會以你的 NIP-65 中繼站清單發布。 |
 | 接收 | 我在哪裡接收（收件匣） | 收件匣中繼 | 別人傳送聊天和群組邀請給你的地方。編輯內容會以你的收件匣中繼站清單發布。 |
 
-下方的 Android 和 iOS 中繼站控制項要求使用 wss:// URL。關於 Linux 的中繼站控制項，請參閱 [Linux 設定](/docs/settings/linux)。
+下方的 Android 和 iOS 中繼站控制項要求使用 wss:// URL。關於 Windows 和 Linux 的中繼站控制項，請參閱 [Linux 和 Windows 設定](/docs/settings/linux)。
 
 ## Android
 
@@ -60,4 +60,4 @@
 
 ## 邀請金鑰
 
-邀請金鑰也稱為金鑰套件，會發布到中繼站，讓其他人可以把你加入群組。請參閱[身分和金鑰](/docs/settings/identity)，以及群組說明：[Android](/docs/using/groups/android)、[iOS](/docs/using/groups/ios) 或 [Linux](/docs/using/groups/linux)。
+邀請金鑰也稱為金鑰套件，會發布到中繼站，讓其他人可以把你加入群組。請參閱[身分和金鑰](/docs/settings/identity)，以及群組說明：[Android](/docs/using/groups/android)、[iOS](/docs/using/groups/ios) 或 [Windows 和 Linux](/docs/using/groups/linux)。

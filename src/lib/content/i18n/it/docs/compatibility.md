@@ -1,6 +1,6 @@
 # Compatibilità
 
-Questa pagina elenca le versioni e il codice sorgente usati per verificare le guide. Le altre guide rimandano qui per tenere insieme le informazioni sulle versioni. Per le app mobili, vai a [Download](/download). Per i pacchetti Windows e Linux, vedi [Installa e configura White Noise](/docs/get-started/install/linux).
+Questa pagina elenca le versioni e il codice sorgente usati per verificare le guide. Le altre guide rimandano qui per tenere insieme le informazioni sulle versioni. Vedi [Download](/download) per i pacchetti per iPhone, Android, Windows e Linux.
 
 ## Versioni di riferimento per piattaforma
 
@@ -31,7 +31,7 @@ Gli screenshot Android nelle altre lingue provengono dalla build di anteprima CI
 
 L'app desktop funziona su Windows 10 o successivo e su Linux. Le [versioni su GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) comprendono un programma di installazione e un archivio ZIP portatile per Windows x86-64. Per Linux trovi un'AppImage e un pacchetto Flatpak per x86-64, oltre ad archivi tar portatili per x86-64 e ARM64. Gli archivi tar richiedono glibc 2.39 o successiva. Vedi [Installa e configura White Noise](/docs/get-started/install/linux).
 
-- Ultima versione stabile: `v2026.11.27-build.2`, pubblicata il 27 novembre 2026.
+- Ultima versione stabile: `v2026.11.27-build.2`, pubblicata il 27 novembre 2026. (Su GitHub Releases è pubblicata anche una pre-release più recente, `v2026.11.28-build.1`, da cui provengono alcune schermate localizzate.)
 - Codice verificato: il commit della versione, `084ac37092f613167f255546fb26e331540aeb98`.
 - Versione delle schermate: la precedente `v2026.10.6-build.1`, build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Per l'archivio portatile x86-64 sono stati verificati i checksum. L'app è stata avviata ed esplorata con il driver video fittizio di SDL, account fittizi e rete disattivata. Le didascalie indicano dove la versione attuale ha un aspetto diverso.
 - Verifiche per Windows: elenco dei file della versione, `SHA256SUMS.txt`, intestazione del programma di installazione, privo di firma del codice, ed elenco dei file nell'archivio ZIP portatile. Il percorso di installazione, la cartella dei dati e il funzionamento di aggiornamento e disinstallazione sono stati verificati nel codice dell'app e del sistema di aggiornamento Velopack 1.2.158.

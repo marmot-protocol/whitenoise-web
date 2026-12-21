@@ -59,7 +59,7 @@ Mobiilisovellusten **Estä ja ilmianna** -toimintoa ei ole työpöytäsovellukse
 
 ## Välityspalvelimen ja diagnostiikan rajat
 
-Kohdassa **Settings > Connection > SOCKS5 proxy** on asetus **Use a SOCKS5 proxy**. Tallenna muutokset ja ota ne käyttöön käynnistämällä sovellus uudelleen. Releiden nimet selvitetään välityspalvelimen kautta, mutta mediapalvelinten tarkistukset käyttävät edelleen paikallista DNS:ää. Ulkoiset selaimet, muut sovellukset ja Windowsin päivitystarkistukset ohittavat välityspalvelimen. Asetus koskee vain White Noisen omia yhteyksiä.
+Kohdassa **Settings > Connection > SOCKS5 proxy** on asetus **Use a SOCKS5 proxy**. Tallenna muutokset ja ota ne käyttöön käynnistämällä sovellus uudelleen. Releiden nimet selvitetään välityspalvelimen kautta, mutta mediapalvelinten tarkistukset käyttävät edelleen paikallista DNS:ää. Ulkoiset selaimet, muut sovellukset ja Windowsin päivitystarkistukset ohittavat välityspalvelimen, joten asetus koskee vain White Noisen rele- ja sovellusyhteyksiä.
 
 **Share usage and diagnostics** ja **Audit logs** otetaan käyttöön erikseen. Molemmat ovat aluksi pois päältä. Mittarit voivat sisältää asennuksen tunnisteen, sovelluksen ja laitteen tietoja sekä releiden nimikkeitä. Mittarikeräin saa IP-osoitteesi. Tarkastuslokit sisältävät diagnostiikkatapahtumia ja tunnisteiden tiivisteitä. Palvelimen säilytysaikaa ja tarkastuslokien keräimen siirtokäytäntöä ei ole tarkistettu. Katso [diagnostiikka ja paikalliset lokit](/docs/settings/linux/diagnostics) ennen asetusten käyttöönottoa tai lokien jakamista.
 

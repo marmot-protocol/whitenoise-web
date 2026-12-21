@@ -1,6 +1,6 @@
 # Hesabınızı yedekleyin ve kurtarın
 
-Hesabı kaldırmadan, kasayı silmeden, White Noise'u kaldırmadan veya başka bir bilgisayara geçmeden önce her kimliğinizi yedekleyin. Kasa parolası, dışa aktarılan kimlik ve ayar yedeği farklı verileri korur.
+Bir hesabı cihazdan silmeden, kasayı silmeden, White Noise'u kaldırmadan veya başka bir bilgisayara geçmeden önce her kimliğinizi yedekleyin. Kasa parolası, dışa aktarılan kimlik ve ayar yedeği farklı verileri korur.
 
 Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
@@ -54,7 +54,7 @@ Seçtiğiniz hedefin değerin tamamını kaydettiğini kontrol edin. Her yerel h
 
 **Security actions** altındaki **Reveal secret key (nsec)** satırında önce **Reveal**, ardından **Confirm reveal** görünür. Sonra **Show/Hide** ve **Copy** seçenekleri kullanılabilir. Yalnızca ham gizli anahtara ihtiyacınız varsa bu işlemi kullanın ve anahtarı doğrudan güvendiğiniz bir parola yöneticisine ekleyin. Ekran görüntüsü almayın, sohbet mesajıyla göndermeyin ve çevrimiçi anahtar dönüştürücülere yüklemeyin.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Önceki sürümde hiçbir anahtar gösterilmeden Change vault password, Export encrypted key ve Reveal private key seçenekleri." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Önceki bir sürümün anahtar denetimleri. Güncel sürümde bunlar Settings > Account &amp; devices altında bulunur. Gizli anahtar gösterilmez. Büyütmek için görseli seçin.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Önceki sürümde hiçbir anahtar gösterilmeden Change vault password, Export encrypted key ve Reveal private key seçenekleri." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Önceki bir sürümün anahtar denetimleri. Güncel sürümde bunlar Settings > Account &amp; devices altında bulunur (Reveal secret key (nsec) olarak yeniden adlandırılmıştır). Gizli anahtar gösterilmez. Büyütmek için görseli seçin.</figcaption></figure>
 
 ### Şifreli bir kimlik dışa aktarımını içe aktarma
 

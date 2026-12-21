@@ -59,7 +59,7 @@ A opção de bloquear e denunciar dos aplicativos móveis não está disponível
 
 ## Limites do proxy e dos diagnósticos
 
-Em **Settings > Connection > SOCKS5 proxy**, use **Use a SOCKS5 proxy**. Salve as alterações e reinicie o aplicativo para aplicá-las. Os nomes dos relays são resolvidos pelo proxy, enquanto a verificação de servidores de mídia ainda utiliza o DNS local. Navegadores externos, outros aplicativos e as verificações de atualização no Windows não passam pelo proxy. A opção vale apenas para as conexões do White Noise.
+Em **Settings > Connection > SOCKS5 proxy**, use **Use a SOCKS5 proxy**. Salve as alterações e reinicie o aplicativo para aplicá-las. Os nomes dos relays são resolvidos pelo proxy, enquanto a verificação de servidores de mídia ainda utiliza o DNS local. Navegadores externos, outros aplicativos e as verificações de atualização no Windows não passam pelo proxy; portanto, a opção vale apenas para as conexões de relay e do aplicativo do White Noise.
 
 **Share usage and diagnostics** e **Audit logs** são opções separadas e vêm desativadas. As métricas podem incluir um identificador da instalação, detalhes sobre o aplicativo e o dispositivo e rótulos dos relays. O serviço de coleta recebe seu endereço IP. Os logs de auditoria incluem atividade de diagnóstico e hashes de identificadores. A retenção no servidor e a forma como os logs são enviados ao serviço de coleta não foram verificadas. Consulte [Diagnóstico e logs locais](/docs/settings/linux/diagnostics) antes de ativar as opções ou compartilhar logs.
 

@@ -1,6 +1,6 @@
 # 备份并恢复你的账号
 
-移除账号、删除保险库、卸载 White Noise 或换电脑前，请先备份每个身份。保险库密码、导出的身份和设置备份各自保护不同的数据。
+清除账号、删除保险库、卸载 White Noise 或换电脑前，请先备份每个身份。保险库密码、导出的身份和设置备份各自保护不同的数据。
 
 文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
@@ -54,7 +54,7 @@
 
 在 **Security actions** 下，**Reveal secret key (nsec)** 会先提供 **Reveal**，然后是 **Confirm reveal**，之后会出现 **Show/Hide** 和 **Copy**。只有在需要原始私钥时才使用这项操作，并直接将私钥保存到可信的密码管理器中。请勿截图、用聊天消息发送私钥或使用在线密钥转换工具。
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="较早版本的控件，包括修改保险库密码、导出加密密钥和显示私钥，界面中没有显示私钥。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">较早版本的密钥控件。当前版本可在 Settings &gt; Account &amp; devices 下找到这些控件。图中没有显示私钥。选择图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="较早版本的控件，包括修改保险库密码、导出加密密钥和显示私钥，界面中没有显示私钥。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">较早版本的密钥控件。当前版本可在 Settings &gt; Account &amp; devices 下找到这些控件（已更名为 Reveal secret key (nsec)）。图中没有显示私钥。选择图片可放大。</figcaption></figure>
 
 ### 导入加密的身份导出文件
 

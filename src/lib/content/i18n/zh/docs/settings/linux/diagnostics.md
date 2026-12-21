@@ -32,7 +32,7 @@ Linux 和 Windows 上的 White Noise 有诊断共享开关，也有独立的审�
 
 客户端还会配置审计日志收集地址，未自定义时为 `https://otlp.whitenoise.chat/v1/logs`。应用界面没有说明该服务的上传行为或保留政策。本地日志列表的存在不代表日志永远不会被发送，也不要以为指标数据流排除标识符的做法同样适用于审计日志。
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="较早版本的审计日志设置，记录功能关闭，显示 Refresh 和空白的日志文件列表。" loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">审计日志记录独立于诊断共享。此隔离的账号没有记录任何审计文件。选择图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="较早版本的审计日志设置，记录功能关闭，显示 Refresh 和空白的日志文件列表。" loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">图示取自较早版本（v2026.10.6-build.1），当时 Advanced 使用选项卡布局。当前版本将 Audit logs 直接放在 Settings &gt; Advanced 下。审计日志记录独立于诊断共享，此隔离的账号没有记录任何审计文件。选择图片可放大。</figcaption></figure>
 
 ## 删除日志
 

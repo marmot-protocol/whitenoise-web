@@ -59,7 +59,7 @@ Windows 和 Linux 版 White Noise 的隱私控制項涵蓋裝置保管庫、通�
 
 ## Proxy 與診斷的限制
 
-**Settings > Connection > SOCKS5 proxy** 下提供 **Use a SOCKS5 proxy**。儲存變更並重新啟動應用程式後生效。中繼站名稱透過代理解析，檢查媒體託管伺服器時仍使用本機 DNS。外部瀏覽器、其他應用程式和 Windows 版的更新檢查不經過此代理，所以這項設定只影響 White Noise 自己的連線。
+**Settings > Connection > SOCKS5 proxy** 下提供 **Use a SOCKS5 proxy**。儲存變更並重新啟動應用程式後生效。中繼站名稱透過代理解析，檢查媒體託管伺服器時仍使用本機 DNS。外部瀏覽器、其他應用程式和 Windows 版的更新檢查不經過代理，所以這項設定只涵蓋 White Noise 的中繼站連線和應用程式連線。
 
 **Share usage and diagnostics** 和 **Audit logs** 是兩個需單獨開啟的控制項，預設都關閉。指標可能包含安裝識別碼、應用程式和裝置詳情以及中繼站標籤。資料收集服務會收到你的 IP 位址。稽核記錄包含診斷活動和雜湊處理後的識別碼。伺服器的資料保留期限及稽核記錄收集服務的傳輸行為尚未驗證。開啟前或分享記錄前，請先閱讀[診斷和本機記錄](/docs/settings/linux/diagnostics)。
 

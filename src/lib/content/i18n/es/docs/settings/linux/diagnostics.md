@@ -32,7 +32,7 @@ La página ofrece un interruptor de registro y la eliminación de archivos, no l
 
 El cliente también tiene configurado un colector de registros de auditoría en `https://otlp.whitenoise.chat/v1/logs`, salvo que cambies el destino. Las pantallas de la aplicación no indican cuándo sube archivos el servicio ni cuánto tiempo los guarda. La lista de registros locales no garantiza que los archivos se queden en el equipo. Tampoco des por hecho que las exclusiones de identificadores de las métricas se aplican a los registros de auditoría.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configuración de Audit logs en una versión anterior, con el registro desactivado, Refresh y una lista de archivos vacía." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">El registro de auditoría se activa por separado de los diagnósticos compartidos. Esta cuenta aislada no tiene archivos de auditoría. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configuración de Audit logs en una versión anterior, con el registro desactivado, Refresh y una lista de archivos vacía." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Se muestra una versión anterior (v2026.10.6-build.1), en la que Advanced usaba pestañas. En la versión actual, Audit logs está directamente en Settings &gt; Advanced. El registro de auditoría se activa por separado de los diagnósticos compartidos y esta cuenta aislada no tiene archivos de auditoría. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Eliminar un registro
 

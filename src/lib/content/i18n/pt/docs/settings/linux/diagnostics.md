@@ -32,7 +32,7 @@ A página oferece um botão de gravação e a exclusão de arquivos, não os con
 
 O cliente também configura um serviço de coleta de logs de auditoria em `https://otlp.whitenoise.chat/v1/logs`, salvo se você alterar a configuração. As telas do aplicativo não indicam como o serviço recebe esses logs nem qual é sua política de retenção. A presença de uma lista de arquivos locais não garante que os logs nunca sejam enviados. Também não presuma que as exclusões de identificadores das métricas se aplicam aos logs de auditoria.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configurações dos logs de auditoria em uma versão anterior, com a gravação desligada, o controle Refresh e a lista de arquivos vazia." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">A gravação de auditoria é independente do compartilhamento de diagnóstico. Essa conta isolada não tem arquivos de auditoria gravados. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configurações dos logs de auditoria em uma versão anterior, com a gravação desligada, o controle Refresh e a lista de arquivos vazia." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Captura de uma versão anterior (v2026.10.6-build.1), em que Advanced usava abas. Na versão atual, Audit logs fica diretamente em Settings &gt; Advanced. A gravação de auditoria é independente do compartilhamento de diagnóstico, e essa conta isolada não tem arquivos de auditoria gravados. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Excluir um log
 

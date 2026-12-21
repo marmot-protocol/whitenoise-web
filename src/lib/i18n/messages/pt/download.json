@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Requer Windows 10 ou mais recente em um PC de 64 bits com processador Intel ou AMD. O instalador não precisa de permissões de administrador, e o zip portátil funciona sem instalação."
+            "requires": "Requer Windows 10 ou mais recente (64 bits). O instalador sem assinatura não precisa de permissões de administrador, e o zip portátil funciona sem instalação. Aviso: desinstalar ou executar o instalador novamente apaga os dados locais do White Noise (cofre, chaves e conversas); atualize pelo aplicativo e leia antes o guia de configuração do Windows."
         },
         "linux": {
             "name": "Linux",

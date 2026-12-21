@@ -8,13 +8,13 @@
 
 ## 編輯你的詳細資料
 
+> **發布前請注意：** 發布後，你的顯示名稱、個人簡介、已驗證的位址和閃電網路位址會在 Nostr 中繼站上公開。
+
 1. 從導覽列開啟 **Your profile**（你的個人檔案）。
 2. 在帳號清單中，檢查標示為 **ACTIVE**（使用中）的帳號。
 3. 按一下 **Edit profile**（編輯個人檔案）。
 4. 填寫 **DISPLAY NAME**。也可以填寫 **ABOUT**、**VERIFIED ADDRESS**（例如 `name@example.com` 這樣的 NIP-05 Nostr 位址）和 **LIGHTNING**（`you@wallet.com`）。發布時必須填寫顯示名稱。
 5. 查看按鈕上方的提示，再選擇 **Publish text changes**。
-
-> **發布前請注意：** 發布後，你的顯示名稱、個人簡介、已驗證的位址和閃電網路位址會在 Nostr 中繼站上公開。
 
 可以按 Tab 在欄位之間移動。選擇 **Cancel text edit** 會捨棄文字草稿，不會發布。
 

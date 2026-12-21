@@ -1,6 +1,6 @@
 # Compatibilité
 
-Cette page indique les versions et les révisions du code source sur lesquelles reposent les vérifications de ces guides. Les autres guides renvoient ici pour regrouper les détails de version. Pour les applications mobiles, consultez [Téléchargement](/download). Pour les paquets Windows et Linux, consultez [Installer et configurer White Noise](/docs/get-started/install/linux).
+Cette page indique les versions et les révisions du code source sur lesquelles reposent les vérifications de ces guides. Les autres guides renvoient ici pour regrouper les détails de version. Consultez [Télécharger](/download) pour les paquets iPhone, Android, Windows et Linux.
 
 ## Versions de référence par plateforme
 
@@ -31,7 +31,7 @@ Les captures Android dans les autres langues proviennent de la version d’aper�
 
 L’application de bureau fonctionne sous Windows 10 ou version ultérieure et sous Linux. Les [versions GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) proposent un programme d’installation et une archive ZIP portable pour Windows x86-64, une AppImage et un Flatpak pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64. Les archives tar portables nécessitent glibc 2.39 ou une version ultérieure. Voir [Installer et configurer White Noise](/docs/get-started/install/linux).
 
-- Dernière version stable : `v2026.11.27-build.2`, publiée le 27 novembre 2026.
+- Dernière version stable : `v2026.11.27-build.2`, publiée le 27 novembre 2026. (Une préversion plus récente, `v2026.11.28-build.1`, est également publiée sur GitHub Releases et fournit certaines captures localisées.)
 - Code source examiné : le commit de la version, `084ac37092f613167f255546fb26e331540aeb98`.
 - Source des captures d’écran : version antérieure `v2026.10.6-build.1`, build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Nous avons vérifié la somme de contrôle de l’archive tar portable x86-64, puis lancé et parcouru l’application avec le pilote vidéo factice de SDL, des comptes fictifs et le réseau désactivé. Les légendes signalent les différences avec la version actuelle.
 - Vérifications Windows : la liste des fichiers de la version et `SHA256SUMS.txt`, l’en-tête du fichier d’installation, qui ne comporte aucune signature de code, et la liste des fichiers de l’archive ZIP portable. L’emplacement d’installation, le dossier de données, les mises à jour et la désinstallation ont été vérifiés dans le code source de l’application et de son outil de mise à jour Velopack 1.2.158.

@@ -6,13 +6,13 @@
 
 **Prima di agire:** White Noise non può reimpostare né recuperare la tua chiave privata, quindi conserva il tuo backup in modo sicuro. La tua chiave ripristina solo la tua identità. La cronologia dei messaggi e lo stato di cifratura dei gruppi si trovano sul dispositivo che li contiene, e reinstallare l'app o cancellarne i dati elimina le conversazioni salvate su quel dispositivo.
 
-Per un backup cifrato dell'identità su Android o iOS, segui prima [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import). Per l'accesso alla cassaforte di Linux e i limiti dei backup, usa [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) prima di cambiare o rimuovere qualsiasi file.
+Per un backup cifrato dell'identità su Android o iOS, segui prima [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import). Per l'accesso alla cassaforte di Windows e Linux e i limiti dei backup, usa [Esegui il backup e recupera il tuo account](/docs/using/recovery/linux) prima di cambiare o rimuovere qualsiasi file.
 
 ## Diagnosi
 
 1. Parti dal dispositivo che ha già l'account. Se l'app si apre ma si comporta in modo anomalo, riavviala e segui le indicazioni in [Connessione](/docs/troubleshooting/connection) prima di cambiare qualsiasi altra cosa.
 2. Mantieni l'installazione esistente. I dati delle conversazioni si trovano sul dispositivo, quindi considera la reinstallazione o la cancellazione dei dati dell'app come ultima risorsa.
-3. Stai passando a un nuovo dispositivo? Importa lì la tua chiave privata per mantenere la stessa identità, e aspettati di ricominciare da zero. Le conversazioni precedenti e il loro stato di cifratura restano sul vecchio dispositivo. Usa il profilo su un solo dispositivo; White Noise non sincronizza la cronologia delle conversazioni tra le installazioni.
+3. Stai passando a un nuovo dispositivo? Importare solo la chiave privata mantiene la stessa identità, mentre le conversazioni precedenti e il loro stato di cifratura restano sul vecchio dispositivo. Su Windows e Linux, il collegamento dei dispositivi è disponibile per le chat compatibili (non verificato per queste guide; vedi [Collega un altro dispositivo](/docs/using/recovery/linux#link-another-device)). Senza il collegamento, una seconda installazione non sincronizza la cronologia delle conversazioni.
 4. Se sospetti che ti abbiano rubato il dispositivo o la chiave, considera l'identità compromessa e avvisa i tuoi contatti tramite un altro canale affidabile. I messaggi già salvati sul dispositivo rubato restano lì, perché la cifratura non può cancellarli.
 5. Condividi solo la tua chiave pubblica (`npub`). Tieni la tua chiave privata fuori dalle chat e dalle richieste di assistenza, e fuori anche dai prompt degli agenti.
 

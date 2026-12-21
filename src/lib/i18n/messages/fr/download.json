@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Nécessite Windows 10 ou une version ultérieure sur un PC 64 bits Intel ou AMD. Le programme d’installation ne demande pas de droits d’administrateur, et l’archive ZIP portable fonctionne sans installation."
+            "requires": "Nécessite Windows 10 ou une version ultérieure (64 bits). Le programme d’installation non signé ne demande pas de droits d’administrateur, et l’archive ZIP portable fonctionne sans installation. Avertissement : désinstaller l’application ou relancer Setup supprime les données locales de White Noise (coffre, clés et discussions) ; effectuez les mises à jour dans l’application et lisez d’abord le guide d’installation Windows."
         },
         "linux": {
             "name": "Linux",

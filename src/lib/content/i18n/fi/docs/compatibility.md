@@ -1,6 +1,6 @@
 # Yhteensopivuus
 
-Tällä sivulla luetellaan julkaisut ja lähdeversiot, joiden perusteella oppaat on tarkistettu. Muut oppaat linkittävät tänne, jotta versiotiedot löytyvät samasta paikasta. Mobiilisovellukset löydät [lataussivulta](/download). Windows- ja Linux-paketit löydät [White Noisen asennus- ja käyttöönotto-oppaasta](/docs/get-started/install/linux).
+Tällä sivulla luetellaan julkaisut ja lähdeversiot, joiden perusteella oppaat on tarkistettu. Muut oppaat linkittävät tänne, jotta versiotiedot löytyvät samasta paikasta. Katso iPhone-, Android-, Windows- ja Linux-paketit sivulta [Lataa](/download).
 
 ## Alustojen versiot
 
@@ -31,7 +31,7 @@ Muunkieliset Android-laitekuvat otettiin [PR 4289](https://github.com/marmot-pro
 
 Työpöytäsovellus toimii Windows 10:ssä ja uudemmissa Windows-versioissa sekä Linuxissa. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) tarjoaa x86-64:lle Windows-asennusohjelman, siirrettävän zip-paketin, AppImagen ja Flatpakin. Siirrettävä tar-paketti on saatavilla x86-64:lle ja ARM64:lle. Siirrettävät tar-paketit edellyttävät glibc:n versiota 2.39 tai uudempaa. Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/linux).
 
-- Uusin vakaa julkaisu: `v2026.11.27-build.2`, julkaistu 27.11.2026.
+- Uusin vakaa julkaisu: `v2026.11.27-build.2`, julkaistu 27.11.2026. (GitHub Releasesissä on julkaistu myös uudempi esijulkaisu, `v2026.11.28-build.1`, josta valikoidut lokalisoidut kuvakaappaukset ovat peräisin.)
 - Tarkistettu lähde: julkaisun commit `084ac37092f613167f255546fb26e331540aeb98`.
 - Kuvakaappausten lähde: aiempi julkaisu `v2026.10.6-build.1`, koontiversio `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Siirrettävän x86-64-tar-paketin tarkistussumma tarkistettiin. Sovellus käynnistettiin ja sen näkymissä siirryttiin SDL:n näennäisnäyttöajurilla, keinotekoisilla tileillä ja ilman verkkoyhteyttä. Kuvatekstit kertovat, missä kohdin nykyinen julkaisu näyttää erilaiselta.
 - Windows-tietojen lähteet: julkaisun tiedostoluettelo ja `SHA256SUMS.txt`, asennusohjelman tiedosto-otsake, jossa ei ole koodiallekirjoitusta, sekä siirrettävän zip-paketin tiedostoluettelo. Asennus- ja tietokansio sekä päivitys- ja poistotoiminta tarkistettiin sovelluksen lähteestä ja sen Velopack 1.2.158 -päivitysohjelmasta.

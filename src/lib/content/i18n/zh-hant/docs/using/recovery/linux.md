@@ -1,6 +1,6 @@
 # 備份與復原你的帳號
 
-移除帳號、刪除保管庫、解除安裝 White Noise 或更換電腦前，請先備份每個身分。保管庫密碼、匯出的身分和設定備份各自保護不同的資料。
+清除帳號、刪除保管庫、解除安裝 White Noise 或更換電腦前，請先備份每個身分。保管庫密碼、匯出的身分和設定備份各自保護不同的資料。
 
 文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
@@ -54,7 +54,7 @@
 
 在 **Security actions** 下，**Reveal secret key (nsec)** 會先提供 **Reveal**，然後是 **Confirm reveal**，之後會出現 **Show/Hide** 和 **Copy**。只有在需要原始私鑰時才使用這項操作，並直接將私鑰儲存到可信的密碼管理器中。請勿擷圖、用聊天訊息傳送私鑰或使用線上金鑰轉換工具。
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="較早版本的控制項，包括修改保管庫密碼、匯出加密金鑰和顯示私鑰，介面中沒有顯示私鑰。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">較早版本的金鑰控制項。當前版本可在 Settings &gt; Account &amp; devices 下找到這些控制項。圖中沒有顯示私鑰。選擇圖片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="較早版本的控制項，包括修改保管庫密碼、匯出加密金鑰和顯示私鑰，介面中沒有顯示私鑰。" loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">較早版本的金鑰控制項。目前版本可在 Settings &gt; Account &amp; devices 下找到這些控制項（已更名為 Reveal secret key (nsec)）。圖中沒有顯示私鑰。選擇圖片可放大。</figcaption></figure>
 
 ### 匯入加密的身分匯出檔
 

@@ -8,13 +8,13 @@ Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/do
 
 ## Bilgilerinizi düzenleyin
 
+> **Yayımlamadan önce:** Yayımladığınız görünen ad, hakkınızda yazdığınız metin, doğrulanmış adres ve Lightning adresi Nostr rölelerinde herkese açık olur.
+
 1. Gezinti çubuğundan **Your profile** (Profiliniz) seçeneğini açın.
 2. Hesap listesinde **ACTIVE** (ETKİN) olarak işaretlenen hesabı kontrol edin.
 3. **Edit profile** (Profili düzenle) düğmesine tıklayın.
 4. **DISPLAY NAME** alanına görünen adınızı yazın. İsterseniz **ABOUT**, **VERIFIED ADDRESS** (`name@example.com` gibi bir NIP-05 Nostr adresi) ve **LIGHTNING** (`you@wallet.com`) alanlarını doldurun. Yayımlamak için görünen ad gerekir.
 5. Düğmenin üzerindeki notu okuyun, ardından **Publish text changes** düğmesini seçin.
-
-> **Yayımlamadan önce:** Yayımladığınız görünen ad, hakkınızda yazdığınız metin, doğrulanmış adres ve Lightning adresi Nostr rölelerinde herkese açık olur.
 
 Alanlar arasında Tab tuşuyla geçiş yapın. **Cancel text edit** metin taslağını yayımlamadan siler.
 

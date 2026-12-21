@@ -8,13 +8,13 @@
 
 ## 编辑你的详细信息
 
+> **发布前请注意：** 发布后，你的显示名称、个人简介、已验证的地址和闪电网络地址会在 Nostr 中继器上公开。
+
 1. 在导航栏中打开 **Your profile**（你的个人资料）。
 2. 在账号列表中查看标有 **ACTIVE** 的账号。
 3. 点击 **Edit profile**（编辑个人资料）。
 4. 填写 **DISPLAY NAME**。也可以填写 **ABOUT**、**VERIFIED ADDRESS**（例如 `name@example.com` 这样的 NIP-05 Nostr 地址）和 **LIGHTNING**（`you@wallet.com`）。发布时必须填写显示名称。
 5. 查看按钮上方的提示，再选择 **Publish text changes**。
-
-> **发布前请注意：** 发布后，你的显示名称、个人简介、已验证的地址和闪电网络地址会在 Nostr 中继器上公开。
 
 可以按 Tab 在字段间移动。选择 **Cancel text edit** 会丢弃文字草稿，不会发布。
 

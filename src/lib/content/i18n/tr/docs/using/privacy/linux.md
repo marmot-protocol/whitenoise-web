@@ -59,7 +59,7 @@ Mobil uygulamalardaki **Engelle ve Bildir** işlemi masaüstü uygulamasında yo
 
 ## Proxy ve tanılama sınırları
 
-**Settings > Connection > SOCKS5 proxy** altında **Use a SOCKS5 proxy** ayarı bulunur. Değişikliklerin geçerli olması için kaydedin ve uygulamayı yeniden başlatın. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Bu ayar yalnızca White Noise'un kendi bağlantılarını kapsar. Harici tarayıcılar, diğer uygulamalar ve Windows güncelleme denetimleri proxy'yi kullanmaz.
+**Settings > Connection > SOCKS5 proxy** altında **Use a SOCKS5 proxy** ayarı bulunur. Değişikliklerin geçerli olması için kaydedin ve uygulamayı yeniden başlatın. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Harici tarayıcılar, diğer uygulamalar ve Windows güncelleme denetimleri proxy'yi atlar; dolayısıyla bu ayar yalnızca White Noise'un röle ve uygulama bağlantılarını kapsar.
 
 **Share usage and diagnostics** ve **Audit logs** ayrı ayarlardır ve ikisi de başlangıçta kapalıdır. Ölçümlerde kurulum tanımlayıcısı, uygulama ve cihaz bilgileri ve röle etiketleri yer alabilir. Ölçüm toplayıcısı IP adresinizi alır. Denetim günlükleri tanılama etkinliklerini ve özetlenmiş tanımlayıcıları içerir. Sunucudaki saklama koşulları ve denetim toplayıcısının verileri nasıl aktardığı doğrulanmamıştır. Ayarları açmadan veya günlükleri paylaşmadan önce [tanılama ve yerel günlükler](/docs/settings/linux/diagnostics) bölümüne bakın.
 

@@ -32,7 +32,7 @@ La pagina offre un interruttore di registrazione e l'eliminazione dei file, non 
 
 Il client configura anche un servizio di raccolta dei log di audit all'indirizzo `https://otlp.whitenoise.chat/v1/logs`, salvo configurazione diversa. Le schermate dell'app non indicano in quali circostanze i log vengano trasmessi o per quanto tempo il servizio li conservi. I log nell'elenco locale potrebbero essere trasmessi. Le regole di esclusione degli identificatori dalle metriche non si applicano automaticamente ai log di audit.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Impostazioni dei log di audit in una versione precedente, con registrazione disattivata, il comando Aggiorna e un elenco di file vuoto." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">La registrazione dei log di audit è separata dalla condivisione della diagnostica. Per questo account isolato non sono stati registrati file di audit. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Impostazioni dei log di audit in una versione precedente, con registrazione disattivata, il comando Aggiorna e un elenco di file vuoto." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Schermata di una versione precedente (v2026.10.6-build.1), in cui Avanzate usava le schede. Nella versione attuale Log di audit si trova direttamente in Impostazioni &gt; Avanzate. La registrazione dei log di audit è separata dalla condivisione della diagnostica e per questo account isolato non sono stati registrati file di audit. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Eliminare un log
 

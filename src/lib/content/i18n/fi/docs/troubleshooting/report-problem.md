@@ -6,11 +6,11 @@ Hyvä ilmoitus kuvaa, mitä tapahtui ja missä, ja vertaa sitä siihen, mitä od
 
 ## Mihin ilmoittaa
 
-Androidissa avaa **Asetukset > Ohjeet ja tuki > Chat with support** (keskustele tuen kanssa), joka näkyy, kun profiili on aktiivinen. iOS:ssä avaa **Asetukset > Keskustele tuen kanssa**. Kumpikin avaa ohjeet White Noisen sisällä. Jos virheen voi toistaa, valitse projekti, jossa se ilmenee:
+Androidissa avaa **Asetukset > Ohjeet ja tuki > Chat with support** (keskustele tuen kanssa), joka näkyy, kun profiili on aktiivinen. iOS:ssä avaa **Asetukset > Keskustele tuen kanssa**. Windowsissa ja Linuxissa avaa **Settings > Help & about > Reach out to support**. Mikä tahansa näistä avaa ohjeet White Noisen sisällä. Jos virheen voi toistaa, valitse projekti, jossa se ilmenee:
 
 - [Androidin tiketit](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS:n tiketit](https://github.com/marmot-protocol/whitenoise-ios/issues)
-- [Linuxin tiketit](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windowsin ja Linuxin tiketit](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Agenttiliittimen tiketit](https://github.com/marmot-protocol/mdk/issues)
 - [Verkkosivuston tiketit](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -20,7 +20,7 @@ Avaa **Asetukset > Ohjeet ja tuki > Ohje > Ilmoita virheestä**. Ensin White Noi
 
 ## Ennen kuin ilmoitat
 
-Linuxin lokien hallintalaitteista ja niiden yksityisyysrajoituksista kerrotaan oppaassa [Linuxin diagnostiikka ja paikalliset lokit](/docs/settings/linux/diagnostics).
+Windowsin ja Linuxin lokien hallintalaitteista ja niiden yksityisyysrajoituksista kerrotaan oppaassa [Linuxin ja Windowsin diagnostiikka ja paikalliset lokit](/docs/settings/linux/diagnostics).
 
 1. Kirjaa alustasi ja laitteesi. Lisää myös White Noisen versio; [Yhteensopivuus](/docs/compatibility#find-your-version) kertoo, mistä se löytyy.
 2. Kirjoita ylös vaiheet, jotka johtivat ongelmaan, ja milloin se tapahtui. Kopioi myös tarkka virhetunniste, jos sellainen näkyi.

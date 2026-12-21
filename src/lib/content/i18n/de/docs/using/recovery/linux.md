@@ -1,6 +1,6 @@
 # Dein Konto sichern und wiederherstellen
 
-Sichere jede Identität, bevor du ein Konto entfernst, einen Tresor löschst, White Noise deinstallierst oder den Computer wechselst. Das Tresor-Passwort, der Export einer Identität und ein Einstellungsbackup schützen unterschiedliche Daten.
+Sichere jede Identität, bevor du ein Konto oder einen Tresor löschst, White Noise deinstallierst oder den Computer wechselst. Das Tresor-Passwort, der Export einer Identität und ein Einstellungsbackup schützen unterschiedliche Daten.
 
 Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
@@ -54,7 +54,7 @@ Prüfe, ob dein gewähltes Ziel den vollständigen Wert gespeichert hat. Wiederh
 
 Unter **Sicherheitsaktionen** bietet **Geheimen Schlüssel anzeigen (nsec)** zuerst **Anzeigen**, dann **Anzeigen bestätigen** und anschließend **Anzeigen** oder **Ausblenden** sowie **Kopieren**. Nutze das nur, wenn du den geheimen Schlüssel im Klartext brauchst. Übernimm ihn direkt in einen vertrauenswürdigen Passwortmanager. Vermeide Screenshots, Chatnachrichten und Online-Schlüsselkonverter.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Tresor-Passwort ändern, verschlüsselten Schlüssel exportieren und privaten Schlüssel anzeigen in einer früheren Version, ohne eingeblendeten Schlüssel." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Schlüsseleinstellungen in einer früheren Version. Die aktuelle Version zeigt sie unter Einstellungen > Konto & Geräte. Auf dem Bild ist kein geheimer Schlüssel zu sehen. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Tresor-Passwort ändern, verschlüsselten Schlüssel exportieren und privaten Schlüssel anzeigen in einer früheren Version, ohne eingeblendeten Schlüssel." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Schlüsseleinstellungen in einer früheren Version. Die aktuelle Version zeigt sie unter Einstellungen > Konto &amp; Geräte (umbenannt in Geheimen Schlüssel anzeigen (nsec)). Auf dem Bild ist kein geheimer Schlüssel zu sehen. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ### Verschlüsselten Identitätsexport importieren
 

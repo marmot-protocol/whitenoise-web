@@ -1,6 +1,6 @@
 # Tilin varmuuskopiointi ja palautus
 
-Varmuuskopioi jokainen identiteetti ennen tilin tai holvin poistamista, White Noisen asennuksen poistamista tai toiselle tietokoneelle siirtymistä. Holvin salasana, viety identiteetti ja asetusten varmuuskopio suojaavat eri asioita.
+Varmuuskopioi jokainen identiteetti ennen tilin tyhjentämistä, holvin poistamista, White Noisen asennuksen poistamista tai toiselle tietokoneelle siirtymistä. Holvin salasana, viety identiteetti ja asetusten varmuuskopio suojaavat eri asioita.
 
 Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
@@ -54,7 +54,7 @@ Tarkista, että valitsemasi kohde tallensi koko arvon. Toista jokaiselle paikall
 
 Kohdassa **Security actions** voit valita **Reveal secret key (nsec)**, sitten **Reveal** ja **Confirm reveal**. Näkyviin tulevat **Show/Hide** ja **Copy**. Käytä tätä vain, jos tarvitset salaisen avaimen sellaisenaan, ja tallenna se suoraan luotettuun salasanojen hallintasovellukseen. Vältä kuvakaappauksia, keskusteluviestejä ja verkossa toimivia avainmuuntimia.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Aiemman julkaisun toiminnot holvin salasanan vaihtoon, salatun avaimen vientiin ja yksityisen avaimen näyttämiseen. Avainta ei näytetä." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Aiemman julkaisun avaintoiminnot. Nykyisessä versiossa ne löytyvät kohdasta Settings > Account &amp; devices. Salaista avainta ei näytetä. Suurenna valitsemalla kuva.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Aiemman julkaisun toiminnot holvin salasanan vaihtoon, salatun avaimen vientiin ja yksityisen avaimen näyttämiseen. Avainta ei näytetä." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Aiemman julkaisun avaintoiminnot. Nykyisessä versiossa ne löytyvät kohdasta Settings > Account &amp; devices (nimetty uudelleen: Reveal secret key (nsec)). Salaista avainta ei näytetä. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ### Salatun identiteetin varmuuskopion tuonti
 

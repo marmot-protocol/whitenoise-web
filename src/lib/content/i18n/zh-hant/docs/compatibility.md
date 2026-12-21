@@ -1,6 +1,6 @@
 # 相容性
 
-這裡列出了用於核對指南的版本和原始碼。其他指南會連結到本頁的版本說明。要取得手機應用程式，請前往[下載](/download)。有關 Windows 和 Linux 套件，請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
+這裡列出了用於核對指南的版本和原始碼。其他指南會連結到本頁的版本說明。要取得 iPhone、Android、Windows 和 Linux 套件，請參閱[下載](/download)。
 
 ## 平台基準
 
@@ -31,7 +31,7 @@
 
 桌面應用程式支援 Windows 10 或更高版本以及 Linux。[GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) 提供適用於 x86-64 的 Windows 安裝程式和可攜版 zip、適用於 x86-64 的 AppImage 和 Flatpak，以及適用於 x86-64 和 ARM64 的可攜版 tar 封存檔。可攜版 tar 封存檔需要 glibc 2.39 或更高版本。請參閱[安裝並設定 White Noise](/docs/get-started/install/linux)。
 
-- 最新穩定版：`v2026.11.27-build.2`，於 2026 年 11 月 27 日發布。
+- 最新穩定版：`v2026.11.27-build.2`，於 2026 年 11 月 27 日發布。（GitHub Releases 上也發布了較新的預發布版本 `v2026.11.28-build.1`，並用於提供部分在地化擷圖。）
 - 核對使用的原始碼：發布提交 `084ac37092f613167f255546fb26e331540aeb98`。
 - 擷圖來源：較早的 `v2026.10.6-build.1` 版本，組建 `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`。我們核對了 x86-64 可攜版 tar 封存檔的總和檢查碼，用 SDL 的虛擬視訊驅動程式啟動並瀏覽了應用程式，使用模擬帳號，並關閉網路。圖說標出了與當前版本的差別。
 - Windows 核對依據：發布檔案清單、`SHA256SUMS.txt`、無程式碼簽章的安裝程式檔頭和可攜版 zip 的檔案清單。安裝位置、資料存放資料夾、更新和解除安裝行為以應用程式原始碼及其 Velopack 1.2.158 更新程式為準。

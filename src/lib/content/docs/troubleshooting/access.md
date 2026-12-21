@@ -6,13 +6,13 @@
 
 **Before you act:** White Noise cannot reset or recover your private key, so keep your backup secure. Your key restores your identity only. Message history and group encryption state live on the device that holds them, and reinstalling the app or clearing its data deletes the conversations stored on that device.
 
-For an Android or iOS encrypted identity backup, first follow [Encrypted backup import](/docs/settings/identity#encrypted-backup-import). For Linux vault access and backup limits, use [Back up and recover your account](/docs/using/recovery/linux) before changing or removing any files.
+For an Android or iOS encrypted identity backup, first follow [Encrypted backup import](/docs/settings/identity#encrypted-backup-import). For Windows and Linux vault access and backup limits, use [Back up and recover your account](/docs/using/recovery/linux) before changing or removing any files.
 
 ## Diagnose
 
 1. Start on the device that already has the account. If the app opens but misbehaves, restart it and work through [Connection](/docs/troubleshooting/connection) before you change anything else.
 2. Keep the existing installation. Conversation data lives on the device, so treat reinstalling or clearing storage as a last resort.
-3. Moving to a new device? Import your private key there to keep the same identity, and expect to start fresh. Earlier conversations and their encryption state stay on the old device. Use the profile on one device; White Noise does not synchronize conversation history between installations.
+3. Moving to a new device? Importing your private key alone keeps the same identity, while earlier conversations and their encryption state stay on the old device. On Windows and Linux, device linking is available for compatible chats (untested for these guides; see [Link another device](/docs/using/recovery/linux#link-another-device)). Without linking, a second installation does not synchronize conversation history.
 4. If your device or key may have been stolen, treat the identity as compromised and warn your contacts through another trusted channel. Messages already stored on the stolen device remain there, because encryption cannot erase them.
 5. Share only your public key (`npub`). Keep your private key out of chats and support requests, and keep it out of agent prompts as well.
 

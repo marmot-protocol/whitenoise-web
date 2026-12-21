@@ -59,7 +59,7 @@ Der Ablauf **Blockieren und melden** aus den mobilen Apps ist in der Desktop-App
 
 ## Grenzen von Proxy und Diagnose
 
-Unter **Einstellungen > Verbindung > SOCKS5-Proxy** findest du **SOCKS5-Proxy verwenden**. Speichere Änderungen und starte die App neu, damit sie wirksam werden. Die Relay-Namen werden über den Proxy aufgelöst. Die Prüfung von Medienservern verwendet weiterhin das lokale DNS. Die Einstellung gilt nur für die Verbindungen von White Noise. Externe Browser, andere Apps und die Update-Prüfung der App unter Windows umgehen den Proxy.
+Unter **Einstellungen > Verbindung > SOCKS5-Proxy** findest du **SOCKS5-Proxy verwenden**. Speichere Änderungen und starte die App neu, damit sie wirksam werden. Die Relay-Namen werden über den Proxy aufgelöst. Die Prüfung von Medienservern verwendet weiterhin das lokale DNS. Externe Browser, andere Apps und die Update-Prüfung unter Windows umgehen den Proxy; der Schalter deckt also nur die Relay- und App-Verbindungen von White Noise ab.
 
 **Nutzung und Diagnose teilen** und **Audit-Protokolle** sind getrennte Einstellungen, beide sind zunächst aus. Metriken können eine Installationskennung, Angaben zur App und zum Gerät sowie Relay-Bezeichnungen enthalten. Der Empfänger erhält deine IP-Adresse. Audit-Protokolle enthalten Diagnoseaktivitäten und gehashte Kennungen. Wie lange der Server die Daten aufbewahrt und wie er die Audit-Protokolle empfängt, wurde nicht geprüft. Lies [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics), bevor du sie aktivierst oder Protokolle teilst.
 

@@ -8,13 +8,13 @@ Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatib
 
 ## Modifica i tuoi dati
 
+> **Prima di pubblicare:** la pubblicazione rende visibili sui relay Nostr il nome visualizzato, il testo del campo Informazioni, l'indirizzo verificato e l'indirizzo Lightning.
+
 1. Apri **Il tuo profilo** dalla barra di navigazione.
 2. Controlla l'account contrassegnato **ATTIVO** nell'elenco degli account.
 3. Fai clic su **Modifica profilo**.
 4. Compila **NOME VISUALIZZATO** e, se vuoi, **INFORMAZIONI**, **INDIRIZZO VERIFICATO** (un indirizzo Nostr NIP-05, ad esempio `name@example.com`) e **LIGHTNING** (`you@wallet.com`). Per pubblicare serve un nome visualizzato.
 5. Leggi la nota sopra il pulsante, poi scegli **Pubblica modifiche al testo**.
-
-> **Prima di pubblicare:** la pubblicazione rende visibili sui relay Nostr il nome visualizzato, il testo del campo Informazioni, l'indirizzo verificato e l'indirizzo Lightning.
 
 Premi Tab per passare da un campo all'altro. **Annulla modifica del testo** elimina la bozza senza pubblicarla.
 

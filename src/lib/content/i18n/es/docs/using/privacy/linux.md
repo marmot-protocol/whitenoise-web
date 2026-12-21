@@ -59,7 +59,7 @@ El bloqueo es local y no se publica nada. Los mensajes de la persona quedan ocul
 
 ## Límites del proxy y del diagnóstico
 
-En **Settings > Connection > SOCKS5 proxy** está **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores externos, otras aplicaciones y las comprobaciones de actualizaciones en Windows no pasan por el proxy. El ajuste solo cubre las conexiones propias de White Noise.
+En **Settings > Connection > SOCKS5 proxy** está **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores externos, otras aplicaciones y las comprobaciones de actualizaciones en Windows no pasan por el proxy, así que el interruptor solo cubre las conexiones de relés y de la aplicación de White Noise.
 
 **Share usage and diagnostics** y **Audit logs** son dos opciones independientes y desactivadas de forma predeterminada. Las métricas pueden incluir un identificador de instalación, datos de la aplicación y del dispositivo y etiquetas de relés. El colector recibe tu dirección IP. Los registros de auditoría contienen datos de diagnóstico e identificadores transformados con una función hash. No se han verificado los plazos de conservación ni el envío de datos al colector de auditoría. Consulta [Registros locales y diagnósticos](/docs/settings/linux/diagnostics) antes de activar estas opciones o compartir registros.
 

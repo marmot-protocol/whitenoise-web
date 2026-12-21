@@ -1,6 +1,6 @@
 # Back up and recover your account
 
-Back up each identity before removing an account, deleting a vault, uninstalling White Noise or moving to another computer. Your vault password, an identity export and the settings backup protect different things.
+Back up each identity before wiping an account, deleting a vault, uninstalling White Noise or moving to another computer. Your vault password, an identity export and the settings backup protect different things.
 
 Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
@@ -54,7 +54,7 @@ Check that your chosen destination saved the complete value. Repeat for every lo
 
 Under **Security actions**, **Reveal secret key (nsec)** offers **Reveal**, then **Confirm reveal**, followed by **Show/Hide** and **Copy**. Use this only when you need the raw secret key, and put it directly into a trusted password manager. Avoid screenshots, chat messages and online key converters.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Change vault password, Export encrypted key and Reveal private key controls with no key revealed, from an earlier release." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Key controls in an earlier release. The current release shows them under Settings > Account & devices. No secret key is displayed. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Change vault password, Export encrypted key and Reveal private key controls with no key revealed, from an earlier release." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Key controls in an earlier release. The current release shows them under Settings > Account &amp; devices (renamed Reveal secret key (nsec)). No secret key is displayed. Select the image to enlarge.</figcaption></figure>
 
 ### Importing an encrypted identity export
 

@@ -1,6 +1,6 @@
 # Uyumluluk
 
-Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. Mobil uygulamalar için [İndir](/download) sayfasına gidin. Windows ve Linux paketleri için [White Noise'u yükleme ve kurma](/docs/get-started/install/linux) kılavuzuna bakın.
+Bu sayfa, bu kılavuzların karşılaştırıldığı sürümleri ve kaynak kodu revizyonlarını listeler. Sürüm ayrıntılarını tek yerde tutmak için diğer kılavuzlar buraya bağlantı verir. iPhone, Android, Windows ve Linux paketleri için [İndir](/download) sayfasına bakın.
 
 ## Platform temelleri
 
@@ -31,7 +31,7 @@ Diğer dillerdeki Android ekran görüntüleri, [PR 4289](https://github.com/mar
 
 Masaüstü uygulaması Windows 10 ve sonrasında, ayrıca Linux'ta çalışır. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases), x86-64 için Windows yükleyicisi ve taşınabilir ZIP, x86-64 için AppImage ve Flatpak, x86-64 ve ARM64 için taşınabilir tar arşivleri sunar. Taşınabilir tar arşivleri glibc 2.39 veya üstünü gerektirir. Bkz. [White Noise'u yükleme ve kurma](/docs/get-started/install/linux).
 
-- En son kararlı sürüm: 27 Kasım 2026'da yayımlanan `v2026.11.27-build.2`.
+- En son kararlı sürüm: 27 Kasım 2026'da yayımlanan `v2026.11.27-build.2`. (GitHub Releases üzerinde daha yeni bir ön sürüm olan `v2026.11.28-build.1` de yayımlanmıştır ve seçili yerelleştirilmiş ekran görüntülerini sağlar.)
 - İncelenen kaynak: sürümün `084ac37092f613167f255546fb26e331540aeb98` commit'i.
 - Ekran görüntülerinin kaynağı: önceki `v2026.10.6-build.1` sürümünün `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8` yapısı. x86-64 taşınabilir tar arşivinin sağlama toplamı doğrulandı. SDL'nin sahte görüntü sürücüsüyle, yapay hesaplarla ve ağ kapalıyken uygulama açıldı ve ekranlar incelendi. Görsel açıklamaları güncel sürümde nerelerin farklı olduğunu belirtir.
 - Windows için incelenenler: sürüm dosyalarının listesi, `SHA256SUMS.txt`, kod imzası taşımayan yükleyicinin dosya başlığı ve taşınabilir ZIP'in içerik listesi. Kurulum konumu, veri klasörü, güncellemeler ve kaldırma davranışı uygulama kaynak koduna ve Velopack 1.2.158 güncelleyicisine dayanır.

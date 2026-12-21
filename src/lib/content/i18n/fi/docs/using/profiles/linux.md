@@ -8,13 +8,13 @@ Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compat
 
 ## Muokkaa tietojasi
 
+> **Ennen julkaisua.** Julkaiseminen tekee näyttönimestä, esittelystä, vahvistetusta osoitteesta ja Lightning-osoitteesta julkisia Nostr-releillä.
+
 1. Avaa sivupalkista **Your profile**.
 2. Tarkista tililuettelosta tili, jossa lukee **ACTIVE**.
 3. Valitse **Edit profile**.
 4. Täytä **DISPLAY NAME** ja halutessasi **ABOUT**, **VERIFIED ADDRESS** (NIP-05 Nostr -osoite, esimerkiksi `name@example.com`) ja **LIGHTNING** (`you@wallet.com`). Julkaisemiseen tarvitaan näyttönimi.
 5. Lue painikkeen yläpuolella oleva huomautus ja valitse **Publish text changes**.
-
-> **Ennen julkaisua.** Julkaiseminen tekee näyttönimestä, esittelystä, vahvistetusta osoitteesta ja Lightning-osoitteesta julkisia Nostr-releillä.
 
 Siirry kenttien välillä Tab-näppäimellä. **Cancel text edit** hylkää tekstiluonnoksen julkaisematta sitä.
 

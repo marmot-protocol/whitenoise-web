@@ -8,13 +8,13 @@ Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/
 
 ## Deine Angaben bearbeiten
 
+> **Vor der Veröffentlichung:** Beim Veröffentlichen werden dein Anzeigename, der Text unter „Über dich“, deine verifizierte Adresse und deine Lightning-Adresse auf Nostr-Relays öffentlich.
+
 1. Öffne **Dein Profil** in der Navigationsleiste.
 2. Prüfe, welches Konto in der Kontoliste mit **AKTIV** markiert ist.
 3. Klicke auf **Profil bearbeiten**.
 4. Fülle **ANZEIGENAME** und bei Bedarf **ÜBER DICH**, **VERIFIZIERTE ADRESSE** (eine NIP-05-Nostr-Adresse wie `name@example.com`) und **LIGHTNING** (`you@wallet.com`) aus. Zum Veröffentlichen ist ein Anzeigename nötig.
 5. Lies den Hinweis über der Schaltfläche und wähle **Textänderungen veröffentlichen**.
-
-> **Vor der Veröffentlichung:** Beim Veröffentlichen werden dein Anzeigename, der Text unter „Über dich“, deine verifizierte Adresse und deine Lightning-Adresse auf Nostr-Relays öffentlich.
 
 Wechsle mit der Tabulatortaste zwischen den Feldern. **Textbearbeitung abbrechen** verwirft den Textentwurf, ohne ihn zu veröffentlichen.
 

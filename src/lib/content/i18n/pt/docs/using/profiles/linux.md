@@ -8,13 +8,13 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 
 ## Editar seus dados
 
+> **Antes de publicar:** ao publicar, o seu nome de exibição, o texto de apresentação, o endereço verificado e o endereço Lightning ficam públicos nos relays do Nostr.
+
 1. Abra **Your profile** (Seu perfil) na barra de navegação.
 2. Verifique a conta marcada como **ACTIVE** (ativa) na lista de contas.
 3. Clique em **Edit profile** (Editar perfil).
 4. Preencha **DISPLAY NAME** e, se quiser, **ABOUT**, **VERIFIED ADDRESS** (um endereço Nostr NIP-05, como `name@example.com`) e **LIGHTNING** (`you@wallet.com`). É necessário um nome de exibição para publicar.
 5. Leia o aviso acima do botão e escolha **Publish text changes**.
-
-> **Antes de publicar:** ao publicar, o seu nome de exibição, o texto de apresentação, o endereço verificado e o endereço Lightning ficam públicos nos relays do Nostr.
 
 Pressione Tab para ir de um campo para outro. **Cancel text edit** descarta o rascunho do texto sem publicá-lo.
 

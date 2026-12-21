@@ -1,6 +1,6 @@
 # Compatibilidad
 
-En esta página se indican las versiones y el código fuente con los que se comprobaron estas guías. Las demás guías enlazan aquí para reunir los detalles de las versiones en un solo lugar. Para las aplicaciones móviles, ve a [Descargar](/download). Para los paquetes de Windows y Linux, consulta [Instala y configura White Noise](/docs/get-started/install/linux).
+En esta página se indican las versiones y el código fuente con los que se comprobaron estas guías. Las demás guías enlazan aquí para reunir los detalles de las versiones en un solo lugar. Consulta [Descargar](/download) para los paquetes de iPhone, Android, Windows y Linux.
 
 ## Versiones de referencia por plataforma
 
@@ -31,7 +31,7 @@ Las capturas de Android en otros idiomas se tomaron con la compilación de vista
 
 La aplicación de escritorio funciona en Windows 10 o posterior y en Linux. En [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) hay un instalador y un ZIP portátil de Windows para x86-64, un AppImage y un Flatpak para x86-64, y archivos tar portátiles para x86-64 y ARM64. Los archivos tar portátiles requieren glibc 2.39 o posterior. Consulta [Instala y configura White Noise](/docs/get-started/install/linux).
 
-- Última versión estable publicada el 27 de noviembre de 2026: `v2026.11.27-build.2`.
+- Última versión estable publicada el 27 de noviembre de 2026: `v2026.11.27-build.2`. (En GitHub Releases también está publicada una versión preliminar más reciente, `v2026.11.28-build.1`, de la que proceden algunas capturas localizadas.)
 - Código fuente revisado: el commit de la versión, `084ac37092f613167f255546fb26e331540aeb98`.
 - Capturas de la versión anterior `v2026.10.6-build.1`, compilación `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Se verificó la suma de comprobación del archivo tar portátil x86-64, se inició la aplicación y se recorrieron sus pantallas con el controlador de vídeo simulado de SDL, cuentas ficticias y la red desactivada. Los pies de foto indican qué ha cambiado en la versión actual.
 - Comprobaciones en Windows: la lista de archivos de la versión y `SHA256SUMS.txt`, el encabezado del instalador, que carece de firma de código, y el contenido del ZIP portátil. La ubicación de la instalación y de los datos, las actualizaciones y la desinstalación se documentaron a partir del código de la aplicación y su actualizador Velopack 1.2.158.

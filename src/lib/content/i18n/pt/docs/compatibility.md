@@ -1,6 +1,6 @@
 # Compatibilidade
 
-Esta página lista as versões e o código-fonte usados para verificar os guias. Os outros guias apontam para cá para reunir as informações de versão em um só lugar. Para aplicativos móveis, veja [Baixar](/download). Para pacotes para Windows e Linux, veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
+Esta página lista as versões e o código-fonte usados para verificar os guias. Os outros guias apontam para cá para reunir as informações de versão em um só lugar. Veja [Baixar](/download) para os pacotes de iPhone, Android, Windows e Linux.
 
 ## Versões de referência por plataforma
 
@@ -31,7 +31,7 @@ As capturas de tela do Android em outros idiomas foram feitas com a compilação
 
 O aplicativo para computador funciona no Windows 10 ou mais recente e no Linux. As [versões no GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) incluem um instalador e um ZIP portátil para Windows x86-64, um AppImage e um Flatpak para x86-64 e tarballs portáteis para x86-64 e ARM64. Os tarballs portáteis exigem glibc 2.39 ou mais recente. Veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
 
-- Versão estável mais recente: `v2026.11.27-build.2`, publicada em 27 de novembro de 2026.
+- Versão estável mais recente: `v2026.11.27-build.2`, publicada em 27 de novembro de 2026. (Uma pré-versão mais recente, `v2026.11.28-build.1`, também está publicada no GitHub Releases e fornece algumas capturas localizadas.)
 - Código-fonte revisado: o commit da versão, `084ac37092f613167f255546fb26e331540aeb98`.
 - Origem das capturas: a versão anterior `v2026.10.6-build.1`, compilação `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Foi verificado o hash do tarball portátil para x86-64. A navegação no aplicativo foi testada com o driver de vídeo simulado do SDL, contas fictícias e conexão de rede desligada. As legendas indicam onde a versão atual tem outra aparência.
 - Verificações no Windows: a lista de arquivos da versão, o arquivo `SHA256SUMS.txt`, o cabeçalho do instalador, que não tem assinatura de código, e a lista de arquivos do ZIP portátil. O local de instalação, a pasta de dados, as atualizações e o funcionamento da desinstalação foram conferidos no código do aplicativo e no atualizador Velopack 1.2.158.

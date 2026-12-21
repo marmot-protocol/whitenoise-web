@@ -2,7 +2,7 @@
 
 你的个人资料由一对密钥标识。分享你的 **公钥**，别人就能找到你并与你建立联系。任何拥有你的 **私钥** 的人都可以使用你的个人资料，而 White Noise 无法为你找回它。
 
-下面的步骤适用于 Android 和 iOS。在 Linux 上，保险库密码、身份密钥和备份限制请参阅[备份和恢复你的账号](/docs/using/recovery/linux)，账号删除请参阅[你的个人资料](/docs/using/profiles/linux)。不要用手机的备份步骤来恢复 Linux 保险库。
+下面的步骤适用于 Android 和 iOS。在 Windows 和 Linux 上，保险库密码、身份密钥和备份限制请参阅[备份并恢复你的账号](/docs/using/recovery/linux)，退出登录或清除账号请参阅[你的个人资料](/docs/using/profiles/linux)。不要用手机的备份步骤来恢复 Windows 或 Linux 保险库。
 
 > **重要：** 你的私钥只能恢复你的身份。清除之后，过去的群组、消息和媒体会从该设备上消失，即使你再用同一个密钥登录也一样，而且你需要新的邀请才能重新加入群组。恢复请参阅 [Android](/docs/using/recovery/android) 或 [iOS](/docs/using/recovery/ios)。
 

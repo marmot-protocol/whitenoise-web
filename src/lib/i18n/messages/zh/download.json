@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "需要 Windows 10 或更高版本，以及搭载 Intel 或 AMD 处理器的 64 位电脑。安装程序无需管理员权限，便携版 zip 无需安装即可运行。"
+            "requires": "需要 Windows 10 或更高版本（64 位）。未签名的安装程序无需管理员权限，便携版 zip 无需安装即可运行。警告：卸载或重新运行安装程序（Setup）会删除本地 White Noise 数据（保险库、密钥和聊天）；请在应用内更新，并先阅读 Windows 设置指南。"
         },
         "linux": {
             "name": "Linux",

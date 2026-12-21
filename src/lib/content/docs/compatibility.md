@@ -1,6 +1,6 @@
 # Compatibility
 
-This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. For mobile apps, go to [Download](/download). For Windows and Linux packages, see [Install and set up White Noise](/docs/get-started/install/linux).
+This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. See [Download](/download) for iPhone, Android, Windows and Linux packages.
 
 ## Platform baselines
 
@@ -31,7 +31,7 @@ Localized Android device captures use the CI preview of [PR 4289](https://github
 
 The desktop app runs on Windows 10 or newer and on Linux. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) provides a Windows installer and portable zip for x86-64, an AppImage and Flatpak for x86-64, and portable tarballs for x86-64 and ARM64. Portable tarballs require glibc 2.39 or newer. See [Install and set up White Noise](/docs/get-started/install/linux).
 
-- Latest stable release: `v2026.11.27-build.2`, published November 27, 2026.
+- Latest stable release: `v2026.11.27-build.2`, published November 27, 2026. (A newer pre-release, `v2026.11.28-build.1`, is also published on GitHub Releases and supplies selected localized captures.)
 - Reviewed source: the release commit, `084ac37092f613167f255546fb26e331540aeb98`.
 - Screenshot source: the earlier release `v2026.10.6-build.1`, build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Its x86-64 portable tarball was checksum-checked, launched and navigated with SDL's dummy video driver, synthetic accounts and networking turned off. Captions say where the current release looks different.
 - Windows evidence: the release's asset list and `SHA256SUMS.txt`, the installer's file header, which carries no code signature, and the portable zip's file list. Install location, data folder, updates and uninstall behavior come from the app source and its Velopack 1.2.158 updater.

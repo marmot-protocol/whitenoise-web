@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Vaatii Windows 10:n tai uudemman 64-bittisessä tietokoneessa, jossa on Intel- tai AMD-suoritin. Asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja siirrettävä zip-paketti toimii ilman asennusta."
+            "requires": "Vaatii Windows 10:n tai uudemman (64-bittinen). Allekirjoittamaton asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja siirrettävä zip-paketti toimii ilman asennusta. Varoitus: asennuksen poistaminen tai asennusohjelman suorittaminen uudelleen poistaa paikalliset White Noise -tiedot (holvin, avaimet ja keskustelut); päivitä sovelluksen sisältä ja lue ensin Windowsin asennusopas."
         },
         "linux": {
             "name": "Linux",

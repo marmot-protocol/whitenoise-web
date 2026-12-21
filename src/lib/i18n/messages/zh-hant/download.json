@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "需要 Windows 10 或更新版本，以及搭載 Intel 或 AMD 處理器的 64 位元電腦。安裝程式不需要系統管理員權限，可攜版 zip 不必安裝即可執行。"
+            "requires": "需要 Windows 10 或更新版本（64 位元）。未簽章的安裝程式不需要系統管理員權限，可攜版 zip 不必安裝即可執行。警告：解除安裝或重新執行安裝程式（Setup）會刪除本機 White Noise 資料（保管庫、金鑰和聊天）；請在應用程式內更新，並先閱讀 Windows 設定指南。"
         },
         "linux": {
             "name": "Linux",

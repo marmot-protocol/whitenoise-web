@@ -59,7 +59,7 @@ La procedura **Blocca e segnala** è disponibile solo sulle app mobili. Vedi [Co
 
 ## Limiti di proxy e diagnostica
 
-In **Impostazioni > Connessione > Proxy SOCKS5** trovi **Usa un proxy SOCKS5**. Salva le modifiche e riavvia l'app per applicarle. I nomi dei relay vengono risolti tramite il proxy. I controlli sui server multimediali continuano a usare il DNS locale. I browser esterni, le altre app e i controlli degli aggiornamenti su Windows non passano per il proxy. L'opzione riguarda solo le connessioni di White Noise.
+In **Impostazioni > Connessione > Proxy SOCKS5** trovi **Usa un proxy SOCKS5**. Salva le modifiche e riavvia l'app per applicarle. I nomi dei relay vengono risolti tramite il proxy. I controlli sui server multimediali continuano a usare il DNS locale. I browser esterni, le altre app e i controlli degli aggiornamenti su Windows non passano per il proxy, quindi l'opzione riguarda solo le connessioni ai relay e dell'app di White Noise.
 
 **Condividi utilizzo e diagnostica** e **Log di audit** sono controlli separati e inizialmente disattivati. Le metriche possono includere un identificatore dell'installazione, dati sull'app e sul dispositivo, e le etichette dei relay. Il servizio che le raccoglie riceve il tuo indirizzo IP. I log di audit contengono attività diagnostica e identificatori sottoposti a hashing. La conservazione sul server e le condizioni di trasmissione al servizio di raccolta dei log di audit non sono state verificate. Prima di attivarli o condividere i log, vedi [Diagnostica e log locali](/docs/settings/linux/diagnostics).
 

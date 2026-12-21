@@ -32,7 +32,7 @@ Die Seite bietet einen Schalter zum Aufzeichnen und das Löschen von Dateien, ni
 
 Sofern die Konfiguration kein anderes Ziel vorgibt, verwendet der Client `https://otlp.whitenoise.chat/v1/logs` als Empfänger für Audit-Protokolle. Aus der App-Oberfläche geht weder hervor, wie Uploads an diesen Dienst ablaufen, noch wie lange er Daten aufbewahrt. Schließe aus einer lokalen Protokollliste nicht, dass Protokolle nie übertragen werden können, und übertrage die Ausschlüsse von Kennungen aus dem Metrik-Datenstrom nicht auf Audit-Protokolle.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Einstellungen für Audit-Protokolle in einer früheren Version mit ausgeschalteter Aufzeichnung, Aktualisieren und leerer Protokollliste." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Das Aufzeichnen von Audit-Protokollen ist vom Teilen der Diagnosedaten getrennt. Für dieses isolierte Konto wurden keine Audit-Dateien aufgezeichnet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Einstellungen für Audit-Protokolle in einer früheren Version mit ausgeschalteter Aufzeichnung, Aktualisieren und leerer Protokollliste." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Aus einer früheren Version (v2026.10.6-build.1), in der Erweitert noch Tabs verwendete. In der aktuellen Version liegen Audit-Protokolle direkt unter Einstellungen > Erweitert. Das Aufzeichnen von Audit-Protokollen ist vom Teilen der Diagnosedaten getrennt, und für dieses isolierte Konto wurden keine Audit-Dateien aufgezeichnet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Ein Protokoll löschen
 

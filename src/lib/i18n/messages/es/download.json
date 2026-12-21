@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Requiere Windows 10 o posterior en un PC de 64 bits con procesador Intel o AMD. El instalador no necesita permisos de administrador, y el zip portátil funciona sin instalarse."
+            "requires": "Requiere Windows 10 o posterior (64 bits). El instalador sin firma no necesita permisos de administrador y el zip portátil funciona sin instalarse. Aviso: desinstalar o volver a ejecutar Setup borra los datos locales de White Noise (bóveda, claves y chats); actualiza desde la aplicación y lee primero la guía de instalación de Windows."
         },
         "linux": {
             "name": "Linux",

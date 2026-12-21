@@ -41,9 +41,9 @@ const schema = $derived({
         </div>
         <div class="hero-action" id="hero-download">
             <Text role="lead">{t("hero.lead")}</Text>
-            <Text role="small" tone="muted">{t("hero.note")}</Text>
             <Action href={href("/download")} label={t("hero.download")} icon="down" />
             <TextLink href={href("/download#first-message")}>{t("hero.firstChat")}</TextLink>
+            <Text role="small" tone="muted">{t("hero.note")}</Text>
         </div>
     </section>
     <Supporters />

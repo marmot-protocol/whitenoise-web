@@ -9,7 +9,7 @@
 | Posten | Wo ich poste (Profil) | Konto-Relays | Veröffentlicht dein Profil und deine Verbindungsinformationen. Änderungen werden als deine NIP-65-Relay-Liste veröffentlicht. |
 | Empfangen | Wo ich empfange (Posteingang) | Posteingangs-Relays | Hierhin schicken dir andere Chat- und Gruppeneinladungen. Änderungen werden als deine Posteingangs-Relay-Liste veröffentlicht. |
 
-Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss://-URLs. Zu den Relay-Einstellungen unter Linux siehe [Linux-Einstellungen](/docs/settings/linux).
+Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss://-URLs. Zu den Relay-Einstellungen unter Windows und Linux siehe [Einstellungen unter Linux und Windows](/docs/settings/linux).
 
 ## Android
 
@@ -60,4 +60,4 @@ Um ein Relay zu entfernen, wische es nach links und lösche es, oder tippe auf *
 
 ## Einladungsschlüssel
 
-Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Siehe [Identität und Schlüssel](/docs/settings/identity) sowie Gruppen für [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) oder [Linux](/docs/using/groups/linux).
+Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Siehe [Identität und Schlüssel](/docs/settings/identity) sowie Gruppen für [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) oder [Windows und Linux](/docs/using/groups/linux).

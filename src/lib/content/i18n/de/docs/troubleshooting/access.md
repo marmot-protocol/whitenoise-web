@@ -6,13 +6,13 @@
 
 **Bevor du loslegst:** White Noise kann deinen privaten Schlüssel weder zurücksetzen noch wiederherstellen, also bewahre dein Backup sicher auf. Dein Schlüssel stellt nur deine Identität wieder her. Der Nachrichtenverlauf und der Verschlüsselungsstatus der Gruppen liegen auf dem Gerät, auf dem sie gespeichert sind. Wenn du die App neu installierst oder ihre Daten löschst, werden die auf diesem Gerät gespeicherten Unterhaltungen gelöscht.
 
-Für ein verschlüsseltes Identitäts-Backup unter Android oder iOS folge zuerst [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import). Zum Zugriff auf den Linux-Tresor und zu den Grenzen des Backups nutze [Konto sichern und wiederherstellen](/docs/using/recovery/linux), bevor du Dateien änderst oder entfernst.
+Für ein verschlüsseltes Identitäts-Backup unter Android oder iOS folge zuerst [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import). Zum Zugriff auf den Windows- oder Linux-Tresor und zu den Grenzen des Backups nutze [Konto sichern und wiederherstellen](/docs/using/recovery/linux), bevor du Dateien änderst oder entfernst.
 
 ## Diagnose
 
 1. Beginne auf dem Gerät, auf dem das Konto schon vorhanden ist. Wenn sich die App öffnen lässt, aber fehlerhaft verhält, starte sie neu und geh die Schritte unter [Verbindung](/docs/troubleshooting/connection) durch, bevor du etwas anderes änderst.
 2. Behalte die bestehende Installation bei. Die Unterhaltungsdaten liegen auf dem Gerät, betrachte eine Neuinstallation oder das Löschen des Speichers daher nur als letzten Ausweg.
-3. Wechselst du auf ein neues Gerät? Importiere dort deinen privaten Schlüssel, um dieselbe Identität zu behalten, und rechne damit, neu anzufangen. Frühere Unterhaltungen und ihr Verschlüsselungsstatus bleiben auf dem alten Gerät. Nutze das Profil nur auf einem Gerät; White Noise synchronisiert den Unterhaltungsverlauf nicht zwischen Installationen.
+3. Wechselst du auf ein neues Gerät? Der Import deines privaten Schlüssels allein behält dieselbe Identität bei, während frühere Unterhaltungen und ihr Verschlüsselungsstatus auf dem alten Gerät bleiben. Unter Windows und Linux steht für kompatible Chats die Geräteverknüpfung zur Verfügung (für diese Anleitungen nicht getestet; siehe [Ein weiteres Gerät verknüpfen](/docs/using/recovery/linux#link-another-device)). Ohne Verknüpfung synchronisiert eine zweite Installation den Unterhaltungsverlauf nicht.
 4. Wenn dein Gerät oder dein Schlüssel gestohlen worden sein könnte, behandle die Identität als kompromittiert und warne deine Kontakte über einen anderen vertrauenswürdigen Kanal. Nachrichten, die schon auf dem gestohlenen Gerät gespeichert sind, bleiben dort, weil Verschlüsselung sie nicht löschen kann.
 5. Teile nur deinen öffentlichen Schlüssel (`npub`). Gib deinen privaten Schlüssel nie in Chats oder Support-Anfragen weiter und auch nicht in Prompts für Agenten.
 

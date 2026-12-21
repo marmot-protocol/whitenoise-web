@@ -8,13 +8,13 @@ Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibil
 
 ## Edit your details
 
+> **Before publishing:** Publishing makes your display name, About text, verified address and Lightning address public on Nostr relays.
+
 1. Open **Your profile** from the navigation bar.
 2. Check the account marked **ACTIVE** in the accounts list.
 3. Click **Edit profile**.
 4. Fill in **DISPLAY NAME** and, optionally, **ABOUT**, **VERIFIED ADDRESS** (a NIP-05 Nostr address such as `name@example.com`) and **LIGHTNING** (`you@wallet.com`). A display name is required to publish.
 5. Read the note above the button, then choose **Publish text changes**.
-
-> **Before publishing:** Publishing makes your display name, About text, verified address and Lightning address public on Nostr relays.
 
 Use Tab to move between fields. **Cancel text edit** discards the text draft without publishing it.
 

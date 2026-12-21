@@ -6,13 +6,13 @@
 
 **Avant d’agir :** White Noise ne peut ni réinitialiser ni récupérer votre clé privée ; gardez donc votre sauvegarde en lieu sûr. Votre clé ne restaure que votre identité. L’historique des messages et l’état de chiffrement des groupes se trouvent sur l’appareil qui les détient, et réinstaller l’application ou effacer ses données supprime les conversations stockées sur cet appareil.
 
-Pour une sauvegarde d’identité chiffrée sur Android ou iOS, suivez d’abord [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import). Pour l’accès au coffre Linux et les limites de la sauvegarde, utilisez [Sauvegarder et récupérer votre compte](/docs/using/recovery/linux) avant de modifier ou de supprimer des fichiers.
+Pour une sauvegarde d’identité chiffrée sur Android ou iOS, suivez d’abord [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import). Pour l’accès au coffre sous Windows et Linux et les limites de la sauvegarde, utilisez [Sauvegarder et récupérer votre compte](/docs/using/recovery/linux) avant de modifier ou de supprimer des fichiers.
 
 ## Diagnostic
 
 1. Commencez sur l’appareil où le compte est déjà configuré. Si l’application s’ouvre mais fonctionne mal, redémarrez-la et parcourez [Connexion](/docs/troubleshooting/connection) avant de changer quoi que ce soit d’autre.
 2. Gardez l’installation existante. Les données des conversations se trouvent sur l’appareil ; considérez donc la réinstallation ou l’effacement du stockage comme un dernier recours.
-3. Vous changez d’appareil ? Importez-y votre clé privée pour garder la même identité, et attendez-vous à repartir de zéro. Les conversations antérieures et leur état de chiffrement restent sur l’ancien appareil. Utilisez le profil sur un seul appareil ; White Noise ne synchronise pas l’historique des conversations entre les installations.
+3. Vous changez d’appareil ? Importer uniquement votre clé privée conserve la même identité, tandis que les conversations antérieures et leur état de chiffrement restent sur l’ancien appareil. Sous Windows et Linux, l’association d’appareils est disponible pour les discussions compatibles (non testée pour ces guides ; voir [Associer un autre appareil](/docs/using/recovery/linux#link-another-device)). Sans association, une seconde installation ne synchronise pas l’historique des conversations.
 4. Si votre appareil ou votre clé a pu être volé, considérez l’identité comme compromise et prévenez vos contacts par un autre canal de confiance. Les messages déjà stockés sur l’appareil volé y restent, car le chiffrement ne peut pas les effacer.
 5. Ne partagez que votre clé publique (`npub`). Ne communiquez votre clé privée ni dans les discussions, ni dans les demandes d’assistance, ni dans les instructions données aux agents.
 

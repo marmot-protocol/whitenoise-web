@@ -32,7 +32,7 @@ The page provides a recording toggle and file deletion, not the mobile **Export 
 
 The client also configures an audit-log collector at `https://otlp.whitenoise.chat/v1/logs`, unless overridden. The app's screens do not establish that service's upload behavior or retention policy. Do not assume the presence of a local log list means logs can never be transmitted, or apply the metrics stream's identifier exclusions to audit logs.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Audit logs settings from an earlier release, with recording off, Refresh and an empty log-file list." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Audit recording is separate from diagnostics sharing. This isolated account has no recorded audit files. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Audit logs settings from an earlier release, with recording off, Refresh and an empty log-file list." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Shown from an earlier release (v2026.10.6-build.1), where Advanced used tabs. The current release puts Audit logs directly under Settings > Advanced. Audit recording is separate from diagnostics sharing, and this isolated account has no recorded audit files. Select the image to enlarge.</figcaption></figure>
 
 ## Delete a log
 

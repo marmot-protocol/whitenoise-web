@@ -1,6 +1,6 @@
 # Copia de seguridad y recuperación de tu cuenta
 
-Haz una copia de seguridad de cada identidad antes de quitar una cuenta, borrar una bóveda, desinstalar White Noise o cambiar de equipo. La contraseña de la bóveda, la exportación de identidad y la copia de la configuración protegen cosas distintas.
+Haz una copia de seguridad de cada identidad antes de borrar una cuenta o una bóveda, desinstalar White Noise o cambiar de equipo. La contraseña de la bóveda, la exportación de identidad y la copia de la configuración protegen cosas distintas.
 
 El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
@@ -54,7 +54,7 @@ Comprueba que se haya guardado el valor completo. Repite el proceso con cada cue
 
 En **Security actions**, **Reveal secret key (nsec)** ofrece **Reveal**, seguido de **Confirm reveal**, **Show/Hide** y **Copy**. Usa esta opción solo si necesitas la clave secreta sin cifrar y guárdala directamente en un gestor de contraseñas de confianza. Evita las capturas de pantalla, los mensajes de chat y los conversores de claves en línea.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Controles para cambiar la contraseña de la bóveda, exportar la clave cifrada y mostrar la clave privada en una versión anterior. La clave permanece oculta." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Controles de claves en una versión anterior. En la versión actual aparecen en Settings &gt; Account &amp; devices. La clave secreta permanece oculta. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Controles para cambiar la contraseña de la bóveda, exportar la clave cifrada y mostrar la clave privada en una versión anterior. La clave permanece oculta." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Controles de claves en una versión anterior. En la versión actual aparecen en Settings &gt; Account &amp; devices (ahora llamado Reveal secret key (nsec)). La clave secreta permanece oculta. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ### Importar una identidad cifrada
 

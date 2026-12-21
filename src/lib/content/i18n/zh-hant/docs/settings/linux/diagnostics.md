@@ -32,7 +32,7 @@ Linux 和 Windows 上的 White Noise 有診斷共享開關，也有獨立的稽�
 
 用戶端還會設定稽核記錄收集位址，未自訂時為 `https://otlp.whitenoise.chat/v1/logs`。應用程式介面沒有說明該服務的上傳行為或保留政策。本機記錄清單的存在不代表記錄永遠不會被傳送，也不要以為指標資料流排除識別碼的做法同樣適用於稽核記錄。
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="較早版本的稽核記錄設定，記錄功能關閉，顯示 Refresh 和空白的記錄檔清單。" loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">稽核記錄記錄獨立於診斷共享。此隔離的帳號沒有記錄任何稽核記錄檔。選擇圖片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="較早版本的稽核記錄設定，記錄功能關閉，顯示 Refresh 和空白的記錄檔清單。" loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">圖示取自較早版本（v2026.10.6-build.1），當時 Advanced 使用分頁配置。目前版本將 Audit logs 直接放在 Settings &gt; Advanced 下。稽核記錄功能獨立於診斷共享，此隔離的帳號沒有記錄任何稽核記錄檔。選擇圖片可放大。</figcaption></figure>
 
 ## 刪除日誌
 

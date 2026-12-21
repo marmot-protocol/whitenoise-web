@@ -1,6 +1,6 @@
 # Faça backup e recupere sua conta
 
-Faça backup de cada identidade antes de remover uma conta, apagar um cofre, desinstalar o White Noise ou mudar de computador. A senha do cofre, a exportação da identidade e o backup das configurações protegem dados diferentes.
+Faça backup de cada identidade antes de apagar os dados de uma conta, apagar um cofre, desinstalar o White Noise ou mudar de computador. A senha do cofre, a exportação da identidade e o backup das configurações protegem dados diferentes.
 
 As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
@@ -54,7 +54,7 @@ Verifique se o destino escolhido salvou o valor completo. Repita para cada conta
 
 Em **Security actions**, **Reveal secret key (nsec)** oferece **Reveal**, depois **Confirm reveal**, seguido por **Show/Hide** e **Copy**. Use essa opção apenas se precisar da chave secreta sem criptografia e cole a chave diretamente em um gerenciador de senhas de sua confiança. Evite capturas de tela, mensagens em conversas e conversores de chaves online.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Controles para alterar a senha do cofre, exportar a chave criptografada e revelar a chave privada, em uma versão anterior. Nenhuma chave aparece." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Controles das chaves em uma versão anterior. Na versão atual, eles ficam em Settings &gt; Account &amp; devices. Nenhuma chave secreta é exibida. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Controles para alterar a senha do cofre, exportar a chave criptografada e revelar a chave privada, em uma versão anterior. Nenhuma chave aparece." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Controles das chaves em uma versão anterior. Na versão atual, eles ficam em Settings &gt; Account &amp; devices (renomeado para Reveal secret key (nsec)). Nenhuma chave secreta é exibida. Selecione a imagem para ampliar.</figcaption></figure>
 
 ### Importar uma exportação de identidade criptografada
 

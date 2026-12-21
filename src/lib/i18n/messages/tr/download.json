@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Intel veya AMD işlemcili 64 bit bir bilgisayarda Windows 10 veya daha yenisini gerektirir. Yükleyici yönetici hakları istemez, taşınabilir zip ise kurulum gerektirmeden çalışır."
+            "requires": "Windows 10 veya daha yenisini (64 bit) gerektirir. İmzalanmamış yükleyici yönetici hakları istemez, taşınabilir zip ise kurulum gerektirmeden çalışır. Uyarı: Uygulamayı kaldırmak veya Setup dosyasını yeniden çalıştırmak yerel White Noise verilerini (kasa, anahtarlar ve sohbetler) siler; güncellemeleri uygulama içinden yapın ve önce Windows kurulum kılavuzunu okuyun."
         },
         "linux": {
             "name": "Linux",

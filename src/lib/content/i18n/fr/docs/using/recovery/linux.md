@@ -1,6 +1,6 @@
 # Sauvegarder et récupérer votre compte
 
-Sauvegardez chaque identité avant de retirer un compte, d’effacer un coffre, de désinstaller White Noise ou de passer à un autre ordinateur. Le mot de passe du coffre, l’export d’une identité et la sauvegarde des paramètres protègent des éléments différents.
+Sauvegardez chaque identité avant d’effacer un compte, de supprimer un coffre, de désinstaller White Noise ou de passer à un autre ordinateur. Le mot de passe du coffre, l’export d’une identité et la sauvegarde des paramètres protègent des éléments différents.
 
 Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)) et s’appliquent à Windows et à Linux. Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
@@ -54,7 +54,7 @@ Vérifiez que la valeur complète a bien été enregistrée à l’emplacement c
 
 Sous **Security actions**, **Reveal secret key (nsec)** propose **Reveal**, puis **Confirm reveal**, et enfin **Show/Hide** et **Copy**. Utilisez cette procédure uniquement si vous avez besoin de la clé secrète brute et collez-la directement dans un gestionnaire de mots de passe de confiance. Évitez les captures d’écran, les messages et les convertisseurs de clés en ligne.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Réglages Change vault password, Export encrypted key et Reveal private key dans une version antérieure, sans clé affichée." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Réglages des clés dans une version antérieure. La version actuelle les affiche sous Settings > Account & devices. Aucune clé secrète n’est affichée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Réglages Change vault password, Export encrypted key et Reveal private key dans une version antérieure, sans clé affichée." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Réglages des clés dans une version antérieure. La version actuelle les affiche sous Settings > Account &amp; devices (renommé Reveal secret key (nsec)). Aucune clé secrète n’est affichée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ### Importer un export d’identité chiffré
 

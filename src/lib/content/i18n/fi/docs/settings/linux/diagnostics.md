@@ -32,7 +32,7 @@ Sivulla voit kytkeä tallennuksen päälle tai pois ja poistaa tiedostoja. Mobii
 
 Asiakasohjelma määrittää myös tarkastuslokien keräimeksi osoitteen `https://otlp.whitenoise.chat/v1/logs`, ellei määritystä muuteta. Sovelluksen näkymistä ei selviä, miten palvelu vastaanottaa lähetyksiä tai kuinka kauan se säilyttää niitä. Paikallinen lokiluettelo ei takaa, ettei lokeja voitaisi lähettää. Mittarivirran tunnisterajaukset eivät välttämättä koske tarkastuslokeja.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Aiemman julkaisun tarkastuslokiasetukset. Tallennus on pois päältä, Refresh-painike näkyy ja lokitiedostojen luettelo on tyhjä." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Tarkastuslokien tallennus ja diagnostiikan jakaminen ovat erillisiä toimintoja. Tällä eristetyllä tilillä ei ole tallennettuja tarkastuslokitiedostoja. Suurenna valitsemalla kuva.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Aiemman julkaisun tarkastuslokiasetukset. Tallennus on pois päältä, Refresh-painike näkyy ja lokitiedostojen luettelo on tyhjä." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Kuva on aiemmasta julkaisusta (v2026.10.6-build.1), jossa Advanced käytti välilehtiä. Nykyisessä julkaisussa Audit logs on suoraan kohdassa Settings > Advanced. Tarkastuslokien tallennus ja diagnostiikan jakaminen ovat erillisiä toimintoja, eikä tällä eristetyllä tilillä ole tallennettuja tarkastuslokitiedostoja. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ## Poista loki
 

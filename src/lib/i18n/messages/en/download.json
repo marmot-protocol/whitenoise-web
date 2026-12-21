@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Requires Windows 10 or newer on a 64-bit Intel or AMD PC. The installer needs no administrator rights, and the portable zip runs without installing."
+            "requires": "Requires Windows 10 or newer (64-bit). The unsigned installer needs no administrator rights, and the portable zip runs without installing. Warning: uninstalling or re-running Setup deletes local White Noise data (vault, keys and chats); update inside the app and read the Windows setup guide first."
         },
         "linux": {
             "name": "Linux",

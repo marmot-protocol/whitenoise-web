@@ -8,13 +8,13 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 
 ## Modifier vos informations
 
+> **Avant de publier :** la publication rend votre nom d’affichage, votre texte de présentation, votre adresse vérifiée et votre adresse Lightning publics sur les relais Nostr.
+
 1. Ouvrez **Your profile** depuis la barre de navigation.
 2. Repérez le compte marqué **ACTIVE** dans la liste des comptes.
 3. Cliquez sur **Edit profile**.
 4. Renseignez **DISPLAY NAME** et, si vous le souhaitez, **ABOUT**, **VERIFIED ADDRESS** (une adresse Nostr NIP-05, par exemple `name@example.com`) et **LIGHTNING** (`you@wallet.com`). Un nom d’affichage est obligatoire pour publier.
 5. Lisez la note au-dessus du bouton, puis choisissez **Publish text changes**.
-
-> **Avant de publier :** la publication rend votre nom d’affichage, votre texte de présentation, votre adresse vérifiée et votre adresse Lightning publics sur les relais Nostr.
 
 Utilisez la touche Tabulation pour passer d’un champ à l’autre. **Cancel text edit** abandonne le brouillon de texte sans le publier.
 

@@ -59,7 +59,7 @@ The mobile apps' **Block and Report** flow is not in the desktop app. See [Conta
 
 ## Proxy and diagnostics limits
 
-**Settings > Connection > SOCKS5 proxy** has **Use a SOCKS5 proxy**. Save changes and restart to apply them. Relay names are resolved through the proxy, but media-host checks still use local DNS. External browsers, other apps and Windows update checks bypass it, so the switch covers White Noise's own connections only.
+**Settings > Connection > SOCKS5 proxy** has **Use a SOCKS5 proxy**. Save changes and restart to apply them. Relay names are resolved through the proxy, but media-host checks still use local DNS. External browsers, other apps and Windows update checks bypass the proxy, so the switch covers White Noise's relay and app connections only.
 
 **Share usage and diagnostics** and **Audit logs** are separate opt-in controls, both off at first. Metrics can include an installation identifier, app and device details, and relay labels. Their collector receives your IP address. Audit logs contain diagnostic activity and hashed identifiers. Server retention or the audit collector's transport behavior are unverified; see [diagnostics and local logs](/docs/settings/linux/diagnostics) before turning them on or sharing logs.
 

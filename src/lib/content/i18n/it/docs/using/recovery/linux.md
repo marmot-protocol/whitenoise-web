@@ -1,6 +1,6 @@
 # Esegui il backup e recupera il tuo account
 
-Esegui il backup di ogni identità prima di rimuovere un account, eliminare una cassaforte, disinstallare White Noise o passare a un altro computer. La password della cassaforte, l'esportazione dell'identità e il backup delle impostazioni proteggono dati diversi.
+Esegui il backup di ogni identità prima di cancellare un account, eliminare una cassaforte, disinstallare White Noise o passare a un altro computer. La password della cassaforte, l'esportazione dell'identità e il backup delle impostazioni proteggono dati diversi.
 
 Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatibilità](/docs/compatibility#linux-and-windows)) e valgono per Windows e Linux. Le schermate mostrano l'app per Linux alla versione `v2026.10.6-build.1` con dati fittizi e senza connessione. L'invio di messaggi tra client diversi e il recupero completo non sono stati verificati.
 
@@ -54,7 +54,7 @@ Controlla che la destinazione scelta abbia salvato il valore completo. Ripeti pe
 
 In **Azioni di sicurezza**, **Mostra chiave segreta (nsec)** propone **Mostra**, poi **Conferma e mostra**, seguiti da **Mostra/Nascondi** e **Copia**. Usa questa funzione solo se ti serve la chiave segreta in chiaro e salvala direttamente in un gestore di password di cui ti fidi. Evita schermate, messaggi in chat e convertitori di chiavi online.
 
-<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Comandi per cambiare la password della cassaforte, esportare la chiave cifrata e mostrare la chiave privata in una versione precedente. Nessuna chiave è visibile." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Comandi per la chiave in una versione precedente. Nella versione attuale si trovano in Impostazioni &gt; Account e dispositivi. Nessuna chiave segreta è visibile. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/security.svg"><img src="/docs/linux/security.svg" alt="Comandi per cambiare la password della cassaforte, esportare la chiave cifrata e mostrare la chiave privata in una versione precedente. Nessuna chiave è visibile." loading="lazy" width="1036" height="457" /></a><figcaption class="type-small">Comandi per la chiave in una versione precedente. Nella versione attuale si trovano in Impostazioni &gt; Account e dispositivi (rinominato Mostra chiave segreta (nsec)). Nessuna chiave segreta è visibile. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ### Importazione di un'esportazione cifrata dell'identità
 

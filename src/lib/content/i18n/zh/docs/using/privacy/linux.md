@@ -59,7 +59,7 @@ Windows 和 Linux 版 White Noise 的隐私控件涵盖设备保险库、通知�
 
 ## 代理和诊断的限制
 
-**Settings > Connection > SOCKS5 proxy** 下提供 **Use a SOCKS5 proxy**。保存更改并重启应用后生效。中继器名称通过代理解析，检查媒体托管服务器时仍使用本地 DNS。外部浏览器、其他应用和 Windows 版的更新检查不经过此代理，所以这项设置只影响 White Noise 自己的连接。
+**Settings > Connection > SOCKS5 proxy** 下提供 **Use a SOCKS5 proxy**。保存更改并重启应用后生效。中继器名称通过代理解析，检查媒体托管服务器时仍使用本地 DNS。外部浏览器、其他应用和 Windows 版的更新检查不经过代理，所以这项设置只涵盖 White Noise 的中继器连接和应用连接。
 
 **Share usage and diagnostics** 和 **Audit logs** 是两个需单独开启的控件，默认都关闭。指标可能包含安装标识符、应用和设备详情以及中继器标签。数据收集服务会收到你的 IP 地址。审计日志包含诊断活动和哈希处理后的标识符。服务器的数据保留期限及审计日志收集服务的传输行为尚未验证。开启前或分享日志前，请先阅读[诊断和本地日志](/docs/settings/linux/diagnostics)。
 

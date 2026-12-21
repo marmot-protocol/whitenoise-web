@@ -8,13 +8,13 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 
 ## Edita tus datos
 
+> **Antes de publicar:** Al publicar, tu nombre visible, tu descripción, tu dirección verificada y tu dirección Lightning quedan visibles en los relés públicos de Nostr.
+
 1. Abre **Your profile** desde la barra de navegación.
 2. Comprueba la cuenta marcada como **ACTIVE** en la lista de cuentas.
 3. Haz clic en **Edit profile**.
 4. Completa **DISPLAY NAME** y, si quieres, **ABOUT**, **VERIFIED ADDRESS** (una dirección Nostr NIP-05, como `name@example.com`) y **LIGHTNING** (`you@wallet.com`). Necesitas un nombre visible para publicar.
 5. Lee el aviso que aparece encima del botón y elige **Publish text changes**.
-
-> **Antes de publicar:** Al publicar, tu nombre visible, tu descripción, tu dirección verificada y tu dirección Lightning quedan visibles en los relés públicos de Nostr.
 
 Pulsa Tab para moverte entre campos. **Cancel text edit** descarta el borrador de texto sin publicarlo.
 

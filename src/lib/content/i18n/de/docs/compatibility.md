@@ -1,6 +1,6 @@
 # Kompatibilität
 
-Hier stehen die Versionen und Quellcode-Stände, anhand derer wir diese Anleitungen geprüft haben. Die anderen Anleitungen verweisen auf diese Seite, damit die Versionsangaben an einem Ort stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Paketen für Windows und Linux siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
+Hier stehen die Versionen und Quellcode-Stände, anhand derer wir diese Anleitungen geprüft haben. Die anderen Anleitungen verweisen auf diese Seite, damit die Versionsangaben an einem Ort stehen. Pakete für iPhone, Android, Windows und Linux findest du unter [Download](/download).
 
 ## Prüfstände der Plattformen
 
@@ -31,7 +31,7 @@ Die übersetzten Android-Geräteansichten stammen aus dem CI-Vorschaubuild von [
 
 Die Desktop-App läuft unter Windows 10 oder neuer und unter Linux. Auf [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) findest du ein Windows-Installationsprogramm und eine portable ZIP-Datei für x86-64, ein AppImage und ein Flatpak für x86-64 sowie portable Tarballs für x86-64 und ARM64. Die portablen Tarballs brauchen glibc 2.39 oder neuer. Siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
 
-- Neueste stabile Version: `v2026.11.27-build.2`, veröffentlicht am 27. November 2026.
+- Neueste stabile Version: `v2026.11.27-build.2`, veröffentlicht am 27. November 2026. (Eine neuere Vorabversion, `v2026.11.28-build.1`, ist ebenfalls auf GitHub Releases veröffentlicht und liefert ausgewählte lokalisierte Aufnahmen.)
 - Geprüfter Quellcode: Release-Commit `084ac37092f613167f255546fb26e331540aeb98`.
 - Quelle der Screenshots: frühere Version `v2026.10.6-build.1`, Build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Wir haben die Prüfsumme des portablen x86-64-Tarballs geprüft, die App mit dem Dummy-Videotreiber von SDL gestartet und mit Testkonten ohne Netzwerkverbindung bedient. Die Bildunterschriften beschreiben, was in der aktuellen Version anders aussieht.
 - Grundlage für Windows: die Paketliste der Version und `SHA256SUMS.txt`, der Dateikopf des nicht codesignierten Installationsprogramms und die Dateiliste der portablen ZIP-Datei. Die Angaben zum Installationsort, Datenordner, zu Updates und zur Deinstallation stammen aus dem Quellcode der App und ihres Updateprogramms Velopack 1.2.158.

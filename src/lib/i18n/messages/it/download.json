@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Richiede Windows 10 o versioni successive su un PC a 64 bit con processore Intel o AMD. Il programma di installazione non richiede diritti di amministratore e lo zip portatile funziona senza installazione."
+            "requires": "Richiede Windows 10 o versioni successive (64 bit). Il programma di installazione non firmato non richiede diritti di amministratore e lo zip portatile funziona senza installazione. Attenzione: disinstallare o eseguire di nuovo il programma di installazione elimina i dati locali di White Noise (cassaforte, chiavi e chat); aggiorna dall’app e leggi prima la guida alla configurazione su Windows."
         },
         "linux": {
             "name": "Linux",

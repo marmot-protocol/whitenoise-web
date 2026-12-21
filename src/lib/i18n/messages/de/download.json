@@ -21,7 +21,7 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Erfordert Windows 10 oder neuer auf einem 64-Bit-PC mit Intel- oder AMD-Prozessor. Das Installationsprogramm braucht keine Administratorrechte, und die portable ZIP-Datei läuft ohne Installation."
+            "requires": "Erfordert Windows 10 oder neuer (64-Bit). Das nicht signierte Installationsprogramm braucht keine Administratorrechte, und die portable ZIP-Datei läuft ohne Installation. Warnung: Durch Deinstallieren oder erneutes Ausführen von Setup werden lokale White-Noise-Daten (Tresor, Schlüssel und Chats) gelöscht; aktualisiere in der App und lies zuerst die Windows-Einrichtungsanleitung."
         },
         "linux": {
             "name": "Linux",
