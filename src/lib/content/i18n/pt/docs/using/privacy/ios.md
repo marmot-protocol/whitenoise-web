@@ -39,7 +39,7 @@ Abra **Diagnóstico e melhorias** para escolher o que você compartilha, definir
 
 ## Usuários bloqueados
 
-Bloquear oculta as mensagens de uma pessoa e impede que você envie mensagens a ela em chats diretos. O histórico existente é mantido. **Usuários bloqueados** mostra apenas iniciais, então abrir essa tela não carrega as fotos de perfil das pessoas bloqueadas.
+Bloquear oculta as mensagens de uma pessoa e impede que você envie mensagens a ela em conversas diretas. O histórico existente é mantido. **Usuários bloqueados** mostra apenas iniciais, então abrir essa tela não carrega as fotos de perfil das pessoas bloqueadas.
 
 1. Abra **Usuários bloqueados** em **Privacidade e segurança**.
 2. Deslize a linha da pessoa e toque em **Desbloquear**.
@@ -47,10 +47,10 @@ Bloquear oculta as mensagens de uma pessoa e impede que você envie mensagens a 
 
 Resultado esperado: as mensagens dela aparecem de novo e você pode enviar mensagens a ela.
 
-## Notificações e prévias de links
+## Notificações e pré-visualizações de links
 
 - Em **Notificações**, o **Native Push** usa um sinal genérico de ativação para verificar novas mensagens. Os detalhes das mensagens ficam neste iPhone. Se você usar apenas **Notificações locais**, elas podem chegar somente quando o White Noise estiver ativo.
-- As prévias de links mostram o título e a imagem de um link. Carregar uma prévia revela seu endereço IP ao site do link e ao site que hospeda a imagem dele. Escolha de quem as prévias carregam em **Privacidade e segurança > Media & External Content**; veja [Mídia e conteúdo externo](#media-and-external-content).
+- As pré-visualizações de links mostram o título e a imagem de um link. Carregar uma pré-visualização revela seu endereço IP ao site do link e ao site que hospeda a imagem dele. Escolha de quem as pré-visualizações carregam em **Privacidade e segurança > Media & External Content**; veja [Mídia e conteúdo externo](#media-and-external-content).
 
 ## Seu perfil é público
 

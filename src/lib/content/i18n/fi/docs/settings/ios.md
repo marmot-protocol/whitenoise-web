@@ -40,9 +40,9 @@ Molemmissa laitteissa on oltava White Noisen ajantasainen versio, ja niiden on o
 2. Avaa uudessa laitteessa **Asetukset > Laitteet**, napauta **Yhdistä toiseen laitteeseen** ja napauta sitten **Aloita yhdistäminen**. Pyyntö vanhenee 10 minuutin kuluttua.
 3. Napauta laitteessa, jossa keskustelusi ovat, keskusteluluettelon Laite haluaa yhdistää -banneria tai pyyntöä kohdassa **Yhdistämispyynnöt** näkymässä **Asetukset > Laitteet**.
 4. **Aloititko tämän itse?** pyytää vahvistamaan, että aloitit yhdistämisen itse ja että uusi laite on edessäsi. Jos molemmat pitävät paikkansa, napauta **Uusi laite on luonani**. Painike tulee käyttöön muutaman sekunnin kuluttua tai pidemmän odotuksen jälkeen, jos olet puhelussa.
-5. Napauta **Avaa lukitus ja näytä emojit** ja käytä Face ID:tä, Touch ID:tä tai pääsykoodiasi.
+5. Napauta painiketta, joka näyttää emojit, ja tunnistaudu Face ID:llä, Touch ID:llä tai pääsykoodillasi.
 6. Tarkista, että molemmissa laitteissa näkyvät samat emojit samassa järjestyksessä. Napauta uudessa laitteessa **Ne täsmäävät**.
-7. Laitteessa, jossa keskustelusi ovat, voit muuttaa uuden laitteen nimeä sekä kytkimiä **Lisää kaikkiin keskusteluihini** ja **Tuo keskusteluhistoria**. Molemmat ovat oletuksena päällä. Napauta sitten **Ne täsmäävät – yhdistä laite**.
+7. Laitteessa, jossa keskustelusi ovat, voit muuttaa uuden laitteen nimeä sekä kytkimiä **Lisää kaikkiin keskusteluihini** ja **Tuo keskusteluhistoria**. Molemmat ovat oletuksena päällä. Vahvista sitten, että emojit täsmäävät, niin laite yhdistetään.
 
 Uudessa laitteessa näkyy sitten **Laite yhdistetty**, ja voit nimetä laitteen siellä painikkeella **Tallenna nimi**. Keskustelut ilmestyvät siihen sitä mukaa, kun toinen laitteesi lisää sen. Päivitystä tarvitsevat keskustelut tulevat käyttöön, kun kaikki niissä olevat päivittävät White Noisen. Katso [Yhdistetyt laitteet keskustelussa](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Jos toinen laitteistasi poistaa tämän laitteen, näkyviin tulee **Laite irrote
 
 **Tarkistettavat kirjautumiset** luettelee tähän profiiliin tehdyt kirjautumiset, joita tämä laite ei tunnista. Tarkista uudelleen napauttamalla **Tarkista nyt**.
 
-- Jos kirjautuminen on sinun, napauta sitä tai avaa sen toimintovalikko ja valitse **This Was Me — Link Device…** (se olin minä, yhdistä laite). Noudata sitten kyseisen laitteen ohjeita.
+- Jos kirjautuminen on sinun, napauta sitä tai valitse sen toimintovalikosta vaihtoehto, jolla vahvistat ja yhdistät laitteen. Noudata sitten kyseisen laitteen ohjeita.
 - **Ei nyt** jättää sen myöhemmäksi.
 - **Se en ollut minä** kysyy **Merkitäänkö kirjautuminen vieraaksi?**. Laitteesi kieltäytyvät sen jälkeen yhdistämästä kyseistä kirjautumista ja varoittavat sinua siitä. Tätä on vaikea perua, joten käytä sitä vain, jos et kirjautunut siellä.
 - **Ei, aloita alusta** lopettaa kysymästä aiemmista kirjautumisista. Sen jälkeen tälle laitteelle tulevat vain keskustelut, joihin sinut kutsutaan siitä eteenpäin. Voit silti yhdistää laitteen myöhemmin johonkin muista laitteistasi.
@@ -101,7 +101,7 @@ Jos näkyviin tulee **Jollakulla muulla voi olla yksityinen avaimesi**, White No
 | Kaksoisnapautusreaktio | Valitse emoji, joka lähetetään, kun kaksoisnapautat viestiä. Oletus on 👍. |
 | Sanele pitämällä painettuna | iOS 26:ssa tai uudemmassa pidä viestikenttää painettuna näppäimistön ollessa piilossa ja vapauta lähettääksesi tunnistetun tekstin. Oletuksena päällä; **Sanelu**-osiossa näkyy myös **Puhemalli**-tila ja tarvittaessa **Lataa puhemalli**. |
 
-Return lisää uuden rivin; tässä koontiversiossa ei ole **Return Key Sends** -kytkintä. Linkkien esikatselut siirtyivät kohtaan **Yksityisyys ja suojaus**; katso [Yksityisyys ja suojaus](#privacy--security). Sanelu litteroi puheen tällä laitteella tallentamatta tai lähettämättä sen ääntä, mutta iOS voi ladata puhemallin Applelta. Peruuttamisesta, lukitsemisesta, tuetuista kielistä ja vapautuksella lähettämisestä kerrotaan kohdassa [Sanele pitämällä painettuna](/docs/using/messages/ios#hold-to-dictate).
+Return lisää uuden rivin; tässä koontiversiossa ei ole **Return Key Sends** -kytkintä. Linkkien esikatselut siirtyivät kohtaan **Yksityisyys ja suojaus**; katso [Yksityisyys ja suojaus](#privacy--security). Sanelu litteroi puheen tällä laitteella tallentamatta tai lähettämättä sen ääntä, mutta iOS voi ladata puhemallin Applelta. Peruuttamisesta, lukitsemisesta, tuetuista kielistä ja sormen nostamalla lähettämisestä kerrotaan kohdassa [Sanele pitämällä painettuna](/docs/using/messages/ios#hold-to-dictate).
 
 <figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Ulkoasun asetukset: Järjestelmä-teema, Normaali tiheys, Kieli ja Näytä linkkien esikatselut pois päältä." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.16 (52), jossa Näytä linkkien esikatselut oli vielä tässä. Sanelu-osio on alempana. Suurenna kuva valitsemalla se.</figcaption></figure>
 

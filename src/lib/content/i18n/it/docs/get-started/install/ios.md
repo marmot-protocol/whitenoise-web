@@ -63,7 +63,7 @@ Se White Noise rileva che su questo profilo era già stato effettuato l'accesso 
 1. Nella schermata **Collega questo dispositivo**, tocca **Avvia collegamento** se compare. Se colleghi dall'elenco delle chat, il collegamento inizia subito.
 2. Apri White Noise sull'altro dispositivo. Deve essere online. La richiesta compare lì e scade dopo 10 minuti.
 3. Controlla che entrambi i dispositivi mostrino le stesse sette emoji nello stesso ordine. Tocca **Corrispondono** solo se è così.
-4. Conferma sull'altro dispositivo. Tieni aperto White Noise su entrambi i dispositivi mentre aggiunge questo.
+4. Conferma sull'altro dispositivo. Tieni aperto White Noise su entrambi i dispositivi mentre l'altro dispositivo aggiunge questo.
 5. Quando compare **Dispositivo collegato**, puoi inserire un nome in **Dai un nome a questo iPhone** e toccare **Salva nome**. Tocca **Fine**.
 
 Se le emoji non corrispondono, tocca **Non corrispondono**. I dispositivi non vengono collegati. Se non ti aspettavi emoji diverse, qualcun altro potrebbe avere la tua chiave privata. Lo stesso avviso compare quando i dispositivi non riescono a verificarsi a vicenda.

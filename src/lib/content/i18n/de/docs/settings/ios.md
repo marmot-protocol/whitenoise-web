@@ -40,9 +40,9 @@ Beide Geräte brauchen eine aktuelle Version von White Noise und müssen online 
 2. Öffne auf dem neuen Gerät **Einstellungen > Geräte**, tippe auf **Mit anderem Gerät verknüpfen** und dann auf **Verknüpfung starten**. Die Anfrage läuft nach 10 Minuten ab.
 3. Tippe auf dem Gerät mit deinen Chats auf das Banner „Ein Gerät möchte sich verknüpfen“ in der Chatliste oder auf die Anfrage unter **Verknüpfungsanfragen** in **Einstellungen > Geräte**.
 4. **Hast du das gestartet?** bittet dich zu bestätigen, dass du die Verknüpfung gestartet hast und das neue Gerät vor dir liegt. Wenn beides zutrifft, tippe auf **Das neue Gerät ist bei mir**. Diese Schaltfläche wird nach ein paar Sekunden verfügbar, während eines Telefonats erst nach längerer Wartezeit.
-5. Tippe auf **Zum Anzeigen der Emojis entsperren** und nutze Face ID, Touch ID oder deinen Code.
+5. Tippe auf die Schaltfläche zum Anzeigen der Emojis und authentifiziere dich mit Face ID, Touch ID oder deinem Code.
 6. Prüfe, ob beide Geräte dieselben Emojis in derselben Reihenfolge zeigen. Tippe auf dem neuen Gerät auf **Stimmen überein**.
-7. Auf dem Gerät mit deinen Chats kannst du den Namen des neuen Geräts und die Schalter **Zu allen meinen Chats hinzufügen** und **Chatverlauf übertragen** ändern. Beide sind standardmäßig an. Tippe dann auf **Stimmen überein – Gerät verknüpfen**.
+7. Auf dem Gerät mit deinen Chats kannst du den Namen des neuen Geräts und die Schalter **Zu allen meinen Chats hinzufügen** und **Chatverlauf übertragen** ändern. Beide sind standardmäßig an. Bestätige dann, dass die Emojis übereinstimmen, um das Gerät zu verknüpfen.
 
 Das neue Gerät zeigt dann **Gerät verknüpft**, und du kannst es dort mit **Namen sichern** benennen. Chats erscheinen darauf, während dein anderes Gerät es hinzufügt. Chats, die ein App-Update brauchen, werden aktiviert, sobald alle darin White Noise aktualisiert haben. Siehe [Verknüpfte Geräte in einem Chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Wenn ein anderes deiner Geräte dieses entfernt, erscheint **Gerät nicht mehr v
 
 **Zu prüfende Anmeldungen** listet Anmeldungen bei diesem Profil auf, die dieses Gerät nicht kennt. Tippe auf **Jetzt prüfen**, um erneut nachzusehen.
 
-- Wenn eine Anmeldung von dir stammt, tippe darauf oder öffne ihr Aktionsmenü und wähle **This Was Me — Link Device…** (Das war ich – Gerät verknüpfen). Folge dann den Schritten auf diesem Gerät.
+- Wenn eine Anmeldung von dir stammt, tippe darauf oder wähle in ihrem Aktionsmenü die Option, mit der du das Gerät bestätigst und verknüpfst. Folge dann den Schritten auf diesem Gerät.
 - **Nicht jetzt** lässt sie für später stehen.
 - **Das war ich nicht** fragt **Anmeldung als nicht deine markieren?**. Deine Geräte verweigern dann das Verknüpfen dieser Anmeldung und warnen dich davor. Das lässt sich nur schwer rückgängig machen, nutze es also nur, wenn du dich dort nicht angemeldet hast.
 - **Nein, neu beginnen** beendet die Nachfragen zu früheren Anmeldungen. Danach erscheinen auf diesem Gerät nur noch Chats, zu denen du ab dann eingeladen wirst. Du kannst es später trotzdem noch mit einem deiner anderen Geräte verknüpfen.
@@ -101,7 +101,7 @@ Wenn **Möglicherweise hat jemand anderes deinen privaten Schlüssel** erscheint
 | Doppeltipp-Reaktion | Wähle das Emoji, das gesendet wird, wenn du doppelt auf eine Nachricht tippst. Standard ist 👍. |
 | Zum Diktieren halten | Halte ab iOS 26 das Nachrichtenfeld bei ausgeblendeter Tastatur gedrückt und lasse los, um erkannten Text zu senden. Standardmäßig an; der Abschnitt **Diktat** zeigt außerdem den Status von **Sprachmodell** und bei Bedarf **Sprachmodell herunterladen**. |
 
-Die Eingabetaste fügt eine neue Zeile ein; in diesem Build gibt es keinen Schalter, mit dem die Eingabetaste sendet. Linkvorschauen sind nach **Datenschutz & Sicherheit** umgezogen; siehe [Datenschutz & Sicherheit](#privacy--security). Das Diktat transkribiert Sprache auf diesem Gerät, ohne ihr Audio zu speichern oder zu senden, aber iOS lädt möglicherweise ein Sprachmodell von Apple herunter. Zu Abbrechen, Sperren, unterstützten Sprachen und dem Verhalten beim Loslassen zum Senden siehe [Zum Diktieren halten](/docs/using/messages/ios#hold-to-dictate).
+Die Eingabetaste fügt eine neue Zeile ein; in diesem Build gibt es keinen Schalter **Return Key Sends**. Linkvorschauen sind nach **Datenschutz & Sicherheit** umgezogen; siehe [Datenschutz & Sicherheit](#privacy--security). Das Diktat transkribiert Sprache auf diesem Gerät, ohne ihr Audio zu speichern oder zu senden, aber iOS lädt möglicherweise ein Sprachmodell von Apple herunter. Zu Abbrechen, Sperren, unterstützten Sprachen und dem Verhalten beim Loslassen zum Senden siehe [Zum Diktieren halten](/docs/using/messages/ios#hold-to-dictate).
 
 <figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Darstellungseinstellungen mit Design System, Dichte Standard, Sprache und ausgeschalteten Linkvorschauen." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Früherer Build 2026.11.16 (52), in dem „Linkvorschauen anzeigen“ noch hier stand. Darunter folgt der Abschnitt Diktat. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 

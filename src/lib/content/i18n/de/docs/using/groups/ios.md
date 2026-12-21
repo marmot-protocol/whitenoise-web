@@ -21,7 +21,7 @@ Erwartetes Ergebnis: Die neue Gruppe erscheint in deinen Chats. Tippe darauf, um
 
 Öffne die Unterhaltung und tippe auf die Kopfzeile. **Gruppeninfo** zeigt **Gruppe · N Mitglieder** und Schnellaktionen für **Stummschalten**, **Selbstlöschend** und **Suchen**. Darunter stehen der [Verschlüsselungsstatus](#quantum-safe-encryption) des Chats und sein Status für [verknüpfte Geräte](#linked-devices-in-a-chat). Personen ohne Adminrechte sehen **Nur Administratoren können Mitglieder hinzufügen oder verwalten.**
 
-**Geteilte Medien** zeigt eine Vorschau der letzten Fotos und Videos; tippe auf **Geteilte Medien anzeigen**, um alles zu sehen. Wenn der Chat keine Fotos oder Videos enthält, zeigt die Zeile stattdessen möglicherweise eine Anzahl wie **3 files** (3 Dateien), **2 links** (2 Links) oder **4 voice messages** (4 Sprachnachrichten). Der Abschnitt ist ausgeblendet, wenn nichts geteilt wurde.
+**Geteilte Medien** zeigt eine Vorschau der letzten Fotos und Videos; tippe auf **Geteilte Medien anzeigen**, um alles zu sehen. Wenn der Chat keine Fotos oder Videos enthält, zeigt die Zeile stattdessen möglicherweise eine Anzahl wie **3 Dateien**, **2 Links** oder **4 Sprachnachrichten**. Der Abschnitt ist ausgeblendet, wenn nichts geteilt wurde.
 
 Wenn **Entwicklerwerkzeuge** an sind, bietet die Gruppeninfo außerdem **Chat-Entwicklerwerkzeuge**. Dort kopiert **Mitgliederliste kopieren** den npub, die Namen und den Adminstatus jedes Mitglieds als CSV in die Zwischenablage.
 

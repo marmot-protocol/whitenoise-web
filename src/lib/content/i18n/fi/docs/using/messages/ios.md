@@ -54,7 +54,7 @@ Valitsimessa on sisäänrakennettuja emojeja, asennettuja emojisarjoja ja käytt
 
 Avaa **Emojisarjat** valitsimen hakukentän vieressä. Selaa **Löydä**, hae sarjaa tai liitä tekijän `npub`. **Lisää linkillä** hyväksyy emojisarjan `naddr`-tunnuksen tai osoitteen. Napauta **Avaa linkki**. **Emojiluettelostasi** näyttää ehdotuksia, kun niitä on saatavilla.
 
-Avaa sarja ja napauta **Asenna**. Sen emojit tulevat valitsimeen käyttöön asennuksen jälkeen. Voit **Peruuta** asennuksen ja **Poista** sarjan. **Päivitä** tulee näkyviin, kun sarjasta on saatavilla uudempi versio. Epäonnistuneessa kuvan esikatselussa on **Yritä uudelleen**.
+Avaa sarja ja napauta **Asenna**. Sen emojit tulevat valitsimeen käyttöön asennuksen jälkeen. Voit perua asennuksen valinnalla **Peruuta** ja poistaa sarjan valinnalla **Poista**. **Päivitä** tulee näkyviin, kun sarjasta on saatavilla uudempi versio. Epäonnistuneessa kuvan esikatselussa on **Yritä uudelleen**.
 
 ## Tarrat
 

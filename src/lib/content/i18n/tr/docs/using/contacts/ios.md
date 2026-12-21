@@ -28,7 +28,7 @@ Yalnızca sizinle başlayan bir grubun adı olması gerekir. Adsız gruplar bunu
 
 **Bir kişiyi seçtiğinizde profili hemen gönderilir.** Mesajda kişinin herkese açık adı ve npub değeri bulunur. Sizin verdiğiniz özel takma ad paylaşılmaz.
 
-1. Sohbette mesaj alanının yanındaki **+** düğmesine, ardından **User** (kullanıcı) seçeneğine dokunun.
+1. Sohbette mesaj alanındaki **+** düğmesine, ardından **User** (kullanıcı) seçeneğine dokunun.
 2. **Kişiler** bölümünde birini seçin veya ada, npub değerine ya da NIP-05 adresine göre arayın.
 
 Beklenen sonuç: White Noise mesajı profil kartı olarak gösterir. Karta dokunduğunuzda profil açılır. Diğer uygulamalar adı ve npub değerini düz metin olarak gösterebilir.

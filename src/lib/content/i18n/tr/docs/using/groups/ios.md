@@ -19,9 +19,9 @@ Beklenen sonuç: yeni grup sohbetlerinizde görünür. Açmak için ona dokunun.
 
 ## Grup bilgisini açma
 
-Sohbeti açın ve üst taraftaki başlığa dokunun. **Grup bilgisi** ekranında «Grup · N üye» bilgisi ve **Sessize Al**, **Kaybolan** ile **Ara** kısayolları görünür. Altlarında sohbetin [şifreleme durumu](#quantum-safe-encryption) ve [bağlı cihazların durumu](#linked-devices-in-a-chat) gösterilir. Yönetici olmayanlar **Yalnızca yöneticiler üye ekleyebilir veya yönetebilir.** açıklamasını görür.
+Sohbeti açın ve üst taraftaki başlığa dokunun. **Grup bilgisi** ekranında **Grup · N üye** bilgisi ve **Sessize Al**, **Kaybolan** ile **Ara** kısayolları görünür. Altlarında sohbetin [şifreleme durumu](#quantum-safe-encryption) ve [bağlı cihazların durumu](#linked-devices-in-a-chat) gösterilir. Yönetici olmayanlar **Yalnızca yöneticiler üye ekleyebilir veya yönetebilir.** açıklamasını görür.
 
-**Paylaşılan Medya**, son paylaşılan fotoğraf ve videoların önizlemesini gösterir. Tümünü görmek için **Paylaşılan medyayı gör** seçeneğine dokunun. Sohbette fotoğraf veya video yoksa burada «3 dosya», «2 bağlantı» veya «4 sesli mesaj» gibi bir sayı gösterilebilir. Paylaşım yoksa bölüm görünmez.
+**Paylaşılan Medya**, son paylaşılan fotoğraf ve videoların önizlemesini gösterir. Tümünü görmek için **Paylaşılan medyayı gör** seçeneğine dokunun. Sohbette fotoğraf veya video yoksa burada **3 dosya**, **2 bağlantı** veya **4 sesli mesaj** gibi bir sayı gösterilebilir. Paylaşım yoksa bölüm görünmez.
 
 **Geliştirici araçları** açıkken Grup bilgileri ekranında **Sohbet geliştirici araçları** da bulunur. **Üye listesini kopyala**, üyelerin npub anahtarlarını, adlarını ve yönetici olup olmadıklarını CSV olarak panoya kopyalar.
 
@@ -90,7 +90,7 @@ Yönetici olmayanlar zamanlayıcıyı değiştiremez. Zamanlayıcının yanında
 
 - **Sonlandırma (yöneticiler):** **Grubu Sonlandır** seçeneğine dokunun ve **Bu grup sonlandırılsın mı?** sorusunda onaylayın. İşlem sürerken **Grup sonlandırılıyor…**, bittiğinde **Grup sona erdi** görünür. Sohbette **Grubu sonlandırdınız** yazılır. Diğer üyeler grubu sizin sonlandırdığınızı görür.
 
-Bazı üyeler eski bir White Noise sürümü kullanırken **Grubu Sonlandır** devre dışı kalır. Örneğin grubu bitirmek için iki üyenin uygulamayı güncellemesi gerektiği yazabilir. Üyelerin adları **Bekleniyor:** bölümündedir. **Cihazlarınızdan birinin White Noise’u güncellemesi gerekiyor.** mesajı görünürse önce diğer cihazınızdaki White Noise'u güncelleyin.
+Bazı üyeler eski bir White Noise sürümü kullanırken **Grubu Sonlandır** devre dışı kalır. Örneğin **Bu grubu sonlandırabilmeniz için 2 üyenin White Noise'i güncellemesi gerekir.** yazabilir. Üyelerin adları **Bekleniyor:** bölümündedir. **Cihazlarınızdan birinin White Noise’u güncellemesi gerekiyor.** mesajı görünürse önce diğer cihazınızdaki White Noise'u güncelleyin.
 
 ## Kuantuma dayanıklı şifreleme
 

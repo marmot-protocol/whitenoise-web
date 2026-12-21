@@ -14,7 +14,7 @@ Uma nova conversa mostra **Envie a primeira mensagem para começar.** Em um grup
 
 Toque no campo de mensagem para digitar e depois toque em **Enviar**. A tecla Return insere uma nova linha. Para responder, escolha **Responder** nas ações da mensagem; uma prévia da resposta aparece acima do campo de mensagem, e **Cancelar resposta** a remove. Para fotos, vídeos, GIFs e arquivos, veja [Mídia e downloads](/docs/using/media/ios).
 
-Se o texto passar do limite, o campo de mensagem indica quantos caracteres você precisa remover, por exemplo **12 characters over** (12 caracteres a mais). Encurte a mensagem e envie de novo.
+Se o texto passar do limite, o campo de mensagem indica quantos caracteres você precisa remover, por exemplo **12 caracteres a mais**. Encurte a mensagem e envie de novo.
 
 As mensagens aceitam formatação Markdown. Blocos de código têm o botão **Copiar**, que copia o código.
 

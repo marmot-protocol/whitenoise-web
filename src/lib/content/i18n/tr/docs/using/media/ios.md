@@ -67,27 +67,27 @@ White Noise **Yeterli depolama alanı yok** gösterirse bu cihazda yer açın, a
 
 ## Veri kullanımı ayarları
 
-Veri kullanımı ekranının adı artık **Data & Storage**. **Ayarlar**, ardından **Data & Storage** bölümünü açın. Tüm ayarlar için [Ayarlar](/docs/settings/ios) kılavuzuna bakın.
+**Veri kullanımı** ekranının adı artık **Data & Storage** (Veri ve Depolama). **Ayarlar**, ardından **Data & Storage** bölümünü açın. Tüm ayarlar için [Ayarlar](/docs/settings/ios) kılavuzuna bakın.
 
-- **Chat Attachments**: Kimlerin medyasının otomatik indirileceğini seçin. **Kapalı** otomatik indirmeyi kapatır. **Contacts** takip ettiğiniz kişileri ve kabul ettiğiniz bire bir sohbetleri kapsar. Varsayılan **Accepted Chats**, kabul ettiğiniz tüm sohbet ve grupları kapsar. Diğer medya, dokunduğunuzda indirilir.
-- **Otomatik indirme**: **Fotoğraflar**, **Ses**, **Videolar** ve **Dosyalar** için ayrı ayrı **Hiçbir zaman**, **Yalnızca Wi-Fi** veya **Wi-Fi ve hücresel** seçeneğini belirleyin. Yalnızca Wi-Fi, kişisel erişim noktalarını ve Düşük Veri Modu'nu kapsamaz. Bir ayarı değiştirdiğinizde **Otomatik indirme ayarlarını sıfırla** görünür.
+- **Chat Attachments**: Kimlerin medyasının otomatik indirileceğini seçin. **Kapalı** otomatik indirmeyi kapatır. **Contacts** takip ettiğiniz kişileri ve kabul ettiğiniz bire bir sohbetleri kapsar. Varsayılan **Accepted Chats**, kabul ettiğiniz tüm sohbet ve grupları kapsar. Diğer kişilerden gelen medya, dokunduğunuzda indirilir.
+- **Otomatik indirme**: **Fotoğraflar**, **Ses**, **Videolar** ve **Dosyalar** için ayrı ayrı **Hiçbir zaman**, **Yalnızca Wi-Fi** veya **Wi-Fi ve hücresel** seçeneğini belirleyin. Yalnızca Wi-Fi, kişisel erişim noktalarını ve Düşük Veri Modu'nu kapsamaz. Seçimleriniz varsayılanlardan farklı olduğunda **Otomatik indirme ayarlarını sıfırla** görünür.
 - **Gönderilen medya kalitesi**: **Fotoğraflar ve Sesli Mesajlar** için **Standart** veya **Yüksek** seçeneğini kullanın. İki düzeyde de konum bilgisi dahil kimliği belirleyebilecek fotoğraf meta verileri kaldırılır. Videolar özgün kalitede gönderilir. Konum, cihaz ve tarih bilgileri kaldırılır.
 - **Depolama alanını yönet**: Bkz. [Depolama alanını yönetme](#manage-storage).
 
-Kabul etmediğiniz davetlerdeki medyayı yüklemek için her zaman dokunmanız gerekir. iOS Kilit Modu etkinken otomatik indirme varsayılan olarak **Kapalı** olur. Bkz. [Kilit Modu](/docs/using/privacy/ios#lockdown-mode).
+Kabul etmediğiniz davetlerdeki medyayı yüklemek için her zaman dokunmanız gerekir. iOS Kilitleme Modu etkinken otomatik indirme varsayılan olarak **Kapalı** olur. Bkz. [Kilitleme Modu](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Fotoğraflar, Ses, Videolar ve Dosyalar için otomatik indirme seçenekleri, kapalı uzak GIF yükleme ve Standart Gönderilen Medya Kalitesi bulunan Veri kullanımı." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Önceki 2026.11.16 (52) sürümü. Ekranın adı Veri kullanımıydı ve uzak GIF ayarı buradaydı. Yeni adı Veri ve Depolama. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Fotoğraflar, Ses, Videolar ve Dosyalar için otomatik indirme seçenekleri, kapalı uzak GIF yükleme ve Standart Gönderilen Medya Kalitesi bulunan Veri kullanımı." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Önceki 2026.11.16 (52) sürümü. Ekranın adı Veri kullanımıydı ve uzak GIF ayarı buradaydı. Artık yukarıda anlatıldığı gibi Data & Storage adını taşıyor. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ### Görseller, bağlantı önizlemeleri ve GIF'ler
 
 **Ayarlar > Gizlilik ve güvenlik** bölümünü açın. **Media & External Content** altında şu satırların her biri için **Kapalı**, **Contacts** veya **Accepted Chats** seçeneğini kullanın:
 
 - **Chat Avatars**: Profil ve grup resimleri.
-- **Chat Attachments**: Veri ve Depolama bölümündekiyle aynı ayar.
+- **Chat Attachments**: Data & Storage bölümündekiyle aynı ayar.
 - **Link Previews**: Önizleme yüklenince IP adresiniz bağlantıdaki site ve görseli barındıran site ile paylaşılır.
 - **Remote GIFs**: GIF yüklenince IP adresiniz ve istenen GIF GIPHY'ye gönderilir. Ayar kapalıyken yüklemek için GIF'e dokunun.
 
-Her satır varsayılan olarak **Accepted Chats** veya Kilit Modu açıkken **Kapalı** seçeneğini kullanır. Önceki sürümlerde yaptığınız seçimler korunur. **Reset to Defaults** varsayılan ayarları geri getirir.
+Her satır varsayılan olarak **Accepted Chats** veya Kilitleme Modu açıkken **Kapalı** seçeneğini kullanır. Önceki sürümlerde yaptığınız seçimler korunur. **Reset to Defaults** varsayılan ayarları geri getirir.
 
 Görseller yüklenmediğinde sohbetin üstündeki resimde küçük bir rozet gösterilir. Sohbetteki profil ve grup resimlerini yüklemek için bu resme dokunun.
 

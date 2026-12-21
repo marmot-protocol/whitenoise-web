@@ -29,7 +29,7 @@ White Noise profil resmini hazırlarken bir ilerleme göstergesi görünür. Pay
 **Ayarlar**'ı açın. Profil kartının altındaki profil yönetimi satırı, bu cihazda oturumu açık kaç başka profil olduğuna bağlıdır:
 
 - Yalnızca geçerli profiliniz varsa satırda **Profil ekle** yazar. Başka bir profil eklemek için ona dokunun.
-- Bir veya daha fazla profil varsa satırda profillerin resimleri ve **Profil değiştir** yazısı görünür. Satıra dokunun, ardından oturumu açık bir profil seçin veya **Profil ekle** seçeneğine dokunun.
+- Başka bir veya daha fazla profil varsa satırda profillerin resimleri ve **Profil değiştir** yazısı görünür. Satıra dokunun, ardından oturumu açık bir profil seçin veya **Profil ekle** seçeneğine dokunun.
 
 ## Oturumu kapatın
 

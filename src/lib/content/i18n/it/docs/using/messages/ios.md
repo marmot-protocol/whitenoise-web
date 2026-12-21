@@ -14,7 +14,7 @@ Una nuova chat mostra **Invia il primo messaggio per iniziare.** In un gruppo ch
 
 Tocca il campo del messaggio per scrivere, poi tocca **Invia**. Invio va a capo. Per rispondere, scegli **Rispondi** dalle azioni del messaggio; sopra il campo compare un'anteprima della risposta, e **Annulla risposta** la rimuove. Per foto, video, GIF e file, vedi [Contenuti multimediali e download](/docs/using/media/ios).
 
-Se il testo è troppo lungo per essere inviato, il campo messaggio mostra quanti caratteri togliere, per esempio **12 characters over** (12 caratteri in eccesso). Accorcia il messaggio, poi invialo.
+Se il testo è troppo lungo per essere inviato, il campo messaggio mostra quanti caratteri togliere, per esempio **12 caratteri in eccesso**. Accorcia il messaggio, poi invialo.
 
 I messaggi possono includere la formattazione Markdown. Un blocco di codice in un messaggio ha un pulsante **Copia** che ne copia il codice.
 

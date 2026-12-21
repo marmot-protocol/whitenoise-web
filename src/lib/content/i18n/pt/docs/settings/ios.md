@@ -40,9 +40,9 @@ Os dois dispositivos precisam de uma versão atualizada do White Noise e precisa
 2. No novo dispositivo, abra **Configurações > Dispositivos**, toque em **Vincular a outro dispositivo** e depois em **Iniciar vinculação**. A solicitação expira depois de 10 minutos.
 3. No dispositivo que tem suas conversas, toque no aviso Um dispositivo quer se vincular na lista de conversas, ou na solicitação em **Solicitações de vinculação**, em **Configurações > Dispositivos**.
 4. **Você iniciou isso?** pede que você confirme que iniciou a vinculação e que o novo dispositivo está na sua frente. Se as duas coisas forem verdade, toque em **O novo dispositivo está comigo**. Esse botão fica disponível depois de alguns segundos, ou depois de uma espera maior se você estiver em uma ligação.
-5. Toque em **Desbloquear para mostrar emojis** e use o Face ID, o Touch ID ou seu código de acesso.
+5. Toque no botão para mostrar os emojis e autentique-se com o Face ID, o Touch ID ou seu código de acesso.
 6. Confira se os dois dispositivos mostram os mesmos emojis, na mesma ordem. No novo dispositivo, toque em **Correspondem**.
-7. No dispositivo que tem suas conversas, você pode alterar o nome do novo dispositivo e as opções **Adicionar a todas as minhas conversas** e **Trazer histórico de conversas**. As duas vêm ativadas. Depois toque em **Correspondem — Vincular dispositivo**.
+7. No dispositivo que tem suas conversas, você pode alterar o nome do novo dispositivo e as opções **Adicionar a todas as minhas conversas** e **Trazer histórico de conversas**. As duas vêm ativadas. Depois confirme que os emojis correspondem para vincular o dispositivo.
 
 O novo dispositivo então mostra **Dispositivo vinculado**, e você pode dar um nome a ele ali com **Salvar nome**. As conversas aparecem nele à medida que seu outro dispositivo o adiciona. As conversas que precisam de uma atualização são ativadas quando todos que participam delas atualizam o White Noise. Veja [Dispositivos vinculados em uma conversa](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Se um dos seus outros dispositivos remover este, **Dispositivo desvinculado** ap
 
 **Logins para revisar** lista os logins neste perfil que este dispositivo não reconhece. Toque em **Verificar agora** para procurar de novo.
 
-- Se um login for seu, toque nele ou abra o menu de ações dele e escolha **This Was Me — Link Device…** (fui eu: vincular dispositivo). Depois siga os passos nesse dispositivo.
+- Se um login for seu, toque nele ou escolha, no menu de ações dele, a opção para confirmar e vincular o dispositivo. Depois siga os passos nesse dispositivo.
 - **Agora não** deixa para depois.
 - **Não fui eu** pergunta **Marcar o login como não seu?**. Seus dispositivos passam a recusar a vinculação desse login e avisam você sobre ele. Isso é difícil de desfazer, então use apenas se você não entrou ali.
 - **Não, começar do zero** deixa de perguntar sobre logins anteriores. Depois disso, só as conversas para as quais você for convidado a partir de então aparecem neste dispositivo. Você ainda pode vinculá-lo a um dos seus outros dispositivos mais tarde.

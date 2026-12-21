@@ -43,7 +43,7 @@ Giriş yaptıktan sonra bir **Sohbete hazırlanılıyor** kontrol listesi profil
 
 **Röleler.** Gelen kutusu röleleri, yeni sohbetlere ve gruplara yönelik davetleri alır. White Noise kullanılabilir bir röle listesi bulamazsa varsayılan röleleri veya bu profille kullandığınız bir rölede arama yapmayı önerir. Arama yalnızca o röleden okur. **Varsayılan Rölelerle Değiştir**'i seçmek önce onayınızı ister. Zaten bir gelen kutusu röle listeniz varsa varsayılanlar onun yerini alır ve dışarıda bıraktığınız röleler davetlerinizi almayı bırakır. Herhangi bir şey yayımlanmadan önce değişikliği gözden geçirirsiniz.
 
-**Bu cihazdaki sohbetler.** Her giriş kendi sohbet geçmişini oluşturur. Başka bir uygulamadaki veya cihazdaki sohbetler orada kalır. Biri sizinle yeni sohbet başlattığında, sohbet iki uygulamadan birine gelebilir. White Noise oturum açarken bu adımı genellikle sizin için kabul eder ve yalnızca bir şeyi incelemeniz gerekirse gösterir. Bu durumda **Devam et** seçeneğine dokunun. White Noise başka uygulamanın mesajlaşma anahtarlarını bulursa ya da kontrolü yapamazsa **Yine de devam et** seçeneğine dokunun. Kurulumdan sonra [bu iPhone’u bağlayabilirsiniz](#link-this-iphone). Bağlayacağınız diğer cihazda aynı profille oturum açık olmalıdır.
+**Bu cihazdaki sohbetler.** Her giriş kendi sohbet geçmişini oluşturur. Başka bir uygulamadaki veya cihazdaki sohbetler orada kalır ve burada görünmez. Biri sizinle yeni sohbet başlattığında, sohbet iki uygulamadan birine gelebilir. White Noise oturum açarken bu adımı genellikle sizin için kabul eder ve yalnızca bir şeyi incelemeniz gerekirse gösterir. Bu durumda **Devam et** seçeneğine dokunun. White Noise başka uygulamanın mesajlaşma anahtarlarını bulursa ya da kontrolü yapamazsa **Yine de devam et** seçeneğine dokunun. Kurulumdan sonra [bu iPhone’u bağlayabilirsiniz](#link-this-iphone). Bağlayacağınız diğer cihazda aynı profille oturum açık olmalıdır.
 
 Kurulum birkaç noktada durabilir:
 
@@ -52,7 +52,7 @@ Kurulum birkaç noktada durabilir:
 - **Bu giriş devam edemiyor:** **Girişi İptal Et**'e dokunun, ardından onaylayın. Sonrasında yeniden giriş yaparsınız; önceden yayımlanmış değişiklikler korunur.
 - **Anahtarınız reddedildi:** eksik veya fazla karakter olup olmadığını kontrol edin.
 - **Taranan kod özel anahtardan başka bir şey içeriyor:** **Tekrar dene**'ye dokunun ve doğru kodu tarayın.
-- **Diğer cihazlarınızdan biri bu cihazın bağlantısını kaldırdıysa:** White Noise **Bağlantısı kaldırılan profil kaldırılsın mı?** diye sorar. Profili kaldırmak, bu cihazdaki profil sohbetlerini siler. **Kaldır ve Giriş Yap** seçeneğine dokunun ve cihazı yeniden bağlayın. Kopyayı saklamak için **İptal** seçeneğine dokunun.
+- **Diğer cihazlarınızdan biri bu cihazın bağlantısını kaldırdıysa:** White Noise **Bağlantısı kaldırılan profil kaldırılsın mı?** diye sorar. Profili kaldırmak, bu cihazdaki profil sohbetlerini siler. Profili kaldırıp yeniden oturum açmak için **Kaldır ve Giriş Yap** seçeneğine dokunun, ardından bu cihazı yeniden bağlayın. Kopyayı saklamak için **İptal** seçeneğine dokunun.
 
 ## Bu iPhone’u bağlayın
 
@@ -61,8 +61,8 @@ Bağlama işlemi, aynı profille oturumunuzun açık olduğu cihazdaki sohbetler
 White Noise bu profille daha önce başka bir cihazda giriş yapıldığını görürse kurulumdan sonra sohbet listesinde bir kez **Başka bir cihazda oturum açtınız mı?** diye sorar. Başlamak için **Bu iPhone’u Bağla**, atlamak için **Şimdi Değil** seçeneğine dokunun. Daha sonra bağlamak için **Ayarlar** bölümünü açıp **Cihazlar** seçeneğine ve ardından **Başka Bir Cihaza Bağla** seçeneğine dokunun.
 
 1. **Bu Cihazı Bağla** ekranında **Bağlamayı Başlat** düğmesi görünürse ona dokunun. Sohbet listesinden başlattığınızda bağlama hemen başlar.
-2. Diğer cihazınızda White Noise’u açın. Bu cihaz çevrimiçi olmalıdır. Bağlama isteği diğer cihazda görünür ve 10 dakika sonra sona erer.
-3. Her iki cihazda da aynı yedi emojinin aynı sırada göründüğünü kontrol edin. Eşleşiyorlarsa **Eşleşiyor** seçeneğine dokunun.
+2. Diğer cihazınızda White Noise’u açın. Diğer cihaz çevrimiçi olmalıdır. Bağlama isteği diğer cihazda görünür ve 10 dakika sonra sona erer.
+3. Her iki cihazda da aynı yedi emojinin aynı sırada göründüğünü kontrol edin. Yalnızca eşleşiyorlarsa **Eşleşiyor** seçeneğine dokunun.
 4. Diğer cihazınızda onaylayın. Cihaz eklenirken White Noise’u iki cihazda da açık tutun.
 5. **Cihaz Bağlandı** göründüğünde **Bu iPhone’a Ad Verin** bölümüne bir ad yazıp **Adı Kaydet** seçeneğine dokunabilirsiniz. **Bitti** seçeneğine dokunun.
 
@@ -72,7 +72,7 @@ Bağlama durursa ekran, örneğin süre dolduğunda veya diğer cihazın güncel
 
 Hazır sohbetler, diğer cihazınız bu iPhone’u ekledikçe görünür. Güncelleme gerektiren eski sohbetler, herkes White Noise’u güncelleyene kadar diğer cihazda kalır, sonra otomatik olarak açılır. Ayrıntılar için boş sohbet listesinde **Sohbetlerim Neden Burada Değil?** veya **Eski sohbetler eksik mi?** bildiriminde **Daha fazla bilgi** seçeneğine dokunun.
 
-Bağlamak yerine sıfırdan başlayabilirsiniz. White Noise daha önceki oturumları sormayı bırakır ve burada yalnızca bundan sonra davet edildiğiniz sohbetler görünür. Bu cihazı daha sonra bağlayabilirsiniz. **Ayarlar** → **Cihazlar** yolunu açın, **İncelenecek Girişler** altında **Hayır, Sıfırdan Başla** seçeneğine dokunun ve onaylayın.
+Bağlamak yerine sıfırdan başlayabilirsiniz. White Noise daha önceki oturumları sormayı bırakır ve burada yalnızca bundan sonra davet edildiğiniz sohbetler görünür. Bu cihazı yine de daha sonra bağlayabilirsiniz. **Ayarlar** → **Cihazlar** yolunu açın, **İncelenecek Girişler** altında **Hayır, Sıfırdan Başla** seçeneğine dokunun ve onaylayın.
 
 Aynı adımları iPad’de uygularken **Bu iPad’i Bağla** seçeneğini kullanın. Diğer cihazınızda bağlantıyı onaylamak, bir cihazı kaldırmak veya girişleri incelemek için [Cihazlar](/docs/settings/ios#devices) sayfasına bakın.
 

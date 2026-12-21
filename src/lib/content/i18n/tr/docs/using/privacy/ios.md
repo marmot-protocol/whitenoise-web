@@ -23,11 +23,11 @@ Başkasının sunucusundan bir resim, bağlantı önizlemesi veya GIF yüklediğ
 
 Her satırda **Kapalı** (yüklemek için dokunun), **Contacts** (takip ettiğiniz kişiler ve kabul ettiğiniz bire bir sohbetler) veya **Accepted Chats** (kişilere ek olarak kabul ettiğiniz tüm sohbet ve gruplar) seçenekleri vardır. Bekleyen davetlerde içeriği yüklemek için her zaman dokunmanız gerekir. Değişiklik hemen uygulanır. Bir satırı değiştirdiğinizde beliren **Reset to Defaults** (varsayılanlara sıfırla) dört seçeneğin tümünü sıfırlar. Önceki sürümlerde bağlantı önizlemesi veya uzak GIF ayarını açtıysanız seçiminiz **Accepted Chats** olarak, kapattıysanız **Kapalı** olarak korunur.
 
-## Kilit Modu
+## Kilitleme Modu
 
-iOS Kilit Modu açıksa White Noise dört satırın varsayılanını **Kapalı** yapar ve üzerlerinde Lockdown Mode Is On bildirimi görünür. Değiştirmediğiniz satırlarda resimler, ekler, bağlantı önizlemeleri ve GIF’ler dokunduğunuzda yüklenir. Kilit Modu kapalı olduğunda varsayılan seçenek **Accepted Chats** olur.
+iOS Kilitleme Modu açıksa White Noise dört satırın varsayılanını **Kapalı** yapar ve üzerlerinde Lockdown Mode Is On (Kilitleme Modu açık) bildirimini gösterir. Değiştirmediğiniz satırlarda resimler, ekler, bağlantı önizlemeleri ve GIF’ler yalnızca dokunduğunuzda yüklenir. Kilitleme Modu kapalı olduğunda varsayılan seçenek **Accepted Chats** olur.
 
-Kilit Modu’nu açmak veya kapatmak önceden yaptığınız seçimi değiştirmez. Kilit Modu açıkken sıfırlama düğmesinde **Reset to Lockdown Mode Defaults** (Kilit Modu varsayılanlarına sıfırla) yazar. **Data & Storage** ekranı da Kilit Modu açıkken otomatik indirmelerin varsayılan olarak kapalı olduğunu belirtir.
+Kilitleme Modu’nu açmak veya kapatmak önceden yaptığınız seçimi değiştirmez. Kilitleme Modu açıkken sıfırlama düğmesinde **Reset to Lockdown Mode Defaults** (Kilitleme Modu varsayılanlarına sıfırla) yazar. **Data & Storage** ekranı da Kilitleme Modu açıkken otomatik indirmelerin varsayılan olarak kapalı olduğunu belirtir.
 
 ## Bağlı cihazlar
 

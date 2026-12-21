@@ -40,9 +40,9 @@ Entrambi i dispositivi devono avere una versione aggiornata di White Noise ed es
 2. Sul nuovo dispositivo, apri **Impostazioni > Dispositivi**, tocca **Collega a un altro dispositivo**, poi tocca **Avvia collegamento**. La richiesta scade dopo 10 minuti.
 3. Sul dispositivo che ha le tue chat, tocca il banner Un dispositivo vuole collegarsi nell'elenco delle chat, oppure la richiesta sotto **Richieste di collegamento** in **Impostazioni > Dispositivi**.
 4. **L’hai avviato tu?** ti chiede di confermare che hai avviato tu il collegamento e che il nuovo dispositivo è davanti a te. Se entrambe le cose sono vere, tocca **Il nuovo dispositivo è con me**. Questo pulsante diventa disponibile dopo qualche secondo, o dopo un'attesa più lunga se sei in una telefonata.
-5. Tocca **Sblocca per mostrare le emoji** e usa Face ID, Touch ID o il codice.
+5. Tocca il pulsante per mostrare le emoji e autenticati con Face ID, Touch ID o il codice.
 6. Controlla che entrambi i dispositivi mostrino le stesse emoji, nello stesso ordine. Sul nuovo dispositivo, tocca **Corrispondono**.
-7. Sul dispositivo che ha le tue chat, puoi cambiare il nome del nuovo dispositivo e gli interruttori **Aggiungi a tutte le mie chat** e **Trasferisci la cronologia chat**. Entrambi sono attivi per impostazione predefinita. Poi tocca **Corrispondono — Collega dispositivo**.
+7. Sul dispositivo che ha le tue chat, puoi cambiare il nome del nuovo dispositivo e gli interruttori **Aggiungi a tutte le mie chat** e **Trasferisci la cronologia chat**. Entrambi sono attivi per impostazione predefinita. Poi conferma che le emoji corrispondono per collegare il dispositivo.
 
 Il nuovo dispositivo mostra allora **Dispositivo collegato**, e lì puoi dargli un nome con **Salva nome**. Le chat compaiono su di esso man mano che l'altro dispositivo lo aggiunge. Le chat che richiedono un aggiornamento si attivano quando tutti i loro partecipanti aggiornano White Noise. Vedi [Dispositivi collegati in una chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ Se un altro dei tuoi dispositivi rimuove questo, compare **Dispositivo scollegat
 
 **Accessi da controllare** elenca gli accessi a questo profilo che questo dispositivo non riconosce. Tocca **Controlla ora** per cercare di nuovo.
 
-- Se un accesso è tuo, toccalo, oppure apri il suo menu delle azioni e scegli **This Was Me — Link Device…** (sono stato io, collega il dispositivo). Poi segui i passaggi su quel dispositivo.
+- Se un accesso è tuo, toccalo oppure scegli nel suo menu delle azioni l'opzione per confermare e collegare il dispositivo. Poi segui i passaggi su quel dispositivo.
 - **Non ora** lo lascia per dopo.
 - **Non ero io** chiede **Segnare l’accesso come non tuo?**. I tuoi dispositivi rifiuteranno allora di collegare quell'accesso e ti avviseranno al riguardo. È difficile da annullare, quindi usalo solo se non hai effettuato tu quell'accesso.
 - **No, ricomincia da zero** smette di chiedere degli accessi precedenti. Dopo, su questo dispositivo compaiono solo le chat a cui vieni invitato da quel momento in poi. Puoi comunque collegarlo più tardi a uno degli altri tuoi dispositivi.

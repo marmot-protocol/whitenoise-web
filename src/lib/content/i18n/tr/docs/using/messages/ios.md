@@ -14,7 +14,7 @@ Yeni bir sohbet **Başlamak için ilk mesajı gönderin.** gösterir. **Sadece s
 
 Yazmak için mesaj alanına dokunun, ardından **Gönder**'e dokunun. Return yeni bir satır ekler. Yanıtlamak için mesajın eylemlerinden **Yanıtla**'yı seçin; mesaj alanının üstünde bir yanıt önizlemesi görünür ve **Cevabı iptal et** onu kaldırır. Fotoğraf, video, GIF ve dosyalar için [Medya ve indirmeler](/docs/using/media/ios) sayfasına bakın.
 
-Metin gönderilemeyecek kadar uzunsa mesaj alanı kaç karakteri çıkarmanız gerektiğini gösterir. Örneğin «12 karakter fazla» yazabilir. Mesajı kısaltıp gönderin.
+Metin gönderilemeyecek kadar uzunsa mesaj alanı kaç karakteri çıkarmanız gerektiğini gösterir. Örneğin **12 karakter fazla** yazabilir. Mesajı kısaltıp gönderin.
 
 Mesajlarda Markdown biçimlendirmesi kullanabilirsiniz. Bir mesajdaki kod bloğunda **Kopyala** düğmesi kodu kopyalar.
 

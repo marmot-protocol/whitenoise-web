@@ -14,7 +14,7 @@ Ein neuer Chat zeigt **Senden Sie die erste Nachricht, um loszulegen.** Tippe in
 
 Tippe auf das Nachrichtenfeld, um zu schreiben, und tippe dann auf **Senden**. Die Eingabetaste (Return) fügt eine neue Zeile ein. Um zu antworten, wähle **Antworten** in den Aktionen der Nachricht; über dem Nachrichtenfeld erscheint eine Antwortvorschau, und **Antwort abbrechen** entfernt sie. Für Fotos, Videos, GIFs und Dateien siehe [Medien und Downloads](/docs/using/media/ios).
 
-Wenn der Text zu lang zum Senden ist, zeigt das Nachrichtenfeld, wie viele Zeichen du entfernen musst, etwa **12 characters over** (12 Zeichen zu viel). Kürze die Nachricht und sende sie dann.
+Wenn der Text zu lang zum Senden ist, zeigt das Nachrichtenfeld, wie viele Zeichen du entfernen musst, etwa **12 Zeichen zu viel**. Kürze die Nachricht und sende sie dann.
 
 Nachrichten können Markdown-Formatierung enthalten. Ein Codeblock in einer Nachricht hat eine Schaltfläche **Kopieren**, die seinen Code kopiert.
 

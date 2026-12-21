@@ -28,7 +28,7 @@ En altta **Profili Sil** ve **Oturumu Kapat** ile uygulama sürümü (White Nois
 
 ## Cihazlar
 
-Bağlı cihaz sohbetlerinizi alır ve sizin adınıza mesaj okuyup gönderebilir. Yalnızca bizzat kurduğunuz ve önünüzde olan bir cihazı bağlayın. White Noise sizden cihaz bağlamanızı veya emojileri karşılaştırmanızı istemek için iletişime geçmez. Bunu isteyen birine güvenmeyin.
+Bağlı cihaz sohbetlerinizi alır ve sizin adınıza mesaj okuyup gönderebilir. Yalnızca bizzat kurduğunuz ve önünüzde olan bir cihazı bağlayın. White Noise sizden cihaz bağlamanızı veya emojileri karşılaştırmanızı istemek için iletişime geçmez. Biri sizden bunlardan birini isterse bu bir dolandırıcılıktır.
 
 **Ayarlar > Cihazlar** bölümünü açın. Önce **Bu Cihaz**, ardından **Diğer Cihazlarınız** listelenir. Her satır cihazın adını, uygulamasını, son etkinlik zamanını ve varsa **Etkin değil** veya «30 gündür görülmedi» gibi bir durumu gösterir. Cihaz henüz bağlı değilse ekranda «Bu cihaz başka hiçbir cihaza bağlı değil.» yazılır.
 
@@ -40,9 +40,9 @@ Her iki cihazda da White Noise güncel olmalı ve cihazlar çevrimiçi olmalıd�
 2. Yeni cihazda **Ayarlar > Cihazlar** bölümünü açın. **Başka Bir Cihaza Bağla**, ardından **Bağlamayı Başlat** seçeneğine dokunun. İsteğin süresi 10 dakika sonra dolar.
 3. Sohbetlerin bulunduğu cihazda sohbet listesindeki «Bir cihaz bağlanmak istiyor» bildirimine veya **Ayarlar > Cihazlar** bölümünde **Bağlama İstekleri** altındaki isteğe dokunun.
 4. **Bunu Siz mi Başlattınız?** ekranı, bağlantıyı sizin başlattığınızı ve yeni cihazın önünüzde olduğunu doğrulamanızı ister. Her ikisi de doğruysa **Yeni Cihaz Yanımda** seçeneğine dokunun. Düğme birkaç saniye sonra kullanılabilir. Telefon görüşmesi yapıyorsanız bekleme süresi uzar.
-5. **Emojileri Göstermek İçin Kilidi Aç** seçeneğine dokunun ve Face ID, Touch ID veya ekran parolanızı kullanın.
+5. Emojileri göstermek için düğmeye dokunun ve Face ID, Touch ID veya ekran parolanızla kimliğinizi doğrulayın.
 6. İki cihazın aynı emojileri aynı sırayla gösterdiğini kontrol edin. Yeni cihazda **Eşleşiyor** seçeneğine dokunun.
-7. Sohbetlerin bulunduğu cihazda yeni cihazın adını ve **Tüm Sohbetlerime Ekle** ile **Sohbet Geçmişini Getir** ayarlarını değiştirebilirsiniz. İkisi de varsayılan olarak açıktır. Ardından **Eşleşiyor — Cihazı Bağla** seçeneğine dokunun.
+7. Sohbetlerin bulunduğu cihazda yeni cihazın adını ve **Tüm Sohbetlerime Ekle** ile **Sohbet Geçmişini Getir** ayarlarını değiştirebilirsiniz. İkisi de varsayılan olarak açıktır. Ardından cihazı bağlamak için emojilerin eşleştiğini onaylayın.
 
 Yeni cihazda **Cihaz Bağlandı** görünür. O cihazda bir ad verip **Adı Kaydet** seçeneğine dokunabilirsiniz. Diğer cihaz yeni cihazı sohbetlere ekledikçe sohbetler görünür. Güncelleme gerektiren sohbetler tüm üyeler White Noise'u güncellediğinde açılır. Bkz. [Sohbette bağlı cihazlar](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -67,7 +67,7 @@ Diğer cihazlar yaklaşık bir ay boyunca bir cihazdan haber almazsa cihazı **E
 
 ### Bir cihazı kaldırma
 
-Cihaz listenizden ve çıkarılabildiği sohbetlerden kaldırılır. Bu sohbetlerden artık mesaj almaz. Kaldığı sohbetlerden bir sohbet yöneticisi çıkarabilir. Cihazı yeniden kullanmak için o cihazda oturum açın ve cihazı tekrar bağlayın.
+Kaldırdığınız cihaz, cihaz listenizden ve çıkarılabildiği tüm sohbetlerden kaldırılır. Bu sohbetlerde artık mesaj almaz. Kaldığı sohbetlerden bir sohbet yöneticisi çıkarabilir. Cihazı yeniden kullanmak için o cihazda oturum açın ve cihazı tekrar bağlayın.
 
 **Ayarlar > Cihazlar** bölümünü açın. Cihaza, ardından **Cihazı Kaldır** seçeneğine dokunun ve **Kaldır** ile onaylayın.
 
@@ -79,7 +79,7 @@ Başka bir cihazınız bu cihazı kaldırırsa **Cihazın Bağlantısı Kaldır�
 
 **İncelenecek Girişler** bölümünde cihazın tanımadığı profil girişleri listelenir. Tekrar kontrol etmek için **Şimdi Denetle** seçeneğine dokunun.
 
-- Giriş size aitse girişe dokunun veya işlem menüsünden **This Was Me — Link Device…** seçeneğini seçin. Ardından o cihazdaki adımları izleyin.
+- Giriş size aitse girişe dokunun veya işlem menüsünden cihazı onaylayıp bağlama seçeneğini seçin. Ardından o cihazdaki adımları izleyin.
 - **Şimdi Değil** ile incelemeyi sonraya bırakabilirsiniz.
 - **Bu Ben Değildim** seçildiğinde **Giriş sizin değil olarak işaretlensin mi?** sorusu görünür. Cihazlarınız o girişin bağlanmasına izin vermez ve sizi uyarır. Bu işlemi geri almak güçtür. Yalnızca o cihazda oturum açmadıysanız kullanın.
 - **Hayır, Sıfırdan Başla** önceki girişler için soru sormayı durdurur. Artık yalnızca bundan sonra davet edildiğiniz sohbetler bu cihazda görünür. Daha sonra bu cihazı yine diğer cihazlarınızdan birine bağlayabilirsiniz.
@@ -128,7 +128,7 @@ Bildirimler kapalıysa, sunulana göre **Bildirimlere izin ver**'e veya **Ayarla
 
 **Ayarlar > Data & Storage** bölümünü açın. Bu bölüm önceki Veri kullanımı ve Depolamayı yönetme satırlarının yerini alır.
 
-- **Chat Attachments**: Kimlerin fotoğraflarının, seslerinin, videolarının ve dosyalarının otomatik indirileceğini seçin: **Kapalı**, **Contacts** (takip ettiğiniz kişiler ve kabul ettiğiniz bire bir sohbetler) veya **Accepted Chats** (kişiler ve kabul ettiğiniz tüm sohbet ve gruplar). Varsayılan ayar **Accepted Chats** seçeneğidir. iOS Kilit Modu etkinken varsayılan **Kapalı** olur. İstediğiniz medyayı dokunarak indirebilirsiniz. Aynı ayar **Gizlilik ve güvenlik** bölümünde de bulunur.
+- **Chat Attachments**: Kimlerin fotoğraflarının, seslerinin, videolarının ve dosyalarının otomatik indirileceğini seçin: **Kapalı**, **Contacts** (takip ettiğiniz kişiler ve kabul ettiğiniz bire bir sohbetler) veya **Accepted Chats** (kişiler ve kabul ettiğiniz tüm sohbet ve gruplar). Varsayılan ayar **Accepted Chats** seçeneğidir. iOS Kilitleme Modu etkinken varsayılan **Kapalı** olur. İstediğiniz medyayı dokunarak indirebilirsiniz. Aynı ayar **Gizlilik ve güvenlik** bölümünde de bulunur.
 - **Otomatik indirme**: Fotoğraflar, ses, videolar ve dosyalar için **Hiçbir zaman**, **Yalnızca Wi-Fi** veya **Wi-Fi ve hücresel** seçeneğini kullanın. Yalnızca Wi-Fi, kişisel erişim noktalarını ve Düşük Veri Modu'nu kapsamaz. **Chat Attachments** kapalıyken bu satırlarda Kapalı görünür ve ayarlar değiştirilemez. Varsayılanları değiştirdiğinizde **Otomatik indirme ayarlarını sıfırla** görünür.
 - **Gönderilen medya kalitesi**: **Gönderilen medya** altında **Fotoğraflar ve Sesli Mesajlar** için **Standart** veya **Yüksek** seçeneğini kullanın. İki düzeyde de konum bilgisi dahil kimliği belirleyebilecek fotoğraf meta verileri kaldırılır. Videolar özgün kalitesini korur. Ekranda videoların değişmeden gönderildiği yazsa da konum, cihaz ve tarih meta verileri gönderilmeden önce kaldırılır.
 - **Depolama alanını yönet**: **Storage** bölümündedir. Bkz. [Depolamayı yönetme](#manage-storage).
@@ -163,11 +163,12 @@ Bkz. [Medya](/docs/using/media/ios).
 | Tanılama ve İyileştirmeler | Paylaşım tercihlerinizi özetler ve tanılama ayarlarını açar. Bkz. [iOS tanılama](/docs/settings/ios/diagnostics). |
 | Uygulama Verilerini Sil | **Cihaz Verileri** altında bütün profillerde oturumu kapatır ve White Noise verilerini bu iPhone'dan kaldırır. |
 
-**Media & External Content** altındaki her satır **Kapalı**, **Contacts** veya **Accepted Chats** seçeneğini sunar. Kişiler, takip ettikleriniz ve kabul ettiğiniz bire bir sohbetlerdeki kişilerdir. Bekleyen davetlerde içeriği yüklemek için dokunmanız gerekir. Dört satırın da varsayılanı **Accepted Chats** seçeneğidir. iOS Kilit Modu açıkken **Kapalı** olur. Kilit Modu'nu açmanız veya kapatmanız kendi seçiminizi değiştirmez. Bir ayarı değiştirdiğinizde **Reset to Defaults** görünür. Bkz. [Kilit Modu](/docs/using/privacy/ios#lockdown-mode).
+**Media & External Content** altındaki her satır **Kapalı**, **Contacts** veya **Accepted Chats** seçeneğini sunar. Kişiler, takip ettikleriniz ve kabul ettiğiniz bire bir sohbetlerdeki kişilerdir. Bekleyen davetlerde içeriği yüklemek için dokunmanız gerekir. Dört satırın da varsayılanı **Accepted Chats** seçeneğidir. iOS Kilitleme Modu açıkken **Kapalı** olur. Kilitleme Modu'nu açmanız veya kapatmanız kendi seçiminizi değiştirmez. Bir ayarı değiştirdiğinizde **Reset to Defaults** görünür. Bkz. [Kilitleme Modu](/docs/using/privacy/ios#lockdown-mode).
 
 > **Uyarı:** Uygulama Verilerini Sil kalıcıdır. Her profili ve tüm yerel sohbetleri, medyayı, taslakları, anahtarları ve ayarları bu iPhone'dan kaldırır. Devam etmek için üç onay sözcüğünü tam olarak girmeniz gerekir. Önce her profilin özel anahtarını yedekleyin. Silmeden önce [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import) bölümünü izleyin ve her anahtarı kurtarabildiğinizi doğrulayın. Silme işlemi yarıda kalırsa hatayı not edin. Yeniden deneme veya kurtarma eylemini yalnızca uygulama sunuyorsa kullanın; aksi halde uygulamayı silmeden veya yeniden denemeden önce destekle iletişime geçin.
 
 **Engellenen Kullanıcılar**: Engellediğiniz kişinin mesajları gizlenir ve ona bire bir sohbette mesaj gönderemezsiniz. Mevcut geçmiş korunur. Listede yalnızca baş harfler görünür. Profil resimleri yüklenmez. Engeli kaldırırsanız mesajları tekrar görünür ve ona yazabilirsiniz. Profildeki **Engelle ve Bildir** seçeneği White Noise ekibine de bildirim gönderir. Bkz. [Gizlilik](/docs/using/privacy/ios).
+
 ## Yapay zeka ajanları
 
 Ajanınız kendi bilgisayarınızda veya sunucunuzda ayrı bir Marmot hesabı olarak çalışır. Onunla başka bir kişiyle konuşur gibi sohbet edebilirsiniz. Yalnızca sizin çalıştırdığınız ve güvendiğiniz ajanları kullanın.
@@ -189,7 +190,7 @@ Ajanınız kendi bilgisayarınızda veya sunucunuzda ayrı bir Marmot hesabı ol
 **Geliştirici araçları** yalnızca geliştirme ve test içindir. **Geliştirici araçları** anahtarı, bu profil için teknik araçları açar.
 
 - **Uygulama inceleme demosu**, ikinci bir profil olarak Johnny Appleseed'i oluşturur ve rölelerinizden gerçek profil, KeyPackage, grup ve mesaj olayları yayımlar. **Kaydedilen demo kurulumunu temizle**, profilleri ve zaten yayımlanmış olayları yerinde bırakır.
-- **Sohbet hata ayıklama modu** sohbetlere teknik ayrıntılar ekler. **Simulate Lockdown Mode**, test için cihazınıza Kilit Modu'nun medya, avatar, bağlantı önizlemesi ve GIF varsayılanlarını uygular.
+- **Sohbet hata ayıklama modu** sohbetlere teknik ayrıntılar ekler. **Simulate Lockdown Mode**, test için cihazınıza Kilitleme Modu'nun medya, avatar, bağlantı önizlemesi ve GIF varsayılanlarını uygular.
 - **Anahtar paketleri** altında yayımlanan her anahtar **Kuantum güvenli** veya **Klasik** olarak işaretlenir. **Başlangıç Tanılaması** ve **Karantinadaki Gruplar** da burada yer alır. Karantinadaki gruplarda **Kurtarmayı Yeniden Dene**, geçmişinizi, doğrulama durumunu ve grup üyeliğinizi korur.
 - **Tanılama Günlükleri**, denetim günlüklerini dışa aktarmanızı sağlar. Bkz. [iOS tanılama](/docs/settings/ios/diagnostics).
 
@@ -200,7 +201,7 @@ Her iki eylem de ana Ayarlar ekranının altındadır ve etkin profile uygulanı
 - **Oturumu Kapat** bir panel açar. **Yerel Verileri Sil** kapalıysa profil ve sohbetler cihazda kalır. **Oturumu Kapat** seçeneğine dokunun. Ayar açıksa profilin sohbetleri, medyası ve gizli anahtarı cihazdan silinir. Bağlı cihazlarınız varsa katıldıkları sohbetleri korur ve bu cihazı o sohbetlerden çıkarmayı tamamlar. Diğer sohbetlerden ayrılırsınız. Bağlı cihazınız yoksa gruplarınızdan ayrılırsınız. **Profil adı** alanına profil adını yazın ve **Çıkış Yap ve Verileri Sil** seçeneğine dokunun. İşlem başarısız olursa ekranda çıkış yapılamadığı ve tekrar denemeniz gerektiği yazılır.
 - **Profili Sil**, oturumunuzu kapatır ve bu profilin sohbetlerini, medyasını, taslaklarını, özel anahtarını ve yerel ayarlarını bu cihazdan kalıcı olarak kaldırır. Gruplarınızdan ayrılırsınız ve diğer profilleriniz etkilenmez. Düğmeyi etkinleştirmek için **Profil adı** altına profil adını yazın. Başarısız olursa ekran Profil silinemedi der.
 
-Başka kişilerde veya bağımsız rölelerde saklanan mesaj ve profil bilgisi kopyaları kalabilir. Temizleme bitene kadar White Noise'u açık tutun. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Bağlı cihazlarınız varsa bu cihazı sohbetlerden çıkarmaları yaklaşık 30 saniye sürer. Temizlik tamamlanmadıysa **Temizleme Ayrıntıları** bölümüne bakın. Başka cihazlarınıza ulaşılamadıysa o bölümde belirtilir. Bu durumda diğer cihazlardan birinde kaldırana kadar onların listesinde görünebilir. Oturumu açık başka bir profil varsa devam etmek için onu seçin. Aksi halde **Oturum Aç** seçeneğini kullanın. **Giriş yapmaya hazır** altında kayıtlı bir profil için yine de özel anahtar gerekir.
+Başka kişilerde veya bağımsız rölelerde saklanan mesaj ve profil bilgisi kopyaları kalabilir. Temizleme bitene kadar White Noise'u açık tutun. Sohbetlerden ayrılmak bir dakikaya kadar sürebilir. Bağlı cihazlarınız varsa bu cihazı sohbetlerden çıkarmaları yaklaşık 30 saniye sürer. Temizlik tamamlanmadıysa **Temizleme Ayrıntıları** bölümüne bakın. Başka cihazlarınıza ulaşılamadıysa o bölümde belirtilir. Bu durumda bu cihaz, siz onu diğer cihazlardan birinde kaldırana kadar onların listesinde görünebilir. Oturumu açık başka bir profil varsa devam etmek için onu seçin. Aksi halde **Oturum Aç** seçeneğini kullanın. **Giriş yapmaya hazır** altında kayıtlı bir profil için yine de özel anahtar gerekir.
 
 İkisinden birini kullanmadan önce [Kimlik ve anahtarlar](/docs/settings/identity) bölümünü okuyun.
 

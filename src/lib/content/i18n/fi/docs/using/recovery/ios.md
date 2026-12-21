@@ -20,7 +20,7 @@ Avaa **Asetukset > Profiilin avaimet**. Valitse kohdassa **Varmuuskopioi yksityi
 2. Anna **Salattu yksityinen avain** -ikkunassa salasana kenttään **Salasana** ja toista se kentässä **Vahvista salasana** ja napauta sitten **Vie**.
 3. Jakovalikko aukeaa, ja salattu varmuuskopiosi on ncryptsec1-tekstinä. Valitse turvallinen kohde, kuten salasananhallinta, ja viimeistele tallennus siellä.
 
-Odotettu tulos: ncryptsec1-teksti on tallennettu valitsemaasi paikkaan. **Vie** avaa jakovalikon, jossa voit valita tallennuskohteen. Avaa sen jälkeen valitsemasi kohde ja tarkista, että varmuuskopio tallentui. White Noise ei koskaan tallenna salasanaa. Salasanassa on oltava vähintään 12 merkkiä, ja **Vie** pysyy pois käytöstä, kunnes molemmat kentät täsmäävät. Kirjoittaessasi näkyviin tulee mittari **Heikko**, **Kohtalainen** tai **Vahva**; se on vain karkea suuntaa-antava arvio. Säilytä salasana turvassa erillään varmuuskopiosta, koska tarvitset molempia palauttamiseen.
+Odotettu tulos: ncryptsec1-teksti on tallennettu valitsemaasi paikkaan. **Vie** vain antaa tekstin jakovalikolle, joten avaa valitsemasi kohde ja tarkista, että varmuuskopio tallentui. White Noise ei koskaan tallenna salasanaa. Salasanassa on oltava vähintään 12 merkkiä, ja **Vie** pysyy pois käytöstä, kunnes molemmat kentät täsmäävät. Kirjoittaessasi näkyviin tulee mittari **Heikko**, **Kohtalainen** tai **Vahva**; se on vain karkea suuntaa-antava arvio. Säilytä salasana turvassa erillään varmuuskopiosta, koska tarvitset molempia palauttamiseen.
 
 **Ilman salasanaa**
 
