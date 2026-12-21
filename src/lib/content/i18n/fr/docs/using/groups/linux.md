@@ -25,7 +25,7 @@ Cliquez sur le nom de la conversation, sur son avatar ou sur la commande de rég
 
 Les membres peuvent voir le nom du groupe, sa description, sa photo et le délai des messages éphémères. Seuls les administrateurs voient les commandes pour modifier le groupe et gérer les membres et les droits d’administration.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Paramètres du groupe fictif Expédition des glands, avec la photo du groupe, sa description et la commande Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Paramètres de groupe dans une version antérieure, pour un groupe fictif à un seul membre. La livraison des invitations n’a pas été testée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Paramètres du groupe fictif Acorn expedition, avec la photo du groupe, sa description et la commande Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Paramètres de groupe dans une version antérieure, pour un groupe fictif à un seul membre. La livraison des invitations n’a pas été testée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Modifier les détails du groupe
 

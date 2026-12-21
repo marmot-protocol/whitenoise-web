@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Quels appareils puis-je utiliser ?",
-                    "answer": "White Noise fonctionne sur iPhone, Android, Windows et Linux. Sur iPhone, téléchargez-le depuis l’App Store. Pour Android, nous recommandons Zapstore ; l’application est également disponible sur Google Play et GitHub. L’application pour Windows et Linux se télécharge depuis GitHub.",
+                    "answer": "White Noise fonctionne sur iPhone, Android, Windows et Linux. Sur iPhone, téléchargez-le depuis l’App Store. Pour Android, nous recommandons Zapstore ; l’application est également disponible sur Google Play et GitHub. L’application pour Windows et Linux se télécharge depuis GitHub.",
                     "link": "Voir les options de téléchargement"
                 },
                 "startChat": {
@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Puis-je utiliser la même identité sur plusieurs appareils ?",
-                    "answer": "Vous pouvez vous connecter sur un autre téléphone ou ordinateur avec la même clé privée pour y utiliser votre profil. La connexion seule laisse les discussions et les appartenances aux groupes sur l’appareil d’origine. L’application pour Windows et Linux permet de lier des appareils pour les discussions compatibles.",
-                    "link": "En savoir plus sur les appareils liés"
+                    "answer": "Vous pouvez vous connecter sur un autre téléphone ou ordinateur avec la même clé privée pour y utiliser votre profil. La connexion seule laisse les discussions et la participation aux groupes sur l’appareil d’origine. L’application pour Windows et Linux permet d’associer des appareils pour les discussions qui prennent en charge cette fonction.",
+                    "link": "En savoir plus sur les appareils associés"
                 }
             }
         },

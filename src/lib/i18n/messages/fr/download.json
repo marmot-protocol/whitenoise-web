@@ -21,11 +21,11 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Nécessite Windows 10 ou une version ultérieure sur un PC 64 bits Intel ou AMD. Le programme d’installation ne demande pas de droits d’administrateur, et le zip portable fonctionne sans installation."
+            "requires": "Nécessite Windows 10 ou une version ultérieure sur un PC 64 bits Intel ou AMD. Le programme d’installation ne demande pas de droits d’administrateur, et l’archive ZIP portable fonctionne sans installation."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage et Flatpak pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64, qui nécessitent glibc 2.39 ou une version ultérieure."
+            "requires": "AppImage et Flatpak pour x86-64, et archives tar portables pour x86-64 et ARM64. Les archives tar nécessitent glibc 2.39 ou une version ultérieure."
         }
     },
     "stores": {

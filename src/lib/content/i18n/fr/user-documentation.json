@@ -201,7 +201,7 @@
     },
     "using/media/linux": {
         "title": "Photos, fichiers et messages vocaux",
-        "description": "Envoyez des fichiers, des enregistrements vocaux et des lieux, affichez l’aperçu des pièces jointes et enregistrez-les, transcrivez l’audio localement et gérez les aperçus de liens sous Windows ou Linux."
+        "description": "Envoyez des fichiers, des enregistrements vocaux et des positions géographiques, affichez l’aperçu des pièces jointes et enregistrez-les, transcrivez l’audio localement et gérez les aperçus de liens sous Windows ou Linux."
     },
     "using/notifications/linux": {
         "title": "Notifications",
@@ -217,7 +217,7 @@
     },
     "get-started/install/linux": {
         "title": "Installer et configurer White Noise",
-        "description": "Installez White Noise sous Windows ou Linux, maintenez-le à jour, créez le coffre de votre appareil et ajoutez un compte nouveau ou existant."
+        "description": "Installez White Noise sous Windows ou Linux, maintenez-le à jour, créez le coffre de votre appareil et créez un compte ou connectez-vous à un compte existant."
     },
     "get-started/first-message/linux": {
         "title": "Envoyer un message",
@@ -225,7 +225,7 @@
     },
     "using/recovery/linux": {
         "title": "Sauvegarder et récupérer votre compte",
-        "description": "Sauvegardez vos identités locales ou vos signataires distants sous Windows ou Linux, associez un autre appareil et découvrez ce que la désinstallation, la perte du mot de passe, la déconnexion ou l’effacement peuvent supprimer."
+        "description": "Sauvegardez les identités locales ou gérées par un signataire distant sous Windows ou Linux, associez un autre appareil et découvrez ce que la désinstallation, la perte du mot de passe, la déconnexion ou l’effacement peuvent supprimer."
     },
     "using/privacy/linux": {
         "title": "Contrôles de confidentialité",

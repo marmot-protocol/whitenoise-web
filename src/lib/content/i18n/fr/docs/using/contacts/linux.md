@@ -16,7 +16,7 @@ Un nom d’affichage n’est pas un identifiant unique. Comparez la clé publiqu
 
 ## Donner un surnom privé à quelqu’un
 
-1. Ouvrez le contact.
+1. Ouvrez la fiche du contact.
 2. Saisissez un surnom dans **Nickname**.
 3. Appuyez sur Entrée pour l’enregistrer.
 
@@ -65,7 +65,7 @@ Si l’importation échoue, corrigez l’entrée signalée et relancez l’impor
 
 ## Retirer ou bloquer quelqu’un
 
-> Retirer un contact modifie votre liste de contacts publiée. Cela ne retire ni l’un ni l’autre des groupes que vous partagez déjà.
+> Retirer un contact modifie votre liste de contacts publiée. Vous gardez tous les deux votre place dans les groupes que vous partagez déjà.
 
 Sur la fiche du contact, choisissez **Remove contact**, lisez **Remove this contact?**, puis confirmez avec **Remove**.
 

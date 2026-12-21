@@ -38,7 +38,7 @@ La réception d’un message peut déclencher une notification si vous consultez
 
 Les discussions en sourdine, vos propres messages et les messages des personnes bloquées ne déclenchent pas d’alerte. Les modifications, réactions, suppressions et événements système ne déclenchent pas d’alerte de nouveau message. Les comptes connectés peuvent recevoir des messages en arrière-plan pendant que vous consultez un autre compte.
 
-Les alertes de bureau nécessitent que White Noise soit ouvert et que le compte soit connecté. **Lock now** arrête le service de messagerie jusqu’à ce que vous saisissiez de nouveau le mot de passe du coffre. Aucun service de notifications push ne vous avertit quand l’application est fermée.
+Les alertes de bureau nécessitent que White Noise soit en cours d’exécution et que le compte soit connecté. **Lock now** suspend la messagerie jusqu’à ce que vous saisissiez de nouveau le mot de passe du coffre. Aucun service de notifications push ne vous avertit quand l’application est fermée.
 
 ## Si des alertes ou des sons sont absents
 

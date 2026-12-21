@@ -11,7 +11,7 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 3. Vérifiez les pièces jointes préparées au-dessus de la zone de saisie. Cliquez sur la commande de retrait d’une pièce jointe si vous avez choisi le mauvais fichier.
 4. Appuyez sur Entrée pour envoyer. Vous pouvez envoyer des pièces jointes sans ajouter de texte.
 
-Vous pouvez aussi coller une image ou des fichiers copiés dans la zone de rédaction avec Ctrl+V. Les images et fichiers compatibles du presse-papiers sont ajoutés en tant que pièces jointes.
+Vous pouvez aussi coller une image ou des fichiers copiés dans la zone de rédaction avec Ctrl+V. Les images et fichiers compatibles du presse-papiers sont joints au brouillon.
 
 Les pièces jointes des discussions sont envoyées via le système de transfert chiffré de Marmot. Les photos de profil sont visibles publiquement. Voir [Votre profil](/docs/using/profiles/linux).
 
@@ -56,7 +56,7 @@ La commande **Files** (Fichiers) de l’en-tête de la discussion ouvre l’expl
 
 Les pièces jointes M4A utilisent la carte audio et sa commande Transcribe, y compris les fichiers qu’un autre client étiquette `video/mp4`. Le téléchargement des modèles nécessite une connexion réseau ; la reconnaissance vocale elle-même s’exécute sur votre appareil.
 
-Quand la dictée est activée, **Dictate** apparaît dans la zone de rédaction. Cette commande transcrit vos paroles en brouillon sans rien envoyer. Relisez le texte avant de l’envoyer. Pour envoyer votre voix, suivez la procédure d’enregistrement au microphone ci-dessus.
+Quand **Speech to text** est activé, **Dictate** apparaît dans la zone de rédaction. Cette commande transcrit vos paroles en brouillon sans rien envoyer. Relisez le texte avant de l’envoyer. Pour envoyer votre voix, suivez la procédure d’enregistrement au microphone ci-dessus.
 
 ## Liens d’images et confidentialité
 
@@ -70,7 +70,7 @@ Les liens vers des cartes peuvent aussi afficher des fiches de lieu. La premièr
 
 Cliquez sur une image qui n’a pas pu être chargée ou sur la bannière de nouvel essai du média pour relancer le téléchargement. Pour un élément sortant marqué **Failed**, choisissez **Retry**. Vérifiez la connexion et lisez le message d’état avant d’envoyer un autre exemplaire.
 
-Si les problèmes de téléchargement se répètent, consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics). Évitez de joindre des pièces jointes privées ou le texte déchiffré d’un message à un rapport de bogue public.
+Si les problèmes de téléchargement se répètent, consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics). Évitez d’inclure des pièces jointes privées ou le texte déchiffré d’un message à un rapport de bogue public.
 
 ## Voir aussi
 

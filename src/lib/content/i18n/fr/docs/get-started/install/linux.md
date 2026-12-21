@@ -1,6 +1,6 @@
 # Installer et configurer White Noise
 
-White Noise utilise la même application de bureau sous Windows et sous Linux. Sous Windows, vous avez le choix entre un programme d’installation et une archive ZIP portable. Sous Linux, un AppImage et un paquet Flatpak sont disponibles pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64. Choisissez le paquet correspondant à votre système, puis créez un coffre protégé par mot de passe sur l’appareil et ajoutez un compte Nostr.
+White Noise est la même application de bureau sous Windows et sous Linux. Sous Windows, vous avez le choix entre un programme d’installation et une archive ZIP portable. Sous Linux, une AppImage et un paquet Flatpak sont disponibles pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64. Choisissez le paquet correspondant à votre système, puis créez un coffre protégé par mot de passe sur l’appareil et ajoutez un compte Nostr.
 
 Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)). Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. Certains écrans ont changé depuis. Les paquets Windows n’ont pas été exécutés pour ce guide. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
@@ -23,13 +23,13 @@ Choisissez un paquet.
 
 Les paquets Windows ne comportent aucune signature de code. À l’ouverture, Microsoft Defender SmartScreen peut afficher **Windows a protégé votre ordinateur** et signaler un éditeur inconnu. Téléchargez les paquets uniquement depuis la page de la version du projet sur GitHub. Pour vérifier le fichier dans PowerShell, exécutez `Get-FileHash .\WhiteNoise-win-Setup.exe` (ou utilisez le nom de l’archive ZIP), puis comparez l’empreinte à celle de `SHA256SUMS.txt`. Choisissez ensuite **Informations complémentaires**, puis **Exécuter quand même**.
 
-Les deux paquets conservent vos données dans `%LOCALAPPDATA%\whitenoise`, dont le coffre de l’appareil, les clés des comptes locaux, les messages, les médias et les paramètres. L’archive ZIP portable ne conserve pas les données à côté de l’application. **Settings > Privacy & storage > Data folder** indique le dossier utilisé.
+Les deux paquets conservent vos données dans `%LOCALAPPDATA%\whitenoise`. Ce dossier contient le coffre de l’appareil, les clés des comptes locaux, les messages, les médias et les paramètres. L’archive ZIP portable ne conserve pas les données à côté de l’application. **Settings > Privacy & storage > Data folder** indique le dossier utilisé.
 
 Pour retirer White Noise après avoir constitué ces sauvegardes, désinstallez-le depuis la liste des applications installées de Windows. Si vous utilisez l’archive ZIP portable, supprimez le dossier extrait. Vos données restent dans `%LOCALAPPDATA%\whitenoise` jusqu’à ce que vous les supprimiez.
 
 ### AppImage
 
-L’AppImage est réservé à x86-64 et contient ses bibliothèques, polices et émojis. Les textes en japonais et en coréen nécessitent la police système Noto Sans CJK. Installez `noto-fonts-cjk` sous Arch ou `fonts-noto-cjk` sous Debian et Ubuntu.
+L’AppImage est réservée à x86-64 et contient ses bibliothèques, polices et émojis. Les textes en japonais et en coréen nécessitent la police système Noto Sans CJK. Installez `noto-fonts-cjk` sous Arch ou `fonts-noto-cjk` sous Debian et Ubuntu.
 
 Dans le dossier contenant votre téléchargement, rendez cette AppImage exécutable et lancez-la. Les commandes avec caractères génériques ci-dessous supposent qu’il n’y a qu’un seul téléchargement correspondant dans ce dossier :
 
@@ -38,7 +38,7 @@ chmod +x WhiteNoise-*-x86_64.AppImage
 ./WhiteNoise-*-x86_64.AppImage
 ```
 
-Conservez l’AppImage dans un dossier accessible en écriture uniquement à votre compte utilisateur pour qu’il puisse se mettre à jour.
+Conservez l’AppImage dans un dossier accessible en écriture uniquement à votre compte utilisateur pour qu’elle puisse se mettre à jour.
 
 ### Flatpak
 
@@ -56,9 +56,9 @@ Flatpak conserve les données de l’application sous `~/.var/app/dev.ipf.whiten
 
 ### Tarball portable
 
-L’archive tar portable nécessite glibc 2.39 ou une version ultérieure. Téléchargez le fichier qui se termine par `-linux-amd64.tar.gz` pour x86-64 ou par `-linux-arm64.tar.gz` pour ARM64. Sous ARM64, utilisez l’archive tar ARM64, car l’AppImage et le Flatpak sont réservés à x86-64. La version ne propose aucun paquet Linux 32 bits et ne garantit pas la compatibilité avec musl ou Alpine.
+L’archive tar portable nécessite glibc 2.39 ou une version ultérieure. Téléchargez le fichier qui se termine par `-linux-amd64.tar.gz` pour x86-64 ou par `-linux-arm64.tar.gz` pour ARM64. Sous ARM64, utilisez l’archive tar ARM64, car l’AppImage et le Flatpak existent uniquement pour x86-64. La version ne propose aucun paquet Linux 32 bits et ne garantit pas la compatibilité avec musl ou Alpine.
 
-Extrayez toute l’archive avec votre gestionnaire d’archives et gardez ses fichiers ensemble. Ouvrez le dossier extrait et lancez son script `whitenoise` de premier niveau. Ne lancez pas un binaire interne après l’avoir séparé des ressources fournies.
+Extrayez toute l’archive avec votre gestionnaire d’archives et gardez ses fichiers ensemble. Ouvrez le dossier extrait et lancez le script `whitenoise` à la racine du dossier. Ne lancez pas un binaire interne après l’avoir séparé des ressources fournies.
 
 La mention « portable » décrit le paquet. Les données du compte peuvent être stockées ailleurs qu’à côté de l’exécutable. **Settings > Privacy & storage > Data folder** affiche le dossier de données utilisé.
 

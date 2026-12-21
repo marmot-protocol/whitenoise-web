@@ -44,7 +44,7 @@ Dans **More tools**, dans la zone de rédaction, **Send location** permet d’en
 
 ## Aperçus de notifications
 
-Ouvrez **Settings > Notifications** et désactivez **Message previews** pour remplacer le texte par **New message**. Le titre de la notification reste transmis à votre environnement de bureau. Désactivez **Desktop notifications** si vous souhaitez aussi masquer le titre et vérifiez les paramètres de notification et de verrouillage de l’écran du système.
+Ouvrez **Settings > Notifications** et désactivez **Message previews** pour remplacer le texte par **New message**. Le titre de la notification reste transmis à votre environnement de bureau. Désactivez **Desktop notifications** pour désactiver entièrement les notifications de bureau, et vérifiez les paramètres de notification et de verrouillage de l’écran du système.
 
 Les personnes bloquées et les conversations en sourdine ne déclenchent pas de notification. Consultez [Notifications](/docs/using/notifications/linux) pour les autres conditions.
 
@@ -61,6 +61,6 @@ Le parcours **Block and Report** des applications mobiles n’existe pas dans l�
 
 **Settings > Connection > SOCKS5 proxy** propose **Use a SOCKS5 proxy**. Enregistrez les modifications et redémarrez pour les appliquer. Le proxy résout les noms des relais, mais les vérifications des hébergeurs de médias utilisent le DNS local. Ce réglage couvre uniquement les connexions de White Noise. Il ne concerne ni les navigateurs externes, ni les autres applications, ni les vérifications des mises à jour sous Windows.
 
-**Share usage and diagnostics** et **Audit logs** sont des options indépendantes, désactivées par défaut. Les métriques peuvent inclure un identifiant d’installation, des informations sur l’application et l’appareil, ainsi que des libellés de relais. Leur collecteur reçoit votre adresse IP. Les journaux d’audit contiennent des données de diagnostic et des identifiants hachés. La conservation côté serveur et le mode de transmission au collecteur d’audit n’ont pas été vérifiés. Consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics) avant d’activer ou de partager les journaux.
+**Share usage and diagnostics** et **Audit logs** sont des options indépendantes, désactivées par défaut. Les métriques peuvent inclure un identifiant d’installation, des informations sur l’application et l’appareil, ainsi que des libellés de relais. Leur collecteur reçoit votre adresse IP. Les journaux d’audit contiennent des données de diagnostic et des identifiants hachés. La conservation côté serveur et le mode de transmission au collecteur d’audit n’ont pas été vérifiés. Consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics) avant d’activer l’une de ces options ou de partager des journaux.
 
 Votre profil Nostr et votre photo de profil sont publics. Utilisez un nom et une photo que vous acceptez de publier ; les pièces jointes des discussions chiffrées suivent un autre chemin. Consultez [Votre profil](/docs/using/profiles/linux) et la [politique de confidentialité](/privacy).

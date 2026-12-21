@@ -18,7 +18,7 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 
 Utilisez la touche Tabulation pour passer d’un champ à l’autre. **Cancel text edit** abandonne le brouillon de texte sans le publier.
 
-<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Profil fictif Tame Badger avec Edit profile et le code QR de la clé publique, dans une version antérieure." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Modification du profil et partage de la clé publique d’un compte fictif hors ligne, dans une version antérieure. Aucun profil n’a été publié. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Profil fictif Tame Badger avec Edit profile et le code QR de la clé publique, dans une version antérieure." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Modification du profil et partage de la clé publique d’un compte fictif hors ligne, dans une version antérieure. La capture ne montre aucune publication de profil. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Changer votre photo
 

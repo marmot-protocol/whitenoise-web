@@ -20,10 +20,10 @@ La propre sauvegarde du signataire distant protège l’identité gérée par ce
 
 La sauvegarde des paramètres `.wnbk` comprend :
 
-- Les réglages et les brouillons.
+- Les paramètres et les brouillons.
 - Les surnoms privés et l’état de blocage.
 - Les identifiants des messages masqués.
-- Les emoji personnalisés et les thèmes utilisateur.
+- Les émojis personnalisés et les thèmes utilisateur.
 
 Elle ne restaure ni les clés secrètes des comptes, ni l’état MLS, ni l’historique des messages, ni la file d’envoi hors ligne, ni les notes et photos privées de vos contacts, ni les données des espaces de stockage des médias, des autocollants et des GIF liés au coffre. Conservez l’installation d’origine si vous avez uniquement sauvegardé un fichier `.wnbk`.
 
@@ -37,7 +37,7 @@ Une clé peut rétablir votre identité sans rétablir vos conversations. Conser
 
 > **Avant de désinstaller l’application ou de relancer Setup sous Windows :** chacune de ces actions supprime de cet ordinateur le coffre de l’appareil, les clés des comptes locaux, les discussions et les paramètres. Windows considère le dossier d’installation `%LOCALAPPDATA%\WhiteNoise` et le dossier de données `%LOCALAPPDATA%\whitenoise` comme un seul dossier, que ces deux actions vident. Cela s’applique aussi si vous avez utilisé l’archive ZIP portable. Exportez d’abord l’identité de chaque compte local et, si vous le souhaitez, une sauvegarde des paramètres. Conservez ces exports en dehors de ce dossier.
 
-Pour mettre White Noise à jour sous Windows, utilisez son outil de mise à jour intégré, décrit dans [Mettre White Noise à jour](/docs/get-started/install/linux#keep-white-noise-up-to-date). Relancer Setup ne fait pas une mise à jour.
+Pour mettre White Noise à jour sous Windows, utilisez son outil de mise à jour intégré, décrit dans [Mettre White Noise à jour](/docs/get-started/install/linux#keep-white-noise-up-to-date). Relancer Setup ne met pas l’application à jour.
 
 ## Exporter une identité locale
 
@@ -50,7 +50,7 @@ Pour mettre White Noise à jour sous Windows, utilisez son outil de mise à jour
 5. Choisissez **Export key**.
 6. Utilisez **Save file** ou **Copy** pour conserver la clé chiffrée obtenue, puis fermez la boîte de dialogue avec **Done**.
 
-Vérifiez que la destination choisie a enregistré la valeur complète. Répétez l’opération pour chaque compte local ; exporter le compte actif ne sauvegarde pas les autres.
+Vérifiez que la valeur complète a bien été enregistrée à l’emplacement choisi. Répétez l’opération pour chaque compte local ; exporter le compte actif ne sauvegarde pas les autres.
 
 Sous **Security actions**, **Reveal secret key (nsec)** propose **Reveal**, puis **Confirm reveal**, et enfin **Show/Hide** et **Copy**. Utilisez cette procédure uniquement si vous avez besoin de la clé secrète brute et collez-la directement dans un gestionnaire de mots de passe de confiance. Évitez les captures d’écran, les messages et les convertisseurs de clés en ligne.
 
@@ -84,7 +84,7 @@ Conservez l’ordinateur d’origine et la sauvegarde de l’identité jusqu’�
 3. Choisissez un mot de passe de sauvegarde, saisissez-le une seconde fois, puis choisissez **Create backup**.
 4. Terminez la boîte de dialogue d’enregistrement. Le nom de fichier par défaut est `whitenoise-backup.wnbk`.
 
-L’application indique **Backup created.** une fois le fichier écrit et met à jour **Last backup**. Un enregistrement annulé n’est pas une sauvegarde enregistrée. Conservez ce mot de passe : ni le mot de passe du coffre ni celui d’une clé d’identité n’ouvrira le fichier, sauf si vous avez délibérément utilisé la même valeur.
+L’application indique **Backup created.** une fois le fichier écrit et met à jour **Last backup**. Si vous annulez l’enregistrement, le fichier de sauvegarde n’est pas créé. Conservez ce mot de passe : ni le mot de passe du coffre ni celui d’une clé d’identité n’ouvrira le fichier, sauf si vous avez délibérément utilisé la même valeur.
 
 ## Importer une sauvegarde des réglages
 
@@ -110,6 +110,6 @@ Dans votre profil, **Sign out** conserve les clés et les discussions de ce comp
 
 L’effacement affiche **Sign out and wipe your profile?**. Choisissez **Sign out and wipe** pour confirmer, ou utilisez **Sign out** si vous souhaitez conserver les discussions du compte sur cet appareil.
 
-> **Avant d’effacer un coffre :** effacer le coffre depuis l’écran de mot de passe réinitialise les données sans récupérer le mot de passe. L’effacement supprime tous les comptes du coffre sur cet ordinateur ainsi que leurs accès, les envois en attente, les médias mis en cache et les autocollants et GIF enregistrés. Une sauvegarde `.wnbk` ne les remplace pas. Les autres appareils, les profils publics et l’appartenance aux groupes restent inchangés.
+> **Avant d’effacer un coffre :** effacer le coffre depuis l’écran de saisie du mot de passe supprime les données locales. Cette réinitialisation ne récupère pas le mot de passe. L’effacement supprime tous les comptes du coffre sur cet ordinateur ainsi que leurs accès, les envois en attente, les médias mis en cache et les autocollants et GIF enregistrés. Une sauvegarde `.wnbk` ne les remplace pas. Les autres appareils, les profils publics et l’appartenance aux groupes restent inchangés.
 
 Si vous oubliez le mot de passe, **Forgot password?** présente les options disponibles. **Review local data deletion** indique ce que l’effacement supprimera. **Keep vault** laisse le coffre en place et **Delete vault** le supprime. N’effacez pas le coffre pour résoudre un problème de mot de passe incorrect. Préservez les données existantes de l’application et vérifiez vos sauvegardes séparées de l’identité ou du signataire avant toute réinitialisation. Consultez [Problèmes d’accès](/docs/troubleshooting/access) pour décrire le problème.

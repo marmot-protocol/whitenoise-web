@@ -10,7 +10,7 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 
 Ouvrez **Settings > Privacy & storage** et repérez **Share usage and diagnostics** sous **Usage reporting**.
 
-Lorsqu’il est activé, il partage des mesures de performance agrégées et des diagnostics de relais. L’avis détaille les données transmises :
+Lorsque le partage est activé, l’application envoie des mesures de performance agrégées et des données de diagnostic sur les relais. L’avis détaille les données transmises :
 
 - Un identifiant d’installation aléatoire utilisé jusqu’à ce que vous désactiviez le partage.
 - Des détails sur l’application et l’appareil, dont la version de l’application et des informations sur le système d’exploitation.
@@ -36,11 +36,11 @@ Le client configure aussi un collecteur de journaux d’audit à l’adresse `ht
 
 ## Supprimer un journal
 
-> **Avant de supprimer :** La suppression retire définitivement le fichier local sélectionné. Conservez-le si l’assistance en a besoin. La suppression du fichier local ne retire aucune copie déjà partagée ailleurs.
+> **Avant de supprimer :** la suppression retire définitivement le fichier local sélectionné. Conservez-le si l’assistance en a besoin. La suppression du fichier local ne retire aucune copie déjà partagée ailleurs.
 
 1. Dans **Audit log files**, choisissez **Delete** à côté du fichier.
 2. Vérifiez de nouveau le nom du fichier, puis choisissez **Confirm delete**.
-3. Lisez l’état qui en résulte. Si le fichier était en cours d’enregistrement, White Noise démarre un nouveau fichier et l’enregistrement continue.
+3. Lisez le message d’état. Si le fichier était en cours d’enregistrement, White Noise démarre un nouveau fichier et l’enregistrement continue.
 
 Désactivez aussi **Audit logs** si vous voulez que l’enregistrement s’arrête. La liste des fichiers peut ensuite être actualisée sans réactiver l’enregistrement.
 

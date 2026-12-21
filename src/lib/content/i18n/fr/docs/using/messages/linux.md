@@ -10,7 +10,7 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 
 Pour une nouvelle conversation, voir [Envoyer un message](/docs/get-started/first-message/linux). Pour les pièces jointes et l’enregistrement, voir [Photos, fichiers et messages vocaux](/docs/using/media/linux).
 
-Si un problème de connexion met un message en attente, il affiche **Will retry automatically** et White Noise l’envoie une fois la connexion rétablie. Un message en attente ou en cours d’envoi n’est pas encore confirmé comme livré. Si un message affiche **Failed**, choisissez **Retry**. Lorsqu’elle est disponible pour un message en attente, l’option **Delete for me** annule son envoi.
+Si un problème de connexion met un message en attente, il affiche **Will retry automatically** et White Noise l’envoie une fois la connexion rétablie. Un message en attente ou en cours d’envoi n’est pas encore confirmé comme livré. Si un message affiche **Failed**, choisissez **Retry**. Lorsqu’elle est disponible pour un message en attente, l’option **Delete for me** le supprime de la file d’envoi.
 
 <figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Zone de rédaction avec le brouillon fictif Les écureuils ont emprunté l’ordre du jour de la réunion, un bouton de pièce jointe et un bouton de microphone." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Brouillon fictif dans la zone de rédaction d’une version antérieure. Le trombone ajoute des pièces jointes et le microphone lance l’enregistrement. Aucun message n’a été envoyé. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
@@ -50,7 +50,7 @@ Pour la conversation ouverte, cliquez sur **Search** (Rechercher) dans son en-t�
 Pour rechercher dans plusieurs conversations :
 
 1. Appuyez sur Ctrl+K pour ouvrir **Search all chats**.
-2. Saisissez du texte de message littéral. Il s’agit d’une recherche de texte, pas d’une recherche par expression régulière.
+2. Saisissez le texte à rechercher tel qu’il apparaît dans le message. Les expressions régulières ne sont pas prises en charge.
 3. Vous pouvez filtrer par discussion, type de pièce jointe ou expéditeur. Vous pouvez saisir le nom d’un expéditeur ou une clé publique hexadécimale, ou utiliser **Known senders**.
 4. Pour limiter la recherche par date, remplissez **Start day** et **End day (inclusive)** en utilisant votre **Date format** ou le format `YYYY-MM-DD`. Les jours suivent le fuseau horaire de votre ordinateur.
 5. Cliquez sur un résultat pour ouvrir la conversation à ce message. Utilisez **More results** pour une autre page de résultats.
@@ -68,13 +68,13 @@ Fermer la recherche conserve sa requête et ses résultats pour le compte actuel
 3. Sous **Export chat**, choisissez **HTML** ou **Markdown**. Vous pouvez aussi faire un clic droit sur la ligne de la liste des discussions et choisir **Export as HTML** ou **Export as Markdown**.
 4. Attendez la préparation, puis choisissez une destination dans la boîte de dialogue d’enregistrement.
 
-Un export depuis la conversation ouverte couvre l’historique chargé. Un export depuis la liste des discussions couvre la page de messages la plus récente. Aucun ne comprend nécessairement l’historique complet. Les messages masqués et ceux des personnes bloquées sont omis. L’export HTML prépare les images intégrées en arrière-plan et affiche sa progression. Une note signale toute image qui n’a pas pu être récupérée. Quitter la discussion ou changer de compte efface tout export en cours.
+Un export depuis la conversation ouverte couvre l’historique chargé. Un export depuis la liste des discussions couvre la page de messages la plus récente. Aucun ne comprend nécessairement l’historique complet. Les messages masqués et ceux des personnes bloquées sont omis. L’export HTML prépare les images intégrées en arrière-plan et affiche sa progression. Une note signale toute image qui n’a pas pu être récupérée. Si vous changez de discussion ou de compte, l’export en cours est annulé.
 
 Le fichier exporté sert à lire la conversation. Il ne permet pas de restaurer les clés du compte ni l’état de chiffrement des groupes. Voir [Sauvegarder et récupérer votre compte](/docs/using/recovery/linux) pour les commandes de récupération distinctes et leurs limites.
 
 ## Supprimer un message
 
-> La suppression ne peut pas retirer les captures d’écran, les exports, les messages transférés ni les copies conservées par un autre client. Ne la présentez pas comme une promesse que toutes les copies ont disparu.
+> La suppression ne peut pas retirer les captures d’écran, les exports, les messages transférés ni les copies conservées par un autre client. D’autres copies peuvent subsister.
 
 Faites un clic droit sur un message et choisissez **Delete for me** (Supprimer pour moi) pour le masquer sur cet appareil tout en le laissant pour tous les autres. Sur vos propres messages, **Delete for everyone** (Supprimer pour tout le monde) est aussi disponible. Vérifiez la confirmation avant de supprimer ; la suppression pour tout le monde ne peut pas être annulée avec cette commande.
 
