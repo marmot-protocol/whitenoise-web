@@ -29,7 +29,7 @@ Un messaggio può contenere fino a 8.000 caratteri. Uno più lungo non viene inv
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Campo di composizione del messaggio con la bozza: Gli scoiattoli hanno mangiato l'ordine del giorno della riunione." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Scrivi in Messaggio, poi tocca Invia. La bozza è un dato di prova inventato. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
-Se l'avvio della chat non riesce, controlla la connessione e tocca **Riprova**. Se White Noise mostra **Chat creata** con **Apri chat**, la chat è già stata creata e deve ancora comparire nel tuo elenco: attendi un momento e tocca **Apri chat**. Se un tuo messaggio non va a buon fine, White Noise mostra **Invio non riuscito**. Controlla la connessione, poi scegli **Riprova** sul messaggio, oppure **Elimina messaggio non riuscito** per rimuoverlo dalla chat. Alcuni invii non riusciti offrono solo **Elimina**. Consulta [Problemi di consegna](/docs/troubleshooting/delivery).
+Se l'avvio della chat non riesce, controlla la connessione e tocca **Riprova**. Se White Noise mostra **Chat creata** con **Apri chat**, la chat è già stata creata e deve ancora comparire nel tuo elenco: attendi un momento e tocca **Apri chat**. Se un tuo messaggio non va a buon fine, White Noise mostra **Invio non riuscito**. Controlla la connessione, poi scegli **Riprova** sul messaggio, oppure **Elimina messaggio non riuscito** per rimuoverlo dalla chat. Alcuni messaggi non inviati si possono solo eliminare. Consulta [Problemi di consegna](/docs/troubleshooting/delivery).
 
 ## Lascia che altri ti scrivano
 

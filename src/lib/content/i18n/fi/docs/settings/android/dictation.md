@@ -8,13 +8,13 @@ Sanelun käyttö edellyttää, että asennat ensin puhepalvelun.
 2. Kun se on asennettu, avaa se ja noudata sen käyttöönotto-ohjeita, mukaan lukien mahdollinen mallin lataus.
 3. Palaa sitten White Noiseen, avaa **Asetukset > Ääni ja kieli > Sanelu** ja valitse palvelu kohdasta **Puheentunnistuspalvelu**.
 
-Luettelossa näkyvät palvelut riippuvat siitä, mitä laitteelle on asennettu. Jos mitään ei löydy, sovellus pyytää asentamaan ja ottamaan käyttöön palvelun sekä viimeistelemään sen käyttöönoton. Näppäimistössä voi olla myös oma puhesyöttötoiminto.
+Näkyvät palvelut riippuvat siitä, mitä laitteellesi on asennettu. Jos palvelua ei löydy, sovellus pyytää asentamaan ja ottamaan käyttöön jonkin palvelun ja viimeistelemään sen käyttöönoton. Jos Offline Speech to Text on asennettu mutta ei valmis, sovellus näyttää viestin **Avaa Offline Speech to Text kerran viimeistelläksesi asetukset ja yritä sitten uudelleen.** Myös näppäimistö voi tarjota oman puhekirjoituksen.
 
 ## Sanele viesti
 
 Offline Speech to Textin kanssa ääni käsitellään tällä laitteella. Laitteesi puhepalvelu voi lähettää ääntä palveluntarjoajalleen, joten tarkista käyttämäsi palvelu, ennen kuin sanelet yksityistä tekstiä.
 
-Napauta keskustelussa **Sanele tekstiä**. Puheesi muuttuu tekstiksi, jonka voit tarkistaa ennen kuin valitset **Liitä** tai **Lähetä**. Keskusteluun ei lähetetä äänitettä. Jos haluat lähettää ääntä, pidä sen sijaan äänen hallintapainiketta painettuna, kuten kerrotaan oppaassa [Ääniviestit](/docs/using/media/android#voice-messages).
+Napauta keskustelun viestikentässä **Sanele tekstiä**. Jos toimintoa ei näy työkalurivillä, avaa **Lisää liite**. Sovellus muuntaa puheen tekstiksi, jonka voit tarkistaa ja sitten valita **Liitä** tai **Lähetä**. Äänitettä ei lähetetä. Kun edellisen osan muuntaminen on vielä kesken, **Sanele seuraava osa** aloittaa uuden tallennuksen heti, ja aiempi teksti sijoittuu uuden edelle. Jos haluat lähettää ääntä, pidä äänipainiketta painettuna [Ääniviestit](/docs/using/media/android#voice-messages)-ohjeen mukaan.
 
 ## Sanelun hallintalaitteet
 

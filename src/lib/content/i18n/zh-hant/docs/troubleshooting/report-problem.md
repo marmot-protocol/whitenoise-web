@@ -6,7 +6,7 @@
 
 ## 回報管道
 
-在 Android 上，開啟 **設定 > 說明與支援 > 與支援團隊聊天**，此選項會在有使用中的個人檔案時出現。在 iOS 上，開啟 **設定 > 與支援人員聊天**。兩者都會在 White Noise 內開啟說明。如果是可重現的錯誤，請選擇受影響的專案：
+在 Android 上，有個人檔案正在使用時，請開啟**設定 > 說明與支援 > 聯絡 White Noise 團隊**。在 iOS 上，請開啟**設定 > 與支援人員聊天**。兩種方式都會在 White Noise 內開啟說明。如果能重現錯誤，請選擇受影響的項目：
 
 - [Android 問題](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 問題](https://github.com/marmot-protocol/whitenoise-ios/issues)

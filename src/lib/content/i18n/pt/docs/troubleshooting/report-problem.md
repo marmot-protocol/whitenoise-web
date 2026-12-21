@@ -6,7 +6,7 @@ Um bom relato descreve o que aconteceu, onde aconteceu e o que você esperava. I
 
 ## Onde informar
 
-No Android, abra **Configurações > Ajuda e suporte > Conversar com o suporte**, que aparece enquanto um perfil está ativo. No iOS, abra **Configurações > Conversar com o suporte**. Qualquer um dos dois abre a ajuda dentro do White Noise. Para um bug reproduzível, escolha o projeto afetado:
+No Android, abra **Configurações** > **Ajuda e suporte** > **Fale com a equipe do White Noise**. Essa opção aparece enquanto há um perfil ativo. No iOS, abra **Configurações > Conversar com o suporte**. Ambas as opções abrem a ajuda dentro do White Noise. Se você consegue reproduzir o erro, escolha o projeto afetado.
 
 - [Issues do Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issues do iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)

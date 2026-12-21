@@ -79,6 +79,8 @@ const requiredTasks = [
     "using/privacy/android",
     "using/privacy/ios",
     "using/privacy/linux",
+    "using/devices/android",
+    "using/agents/android",
     "troubleshooting/access",
     "troubleshooting/invitations",
     "troubleshooting/delivery",

@@ -12,30 +12,30 @@ White Noise exports identity backups as NIP-49 `ncryptsec1` strings protected by
 
 ## Invitation keys
 
-Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On both platforms, **Developer Tools > Key Packages** has **Publish New Key Package**. On iOS, turn on **Developer Tools** first. On Android, it is under **Settings** > **Help & support** > **Developer Tools** > **Key Packages**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. See Groups for [Android](/docs/using/groups/android) or [iOS](/docs/using/groups/ios).
+Invitation keys, also called key packages, are published to your relays so others can add you to groups. You need at least one published to receive new group invitations. On iOS, turn on **Developer Tools** first, then open **Developer Tools > Key Packages** and tap **Publish New Key Package**. On Android, open **Settings** > **Help & support** > **Developer tools** > **Key packages** and use **Publish new key package**; **Republish** publishes the current key package again without replacing it, and **Delete key package** publishes a deletion event and clears that package from the local cache. Android lists key packages under **This device** and **Other key packages**, each marked **Published** or **Not published** and **Quantum-Safe** or **Classical**. When this device has a published quantum-safe key package, the profile row at the top of Android **Settings** shows **Quantum-safe ready**. See Groups for [Android](/docs/using/groups/android) or [iOS](/docs/using/groups/ios).
 
 ## Android: profile keys
 
-Open **Settings** > **Account** > **Profile Keys**. The header shows whether the profile uses **Local signing** or an **External signer**. It also shows whether the account session is running, along with the connection status.
+Open **Settings** > **Account** > **Profile keys**. The header shows whether the profile uses **Local signing** or an **External signer**. It also shows whether the account session is running, along with the connection status.
 
 - **Public key**: **Copy public key** copies your public key.
-- **Private key** (local signing only): **Show private key** reveals the key without copying it, and **Copy Private Key** copies it. White Noise clears that copy from the clipboard after about 60 seconds unless you copy something else first, and Android may run the clear late.
-- If you signed in with Amber, Amber holds the private key, so manage backups in Amber.
+- **Private key** (local signing only): **Show private key** reveals the key without copying it, and **Copy private key** copies it. Accessing or exporting the private key asks for your device screen lock or biometric confirmation when one is set. White Noise clears that copy from the clipboard after about 60 seconds unless you copy something else first, and Android may run the clear late.
+- If you signed in with Amber or a remote signer, that signer holds the private key, so manage backups there.
 
 ### Export the private key
 
-1. Under **Export** on the **Profile Keys** screen, tap **Export Encrypted Private Key**.
+1. Under **Export** on the **Profile keys** screen, tap **Export encrypted private key**.
 2. Enter a long, unique password twice. The app shows its strength, and you need this password to open the encrypted file.
 3. Tap **Export** to save a file, or **View backup** to copy or export it. The preview hides after 30 seconds or when you leave the screen.
 
-**Export Private Key** opens **Keep Your Private Key Safe**, where you share or save the raw key as an unprotected plain-text file. It exposes the key to whichever app you choose. An encrypted backup or a trusted password manager is safer. If the export expires, return to Profile Keys and start again; no key data was written. See [Back up and recover your account](/docs/using/recovery/android).
+**Export private key** opens **Keep your private key safe**, where you share or save the raw key as an unprotected plain-text file. It exposes the key to whichever app you choose. An encrypted backup or a trusted password manager is safer. If the export expires, return to Profile keys and start again; no key data was written. See [Back up and recover your account](/docs/using/recovery/android).
 
 ### Sign out
 
-**Sign Out** is at the bottom of **Settings** and under **Account session** in Profile Keys.
+**Sign out** is at the bottom of **Settings** and under **Account session** in Profile keys.
 
 
-- **Stays on this device:** Your groups and message history are kept, and so are your drafts. The profile stays available on this device, so you can sign back in from the account picker.
+- **Stays on this device:** Your groups, message history and text drafts are kept. Unsent voice messages are deleted. The profile stays available on this device, so you can sign back in from the account picker.
 - **What changes:** Notifications for this account stop and temporary app data is cleared.
 - **Remove invitation keys from relays**: On by default. Tries to remove them so you don't receive new group invitations while you are signed out. Turn it off to leave them published.
 
@@ -45,11 +45,13 @@ If the app says some invitation keys may still be on relays, you are signed out 
 
 > **Warning:** This permanently deletes this account's messages and group encryption data and removes its sign-in key from this device. Its published invitation keys are removed from relays as well. You can sign in again with the same key, but past groups, messages and media are gone from this device. Back up your private key first.
 
-1. Under **Account session** in **Profile Keys**, tap **Sign Out & Wipe** once your private key is safely backed up.
+1. Under **Account session** in **Profile keys**, tap **Sign out & wipe** once your private key is safely backed up.
 2. Type WIPE in the confirmation field, then tap **Wipe**.
 3. The app leaves your groups and removes your invitation keys. It then wipes local data and reports how many groups were left and how many keys were removed.
 
 If the result is **Local data wipe incomplete**, some data may remain on the device.
+
+To remove every profile and all White Noise data from an Android device at once, use [Erase all app data](/docs/settings/android#erase-all-app-data).
 
 ## iOS: profile keys
 
@@ -65,7 +67,7 @@ Under **Back Up Your Private Key**:
 Both actions are at the bottom of the main Settings screen and apply to the active profile.
 
 - **Sign Out** opens a sheet. With **Wipe Local Data** off, this profile and its local data stay on this device, and its **Sign In** button on the welcome screen's **Ready to sign in** list still requires its private key. **Sign In with Another Account** uses a different key. With **Wipe Local Data** on, this profile's chats, media and secret key are erased from this device and you leave your groups; type the profile name, then tap **Sign Out and Delete Data**.
-- **Delete Profile** is the iOS counterpart of Android's Sign Out & Wipe. It signs you out and permanently removes this profile's chats, media, drafts, secret key and local settings from this device. You leave your groups, and your other profiles are unaffected. Type the profile name exactly to confirm. If it fails, the screen says Couldn't wipe profile.
+- **Delete Profile** is the iOS counterpart of Android's Sign out & wipe. It signs you out and permanently removes this profile's chats, media, drafts, secret key and local settings from this device. You leave your groups, and your other profiles are unaffected. Type the profile name exactly to confirm. If it fails, the screen says Couldn't wipe profile.
 
 Leaving chats can take up to a minute, so keep White Noise open until it finishes. If **Cleanup Details** appears, some cleanup didn't finish and the screen lists what was removed and what may remain.
 

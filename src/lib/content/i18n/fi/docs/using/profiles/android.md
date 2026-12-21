@@ -17,7 +17,7 @@ Odotettu tulos: **Tallennetaan profiilia…** näkyy, kun White Noise julkaisee 
 ## Lisää kuva tai kansikuva
 
 1. Napauta **Lisää kuva** tai **Lisää bannerikuva**. Jos sinulla on jo sellainen, napauta **Vaihda kuva** tai **Vaihda bannerikuva**.
-2. Valitse **Valitse kuvia** tai **Valitse tiedostoja** käyttääksesi laitteesi kuvaa tai valitse **Etsi kuva verkosta**. Kuvalinkkien on oltava julkisia HTTPS-URL-osoitteita.
+2. Käytä laitteellasi olevaa kuvaa valitsemalla **Valitse kuvista** tai **Valitse tiedostoista**, tai valitse **Etsi kuva verkosta**. Kuvalinkkien on oltava julkisia HTTPS-osoitteita.
 3. Jos haluat poistaa kuvan profiilistasi, valitse **Poista kuva** tai **Poista bannerikuva**.
 
 **Lähetetään…** pysyy näytöllä, kunnes kuva on tallennettu.
@@ -34,7 +34,7 @@ White Noise näyttää **Määritä profiilisi**, kunnes lisäät nimen. Sen jä
 
 <figure><a href="/docs/android/share-qr.svg"><img src="/docs/android/share-qr.svg" alt="Jaa ja yhdistä -näkymä, jossa Jaa profiilin URL, Jaa profiilikortti ja Tallenna galleriaan ovat esimerkkiprofiilin QR-koodin ja Skannaa QR-koodi -painikkeen yläpuolella." loading="lazy" width="360" height="780" /></a><figcaption class="type-small">Jaa ja yhdistä näyttää profiilisi QR-koodin. Sen jakovalikosta voi jakaa profiililinkin tai kortin tai tallentaa kortin galleriaan. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-Avaa **Jaa ja yhdistä** napauttamalla profiilirivisi **Asetukset**-näkymän yläreunassa:
+Avaa **Jaa ja yhdistä** napauttamalla omaa profiiliriviäsi näkymän **Asetukset** yläosassa.
 
 - Näytä **Profiilin QR-koodi**, jotta toinen henkilö voi skannata sen.
 - Napauta lyhennettyä julkista avaintasi kopioidaksesi sen tai napauta **Kopioi julkinen avain**. White Noise näyttää tekstin **Kopioitu**.
@@ -42,15 +42,17 @@ Avaa **Jaa ja yhdistä** napauttamalla profiilirivisi **Asetukset**-näkymän yl
 - Napauta **Tallenna galleriaan** tallentaaksesi kortin kuvan. Odotettu tulos: **Tallennettu galleriaan**.
 - Napauta **Skannaa QR-koodi** skannataksesi toisen henkilön profiilikoodin.
 
+Voit näyttää koodin poistumatta keskustelusta ottamalla **Näytä QR-koodi kääntämällä** käyttöön kohdassa **Asetukset** > **Keskustelut** > **Pyyhkäisytoiminnot**. Pidä puhelinta pystyasennossa White Noisen ollessa auki ja kallista sen yläreunaa poispäin itsestäsi, kunnes näyttö osoittaa toista henkilöä kohti. Pidä puhelinta hetki siinä asennossa. Palaa sitten keskusteluun paluutoiminnolla.
+
 ## Vaihda profiilia tai lisää profiileja
 
-Napauta **Asetukset**-näkymässä **Lisää profiili**, jos tällä laitteella on yksi profiili, tai **Vaihda profiilia**, jos niitä on useampi. **Vaihda profiilia** antaa valita toisen kirjautuneen profiilin tai lisätä uuden. Profiilin lisääminen tarjoaa samat vaihtoehdot kuin tervetulonäkymä: **Kirjaudu sisään** yksityisellä avaimella tai Amberilla tai **Rekisteröidy** uutta identiteettiä varten. Katso kunkin vaiheen ohjeet sivulta [Asenna White Noise ja ota se käyttöön](/docs/get-started/install/android).
+Napauta kohdassa **Asetukset** **Lisää profiili**, jos laitteella on yksi profiili, tai **Vaihda profiilia**, jos profiileja on useita. Kohdassa **Vaihda profiilia** voit valita toisen kirjautuneen profiilin tai lisätä uuden. Kun lisäät profiilin, napauta **Kirjaudu sisään**, jos käytät yksityistä avainta, Amberia tai etäallekirjoittajaa. Jos haluat luoda uuden identiteetin, napauta **Rekisteröidy**. Katso [Asenna White Noise ja ota se käyttöön](/docs/get-started/install/android).
 
 <figure><a href="/docs/android/add-profile.svg"><img src="/docs/android/add-profile.svg" alt="Lisää profiili -vaihtoehdot kirjautumiseen tai uuden identiteetin luomiseen." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Toisen profiilin lisääminen tarjoaa samat Kirjaudu sisään- ja Rekisteröidy-vaihtoehdot. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Jos identiteetin luominen tai Amber-kirjautuminen epäonnistuu, aloita vaihe alusta. Kun Amber pyytää hyväksyntää, hyväksy pyyntö, jotta kirjautuminen voi valmistua.
 
-**Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja kohdassa **Asetukset** > **Tili** > **Profiilin avaimet**. Uloskirjautuminen säilyttää ryhmäsi, historiasi ja luonnoksesi tällä laitteella. Avaimista, uloskirjautumisesta ja siitä, mitä **Kirjaudu ulos ja tyhjennä** poistaa, kerrotaan sivuilla [Palauta ja varmuuskopioi avaimesi](/docs/using/recovery/android) ja [Identiteettiasetukset](/docs/settings/identity).
+**Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja kohdassa **Asetukset** > **Tili** > **Profiilin avaimet**. Uloskirjautuminen säilyttää ryhmäsi, historiasi ja tekstiluonnoksesi tällä laitteella; lähettämättömät ääniviestit poistetaan. Avaimista, uloskirjautumisesta ja siitä, mitä **Kirjaudu ulos ja tyhjennä** poistaa, kerrotaan sivuilla [Palauta ja varmuuskopioi avaimesi](/docs/using/recovery/android) ja [Identiteettiasetukset](/docs/settings/identity).
 
 ## Korjaa yleisiä ongelmia
 

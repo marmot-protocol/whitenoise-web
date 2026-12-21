@@ -18,7 +18,7 @@ Se la persona non conosce ancora White Noise, tocca **Invita un amico** e condiv
 2. Per un messaggio lungo, tocca **Espandi il campo del messaggio** o trascina il campo per ridimensionarlo, e tocca **Comprimi il campo del messaggio** per rimpicciolirlo di nuovo.
 3. Nei gruppi, menziona qualcuno scegliendolo dal selettore delle menzioni, dove ogni voce mostra **Menziona** *nome*.
 
-Per aggiungere qualcosa di diverso dal testo, tocca **Aggiungi allegato**. Il menu offre **Fotocamera**, **Foto e video**, **File**, **Posizione**, **Contatto**, **Contatto del dispositivo** e **Crea sondaggio**. Per i contenuti multimediali, vedi [Contenuti multimediali e download](/docs/using/media/android). Gli elementi di posizione e contatto condividono quei dettagli con tutti i membri della chat, quindi controllali prima di inviare. **Posizione** invia una sola volta il punto indicato sulla mappa, come link a una mappa. Il segnaposto parte dalla tua posizione attuale e puoi spostarlo prima di inviare. Dopo, la condivisione si interrompe.
+Per aggiungere qualcosa di diverso dal testo, tocca **Aggiungi allegato**. Il menu offre **Fotocamera**, **Foto e video**, **File**, **Cerca GIF**, **Nota vocale**, **Detta testo**, **Posizione**, **Contatto**, **Contatto del dispositivo** e **Crea sondaggio**. Per i contenuti multimediali, vedi [Contenuti multimediali e download](/docs/using/media/android). Gli elementi di posizione e contatto condividono quei dettagli con tutti i membri della chat, quindi controllali prima di inviare. **Posizione** invia una sola volta il punto indicato sulla mappa, come link a una mappa. Il segnaposto parte dalla tua posizione attuale e puoi spostarlo prima di inviare. Dopo, la condivisione si interrompe.
 
 **Detta testo** trasforma la tua voce in testo che puoi rivedere e poi **Incolla** o **Invia**. Nella chat arriva solo il testo, e il servizio vocale che scegli gestisce l'audio. Per inviare audio, tieni invece premuto il controllo vocale, come descritto in Contenuti multimediali e download. Vedi [Detta testo](/docs/settings/android/dictation) per la configurazione dei provider e le opzioni di dettatura.
 
@@ -78,9 +78,9 @@ La prima volta che traduci, White Noise ti avvisa che Offline Translator può sc
 2. Attendi mentre compare **Traduzione sul dispositivo…**, e la traduzione sostituisce poi il testo originale.
 3. Tocca di nuovo **Traduci** per tornare all'originale.
 
-Se Offline Translator manca, il messaggio ti dice di installarlo. Usa **Installa da Zapstore** o **Installa da GitHub**. Per la lingua di destinazione, **Traduci automaticamente i messaggi** e le scelte per singola chat **Usa impostazione globale**, **Attivo** e **Disattivato**, vedi [Traduci i messaggi](/docs/settings/android/translation) nella guida alle Impostazioni.
+Se Offline Translator manca, il messaggio ti dice di installarlo; apri **Impostazioni > Voce e lingua > Traduci** e tocca **Installa Offline Translator**. Per la lingua di destinazione, **Traduci automaticamente i messaggi** e le scelte per singola chat **Predefinito**, **Attivato** e **Disattivato** in **Impostazioni chat**, vedi [Traduci i messaggi](/docs/settings/android/translation) nella guida alle Impostazioni.
 
-Per tradurre ciò che scrivi, aggiungi la scorciatoia **Traduci** al campo messaggio. Una riga **Verrà inviato** mostra la traduzione mentre viene preparata, e il segnaposto dice "La traduzione appare qui". Non viene inviato nulla finché la traduzione non è pronta, e **Invia** consegna la traduzione. La traduzione è disattivata mentre detti. Se l'app non riesce a rilevare la lingua, scrivi un po' di più.
+Per tradurre ciò che scrivi, aggiungi la scorciatoia **Traduci** al campo messaggio. Una riga **Verrà inviato** mostra la traduzione mentre viene preparata, e il segnaposto dice "La traduzione appare qui". Non viene inviato nulla finché la traduzione non è pronta, e **Invia** consegna la traduzione. Se detti mentre **Traduci** è attivo, il testo dettato viene tradotto al termine della dettatura. Se l'app non riesce a rilevare la lingua, scrivi un po' di più.
 
 ## Creare un sondaggio e votare
 
@@ -92,7 +92,7 @@ Per tradurre ciò che scrivi, aggiungi la scorciatoia **Traduci** al campo messa
 4. Sotto **Il sondaggio termina**, scegli **Nessuna scadenza**, un'opzione predefinita o **Tempo personalizzato**. Un tempo personalizzato può andare da 1 secondo a 30 giorni.
 5. Tocca **Pubblica sondaggio**.
 
-Tocca un'opzione nel sondaggio per inviare subito il tuo voto. In un sondaggio a **Scelta singola**, toccare un'altra opzione sostituisce la scelta precedente. In un sondaggio a **Scelta multipla**, toccare un'opzione la seleziona o la deseleziona, ma non puoi rimuovere la tua ultima scelta rimasta. Tocca **Vedi i voti** per vedere chi ha scelto ciascuna opzione. Un sondaggio chiuso non accetta più voti.
+Tocca un’opzione nel sondaggio per inviare subito il tuo voto. In un sondaggio a **Scelta singola**, se tocchi un’altra opzione, sostituisci la scelta precedente. In un sondaggio a **Scelta multipla**, tocca le opzioni per selezionarle o deselezionarle. In entrambi i tipi di sondaggio, tocca **Ritira il voto** per annullare tutte le tue scelte. Tocca **Vedi i voti** per vedere chi ha scelto ogni opzione. Dopo la chiusura, il sondaggio non accetta più voti.
 
 ## Agire su un messaggio
 
@@ -115,7 +115,7 @@ Tocca e tieni premuti alcuni pulsanti e righe, come le scorciatoie del campo mes
 
 ### Messaggi lunghi
 
-I messaggi lunghi mostrano **Leggi tutto**. Toccalo per mostrare l'intero messaggio nella chat. Per accorciarlo di nuovo, tocca e tieni premuto il messaggio e tocca **Mostra meno**. Nei dettagli della chat, l'interruttore **Comprimi i messaggi lunghi** ("Mostra un’anteprima dei messaggi lunghi in questa chat.") controlla questo comportamento per singola chat. È attivo per impostazione predefinita.
+I messaggi lunghi mostrano **Leggi tutto**. Toccalo per mostrare l'intero messaggio nella chat. Per accorciarlo di nuovo, tocca e tieni premuto il messaggio e tocca **Mostra meno**. Nei dettagli della chat, **Impostazioni chat > Comprimi i messaggi lunghi** ("Mostra un’anteprima dei messaggi lunghi in questa chat.") controlla questo comportamento per singola chat e segue le **Impostazioni predefinite delle chat** del tuo profilo e l’impostazione del dispositivo (attiva per impostazione predefinita).
 
 ### Link Nostr
 
@@ -128,6 +128,8 @@ Se una scheda mostra **Evento non trovato**, **Impossibile verificare questo eve
 ### Reagire a un messaggio
 
 Tocca e tieni premuto un messaggio, poi tocca una reazione. Per altre, tocca **Apri selettore emoji** e usa **Cerca emoji**. **Configura reazioni** cambia le tue reazioni rapide: tocca un'emoji per sostituirla, oppure usa **Aggiungi una reazione**. Per vedere chi ha reagito, apri **Reazioni**, filtra con **Tutti** e tocca **Tocca per rimuovere** accanto alla tua reazione.
+
+In **Configura reazioni**, scegli una delle reazioni rapide in **Reazione al doppio tocco**. Tocca due volte il testo del messaggio di un’altra persona per inviare la reazione. Scegli **Disattivato** per disattivare la scorciatoia.
 
 ### Modificare un messaggio
 
@@ -163,7 +165,7 @@ L'app cerca sia nei messaggi meno recenti sia in quelli già caricati. Mentre lo
 
 ### Cercare in tutte le chat
 
-Nell'elenco delle chat, tocca il campo di ricerca (**Cerca chat**). Usa **Filtri** per restringere i risultati e **Cancella tutto** per reimpostarli. I gruppi di filtri sono **Conversazioni**, **Mittenti**, **Data**, **Contenuto**, **Cartelle** e **Tipo di chat** (**Chat dirette** o **Gruppi**).
+Nell’elenco delle chat, tocca il campo di ricerca (**Cerca chat**). Per dettare la ricerca, tocca il microfono mentre il campo è vuoto. Usa **Filtri** per restringere i risultati e **Cancella tutto** per azzerare i filtri. I gruppi di filtri sono **Conversazioni**, **Mittenti**, **Data**, **Contenuto**, **Cartelle** e **Tipo di chat** (**Chat dirette** o **Gruppi**).
 
 - **Data**: **Ultimi 7 giorni**, **Ultimi 30 giorni** o **Intervallo personalizzato…**. La data di fine deve essere uguale o successiva a quella di inizio.
 - **Contenuto**: **Testo**, **Link**, **Immagini e video**, **Voce e audio**, **File e documenti** o **Qualsiasi allegato**.

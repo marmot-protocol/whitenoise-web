@@ -16,7 +16,7 @@ Aynı ekranda **Bir arkadaşını davet et** ve **Ajanınla konuş** satırları
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Yeni mesaj ekranında Ad veya npub alanı, Yeni grup, QR koduyla bağlan, Bir arkadaşını davet et ve Ajanınla konuş satırlarının üstünde çerçeve içine alınmış." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Ad veya npub alanında arama yapın ya da bir grup başlatın, QR koduyla bağlanın, bir arkadaşınızı davet edin veya ajanınızla konuşun. Büyütmek için görsele dokunun.</figcaption></figure>
 
-White Noise bir adresi doğrulanmamış olarak işaretlerse, kişiye mesaj yazmadan önce **Yeniden dene**'ye dokunun veya adresi kişiyle birlikte doğrulayın. Ağ araması başarısız olursa ya da eksik görünürse bağlantınızı kontrol edip **Yeniden dene**'ye dokunun; npub'u doğrudan yapıştırmak da işe yarar.
+White Noise bir adresi doğrulanmamış olarak işaretlerse, kişiye mesaj yazmadan önce **Tekrar dene**'ye dokunun veya adresi kişiyle birlikte doğrulayın. Ağ araması başarısız olursa ya da eksik görünürse bağlantınızı kontrol edip **Tekrar dene**'ye dokunun; npub'u doğrudan yapıştırmak da işe yarar.
 
 ## İlk mesajınızı gönderin
 
@@ -29,11 +29,11 @@ Bir mesaj en fazla 8.000 karakter içerebilir. Daha uzun bir mesaj gönderilmez 
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Taslak içeren mesaj yazma alanı: Sincaplar toplantı gündemini yedi." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">“Mesaj” alanına yazın, ardından “Mesaj gönder” düğmesine dokunun. Taslak kurgusal test verisidir. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Sohbeti başlatma başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun. White Noise **Sohbet oluşturuldu** ve **Sohbeti aç** gösteriyorsa sohbet oluşturulmuş ancak henüz sohbet listenizde görünmemiştir. Biraz bekleyin ve **Sohbeti aç**’a dokunun. Bir mesajınız gönderilemezse White Noise **Mesaj gönderilemedi. Lütfen tekrar deneyin.** uyarısını gösterir. Bağlantınızı kontrol edin, ardından mesajda **Yeniden dene**'yi seçin ya da sohbetinizden kaldırmak için **Başarısız mesajı sil**'i seçin. Bazı başarısız gönderimlerde yalnızca **Sil** seçeneği sunulur. [Teslim sorunları](/docs/troubleshooting/delivery) sayfasına bakın.
+Sohbeti başlatma başarısız olursa bağlantınızı kontrol edin ve **Tekrar dene**'ye dokunun. White Noise **Sohbet oluşturuldu** ve **Sohbeti aç** gösteriyorsa sohbet oluşturulmuş ancak henüz sohbet listenizde görünmemiştir. Biraz bekleyin ve **Sohbeti aç**’a dokunun. Bir mesajınız gönderilemezse White Noise **Mesaj gönderilemedi. Lütfen tekrar deneyin.** uyarısını gösterir. Bağlantınızı kontrol edin, ardından mesajda **Tekrar dene**'yi seçin ya da sohbetinizden kaldırmak için **Başarısız mesajı sil**'i seçin. Gönderilemeyen bazı mesajları yalnızca silebilirsiniz. [Teslim sorunları](/docs/troubleshooting/delivery) sayfasına bakın.
 
 ## Başkalarının size mesaj atmasını sağlayın
 
-**Ayarlar**'da, QR kodunuzu göstermek veya npub'unuzu başkaları için kopyalamak üzere profil kartınıza (**Paylaş ve Bağlan**) dokunun.
+**Ayarlar**'da, QR kodunuzu göstermek veya npub'unuzu başkaları için kopyalamak üzere profil kartınıza (**Paylaş ve bağlan**) dokunun.
 
 ## Yeni birini davet edin
 
@@ -41,4 +41,4 @@ Cihazınızın paylaşım seçeneklerini, White Noise'u indirmek için bir bağl
 
 ## Daveti kabul edin veya reddedin
 
-Biri sizinle bir sohbet ya da grup başlattığında, sohbet listenizde bir davet olarak görünür. Davete girin ve katılmak için **Kabul et**'e, geri çevirmek için **Reddet**'e dokunun. Davet hâlâ denetleniyorsa bitmesini bekleyin; denetim başarısız olursa **Yeniden dene**'ye dokunun. Daha fazla yardım için [Davet sorunları](/docs/troubleshooting/invitations) sayfasına bakın.
+Biri sizinle bir sohbet ya da grup başlattığında, sohbet listenizde bir davet olarak görünür. Davete girin ve katılmak için **Kabul et**'e, geri çevirmek için **Reddet**'e dokunun. Davet hâlâ denetleniyorsa bitmesini bekleyin; denetim başarısız olursa **Tekrar dene**'ye dokunun. Daha fazla yardım için [Davet sorunları](/docs/troubleshooting/invitations) sayfasına bakın.

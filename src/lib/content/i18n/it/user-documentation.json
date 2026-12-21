@@ -91,6 +91,14 @@
         "title": "Esegui il backup e recupera il tuo account",
         "description": "Esegui il backup della tua chiave privata, esci o cancella un account da questo dispositivo Android."
     },
+    "using/devices/android": {
+        "title": "Dispositivi collegati",
+        "description": "Collega un altro dispositivo al tuo account White Noise su Android, controllane la sincronizzazione e rimuovilo."
+    },
+    "using/agents/android": {
+        "title": "Chatta con gli agenti IA",
+        "description": "Segui, guida, approva e interrompi il lavoro di un agente IA in una chat di White Noise su Android."
+    },
     "using/recovery/ios": {
         "title": "Esegui il backup e recupera il tuo account",
         "description": "Esporta la tua chiave privata, accedi con essa, esci o elimina un profilo su iPhone."

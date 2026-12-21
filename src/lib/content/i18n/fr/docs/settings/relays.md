@@ -29,11 +29,17 @@ Ouvrez le relais et touchez **Supprimer le relais**, puis confirmez. Ce profil c
 
 ### Listes de relais
 
-L’état affiche Publiée, Manquante ou Statut indisponible. **Actualiser le statut** vérifie de nouveau l’état. **Publier les listes manquantes** publie les listes manquantes pour que l’on puisse trouver où vous joindre. Si la publication échoue, vos réglages de relais sont conservés.
+L’état affiché est « Publiée », « Manquante » ou « État indisponible ». **Actualiser les listes publiées** vérifie de nouveau l’état. **Publier les listes manquantes** publie les listes manquantes pour que les autres sachent où vous joindre. En cas d’échec de la publication, vos réglages de relais sont conservés.
 
 Un relais marqué **Action requise** a été importé avec une adresse qui n’est pas une adresse wss:// sécurisée, ou qui ne peut pas être utilisée. Ses affectations de rôles ont été conservées lors de l’importation. Ajoutez un relais sécurisé pour le remplacer ou supprimez le relais importé.
 
 Un relais .onion importé est marqué **Nécessite Tor**. White Noise ne se connecte pas via Tor et ignore donc ce relais. Si vous modifiez les listes ici, elles sont republiées sans ce relais.
+
+### Remise des invitations
+
+**Remise des invitations** vérifie les relais de votre liste **Où je reçois**. **Vérifier les relais de réception** demande à chaque relais vos invitations, comme le ferait la personne qui vous en envoie une. Cette action ne change rien. Chaque relais affiche ensuite **Boîte vérifiée**, **Boîte non vérifiée** ou **A refusé votre boîte**.
+
+Si des invitations risquent de ne pas vous parvenir, un avertissement s’affiche, par exemple **Un seul relais de réception** ou **Certains relais de réception ont refusé votre boîte**. **Ajouter un relais de réception de secours**, **Ajouter un relais de réception** et **Retirer de la liste de réception** vous permettent de corriger votre liste de réception. Rien n’est publié avant que vous confirmiez. Si un relais retiré de la liste de réception figure aussi sous **Où je publie**, il y reste.
 
 ### Rétablir les valeurs par défaut
 
@@ -41,7 +47,7 @@ Un relais .onion importé est marqué **Nécessite Tor**. White Noise ne se conn
 
 ### Contacter l’assistance
 
-**Discuter avec l'assistance** (sous **Paramètres > Aide et assistance**) nécessite un relais de réception publié sur le profil. Si l’écran d’assistance indique **Les relais du profil nécessitent votre attention**, touchez **Ouvrir les relais**.
+**Discutez avec l’équipe de White Noise** (dans **Paramètres > Aide et assistance**) nécessite un relais de réception publié sur le profil. Si l’écran d’assistance affiche **Les relais du profil nécessitent votre attention**, touchez **Ouvrir les relais**.
 
 ## iOS
 

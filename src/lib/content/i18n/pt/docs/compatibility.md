@@ -19,8 +19,9 @@ Requer iOS 18 ou mais recente. Baixe na App Store; veja [Download](/download).
 
 Requer Android 11 ou mais recente. Baixe na Zapstore (recomendado), no Google Play ou no GitHub; veja [Download](/download).
 
-- Versão: `android-v2026.11.17`, compilação 27, código-fonte `045fd9be34aa05de3347a9337622c6a671a8a703`.
-- Evidências: revisão do código-fonte da versão. Capturas em inglês feitas em um dispositivo com a compilação de prévia do CI do [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), código-fonte `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37, dados de teste sintéticos, navegadas em um dispositivo. Essa compilação é anterior à versão em quatro mudanças de carregamento de mídia e de imagens, atalhos no cabeçalho do chat, o leitor de PDF e HTML e uma correção na página de Membros. Nenhuma delas altera as telas mostradas.
+- Última versão pública: `android-v2026.11.17`.
+- Código-fonte revisado: versão 2026.12.18, compilação 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`. Os controles documentados a partir do código-fonte revisado podem ser mais recentes do que a última versão pública até a publicação da versão 2026.12.18.
+- Evidência: revisão do código-fonte. As capturas em inglês foram feitas ao percorrer o app em um dispositivo com a compilação de prévia da CI do [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), código-fonte `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37 e dados de teste sintéticos. Essa compilação é anterior à versão 2026.11.17. Algumas telas mudaram desde então. Quando uma captura difere do app, o texto do guia segue o código-fonte revisado.
 - Verificações pendentes: testes completos de entrega.
 
 As capturas de tela do Android em outros idiomas foram feitas com a compilação de prévia do CI do [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) e dados de teste sintéticos.
@@ -45,10 +46,10 @@ O guia de configuração atual no site lista Mac e Linux. O suporte ao Windows �
 
 - As instruções de iOS e Android usam os códigos-fonte revisados acima. As capturas de tela do iOS abrangem duas compilações locais identificadas separadamente. Se um controle for diferente, compare a versão do seu app com a versão de referência dessa plataforma e atualize o app quando houver uma versão mais nova.
 - As instruções do Linux usam o código-fonte revisado acima, que pode incluir controles mais novos que a versão pública. O app do Linux usa um cofre criptografado por senha e tem seu próprio procedimento de backup; as instruções de recuperação do celular não se aplicam a esse cofre.
-- As capturas de tela de dispositivos usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo delas. As ilustrações adicionais do app usam as renderizações de referência da interface registradas no projeto Android, no código-fonte revisado. Elas ilustram os controles sem afirmar que esses recursos foram executados em um dispositivo.
+- As capturas de um dispositivo usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo desse teste. As demais ilustrações usam imagens de referência da interface registradas no repositório do projeto Android na versão 2026.11.17. Elas mostram os controles sem afirmar que os recursos foram usados em um dispositivo.
 - Os guias foram verificados com essas fontes e continuam sem teste de ponta a ponta em cada versão.
 - Versões diferentes do app e clientes diferentes continuam sem teste em conjunto como um todo.
-- Os dispositivos vinculados ainda estão em desenvolvimento. Uma segunda instalação não sincroniza seu histórico.
+- No Android, vincule seus dispositivos para usar a mesma conta em todos eles; em conversas compatíveis, os dispositivos podem entrar e compartilhar mensagens anteriores (veja [Dispositivos vinculados](/docs/using/devices/android)). A sincronização entre vários dispositivos em outras plataformas depende da versão de referência de cada plataforma.
 - Os conectores de agentes rodam no seu computador Mac ou Linux, separados do app de celular.
 
 Para o código-fonte do MDK fixado, a toolchain do Rust e o resultado do teste focado, veja [Início rápido da compilação](/docs/build/quickstart).

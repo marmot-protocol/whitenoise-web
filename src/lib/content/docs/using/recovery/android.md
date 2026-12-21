@@ -6,6 +6,8 @@ Your private key is how you sign in to this profile again, and only you hold it.
 
 A private key backup restores your identity: your profile and the ability to sign in as yourself. Message history and group encryption (MLS) state live on the device where they were created and stay out of the backup. If you move to a new phone with only your key, your identity moves with you and your conversations remain on the old device. To rejoin groups from a new device, ask members to invite you again.
 
+If your old phone is still signed in, link the new phone instead. Sign in on the new phone, choose **Link this device** and confirm the emoji on the old phone. Your devices then add the new phone to the chats this account is already in. See [Linked devices](/docs/using/devices/android). With [History backups](/docs/settings/android#history-backups) turned on, you can also restore earlier messages in chats the new phone has joined, using separate recovery words.
+
 ## Encrypted backup import
 
 White Noise exports identity backups as NIP-49 `ncryptsec1` strings protected by your passphrase. The current sign-in screens require a decrypted private key, shown as `nsec` in these guides. Before you delete an identity or its app data, keep the existing profile signed in on its device and keep the `ncryptsec1` backup and its passphrase available. Ask the runtime or app maintainers for a trusted method to decrypt NIP-49 locally, and confirm it produces your `nsec` before removing anything. Keep the key and passphrase on devices you trust; avoid online converters and web uploads.
@@ -14,8 +16,12 @@ White Noise exports identity backups as NIP-49 `ncryptsec1` strings protected by
 
 <figure><a href="/docs/android/backup-dialog.svg"><img src="/docs/android/backup-dialog.svg" alt="Encrypted Private Key dialog with empty password and confirmation fields." loading="lazy" width="360" height="416" /></a><figcaption class="type-small">Use a long, unique password and confirm it before exporting your encrypted private key. Select the image to enlarge.</figcaption></figure>
 
-1. Go to **Settings** > **Account** > **Profile Keys**.
-2. Under **Export**, tap **Export Encrypted Private Key**.
+Every private-key action on **Profile keys**, including showing, copying and both exports, first asks for your screen lock or biometrics under **Authenticate to access your private key**. If your phone has no screen lock, the app shows **Set a screen lock in Android settings first.**
+
+If you created this profile with **Sign up** on this phone, the chat list shows **Save your private key** once you have a conversation. **Save key** opens **Profile keys**. **Not now** hides the reminder for good, and it also stops once you copy or export the key.
+
+1. Go to **Settings** > **Account** > **Profile keys**.
+2. Under **Export**, tap **Export encrypted private key**.
 3. Enter a **Password** and repeat it in **Confirm password**. Choose a long, unique password; the **Strength** meter rates it from **Too short** to **Strong passphrase**. You need this password to open the file.
 4. Tap **Export** to save the backup to a file you choose, or tap **View backup** to see it first.
 5. Finish the save in the file location you picked.
@@ -28,23 +34,23 @@ Expected result: an encrypted backup file in the location you chose. Your backup
 
 Anyone who has your private key controls your profile, and it can’t be recovered or reset. Use the encrypted backup, or keep the raw key only in a trusted password manager.
 
-- **Show private key** reveals the key on this screen. It doesn’t copy or share it.
-- **Copy Private Key** copies it to the clipboard, marked as sensitive. White Noise clears it after about 60 seconds, even if you leave the screen. The clear is skipped if you copy something else in the meantime. Android may run it a little late, so paste the key right away and don’t rely on the timer.
-- **Export Private Key** opens **Keep Your Private Key Safe**. Choose **Share** to send the plain-text key to an app you pick, or **Export Private Key** to save it as a plain-text file with no password. Sharing exposes the key to the app you choose.
+- **Show private key** reveals the key on this screen. It doesn’t copy or share it. The key hides again after 30 seconds or when you leave the screen.
+- **Copy private key** copies it to the clipboard, marked as sensitive. White Noise clears it after about 60 seconds, even if you leave the screen. The clear is skipped if you copy something else in the meantime. Android may run it a little late, so paste the key right away and don’t rely on the timer.
+- **Export private key** opens **Keep your private key safe**. Choose **Share** to send the plain-text key to an app you pick, or **Export private key** to save it as a plain-text file with no password. Sharing exposes the key to the app you choose.
 
 You can use the same private key to sign in to other Nostr apps as the same identity, with the same public key. Give it only to apps you trust to hold it, or keep it in a signer app like Amber, which signs for other apps without handing them the key.
 
-If Profile Keys shows **Signed in with Amber**, Amber holds this profile’s private key. Manage backups in Amber.
+If **Profile keys** shows **Signed in with Amber**, Amber holds this profile’s private key. Manage backups in Amber. If it shows **Signed in with a remote signer**, your signer holds the key and approves each action, so back up the key there.
 
 ### If an export stops
 
-- **Export expired**: return to Profile Keys and start again. No key data was written.
-- **Couldn’t Save File**: choose another location and try again.
+- **Export expired**: return to **Profile keys** and start again. No key data was written.
+- **Couldn’t save file**: choose another location and try again.
 - **Couldn’t open sharing**: choose another app or save the key to a file instead.
 
 ## Sign out
 
-Back up your private key first if you haven’t. On **Settings**, or on Profile Keys under **Account session**, tap **Sign Out**. Sign-out keeps this account’s local data on the device, including groups, message history and drafts, along with the saved sign-in. Notifications for this account stop and temporary data is cleared while you’re signed out. Sign back in from the account picker to return.
+Back up your private key first if you haven’t. On **Settings**, or on **Profile keys** under **Account session**, tap **Sign out**. Sign-out keeps this account’s local data on the device, including groups, message history and text drafts, along with the saved sign-in. Notifications for this account stop and temporary data is cleared while you’re signed out. Unsent voice messages are deleted. Sign back in from the account picker to return.
 
 The sign-out sheet has a **Remove invitation keys from relays** switch, which starts on. While it is on, signing out removes your published invitation keys from relays, so nobody can invite you to new groups until you sign in again. Turn it off to leave them published.
 
@@ -52,14 +58,16 @@ A notice that some invitation keys may still be on relays means sign-out finishe
 
 ## Sign out and wipe
 
-> **Warning:** **Sign Out & Wipe** permanently deletes this account’s messages and group encryption data, removes its sign-in key from this device, and removes its published invitation keys from relays. You can sign in again later with the same key. Past groups, messages, and media are gone from this device for good, and rejoining groups requires new invitations.
+> **Warning:** **Sign out & wipe** permanently deletes this account’s messages and group encryption data, removes its sign-in key from this device, and removes its published invitation keys from relays. You can sign in again later with the same key. Past groups, messages, and media are gone from this device for good, and rejoining groups requires new invitations.
 
 1. Back up your private key first, and confirm the backup is saved.
-2. Under **Account session**, tap **Sign Out & Wipe** and review **What gets destroyed**.
-3. Tap **Sign Out & Wipe** to continue.
+2. Under **Account session**, tap **Sign out & wipe** and review **What gets destroyed**.
+3. Tap **Sign out & wipe** to continue.
 4. Type WIPE in **Confirmation**, then tap **Wipe**.
 
-Expected result: progress moves from leaving groups and removing invitation keys through to wiping local data, ending at **Account wiped from this device**.
+Expected result: progress moves from leaving groups and removing invitation keys through to wiping local data, ending at **Account wiped from this device**. This can take up to a minute, so keep White Noise open until it finishes.
+
+If something didn’t finish, the app shows **Wipe finished with** and the number of issues instead. The list can also say that some chats were left for your other devices to finish, or that your other devices couldn’t be asked to finish signing this one out. In that case they may still list this device until you remove it from one of them.
 
 If the outcome shows **Local data wipe incomplete** or **Couldn’t wipe account**, read the outcome list and write down what it reports before you tap **Close**. Use a recovery action only if the app explicitly offers one. Then contact support with those details. Leave reinstalling, clearing app storage, or starting the wipe again until support advises it, since repeating destructive steps can make the remaining state harder to sort out.
 
