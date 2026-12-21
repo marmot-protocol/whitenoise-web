@@ -726,7 +726,19 @@
         "docs/using/recovery/linux.md": "bc23a8def8a57c5f7ee0476e4bbea8981e3ee5bf7db2727a5d7c94d6851bfcb7",
         "marmot.md": "7c3f5fd5a9890f1c66d0d09c8049b725db797eab6ed749d7c7afa6a63dfcb76c",
         "privacy-policy.md": "0b1557682e6597ba3ccddf1067708b1dc28ca50057401bdb18780ed22d1c0a25",
-        "terms-of-service.md": "e4797ab9d0396a6898ab27fba2dce6128e44838b0beedf9460df1a5cce847def"
+        "terms-of-service.md": "e4797ab9d0396a6898ab27fba2dce6128e44838b0beedf9460df1a5cce847def",
+        "docs/get-started/first-message/macos.md": "2906bf6a58dd6f600ab9ecafccc895fbf0272eb381f24f8101d67f2aed73ab6b",
+        "docs/get-started/install/macos.md": "709590f0ec839d8fe756b5c3f4d987934915b0bca4c1678e2f5287ca03e924c3",
+        "docs/settings/macos.md": "7609304ad29564a7094acdb04ad9c22d5b405d843443d025430d1739348592e9",
+        "docs/settings/macos/diagnostics.md": "84c1cb1effdb491ee6a96240db5751143a0908d7af9fa65b1750bf93ecfc2b77",
+        "docs/using/contacts/macos.md": "1292a2a4df15eb2e04df77ed62f46042cc7adcea831347879d8f8f72ada84c64",
+        "docs/using/groups/macos.md": "780b7646b13d7a8fba784883226519e9f335fefeb65353438b38f19921f32a28",
+        "docs/using/media/macos.md": "bc32ad658e4ec614f81b882c7967820813bc0fb2acdec1ac84e941929c5cc206",
+        "docs/using/messages/macos.md": "5c7d16fa97491175925314e3eeb42c4980ab20fda32e797767c5a92015112612",
+        "docs/using/notifications/macos.md": "c4d0835403f0b142c9a89d5d9c93db98f73465c565be2a7739461938b1b7fc3a",
+        "docs/using/privacy/macos.md": "e049b150aee432a1999bf59edaa03f7096beb13c06fb5997712c0cacaf45e4d3",
+        "docs/using/profiles/macos.md": "dd95ddc0bfba7fa91026f39b05cc83a8a94483c7135d693425742ec4720a4126",
+        "docs/using/recovery/macos.md": "feead58d1e367761408ae44ff8372add0fe2a65a6404d9f92910bc4b3666d2f3"
     },
     "zh-hant": {
         "messages/blog.json": "168a95c4bdf8196af292d43545796beba92f07229713e401b3c005429be447a0",
@@ -803,6 +815,18 @@
         "docs/using/recovery/linux.md": "bc23a8def8a57c5f7ee0476e4bbea8981e3ee5bf7db2727a5d7c94d6851bfcb7",
         "marmot.md": "7c3f5fd5a9890f1c66d0d09c8049b725db797eab6ed749d7c7afa6a63dfcb76c",
         "privacy-policy.md": "0b1557682e6597ba3ccddf1067708b1dc28ca50057401bdb18780ed22d1c0a25",
-        "terms-of-service.md": "e4797ab9d0396a6898ab27fba2dce6128e44838b0beedf9460df1a5cce847def"
+        "terms-of-service.md": "e4797ab9d0396a6898ab27fba2dce6128e44838b0beedf9460df1a5cce847def",
+        "docs/get-started/first-message/macos.md": "2906bf6a58dd6f600ab9ecafccc895fbf0272eb381f24f8101d67f2aed73ab6b",
+        "docs/get-started/install/macos.md": "709590f0ec839d8fe756b5c3f4d987934915b0bca4c1678e2f5287ca03e924c3",
+        "docs/settings/macos.md": "7609304ad29564a7094acdb04ad9c22d5b405d843443d025430d1739348592e9",
+        "docs/settings/macos/diagnostics.md": "84c1cb1effdb491ee6a96240db5751143a0908d7af9fa65b1750bf93ecfc2b77",
+        "docs/using/contacts/macos.md": "1292a2a4df15eb2e04df77ed62f46042cc7adcea831347879d8f8f72ada84c64",
+        "docs/using/groups/macos.md": "780b7646b13d7a8fba784883226519e9f335fefeb65353438b38f19921f32a28",
+        "docs/using/media/macos.md": "bc32ad658e4ec614f81b882c7967820813bc0fb2acdec1ac84e941929c5cc206",
+        "docs/using/messages/macos.md": "5c7d16fa97491175925314e3eeb42c4980ab20fda32e797767c5a92015112612",
+        "docs/using/notifications/macos.md": "c4d0835403f0b142c9a89d5d9c93db98f73465c565be2a7739461938b1b7fc3a",
+        "docs/using/privacy/macos.md": "e049b150aee432a1999bf59edaa03f7096beb13c06fb5997712c0cacaf45e4d3",
+        "docs/using/profiles/macos.md": "dd95ddc0bfba7fa91026f39b05cc83a8a94483c7135d693425742ec4720a4126",
+        "docs/using/recovery/macos.md": "feead58d1e367761408ae44ff8372add0fe2a65a6404d9f92910bc4b3666d2f3"
     }
 }
