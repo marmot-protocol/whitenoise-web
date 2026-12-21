@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Lataa",
-        "description": "Lataa White Noise maksutta iPhonelle, Androidille, Macille (Apple Silicon) ja Linuxille. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
+        "description": "Lataa White Noise maksutta iPhonelle, Androidille, Macille (Apple Silicon), Linuxille ja Windowsille. Et tarvitse puhelinnumeroa tai sähköpostiosoitetta."
     },
     "schema": {
-        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle, Androidille, Macille ja Linuxille."
+        "description": "Lataa White Noise, yksityinen viestisovellus iPhonelle, Androidille, Macille, Linuxille ja Windowsille."
     },
     "intro": {
         "title": "Lataa White Noise",
@@ -26,6 +26,10 @@
         "linux": {
             "name": "Linux",
             "requires": "AppImage ja Flatpak x86-64:lle. Tarball-paketit x86-64:lle ja ARM64:lle."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Vaatii Windows 10+ -version (x86-64)."
         }
     },
     "stores": {

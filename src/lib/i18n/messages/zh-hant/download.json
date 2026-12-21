@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "下載",
-        "description": "免費下載適用於 iPhone、Android、Mac（Apple Silicon）和 Linux 的 White Noise。無需電話號碼或電子郵件地址。"
+        "description": "免費下載適用於 iPhone、Android、Mac（Apple Silicon）、Linux 和 Windows 的 White Noise。無需電話號碼或電子郵件地址。"
     },
     "schema": {
-        "description": "下載 White Noise 私密通訊軟體，適用於 iPhone、Android、Mac 和 Linux。"
+        "description": "下載 White Noise 私密通訊軟體，適用於 iPhone、Android、Mac、Linux 和 Windows。"
     },
     "intro": {
         "title": "下載 White Noise",
@@ -26,6 +26,10 @@
         "linux": {
             "name": "Linux",
             "requires": "x86-64 提供 AppImage 與 Flatpak；x86-64 與 ARM64 提供 tarball。"
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "需要 Windows 10+（x86-64）。"
         }
     },
     "stores": {

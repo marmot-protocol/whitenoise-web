@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "İndir",
-        "description": "White Noise’u iPhone, Android, Mac (Apple Silicon) ve Linux için ücretsiz indirin. Telefon numarası veya e-posta gerekmez."
+        "description": "White Noise’u iPhone, Android, Mac (Apple Silicon), Linux ve Windows için ücretsiz indirin. Telefon numarası veya e-posta gerekmez."
     },
     "schema": {
-        "description": "Gizliliğe odaklanan mesajlaşma uygulaması White Noise’u iPhone, Android, Mac ve Linux için indirin."
+        "description": "Gizliliğe odaklanan mesajlaşma uygulaması White Noise’u iPhone, Android, Mac, Linux ve Windows için indirin."
     },
     "intro": {
         "title": "White Noise’u indirin",
@@ -26,6 +26,10 @@
         "linux": {
             "name": "Linux",
             "requires": "x86-64 için AppImage ve Flatpak. x86-64 ve ARM64 için tarball paketleri."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Windows 10+ gerekir (x86-64)."
         }
     },
     "stores": {

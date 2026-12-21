@@ -12,7 +12,7 @@ import { canonicalUrl } from "#lib/seo.js";
 
 // Store names are product names and stay as written; GitHub Release and Download labels are messages.
 const options: {
-    key: "iphone" | "android" | "mac" | "linux";
+    key: "iphone" | "android" | "mac" | "linux" | "windows";
     setup?: string;
     downloads: {
         label?: string;
@@ -65,13 +65,22 @@ const options: {
             },
         ],
     },
+    {
+        key: "windows",
+        downloads: [
+            {
+                message: "stores.download",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe",
+            },
+        ],
+    },
 ];
 const schema = $derived({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
-    operatingSystem: ["iOS", "Android", "macOS", "Linux"],
+    operatingSystem: ["iOS", "Android", "macOS", "Linux", "Windows"],
     description: t("schema.description"),
     url: canonicalUrl(href("/download")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },

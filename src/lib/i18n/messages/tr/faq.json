@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Hangi cihazları kullanabilirim?",
-                    "answer": "White Noise; iPhone için App Store’da, Android’de (Zapstore’u öneriyoruz; Google Play ve GitHub üzerinden de indirilebilir), Apple Silicon Mac’lerde ve Linux için GitHub sürümlerinde kullanılabilir.",
+                    "answer": "White Noise; iPhone için App Store’da, Android’de (Zapstore’u öneriyoruz; Google Play ve GitHub üzerinden de indirilebilir), Apple Silicon Mac’lerde, Windows’ta ve Linux için GitHub sürümlerinde kullanılabilir.",
                     "link": "İndirme seçenekleri"
                 },
                 "startChat": {
