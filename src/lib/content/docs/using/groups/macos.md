@@ -13,7 +13,7 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos).
 
 If someone you chose isn't on White Noise yet, White Noise says they won't be added to this group and offers **Invite**. Invite them, then add them once they're set up.
 
-Expected result: the group opens and the people you chose receive an invitation.
+Expected result: the group opens and White Noise sends invitations to the people you chose.
 
 ## Open group info
 

@@ -40,7 +40,7 @@ If setup can't restore a profile's saved sign-in progress, White Noise offers **
 
 ## Link this Mac to another device
 
-Linking adds a device to your profile, so it joins the chats your other devices are in. Both devices need White Noise with device linking on, and both must be online. Open Settings, then **Devices**. Choose **Add Device…** to approve a request from your other device, or **Link This Mac…** if this Mac is the new device.
+Linking adds a device to your profile. When you approve the request, you can choose to give it access to your existing chats and their history. Both devices need White Noise with device linking on, and both must be online. Open Settings, then **Devices**. Choose **Add Device…** to approve a request from your other device, or **Link This Mac…** if this Mac is the new device.
 
 **When this Mac is the new device**
 

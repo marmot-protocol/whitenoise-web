@@ -44,7 +44,7 @@ To erase while signing out, turn on **Erase data from this Mac**, type the profi
 3. Read the list of what is removed.
 4. Type the profile name exactly as shown, then click **Delete Profile**.
 
-Expected result: the profile is removed from this Mac. Your other profiles are unaffected. If you later link this Mac to one of your other devices, the chats that device is in come back.
+Expected result: the profile is removed from this Mac. Your other profiles are unaffected.
 
 To remove every profile and all White Noise data at once, see **Erase App Data** in [Privacy and security settings](/docs/using/privacy/macos#erase-app-data).
 

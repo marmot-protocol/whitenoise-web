@@ -43,7 +43,7 @@ When notifications are allowed, the White Noise icon in the Dock shows your unre
 1. Confirm notifications are allowed for White Noise in System Settings.
 2. Check that **Local notifications** is on for the current profile.
 3. Check the chat isn't muted or archived.
-4. Keep White Noise running. Messages that were waiting arrive when you open it.
+4. Keep White Noise running. The app checks for messages when you open it.
 
 ## Related
 

@@ -1,14 +1,12 @@
 # Install and set up White Noise
 
-White Noise for macOS is a native Mac app. It needs a Mac with Apple silicon and macOS 15.6 or newer; there is no Intel version. After you open it, create a new profile or sign in with a Nostr identity you already have.
+White Noise for macOS runs on a Mac with Apple silicon and macOS 15.6 or newer. Create a new profile or sign in with a Nostr identity you already have.
 
 Text follows the [reviewed macOS source](/docs/compatibility#macos). The guides for this app have no screenshots yet.
 
 ## Get the app
 
-The Mac app has no public download yet: it has no Mac App Store listing and no download on GitHub Releases. Check [Download](/download) for the current state.
-
-Until a download is published, you can build the app yourself from the [White Noise for macOS source](https://github.com/marmot-protocol/whitenoise-mac). The repository README lists the steps. You need Xcode with the Swift 6 toolchain, and a network connection the first time you build.
+To use the Mac app, follow the [build instructions on GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). You need Xcode with the Swift 6 toolchain and a network connection for the first build. Check [Download](/download) for new distribution options.
 
 > **Before you build:** Running the project from Xcode builds a development app called **White Noise Dev**. It keeps its data apart from the regular White Noise app, so profiles and chats you create in one don't appear in the other. If you test sign-in with a real identity, back up its private key first.
 

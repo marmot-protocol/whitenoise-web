@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Download",
-        "description": "Get White Noise free for iPhone from the App Store, or for Android from Zapstore, Google Play or GitHub. No phone number or email required."
+        "description": "Get White Noise for iPhone or Android, or build the Mac app from source. No phone number or email required."
     },
     "schema": {
-        "description": "Download the White Noise private messenger for iPhone and Android."
+        "description": "Get White Noise for iPhone or Android, or build the Mac app from source."
     },
     "intro": {
         "title": "Download White Noise",
@@ -21,7 +21,7 @@
         },
         "mac": {
             "name": "Mac",
-            "requires": "Requires macOS 15.6 or newer on a Mac with Apple silicon. There is no download yet; build the app from its source code."
+            "requires": "Build from source on a Mac with Apple silicon and macOS 15.6 or newer."
         }
     },
     "stores": {

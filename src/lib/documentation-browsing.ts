@@ -4,10 +4,7 @@ export function guideFilters(url: { readonly searchParams: Pick<URLSearchParams,
     const selected = url.searchParams.get("platform");
     return {
         platform:
-            selected === "ios" ||
-            selected === "macos" ||
-            selected === "linux" ||
-            selected === "all"
+            selected === "ios" || selected === "macos" || selected === "linux" || selected === "all"
                 ? selected
                 : "android",
         query: url.searchParams.get("q") ?? "",

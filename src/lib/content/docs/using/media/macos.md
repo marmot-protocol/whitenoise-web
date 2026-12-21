@@ -18,10 +18,10 @@ You can attach up to 10 files to one message. If a file is too large, White Nois
 
 White Noise can download received media on its own, up to the **Automatic download size limit** in Data Usage. Media it hasn't downloaded shows **Download**; click it to fetch the file. If a download fails, click **Retry download**.
 
+**Before you open a file:** apps, scripts and installers can run programs or change settings on your Mac. For these, White Noise asks whether to open the file and offers **Open Anyway**. Open a file only if you trust the sender and expected it.
+
 - Click a photo to view it. Use **Previous image** and **Next image** to move through the conversation's photos, and **Save As…** to keep a copy.
 - Click a file to open it. When a download finishes, a notice offers **Show in Finder**.
-
-**Before you open a file:** files such as apps, scripts and installers can run programs or change settings on your Mac. For these, White Noise asks **Open** with the file name, explains the risk and offers **Open Anyway**. Open a file only if you trust the sender and expected it.
 
 To see everything shared in a chat, open its info with Control-Command-I and click **View Shared Media**. It has **Media** and **Files** tabs.
 
@@ -32,6 +32,8 @@ Click **Voice Message** beside the **Message** field to record. Click **Finish r
 On a received voice message, use **Playback speed** to listen faster. Click **Transcribe** to turn it into text on this Mac; the first time, you may need to click **Download Speech Model**. **Show Transcript** and **Hide Transcript** toggle the text.
 
 ## GIFs
+
+GIF search requires a GIPHY API key when you build the app. Follow the optional configuration step in the [Mac build instructions](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
 **Before you search:** your search and IP address are sent to GIPHY. Opening a received GIF also contacts GIPHY.
 
