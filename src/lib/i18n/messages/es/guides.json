@@ -33,7 +33,7 @@
             "ios": "La app nativa para iPhone, desarrollada en Swift.",
             "android": "La app nativa para Android, desarrollada en Kotlin.",
             "macos": "La app nativa para Mac, desarrollada en Swift.",
-            "linux": "La app nativa para Linux, desarrollada en Odin."
+            "linux": "La app de escritorio para Linux y Windows, desarrollada en Odin."
         }
     }
 }

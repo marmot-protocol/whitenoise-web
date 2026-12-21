@@ -1,10 +1,10 @@
 {
     "meta": {
         "title": "Download",
-        "description": "Get White Noise for iPhone, Android or Mac. No phone number or email required."
+        "description": "Get White Noise free for iPhone, Android, Mac, Windows and Linux. No phone number or email required."
     },
     "schema": {
-        "description": "Get White Noise for iPhone, Android or Mac."
+        "description": "Download the White Noise private messenger for iPhone, Android, Mac, Windows and Linux."
     },
     "intro": {
         "title": "Download White Noise",
@@ -22,6 +22,14 @@
         "mac": {
             "name": "Mac",
             "requires": "Requires macOS 15.6+ (Apple Silicon only)."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage, Flatpak and tarballs."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Requires Windows 10+ (x86-64)."
         }
     },
     "stores": {
@@ -44,6 +52,7 @@
         "iphone": "First chat on iPhone",
         "android": "First chat on Android",
         "mac": "First chat on Mac",
+        "desktop": "First chat on Windows or Linux",
         "faq": "See all questions"
     }
 }

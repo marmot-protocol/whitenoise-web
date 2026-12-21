@@ -8,7 +8,7 @@ Unter Android zeigen deine eigenen Nachrichten **Wird gesendet …**, **Gesendet
 
 ## Diagnose
 
-1. Prüfe den Status auf deinem Gerät. Eine Nachricht, die bei **Wird gesendet …** hängt, deutet meist auf ein Verbindungs- oder Relay-Problem hin, geh daher zuerst die Schritte unter [Verbindung](/docs/troubleshooting/connection) durch.
+1. Prüfe den Status auf deinem Gerät. Eine Nachricht, die bei **Wird gesendet …** hängt, deutet meist auf ein Verbindungs- oder Relay-Problem hin, geh daher zuerst die Schritte unter [Verbindung](/docs/troubleshooting/connection) durch. Wenn unter iOS **Keines der Relays dieses Chats kann verwendet werden, daher wurde nichts gesendet.** erscheint, öffne die Infos des Chats und prüfe **Relais**.
 2. Bei einer fehlgeschlagenen Nachricht steht **Fehlgeschlagene Nachricht verwerfen** zur Verfügung; damit entfernst du sie aus dem Chat. Frage sonst den Empfänger, ob sie angekommen ist, entweder in der Unterhaltung oder über einen anderen vertrauenswürdigen Kanal. Die Zustellung verzögert sich, solange ein Teilnehmer offline ist oder solange den Teilnehmern ein Relay fehlt, das alle erreichen können.
 3. Finde vor dem erneuten Senden heraus, ob das Original angekommen ist, denn Duplikate belasten eine Gruppe und können einen Agenten dazu bringen, eine Aktion zu wiederholen. Bewahre den genauen Text der Nachricht zusammen mit ihrer Fehlermeldung auf.
 4. Prüfe, ob der Empfänger noch Mitglied der Gruppe ist. Sobald eine Entfernung wirksam wird, kann das entfernte Mitglied neue Nachrichten nicht mehr entschlüsseln.

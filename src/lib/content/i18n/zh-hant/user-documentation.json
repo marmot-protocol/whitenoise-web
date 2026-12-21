@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS 設定",
-        "description": "找出 iPhone 上的 White Noise 設定，並了解它會改變什麼。"
+        "description": "在 iPhone 上找出 White Noise 設定、連結你的裝置，並瞭解每項設定的用途。"
     },
     "settings/android/diagnostics": {
         "title": "Android 診斷和本機記錄",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "安裝並設定 White Noise",
-        "description": "在 iPhone 上安裝 White Noise 並建立個人檔案。"
+        "description": "在 iPhone 上安裝 White Noise，建立個人檔案，並將 iPhone 連結到你的另一部裝置。"
     },
     "get-started/first-message/android": {
         "title": "傳送訊息",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "群組",
-        "description": "在 iPhone 上建立群組、管理成員和設定、離開或刪除群組，並復原停止同步的群組。"
+        "description": "在 iPhone 上建立群組、管理成員和設定、查看加密狀態、離開或刪除群組，以及復原停止同步的群組。"
     },
     "using/messages/android": {
         "title": "訊息",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "訊息",
-        "description": "在 iPhone 上傳送文字、聽寫訊息，並使用自訂表情符號、貼圖、語音訊息和投票。"
+        "description": "在 iPhone 上傳送文字、聽寫訊息、給予表情回應、分享個人檔案、與代理程式聊天，並使用自訂表情符號、貼圖、語音訊息和投票。"
     },
     "using/media/android": {
         "title": "媒體與下載",
@@ -101,7 +101,15 @@
     },
     "using/privacy/ios": {
         "title": "隱私與安全設定",
-        "description": "iPhone 上的應用程式切換器隱私、自動鎖定、封鎖、通知、連結預覽和清除應用程式資料。"
+        "description": "瞭解 iPhone 上的 App 切換器隱私、自動鎖定、封鎖、媒體和連結載入、封閉模式和清除 App 資料。"
+    },
+    "using/devices/android": {
+        "title": "已連結裝置",
+        "description": "在 Android 上將另一部裝置連結到 White Noise 帳號、查看同步狀態，以及移除裝置。"
+    },
+    "using/agents/android": {
+        "title": "與 AI 代理聊天",
+        "description": "在 Android 的 White Noise 聊天中查看和引導 AI 代理的工作，以及核准或停止工作。"
     },
     "troubleshooting/access": {
         "title": "帳號存取",
@@ -185,51 +193,51 @@
     },
     "using/profiles/linux": {
         "title": "你的個人檔案",
-        "description": "編輯和分享你的公開個人檔案、切換或新增 Linux 帳號，並區分登出與移除帳號。"
+        "description": "在 Windows 或 Linux 上編輯並分享公開的個人檔案、切換或新增帳號，以及瞭解登出和清除帳號的區別。"
     },
     "using/contacts/linux": {
         "title": "聯絡人",
-        "description": "在 Linux 上瀏覽和分享聯絡人、儲存本機暱稱、匯入或匯出 CSV 和 JSON，以及移除或封鎖他人。"
+        "description": "在 Windows 或 Linux 上查看並分享聯絡人，儲存私人暱稱、備註和照片，匯入或匯出 CSV 和 JSON 檔案，以及移除或封鎖聯絡人。"
     },
     "using/groups/linux": {
         "title": "群組",
-        "description": "在 Linux 上建立並加入群組、編輯群組詳細資料、邀請成員、管理管理員、設定限時訊息，並安全離開。"
+        "description": "在 Windows 或 Linux 上建立或加入群組、編輯群組詳情、邀請成員、管理管理員權限、設定閱後即焚訊息，以及安全地退出或刪除群組。"
     },
     "using/messages/linux": {
         "title": "訊息",
-        "description": "在 Linux 上傳送、回覆、編輯、轉寄訊息，搜尋本機歷史記錄、匯出可閱讀的對話記錄，以及刪除訊息。"
+        "description": "在 Windows 或 Linux 上傳送、回復、編輯和轉發訊息，搜尋本機歷史記錄，匯出可閱讀的聊天記錄，以及刪除訊息。"
     },
     "using/media/linux": {
         "title": "照片、檔案和語音訊息",
-        "description": "在 Linux 上傳送檔案和語音錄音、預覽並儲存附件、在本機轉寫音訊，以及控制連結預覽。"
+        "description": "在 Windows 或 Linux 上傳送檔案、錄音和位置，預覽和儲存附件，在本機將語音轉換為文字，以及控制連結預覽。"
     },
     "using/notifications/linux": {
         "title": "通知",
-        "description": "在 Linux 上設定桌面通知、通知預覽的隱私選項和提示音，將聊天靜音，並排查收不到通知的問題。"
+        "description": "在 Windows 或 Linux 上設定桌面通知，選擇預覽隱私選項和提示音，將聊天靜音，以及排查收不到通知的問題。"
     },
     "settings/linux": {
-        "title": "Linux 設定",
-        "description": "找出 Linux 的啟動、外觀、通知、網路、身分、儲存空間和隱私設定，以及各項備份控制的限制。"
+        "title": "Linux 和 Windows 設定",
+        "description": "查看 Windows 和 Linux 版 White Noise 桌面應用程式的各個設定頁面，包括帳號和裝置、連線和啟動。"
     },
     "settings/linux/diagnostics": {
-        "title": "Linux 診斷和本機記錄",
-        "description": "了解 Linux 如何分享診斷資料、獨立的稽核記錄功能、如何刪除檔案，以及現有保留資訊的限制。"
+        "title": "Linux 和 Windows 診斷與本機記錄",
+        "description": "瞭解 Windows 和 Linux 桌面應用程式的診斷共享、獨立的稽核記錄記錄、檔案刪除及目前所知的資料保留範圍。"
     },
     "get-started/install/linux": {
         "title": "安裝並設定 White Noise",
-        "description": "選擇 Linux 的 AppImage、Flatpak 或可攜式 tarball，建立裝置保管庫，並新增本機金鑰或遠端簽署工具帳號。"
+        "description": "在 Windows 或 Linux 上安裝和更新 White Noise，建立裝置保管庫，並新增新帳號或已有帳號。"
     },
     "get-started/first-message/linux": {
         "title": "傳送訊息",
-        "description": "檢查中繼與邀請金鑰是否就緒，接著在 Linux 上從聯絡人發起聊天或建立群組，傳送訊息並回應邀請。"
+        "description": "確認中繼站和邀請金鑰已就緒，在 Windows 或 Linux 上開始聊天或建立群組、傳送訊息並回應邀請。"
     },
     "using/recovery/linux": {
         "title": "備份與復原你的帳號",
-        "description": "將本機身分或遠端簽署工具與 Linux 設定分開備份，並了解密碼遺失、登出和移除可能造成哪些損失。"
+        "description": "在 Windows 或 Linux 上備份本機身分或遠端簽署工具，連結另一台裝置，以及瞭解解除安裝、忘記密碼、登出和清除會遺失哪些資料。"
     },
     "using/privacy/linux": {
         "title": "隱私控制",
-        "description": "使用 Linux 的保管庫鎖定、連結與地圖控制、通知預覽、聯絡人封鎖和代理設定，且不假設整個資料夾都已加密。"
+        "description": "在 Windows 或 Linux 上使用保管庫鎖、連結和位置控制項、通知預覽、聯絡人封鎖和代理設定，瞭解哪些檔案不在加密範圍內。"
     },
     "settings/macos": {
         "title": "macOS 設定",

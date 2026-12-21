@@ -6,12 +6,12 @@
 
 ## Куда сообщать
 
-На Android откройте **Настройки > Помощь и поддержка > Чат с поддержкой**; он появляется, пока профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В macOS откройте настройки, перейдите в раздел **Поддержка** и нажмите **Начать чат** или **Открыть чат**. Во всех трёх случаях помощь открывается внутри White Noise. Для воспроизводимой ошибки выберите затронутый проект:
+На Android откройте **Настройки > Помощь и поддержка > Написать команде White Noise**. Пункт появляется, когда профиль активен. На iOS откройте **Настройки > Чат с поддержкой**. В macOS откройте настройки, перейдите в раздел **Поддержка** и нажмите **Начать чат** или **Открыть чат**. В Windows и Linux откройте **Settings > Help & about > Reach out to support**. Любой из этих способов открывает помощь внутри White Noise. Для воспроизводимой ошибки выберите затронутый проект:
 
 - [Проблемы Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Проблемы iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
 - [Проблемы macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
-- [Проблемы Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Проблемы Windows и Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Проблемы коннектора агента](https://github.com/marmot-protocol/mdk/issues)
 - [Проблемы сайта](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -21,7 +21,7 @@
 
 ## Перед отправкой отчёта
 
-Об элементах управления журналами в Linux и их ограничениях по конфиденциальности см. [Диагностика Linux и локальные журналы](/docs/settings/linux/diagnostics). Для macOS см. [Диагностика macOS и локальные журналы](/docs/settings/macos/diagnostics).
+Об элементах управления журналами в Windows и Linux и их ограничениях по конфиденциальности см. [Диагностика и локальные журналы в Linux и Windows](/docs/settings/linux/diagnostics). Для macOS см. [Диагностика macOS и локальные журналы](/docs/settings/macos/diagnostics).
 
 1. Запишите свою платформу и устройство. Добавьте также версию White Noise; где она находится, объясняет раздел [Совместимость](/docs/compatibility#find-your-version).
 2. Запишите шаги, которые привели к проблеме, и время, когда она произошла. Скопируйте также точный текст ошибки, если она появлялась.

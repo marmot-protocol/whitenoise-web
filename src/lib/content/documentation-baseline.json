@@ -2,21 +2,21 @@
     "checkedAt": "2026-12-21",
     "android": {
         "minimumOS": "Android 11",
-        "channel": "GitHub Releases; screenshots use the separate CI preview channel",
+        "channel": "GitHub Releases; device captures use the separate CI preview channel",
         "releaseSource": "045fd9be34aa05de3347a9337622c6a671a8a703",
-        "evidence": "source-reviewed against the release; illustrations from the same source and a preview build",
+        "evidence": "source-reviewed against 2026.12.18 build 31; illustrations from the 2026.11.17 source and a preview build",
         "behaviorQualification": "Full end-to-end release validation pending",
-        "currentSource": "045fd9be34aa05de3347a9337622c6a671a8a703",
+        "currentSource": "a9e483251263dc3d31e32530527958b93eb4e98f",
         "releaseVersion": "2026.11.17",
         "captureSource": "045fd9be34aa05de3347a9337622c6a671a8a703"
     },
     "ios": {
-        "source": "c2ee45e980f71f175abba1948022163a9bc11cf1",
-        "version": "2026.11.16 (52)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "version": "2026.12.18 (61)",
         "minimumOS": "iOS 18",
-        "channel": "App Store version 2026.11.16, released 2026-11-18; store build number not published, reviewed source includes build 52",
-        "evidence": "source-reviewed; selected controls navigated in a local simulator build",
-        "screenshots": "Selected local simulator captures, including custom emoji, stickers and dictation controls; live speech, delivery and recovery unverified",
+        "channel": "App Store version 2026.11.16 on 2026-12-20; reviewed source is the 2026.12.18 (61) Production TestFlight build on master, not yet on the App Store",
+        "evidence": "source-reviewed; selected 2026.12.18 (61) screens navigated in a local simulator build",
+        "screenshots": "Local simulator captures spanning 2026.12.18 (61), 2026.11.16 (52) and 2026.11.10 (48); live speech, delivery, linking and recovery unverified",
         "behaviorQualification": "Physical-device and release validation pending",
         "captureBuilds": [
             {
@@ -26,10 +26,14 @@
             {
                 "source": "c2ee45e980f71f175abba1948022163a9bc11cf1",
                 "version": "2026.11.16 (52)"
+            },
+            {
+                "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+                "version": "2026.12.18 (61)"
             }
         ],
         "captureEvidence": "Debug-Production on iPhone 17, iOS 27.2 Simulator; not App Store or physical-device qualification",
-        "capturedAt": "2026-11-17"
+        "capturedAt": "2026-12-21"
     },
     "macos": {
         "source": "8b8a10744f2c1e4993c4151e5f4efcf75f2d984c",
@@ -44,14 +48,16 @@
         "behaviorQualification": "Full end-to-end delivery across separate devices, notifications, device-linking and recovery validation pending"
     },
     "linux": {
-        "source": "7d961e3526b534bd7283e5d409677806c5c64f2c",
-        "releaseSource": "acbc3bb812c4676b550b0b42451c8ec2fcc64ec8",
-        "releaseVersion": "v2026.10.6-build.1",
-        "minimumOS": "Linux; portable tarballs require glibc 2.39 or newer",
-        "architectures": ["x86-64", "ARM64 (portable tarball)"],
-        "channel": "GitHub Releases: x86-64 AppImage and Flatpak; x86-64 and ARM64 tarballs",
-        "evidence": "source-reviewed; selected released-app screens rendered and navigated in network isolation",
-        "behaviorQualification": "No cross-client delivery, full recovery, remote-signer or desktop integration qualification; reviewed source can include newer controls"
+        "source": "084ac37092f613167f255546fb26e331540aeb98",
+        "releaseSource": "084ac37092f613167f255546fb26e331540aeb98",
+        "releaseVersion": "v2026.11.27-build.2",
+        "minimumOS": "Windows 10 or newer; Linux, with glibc 2.39 or newer for portable tarballs",
+        "architectures": ["x86-64", "ARM64 (Linux portable tarball)"],
+        "channel": "GitHub Releases: Windows installer and portable zip; Linux x86-64 AppImage and Flatpak; Linux x86-64 and ARM64 tarballs",
+        "evidence": "source-reviewed against the release; Windows packages inspected but not run; selected screens rendered from an earlier Linux release in network isolation",
+        "behaviorQualification": "No Windows runtime, cross-client delivery, full recovery, remote-signer or desktop integration qualification",
+        "captureSource": "acbc3bb812c4676b550b0b42451c8ec2fcc64ec8",
+        "captureVersion": "v2026.10.6-build.1"
     },
     "connector": {
         "hostOS": ["macOS", "Linux"],

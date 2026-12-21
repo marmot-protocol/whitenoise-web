@@ -1,8 +1,8 @@
 # 照片、文件和语音消息
 
-在 White Noise for Linux 中添加附件、录制音频并打开收到的媒体。
+在 Windows 和 Linux 上的 White Noise 中发送和打开附件及语音消息。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1` 和模拟的离线数据。控件可能有所不同；跨客户端消息收发和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)）。除非另有说明，否则适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
 ## 发送照片或文件
 
@@ -11,22 +11,22 @@
 3. 在输入框上方查看已暂存的附件。如果选错了文件，请点击该附件的移除控件。
 4. 按 Enter 键发送。你可以只发送附件而不添加文字。
 
-你也可以用 Ctrl+V 把复制的图片或文件粘贴到输入框中。受支持的剪贴板图片或文件会成为已暂存的附件，而不是被粘贴为文字。
+也可用 Ctrl+V 将已复制的图片或文件粘贴到消息输入框。剪贴板中的图片或文件如果受支持，就会作为待发送的附件添加。
 
 聊天附件使用 Marmot 的加密媒体通道。个人头像则不同：它们是公开发布的。请参阅[你的个人资料](/docs/using/profiles/linux)。
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="消息输入框，其中是虚构的草稿 The squirrels borrowed the meeting agenda，并带有附件和麦克风控件。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">真实输入框中的一份虚构草稿。回形针用于添加附件；麦克风用于开始录音。没有发送任何内容。点击图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="消息输入框内有虚构的草稿「松鼠借走了会议议程」，还显示了附件和麦克风控件。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">较早版本中的一条虚构草稿。回形针用于添加附件，麦克风用于开始录音。没有发送任何内容。选择图片可放大。</figcaption></figure>
 
 ## 录制语音消息
 
-麦克风按钮会使用系统的默认输入设备开始录音。与移动端的按住录音控件不同，Linux 版通过点击开始。
+在桌面应用中，点一下麦克风按钮，就会用系统的默认输入设备开始录音。手机端需要按住录音控件。
 
 1. 点击输入框中的麦克风。
-2. 说话时，请留意 **Recording**（录音中）计时器和输入电平表。
+2. 等待 **Starting microphone…** 变为 **Recording** 计时器。说话时请查看计时器和输入音量指示。
 3. 点击 **Send**（发送）或按 Enter 键，即可停止并把录音作为 WAV 附件发送。
 4. 如果想改为丢弃，请点击 **Cancel**（取消）或按 Escape 键。
 
-**Send** 会直接发送录音；它不会把预览放进你的草稿供你检查。如果 White Noise 无法打开麦克风，请检查桌面设置中的输入设备和麦克风访问权限，然后重试。
+选择 **Send** 后会立即发送录音，草稿中不会显示预览。如果 White Noise 无法打开麦克风，请在系统设置中检查输入设备和麦克风权限，再重试。在 Windows 上，请在设置的 **Privacy & security > Microphone**（隐私和安全性 > 麦克风；Windows 10 为 **Privacy > Microphone**，即隐私 > 麦克风）中确认 **Let desktop apps access your microphone**（允许桌面应用访问你的麦克风）已开启。
 
 ## 播放和预览附件
 
@@ -34,9 +34,11 @@
 
 PDF 缩略块和预览提供 **Fullscreen**（全屏）。它会铺满应用窗口，而不是整个桌面。使用页面控件在文档中翻页；**Exit fullscreen**（退出全屏）会返回预览，按 Escape 键则会关闭预览。
 
-GLB 预览是静态场景，可以环绕模型查看、缩放及使用检查器。不支持动画以及某些压缩或高级的模型功能，查看器也不会获取模型的外部资源。文件在没有这些功能的情况下能打开，并不代表原始文件本身没有这些功能。
+GLB 预览是静态场景，可旋转视角、缩放并通过检查器查看。预览不支持动画、部分压缩方式或高级模型功能，也不会获取模型的外部资源。即使在预览中未显示这些功能，原始文件仍可能包含它们。
 
 不受支持的文件类型仍然可以保存。能预览并不保证这个文件可以放心地在其他程序中运行。
+
+在 Linux 上，webxdc（`.xdc`）应用在独立查看器中运行。在 Windows 上，它们只显示为磁贴，无法运行。其他附件的功能与 Linux 相同。
 
 ## 在 White Noise 之外保存文件
 
@@ -48,30 +50,30 @@ GLB 预览是静态场景，可以环绕模型查看、缩放及使用检查器�
 
 ## 转写音频或听写草稿
 
-1. 打开 Settings（设置），找到 **Speech to text**（语音转文字）。
+1. 打开 **Settings > Language & speech**，找到 **Speech to text**。
 2. 开启它，并选择要下载的 **Transcription model**（转写模型）。等待它可用。
 3. 在音频附件上，使用 **Transcribe**（转写）在本地把语音转换为文字。
 
 M4A 附件使用音频卡片及其 Transcribe 控件，包括其他客户端标为 `video/mp4` 的文件。下载模型需要网络连接；语音识别本身在你的设备上运行。
 
-启用语音转文字后，输入框中会出现 **Dictate**（听写）。它生成的是草稿文字，而不是发送语音录音。发送前请检查这些文字。要发送你的声音本身，请使用上面的麦克风录音步骤。
+语音转文字开启后，消息输入框中会显示 **Dictate**。它会将你说的话转换为草稿文字，不会自行发送。请检查文字后再发送。要发送语音本身，请按上面的麦克风录音步骤操作。
 
 ## 图片链接和隐私
 
 > 自动链接预览会联系外部主机，它们可以看到你的 IP 地址。图片链接与通过聊天发送的加密附件并不相同。
 
-指向 JPG、PNG、GIF 和 WebP 的直接链接可以显示内嵌的图片卡片。要停止新的自动预览请求，请在 **Settings > Advanced > Privacy**（设置 > 高级 > 隐私）中关闭 **Link previews**（链接预览）。这不会停止聊天附件的下载。
+指向 JPG、PNG、GIF 和 WebP 文件的直接链接可以在聊天中显示图片卡片。要停止新的自动预览请求，请在 **Settings > Connection** 中关闭 **Link previews**。这不会停止下载聊天附件。
 
-地图链接也可以显示位置卡片。第一张卡片会在加载地图数据前询问你；在允许外部请求之前，请先查看该提示。收到地图卡片并不会让 Linux 应用分享你自己的位置。请参阅[隐私控制](/docs/using/privacy/linux)。
+地图链接也可显示为位置卡片。首次显示卡片时，应用会在加载地图数据前询问。请先查看提示，再决定是否允许向外部服务发送请求。收到地图卡片不会分享你自己的位置。要发送位置，请在消息输入框的 **More tools** 下选择 **Send location**。参阅[隐私控件](/docs/using/privacy/linux#locations)。
 
 ## 如果文件没有到达或无法打开
 
-点击加载失败的图片，或点击媒体的重试提示条，可重新下载。对于发出的 **failed · tap to retry**（失败 · 点按重试）行，点击它可重试发送。在再发送一份之前，请检查连接并阅读状态信息。
+点击加载失败的图片或媒体重试提示条，可重新下载。对于标记为 **Failed** 的待发消息，请选择 **Retry**。再次发送之前，请检查连接并查看状态消息。
 
-如果反复出现下载问题，请参阅 [Linux 诊断和本地日志](/docs/settings/linux/diagnostics)。请避免在公开的错误报告中包含私密附件或已解密的消息文字。
+如果反复遇到下载问题，请参阅[诊断和本地日志](/docs/settings/linux/diagnostics)。请勿在公开的错误报告中包含私有附件或解密后的消息正文。
 
 ## 相关内容
 
 - [消息](/docs/using/messages/linux)
 - [隐私控制](/docs/using/privacy/linux)
-- [Linux 设置](/docs/settings/linux)
+- [Linux 和 Windows 设置](/docs/settings/linux)

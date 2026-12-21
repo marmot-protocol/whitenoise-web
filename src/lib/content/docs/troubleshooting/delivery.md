@@ -4,11 +4,11 @@
 
 The status on your device tracks local send progress only. Only the recipient can confirm that the message was fetched and decrypted, and the same applies to whether they read it.
 
-On Android, your own messages show **Sending…**, **Sent** or **Failed**, and a message that White Noise couldn't confirm was published shows **Delivery not confirmed**. **Received** appears on messages from other people: it means the message arrived and was decrypted on your device. It is not a receipt for the messages you send. **Message Details** shows a message's status, times and sender.
+On Android, your own messages show **Sending…**, **Sent** or **Failed**, and a message that White Noise couldn't confirm was published shows **Delivery not confirmed**. **Received** appears on messages from other people: it means the message arrived and was decrypted on your device. It is not a receipt for the messages you send. **Message details** shows a message's status, times and sender.
 
 ## Diagnose
 
-1. Check the status on your device. A message stuck on **Sending…** usually points to a connection or relay problem, so work through [Connection](/docs/troubleshooting/connection) first.
+1. Check the status on your device. A message stuck on **Sending…** usually points to a connection or relay problem, so work through [Connection](/docs/troubleshooting/connection) first. On iOS, if **None of this chat's relays can be used, so nothing was sent.** appears, open the chat's info and check **Relays**.
 2. A failed message offers **Discard failed message**, which removes it from the chat. Otherwise, ask the recipient whether it arrived, either in the conversation or through another trusted channel. Delivery slows down while a participant is offline or while the participants lack a relay they can all reach.
 3. Before resending, find out whether the original arrived, since duplicates clutter a group and can make an agent repeat an action. Keep the exact text of the message along with its error label.
 4. Confirm the recipient is still a member of the group. Once a removal takes effect, the removed member loses the ability to decrypt new messages.

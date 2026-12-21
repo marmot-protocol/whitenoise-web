@@ -8,7 +8,7 @@ Sur Android, vos propres messages affichent **Envoi…**, **Envoyé** ou **Éche
 
 ## Diagnostic
 
-1. Vérifiez l’état sur votre appareil. Un message bloqué sur **Envoi…** indique en général un problème de connexion ou de relais ; parcourez donc d’abord [Connexion](/docs/troubleshooting/connection).
+1. Vérifiez l’état sur votre appareil. Un message bloqué sur **Envoi…** indique en général un problème de connexion ou de relais ; parcourez donc d’abord [Connexion](/docs/troubleshooting/connection). Sur iOS, si **Aucun des relais de cette discussion n’est utilisable, donc rien n’a été envoyé.** apparaît, ouvrez les informations de la discussion et vérifiez **Relais**.
 2. Un message échoué propose **Supprimer le message échoué**, qui le retire de la discussion. Sinon, demandez au destinataire s’il est arrivé, dans la conversation ou par un autre canal de confiance. La distribution ralentit lorsqu’un participant est hors ligne ou lorsque les participants n’ont pas de relais que tous peuvent joindre.
 3. Avant de renvoyer, déterminez si l’original est arrivé, car les doublons encombrent un groupe et peuvent amener un agent à répéter une action. Gardez le texte exact du message avec son libellé d’erreur.
 4. Vérifiez que le destinataire est toujours membre du groupe. Une fois qu’un retrait prend effet, le membre retiré perd la capacité de déchiffrer les nouveaux messages.

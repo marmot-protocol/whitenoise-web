@@ -11,12 +11,12 @@
         "lead": "Lähetä viesti yhdelle henkilölle tai aloita ryhmäkeskustelu. Et tarvitse sähköpostiosoitetta.",
         "download": "Lataa",
         "firstChat": "Katso, miten keskustelu aloitetaan",
-        "note": "Maksuton, avoimen lähdekoodin sovellus ilman mainoksia."
+        "note": "Maksuton, avoimen lähdekoodin sovellus ilman mainoksia. iPhonelle, Androidille, Macille, Windowsille ja Linuxille."
     },
     "features": {
         "privateMessages": {
             "title": "Yksityiset viestit.\nYksityiset ryhmät.",
-            "description": "Jaa viestejä, kuvia, ääniviestejä ja tiedostoja yhden henkilön tai kokonaisen ryhmän kanssa. Ne kaikki salataan päästä päähän ennen kuin ne lähtevät puhelimestasi, joten vain keskustelun osallistujat voivat lukea ne.",
+            "description": "Jaa viestejä, kuvia, ääniviestejä ja tiedostoja yhden henkilön tai kokonaisen ryhmän kanssa. Ne kaikki salataan päästä päähän ennen kuin ne lähtevät laitteestasi, joten vain keskustelun osallistujat voivat lukea ne.",
             "link": "Miksi yksityisyys on tärkeää"
         },
         "profiles": {

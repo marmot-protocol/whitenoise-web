@@ -1,18 +1,18 @@
 # 消息
 
-在 White Noise for Linux 中撰写消息、查找本地历史记录并保存对话记录。
+在 Windows 和 Linux 上的 White Noise 中编写、搜索和导出消息。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1` 和模拟的离线数据。控件可能有所不同；跨客户端消息收发和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
 ## 撰写并发送
 
-打开一个对话，在输入框中输入内容，按 Enter 键发送。Shift+Enter 会插入新的一行。支持 Markdown 格式，包括链接和 `$$` 数学公式块。使用 **Read more**（阅读更多）可展开被折叠的长消息。
+在对话的消息输入框中输入内容，按 Enter 发送，按 Shift+Enter 换行。支持 Markdown 格式，包括链接和 `$$` 数学公式块。选择 **Read more** 可展开已折叠的长消息。
 
 新对话请参阅[发送消息](/docs/get-started/first-message/linux)。附件和录音请参阅[照片、文件和语音消息](/docs/using/media/linux)。
 
-传输失败而进入队列的消息，可以在连接恢复后重试发送。排队中或发送中的行并不代表已确认送达。如果某一行显示 **failed · tap to retry**（失败 · 点按重试），请点击它进行重试。待发送行上的删除控件可让你在可用时丢弃该消息。
+如果连接问题导致消息进入队列，该消息会显示 **Will retry automatically**。连接恢复后，White Noise 会发送消息。消息排队或正在发送的状态并不表示已送达。如果消息显示 **Failed**，请选择 **Retry**。如果待发送的消息提供 **Delete for me**，可用它丢弃该消息。
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="消息输入框，其中是虚构的草稿 The squirrels borrowed the meeting agenda，并带有附件和麦克风控件。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">真实输入框中的一份虚构草稿。回形针用于添加附件；麦克风用于开始录音。没有发送任何内容。点击图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="消息输入框内有虚构的草稿「松鼠借走了会议议程」，还显示了附件和麦克风控件。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">较早版本中的一条虚构草稿。回形针用于添加附件，麦克风用于开始录音。没有发送任何内容。选择图片可放大。</figcaption></figure>
 
 ## 回复和回应
 
@@ -23,12 +23,12 @@
 - 从回应栏中选择一个表情，或打开表情选择器选择其他回应。
 - 选择 **Copy text**（复制文本），把消息正文放到剪贴板中。
 
-菜单取决于具体的消息。自定义表情、附件和你自己的消息可能提供不同的操作。
+菜单会根据消息而变化。你自己的消息、包含附件或自定义表情符号的消息可用的操作各不相同。
 
 ## 编辑消息
 
 1. 右键点击你发送的消息并选择 **Edit message**（编辑消息）。
-2. 在输入框中修改文字。**Editing message**（正在编辑消息）横幅会确认你是在编辑，而不是在撰写新消息。
+2. 在消息输入框中修改文字。**Editing message** 提示栏会显示你正在修改已有的消息。
 3. 按 Enter 键提交，或使用 **Cancel** 保持消息不变。
 
 点击消息上的已编辑标记可打开 **Edit history**（编辑历史）。它会显示 **Original**（原始）版本、可用时的中间编辑版本，以及 **Current**（当前）文字。编辑并不是抹去他人已经读到或保存的信息的办法。
@@ -52,7 +52,7 @@
 1. 按 Ctrl+K 打开 **Search all chats**（搜索所有聊天）。
 2. 输入消息文字的原文。这是文本搜索，不是正则表达式搜索。
 3. 还可以按聊天、附件类型或发送者进行筛选。你可以输入发送者名称或十六进制公钥，或使用 **Known senders**（已知发送者）。
-4. 对于日期，请在 **Start day (UTC)**（开始日期，UTC）和 **End day (UTC, inclusive)**（结束日期，UTC，含当天）中输入 `YYYY-MM-DD`。这些日期使用 UTC，而不是你桌面的本地时区。
+4. 按 **Date format** 中设定的格式或 `YYYY-MM-DD` 填写 **Start day** 和 **End day (inclusive)**。日期以电脑的时区为准。
 5. 点击某个结果，可在该消息处打开对话。使用 **More results**（更多结果）可查看下一页匹配项。
 
 搜索所有聊天会包括已归档的聊天，但只搜索本地存储的历史记录。它无法找到尚未同步到这台设备的消息。打开较早的结果时会按需加载历史记录；打开已归档的结果不会取消其归档。
@@ -64,11 +64,11 @@
 > 导出的 HTML 和 Markdown 文件不会被 White Noise 加密。它们会暴露对话文字和标识符，HTML 还可以嵌入图片。任何能打开该文件的人都可以阅读它。请谨慎选择保存位置和接收者。
 
 1. 打开对话，并加载你需要的那一部分历史记录。
-2. 通过对话名称或标题栏的 Settings（设置）控件，打开其 **Group settings**（群组设置）。
+2. 点击对话名称或标题栏的设置控件，打开 **Group settings**。如果是私聊，则打开 **Chat details**。
 3. 在 **Export chat**（导出聊天）下，选择 **HTML** 或 **Markdown**。你也可以右键点击聊天列表中的对应行，并选择 **Export as HTML**（导出为 HTML）或 **Export as Markdown**（导出为 Markdown）。
 4. 等待准备完成，然后在保存对话框中选择保存位置。
 
-导出内容涵盖已加载的聊天窗口，不一定是完整的历史记录。HTML 会在后台准备嵌入的图片并显示图片进度。无法获取的图片会被记录为一条图片不可用的说明。离开聊天或切换账号会丢弃未完成的导出。
+从已打开的对话导出时，文件会包含该对话中已经加载的历史记录。从聊天列表导出时，文件会包含最近一页消息。两种方式都不一定包含全部历史记录，且均会排除隐藏的消息和已屏蔽联系人发来的消息。HTML 格式会在后台准备嵌入图片，并显示准备进度。无法取得的图片会以不可用的说明替代。离开聊天或切换账号会丢弃尚未完成的导出。
 
 对话记录用于阅读，而不是用于恢复账号密钥或群组加密状态。有关单独的恢复控件及其局限，请参阅[备份和恢复你的账号](/docs/using/recovery/linux)。
 

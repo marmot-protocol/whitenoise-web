@@ -11,12 +11,12 @@
         "lead": "Envie mensagem para uma pessoa ou inicie uma conversa em grupo. Você não precisa de e-mail.",
         "download": "Baixar",
         "firstChat": "Veja como iniciar uma conversa",
-        "note": "Gratuito, de código aberto e sem anúncios."
+        "note": "Gratuito, de código aberto e sem anúncios. Para iPhone, Android, Mac, Windows e Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Mensagens privadas.\nGrupos privados.",
-            "description": "Compartilhe mensagens, fotos, mensagens de voz e arquivos com uma pessoa ou com o grupo inteiro. O conteúdo é criptografado de ponta a ponta antes de sair do seu celular. Assim, só quem participa da conversa pode ler o que você compartilha.",
+            "description": "Compartilhe mensagens, fotos, mensagens de voz e arquivos com uma pessoa ou com o grupo inteiro. O conteúdo é criptografado de ponta a ponta antes de sair do seu dispositivo. Assim, só quem participa da conversa pode ler o que você compartilha.",
             "link": "Por que a privacidade importa"
         },
         "profiles": {

@@ -6,12 +6,12 @@ Um bom relato descreve o que aconteceu, onde aconteceu e o que você esperava. I
 
 ## Onde informar
 
-No Android, abra **Configurações > Ajuda e suporte > Conversar com o suporte**, que aparece enquanto um perfil está ativo. No iOS, abra **Configurações > Conversar com o suporte**. No macOS, abra as configurações, vá para **Suporte** e clique em **Iniciar chat** ou **Abrir chat**. As três opções abrem a ajuda dentro do White Noise. Para um bug reproduzível, escolha o projeto afetado:
+No Android, abra **Configurações > Ajuda e suporte > Fale com a equipe do White Noise**, que aparece enquanto um perfil está ativo. No iOS, abra **Configurações > Conversar com o suporte**. No macOS, abra as configurações, vá para **Suporte** e clique em **Iniciar chat** ou **Abrir chat**. No Windows e no Linux, abra **Settings > Help & about > Reach out to support**. Qualquer uma dessas opções abre a ajuda dentro do White Noise. Para um bug reproduzível, escolha o projeto afetado:
 
 - [Issues do Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issues do iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)
 - [Issues do macOS](https://github.com/marmot-protocol/whitenoise-mac/issues)
-- [Issues do Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Issues do Windows e do Linux](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Issues do conector de agentes](https://github.com/marmot-protocol/mdk/issues)
 - [Issues do site](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -21,7 +21,7 @@ Abra **Configurações > Ajuda e suporte > Ajuda > Relatar um bug**. Primeiro, o
 
 ## Antes de informar
 
-Para os controles de logs do Linux e seus limites de privacidade, veja [Diagnóstico e logs locais do Linux](/docs/settings/linux/diagnostics). No macOS, veja [Diagnóstico e logs locais do macOS](/docs/settings/macos/diagnostics).
+Para os controles de logs do Windows e do Linux e seus limites de privacidade, veja [Diagnóstico e logs locais no Linux e no Windows](/docs/settings/linux/diagnostics). No macOS, veja [Diagnóstico e logs locais do macOS](/docs/settings/macos/diagnostics).
 
 1. Anote sua plataforma e seu dispositivo. Acrescente também a versão do seu White Noise; [Compatibilidade](/docs/compatibility#find-your-version) explica onde ela aparece.
 2. Escreva os passos que levaram ao problema e quando ele aconteceu. Copie também o texto exato do erro, se algum apareceu.

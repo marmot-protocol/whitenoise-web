@@ -1,60 +1,66 @@
 # Controles de privacidad
 
-Los controles de privacidad de Linux abarcan la bóveda del dispositivo, las notificaciones, las solicitudes de red y el bloqueo local de contactos. Los chats cifrados no hacen privada la información pública del perfil, los archivos descargados ni todos los ajustes de la aplicación.
+Los controles de privacidad de White Noise para Windows y Linux abarcan la bóveda del dispositivo, las notificaciones, las solicitudes de red y el bloqueo local de contactos. Los chats cifrados protegen el contenido de los mensajes. Tu perfil público, los archivos descargados y algunos ajustes de la aplicación quedan fuera de ese cifrado.
 
-El texto sigue la [fuente de Linux revisada](/docs/compatibility#linux). Las capturas muestran `v2026.10.6-build.1` con datos sintéticos sin conexión. Los controles pueden variar; no se ha verificado la mensajería entre clientes distintos ni la recuperación completa.
+El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux salvo que se indique lo contrario. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
 ## Bloquea la bóveda del dispositivo
 
-Elige **Lock now** en la barra de estado, o pulsa **Ctrl+P** y elígelo en la paleta de comandos. Bloquear cierra las conexiones del entorno de ejecución, borra la clave de la bóveda y el estado de la sesión, y vuelve a la pantalla de contraseña sin cerrar la ventana. Introduce la contraseña de tu bóveda y elige **Unlock** para reconectar.
+Elige **Lock now** en la barra de estado o en el menú de la lista de chats, o pulsa **Ctrl+P** y búscalo en la lista de comandos. Al bloquear se cierran las conexiones de la aplicación y se borran la clave de la bóveda y el estado de sesión. La ventana queda abierta en la pantalla de contraseña. Introduce la contraseña de la bóveda para reconectar.
 
-Una cuenta con firmante remoto se desconecta cuando se bloquea o se reinicia sin cerrar sesión. Su clave de identidad privada permanece en el firmante; la bóveda del dispositivo contiene la sesión de cliente guardada y las claves locales.
+Si usas un firmante remoto, la cuenta se desconecta cuando bloqueas o reinicias White Noise. Su clave privada de identidad permanece en el firmante. En la bóveda se guardan las claves de sesión del cliente y las claves locales del dispositivo.
 
-**Close to tray** solo oculta la ventana. No es un bloqueo de la bóveda. Estas guías no confirman que Linux tenga un control de bloqueo automático por inactividad, de desbloqueo biométrico ni de bloqueo de capturas de pantalla. Usa también el bloqueo de pantalla de tu escritorio cuando te alejes de la computadora.
+**Close to tray** solo oculta la ventana y deja abierta la bóveda. Estas guías no cubren el bloqueo automático por inactividad, el inicio de sesión con datos biométricos ni el bloqueo de capturas. Bloquea también la pantalla del equipo cuando te alejes.
 
-Guarda bien la contraseña de la bóveda. No existe una recuperación de contraseña que conserve los secretos cifrados. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) antes de cambiar de dispositivo o de usar un restablecimiento destructivo.
+Guarda bien la contraseña de la bóveda. Si la olvidas, tendrás que borrar la bóveda y sus secretos cifrados para seguir usando White Noise en el equipo. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) antes de cambiar de dispositivo o de borrar los datos.
 
 ## Entiende qué se guarda localmente
 
-La bóveda protege los secretos de la cuenta y una clave que se usa para los almacenes locales cifrados, como la cola de envío y la caché multimedia. No es un cifrado de toda la carpeta. El cliente revisado escribe los ajustes, incluidos los borradores, los apodos privados y el estado de bloqueo, en un archivo JSON de ajustes aparte; los ID de los mensajes ocultos también se guardan por separado. No des por hecho que esos archivos están protegidos por la contraseña de la bóveda.
+La bóveda protege los secretos de las cuentas y una clave que se usa para cifrar datos locales como los envíos en cola y la caché multimedia. Cifra esos datos, no toda la carpeta. White Noise guarda la configuración, como los borradores, los apodos privados y el estado de bloqueo, en otro archivo, y guarda por separado los identificadores de mensajes ocultos. La contraseña de la bóveda no protege esos archivos.
 
-Los archivos que guardas o exportas deliberadamente también quedan fuera de esa protección. Protege tu cuenta de Linux y tu almacenamiento, y revisa las copias de seguridad antes de compartirlas. **Settings > Storage > Location** muestra la carpeta de datos de la aplicación, no todos los archivos de configuración independientes.
+Los archivos que guardas o exportas quedan fuera de esa protección. Protege tu cuenta del equipo y su almacenamiento, y revisa las copias de seguridad antes de compartirlas. **Settings > Privacy & storage > Data folder** indica dónde están los datos de la aplicación. En Linux, algunos archivos de configuración pueden estar en otras carpetas.
+
+En Windows, tanto el instalador como el ZIP portátil guardan los datos en `%LOCALAPPDATA%\whitenoise`. Al desinstalar White Noise o volver a ejecutar el instalador, se borra el contenido de esa carpeta. Lee primero el aviso de [Instala y configura White Noise](/docs/get-started/install/linux#windows).
 
 ## Limita las solicitudes automáticas de enlaces
 
-Abre **Settings > Advanced > Privacy** y desactiva **Link previews** si no quieres que los enlaces de los mensajes se obtengan automáticamente. Está activado de forma predeterminada. Los servidores de las vistas previas pueden ver tu dirección IP, y este interruptor detiene las nuevas vistas previas automáticas en lugar de retirar las solicitudes anteriores. No detiene las descargas de archivos adjuntos.
+Abre **Settings > Connection** y desactiva **Link previews** si no quieres que se carguen automáticamente los enlaces de los mensajes. Esta opción está activada de forma predeterminada. Los servidores de las vistas previas pueden conocer tu dirección IP. Desactivar la opción detiene las nuevas vistas previas automáticas. Las descargas de adjuntos y las solicitudes anteriores no se ven afectadas.
 
 Al abrir un enlace de un mensaje puede aparecer **Open this link?** con su sitio y su URL completa antes de pasarlo a tu navegador. Comprueba ambos antes de elegir **Open**. Al seleccionar **Always open links to this site** se omite la confirmación posterior para ese sitio exacto. Quita un sitio en **Trusted link sites**, o usa **Forget all** y luego **Confirm forget all**, para restaurar la confirmación de la lista.
 
-La confirmación al abrir enlaces no impide las solicitudes automáticas de vista previa. Desactiva las vistas previas por separado si ese es tu objetivo.
+La confirmación antes de abrir enlaces deja activas las solicitudes automáticas de vistas previas. Para detenerlas, desactiva también **Link previews**.
 
-<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Pestaña Privacy con Link previews activado y Share usage and diagnostics desactivado." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Las vistas previas de enlaces y el uso compartido de diagnósticos son controles independientes. Los servidores de las vistas previas pueden recibir tu dirección IP. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Pestaña Privacy de una versión anterior, con Link previews activado y Share usage and diagnostics desactivado." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Vistas previas de enlaces y diagnósticos compartidos en una versión anterior. En la versión actual, Link previews está en Settings &gt; Connection y los diagnósticos compartidos en Settings &gt; Privacy &amp; storage. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-## Tarjetas de ubicación
+<a id="location-cards"></a>
 
-La primera tarjeta de ubicación pide permiso antes de cargar datos de mapas. **Advanced > Privacy > Location maps** cambia esa elección más adelante. Los mosaicos del mapa provienen de OpenStreetMap, y Nominatim recibe coordenadas redondeadas a tres decimales para obtener nombres de lugares. Desactivar Link previews también oculta estas tarjetas.
+## Ubicaciones
 
-**Open locations in** elige OpenStreetMap, Apple Maps, Kagi Maps o Google Maps para el enlace externo de la tarjeta. Al abrir ese enlace se envía la ubicación al sitio elegido; la tarjeta en sí sigue usando OpenStreetMap. La aplicación de Linux revisada muestra las ubicaciones recibidas, pero no comparte tu ubicación actual.
+La primera tarjeta de ubicación pide tu permiso antes de cargar datos del mapa. **Settings > Connection > Location maps** permite cambiar esa elección. Las imágenes del mapa proceden de OpenStreetMap, que recibe tu dirección IP y la zona que ves. Nominatim recibe la ubicación redondeada a unos 100 m para buscar nombres de lugares. Al desactivar **Link previews** también se ocultan las tarjetas.
+
+**Open locations in** elige OpenStreetMap, Apple Maps, Kagi Maps o Google Maps para el enlace externo de la tarjeta. Al abrir el enlace, envías la ubicación al sitio elegido. La tarjeta sigue usando OpenStreetMap.
+
+**Send location**, dentro de **More tools** en el cuadro de redacción, envía al chat el punto que marcas en el mapa. No se envía nada hasta que eliges **Send location**. En Linux, **Use current location** pide tu ubicación al sistema. En Windows, esa opción indica que no pudo obtenerla. Coloca el marcador manualmente.
 
 ## Vistas previas de notificaciones
 
-Abre **Settings > Notifications** y desactiva **Show message preview** para sustituir el cuerpo por **New message**. El título de la notificación se sigue pasando al escritorio, así que no es un modo de notificaciones anónimas. Desactiva **Desktop notifications** si esa exposición no es adecuada, y revisa también los ajustes de notificaciones y de pantalla de bloqueo de tu escritorio.
+Abre **Settings > Notifications** y desactiva **Message previews** para mostrar **New message** en lugar del texto del mensaje. El escritorio sigue recibiendo el título del aviso. Para ocultar también el título, desactiva **Desktop notifications** y revisa la configuración de notificaciones y de la pantalla de bloqueo de tu sistema.
 
-Los remitentes bloqueados y las conversaciones silenciadas no activan las notificaciones ordinarias de mensajes nuevos. Consulta [Notificaciones](/docs/using/notifications/linux) para ver las demás condiciones.
+Los remitentes bloqueados y las conversaciones silenciadas no generan avisos. Consulta [Notificaciones](/docs/using/notifications/linux) para ver las demás condiciones.
 
 ## Bloquea a un contacto
 
-1. Abre la página de contacto o de perfil de la persona.
+1. Abre la página de contacto de la persona.
 2. Elige **Block**, lee **Block this contact?** y confirma con **Block**.
 
-Bloquear es local: no se publica nada. Sus mensajes se contraen tras un control Show, el historial se conserva y un chat directo con esa persona ya no tiene campo de redacción. Puedes elegir **Unblock** en su página o en el chat directo para reanudar la mensajería. Esto no quita a la persona de los grupos compartidos ni borra las copias de los mensajes en otros dispositivos.
+El bloqueo es local y no se publica nada. Los mensajes de la persona quedan ocultos hasta que decidas mostrarlos. Su chat directo se queda sin cuadro de redacción y conserva el historial. Elige **Unblock** en la página del contacto o en el chat directo para volver a intercambiar mensajes. La persona sigue en los grupos compartidos y las copias de los mensajes en otros dispositivos se conservan.
 
-Linux no expone el flujo móvil **Block and Report** en estos controles. Consulta [Contactos](/docs/using/contacts/linux) para encontrar a una persona y gestionar tus etiquetas locales.
+**Block and Report** solo está en las aplicaciones móviles. Consulta [Contactos](/docs/using/contacts/linux) para encontrar a alguien y gestionar las etiquetas locales.
 
 ## Límites del proxy y del diagnóstico
 
-**Network & relays** tiene **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. Los nombres de los relays se resuelven a través del proxy, pero las comprobaciones de los servidores de medios siguen usando el DNS local. Los navegadores externos y otras aplicaciones no usan este ajuste. No lo trates como una garantía de anonimato en todo el dispositivo.
+En **Settings > Connection > SOCKS5 proxy** está **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores externos, otras aplicaciones y las comprobaciones de actualizaciones en Windows no pasan por el proxy, así que el interruptor solo cubre las conexiones de relés y de la aplicación de White Noise.
 
-**Share usage and diagnostics** y **Audit logs** son controles de adhesión voluntaria independientes, ambos desactivados al principio. Las métricas pueden incluir un identificador de instalación, datos de la aplicación y del dispositivo y etiquetas de relays, y su recolector recibe tu dirección IP. Los registros de auditoría contienen actividad de diagnóstico e identificadores con hash. Estas guías no confirman la retención en los servidores para Linux ni cómo transmite los datos el rastreador de auditoría; consulta [Diagnósticos y registros locales de Linux](/docs/settings/linux/diagnostics) antes de activar o compartir registros.
+**Share usage and diagnostics** y **Audit logs** son dos opciones independientes y desactivadas de forma predeterminada. Las métricas pueden incluir un identificador de instalación, datos de la aplicación y del dispositivo y etiquetas de relés. El colector recibe tu dirección IP. Los registros de auditoría contienen datos de diagnóstico e identificadores transformados con una función hash. No se han verificado los plazos de conservación ni el envío de datos al colector de auditoría. Consulta [Registros locales y diagnósticos](/docs/settings/linux/diagnostics) antes de activar estas opciones o compartir registros.
 
 Tu perfil de Nostr y tu foto de perfil son públicos. Usa un nombre y una foto que te parezca bien publicar; los archivos adjuntos de los chats cifrados siguen otra ruta. Consulta [Tu perfil](/docs/using/profiles/linux) y la [política de privacidad](/privacy).

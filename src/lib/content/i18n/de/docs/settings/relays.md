@@ -9,7 +9,7 @@
 | Posten | Wo ich poste (Profil) | Konto-Relays | Veröffentlicht dein Profil und deine Verbindungsinformationen. Änderungen werden als deine NIP-65-Relay-Liste veröffentlicht. |
 | Empfangen | Wo ich empfange (Posteingang) | Posteingangs-Relays | Hierhin schicken dir andere Chat- und Gruppeneinladungen. Änderungen werden als deine Posteingangs-Relay-Liste veröffentlicht. |
 
-Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss://-URLs. Zu den Relay-Einstellungen unter Linux siehe [Linux-Einstellungen](/docs/settings/linux). Für macOS siehe [macOS-Einstellungen](/docs/settings/macos#relays).
+Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss://-URLs. Zu den Relay-Einstellungen unter Windows und Linux siehe [Einstellungen unter Linux und Windows](/docs/settings/linux). Für macOS siehe [macOS-Einstellungen](/docs/settings/macos#relays).
 
 ## Android
 
@@ -29,11 +29,17 @@ Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss:/
 
 ### Relay-Listen
 
-Als Status steht dort Veröffentlicht, Fehlt oder Status nicht verfügbar. **Status aktualisieren** prüft den Status erneut. **Fehlende Listen veröffentlichen** veröffentlicht die fehlenden Listen, damit Leute herausfinden können, wo sie dich erreichen. Wenn das Veröffentlichen fehlschlägt, bleiben deine Relay-Einstellungen erhalten.
+Der Status lautet „Veröffentlicht“, „Fehlt“ oder „Status nicht verfügbar“. **Veröffentlichte Listen aktualisieren** prüft den Status erneut. **Fehlende Listen veröffentlichen** veröffentlicht fehlende Listen, damit andere wissen, wo sie dich erreichen können. Falls die Veröffentlichung fehlschlägt, bleiben deine Relay-Einstellungen erhalten.
 
 Ein Relay, das mit **Braucht Aufmerksamkeit** markiert ist, wurde mit einer Adresse importiert, die keine sichere wss://-Adresse ist oder die sich nicht verwenden lässt. Seine Rollenzuweisungen blieben beim Import erhalten. Füge einen sicheren Ersatz hinzu oder entferne das importierte Relay.
 
 Ein importiertes .onion-Relay wird mit **Braucht Tor** markiert. White Noise verbindet sich nicht über Tor und überspringt dieses Relay. Wenn du die Listen hier bearbeitest, werden sie ohne dieses Relay erneut veröffentlicht.
+
+### Zustellung von Einladungen
+
+**Zustellung von Einladungen** prüft die Relays in deiner Liste **Wo ich empfange**. **Posteingangs-Relays prüfen** fragt jedes Relay nach deinen Einladungen, so wie es jemand tun würde, der dir eine Einladung sendet. Dabei ändert sich nichts. Bei jedem Relay steht anschließend **Posteingang bestätigt**, **Posteingang nicht bestätigt** oder **Posteingang abgelehnt**.
+
+Wenn Einladungen dich möglicherweise nicht erreichen, erscheint eine Warnung wie **Nur ein Posteingangs-Relay** oder **Einige Posteingangs-Relays verweigern deinen Posteingang**. **Ersatz-Posteingangs-Relay hinzufügen**, **Posteingangs-Relay hinzufügen** und **Aus der Posteingangsliste entfernen** helfen dir, die Posteingangsliste zu korrigieren. Bis zur Bestätigung wird nichts veröffentlicht. Wenn ein Relay, das du aus der Posteingangsliste entfernst, auch unter **Wo ich poste** steht, bleibt es dort.
 
 ### Standardwerte wiederherstellen
 
@@ -41,7 +47,7 @@ Ein importiertes .onion-Relay wird mit **Braucht Tor** markiert. White Noise ver
 
 ### Support-Chat
 
-**Mit dem Support chatten** (unter **Einstellungen > Hilfe & Support**) braucht ein veröffentlichtes Empfangs-Relay im Profil. Zeigt der Support-Bildschirm **Profil-Relays benötigen Aufmerksamkeit** an, tippe auf **Relays öffnen**.
+Für **Mit dem White-Noise-Team chatten** unter **Einstellungen > Hilfe & Support** braucht das Profil ein veröffentlichtes Empfangs-Relay. Wenn auf dem Support-Bildschirm **Profil-Relays benötigen Aufmerksamkeit** steht, tippe auf **Relays öffnen**.
 
 ## iOS
 
@@ -58,6 +64,8 @@ Um ein Relay zu entfernen, wische es nach links und lösche es, oder tippe auf *
 
 **Veröffentlichte Relay-Listen** enthält die aufklappbaren Zeilen **NIP-65** und **Posteingang** mit den in der jeweiligen Liste veröffentlichten Relays und ihrer Anzahl. In der Fußzeile steht **Alle Relay-Listen sind veröffentlicht.**, oder sie nennt die fehlenden Listen und bittet dich, ein Relay hinzuzufügen, um sie zu veröffentlichen. Wenn der Bildschirm nicht geladen werden kann, tippe auf **Erneut versuchen**.
 
+Wenn du dich anmeldest, prüft White Noise die Relay-Listen dieses Profils und kann Änderungen vorschlagen, bevor du fortfährst. Bei einem Relay, das zum Entfernen vorgeschlagen wird, kann ein Grund wie „Dieses Relay ist kostenpflichtig.“, „Dieses Relay verlangt eine Anmeldung, die White Noise nicht geben kann.“ oder „Dieses Relay ist nicht mehr in Betrieb.“ stehen. Wenn die Prüfung unvollständig war, erscheint beim Speichern des Vorschlags die Frage **Ohne vollständige Prüfung speichern?**. **Trotzdem speichern** veröffentlicht die Änderung, und fehlerhafte Relays darin könnten verhindern, dass andere dich finden oder deinen Posteingang erreichen. Wenn ein Relay die Prüfung begrenzt, warte einen Moment und versuche es erneut.
+
 ## Einladungsschlüssel
 
-Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Siehe [Identität und Schlüssel](/docs/settings/identity) sowie Gruppen für [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) oder [Linux](/docs/using/groups/linux). Für macOS siehe [Gruppen](/docs/using/groups/macos).
+Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Siehe [Identität und Schlüssel](/docs/settings/identity) sowie Gruppen für [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) oder [Windows und Linux](/docs/using/groups/linux).

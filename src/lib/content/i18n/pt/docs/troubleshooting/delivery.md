@@ -8,7 +8,7 @@ No Android, suas próprias mensagens mostram **Enviando…**, **Enviada** ou **F
 
 ## Diagnosticar
 
-1. Confira o status no seu dispositivo. Uma mensagem parada em **Enviando…** geralmente indica um problema de conexão ou de relay, então siga primeiro [Conexão](/docs/troubleshooting/connection).
+1. Confira o status no seu dispositivo. Uma mensagem parada em **Enviando…** geralmente indica um problema de conexão ou de relay, então siga primeiro [Conexão](/docs/troubleshooting/connection). No iOS, se aparecer **Nenhum dos relays desta conversa pode ser usado, então nada foi enviado.**, abra as informações da conversa e confira **Relés**.
 2. Se o envio falhar, a opção **Descartar mensagem com falha** remove a mensagem da conversa. Caso contrário, pergunte ao destinatário se ela chegou, na própria conversa ou por outro canal de confiança. A entrega fica mais lenta enquanto um participante está off-line ou enquanto os participantes não têm um relay que todos consigam alcançar.
 3. Antes de reenviar, confira se a mensagem original chegou, pois duplicatas bagunçam um grupo e podem fazer um agente repetir uma ação. Guarde o texto exato da mensagem junto com o texto do erro.
 4. Confirme que o destinatário ainda é membro do grupo. Depois que uma remoção entra em vigor, o membro removido perde a capacidade de descriptografar novas mensagens.

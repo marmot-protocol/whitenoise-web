@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Quels appareils puis-je utiliser ?",
-                    "answer": "White Noise est disponible sur l’App Store pour iPhone, sur Android et sur Mac. Nous recommandons Zapstore pour Android. L’application est également disponible sur Google Play et GitHub. Sur un Mac doté d’une puce Apple, téléchargez l’image disque notariée depuis GitHub.",
+                    "answer": "White Noise fonctionne sur iPhone, Android, Mac, Windows et Linux. Sur iPhone, téléchargez-le depuis l’App Store. Pour Android, nous recommandons Zapstore ; l’application est également disponible sur Google Play et GitHub. Les téléchargements pour Mac (puce Apple), Windows et Linux sont disponibles sur GitHub.",
                     "link": "Voir les options de téléchargement"
                 },
                 "startChat": {
@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Puis-je utiliser la même identité sur plusieurs appareils ?",
-                    "answer": "Vous pouvez vous connecter sur un autre téléphone avec la même clé privée et y retrouver votre profil. Les discussions et l’appartenance aux groupes restent sur l’appareil où elles ont commencé. Les membres doivent donc vous inviter de nouveau sur le nouvel appareil. La synchronisation des discussions entre appareils liés est en cours de développement dans le protocole Marmot.",
-                    "link": "En savoir plus sur la prise en charge de plusieurs appareils"
+                    "answer": "Vous pouvez vous connecter sur un autre téléphone ou ordinateur avec la même clé privée pour y utiliser votre profil. La connexion seule laisse les discussions et la participation aux groupes sur l’appareil d’origine. L’application pour Windows et Linux permet d’associer des appareils pour les discussions qui prennent en charge cette fonction.",
+                    "link": "En savoir plus sur les appareils associés"
                 }
             }
         },

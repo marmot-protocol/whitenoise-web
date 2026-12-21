@@ -18,6 +18,8 @@ Resultado esperado: aparece **A criar grupo…** e depois **Chat criado**. Se a 
 
 Abra a conversa e toque no cabeçalho. Os detalhes do grupo mostram **Grupo · N membros** e ações rápidas para **Silenciar** (**Ativar som** depois de silenciado), **Temporárias** e **Pesquisar**. Os administradores também veem opções de gerenciamento.
 
+Os detalhes do grupo também mostram **Criptografia com segurança quântica** quando a conversa usa essa criptografia. **Atualizando para segurança quântica…** indica que o White Noise está esperando a chegada da conversa atualizada.
+
 Toque em **Relays do grupo** para ver e copiar os relays configurados para esta conversa. A lista não mostra se cada relay está conectado no momento. Somente os administradores podem alterar esses relays, e a edição ainda não está disponível no White Noise.
 
 <figure><a href="/docs/android/group-actions.svg"><img src="/docs/android/group-actions.svg" alt="Ações rápidas do grupo para silenciar, mensagens temporárias e pesquisa." loading="lazy" width="360" height="100" /></a><figcaption class="type-small">Silenciar, Temporárias e Pesquisar abrem controles desta conversa. Selecione a imagem para ampliá-la.</figcaption></figure>
@@ -41,7 +43,7 @@ Se o envio de uma imagem falhar, tente um PNG ou JPEG.
 
 > Os membros removidos perdem o acesso à conversa e não são notificados. A remoção não apaga as mensagens que eles já receberam.
 
-- **Adicionar:** toque em **Adicionar membros** e escolha as pessoas. A tela de confirmação mostra o grupo de destino, as pessoas selecionadas e a conta que você está usando. Toque em **Adicionar membro** ou **Adicionar membros** para enviar os convites, ou em **Cancelar**. Em grupos com 150 membros ou mais, convites adicionais podem não ser entregues de forma confiável; você ainda pode continuar.
+- **Adicionar:** toque em **Adicionar membros** e escolha as pessoas. A tela de revisão mostra o grupo, as pessoas selecionadas e a conta que você está usando. Toque em **Adicionar membro** ou **Adicionar membros** para enviar os convites, ou toque em **Cancelar**. Em grupos de 1.000 participantes ou mais, o White Noise avisa que os novos convites podem falhar. Você ainda pode continuar.
 - **Remover:** no menu do membro, escolha **Remover do grupo** e confirme.
 - **Tornar ou remover um administrador:** no menu do membro, escolha **Conceder admin** ou **Revogar admin**.
 - **Transferir a administração:** toque em **Transferir a administração** e escolha um membro. Você deixa de ser administrador imediatamente.

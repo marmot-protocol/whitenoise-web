@@ -6,12 +6,12 @@ A good report describes what happened and where, then compares it with what you 
 
 ## Where to report
 
-On Android, open **Settings > Help & support > Chat with support**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. On macOS, open Settings, then **Support**, and click **Start Chat** or **Open Chat**. Each opens help inside White Noise. For a reproducible bug, choose the affected project:
+On Android, open **Settings > Help & support > Talk to the White Noise team**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. On macOS, open Settings, then **Support**, and click **Start Chat** or **Open Chat**. On Windows and Linux, open **Settings > Help & about > Reach out to support**. Any of these opens help inside White Noise. For a reproducible bug, choose the affected project:
 
 - [Android issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS issues](https://github.com/marmot-protocol/whitenoise-ios/issues)
 - [macOS issues](https://github.com/marmot-protocol/whitenoise-mac/issues)
-- [Linux issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
+- [Windows and Linux issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Agent connector issues](https://github.com/marmot-protocol/mdk/issues)
 - [Website issues](https://github.com/marmot-protocol/whitenoise-web/issues)
 
@@ -21,11 +21,11 @@ Open **Settings > Help & support > Help > Report a bug**. First, White Noise sho
 
 ## Before you report
 
-For Linux log controls and their privacy limits, see [Linux diagnostics and local logs](/docs/settings/linux/diagnostics). For macOS, see [macOS diagnostics and local logs](/docs/settings/macos/diagnostics).
+For Windows and Linux log controls and their privacy limits, see [Linux and Windows diagnostics and local logs](/docs/settings/linux/diagnostics). For macOS, see [macOS diagnostics and local logs](/docs/settings/macos/diagnostics).
 
 1. Note your platform and device. Add your White Noise version too; [Compatibility](/docs/compatibility#find-your-version) explains where it appears.
 2. Write down the steps that led to the problem and when it happened. Copy the exact error label as well, if one appeared.
-3. Keep two kinds of status apart. A message marked as sent on your device has a local status. It does not show that the recipient read it, so confirm receipt or reading by asking the recipient through another channel. On Android, **Message Details** shows **Received** only for messages that arrived on your device, not as a delivery receipt for messages you sent.
+3. Keep two kinds of status apart. A message marked as sent on your device has a local status. It does not show that the recipient read it, so confirm receipt or reading by asking the recipient through another channel. On Android, **Message details** shows **Received** only for messages that arrived on your device, not as a delivery receipt for messages you sent.
 4. Check your connection with [Connection](/docs/troubleshooting/connection). A relay or VPN can block or delay traffic. Network providers can do the same, and White Noise relies on all of them for connectivity.
 5. For missing notifications, confirm the operating system allows White Noise to notify you and to run in the background. Treat a notification as a convenience; delivery is confirmed by the recipient.
 

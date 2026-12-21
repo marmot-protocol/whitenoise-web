@@ -8,7 +8,7 @@ Su Android, i tuoi messaggi mostrano **Invio…**, **Inviato** oppure **Non rius
 
 ## Diagnosi
 
-1. Controlla lo stato sul tuo dispositivo. Un messaggio bloccato su **Invio…** di solito indica un problema di connessione o di relay, quindi passa prima a [Connessione](/docs/troubleshooting/connection).
+1. Controlla lo stato sul tuo dispositivo. Un messaggio bloccato su **Invio…** di solito indica un problema di connessione o di relay, quindi passa prima a [Connessione](/docs/troubleshooting/connection). Su iOS, se compare **Nessuno dei relay di questa chat può essere usato, quindi non è stato inviato nulla.**, apri le informazioni della chat e controlla **Relay**.
 2. Un messaggio non riuscito offre **Elimina messaggio non riuscito**, che lo rimuove dalla chat. Altrimenti, chiedi al destinatario se è arrivato, nella conversazione oppure tramite un altro canale affidabile. La consegna rallenta mentre un partecipante è offline o mentre i partecipanti non hanno un relay che tutti possano raggiungere.
 3. Prima di rinviare, scopri se l'originale è arrivato, perché i duplicati ingombrano un gruppo e possono far ripetere un'azione a un agente. Conserva il testo esatto del messaggio insieme alla sua etichetta di errore.
 4. Conferma che il destinatario sia ancora membro del gruppo. Una volta che una rimozione ha effetto, il membro rimosso perde la possibilità di decifrare i nuovi messaggi.

@@ -1,12 +1,14 @@
-# Linux tanılama ve yerel günlükler
+# Linux ve Windows'ta tanılama ve yerel günlükler
 
-Linux'ta bir tanılama paylaşım anahtarı ve ayrı bir denetim günlüğü kaydedicisi vardır. İkisi de siz etkinleştirene kadar kapalıdır. Birini açmak diğerini açmakla aynı şey değildir.
+<a id="linux-diagnostics-and-local-logs"></a>
 
-Metin, [incelenen Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, yapay çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır. Linux denetimleri ve saklama bilgileri Android ve iOS kılavuzlarından farklıdır.
+Linux ve Windows'taki White Noise uygulamasında tanılama paylaşımı ve denetim günlüğü kaydı için ayrı ayarlar vardır. İkisi de siz açana kadar kapalıdır. Birini açmak diğerini açmaz.
+
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır. Bu ayarlar ve saklama bilgileri Android ve iOS kılavuzlarındakilerden farklıdır.
 
 ## Kullanım ve tanılama verilerini paylaşma
 
-**Settings > Advanced > Privacy** (Ayarlar > Gelişmiş > Gizlilik) yolunu açın, ardından **Share usage and diagnostics** (Kullanım ve tanılama verilerini paylaş) seçeneğini bulun.
+**Settings > Privacy & storage** yolunu açın, ardından **Usage reporting** altında **Share usage and diagnostics** seçeneğini bulun.
 
 Etkinleştirildiğinde toplu performans zamanlamalarını ve röle tanılamalarını paylaşır. Açıklama şunları listeler:
 
@@ -14,23 +16,23 @@ Etkinleştirildiğinde toplu performans zamanlamalarını ve röle tanılamalar�
 - Uygulama sürümü ve işletim sistemi bilgisi dahil uygulama ve cihaz ayrıntıları.
 - Röle etiketleri.
 
-Toplayıcı ayrıca IP adresinizi alır. Mesaj içerikleri ile hesap veya grup tanımlayıcıları bu tanılama akışının dışında tutulur. Kullanım olayı dışa aktarımı incelenen kaynakta yapılandırılmamıştır; anahtarın adı, her tür ürün analizinin toplandığına dair bir söz olarak okunmamalıdır.
+Toplayıcı IP adresinizi de alır. Mesaj içeriğiyle hesap ve grup tanımlayıcıları bu tanılama akışına dahil edilmez. Bu sürümde kullanım olaylarını dışa aktarma yapılandırılmamıştır. Ayarın adı her tür ürün analizi verisinin toplandığı anlamına gelmez.
 
-Varsayılan ölçüm toplayıcısı `https://otlp.ipf.dev/v1/metrics` adresidir. Özel bir `observability.toml` yapılandırması hedefi değiştirebilir. Saklama politikası incelenen Linux kaynağında doğrulanmamıştır; bu yüzden mobil kılavuzlardaki saklama süreleri Linux için bir saklama garantisi oluşturmaz.
+Varsayılan ölçüm toplayıcısı `https://otlp.ipf.dev/v1/metrics` adresindedir. Özel bir `observability.toml` yapılandırması bu hedefi değiştirebilir. Uygulama, bu hizmetin saklama politikasının doğrulanmadığını bildirir. Mobil kılavuzlardaki saklama süreleri bu yüzden masaüstü uygulaması için garanti oluşturmaz.
 
 Gelecekteki tanılama yüklemelerini durdurmak için anahtarı kapatın. Zaten gönderilmiş veriler geri çağrılamaz. Ayarı değiştirme başarısız olursa uygulama **Couldn't change diagnostics sharing. Please try again.** (Tanılama paylaşımı değiştirilemedi. Lütfen tekrar deneyin.) mesajını gösterir. Başarısız bir değişikliği, paylaşımın etkin olduğunun onayı olarak değerlendirmeyin.
 
 ## Denetim günlüklerini kaydetme ve inceleme
 
-**Settings > Advanced > Audit logs** (Ayarlar > Gelişmiş > Denetim günlükleri) yolunu açın. **Audit logs**'u yalnızca grup tanılama etkinliğini kaydetmeniz gerekiyorsa açın. Sayfa tanımlayıcıları karmalanmış olarak tarif eder; yalnızca karmalama bir günlüğü yayımlamak için güvenli kılmaz.
+**Settings > Advanced** yolunu açın ve **Audit logs** bölümünü bulun. Yalnızca gruplarla ilgili tanılama etkinliklerini kaydetmeniz gerekiyorsa **Audit logs** ayarını açın. Sayfaya göre tanımlayıcılar özetlenir. Bu işlem tek başına günlüğün yayımlanmasını güvenli kılmaz.
 
-**Audit log files** (Denetim günlüğü dosyaları) listesini yeniden yüklemek için **Refresh** (Yenile) seçeneğini seçin. Her satır bir dosya adı, boyut ve varsa değiştirilme zamanını gösterir. Boş bir liste **No audit log files.** (Denetim günlüğü dosyası yok.) der.
+**Audit log files** (Denetim günlüğü dosyaları) listesini yeniden yüklemek için **Refresh** (Yenile) seçeneğini seçin. Her satır bir dosya adı, boyut ve varsa değiştirilme zamanını gösterir. Liste boşsa **No audit log files.** (Denetim günlüğü dosyası yok.) yazar.
 
-Sayfa, mobildeki **Export Latest Audit Log** veya **Share group diagnostic logs** denetimlerini değil, bir kayıt anahtarı ve dosya silme sunar. Ölçüm paylaşımını kapatmak bu kaydediciyi kapatmaz.
+Sayfa, mobildeki **Son denetim günlüklerini dışa aktar** veya **Grup tanılama günlüklerini paylaş** denetimlerini değil, bir kayıt anahtarı ve dosya silme sunar. Ölçüm paylaşımını kapatmak bu kaydediciyi kapatmaz.
 
-Farklı bir adres ayarlanmadıysa istemci ayrıca `https://goggles.ipf.dev/api/v1/audit-logs/` adresinde bir denetim izleyici hizmeti yapılandırır. İncelenen arayüz bu hizmetin yükleme davranışını veya saklama politikasını belirlemez. Yerel bir günlük listesinin bulunmasının, günlüklerin hiçbir zaman iletilemeyeceği anlamına geldiğini varsaymayın ve ölçüm akışına dahil edilmeyen tanımlayıcıların denetim günlüklerinden de çıkarıldığını varsaymayın.
+İstemci, ayarlar değiştirilmedikçe denetim günlüklerini toplamak için `https://otlp.whitenoise.chat/v1/logs` adresini yapılandırır. Uygulama ekranları bu hizmete hangi koşullarda yükleme yapıldığını veya saklama politikasını doğrulamaz. Yerel günlük listesinin bulunması günlüklerin hiçbir zaman gönderilemeyeceği anlamına gelmez. Ölçüm akışından çıkarılan tanımlayıcıların denetim günlüklerinden de çıkarıldığını varsaymayın.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Kayıt kapalı, Refresh ve boş günlük dosyası listesiyle Audit logs sekmesi." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Denetim kaydı, tanılama paylaşımından ayrıdır. Bu yalıtılmış hesapta kaydedilmiş denetim dosyası yoktur. Büyütmek için görsele tıklayın.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Önceki bir sürümde kayıt kapalıyken Refresh düğmesini ve boş dosya listesini gösteren Audit logs ayarları." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Advanced bölümünün sekmeler kullandığı önceki bir sürümden (v2026.10.6-build.1) gösterilmiştir. Güncel sürümde Audit logs doğrudan Settings > Advanced altında yer alır. Denetim kaydı, tanılama paylaşımından ayrı yönetilir ve bu yalıtılmış hesapta denetim dosyası kaydedilmemiştir. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Bir günlüğü silme
 
@@ -38,14 +40,14 @@ Farklı bir adres ayarlanmadıysa istemci ayrıca `https://goggles.ipf.dev/api/v
 
 1. **Audit log files** içinde dosyanın yanındaki **Delete** (Sil) seçeneğini seçin.
 2. Dosya adını yeniden kontrol edin, ardından **Confirm delete** (Silmeyi onayla) seçeneğini seçin.
-3. Ortaya çıkan durumu okuyun. Dosya kaydediliyorsa White Noise yeni bir dosya başlatır ve kayıt sürer.
+3. Görüntülenen durum mesajını okuyun. Dosya kaydediliyorsa White Noise yeni bir dosya başlatır ve kayıt sürer.
 
 Kaydın durmasını istiyorsanız **Audit logs**'u da kapatın. Dosya listesi bundan sonra kaydı yeniden etkinleştirmeden yenilenebilir.
 
 ## Yararlı bir sorun raporu hazırlama
 
-**Settings > About** (Ayarlar > Hakkında) içindeki uygulama sürümüyle, paket biçiminizle (AppImage, Flatpak veya tarball), Linux dağıtımınızla ve ne yaptığınızın kısa bir açıklamasıyla başlayın. Hata metnini ve hesabın yerel anahtar mı yoksa uzak imzalayıcı mı kullandığını ekleyin. Bağlantı sorunlarında **Network & relays** (Ağ ve röleler) altındaki bağlı röle sayısını not edin.
+**Settings > Help & about** ekranındaki uygulama sürümünü, kullandığınız paketi (Windows yükleyicisi veya taşınabilir ZIP, AppImage, Flatpak ya da tar arşivi), Windows sürümünüzü veya Linux dağıtımınızı ve yaptığınız işlemin kısa bir açıklamasını belirtin. Hata metnini ve hesabın yerel anahtar mı yoksa uzak imzalayıcı mı kullandığını ekleyin. Bağlantı sorunlarında **Settings > Connection > Relay status** altında görünen bağlı röle sayısını da yazın.
 
-**Advanced > Developer > Developer mode**, **Debug** ve anahtar paketi inceleme araçlarını ekler. Teknik ekranlar hesap ve grup bilgilerini açığa çıkarabilir. Göndermeden önce ekran görüntülerini ve günlükleri gözden geçirin; asla bir nsec, kasa parolası, imzalayıcı eşleştirme sırrı veya yedekleme parolası eklemeyin.
+**Settings > Advanced > Developer mode**, **Debug** ve **KP inspector** ekranlarını açar. Teknik ekranlar hesap ve grup bilgilerini gösterebilir. Ekran görüntülerini ve günlükleri göndermeden önce inceleyin. nsec, kasa parolası, imzalayıcı eşleştirme sırrı veya yedek parolasını asla eklemeyin.
 
-Bu kılavuzlarda doğrulanmış bir uçtan uca Linux günlük dışa aktarma yöntemi yoktur. Uygulamanın klasörlerinden dosya kopyalamadan önce destek ekibine hangi dosyaya ihtiyaç duyduklarını ve nasıl göndereceğinizi sorun. Bkz. [Sorun bildirme](/docs/troubleshooting/report-problem) ve [gizlilik politikası](/privacy).
+Bu kılavuzlarda doğrulanmış bir günlük dışa aktarma işlemi yoktur. Uygulama klasörlerinden dosya kopyalamadan önce destek ekibine hangi dosyayı istediklerini ve nasıl göndermeniz gerektiğini sorun. [Sorun bildirme](/docs/troubleshooting/report-problem) bölümüne ve [gizlilik politikasına](/privacy) bakın.

@@ -1,34 +1,38 @@
 # Profiliniz
 
-Herkese açık Nostr profilinizi düzenleyin ve Linux için White Noise'ta hangi hesabı kullanacağınızı seçin.
+Windows ve Linux'ta White Noise ile herkese açık Nostr profilinizi düzenleyin ve kullanacağınız hesabı seçin.
 
-Metin, [incelenmiş Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, sentetik çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
-> Profil bilgileriniz ve resminiz herkese açıktır. Bir profil resmi, şifreli bir sohbet eki olarak gönderilmez; herkese açık olarak Blossom'a yüklenir. Yalnızca başkalarının görmesini istediğiniz bilgileri yayımlayın.
+> Profil bilgileriniz ve görseliniz herkese açıktır. Profil görseli, şifreli sohbet eklerinden farklı olarak herkese açık bir Blossom görsel sunucusuna yüklenir. Yalnızca başkalarının görmesini istediğiniz bilgileri yayımlayın.
 
 ## Bilgilerinizi düzenleyin
+
+> **Yayımlamadan önce:** Yayımladığınız görünen ad, hakkınızda yazdığınız metin, doğrulanmış adres ve Lightning adresi Nostr rölelerinde herkese açık olur.
 
 1. Gezinti çubuğundan **Your profile** (Profiliniz) seçeneğini açın.
 2. Hesap listesinde **ACTIVE** (ETKİN) olarak işaretlenen hesabı kontrol edin.
 3. **Edit profile** (Profili düzenle) düğmesine tıklayın.
-4. **DISPLAY NAME** (GÖRÜNEN AD) alanını ve isteğe bağlı olarak **ABOUT** (HAKKINDA), **NIP-05** (`name@example.com`) ve **LIGHTNING** (`you@wallet.com`) alanlarını doldurun. Yayımlamak için bir görünen ad gereklidir.
-5. **Publish changes** (Değişiklikleri yayımla) düğmesine tıklayın veya Enter tuşuna basın.
+4. **DISPLAY NAME** alanına görünen adınızı yazın. İsterseniz **ABOUT**, **VERIFIED ADDRESS** (`name@example.com` gibi bir NIP-05 Nostr adresi) ve **LIGHTNING** (`you@wallet.com`) alanlarını doldurun. Yayımlamak için görünen ad gerekir.
+5. Düğmenin üzerindeki notu okuyun, ardından **Publish text changes** düğmesini seçin.
 
-Alanlar arasında geçmek için Tab tuşunu kullanın. **Cancel** (İptal) veya Escape, taslağı yayımlamadan metin düzenlemeden çıkar.
+Alanlar arasında Tab tuşuyla geçiş yapın. **Cancel text edit** metin taslağını yayımlamadan siler.
 
-<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Edit profile düğmesi ve genel anahtar QR koduyla kurgusal Tame Badger profili." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Kurgusal, çevrimdışı bir hesapta Edit profile ve genel anahtar paylaşımı. Bu, profil yayımlamanın gösterimi değildir. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Önceki bir sürümde Edit profile düğmesi ve açık anahtar QR koduyla kurgusal Tame Badger profili." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Önceki sürümde çevrimdışı, kurgusal bir hesabın profil düzenleme ve açık anahtar paylaşma ekranı. Görselde profil yayımlama işlemi gösterilmiyor. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Resminizi değiştirin
 
-Profilinizi düzenlerken **Change picture** (Resmi değiştir) düğmesine veya profil avatarına tıklayın, ardından bilgisayarınızdan bir görsel seçin. Uygulama resmi metin formundan ayrı olarak yükler ve yayımlar; metin düzenlemelerini iptal etmek bu yüklemeyi geri almaz. **Uploading picture** (Resim yükleniyor) bitene kadar bekleyin.
+> **Görselinizi değiştirmeden önce:** Yeni görsel, seçtiğiniz anda metin formundan bağımsız olarak yüklenir ve yayımlanır. **Cancel text edit** yüklemeyi geri almaz.
+
+Profili düzenlerken **Change picture** düğmesine veya profil resmine tıklayın ve bilgisayarınızdan bir görsel seçin. **Uploading and publishing your picture…** işleminin bitmesini bekleyin.
 
 Dosya okunamıyor veya çözülemiyorsa başka bir görsel seçin. Daha önce yayımlanmış bir resmin kopyaları, onu değiştirdikten sonra bile diğer sunucularda kalabilir.
 
-## Genel anahtarınızı paylaşın
+## Açık anahtarınızı paylaşın
 
-Profilin **IDENTITY** (KİMLİK) kartında `npub` yanındaki **Copy** (Kopyala) düğmesine tıklayın veya birinin görüntülenen QR kodunu taramasına izin verin. Genel anahtar, adını veya resmini değiştirseniz bile bu hesabı tanımlar.
+Profilin **IDENTITY** (KİMLİK) kartında `npub` yanındaki **Copy** (Kopyala) düğmesine tıklayın veya birinin görüntülenen QR kodunu taramasına izin verin. Hesabın adını veya resmini değiştirseniz bile açık anahtar bu hesabı tanımlar.
 
-Özel bir `nsec` değil, genel `npub`'u paylaşın. Özel anahtar denetimleri için [Linux ayarları](/docs/settings/linux) sayfasına bakın.
+Herkese açık `npub` anahtarınızı paylaşabilirsiniz. Gizli `nsec` anahtarınızı paylaşmayın. Özel anahtar işlemleri için [Linux ve Windows ayarları](/docs/settings/linux#account--devices) bölümüne bakın.
 
 ## Hesap değiştirin
 
@@ -36,26 +40,30 @@ Profilin hesap listesinde başka bir hesaba tıklayın. Soldaki çubukta avatara
 
 Yerel anahtarlı ve uzak imzalayıcılı hesaplar yan yana kullanılabilir. Bağlı hesaplar arka planda mesaj almaya devam eder. Uygulama normalde en son kullandığınız hesabı açar; o hesap bir uzak imzalayıcı kullanıyorsa imzalayıcı yeniden bağlanırken bir yerel hesapla başlar.
 
-Bir profili düzenlemeden veya mesaj göndermeden önce etkin hesabı kontrol edin. Hesap değiştirmek, tüm sohbetler arama sorgusunu ve sonuçlarını temizler.
+Bir profili düzenlemeden veya mesaj göndermeden önce etkin hesabı kontrol edin. Hesap değiştirmek, tüm sohbetlerde aramanın sorgusunu ve sonuçlarını temizler.
 
 ## Başka bir hesap ekleyin
 
 1. Profilin hesap listesinde veya Accounts değiştiricisinde **Add account** (Hesap ekle) düğmesine tıklayın.
-2. **I have an nsec** (Bir nsec'im var), **Generate a new key** (Yeni anahtar oluştur), **Connect with a bunker link** (Bunker bağlantısıyla bağlan) veya **Pair with a remote signer** (Uzak imzalayıcıyla eşleştir) seçeneğini seçin.
+2. Yeni bir kimlik için **Create an account** seçeneğini seçin. Mevcut hesabınızda oturum açmak için **Use an existing account** seçeneğini seçin, ardından **Import a secret key (nsec)**, **Connect with a bunker link** veya **Pair with a remote signer** yöntemlerinden birini kullanın.
 3. Giriş akışını tamamlayın. Uzak imzalayıcı için onu açık tutun ve bağlantıyı ve istenen imzaları orada onaylayın.
 
-[Linux kurulum rehberi](/docs/get-started/install/linux) hesap oluşturmayı ve girişi kapsar. Hesabın özel anahtarı uzak imzalayıcıda kalır. White Noise bu anahtarı gösteremez veya dışa aktaramaz.
+Hesap oluşturma ve oturum açma adımları için [White Noise'u yükleme ve kurma](/docs/get-started/install/linux#add-an-account) bölümüne bakın. Uzak imzalayıcının özel anahtarı imzalayıcıda kalır. White Noise bu anahtarı gösteremez veya dışa aktaramaz.
 
-## Oturumu kapatın veya bir hesabı kaldırın
+<a id="sign-out-or-remove-an-account"></a>
 
-Profil sayfasındaki **Sign out** (Oturumu kapat), yerel bir hesabın anahtarlarını bu cihazın kasasında tutar. Uzak imzalayıcı kullanan hesaplarda White Noise kayıtlı imzalayıcı oturumunu kaldırır ve imzalayıcıdaki oturumu kapatmayı dener. Yeniden bağlanabilmek için imzalayıcıya erişiminizi koruyun. Devam etmeden önce onayı okuyun.
+## Oturumu kapatın veya hesabı silin
 
-> **Remove account** (Hesabı kaldır) farklıdır: çöp kutusu düğmesi, o hesabın anahtarlarını ve sohbetlerini bu cihazdan siler. Geri alınamaz. Diğer grup üyeleri hesabı hâlâ üye olarak görür; kaldırma, hesabı gruplarından çıkarmaz. Saklamanız gereken bir şeyi kaldırmadan önce [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/linux) sayfasını okuyun.
+> **Oturumu kapatmadan önce:** **Sign out**, bu hesaptaki özel kişi notlarını ve fotoğraflarını cihazdan siler.
 
-Bir hesabı kaldırmak için hesap listesinde veya Accounts değiştiricisinde çöp kutusu düğmesine tıklayın, ardından **Remove** (Kaldır) ile onaylayın.
+Profil sayfasındaki **Sign out** seçeneği **Sign out of this account?** sorusunu gösterir. Yerel hesabın anahtarı ve sohbetleri bu cihazın kasasında kalır. Böylece gizli anahtara gerek kalmadan yeniden oturum açabilirsiniz. Uzak imzalayıcı kullanan hesabın sohbetleri kalır. Daha sonra oturum açmak için imzalayıcıyı yeniden bağlayın.
+
+> **Silmeden önce:** **Sign out and wipe**, bu hesabın anahtarlarını ve sohbetlerini cihazdan geri alınamayacak şekilde siler. Bağlı cihaz yoksa bu cihaz önce sohbetlerinden ayrılmaya çalışır. Bağlı cihazlar varsa diğer cihazlar kendi sohbetlerini korur. Önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun ve kimliğinizi yedekleyin.
+
+Hesabı cihazdan silmek için profil sayfasında **Sign out and wipe** seçeneğini seçin, **Sign out and wipe your profile?** sorusunu okuyun ve **Sign out and wipe** ile onaylayın.
 
 ## İlgili
 
 - [Kişiler](/docs/using/contacts/linux)
-- [Linux ayarları](/docs/settings/linux)
+- [Linux ve Windows ayarları](/docs/settings/linux)
 - [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/linux)

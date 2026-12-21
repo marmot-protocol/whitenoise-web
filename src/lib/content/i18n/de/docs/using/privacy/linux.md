@@ -1,60 +1,66 @@
 # Datenschutzeinstellungen
 
-Die Datenschutzeinstellungen unter Linux betreffen den Geräte-Tresor, Benachrichtigungen, Netzwerkanfragen und das lokale Blockieren von Kontakten. Verschlüsselte Chats machen weder öffentliche Profilangaben noch heruntergeladene Dateien oder sämtliche App-Einstellungen privat.
+Die Datenschutzeinstellungen von White Noise für Windows und Linux umfassen den Gerätetresor, Benachrichtigungen, Netzwerkanfragen und die lokale Kontaktsperre. Die Verschlüsselung der Chats schützt Nachrichteninhalte. Das öffentliche Profil, heruntergeladene Dateien und einige App-Einstellungen fallen nicht unter diesen Schutz.
 
-Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; der Nachrichtenaustausch zwischen verschiedenen Apps und die vollständige Wiederherstellung wurden nicht überprüft.
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux, sofern nicht anders angegeben. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
-## Geräte-Tresor sperren
+## Gerätetresor sperren
 
-Wähle **Jetzt sperren** in der Statusleiste oder drücke **Ctrl+P** und wähle den Befehl in der Befehlspalette. Beim Sperren werden die Verbindungen der Laufzeitumgebung geschlossen, der Tresorschlüssel und der Sitzungsstatus gelöscht, und du kehrst zur Passwortabfrage zurück, ohne das Fenster zu schließen. Gib dein Tresor-Passwort ein und wähle **Entsperren**, um die Verbindung wiederherzustellen.
+Wähle **Jetzt sperren** in der Statusleiste, im Menü der Chatliste oder in der Befehlsliste, die du mit **Strg+P** öffnest. Beim Sperren werden die Verbindungen der App geschlossen und der Tresorschlüssel und der Sitzungszustand gelöscht. Das Fenster bleibt auf dem Passwortbildschirm geöffnet. Gib zum Wiederverbinden das Tresor-Passwort ein.
 
-Ein Konto mit Remote-Signer wird beim Sperren oder Neustarten getrennt, ohne dass du dich abmeldest. Sein privater Identitätsschlüssel bleibt im Signer; der Geräte-Tresor enthält die gespeicherten Client-Sitzungsschlüssel und lokalen Schlüssel.
+Beim Sperren oder Neustart von White Noise wird ein Konto mit Remote-Signer getrennt. Der private Schlüssel der Identität bleibt im Signer. Der Gerätetresor enthält die gespeicherten Client-Sitzungsschlüssel und die lokalen Schlüssel.
 
-**In den Tray schließen** blendet das Fenster nur aus. Das ist keine Tresor-Sperre. Diese Anleitungen belegen unter Linux weder eine automatische Sperre bei Inaktivität noch eine Entsperrung per Biometrie noch eine Sperre gegen Screenshots. Nutze zusätzlich die Bildschirmsperre deines Desktops, wenn du den Computer verlässt.
+**In den Tray schließen** blendet das Fenster nur aus. Der Tresor bleibt geöffnet. Diese Anleitungen behandeln weder automatisches Sperren bei Inaktivität noch biometrische Anmeldung oder das Blockieren von Screenshots. Sperre deshalb auch den Bildschirm deines Computers, wenn du ihn verlässt.
 
-Bewahre das Tresor-Passwort sicher auf. Es gibt keine Möglichkeit, das Passwort wiederherzustellen, ohne die verschlüsselten Geheimnisse zu verlieren. Lies [Dein Konto sichern und wiederherstellen](/docs/using/recovery/linux), bevor du das Gerät wechselst oder ein Zurücksetzen nutzt, bei dem Daten verloren gehen.
+Bewahre das Tresor-Passwort sicher auf. Wenn du es vergisst, musst du den Tresor und die darin verschlüsselten Geheimnisse löschen. Lies [Dein Konto sichern und wiederherstellen](/docs/using/recovery/linux), bevor du das Gerät wechselst oder die App unter Verlust der Daten zurücksetzt.
 
 ## Verstehen, was lokal gespeichert wird
 
-Der Tresor schützt Kontogeheimnisse und einen Schlüssel für verschlüsselte lokale Speicher wie die Sendewarteschlange und den Medien-Cache. Er ist keine Verschlüsselung des ganzen Ordners. Der geprüfte Client schreibt Einstellungen, darunter Entwürfe, private Spitznamen und den Blockierstatus, in eine separate JSON-Einstellungsdatei; auch die IDs ausgeblendeter Nachrichten werden getrennt gespeichert. Gehe nicht davon aus, dass diese Dateien durch das Tresor-Passwort geschützt sind.
+Der Tresor schützt Kontogeheimnisse und einen Schlüssel für verschlüsselte lokale Speicher wie die Sendewarteschlange und den Medien-Cache. Verschlüsselt sind diese Speicher, aber nicht der ganze Ordner. White Noise legt Einstellungen, Entwürfe, private Spitznamen und den Blockierstatus in einer eigenen Einstellungsdatei ab. Die Kennungen ausgeblendeter Nachrichten werden ebenfalls separat gespeichert. Diese Dateien sind nicht durch das Tresor-Passwort geschützt.
 
-Dateien, die du bewusst speicherst oder exportierst, liegen ebenfalls außerhalb dieses Schutzes. Schütze dein Linux-Konto und deinen Speicher und prüfe Backups, bevor du sie teilst. **Einstellungen > Speicher > Speicherort** zeigt den Datenordner der App, nicht jede separate Konfigurationsdatei.
+Auch Dateien, die du selbst speicherst oder exportierst, fallen nicht unter diesen Schutz. Schütze dein Benutzerkonto und deinen Speicher und prüfe Backups, bevor du sie teilst. **Einstellungen > Datenschutz & Speicher > Datenordner** zeigt den Datenordner der App. Unter Linux sind möglicherweise nicht alle separaten Konfigurationsdateien dort zu finden.
+
+Unter Windows ist `%LOCALAPPDATA%\whitenoise` der Datenordner für das Installationsprogramm und die portable ZIP-Datei. Wenn du White Noise deinstallierst oder Setup erneut ausführst, wird der Inhalt des Ordners gelöscht. Lies zuerst die Warnung unter [White Noise installieren und einrichten](/docs/get-started/install/linux#windows).
 
 ## Automatische Link-Anfragen begrenzen
 
-Öffne **Einstellungen > Erweitert > Datenschutz** und schalte **Linkvorschauen** aus, wenn Nachrichten-Links nicht automatisch abgerufen werden sollen. Die Einstellung ist standardmäßig eingeschaltet. Vorschau-Hosts können deine IP-Adresse sehen, und dieser Schalter stoppt neue automatische Vorschauen, macht frühere Anfragen aber nicht rückgängig. Er stoppt keine Anhang-Downloads.
+Öffne **Einstellungen > Verbindung** und schalte **Linkvorschauen** aus, wenn Links in Nachrichten nicht automatisch abgerufen werden sollen. Die Option ist standardmäßig an. Die Anbieter der Vorschauen können deine IP-Adresse sehen. Das Ausschalten verhindert nur neue automatische Vorschauen. Frühere Anfragen sowie Anhang-Downloads bleiben unberührt.
 
 Beim Öffnen eines Nachrichten-Links kann **Diesen Link öffnen?** mit der Website und der vollständigen URL erscheinen, bevor er an deinen Browser übergeben wird. Prüfe beides, bevor du **Öffnen** wählst. Mit **Links zu dieser Website immer öffnen** entfällt die spätere Bestätigung für genau diese Website. Entferne eine Website unter **Vertrauenswürdige Websites** oder nutze **Alle vergessen** und dann **Bestätigen: alle vergessen**, um die Bestätigung für die Liste wiederherzustellen.
 
-Die Bestätigung beim Öffnen von Links verhindert keine automatischen Vorschauanfragen. Schalte Vorschauen separat aus, wenn das dein Ziel ist.
+Die Bestätigung beim Öffnen eines Links unterbindet keine automatischen Vorschauanfragen. Schalte dazu die Vorschauen separat aus.
 
-<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Der Reiter „Datenschutz“ mit eingeschalteten Linkvorschauen und ausgeschaltetem „Nutzung und Diagnose teilen“." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Linkvorschauen und das Teilen von Diagnosedaten sind getrennte Einstellungen. Vorschau-Hosts können deine IP-Adresse erhalten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="Datenschutz-Ansicht in einer früheren Version mit aktivierten Linkvorschauen und deaktiviertem Teilen von Nutzungs- und Diagnosedaten." loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">Linkvorschauen und das Teilen von Diagnosedaten in einer früheren Version. In der aktuellen Version findest du Linkvorschauen unter Einstellungen > Verbindung. Die Freigabe von Diagnosedaten steht unter Einstellungen > Datenschutz &amp; Speicher. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
-## Standortkarten
+<a id="location-cards"></a>
 
-Die erste Standortkarte fragt, bevor sie Kartendaten lädt. Unter **Erweitert > Datenschutz > Location maps** (Standortkarten) kannst du diese Auswahl später ändern. Die Kartenkacheln kommen von OpenStreetMap, und Nominatim erhält für Ortsnamen auf drei Nachkommastellen gerundete Koordinaten. Wenn du Linkvorschauen ausschaltest, werden auch diese Karten ausgeblendet.
+## Standorte
 
-**Open locations in** (Standorte öffnen in) wählt OpenStreetMap, Apple Maps, Kagi Maps oder Google Maps für den externen Link der Karte. Beim Öffnen dieses Links wird der Standort an die gewählte Website gesendet; die Karte selbst nutzt weiterhin OpenStreetMap. Die geprüfte Linux-App zeigt empfangene Standorte an, teilt aber nicht deinen aktuellen Standort.
+Die erste Standortkarte fragt nach, bevor sie Kartendaten lädt. Unter **Einstellungen > Verbindung > Standortkarten** änderst du die Auswahl später. OpenStreetMap liefert die Kartenbilder und sieht deine IP-Adresse und den angezeigten Kartenausschnitt. Nominatim erhält die auf etwa 100 m gerundete Position für Ortsnamen. Wenn du **Linkvorschauen** ausschaltest, verschwinden auch diese Karten.
+
+Unter **Standorte öffnen in** wählst du OpenStreetMap, Apple Maps, Kagi Maps oder Google Maps für den externen Link einer Karte. Wenn du den Link öffnest, wird die Position an den gewählten Anbieter gesendet. Die Karte selbst nutzt weiterhin OpenStreetMap.
+
+Mit **Standort senden** unter **Weitere Werkzeuge** im Nachrichtenfeld kannst du einen Punkt auf der Karte an den Chat senden. Erst wenn du **Standort senden** wählst, wird etwas gesendet. Unter Linux fragt **Aktuellen Standort verwenden** dein System nach deiner Position. Unter Windows meldet die App, dass sie deinen Standort nicht abrufen konnte. Setze dort die Markierung selbst.
 
 ## Benachrichtigungsvorschauen
 
-Öffne **Einstellungen > Benachrichtigungen** und schalte **Nachrichtenvorschau anzeigen** aus, um den Inhalt durch **Neue Nachricht** zu ersetzen. Der Titel der Benachrichtigung wird weiterhin an den Desktop übergeben; das ist also kein Modus für anonyme Benachrichtigungen. Schalte **Desktop-Benachrichtigungen** aus, wenn diese Offenlegung nicht passt, und prüfe auch die Benachrichtigungs- und Sperrbildschirm-Einstellungen deines Desktops.
+Öffne **Einstellungen > Benachrichtigungen** und schalte **Nachrichtenvorschau** aus, damit anstelle des Texts **Neue Nachricht** angezeigt wird. Der Titel der Benachrichtigung wird weiterhin an deine Desktop-Umgebung übermittelt. Schalte **Desktop-Benachrichtigungen** aus, wenn du auch den Titel verbergen willst, und prüfe die Benachrichtigungs- und Sperrbildschirm-Einstellungen deines Systems.
 
-Blockierte Absender und stummgeschaltete Unterhaltungen lösen keine normalen Benachrichtigungen über neue Nachrichten aus. Die weiteren Bedingungen findest du unter [Benachrichtigungen](/docs/using/notifications/linux).
+Blockierte Absender und stummgeschaltete Unterhaltungen lösen keine Benachrichtigungen aus. Weitere Bedingungen stehen unter [Benachrichtigungen](/docs/using/notifications/linux).
 
 ## Kontakt blockieren
 
-1. Öffne die Kontakt-/Profilseite der Person.
+1. Öffne die Kontaktseite der Person.
 2. Wähle **Blockieren**, lies **Diesen Kontakt blockieren?** und bestätige dann mit **Blockieren**.
 
-Das Blockieren ist lokal: Es wird nichts veröffentlicht. Ihre Nachrichten werden hinter einem Anzeigen-Bedienelement eingeklappt, der Verlauf bleibt erhalten, und ein direkter Chat mit ihr hat kein Eingabefeld mehr. Du kannst auf ihrer Seite oder im direkten Chat **Blockierung aufheben** wählen, um wieder Nachrichten zu schreiben. Dadurch wird die Person nicht aus gemeinsamen Gruppen entfernt, und Kopien von Nachrichten auf anderen Geräten werden nicht gelöscht.
+Die Blockierung gilt lokal und veröffentlicht nichts. Die Nachrichten der Person bleiben ausgeblendet, bis du sie einblendest. In einem direkten Chat mit ihr verschwindet das Nachrichtenfeld. Der Verlauf bleibt erhalten. Wähle auf ihrer Kontaktseite oder im direkten Chat **Blockierung aufheben**, um wieder Nachrichten auszutauschen. Die Person bleibt in gemeinsamen Gruppen und Nachrichtenkopien auf anderen Geräten bleiben erhalten.
 
-Linux bietet in diesen Einstellungen nicht den mobilen Ablauf **Block and Report** (Blockieren und melden). Siehe [Kontakte](/docs/using/contacts/linux), um eine Person zu finden und deine lokalen Bezeichnungen zu verwalten.
+Der Ablauf **Blockieren und melden** aus den mobilen Apps ist in der Desktop-App nicht verfügbar. Siehe [Kontakte](/docs/using/contacts/linux) zum Finden von Personen und Verwalten deiner lokalen Bezeichnungen.
 
 ## Grenzen von Proxy und Diagnose
 
-Unter **Netzwerk & Relays** gibt es **Use a SOCKS5 proxy** (SOCKS5-Proxy verwenden). Speichere die Änderungen und starte neu, um sie anzuwenden. Relay-Namen werden über den Proxy aufgelöst, Prüfungen von Medien-Hosts nutzen aber weiterhin lokales DNS. Externe Browser und andere Apps nutzen diese Einstellung nicht. Betrachte den Schalter nicht als geräteweite Anonymitätsgarantie.
+Unter **Einstellungen > Verbindung > SOCKS5-Proxy** findest du **SOCKS5-Proxy verwenden**. Speichere Änderungen und starte die App neu, damit sie wirksam werden. Die Relay-Namen werden über den Proxy aufgelöst. Die Prüfung von Medienservern verwendet weiterhin das lokale DNS. Externe Browser, andere Apps und die Update-Prüfung unter Windows umgehen den Proxy; der Schalter deckt also nur die Relay- und App-Verbindungen von White Noise ab.
 
-**Nutzung und Diagnose teilen** und **Audit-Protokolle** sind getrennte Opt-in-Einstellungen, die beide zunächst ausgeschaltet sind. Metriken können eine Installationskennung, App- und Geräteangaben und Relay-Bezeichnungen enthalten, und ihr Collector erhält deine IP-Adresse. Audit-Protokolle enthalten Diagnoseaktivität und gehashte Kennungen. Die Aufbewahrung auf Linux-Servern und das Übertragungsverhalten des Audit-Trackers sind durch diese Anleitungen nicht belegt; siehe [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics), bevor du Protokolle aktivierst oder teilst.
+**Nutzung und Diagnose teilen** und **Audit-Protokolle** sind getrennte Einstellungen, beide sind zunächst aus. Metriken können eine Installationskennung, Angaben zur App und zum Gerät sowie Relay-Bezeichnungen enthalten. Der Empfänger erhält deine IP-Adresse. Audit-Protokolle enthalten Diagnoseaktivitäten und gehashte Kennungen. Wie lange der Server die Daten aufbewahrt und wie er die Audit-Protokolle empfängt, wurde nicht geprüft. Lies [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics), bevor du sie aktivierst oder Protokolle teilst.
 
 Dein Nostr-Profil und dein Profilbild sind öffentlich. Verwende einen Namen und ein Foto, die du ohne Bedenken veröffentlichen kannst; Anhänge in verschlüsselten Chats gehen einen anderen Weg. Siehe [Dein Profil](/docs/using/profiles/linux) und die [Datenschutzerklärung](/privacy).

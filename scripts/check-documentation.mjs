@@ -29,6 +29,7 @@ for (const revision of [
     baseline.development.tutorial.mdkSource,
     baseline.android.releaseSource,
     baseline.linux.releaseSource,
+    baseline.linux.captureSource,
     ...baseline.ios.captureBuilds.map((build) => build.source),
     baseline.connector.connectorSource,
 ])
@@ -92,6 +93,8 @@ const requiredTasks = [
     "using/privacy/ios",
     "using/privacy/linux",
     "using/privacy/macos",
+    "using/devices/android",
+    "using/agents/android",
     "troubleshooting/access",
     "troubleshooting/invitations",
     "troubleshooting/delivery",
@@ -322,8 +325,9 @@ for (const capture of captures) {
             );
     } else if (kind === "desktop") {
         assert.equal(capture.platform, "linux");
-        assert.equal(capture.source, baseline.linux.releaseSource);
-        assert.equal(capture.build, baseline.linux.releaseVersion);
+        // Desktop images keep the release they were captured from; text follows the newer baseline.
+        assert.equal(capture.source, baseline.linux.captureSource);
+        assert.equal(capture.build, baseline.linux.captureVersion);
         const prefix = `https://github.com/marmot-protocol/whitenoise-linux/releases/download/${capture.build}/WhiteNoise-${capture.build}-`;
         assert(
             ["linux-amd64.tar.gz", "linux-arm64.tar.gz", "x86_64.AppImage", "x86_64.flatpak"].some(

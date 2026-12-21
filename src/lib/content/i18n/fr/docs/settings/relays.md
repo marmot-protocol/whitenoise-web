@@ -9,7 +9,7 @@ Les relais permettent à votre profil de publier des informations, de recevoir d
 | Publication | Où je publie (Profil) | Relais de compte | Publie votre profil et vos informations de connexion. Les modifications sont publiées sous forme de votre liste de relais NIP-65. |
 | Réception | Où je reçois (Boîte de réception) | Relais de boîte de réception | L’endroit où l’on vous envoie des invitations à des discussions et à des groupes. Les modifications sont publiées sous forme de votre liste de relais de réception. |
 
-Les commandes de relais Android et iOS ci-dessous exigent des URL wss://. Pour les commandes de relais Linux, voir [Paramètres Linux](/docs/settings/linux). Pour macOS, voir [Paramètres macOS](/docs/settings/macos#relays).
+Les commandes de relais Android et iOS ci-dessous exigent des URL wss://. Pour les commandes de relais Windows et Linux, voir [Paramètres sous Linux et Windows](/docs/settings/linux). Pour macOS, voir [Paramètres macOS](/docs/settings/macos#relays).
 
 ## Android
 
@@ -29,11 +29,17 @@ Ouvrez le relais et touchez **Supprimer le relais**, puis confirmez. Ce profil c
 
 ### Listes de relais
 
-L’état affiche Publiée, Manquante ou Statut indisponible. **Actualiser le statut** vérifie de nouveau l’état. **Publier les listes manquantes** publie les listes manquantes pour que l’on puisse trouver où vous joindre. Si la publication échoue, vos réglages de relais sont conservés.
+L’état affiché est « Publiée », « Manquante » ou « État indisponible ». **Actualiser les listes publiées** vérifie de nouveau l’état. **Publier les listes manquantes** publie les listes manquantes pour que les autres sachent où vous joindre. En cas d’échec de la publication, vos réglages de relais sont conservés.
 
 Un relais marqué **Action requise** a été importé avec une adresse qui n’est pas une adresse wss:// sécurisée, ou qui ne peut pas être utilisée. Ses affectations de rôles ont été conservées lors de l’importation. Ajoutez un relais sécurisé pour le remplacer ou supprimez le relais importé.
 
 Un relais .onion importé est marqué **Nécessite Tor**. White Noise ne se connecte pas via Tor et ignore donc ce relais. Si vous modifiez les listes ici, elles sont republiées sans ce relais.
+
+### Remise des invitations
+
+**Remise des invitations** vérifie les relais de votre liste **Où je reçois**. **Vérifier les relais de réception** demande à chaque relais vos invitations, comme le ferait la personne qui vous en envoie une. Cette action ne change rien. Chaque relais affiche ensuite **Boîte vérifiée**, **Boîte non vérifiée** ou **A refusé votre boîte**.
+
+Si des invitations risquent de ne pas vous parvenir, un avertissement s’affiche, par exemple **Un seul relais de réception** ou **Certains relais de réception ont refusé votre boîte**. **Ajouter un relais de réception de secours**, **Ajouter un relais de réception** et **Retirer de la liste de réception** vous permettent de corriger votre liste de réception. Rien n’est publié avant que vous confirmiez. Si un relais retiré de la liste de réception figure aussi sous **Où je publie**, il y reste.
 
 ### Rétablir les valeurs par défaut
 
@@ -41,7 +47,7 @@ Un relais .onion importé est marqué **Nécessite Tor**. White Noise ne se conn
 
 ### Contacter l’assistance
 
-**Discuter avec l'assistance** (sous **Paramètres > Aide et assistance**) nécessite un relais de réception publié sur le profil. Si l’écran d’assistance indique **Les relais du profil nécessitent votre attention**, touchez **Ouvrir les relais**.
+**Discutez avec l’équipe de White Noise** (dans **Paramètres > Aide et assistance**) nécessite un relais de réception publié sur le profil. Si l’écran d’assistance affiche **Les relais du profil nécessitent votre attention**, touchez **Ouvrir les relais**.
 
 ## iOS
 
@@ -58,6 +64,8 @@ Pour supprimer un relais, balayez-le vers la gauche et supprimez-le, ou touchez 
 
 **Listes de relais publiées** comporte des lignes dépliables **NIP-65** et **Boîte de réception** avec les relais publiés dans chaque liste et un compteur. Le pied de page indique **Toutes les listes de relais sont publiées.**, ou nomme les listes manquantes et vous demande d’ajouter un relais pour les publier. Si l’écran ne se charge pas, touchez **Réessayer**.
 
+Lors de la connexion, White Noise vérifie les listes de relais de ce profil et peut proposer des modifications avant que vous ne continuiez. Un relais dont la suppression est proposée peut indiquer une raison telle que « Ce relais est payant. », « Ce relais demande une connexion que White Noise ne peut pas lui fournir. » ou « Ce relais n’est plus en service. » Lorsque la vérification est incomplète, l’enregistrement de la proposition demande **Enregistrer sans vérification complète ?**. **Enregistrer quand même** publie la modification, et des relais défaillants qu’elle contient pourraient empêcher d’autres personnes de vous trouver ou d’atteindre votre boîte de réception. Si un relais limite la vérification, patientez un instant et réessayez.
+
 ## Clés d’invitation
 
-Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur des relais pour que d’autres personnes puissent vous ajouter à des groupes. Voir [Identité et clés](/docs/settings/identity) et Groupes pour [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) ou [Linux](/docs/using/groups/linux).
+Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur des relais pour que d’autres personnes puissent vous ajouter à des groupes. Voir [Identité et clés](/docs/settings/identity) et Groupes pour [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) ou [Windows et Linux](/docs/using/groups/linux).

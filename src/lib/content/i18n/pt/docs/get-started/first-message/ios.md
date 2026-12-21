@@ -6,7 +6,7 @@ Você pode iniciar um chat direto em **Nova mensagem** usando o endereço Nostr 
 
 ## Iniciar um chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra de ferramentas de Bate-papos com o botão Nova mensagem no canto superior direito." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Em Bate-papos, use o botão Nova mensagem no canto superior direito. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Tela Bate-papos mostrando o botão de perfil, filtro, pesquisa, botão Nova mensagem e o grupo fictício Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Em Bate-papos, use o botão Nova mensagem no canto superior direito. Selecione a imagem para ampliar.</figcaption></figure>
 
 1. Em **Bate-papos**, toque em **Nova mensagem** para abrir a tela **Novo chat**.
 2. Digite o endereço Nostr ou o npub da pessoa, ou toque em **Escanear código QR** para escanear o código do perfil dela.
@@ -15,6 +15,8 @@ Você pode iniciar um chat direto em **Nova mensagem** usando o endereço Nostr 
 Se você já tem um chat com essa pessoa, o White Noise pede que você escolha uma conversa existente ou toque em **Iniciar nova conversa**. Se a busca não encontrar nenhum perfil, confirme o endereço com a pessoa. Se a busca ou a criação do chat falhar, verifique sua conexão e toque em **Tentar novamente**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Tela Novo chat com Novo grupo, Escanear código QR e um campo de busca por nome ou npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Pesquise por nome ou npub na parte inferior, ou escolha Escanear código QR. Este exemplo não tem contatos existentes. Selecione a imagem para ampliar.</figcaption></figure>
+
+No iPad, a lista de conversas e a conversa aberta podem ficar lado a lado. Até você escolher uma conversa, o lado direito mostra **Selecione uma conversa**.
 
 ## Enviar sua primeira mensagem
 

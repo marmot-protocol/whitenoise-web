@@ -10,9 +10,10 @@ import TextLink from "#lib/components/system/TextLink.svelte";
 import { href, t, tp } from "#lib/i18n/page.js";
 import { canonicalUrl } from "#lib/seo.js";
 
-// Store names are product names and stay as written; GitHub Release and DMG labels are messages.
+// Store names are product names and stay as written; GitHub Release and Download labels are messages.
+// Windows and Linux share the linux guide slugs; each desktop system gets its own card.
 const options: {
-    key: "iphone" | "android" | "mac";
+    key: "iphone" | "android" | "mac" | "linux" | "windows";
     setup: string;
     downloads: {
         label?: string;
@@ -56,13 +57,33 @@ const options: {
             },
         ],
     },
+    {
+        key: "linux",
+        setup: "/docs/get-started/install/linux",
+        downloads: [
+            {
+                message: "stores.githubRelease",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest",
+            },
+        ],
+    },
+    {
+        key: "windows",
+        setup: "/docs/get-started/install/linux#windows",
+        downloads: [
+            {
+                message: "stores.download",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe",
+            },
+        ],
+    },
 ];
 const schema = $derived({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
-    operatingSystem: ["iOS", "Android", "macOS"],
+    operatingSystem: ["iOS", "Android", "macOS", "Windows", "Linux"],
     description: t("schema.description"),
     url: canonicalUrl(href("/download")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -113,6 +134,7 @@ const schema = $derived({
                 <TextLink href={href("/docs/get-started/first-message/ios")}>{t("firstMessage.iphone")}</TextLink>
                 <TextLink href={href("/docs/get-started/first-message/android")}>{t("firstMessage.android")}</TextLink>
                 <TextLink href={href("/docs/get-started/first-message/macos")}>{t("firstMessage.mac")}</TextLink>
+                <TextLink href={href("/docs/get-started/first-message/linux")}>{t("firstMessage.desktop")}</TextLink>
                 <TextLink href={href("/faq")}>{t("firstMessage.faq")}</TextLink>
             </div>
         </div>

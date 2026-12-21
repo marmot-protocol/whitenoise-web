@@ -1,18 +1,19 @@
 # 群组
 
-在 White Noise for Linux 中创建群组、查看邀请和管理成员。
+在 Windows 和 Linux 上的 White Noise 中创建和管理群聊。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1` 和模拟的离线数据。控件可能有所不同；跨客户端消息收发和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
 ## 创建群组
 
 1. 在 Chats（聊天）中，打开 **New chat**（新聊天），然后选择 **New group**（新建群组）。
 2. 输入 **Group name**（群组名称）。
-3. 如有需要，可点击 **Choose image**（选择图片）或 **Create from emoji**（用表情创建）来设置群组照片。**Remove**（移除）会清除你在设置过程中选择的照片。
-4. 在 **First member**（第一位成员）下，搜索你的联系人并选择一人，或粘贴一个 Nostr 地址。
-5. 如果地址旁出现 **Look up**（查找），请先完成查找，然后点击 **Create group**（创建群组）。
+3. 如需设置群组照片，可选择 **Choose image** 或 **Create from emoji**。设置时可选择 **Remove** 清除已选的照片。
+4. 在 **Members** 下搜索联系人，或粘贴一个或多个公钥，再选择 **Add**。如果输入的是 Nostr 地址，请选择 **Look up**，并核对找到的人。
+5. 如有需要，可以填写 **Description**，并为 **Disappearing messages** 选择计时器。
+6. 选择 **Create group**。
 
-在 Linux 版，必须先选一位其他成员，才能通过这个流程创建群组。创建之后，可以使用 Members（成员）邀请更多人。
+输入群组名称并添加至少一位其他成员后，才可选择 **Create group**。群组创建后，可用 **Members** 邀请更多成员。
 
 ## 接受邀请
 
@@ -20,11 +21,11 @@
 
 ## 打开群组设置或成员列表
 
-点击对话名称或头像，或点击标题栏的 **Settings**（设置）控件，即可打开 **Group settings**（群组设置）。单独的 **Members** 控件会打开成员列表。
+点击对话名称、头像或标题栏中的设置控件，即可打开 **Group settings**。点击独立的 **Members** 控件可打开成员列表。Group settings 中的 **Group relays** 会显示群组使用的中继器。
 
-成员可以查看群组的名称、描述、照片和阅后即焚计时。只有管理员才能看到用于更改群组详情、邀请他人和管理管理员权限的控件。
+成员可以查看群组名称、描述、照片和阅后即焚计时器。只有管理员能看到用于更改群组详情、管理成员及管理员权限的控件。
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="虚构的 Acorn expedition 群组的群组设置，显示其照片、描述和 Rename 控件。" loading="lazy" width="700" height="610" /></a><figcaption class="type-small">打开 Group settings 可编辑你管理的群组。截图使用的是一个虚构的单人群组；邀请的送达未经测试。点击图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="虚构的橡果探险队的群组设置，显示群组照片、描述和 Rename 控件。" loading="lazy" width="700" height="610" /></a><figcaption class="type-small">较早版本的群组设置，使用虚构的单人群组。未测试邀请是否送达。选择图片可放大。</figcaption></figure>
 
 ## 编辑群组详情
 
@@ -66,11 +67,15 @@
 
 > 退出后你将不再收到新消息。要重新加入，需要新的邀请。如果需要由其他人管理群组，请在退出或卸任之前先提升对方为管理员。
 
-打开 Group settings，点击 **Leave group**（退出群组），并确认 **Leave**（退出）。
+打开 Group settings，点击 **Leave group**。查看 **Leave this group?** 提示，再选择 **Leave** 确认。
+
+> **删除群组前：** 如果群组里只剩你一人，Group settings 会显示 **Delete group**，取代 **Leave group**。删除后，对话及消息会从此设备中移除，且无法撤销。请先导出需要保留的内容。
+
+要删除群组，请选择 **Delete group**，查看 **Delete this group?** 提示，然后选择 **Delete**。
 
 ## 保存聊天记录
 
-Group settings 中包含 **Export chat**（导出聊天），提供 **HTML** 和 **Markdown** 两个选项。它们会根据已加载的聊天窗口生成可阅读的文件，而不是可恢复的账号备份。请阅读[消息](/docs/using/messages/linux#export-a-conversation)中的导出警告和步骤。
+在 Group settings 中，**Export chat** 提供 **HTML** 和 **Markdown** 两种格式。应用会将已加载的历史记录导出为可以阅读的文件，无法将该文件用作恢复账号的备份。请在[消息](/docs/using/messages/linux#export-a-conversation)中查看导出前的警告和操作步骤。
 
 ## 相关内容
 

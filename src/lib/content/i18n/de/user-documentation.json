@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS-Einstellungen",
-        "description": "Finde eine White-Noise-Einstellung auf dem iPhone und sieh, was sie ändert."
+        "description": "Finde eine White-Noise-Einstellung auf dem iPhone, verknüpfe deine Geräte und sieh, was jede Einstellung ändert."
     },
     "settings/android/diagnostics": {
         "title": "Android-Diagnose und lokale Protokolle",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "White Noise installieren und einrichten",
-        "description": "Installiere White Noise auf dem iPhone und erstelle ein Profil."
+        "description": "Installiere White Noise auf dem iPhone, erstelle ein Profil und verknüpfe es mit einem weiteren deiner Geräte."
     },
     "get-started/first-message/android": {
         "title": "Nachricht senden",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "Gruppen",
-        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, verlasse oder lösche sie und stelle eine Gruppe wieder her, die auf dem iPhone nicht mehr synchronisiert wird."
+        "description": "Erstelle eine Gruppe, verwalte Mitglieder und Einstellungen, prüfe ihre Verschlüsselung, verlasse oder lösche sie und stelle eine Gruppe wieder her, die auf dem iPhone nicht mehr synchronisiert wird."
     },
     "using/messages/android": {
         "title": "Nachrichten",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Nachrichten",
-        "description": "Sende Text, diktiere eine Nachricht und nutze eigene Emojis, Sticker, Sprachnachrichten und Umfragen auf dem iPhone."
+        "description": "Sende Text, diktiere eine Nachricht, reagiere, teile Profile, chatte mit einem Agenten und nutze eigene Emojis, Sticker, Sprachnachrichten und Umfragen auf dem iPhone."
     },
     "using/media/android": {
         "title": "Medien und Downloads",
@@ -101,7 +101,15 @@
     },
     "using/privacy/ios": {
         "title": "Datenschutz- und Sicherheitseinstellungen",
-        "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Benachrichtigungen, Link-Vorschauen und Löschen der App-Daten auf dem iPhone."
+        "description": "Datenschutz im App-Umschalter, Automatische Sperre, Blockieren, Laden von Medien und Links, Blockierungsmodus und Löschen der App-Daten auf dem iPhone."
+    },
+    "using/devices/android": {
+        "title": "Verknüpfte Geräte",
+        "description": "Verknüpfe unter Android ein weiteres Gerät mit deinem White-Noise-Konto, prüfe, ob es synchronisiert wird, und entferne es."
+    },
+    "using/agents/android": {
+        "title": "Mit KI-Agenten chatten",
+        "description": "Verfolge, steuere, genehmige und stoppe die Arbeit eines KI-Agenten in einem White-Noise-Chat unter Android."
     },
     "troubleshooting/access": {
         "title": "Kontozugriff",
@@ -185,51 +193,51 @@
     },
     "using/profiles/linux": {
         "title": "Dein Profil",
-        "description": "Bearbeite und teile dein öffentliches Profil, wechsle oder füge Linux-Konten hinzu und unterscheide das Abmelden vom Entfernen eines Kontos."
+        "description": "Bearbeite und teile dein öffentliches Profil, wechsle oder ergänze Konten unter Windows oder Linux und erfahre, wie sich Abmelden und Löschen eines Kontos unterscheiden."
     },
     "using/contacts/linux": {
         "title": "Kontakte",
-        "description": "Durchsuche und teile Kontakte, speichere lokale Spitznamen, importiere oder exportiere CSV und JSON und entferne oder blockiere Personen unter Linux."
+        "description": "Durchsuche und teile Kontakte, speichere private Spitznamen, Notizen und Fotos, importiere oder exportiere CSV- und JSON-Dateien und entferne oder blockiere Kontakte unter Windows oder Linux."
     },
     "using/groups/linux": {
         "title": "Gruppen",
-        "description": "Erstelle Linux-Gruppen und tritt ihnen bei, bearbeite Gruppendetails, lade Mitglieder ein, verwalte Admins, stelle verschwindende Nachrichten ein und verlasse Gruppen sicher."
+        "description": "Erstelle Gruppen unter Windows oder Linux oder tritt ihnen bei, bearbeite Gruppendetails, lade Mitglieder ein, verwalte Admins, stelle selbstlöschende Nachrichten ein und verlasse oder lösche Gruppen sicher."
     },
     "using/messages/linux": {
         "title": "Nachrichten",
-        "description": "Sende, antworte, bearbeite, leite weiter, durchsuche den lokalen Verlauf, exportiere lesbare Transkripte und lösche Nachrichten unter Linux."
+        "description": "Sende und beantworte Nachrichten, bearbeite sie, leite sie weiter oder lösche sie unter Windows oder Linux. Durchsuche den lokalen Verlauf und exportiere lesbare Gesprächsverläufe."
     },
     "using/media/linux": {
         "title": "Fotos, Dateien und Sprachnachrichten",
-        "description": "Sende Dateien und Sprachaufnahmen, zeige Anhänge in der Vorschau an und speichere sie, transkribiere Audio lokal und steuere Linkvorschauen unter Linux."
+        "description": "Sende Dateien, Sprachaufnahmen und Standorte, prüfe und speichere Anhänge, transkribiere Aufnahmen lokal und verwalte Linkvorschauen unter Windows oder Linux."
     },
     "using/notifications/linux": {
         "title": "Benachrichtigungen",
-        "description": "Lege Linux-Desktop-Hinweise, den Datenschutz von Vorschauen und Töne fest, schalte Chats stumm und finde fehlende Benachrichtigungen."
+        "description": "Richte Desktop-Benachrichtigungen unter Windows oder Linux ein, passe Vorschauen und Töne an, schalte Chats stumm und finde heraus, warum Benachrichtigungen fehlen."
     },
     "settings/linux": {
-        "title": "Linux-Einstellungen",
-        "description": "Finde die Linux-Einstellungen für Start, Erscheinungsbild, Benachrichtigungen, Netzwerk, Identität, Speicher und Datenschutz, mit den Grenzen jeder Backup-Steuerung."
+        "title": "Einstellungen unter Linux und Windows",
+        "description": "Finde die Einstellungsseiten in der White-Noise-Desktop-App unter Windows und Linux, von Konto und Geräten bis zu Verbindung und Start."
     },
     "settings/linux/diagnostics": {
-        "title": "Linux-Diagnose und lokale Protokolle",
-        "description": "Verstehe das Teilen von Diagnosedaten unter Linux, die separate Aufzeichnung von Audit-Protokollen, das Löschen von Dateien und die Grenzen der verfügbaren Angaben zur Aufbewahrung."
+        "title": "Diagnose und lokale Protokolle unter Linux und Windows",
+        "description": "Erfahre, wie du unter Windows und Linux Diagnosedaten teilst, separat Audit-Protokolle aufzeichnest und Dateien löschst und was über die Aufbewahrung bekannt ist."
     },
     "get-started/install/linux": {
         "title": "White Noise installieren und einrichten",
-        "description": "Wähle ein Linux-AppImage, Flatpak oder einen portablen Tarball, erstelle deinen Geräte-Tresor und füge ein Konto mit lokalem Schlüssel oder Remote-Signer hinzu."
+        "description": "Installiere White Noise unter Windows oder Linux, halte die App aktuell, erstelle deinen Geräte-Tresor und füge ein neues oder vorhandenes Konto hinzu."
     },
     "get-started/first-message/linux": {
         "title": "Nachricht senden",
-        "description": "Prüfe die Bereitschaft von Relays und Einladungsschlüsseln, starte einen Linux-Chat aus Kontakten oder erstelle eine Gruppe, sende eine Nachricht und antworte auf Einladungen."
+        "description": "Prüfe Relays und Einladungsschlüssel, starte einen Chat oder eine Gruppe unter Windows oder Linux, sende eine Nachricht und antworte auf Einladungen."
     },
     "using/recovery/linux": {
         "title": "Dein Konto sichern und wiederherstellen",
-        "description": "Sichere lokale Identitäten oder Remote-Signer getrennt von den Linux-Einstellungen und verstehe, was Passwortverlust, Abmelden und Entfernen kosten können."
+        "description": "Sichere lokale Identitäten oder Remote-Signer unter Windows oder Linux, verknüpfe ein weiteres Gerät und erfahre, welche Daten durch Deinstallation, Passwortverlust, Abmelden oder Löschen verloren gehen können."
     },
     "using/privacy/linux": {
         "title": "Datenschutzeinstellungen",
-        "description": "Nutze das Sperren des Linux-Tresors, Link- und Kartenoptionen, Benachrichtigungsvorschauen, das Blockieren von Kontakten und Proxy-Einstellungen, ohne von einer Verschlüsselung des ganzen Ordners auszugehen."
+        "description": "Sperre den Tresor und verwalte Links, Standorte, Benachrichtigungsvorschauen, blockierte Kontakte und Proxy-Einstellungen unter Windows oder Linux. Die Verschlüsselung deckt nicht den gesamten Datenordner ab."
     },
     "settings/macos": {
         "title": "macOS-Einstellungen",

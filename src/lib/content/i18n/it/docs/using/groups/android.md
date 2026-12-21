@@ -18,6 +18,8 @@ Risultato atteso: compare **Creazione gruppo…**, poi **Chat creata**. Se la co
 
 Apri la conversazione e tocca la sua intestazione. I dettagli del gruppo mostrano **Gruppo · N membri** e azioni rapide per **Silenzia** (**Riattiva notifiche** una volta silenziato), **A scomparsa** e **Cerca**. Gli admin vedono anche le opzioni di gestione.
 
+Nei dettagli del gruppo compare anche **Crittografia a sicurezza quantistica** quando sono usati i relativi algoritmi. **Aggiornamento alla sicurezza quantistica…** indica che White Noise attende di ricevere la chat aggiornata.
+
 Tocca **Relay del gruppo** per vedere e copiare i relay configurati per questa chat. L'elenco non mostra se ogni relay è connesso in questo momento. Solo gli admin possono modificare questi relay, e la loro modifica non è ancora disponibile in White Noise.
 
 <figure><a href="/docs/android/group-actions.svg"><img src="/docs/android/group-actions.svg" alt="Azioni rapide del gruppo per silenziare, messaggi effimeri e ricerca." loading="lazy" width="360" height="100" /></a><figcaption class="type-small">Silenzia, A scomparsa e Cerca aprono i controlli per questa conversazione. Seleziona l'immagine per ingrandirla.</figcaption></figure>
@@ -32,7 +34,7 @@ La ricerca sul web invia la tua query e il tuo indirizzo IP a DuckDuckGo e agli 
 
 1. Nei dettagli del gruppo, tocca **Modifica nome e descrizione del gruppo**.
 2. In **Modifica gruppo**, cambia il **Nome del Gruppo** o la **Descrizione (facoltativa)**.
-3. Tocca **Aggiungi foto** o **Cambia foto**, poi scegli un'immagine da Foto o File. Puoi anche toccare **Cerca immagine sul web**, che invia la tua ricerca e il tuo indirizzo IP a DuckDuckGo e agli host delle immagini, oppure toccare **Crea con emoji** e scegliere una o due emoji. **Rimuovi foto** elimina l'immagine attuale.
+3. Tocca **Aggiungi foto** o **Cambia foto**, poi scegli un'immagine da Foto o File. Puoi anche toccare **Cerca immagine sul web**, che invia la tua ricerca e il tuo indirizzo IP a DuckDuckGo e agli host delle immagini, oppure toccare **Crea da emoji** e scegliere una o due emoji. **Rimuovi foto** elimina l'immagine attuale.
 4. Tocca **Salva gruppo**.
 
 Se il caricamento di un'immagine non riesce, prova con un PNG o un JPEG.
@@ -41,7 +43,7 @@ Se il caricamento di un'immagine non riesce, prova con un PNG o un JPEG.
 
 > I membri rimossi perdono l'accesso alla chat e non vengono avvisati. La rimozione non può cancellare i messaggi che hanno già ricevuto.
 
-- **Aggiungere:** tocca **Aggiungi membri** e scegli le persone. Una schermata di riepilogo mostra il gruppo di destinazione, le persone selezionate e l'account che stai usando. Tocca **Aggiungi membro** o **Aggiungi membri** per inviare gli inviti, oppure **Annulla**. Nei gruppi da 150 membri in su, gli inviti aggiuntivi potrebbero non essere recapitati in modo affidabile; puoi comunque continuare.
+- **Aggiungi:** tocca **Aggiungi membri** e scegli le persone. Una schermata di verifica mostra il gruppo a cui le aggiungi, le persone selezionate e l’account con cui stai agendo. Tocca **Aggiungi membro** o **Aggiungi membri** per inviare gli inviti, oppure **Annulla**. Nei gruppi con almeno 1.000 membri, White Noise avvisa che ulteriori inviti potrebbero non essere consegnati in modo affidabile. Puoi comunque continuare.
 - **Rimuovere:** nel menu del membro, scegli **Rimuovi dal gruppo** e conferma.
 - **Concedere o revocare il ruolo di admin:** nel menu del membro, scegli **Concedi admin** o **Revoca admin**.
 - **Trasferire il ruolo di admin:** tocca **Trasferisci l’amministrazione** e scegli un membro. Lasci subito il ruolo.

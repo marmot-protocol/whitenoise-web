@@ -1,24 +1,26 @@
 # Notifications
 
-Gérez les alertes du bureau, les sons et les aperçus de messages dans White Noise pour Linux.
+Réglez les alertes de bureau, les sons et les aperçus des messages dans White Noise sous Windows et Linux.
 
-Le texte suit la [source Linux vérifiée](/docs/compatibility#linux). Les captures d’écran montrent `v2026.10.6-build.1` avec des données synthétiques hors ligne. Les commandes peuvent différer ; la messagerie entre clients différents et la récupération complète n’ont pas été vérifiées.
+Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)) et s’appliquent à Windows et à Linux, sauf indication contraire. Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
 ## Choisir ce qui apparaît sur votre bureau
 
 > Les notifications du bureau s’affichent en dehors de la conversation chiffrée. Le centre de notifications ou l’écran de verrouillage de votre bureau peut les exposer. Désactiver les aperçus de messages masque le texte du message, mais le titre de la notification reste visible.
 
 1. Ouvrez **Settings > Notifications**.
-2. Sous **Incoming messages**, réglez **Desktop notifications** pour activer ou désactiver les alertes de messages.
-3. Réglez **Play a sound** pour l’audio des notifications.
-4. Désactivez **Show message preview** si vous voulez que le corps indique **New message** au lieu d’afficher le texte du message.
-5. Utilisez **Send test** sous **Send a test notification** pour vérifier les choix actuels de son et d’aperçu.
+2. Sous **Desktop alerts**, réglez **Desktop notifications** pour activer ou désactiver les alertes de message.
+3. Réglez **Desktop alert sound** pour le son des notifications.
+4. Désactivez **Message previews** pour afficher **New message** à la place du texte du message.
+5. Choisissez **Send test** à côté de **Send a test notification** pour vérifier les réglages actuels du son et de l’aperçu.
 
-Le bouton de test envoie une alerte même lorsque Desktop notifications est désactivé, afin que vous puissiez examiner l’alerte avant de l’activer. Les aperçus de messages et les sons de notification sont activés dans une nouvelle configuration ; vérifiez-les avant d’utiliser White Noise sur un écran partagé.
+Les réglages du son, des aperçus et des tests fonctionnent uniquement si **Desktop notifications** est activé. Les notifications de bureau, les sons et les aperçus sont activés par défaut sur une nouvelle installation. Vérifiez-les avant d’utiliser White Noise sur un écran partagé.
 
-**Interface sounds** est un interrupteur distinct pour de courtes sonneries lorsqu’un message part, arrive ou ne peut pas être envoyé. Désactivez-le aussi si vous voulez couper ces sons de l’application.
+**Message tones**, sous **In-app sounds**, est une option séparée pour les sons brefs joués à l’envoi ou à la réception d’un message, ou en cas d’échec de l’envoi. Désactivez-la aussi si vous souhaitez couper ces sons.
 
-<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Interrupteurs de notification du bureau, de son et d’aperçu des messages avec le bouton Send test." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Les alertes du bureau, les sons de notification, les sons de l’interface et les aperçus de messages ont des interrupteurs distincts. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+Sous Windows, les alertes apparaissent comme des notifications émises par une icône White Noise temporaire dans la zone de notification et utilisent le son système Astérisque. Sous Linux, les alertes sont transmises au service de notification de votre environnement de bureau.
+
+<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Réglages des notifications de bureau, du son et des aperçus de messages, avec le bouton Send test, dans une version antérieure." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Paramètres de notification dans une version antérieure. La version actuelle les regroupe sous Desktop alerts et In-app sounds. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Mettre une conversation en sourdine
 
@@ -28,28 +30,28 @@ Le bouton de test envoie une alerte même lorsque Desktop notifications est dés
 
 La mise en sourdine modifie votre préférence locale, et non l’appartenance au groupe ni les réglages des autres personnes. Elle est distincte de la désactivation des notifications du bureau pour toute l’application.
 
-La cloche dans l’en-tête d’une conversation ouvre sa boîte de mentions ; ce n’est pas l’interrupteur de sourdine. Utilisez le menu de la liste des discussions pour Mute et Unmute.
+La cloche dans l’en-tête d’une conversation ouvre sa boîte **Mentions**. Pour couper ou rétablir les notifications, utilisez Mute ou Unmute dans le menu de la liste des discussions.
 
 ## Comprendre quand une alerte est envoyée
 
-Un message entrant peut déclencher une notification lorsque vous consultez une autre discussion ou que l’application est en arrière-plan. White Noise n’affiche pas l’alerte lorsque sa fenêtre est active et que vous consultez déjà cette conversation.
+La réception d’un message peut déclencher une notification si vous consultez une autre discussion ou si l’application est en arrière-plan. White Noise ne déclenche pas d’alerte si sa fenêtre est active et que vous consultez déjà cette conversation.
 
-Les discussions en sourdine, vos propres messages et les messages de personnes que vous avez bloquées ne produisent pas d’alertes de bureau entrantes. Les modifications, les réactions, les suppressions et les lignes système ne sont pas des alertes de nouveau message. Les comptes connectés peuvent recevoir des messages en arrière-plan sans être le compte que vous consultez actuellement.
+Les discussions en sourdine, vos propres messages et les messages des personnes bloquées ne déclenchent pas d’alerte. Les modifications, réactions, suppressions et événements système ne déclenchent pas d’alerte de nouveau message. Les comptes connectés peuvent recevoir des messages en arrière-plan pendant que vous consultez un autre compte.
 
-Pour recevoir les alertes du bureau, laissez White Noise ouvert et gardez le compte connecté. Verrouiller White Noise ferme son environnement de messagerie jusqu’à ce que vous le déverrouilliez ; ce n’est pas un service de notifications push mobile qui fonctionne indépendamment de l’application.
+Les alertes de bureau nécessitent que White Noise soit en cours d’exécution et que le compte soit connecté. **Lock now** suspend la messagerie jusqu’à ce que vous saisissiez de nouveau le mot de passe du coffre. Aucun service de notifications push ne vous avertit quand l’application est fermée.
 
 ## Si des alertes ou des sons sont absents
 
-1. Cliquez sur **Send test**. Cela vérifie l’affichage sur le bureau et les choix actuels d’aperçu et de son sans exiger de nouveau message.
-2. Vérifiez les réglages de notification de votre bureau, le mode Ne pas déranger et la sortie audio. La politique du bureau peut masquer ou couper une alerte même lorsque White Noise en demande une.
-3. Vérifiez que la conversation n’est pas en sourdine et que Desktop notifications est activé.
+1. Vérifiez que **Desktop notifications** est activé, puis choisissez **Send test**. Sous Linux, l’application indique si le service de notification a accepté le test. Sous Windows, elle vous demande de vérifier si l’alerte de test s’affiche.
+2. Vérifiez les paramètres de notification du système, le mode Ne pas déranger ou Concentration, et la sortie audio. Ces réglages peuvent masquer les alertes ou couper leur son même si White Noise demande de les afficher.
+3. Vérifiez que la conversation n’est pas en sourdine.
 4. Pour tester avec un message réel, quittez la conversation ou déplacez le focus vers une autre fenêtre. Un message qui arrive dans la conversation ouverte et active reste volontairement silencieux.
-5. Si le message lui-même n’est pas arrivé, vérifiez la connexion et l’état du signataire plutôt que seulement les interrupteurs de notification.
+5. Si le message lui-même n’est pas arrivé, vérifiez la connexion, l’état du signataire et les réglages de notification.
 
-Si le problème persiste, utilisez [Diagnostics Linux et journaux locaux](/docs/settings/linux/diagnostics). Supprimez le contenu des messages et les détails du compte que vous ne voulez pas divulguer avant de partager des journaux.
+Si le problème persiste, consultez [Diagnostic et journaux locaux](/docs/settings/linux/diagnostics). Avant de partager des journaux, retirez les contenus de messages et les informations de compte que vous souhaitez garder privés.
 
 ## Voir aussi
 
-- [Réglages Linux](/docs/settings/linux)
+- [Paramètres sous Linux et Windows](/docs/settings/linux)
 - [Groupes](/docs/using/groups/linux)
 - [Contrôles de confidentialité](/docs/using/privacy/linux)

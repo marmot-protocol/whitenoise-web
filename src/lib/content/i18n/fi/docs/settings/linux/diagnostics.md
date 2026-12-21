@@ -1,12 +1,14 @@
-# Linuxin diagnostiikka ja paikalliset lokit
+# Linuxin ja Windowsin diagnostiikka ja paikalliset lokit
 
-Linuxissa on diagnostiikan jakamiskytkin ja erillinen audit-lokien tallennin. Molemmat ovat pois päältä, kunnes otat ne käyttöön. Kumpikin on otettava käyttöön erikseen.
+<a id="linux-diagnostics-and-local-logs"></a>
 
-Teksti noudattaa [tarkistettua Linux-lähdettä](/docs/compatibility#linux). Englanninkielinen kuva on versiosta `v2026.10.6-build.1` ja suomenkielinen kuva versiosta v2026.11.28-build.1. Molemmissa on synteettistä offline-dataa. Käyttöliittymä voi vaihdella versiosta toiseen; viestien lähettämistä eri asiakasohjelmien välillä ja täyttä palautusta ei ole varmistettu. Linuxin asetukset ja tietojen säilytys poikkeavat Android- ja iOS-oppaista.
+White Noisessa on Linuxissa ja Windowsissa erilliset kytkimet diagnostiikan jakamiseen ja tarkastuslokien tallennukseen. Molemmat ovat oletuksena pois päältä, ja ne otetaan käyttöön toisistaan riippumatta.
+
+Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu. Nämä toiminnot ja säilytystiedot eroavat Android- ja iOS-oppaissa kuvatuista.
 
 ## Jaa käyttö- ja diagnostiikkatiedot
 
-Avaa **Asetukset > Lisäasetukset > Yksityisyys** ja etsi **Jaa käyttö- ja diagnostiikkatiedot**.
+Avaa **Settings > Privacy & storage** ja etsi **Share usage and diagnostics** kohdasta **Usage reporting**.
 
 Kun jako on käytössä, sovellus lähettää koostettuja suorituskykymittauksia ja relediagnostiikkaa. Ilmoituksessa luetellaan:
 
@@ -14,38 +16,38 @@ Kun jako on käytössä, sovellus lähettää koostettuja suorituskykymittauksia
 - Sovelluksen ja laitteen tiedot, mukaan lukien sovelluksen versio ja käyttöjärjestelmän tiedot.
 - Releiden nimet.
 
-Keruupalvelin saa myös IP-osoitteesi. Viestien sisältö sekä tili- tai ryhmätunnisteet on rajattu pois tästä diagnostiikkavirrasta. Käyttötapahtumien vientiä ei ole määritetty tarkistetussa lähteessä; kytkimen nimeä ei pidä tulkita lupaukseksi siitä, että kaikenlaista tuoteanalytiikkaa kerätään.
+Keräin saa myös IP-osoitteesi. Tämä diagnostiikkavirta ei sisällä viestien sisältöä eikä tilien tai ryhmien tunnisteita. Käyttötapahtumien vientiä ei ole määritetty tässä julkaisussa. Kytkimen nimi ei takaa kaikenlaisen tuoteanalytiikan keräämistä.
 
-Oletusmittarien keruupalvelin on `https://otlp.ipf.dev/v1/metrics`. Mukautettu `observability.toml`-määritys voi muuttaa kohteen. Sen säilytyskäytäntöä ei ole varmistettu tarkistetussa Linux-lähteessä, joten mobiilioppaiden säilytysajat eivät takaa säilytysaikaa Linuxissa.
+Oletusarvoinen mittarikeräin on `https://otlp.ipf.dev/v1/metrics`. Kohdetta voidaan muuttaa mukautetulla `observability.toml`-määrityksellä. Sovellus ilmoittaa, ettei säilytyskäytäntöä ole tarkistettu, joten mobiilioppaiden säilytysajat eivät ole takuu työpöytäsovelluksen tietojen säilytysajasta.
 
-Poista kytkin käytöstä pysäyttääksesi tulevat diagnostiikkalähetykset. Jo lähetettyjen tietojen lähetystä ei voi perua. Jos asetuksen muuttaminen epäonnistuu, sovellus näyttää tekstin **Diagnostiikan jakamista ei voitu muuttaa. Yritä uudelleen.** Älä pidä epäonnistunutta muutosta vahvistuksena siitä, että jakaminen on käytössä.
+Poista kytkin käytöstä, jos haluat pysäyttää tulevat diagnostiikkalähetykset. Jo lähetettyjä tietoja ei voi perua. Jos asetuksen muuttaminen epäonnistuu, sovellus näyttää tekstin **Couldn't change diagnostics sharing. Please try again.** Älä pidä epäonnistunutta muutosta vahvistuksena siitä, että jakaminen on käytössä.
 
-## Tallenna ja tarkastele audit-lokeja
+## Tallenna ja tarkastele tarkastuslokeja
 
-Avaa **Asetukset > Lisäasetukset > Audit-lokit**. Ota **Audit-lokit** käyttöön vain, jos tarvitset ryhmädiagnostiikan toiminnan tallennusta. Sivulla tunnisteet kuvataan tiivistetyiksi; pelkkä tiivistäminen ei tee lokista turvallista julkaistavaksi.
+Avaa **Settings > Advanced** ja etsi **Audit logs**. Ota **Audit logs** käyttöön vain, jos tarvitset ryhmän diagnostiikkalokia. Sivu kertoo, että tunnisteista lasketaan tiivisteet. Pelkät tiivisteet eivät tee lokista turvallista julkaista.
 
-Valitse **Päivitä** ladataksesi **Audit-lokitiedostot** uudelleen. Jokaisella rivillä näkyy tiedostonimi, koko ja, kun saatavilla, muokkausaika. Tyhjässä luettelossa lukee **Ei audit-lokitiedostoja.**
+Lataa **Audit log files** uudelleen valitsemalla **Refresh**. Jokaisella rivillä näkyy tiedostonimi, koko ja muokkausaika, jos se on saatavilla. Tyhjässä luettelossa lukee **No audit log files.**
 
-Sivu tarjoaa tallennuskytkimen ja tiedostojen poiston, ei mobiilin **Export Latest Audit Log** -toimintoa tai **Jaa ryhmien diagnostiikkalokit** -hallintalaitteita. Mittarien jakamisen poistaminen käytöstä ei poista tätä tallenninta käytöstä.
+Sivulla voit kytkeä tallennuksen päälle tai pois ja poistaa tiedostoja. Mobiilisovellusten toimintoja **Vie uusimmat audit-lokit** ja **Jaa ryhmien diagnostiikkalokit** ei ole. Mittarien jakamisen poistaminen käytöstä ei pysäytä tätä tallennusta.
 
-Asiakasohjelma määrittää myös audit-seurantapalvelun osoitteessa `https://goggles.ipf.dev/api/v1/audit-logs/`, ellei sitä ohiteta. Tarkistettu käyttöliittymästä ei voi päätellä, miten lokeja lähetetään palveluun tai miten palvelu säilyttää ne. Älä oleta, että paikallisen lokiluettelon olemassaolo tarkoittaa, ettei lokeja voida koskaan lähettää, äläkä sovella mittarivirran tunnisteiden rajauksia audit-lokeihin.
+Asiakasohjelma määrittää myös tarkastuslokien keräimeksi osoitteen `https://otlp.whitenoise.chat/v1/logs`, ellei määritystä muuteta. Sovelluksen näkymistä ei selviä, miten palvelu vastaanottaa lähetyksiä tai kuinka kauan se säilyttää niitä. Paikallinen lokiluettelo ei takaa, ettei lokeja voitaisi lähettää. Mittarivirran tunnisterajaukset eivät välttämättä koske tarkastuslokeja.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Audit-lokit-välilehti, tallennus pois päältä, Päivitä ja tyhjä lokitiedostoluettelo." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Audit-tallennus on erillinen diagnostiikan jakamisesta. Tällä eristetyllä tilillä ei ole tallennettuja audit-tiedostoja. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Aiemman julkaisun tarkastuslokiasetukset. Tallennus on pois päältä, Refresh-painike näkyy ja lokitiedostojen luettelo on tyhjä." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Kuva on aiemmasta julkaisusta (v2026.10.6-build.1), jossa Advanced käytti välilehtiä. Nykyisessä julkaisussa Audit logs on suoraan kohdassa Settings > Advanced. Tarkastuslokien tallennus ja diagnostiikan jakaminen ovat erillisiä toimintoja, eikä tällä eristetyllä tilillä ole tallennettuja tarkastuslokitiedostoja. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ## Poista loki
 
 > **Ennen poistamista:** Poisto poistaa valitun paikallisen tiedoston pysyvästi. Säilytä se, jos tuki tarvitsee sitä. Paikallisen tiedoston poistaminen ei vaikuta muualla jo jaettuihin kopioihin.
 
-1. Valitse kohdassa **Audit-lokitiedostot** **Poista** tiedoston vierestä.
-2. Tarkista tiedostonimi vielä kerran ja valitse sitten **Vahvista poisto**.
+1. Valitse **Audit log files** -luettelossa **Delete** tiedoston vierestä.
+2. Tarkista tiedostonimi vielä kerran ja valitse **Confirm delete**.
 3. Lue tuloksena oleva tila. Jos tiedostoon oltiin tallentamassa, White Noise aloittaa uuden tiedoston ja tallennus jatkuu.
 
-Poista myös **Audit-lokit** käytöstä, jos haluat tallennuksen loppuvan. Tiedostoluettelon voi sen jälkeen päivittää ilman, että tallennus otetaan uudelleen käyttöön.
+Poista myös **Audit logs** käytöstä, jos haluat lopettaa tallennuksen. Tiedostoluettelon voi sen jälkeen päivittää ottamatta tallennusta uudelleen käyttöön.
 
 ## Kerää hyödyllinen ongelmailmoitus
 
-Aloita sovelluksen versiosta kohdasta **Asetukset > Tietoja**, pakettimuodostasi (AppImage, Flatpak tai tarball), Linux-jakelustasi ja lyhyestä kuvauksesta siitä, mitä teit. Liitä mukaan virheteksti ja tieto siitä, käyttääkö tili paikallista avainta vai etäallekirjoittajaa. Yhteysongelmissa kirjaa yhdistettyjen releiden määrä kohdasta **Verkko ja releet**.
+Aloita kertomalla sovelluksen versio kohdasta **Settings > Help & about**, käyttämäsi paketti (Windows-asennusohjelma tai siirrettävä zip, AppImage, Flatpak tai tar-paketti), Windows-versio tai Linux-jakelu ja lyhyt kuvaus siitä, mitä teit. Kerro myös virheilmoituksen teksti ja se, käyttääkö tili paikallista avainta vai etäallekirjoittajaa. Yhteysongelmissa kirjaa yhdistettyjen releiden määrä kohdasta **Settings > Connection > Relay status**.
 
-**Lisäasetukset > Kehittäjä > Kehittäjätila** tuo näkyviin **Virheenjäljitys**-näkymän ja avainpakettien tarkastustyökalut. Tekniset näkymät voivat paljastaa tili- ja ryhmätietoja. Tarkista kuvakaappaukset ja lokit ennen lähettämistä; älä koskaan sisällytä nsec-avainta, holvin salasanaa, allekirjoittajan paritussalaisuutta tai varmuuskopion salasanaa.
+**Settings > Advanced > Developer mode** lisää **Debug**-näkymän ja **KP inspector** -työkalun. Teknisissä näkymissä voi näkyä tili- ja ryhmätietoja. Tarkista kuvakaappaukset ja lokit ennen lähettämistä. Älä koskaan sisällytä niihin nsec-avainta, holvin salasanaa, allekirjoittajan pariliitoksen salaisuutta tai varmuuskopion salasanaa.
 
-Näissä oppaissa ei ole varmennettua päästä päähän -menettelyä Linuxin lokien viemiseksi. Kysy tuelta, mitä tiedostoa he tarvitsevat ja miten se lähetetään, ennen kuin kopioit tiedostoja sovelluksen kansioista. Katso [Ilmoita ongelmasta](/docs/troubleshooting/report-problem) ja [tietosuojakäytäntö](/privacy).
+Näitä oppaita varten ei ole tarkistettu lokien vientimenettelyä. Kysy tuelta, mitä tiedostoa he tarvitsevat ja miten se pitäisi lähettää, ennen kuin kopioit tiedostoja sovelluksen kansioista. Katso [Ilmoita ongelmasta](/docs/troubleshooting/report-problem) ja [tietosuojakäytäntö](/privacy).

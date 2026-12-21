@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Em quais dispositivos posso usar o app?",
-                    "answer": "O White Noise está disponível na App Store para iPhone, para Android e para Mac. Recomendamos o Zapstore para Android; também há downloads pelo Google Play e pelo GitHub. Em um Mac com chip da Apple, baixe a imagem de disco notarizada no GitHub.",
+                    "answer": "O White Noise funciona no iPhone, Android, Mac, Windows e Linux. Para iPhone, baixe na App Store. Para Android, recomendamos o Zapstore; também há downloads pelo Google Play e pelo GitHub. Os downloads para Mac (chip da Apple), Windows e Linux estão no GitHub.",
                     "link": "Veja as opções para baixar"
                 },
                 "startChat": {
@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Posso usar a mesma identidade em vários dispositivos?",
-                    "answer": "Você pode entrar com a mesma chave privada em outro celular e ter acesso ao seu perfil. As conversas e a participação nos grupos ficam no dispositivo em que começaram. Por isso, os membros precisarão convidar você novamente no novo dispositivo. O suporte a dispositivos vinculados que sincronizam conversas está em desenvolvimento no protocolo Marmot.",
-                    "link": "Leia sobre o desenvolvimento do suporte a vários dispositivos"
+                    "answer": "Você pode entrar com a mesma chave privada em outro celular ou computador para usar seu perfil nele. Apenas entrar na conta não leva as conversas nem a participação nos grupos: elas continuam no dispositivo original. O app para Windows e Linux pode vincular dispositivos nas conversas que oferecem esse recurso.",
+                    "link": "Saiba mais sobre dispositivos vinculados"
                 }
             }
         },

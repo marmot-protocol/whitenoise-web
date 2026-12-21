@@ -1,24 +1,26 @@
 # Benachrichtigungen
 
-Steuere Desktop-Hinweise, Töne und Nachrichtenvorschauen in White Noise für Linux.
+Lege Desktop-Benachrichtigungen, Töne und Nachrichtenvorschauen in White Noise für Windows und Linux fest.
 
-Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; der Nachrichtenaustausch zwischen verschiedenen Apps und die vollständige Wiederherstellung wurden nicht überprüft.
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux, sofern nicht anders angegeben. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
 ## Festlegen, was auf deinem Desktop erscheint
 
 > Desktop-Benachrichtigungen werden außerhalb der verschlüsselten Unterhaltung angezeigt. Das Benachrichtigungszentrum oder der Sperrbildschirm deines Desktops kann sie offenlegen. Wenn du Nachrichtenvorschauen ausschaltest, wird der Text im Inhalt ausgeblendet, nicht der Titel der Benachrichtigung.
 
 1. Öffne **Einstellungen > Benachrichtigungen**.
-2. Schalte unter **Eingehende Nachrichten** mit **Desktop-Benachrichtigungen** Nachrichtenhinweise ein oder aus.
-3. Lege mit **Ton abspielen** den Ton der Benachrichtigung fest.
-4. Schalte **Nachrichtenvorschau anzeigen** aus, wenn im Text der Benachrichtigung **Neue Nachricht** statt des Nachrichtentexts stehen soll.
-5. Nutze **Test senden** unter **Testbenachrichtigung senden**, um den aktuellen Ton und die Vorschau-Auswahl zu prüfen.
+2. Schalte im Abschnitt **Desktop-Benachrichtigungen** den Schalter **Desktop-Benachrichtigungen** ein oder aus.
+3. Stelle den Ton unter **Ton für Desktop-Benachrichtigungen** ein.
+4. Schalte **Nachrichtenvorschau** aus, damit anstelle des Nachrichtentextes **Neue Nachricht** erscheint.
+5. Wähle neben **Testbenachrichtigung senden** die Option **Test senden**, um die Einstellungen für Ton und Vorschau zu prüfen.
 
-Der Test-Button sendet einen Hinweis auch dann, wenn Desktop-Benachrichtigungen aus sind, damit du den Hinweis ansehen kannst, bevor du sie aktivierst. Nachrichtenvorschauen und Benachrichtigungstöne sind in einer neuen Konfiguration zunächst eingeschaltet; prüfe sie, bevor du White Noise auf einem geteilten Bildschirm nutzt.
+Ton, Vorschau und Test funktionieren nur, wenn **Desktop-Benachrichtigungen** eingeschaltet ist. In einer neuen Installation sind Desktop-Benachrichtigungen, Töne und Vorschauen aktiviert. Prüfe sie, bevor du White Noise auf einem gemeinsam genutzten Bildschirm öffnest.
 
-**Oberflächentöne** ist ein separater Schalter für kurze Töne, wenn eine Nachricht gesendet wird, ankommt oder nicht gesendet werden kann. Schalte ihn ebenfalls aus, wenn diese App-Töne stumm sein sollen.
+**Nachrichtentöne** unter **Töne in der App** ist ein eigener Schalter für kurze Töne beim Senden, Empfangen oder bei einem Sendefehler. Schalte ihn ebenfalls aus, wenn du diese Töne nicht hören möchtest.
 
-<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Schalter für Desktop-Benachrichtigung, Ton und Nachrichtenvorschau mit dem Button „Test senden“." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Desktop-Hinweise, Benachrichtigungstöne, Oberflächentöne und Nachrichtenvorschauen haben getrennte Schalter. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+Unter Windows erscheint die Benachrichtigung über ein vorübergehendes White-Noise-Symbol im Infobereich. Dabei ertönt der Windows-Systemton „Sternchen“. Unter Linux leitet die App die Meldung an den Benachrichtigungsdienst deiner Desktop-Umgebung weiter.
+
+<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Schalter für Desktop-Benachrichtigungen, Ton und Nachrichtenvorschau mit Test senden in einer früheren Version." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Benachrichtigungseinstellungen in einer früheren Version. Die aktuelle Version gruppiert sie unter Desktop-Benachrichtigungen und Töne in der App. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Unterhaltung stummschalten
 
@@ -28,28 +30,28 @@ Der Test-Button sendet einen Hinweis auch dann, wenn Desktop-Benachrichtigungen 
 
 Das Stummschalten ändert deine lokale Einstellung, nicht die Mitgliedschaft in der Gruppe oder die Einstellungen anderer Personen. Es ist etwas anderes, als Desktop-Benachrichtigungen für die ganze App auszuschalten.
 
-Die Glocke in der Kopfzeile einer Unterhaltung öffnet ihren Erwähnungs-Eingang; sie ist nicht der Schalter zum Stummschalten. Nutze das Menü der Chatliste für „Stummschalten“ und „Stummschaltung aufheben“.
+Die Glocke im Kopfbereich einer Unterhaltung öffnet deren **Erwähnungen** und ist kein Schalter zum Stummschalten. Verwende dafür Stummschalten und Stummschaltung aufheben im Menü der Chatliste.
 
 ## Verstehen, wann ein Hinweis gesendet wird
 
-Eine eingehende Nachricht kann einen Hinweis auslösen, wenn du einen anderen Chat ansiehst oder die App im Hintergrund ist. White Noise unterdrückt den Hinweis, wenn sein Fenster den Fokus hat und du diese Unterhaltung bereits ansiehst.
+Eine eingehende Nachricht kann eine Benachrichtigung auslösen, wenn du gerade einen anderen Chat ansiehst oder die App im Hintergrund läuft. White Noise bleibt stumm, wenn sein Fenster aktiv ist und du die betreffende Unterhaltung bereits geöffnet hast.
 
-Stummgeschaltete Chats, deine eigenen Nachrichten und Nachrichten von Personen, die du blockiert hast, lösen keine Desktop-Hinweise aus. Bearbeitungen, Reaktionen, Löschungen und Systemzeilen sind keine Hinweise auf neue Nachrichten. Verbundene Konten können im Hintergrund Nachrichten empfangen, auch wenn du gerade ein anderes Konto ansiehst.
+Stummgeschaltete Chats, eigene Nachrichten und Nachrichten von blockierten Personen lösen keine Benachrichtigungen aus. Für Bearbeitungen, Reaktionen, Löschungen und Systemmeldungen gibt es keine Benachrichtigung über eine neue Nachricht. Verbundene Konten können im Hintergrund Nachrichten empfangen, während du ein anderes Konto ansiehst.
 
-Desktop-Hinweise setzen voraus, dass die App und ihre Kontoverbindung laufen. Wenn du White Noise sperrst, wird die Laufzeitumgebung für Nachrichten beendet, bis du die App wieder entsperrst; das ist kein mobiler Push-Benachrichtigungsdienst, der unabhängig von der App funktioniert.
+Desktop-Benachrichtigungen setzen voraus, dass White Noise läuft und das Konto verbunden ist. **Jetzt sperren** beendet den Nachrichtenbetrieb, bis du das Tresor-Passwort erneut eingibst. Bei geschlossener App gibt es keinen Push-Dienst, der dich benachrichtigt.
 
 ## Wenn Hinweise oder Töne fehlen
 
-1. Klicke auf **Test senden**. Der Test prüft die Desktop-Anzeige und die aktuelle Auswahl für Vorschau und Ton, ohne dass eine neue Nachricht nötig ist.
-2. Prüfe die Benachrichtigungseinstellungen deines Desktops, den Modus „Nicht stören“ und die Audioausgabe. Die Desktop-Richtlinie kann einen Hinweis ausblenden oder stummschalten, auch wenn White Noise einen anfordert.
-3. Stelle sicher, dass die Unterhaltung nicht stummgeschaltet ist und Desktop-Benachrichtigungen aktiviert sind.
+1. Prüfe, ob **Desktop-Benachrichtigungen** aktiviert ist, und wähle **Test senden**. Unter Linux meldet die App, ob der Benachrichtigungsdienst den Test angenommen hat. Unter Windows bittet sie dich, nach der Testbenachrichtigung zu schauen.
+2. Prüfe die Benachrichtigungseinstellungen, den Nicht-stören- oder Fokusmodus und die Audioausgabe deines Systems. Diese Einstellungen können eine von White Noise angeforderte Benachrichtigung ausblenden oder stummschalten.
+3. Prüfe, ob die Unterhaltung stummgeschaltet ist.
 4. Für eine Prüfung mit einer echten Nachricht verlasse die Unterhaltung oder wechsle den Fokus auf ein anderes Fenster. Eine Nachricht, die in der fokussierten, geöffneten Unterhaltung ankommt, löst absichtlich keinen Hinweis aus.
-5. Wenn die Nachricht selbst nicht angekommen ist, prüfe die Verbindung und den Signer-Status und nicht nur die Benachrichtigungsschalter.
+5. Wenn die Nachricht selbst nicht angekommen ist, prüfe neben den Benachrichtigungseinstellungen auch die Verbindung und den Signer-Status.
 
-Wenn das Problem bleibt, nutze [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics). Entferne Nachrichteninhalte und Kontodetails, die du nicht preisgeben möchtest, bevor du Protokolle teilst.
+Wenn das Problem bestehen bleibt, lies [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics). Entferne vor dem Teilen Nachrichteninhalte und Kontodaten, die du nicht offenlegen möchtest.
 
 ## Siehe auch
 
-- [Linux-Einstellungen](/docs/settings/linux)
+- [Einstellungen unter Linux und Windows](/docs/settings/linux)
 - [Gruppen](/docs/using/groups/linux)
 - [Datenschutzeinstellungen](/docs/using/privacy/linux)

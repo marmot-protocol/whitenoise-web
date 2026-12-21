@@ -6,7 +6,7 @@
 
 ## 开始聊天
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="“聊天”工具栏，右上角是“新消息”按钮。" loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">在“聊天”界面，使用右上角的“新消息”按钮。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="“聊天”界面，显示个人资料按钮、筛选、搜索、“新消息”按钮和虚构的 Acorn Council 群组。" loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">在“聊天”界面，使用右上角的“新消息”按钮。点选图片可放大。</figcaption></figure>
 
 1. 在**聊天**中，点按**新消息**，打开**新聊天**界面。
 2. 输入对方的 Nostr 地址或 npub，或点按**扫码**扫描对方的个人资料二维码。
@@ -15,6 +15,8 @@
 如果你与对方已有聊天，White Noise 会让你选择已有的对话，或点按**开始新的对话**。如果查找不到任何个人资料，请与对方确认地址。如果查找或创建聊天失败，请检查网络连接并点按**重试**。
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="“新聊天”界面，包含“新建群组”、“扫码”和名称或 npub 搜索栏。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">在底部按名称或 npub 搜索，或选择“扫码”。此示例中没有已有联系人。点选图片可放大。</figcaption></figure>
+
+在 iPad 上，聊天列表和已打开的聊天可并排显示。选择聊天前，右侧会显示 **选择一个聊天**。
 
 ## 发送你的第一条消息
 

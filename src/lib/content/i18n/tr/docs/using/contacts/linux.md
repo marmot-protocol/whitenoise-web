@@ -1,8 +1,8 @@
 # Kişiler
 
-**People** (Kişiler) listesine göz atmak, görüşme başlatmak veya bir kişi listesini istemciler arasında taşımak için **Contacts** (Kişiler) sayfasını açın.
+Gezinme çubuğundaki **People** (Kişiler) ekranı kişilerinizi listeler. Bu ekrandan bir kişiyle sohbet açabilir veya kişi listenizi istemciler arasında taşıyabilirsiniz.
 
-Metin, [incelenmiş Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, sentetik çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
 ## Bir kişiyi açın ve sohbet başlatın
 
@@ -20,45 +20,56 @@ Görünen ad benzersiz bir tanımlayıcı değildir. Tanıdık bir ada veya resm
 2. **Nickname** (Takma ad) alanına bir etiket girin.
 3. Kaydetmek için Enter tuşuna basın.
 
-Takma ad, kişinin yayımlanmış Nostr profilini değil, yerel etiketlerinizi değiştirir. Kaldırmak için alanı temizleyin ve Enter tuşuna basın. Takma adlar yalnızca yereldir, ancak kişi dışa aktarımları bunları içerir; bu yüzden bir dışa aktarımı yalnızca herkese açık bilgi içeriyormuş gibi paylaşmayın.
+Takma ad, kişinin yayımlanmış Nostr profilini değiştirmeden yalnızca sizin cihazınızda görünen adı değiştirir. Takma adı kaldırmak için alanı temizleyip Enter tuşuna basın. Takma adlar cihazda kalır, ancak dışa aktarılan kişi listesine dahil edilir. Bu dosyayı özel tutun.
+
+## Özel not ve fotoğraf ekleyin
+
+> **Oturumu kapatmadan önce:** Hesabınızın oturumunu kapattığınızda özel not ve fotoğraflar bu cihazdan silinir. Ayar yedekleri bunları içermez.
+
+1. Kişiyi açın ve **PRIVATE NOTE AND PHOTO** bölümünü bulun.
+2. **Edit private note and photo** seçeneğini seçin.
+3. **Private note** alanına yazın. Yalnızca sizin göreceğiniz bir fotoğraf için **Choose photo** veya **Change photo** seçeneğini kullanın. Fotoğrafı kaldırmak için **Remove private photo** seçeneğini kullanın.
+4. **Save** (Kaydet) düğmesini seçin.
+
+Not ve fotoğraf cihaz kasanızla şifrelenir. Asla yayımlanmaz ve kişi listesi dışa aktarımına eklenmez.
 
 ## Bir kişinin açık anahtarını kopyalayın veya gösterin
 
-`npub` yanındaki **Copy** (Kopyala) düğmesine tıklayın veya kişinin kodunu görüntülemek için **Show as QR** (QR olarak göster) düğmesine tıklayın. Bunun yerine kendi hesabınızı paylaşmak için [Profiliniz](/docs/using/profiles/linux#share-your-public-key) sayfasını açın.
+**IDENTITY** bölümünde `npub` yanındaki **Copy** düğmesini kullanın veya bir başkasının ekrandaki QR kodunu taramasını sağlayın. Kendi hesabınızı paylaşmak için [Profiliniz](/docs/using/profiles/linux#share-your-public-key) bölümüne bakın.
 
 ## Kişileri dışa aktarın
 
 > Dışa aktarılan bir kişi dosyası White Noise dışında okunabilir. Adları, açık anahtarları, özel takma adlarınızı ve engellenme durumunu içerir. Uygun bir yere kaydedin ve paylaşmadan önce kontrol edin.
 
-1. Contacts sayfasını açın.
+1. **People** ekranını açın.
 2. Kişi panelinin altında **Export CSV** (CSV olarak dışa aktar) veya **Export JSON** (JSON olarak dışa aktar) düğmesine tıklayın.
 3. Kaydetme penceresinde bir dosya konumu seçin.
 
-Bu düğmeler, kişileriniz olduğunda görünür. Bu bir kişi listesi dışa aktarımıdır; hesabınızın, mesajlarınızın veya grup şifreleme durumunun yedeği değildir.
+Bu düğmeler listenizde kişi varsa görünür. Dışa aktarılan dosya yalnızca kişi listesidir. Hesabınızın, mesajlarınızın, özel notlarınızın veya grup şifreleme durumunun yedeği değildir.
 
-<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Search contacts ve Import contacts denetimleri bulunan boş People çubuğu." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">People çubuğu kişi aramasını ve Import contacts düğmesini içerir. Dışa aktarma denetimleri kişiler oluştuktan sonra görünür. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Önceki bir sürümde, kişi arama ve Import contacts denetimlerini içeren boş People paneli." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">Önceki sürümün People panelinde kişi arama ve Import contacts düğmesi. Kişi ekledikten sonra dışa aktarma düğmeleri de görünür. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Kişileri içe aktarın
 
 > İçe aktarma, takip işlemleri aracılığıyla kişileri Nostr kişi listenize ekler. Yayımlanmış kişi listeniz özel bir adres defteri değildir. Takma adlar ve engellenme durumu, yeni eklenen kayıtlar için yerel olarak geri yüklenir.
 
-1. Contacts sayfasını açın ve çubuğun altındaki **Import contacts** (Kişileri içe aktar) düğmesine tıklayın.
+1. **People** ekranını açıp panelin altındaki **Import contacts** düğmesine tıklayın.
 2. Dışa aktarılmış bir `.csv` veya `.json` kişi dosyası seçin.
-3. Eklenen ve atlanan kişi sayıları ile kaç kişinin eklenemediğini gösteren sonucu bekleyin.
+3. **Contacts imported:** mesajını bekleyin. Mesaj eklenen, atlanan ve eklenemeyen kişi sayısını gösterir.
 
-Var olan kişiler ve yinelenen açık anahtarlar üzerine yazılmak yerine atlanır. İçe aktarılan adlar, Nostr'dan alınan, kişinin yayımlanmış profil adının yerini almaz.
+Mevcut kişiler ve yinelenen açık anahtarlar atlanır ve olduğu gibi kalır. İçe aktarılan adlar kişinin Nostr'dan getirilen yayımlanmış profil adını değiştirmez.
 
-Uyulacak biçim olarak bir White Noise Linux dışa aktarımını kullanın. CSV dosyalarında tam olarak `name,npub,nickname,blocked` başlığı olmalı, engellenme sütununda `true` veya `false` yer almalıdır. JSON dosyalarında tam olarak `name`, `npub`, `nickname` (dizeler) ve `blocked` (bir boolean) içeren bir kayıt dizisi olmalıdır. Her açık anahtar geçerli bir `npub` olmalıdır.
+White Noise masaüstü uygulamasından aldığınız bir dışa aktarma dosyasını örnek alın. CSV dosyalarında başlık tam olarak `name,npub,nickname,blocked` olmalı ve blocked sütununda `true` veya `false` yazmalıdır. JSON dosyasında bir kayıt dizisi bulunmalıdır. Her kayıtta tam olarak `name`, `npub`, `nickname` (metin) ve `blocked` (mantıksal değer) alanları olmalıdır. Her açık anahtarın geçerli bir `npub` olması gerekir.
 
-Bir içe aktarma başarısız olursa adı verilen kaydı düzeltin ve yeniden içe aktarın. Röle hatasında yeniden denemeden önce [Linux ayarları](/docs/settings/linux) sayfasını kontrol edin; önceden eklenen kişiler atlanır.
+İçe aktarma başarısız olursa hatada belirtilen kaydı düzeltip yeniden deneyin. Röle hatası varsa yeniden denemeden önce [Linux ve Windows ayarları](/docs/settings/linux#connection) bölümündeki **Settings > Connection** ekranını kontrol edin. Daha önce eklenmiş kişiler atlanır.
 
 ## Birini kaldırın veya engelleyin
 
-> Bir kişiyi kaldırmak, yayımlanmış kişi listenizi değiştirir. İkinizi de zaten ortak olduğunuz gruplardan çıkarmaz.
+> Bir kişiyi kaldırmak, yayımlanmış kişi listenizi değiştirir. Hiçbirinizi zaten ortak olduğunuz gruplardan çıkarmaz.
 
-Kişi sayfasında **Remove contact** (Kişiyi kaldır) seçeneğini seçin ve **Remove** (Kaldır) ile onaylayın.
+Kişinin sayfasında **Remove contact** seçeneğini seçin. **Remove this contact?** mesajını okuyup **Remove** düğmesiyle onaylayın.
 
-Engelleme ayrı, yerel bir eylemdir. Mesajlarını gizlemek ve onunla doğrudan mesajlaşmayı engellemek için **Block** (Engelle) seçeneğini seçin ve onaylayın. Bu engelleme hiçbir şey yayımlamaz. **Unblock** (Engeli kaldır) bunu geri alır. Engelleme, kişiyi ortak bir gruptan çıkarmaz ve onun zaten aldığı mesajları silmez; [Gizlilik denetimleri](/docs/using/privacy/linux) sayfasına bakın.
+Engelleme ayrı ve yerel bir işlemdir. Kişinin mesajlarını gizlemek ve onunla doğrudan mesajlaşmayı durdurmak için **Block** seçeneğini seçip onaylayın. Engelleme işlemi yayımlanmaz. Engeli kaldırmak için **Unblock** seçeneğini kullanın. Engelleme, kişiyi ortak gruptan çıkarmaz veya daha önce aldığı mesajları silmez. Bkz. [Gizlilik denetimleri](/docs/using/privacy/linux).
 
 ## İlgili
 

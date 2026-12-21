@@ -11,12 +11,12 @@
         "lead": "Message one person or start a group chat. No email needed.",
         "download": "Download",
         "firstChat": "See how to start a chat",
-        "note": "Free, open source and ad-free."
+        "note": "Free, open source and ad-free. For iPhone, Android, Mac, Windows and Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Private messages.\nPrivate groups.",
-            "description": "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your phone, so only the people in the chat can read it.",
+            "description": "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your device, so only the people in the chat can read it.",
             "link": "Why privacy matters"
         },
         "profiles": {

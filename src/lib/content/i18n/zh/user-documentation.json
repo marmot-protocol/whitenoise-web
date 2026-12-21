@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "iOS 设置",
-        "description": "查找 iPhone 上的 White Noise 设置，了解它会改变什么。"
+        "description": "查找 iPhone 上的 White Noise 设置，关联你的设备，并了解每个设置的作用。"
     },
     "settings/android/diagnostics": {
         "title": "Android 诊断和本地日志",
@@ -29,7 +29,7 @@
     },
     "get-started/install/ios": {
         "title": "安装并设置 White Noise",
-        "description": "在 iPhone 上安装 White Noise 并创建个人资料。"
+        "description": "在 iPhone 上安装 White Noise，创建个人资料，并将 iPhone 关联到你的另一台设备。"
     },
     "get-started/first-message/android": {
         "title": "发送消息",
@@ -61,7 +61,7 @@
     },
     "using/groups/ios": {
         "title": "群组",
-        "description": "在 iPhone 上创建群组、管理成员和设置、退出或删除群组，并恢复停止同步的群组。"
+        "description": "在 iPhone 上创建群组、管理成员和设置、查看加密状态、退出或删除群组，以及恢复已停止同步的群组。"
     },
     "using/messages/android": {
         "title": "消息",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "消息",
-        "description": "在 iPhone 上发送文字、听写消息，并使用自定义表情、贴纸、语音消息和投票。"
+        "description": "在 iPhone 上发送文字、听写消息、添加回应、分享个人资料、与代理聊天，并使用自定义表情符号、贴纸、语音消息和投票。"
     },
     "using/media/android": {
         "title": "媒体和下载",
@@ -101,7 +101,15 @@
     },
     "using/privacy/ios": {
         "title": "隐私和安全设置",
-        "description": "iPhone 上的应用切换器隐私、自动锁定、屏蔽、通知、链接预览和抹除应用数据。"
+        "description": "了解 iPhone 上的应用切换器隐私、自动锁定、屏蔽、媒体和链接加载、锁定模式以及如何清除应用数据。"
+    },
+    "using/devices/android": {
+        "title": "已关联设备",
+        "description": "在 Android 上将另一台设备关联到 White Noise 账号、查看同步状态以及移除设备。"
+    },
+    "using/agents/android": {
+        "title": "与 AI 代理聊天",
+        "description": "在 Android 的 White Noise 聊天中跟进和引导 AI 代理的工作，以及批准或停止工作。"
     },
     "troubleshooting/access": {
         "title": "账号访问",
@@ -185,51 +193,51 @@
     },
     "using/profiles/linux": {
         "title": "你的个人资料",
-        "description": "编辑并分享你的公开个人资料、切换或添加 Linux 账号，并分清退出登录与移除账号的区别。"
+        "description": "在 Windows 或 Linux 上编辑并分享公开的个人资料、切换或添加账号，以及了解退出登录和清除账号的区别。"
     },
     "using/contacts/linux": {
         "title": "联系人",
-        "description": "在 Linux 上浏览和分享联系人、保存本地昵称、导入或导出 CSV 和 JSON，以及移除或屏蔽他人。"
+        "description": "在 Windows 或 Linux 上查看并分享联系人，保存私有昵称、备注和照片，导入或导出 CSV 和 JSON 文件，以及移除或屏蔽联系人。"
     },
     "using/groups/linux": {
         "title": "群组",
-        "description": "在 Linux 上创建和加入群组、编辑群组详情、邀请成员、管理管理员、设置阅后即焚消息，并安全退出。"
+        "description": "在 Windows 或 Linux 上创建或加入群组、编辑群组详情、邀请成员、管理管理员权限、设置阅后即焚消息，以及安全地退出或删除群组。"
     },
     "using/messages/linux": {
         "title": "消息",
-        "description": "在 Linux 上发送、回复、编辑、转发消息，搜索本地历史记录，导出可阅读的对话记录，以及删除消息。"
+        "description": "在 Windows 或 Linux 上发送、回复、编辑和转发消息，搜索本地历史记录，导出可阅读的聊天记录，以及删除消息。"
     },
     "using/media/linux": {
         "title": "照片、文件和语音消息",
-        "description": "在 Linux 上发送文件和语音录音，预览和保存附件，在本地转写音频，并控制链接预览。"
+        "description": "在 Windows 或 Linux 上发送文件、录音和位置，预览和保存附件，在本地将语音转换为文字，以及控制链接预览。"
     },
     "using/notifications/linux": {
         "title": "通知",
-        "description": "在 Linux 上设置桌面通知、通知预览的隐私选项和提示音，将聊天静音，并排查收不到通知的问题。"
+        "description": "在 Windows 或 Linux 上设置桌面通知，选择预览隐私选项和提示音，将聊天静音，以及排查收不到通知的问题。"
     },
     "settings/linux": {
-        "title": "Linux 设置",
-        "description": "查找 Linux 的启动、外观、通知、网络、身份、存储和隐私设置，以及每项备份控件的局限。"
+        "title": "Linux 和 Windows 设置",
+        "description": "查看 Windows 和 Linux 版 White Noise 桌面应用的各个设置页面，包括账号和设备、连接和启动。"
     },
     "settings/linux/diagnostics": {
-        "title": "Linux 诊断和本地日志",
-        "description": "了解 Linux 的诊断分享、独立的审计日志记录器、文件删除，以及现有保留期限信息的局限。"
+        "title": "Linux 和 Windows 诊断与本地日志",
+        "description": "了解 Windows 和 Linux 桌面应用的诊断共享、独立的审计日志记录、文件删除及目前所知的数据保留范围。"
     },
     "get-started/install/linux": {
         "title": "安装并设置 White Noise",
-        "description": "选择 Linux 的 AppImage、Flatpak 或便携式 tarball，创建设备保险库，并添加本地密钥或远程签名器账号。"
+        "description": "在 Windows 或 Linux 上安装和更新 White Noise，创建设备保险库，并添加新账号或已有账号。"
     },
     "get-started/first-message/linux": {
         "title": "发送消息",
-        "description": "检查网络中继器和邀请密钥是否就绪，然后在 Linux 上从联系人发起聊天或创建群组，发送消息并回应邀请。"
+        "description": "确认中继器和邀请密钥已就绪，在 Windows 或 Linux 上开始聊天或创建群组、发送消息并回应邀请。"
     },
     "using/recovery/linux": {
         "title": "备份并恢复你的账号",
-        "description": "把本地身份或远程签名器与 Linux 设置分开备份，并了解密码丢失、退出登录和移除账号可能造成哪些损失。"
+        "description": "在 Windows 或 Linux 上备份本地身份或远程签名器，关联另一台设备，以及了解卸载、忘记密码、退出登录和清除会丢失哪些数据。"
     },
     "using/privacy/linux": {
         "title": "隐私控制",
-        "description": "使用 Linux 的保险库锁定、链接和地图控制、通知预览、联系人屏蔽和代理设置，而不要假定整个文件夹都已加密。"
+        "description": "在 Windows 或 Linux 上使用保险库锁、链接和位置控件、通知预览、联系人屏蔽和代理设置，了解哪些文件不在加密范围内。"
     },
     "settings/macos": {
         "title": "macOS 设置",

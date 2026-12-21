@@ -11518,23 +11518,23 @@
         "kind": "simulator",
         "url": "/docs/ios/welcome.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "f49971fbed93bfd7424f0d34ed4c690e6de4890dbfb1aec8926b23409c80dd58",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "0ef3388263c885e4dd199c42b2d874e57e94b5a5449d46797af9162f353f2e10",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11544,13 +11544,13 @@
             "url": "/docs/ios/welcome.svg",
             "crop": {
                 "x": 0,
-                "y": 900,
+                "y": 1000,
                 "width": 1206,
-                "height": 1620
+                "height": 1520
             },
             "highlights": [],
             "description": "Review the linked terms before choosing Agree & Continue.",
-            "alt": "Welcome to White Noise with Agree & Continue."
+            "alt": "White Noise welcome screen with Sign In and Sign Up buttons."
         }
     },
     {
@@ -11598,23 +11598,23 @@
         "kind": "simulator",
         "url": "/docs/ios/sign-in.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "f5233179a6b528097b6ffd9b16d74ee51953f13f618491a036f242bef3c5e393",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "54c9581a1b889135417e736c7d62aafc11d080aeadc36427d120b984756e4197",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11623,14 +11623,14 @@
         "presentation": {
             "url": "/docs/ios/sign-in.svg",
             "crop": {
-                "x": 24,
-                "y": 1260,
-                "width": 1158,
-                "height": 780
+                "x": 0,
+                "y": 220,
+                "width": 1206,
+                "height": 900
             },
             "highlights": [],
             "description": "The private-key field is blank in this example. Never share a screenshot containing your private key.",
-            "alt": "Sign In sheet with an empty private-key field and QR scan control."
+            "alt": "Sign In sheet with an empty private-key field, paste button and QR scan control."
         }
     },
     {
@@ -11638,23 +11638,23 @@
         "kind": "simulator",
         "url": "/docs/ios/chats.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "b104c149c287e1749131958054f5ec1b3eeb081edf76e0c0135c0ca9b54f2624",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "28a4472c7be7a356911f0b881cbdf3c65ba48ddbf7726f90274d9102da0a5a41",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11666,11 +11666,11 @@
                 "x": 0,
                 "y": 180,
                 "width": 1206,
-                "height": 210
+                "height": 420
             },
             "highlights": [],
             "description": "On Chats, use the New Message button at the upper right.",
-            "alt": "Chats toolbar with the New Message button at the upper right."
+            "alt": "Chats screen showing the profile button, filter, search, New Message button and fictional Acorn Council group."
         }
     },
     {
@@ -11718,23 +11718,23 @@
         "kind": "simulator",
         "url": "/docs/ios/settings.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "f2f45767579a452a36f511365d0210652c52086c28c128025a2055cefc1867c7",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "ab1e1db621082a386b5c6a03440f78c8a1a9b642f660198f242672b16fcf2739",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11746,11 +11746,11 @@
                 "x": 0,
                 "y": 180,
                 "width": 1206,
-                "height": 2240
+                "height": 2420
             },
             "highlights": [],
             "description": "Your profile and Add Profile appear above the main settings. This example has one signed-in profile.",
-            "alt": "iOS Settings showing the synthetic profile and the main settings destinations."
+            "alt": "iOS Settings showing the synthetic profile with Quantum-Safe badge and grouped settings including Devices, Data & Storage and AI Agents."
         }
     },
     {
@@ -11758,13 +11758,13 @@
         "kind": "simulator",
         "url": "/docs/ios/appearance.png",
         "platform": "ios",
-        "build": "2026.11.16 (52)",
-        "source": "c2ee45e980f71f175abba1948022163a9bc11cf1",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "b1d3d4c6a0c5d6442f01b3d1fe5b03fda6c8ddf47e683a11bcff586af788534d",
-        "debugDylibSha256": "5623b81c623628abca6ee824e4770e37f59ca8b7e0821393ef0f01b135df6ce1",
-        "imageSha256": "94bf709c2d30d6401b6f3b719f6001cf7257ccbd4fcf9d7307525097dd080baa",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "663a92d6139298bcd4808242be7504a321a1b56d7ce83ac9f0233be19bde01fb",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
@@ -11773,8 +11773,8 @@
         "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile and fictional one-member group retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11790,7 +11790,7 @@
             },
             "highlights": [],
             "description": "Choose theme, density and language here. Link previews are off; the Dictation section follows below.",
-            "alt": "Appearance settings with System theme, Standard density, Language and Show Link Previews off."
+            "alt": "Appearance settings with Theme, Density, Language, Double-Tap Reaction and Dictation."
         }
     },
     {
@@ -11838,23 +11838,23 @@
         "kind": "simulator",
         "url": "/docs/ios/privacy.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "c7f334ae89db20014e277c9eca828a09cf65cee32fc9e5b99364d759d84083b6",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "e99a97e4134c99220957d93a3a443d383a18e5c9284d540922d99c5fb7f0d64a",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11866,11 +11866,11 @@
                 "x": 0,
                 "y": 180,
                 "width": 1206,
-                "height": 2160
+                "height": 2340
             },
             "highlights": [],
             "description": "This local build calls screen privacy Hide Sensitive Content. Neither screen privacy nor app lock is enabled in this example.",
-            "alt": "Privacy & Security with Hide Sensitive Content and Require Face ID off, plus diagnostics and Erase App Data."
+            "alt": "Privacy & Security showing App Security toggles, Media & External Content controls, Blocked Users and Diagnostics."
         }
     },
     {
@@ -11918,13 +11918,13 @@
         "kind": "simulator",
         "url": "/docs/ios/data-usage.png",
         "platform": "ios",
-        "build": "2026.11.16 (52)",
-        "source": "c2ee45e980f71f175abba1948022163a9bc11cf1",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "b1d3d4c6a0c5d6442f01b3d1fe5b03fda6c8ddf47e683a11bcff586af788534d",
-        "debugDylibSha256": "5623b81c623628abca6ee824e4770e37f59ca8b7e0821393ef0f01b135df6ce1",
-        "imageSha256": "a4fbc21a26b0a7538d937e42d41e86b3141f962e5430b5430e9704117bfe06d2",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "00d6043ed394f6eddadb949df6ed4e9f44e5bad212a1b856edf2436a013539fa",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
@@ -11933,8 +11933,8 @@
         "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile and fictional one-member group retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -11946,11 +11946,11 @@
                 "x": 0,
                 "y": 180,
                 "width": 1206,
-                "height": 1950
+                "height": 2050
             },
             "highlights": [],
             "description": "Current Data Usage controls: automatic downloads, remote GIF loading off and Sent Media Quality. The older Download Storage row is gone.",
-            "alt": "Data Usage with Photos, Audio, Videos and Files auto-download choices, remote GIF loading off and Standard Sent Media Quality."
+            "alt": "Data & Storage settings showing Auto-Download controls, Sent Media Quality and Manage Storage."
         }
     },
     {
@@ -11998,23 +11998,23 @@
         "kind": "simulator",
         "url": "/docs/ios/manage-storage.png",
         "platform": "ios",
-        "build": "2026.11.10 (48)",
-        "source": "9e8e60372b2cbedfd77062342b9bc6c3821b55a7",
+        "build": "2026.12.18 (61)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
         "configuration": "Debug-Production",
         "bundleId": "dev.ipf.whitenoise.ios",
-        "executableSha256": "8fb37c1322e371ec39e5eff0c4fedaf22c6d52a838335300b253d213462a051a",
-        "debugDylibSha256": "807d26ed366b4e763c3078d0aa78d956f19a37c9aed4e23016aad2f0cde8c18c",
-        "imageSha256": "b402a7a5c374c75fc0b2d15010c04db63028a75c9918ea51fdb0182bdfadde6d",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "imageSha256": "4f1aca7ef526f893bd3f6c5492788e99aa56927aa35eac6af196dacc1f7f65aa",
         "language": "English",
         "theme": "light",
         "runtime": "iOS Simulator",
         "device": "iPhone 17",
         "os": "iOS 27.2",
-        "fixture": "synthetic profile; no conversations",
+        "fixture": "synthetic profile; fictional one-member conversation",
         "verification": "navigated-simulator; delivery not tested during capture",
         "cleanupVerified": false,
-        "cleanup": "Synthetic production profile retained locally; cleanup not verified. Existing staging app data was not changed.",
-        "capturedAt": "2026-11-17",
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "capturedAt": "2026-12-21",
         "dimensions": {
             "width": 1206,
             "height": 2622
@@ -12026,11 +12026,11 @@
                 "x": 0,
                 "y": 180,
                 "width": 1206,
-                "height": 2340
+                "height": 2380
             },
             "highlights": [],
             "description": "Storage is counted per profile. This profile has no attachments; no removal action was used for the capture.",
-            "alt": "Manage Storage with no attachments, Keep Media set to Forever and empty cache controls."
+            "alt": "Manage Storage showing Storage Used, Keep Media set to Forever, Cache and Largest Attachments."
         }
     },
     {
@@ -12432,6 +12432,234 @@
             "description": "Appearance includes Hold to Dictate and Speech Model on iOS 26 or later. Ready is the simulator’s reported model status, not a verified speech transcription.",
             "alt": "Dictation settings with Hold to Dictate on, Speech Model Ready and instructions to release to send, slide up to lock or left to cancel."
         }
+    },
+    {
+        "id": "ios-devices",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/devices.png",
+        "imageSha256": "f11eadbfc01448038f792a0a29a089cc62fde2754f93bb3e86782086e4752604",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["settings/ios", "using/recovery/ios"],
+        "presentation": {
+            "url": "/docs/ios/devices.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 2200
+            },
+            "highlights": [],
+            "alt": "Devices settings showing Add a New Device, Link to Another Device, Sign-Ins to Review and Device Group Repair."
+        },
+        "locales": {}
+    },
+    {
+        "id": "ios-ai-agents",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/ai-agents.png",
+        "imageSha256": "d4e66cbcca595d8790c5858ef63f4081acc401438ecc32c9ea226c8f3fe57917",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["settings/ios"],
+        "presentation": {
+            "url": "/docs/ios/ai-agents.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 2380
+            },
+            "highlights": [],
+            "alt": "AI Agents settings showing About AI Agents, the Agent setup prompt and Supported Agents."
+        },
+        "locales": {}
+    },
+    {
+        "id": "ios-poll-composer",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/poll-composer.png",
+        "imageSha256": "9bb41448679fc7ed1ba65bbdd89781af5897d8fb3fbe544f3cac64da4b08bb97",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["using/messages/ios"],
+        "presentation": {
+            "url": "/docs/ios/poll-composer.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 1640
+            },
+            "highlights": [],
+            "alt": "New Poll sheet with Question, Option 1, Option 2, Add Option, Allow Multiple Answers and Ends."
+        },
+        "locales": {}
+    },
+    {
+        "id": "ios-group-info",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/group-info.png",
+        "imageSha256": "51ade4a0f8d6576bdd3c75abc25e74b1307b76658299df86bc7f3f9cfa7fb4c1",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["using/groups/ios"],
+        "presentation": {
+            "url": "/docs/ios/group-info.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 2380
+            },
+            "highlights": [],
+            "alt": "Group Info for the fictional Acorn Council group showing Mute, Disappearing, Search, Quantum-Safe status and Settings."
+        },
+        "locales": {}
+    },
+    {
+        "id": "ios-group-relays",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/group-relays.png",
+        "imageSha256": "5306db685d283d12beb4291db3cb1740d9d4d126564d5f6ab458eb1ac36f6fc4",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["using/groups/ios"],
+        "presentation": {
+            "url": "/docs/ios/group-relays.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 860
+            },
+            "highlights": [],
+            "alt": "Group Relays list showing the read-only relays used by the fictional Acorn Council group."
+        },
+        "locales": {}
+    },
+    {
+        "id": "ios-group-moderation",
+        "kind": "simulator",
+        "platform": "ios",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "build": "2026.12.18 (61)",
+        "configuration": "Debug-Production",
+        "bundleId": "dev.ipf.whitenoise.ios",
+        "runtime": "iOS Simulator",
+        "os": "iOS 27.2",
+        "device": "iPhone 17",
+        "executableSha256": "7d86574886940d463df95be99bf91a37955562e1f20afee15440128ea32523ef",
+        "debugDylibSha256": "d021ba19d4b3d92d91ca9c71601a5a983d387420204d5a96e9b028f6fd027faa",
+        "capturedAt": "2026-12-21",
+        "fixture": "synthetic profile; fictional one-member conversation",
+        "verification": "navigated-simulator; delivery not tested during capture",
+        "cleanupVerified": false,
+        "cleanup": "Synthetic profile Emerald Flounder and fictional one-member group Acorn Council remain in the local simulator app; pre-existing staging app untouched",
+        "url": "/docs/ios/group-moderation.png",
+        "imageSha256": "e343f5f6972c31011df5b96b9f765a0cf55524796168e86410e9692dfb135127",
+        "dimensions": {
+            "width": 1206,
+            "height": 2622
+        },
+        "guides": ["using/groups/ios"],
+        "presentation": {
+            "url": "/docs/ios/group-moderation.svg",
+            "crop": {
+                "x": 0,
+                "y": 180,
+                "width": 1206,
+                "height": 660
+            },
+            "highlights": [],
+            "alt": "Group Moderation screen showing No reports to review."
+        },
+        "locales": {}
     },
     {
         "id": "macos-welcome",

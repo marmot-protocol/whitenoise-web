@@ -30,7 +30,9 @@ Kun **Maininnat mykistetyissä keskusteluissa** on päällä, sinua koskevat mai
 
 ## Lukitusnäytön esikatselut
 
-Kohdan **Kaikki tämän laitteen profiilit** asetus **Ilmoitusten esikatselu** koskee kaikkia profiileja. Valitse **Lähettäjä ja viesti**, **Vain lähettäjä** tai **Yleinen**; esimerkkirivistä näet, mitä kukin tila näyttää. Valitse suppeampi esikatselu, jos muut voivat nähdä puhelimesi.
+Kohdan **Kaikki tämän laitteen profiilit** asetus **Ilmoitusten esikatselu** koskee kaikkia profiileja. Valitse **Lähettäjä ja viesti**, **Vain lähettäjä** tai **Yleinen**; esimerkkirivistä näet, mitä kukin tila näyttää. Valitse suppeampi esikatselu, jos muut voivat nähdä puhelimesi. Esikatselussa maininta näyttää henkilön nimen tai lyhyen npub-avaimen, jos nimeä ei tiedetä.
+
+Kun tämä iPhone irrotetaan profiilista, White Noise poistaa kyseisen profiilin ilmoitukset tästä iPhonesta. Muiden profiiliesi ilmoitukset säilyvät.
 
 Esikatselu- ja mainintavalinnat pysyvät poissa käytöstä, kunnes **Paikalliset ilmoitukset** on päällä ja iOS-ilmoitukset on sallittu.
 

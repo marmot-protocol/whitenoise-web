@@ -22,7 +22,7 @@
                 },
                 "devices": {
                     "question": "Hangi cihazları kullanabilirim?",
-                    "answer": "White Noise, iPhone için App Store’da, ayrıca Android ve Mac için kullanılabilir. Android için Zapstore’u öneriyoruz; Google Play ve GitHub üzerinden de indirebilirsiniz. Apple çipli bir Mac için noter onaylı disk görüntüsünü GitHub’dan indirin.",
+                    "answer": "White Noise iPhone, Android, Mac, Windows ve Linux’ta çalışır. iPhone için App Store’dan indirebilirsiniz. Android için Zapstore’u öneriyoruz; Google Play ve GitHub üzerinden de indirebilirsiniz. Mac (Apple çipli), Windows ve Linux indirmeleri GitHub’dadır.",
                     "link": "İndirme seçenekleri"
                 },
                 "startChat": {
@@ -41,8 +41,8 @@
                 },
                 "multipleDevices": {
                     "question": "Aynı kimliği birden fazla cihazda kullanabilir miyim?",
-                    "answer": "Başka bir telefonda aynı özel anahtarla giriş yaptığınızda profilinizi kullanabilirsiniz. Sohbetler ve grup üyelikleri ilk kullanıldıkları cihazda kalır. Bu nedenle grup üyelerinin sizi yeni cihazda tekrar davet etmesi gerekir. Sohbetlerinizi eşitleyecek şekilde cihazları bağlama özelliği Marmot protokolünde geliştiriliyor.",
-                    "link": "Çoklu cihaz desteği hakkında bilgi alın"
+                    "answer": "Başka bir telefonda veya bilgisayarda aynı özel anahtarla giriş yapıp profilinizi orada da kullanabilirsiniz. Giriş yapmak tek başına sohbetleri ve grup üyeliklerini taşımaz; bunlar ilk cihazda kalır. Windows ve Linux uygulamasında, bu özelliği destekleyen sohbetler için cihazları bağlayabilirsiniz.",
+                    "link": "Bağlı cihazlar hakkında bilgi alın"
                 }
             }
         },

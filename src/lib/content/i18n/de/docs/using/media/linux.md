@@ -1,8 +1,8 @@
 # Fotos, Dateien und Sprachnachrichten
 
-Hänge Dateien an, nimm Audio auf und öffne empfangene Medien in White Noise für Linux.
+So sendest und öffnest du Anhänge und Sprachnachrichten in White Noise für Windows und Linux.
 
-Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; der Nachrichtenaustausch zwischen verschiedenen Apps und die vollständige Wiederherstellung wurden nicht überprüft.
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux, sofern nicht anders angegeben. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
 ## Fotos oder Dateien senden
 
@@ -11,22 +11,22 @@ Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die 
 3. Prüfe die vorbereiteten Anhänge über dem Nachrichtenfeld. Klicke auf das Entfernen-Symbol eines Anhangs, wenn du die falsche Datei gewählt hast.
 4. Drücke zum Senden die Eingabetaste. Du kannst Anhänge senden, ohne Text hinzuzufügen.
 
-Du kannst auch ein kopiertes Bild oder kopierte Dateien mit Strg+V in das Nachrichtenfeld einfügen. Ein unterstütztes Bild oder eine unterstützte Datei aus der Zwischenablage wird zu einem vorbereiteten Anhang statt zu eingefügtem Text.
+Du kannst auch ein kopiertes Bild oder kopierte Dateien mit Strg+V ins Nachrichtenfeld einfügen. Unterstützte Bilder und Dateien aus der Zwischenablage werden als Anhang hinzugefügt.
 
 Chat-Anhänge nutzen den verschlüsselten Medienpfad von Marmot. Profilbilder sind anders: Sie werden für alle sichtbar veröffentlicht. Siehe [Dein Profil](/docs/using/profiles/linux).
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Nachrichtenfeld mit dem fiktiven Entwurf „The squirrels borrowed the meeting agenda“ sowie Bedienelementen für Anhänge und Mikrofon." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Ein fiktiver Entwurf im echten Nachrichtenfeld. Die Büroklammer fügt Anhänge hinzu; das Mikrofon startet die Aufnahme. Es wurde nichts gesendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Nachrichtenfeld mit dem fiktiven Entwurf Die Eichhörnchen haben sich die Tagesordnung ausgeliehen sowie den Schaltflächen für Anhänge und Mikrofon." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Ein fiktiver Entwurf im Nachrichtenfeld einer früheren Version. Die Büroklammer fügt Anhänge hinzu, das Mikrofon startet die Aufnahme. Es wurde nichts gesendet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Sprachnachricht aufnehmen
 
-Die Mikrofon-Taste startet die Aufnahme mit dem Standard-Eingabegerät deines Systems. Anders als in den mobilen Apps, in denen du zum Aufnehmen gedrückt hältst, startet die Aufnahme unter Linux mit einem Klick.
+Die Mikrofontaste startet die Aufnahme mit dem Standard-Eingabegerät deines Systems. In der Desktop-App reicht ein Klick. In der mobilen App hältst du die Taste gedrückt.
 
 1. Klicke im Nachrichtenfeld auf das Mikrofon.
-2. Beobachte beim Sprechen den Timer **Aufnahme** und die Pegelanzeige.
+2. Warte, bis **Mikrofon wird gestartet…** durch den Timer **Aufnahme** ersetzt wird. Achte beim Sprechen auf den Timer und den Eingangspegel.
 3. Klicke auf **Senden** oder drücke die Eingabetaste, um die Aufnahme zu beenden und als WAV-Anhang zu senden.
 4. Um sie stattdessen zu verwerfen, klicke auf **Abbrechen** oder drücke die Escape-Taste.
 
-**Senden** sendet die Aufnahme; es legt keine Vorschau zur Prüfung in deinem Entwurf ab. Wenn White Noise das Mikrofon nicht öffnen kann, prüfe das Eingabegerät und den Mikrofonzugriff in den Einstellungen deines Desktops und versuche es dann erneut.
+**Senden** sendet die Aufnahme sofort, ohne Vorschau im Entwurf. Wenn White Noise das Mikrofon nicht öffnen kann, prüfe das Eingabegerät und den Mikrofonzugriff in den Systemeinstellungen und versuche es erneut. Prüfe unter Windows, ob die Option **Desktop-Apps den Zugriff auf Ihr Mikrofon erlauben** in den Windows-Einstellungen unter **Datenschutz und Sicherheit > Mikrofon** (**Datenschutz > Mikrofon** unter Windows 10) aktiviert ist.
 
 ## Anhänge abspielen und in der Vorschau ansehen
 
@@ -34,9 +34,11 @@ Bilder können als Alben erscheinen, während Video und Audio in der Unterhaltun
 
 PDF-Kacheln und -Vorschauen bieten **Vollbild**. Es füllt das App-Fenster, nicht den Desktop. Nutze die Seitensteuerung, um im Dokument zu blättern; mit **Vollbild verlassen** kehrst du zur Vorschau zurück, und mit der Escape-Taste schließt du sie.
 
-GLB-Vorschauen sind statische Szenen mit Drehen, Zoom und einem Inspektor. Animationen und einige komprimierte oder erweiterte Modellfunktionen werden nicht unterstützt, und der Viewer lädt keine externen Ressourcen eines Modells. Wenn sich eine Datei ohne diese Funktionen öffnet, heißt das nicht, dass die Originaldatei sie nicht enthält.
+GLB-Vorschauen zeigen statische Szenen, die du drehen, vergrößern und mit einem Inspektor untersuchen kannst. Animationen und einige komprimierte oder fortgeschrittene Modellfunktionen werden nicht unterstützt. Die Vorschau lädt keine externen Ressourcen des Modells. Die Originaldatei kann Funktionen enthalten, die in der Vorschau fehlen.
 
 Ein nicht unterstützter Dateityp kann trotzdem gespeichert werden. Eine Vorschau ist keine Garantie dafür, dass eine Datei in einem anderen Programm sicher ausgeführt werden kann.
+
+Unter Linux laufen webxdc-Apps (`.xdc`) in einem separaten Betrachter. Unter Windows erscheinen sie als Kacheln und werden nicht ausgeführt. Andere Anhänge funktionieren wie unter Linux.
 
 ## Datei außerhalb von White Noise speichern
 
@@ -48,30 +50,30 @@ Das Bedienelement **Dateien** in der Chat-Kopfzeile öffnet den Dateibrowser der
 
 ## Audio transkribieren oder einen Entwurf diktieren
 
-1. Öffne die Einstellungen und suche **Sprache zu Text**.
+1. Öffne **Einstellungen > Sprache & Sprachausgabe** und suche nach **Sprache zu Text**.
 2. Schalte die Funktion ein und wähle ein **Transkriptionsmodell** zum Herunterladen aus. Warte, bis es verfügbar ist.
 3. Nutze bei einem Audio-Anhang **Transkribieren**, um Sprache lokal in Text umzuwandeln.
 
 M4A-Anhänge nutzen die Audiokarte und ihr Bedienelement Transkribieren, auch Dateien, die eine andere App als `video/mp4` kennzeichnet. Für Modell-Downloads ist eine Netzwerkverbindung nötig; die Spracherkennung selbst läuft auf deinem Gerät.
 
-Wenn Sprache zu Text aktiviert ist, erscheint **Diktieren** im Nachrichtenfeld. Es erzeugt Entwurfstext und sendet keine Sprachaufnahme. Prüfe diesen Text vor dem Senden. Um deine Stimme selbst zu senden, nutze die oben beschriebenen Schritte zur Mikrofonaufnahme.
+Wenn die Umwandlung von Sprache in Text aktiv ist, erscheint **Diktieren** im Nachrichtenfeld. Die Funktion schreibt das Gesprochene als Entwurf und sendet nichts von selbst. Prüfe den Text vor dem Senden. Wenn du deine Stimme senden möchtest, verwende stattdessen die Mikrofonaufnahme wie oben beschrieben.
 
 ## Bildlinks und Datenschutz
 
 > Automatische Linkvorschauen kontaktieren externe Hosts, die deine IP-Adresse sehen können. Ein Link zu einem Bild ist nicht dasselbe wie ein verschlüsselter Anhang, der über den Chat gesendet wird.
 
-Direkte JPG-, PNG-, GIF- und WebP-Links können Bildkarten im Chat anzeigen. Um neue automatische Vorschauanfragen zu stoppen, schalte **Linkvorschauen** unter **Einstellungen > Erweitert > Datenschutz** aus. Das stoppt keine Downloads von Chat-Anhängen.
+Direkte Links zu JPG-, PNG-, GIF- und WebP-Bildern können Bildvorschauen in der Unterhaltung anzeigen. Schalte **Linkvorschauen** unter **Einstellungen > Verbindung** aus, damit keine weiteren automatischen Vorschauen abgerufen werden. Chat-Anhänge werden weiterhin geladen.
 
-Kartenlinks können ebenfalls Standortkarten anzeigen. Die erste Karte fragt vor dem Laden der Kartendaten nach; prüfe diese Rückfrage, bevor du externe Anfragen erlaubst. Der Empfang einer Karte führt nicht dazu, dass die Linux-App deinen eigenen Standort teilt. Siehe [Datenschutzeinstellungen](/docs/using/privacy/linux).
+Karten-Links können auch Standortkarten anzeigen. Die erste Karte fragt nach, bevor sie Kartendaten lädt. Lies diese Abfrage, bevor du externe Anfragen erlaubst. Wenn du eine Standortkarte erhältst, wird nichts über deinen eigenen Standort weitergegeben. Um selbst einen Standort zu senden, wähle im Nachrichtenfeld **Standort senden** unter **Weitere Werkzeuge**. Siehe [Datenschutzeinstellungen](/docs/using/privacy/linux#locations).
 
 ## Wenn eine Datei nicht ankommt oder sich nicht öffnen lässt
 
-Klicke auf ein fehlgeschlagenes Bild oder auf das Banner zum erneuten Versuch bei Medien, um den Download zu wiederholen. Klicke bei einer ausgehenden Zeile **fehlgeschlagen · tippen zum Wiederholen** darauf, um das Senden erneut zu versuchen. Prüfe die Verbindung und lies die Statusmeldung, bevor du eine weitere Kopie sendest.
+Klicke auf ein nicht geladenes Bild oder auf den Hinweis zum Wiederholen des Mediendownloads, um es erneut herunterzuladen. Bei einer ausgehenden Nachricht mit **Fehlgeschlagen** wähle **Erneut versuchen**. Prüfe die Verbindung und lies die Statusmeldung, bevor du eine weitere Kopie sendest.
 
-Bei wiederholten Download-Problemen siehe [Linux-Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics). Nimm keine privaten Anhänge oder entschlüsselten Nachrichtentexte in einen öffentlichen Fehlerbericht auf.
+Siehe bei wiederkehrenden Downloadproblemen [Diagnose und lokale Protokolle](/docs/settings/linux/diagnostics). Lass private Anhänge und entschlüsselte Nachrichtentexte aus öffentlichen Fehlerberichten weg.
 
 ## Siehe auch
 
 - [Nachrichten](/docs/using/messages/linux)
 - [Datenschutzeinstellungen](/docs/using/privacy/linux)
-- [Linux-Einstellungen](/docs/settings/linux)
+- [Einstellungen unter Linux und Windows](/docs/settings/linux)

@@ -1,8 +1,8 @@
 # 照片、檔案和語音訊息
 
-在 White Noise for Linux 中附加檔案、錄製音訊，並開啟收到的媒體。
+在 Windows 和 Linux 上的 White Noise 中傳送和開啟附件及語音訊息。
 
-文字內容依據[已審閱的 Linux 原始碼](/docs/compatibility#linux)。螢幕截圖顯示 `v2026.10.6-build.1` 及離線的合成資料。實際控制項可能有所不同；尚未驗證跨用戶端訊息傳遞與完整復原。
+文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)）。除非另有說明，否則適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
 ## 傳送照片或檔案
 
@@ -11,22 +11,22 @@
 3. 在輸入框上方檢查已暫存的附件。如果選錯了檔案，請點選該附件的移除控制項。
 4. 按 Enter 傳送。你可以不輸入文字，只傳送附件。
 
-你也可以用 Ctrl+V 把複製的圖片或檔案貼到輸入框中。從剪貼簿貼上支援的圖片或檔案時，輸入框會先將它加入待傳送的附件，而不會貼成文字。
+也可用 Ctrl+V 將已複製的圖片或檔案貼上到訊息輸入欄。剪貼簿中的圖片或檔案如果受支援，就會作為待傳送的附件新增。
 
 聊天附件使用 Marmot 的加密媒體路徑。個人檔案圖片則不同：它們會公開發布。請參閱[你的個人檔案](/docs/using/profiles/linux)。
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入框，內含虛構的草稿 The squirrels borrowed the meeting agenda，以及附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">真實輸入框中的虛構草稿。迴紋針用於新增附件；麥克風用於開始錄音。未傳送任何內容。點選圖片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入欄內有虛構的草稿「松鼠借走了會議議程」，還顯示了附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">較早版本中的一條虛構草稿。迴紋針用於新增附件，麥克風用於開始錄音。沒有傳送任何內容。選擇圖片可放大。</figcaption></figure>
 
 ## 錄製語音訊息
 
-麥克風按鈕會使用系統預設的輸入裝置開始錄音。與行動版的按住錄音控制項不同，Linux 版以點選開始。
+在桌面應用程式中，點選麥克風按鈕，就會用系統的預設輸入裝置開始錄音。手機端需要按住錄音控制項。
 
 1. 點選輸入框中的麥克風。
-2. 說話時，請查看 **Recording**（錄音中）計時器和輸入音量表。
+2. 等待 **Starting microphone…** 變為 **Recording** 計時器。說話時請查看計時器和輸入音量指示。
 3. 點選 **Send**（傳送）或按 Enter，即可停止錄音並以 WAV 附件傳送。
 4. 若要改為捨棄，請點選 **Cancel**（取消）或按 Escape。
 
-**Send** 會直接傳送錄音；它不會把預覽放進你的草稿供你檢查。如果 White Noise 無法開啟麥克風，請檢查桌面設定中的輸入裝置和麥克風存取權限，然後再試一次。
+選擇 **Send** 後會立即傳送錄音，草稿中不會顯示預覽。如果 White Noise 無法開啟麥克風，請在系統設定中檢查輸入裝置和麥克風權限，再重試。在 Windows 上，請在設定的 **Privacy & security > Microphone**（隱私權與安全性 > 麥克風；Windows 10 為 **Privacy > Microphone**，即隱私權 > 麥克風）中確認 **Let desktop apps access your microphone**（讓桌面應用程式存取您的麥克風）已開啟。
 
 ## 播放和預覽附件
 
@@ -34,9 +34,11 @@
 
 PDF 縮圖和預覽提供 **Fullscreen**（全螢幕）。它會填滿應用程式視窗，而不是整個桌面。使用頁面控制項瀏覽文件；**Exit fullscreen**（結束全螢幕）會回到預覽，按 Escape 則會關閉它。
 
-GLB 預覽是靜態場景，提供環繞、縮放和檢查器。不支援動畫以及部分壓縮或進階的模型功能，檢視器也不會擷取模型的外部資源。檔案在沒有這些功能的情況下開啟，並不代表原始檔案沒有這些功能。
+GLB 預覽是靜態場景，可旋轉視角、縮放並透過檢查器查看。預覽不支援動畫、部分壓縮方式或進階模型功能，也不會取得模型的外部資源。即使在預覽中未顯示這些功能，原始檔案仍可能包含它們。
 
 不支援的檔案類型仍然可以儲存。能夠預覽並不保證該檔案可以安全地在其他程式中執行。
+
+在 Linux 上，webxdc（`.xdc`）應用程式在獨立查看器中執行。在 Windows 上，它們只顯示為圖塊，無法執行。其他附件的功能與 Linux 相同。
 
 ## 將檔案儲存到 White Noise 之外
 
@@ -48,30 +50,30 @@ GLB 預覽是靜態場景，提供環繞、縮放和檢查器。不支援動畫�
 
 ## 轉寫音訊或聽寫草稿
 
-1. 開啟 Settings（設定），找到 **Speech to text**（語音轉文字）。
+1. 開啟 **Settings > Language & speech**，找到 **Speech to text**。
 2. 開啟它，並選擇要下載的 **Transcription model**（轉寫模型）。等待它變為可用。
 3. 在音訊附件上，使用 **Transcribe**（轉寫）在本機把語音轉成文字。
 
 M4A 附件使用音訊卡片及其 Transcribe 控制項，包括其他用戶端標示為 `video/mp4` 的檔案。下載模型需要網路連線；語音辨識本身在你的裝置上執行。
 
-啟用語音轉文字後，輸入框中會出現 **Dictate**（聽寫）。它產生的是草稿文字，而不是傳送語音錄音。傳送前請先檢查該文字。若要傳送你的語音本身，請使用上述麥克風錄音步驟。
+語音轉文字開啟後，訊息輸入欄中會顯示 **Dictate**。它會將你說的話轉換為草稿文字，不會自行傳送。請檢查文字後再傳送。要傳送語音本身，請按上面的麥克風錄音步驟操作。
 
 ## 圖片連結與隱私
 
 > 自動連結預覽會連線到外部主機，這些主機可以看到你的 IP 位址。圖片連結與透過聊天傳送的加密附件並不相同。
 
-直接指向 JPG、PNG、GIF 和 WebP 的連結可以顯示內嵌圖片卡片。若要停止新的自動預覽請求，請在 **Settings > Advanced > Privacy** 中關閉 **Link previews**（連結預覽）。這不會停止聊天附件的下載。
+指向 JPG、PNG、GIF 和 WebP 檔案的直接連結可以在聊天中顯示圖片卡片。要停止新的自動預覽請求，請在 **Settings > Connection** 中關閉 **Link previews**。這不會停止下載聊天附件。
 
-地圖連結也可以顯示位置卡片。第一張卡片在載入地圖資料前會先詢問；允許外部請求之前，請先檢查該提示。收到地圖卡片並不會讓 Linux 版分享你自己的位置。請參閱[隱私控制](/docs/using/privacy/linux)。
+地圖連結也可顯示為位置卡片。首次顯示卡片時，應用程式會在載入地圖資料前詢問。請先查看提示，再決定是否允許向外部服務傳送請求。收到地圖卡片不會分享你自己的位置。要傳送位置，請在訊息輸入欄的 **More tools** 下選擇 **Send location**。參閱[隱私控制項](/docs/using/privacy/linux#locations)。
 
 ## 如果檔案沒有送達或無法開啟
 
-點選載入失敗的圖片，或點選媒體的重試提示，即可重新下載。對於傳出的 **failed · tap to retry** 列，點選它即可重試傳送。在傳送另一份副本之前，請先檢查連線並閱讀狀態訊息。
+點選載入失敗的圖片或媒體重試提示列，可重新下載。對於標記為 **Failed** 的待發訊息，請選擇 **Retry**。再次傳送之前，請檢查連線並查看狀態訊息。
 
-如果反覆出現下載問題，請參閱 [Linux 診斷與本機記錄](/docs/settings/linux/diagnostics)。請避免在公開的錯誤回報中包含私人附件或已解密的訊息文字。
+如果反覆遇到下載問題，請參閱[診斷和本機記錄](/docs/settings/linux/diagnostics)。請勿在公開的錯誤報告中包含私人附件或解密後的訊息內文。
 
 ## 相關內容
 
 - [訊息](/docs/using/messages/linux)
 - [隱私控制](/docs/using/privacy/linux)
-- [Linux 設定](/docs/settings/linux)
+- [Linux 和 Windows 設定](/docs/settings/linux)

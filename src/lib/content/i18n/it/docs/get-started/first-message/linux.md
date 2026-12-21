@@ -2,49 +2,51 @@
 
 Entrambe le persone devono avere White Noise o un altro client Marmot compatibile, con un account connesso e le chiavi di invito pubblicate. Una chiave pubblica Nostr, che inizia con `npub`, identifica la persona; un profilo Nostr da solo non significa che sia pronta a ricevere inviti a chat cifrate.
 
-Il testo segue la [fonte Linux verificata](/docs/compatibility#linux). Gli screenshot mostrano `v2026.10.6-build.1` con dati sintetici offline. I controlli possono differire; la messaggistica tra client diversi e il ripristino completo non sono stati verificati.
+Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatibilità](/docs/compatibility#linux-and-windows)) e valgono per Windows e Linux. Le schermate mostrano l'app per Linux alla versione `v2026.10.6-build.1` con dati fittizi e senza connessione. L'invio di messaggi tra client diversi e il recupero completo non sono stati verificati.
 
 ## Controlla la configurazione
 
-Se Chat mostra **Inizia** (Get started), controlla prima **Connettiti ai relay** (Connect to relays) e **Pubblica il tuo pacchetto chiavi** (Publish your key package). Usa **Verifica ora** (Check now) per aggiornare un controllo in attesa, poi **Pubblica** (Publish) se serve. A pubblicazione completata, la riga del pacchetto chiavi mostra **Pacchetto chiavi pubblicato** (Key package published).
+Prima che tu apra la prima chat, la schermata Chat mostra alcuni passaggi da completare. Controlla prima **Connettiti ai relay** e **Pubblica il tuo pacchetto chiavi**. Usa **Verifica ora** per riprovare la connessione ai relay, **Cerca un pacchetto chiavi** per cercarne uno esistente e **Pubblica** se non ne hai già pubblicato uno. A operazione completata vedrai **Pacchetto chiavi pubblicato**.
 
 Tieni aperto un firmatario remoto e approva lì le richieste, se il tuo account ne usa uno. Un firmatario disconnesso può ritardare le operazioni anche quando i relay sono connessi.
 
+<a id="start-with-a-nostr-address-instead"></a>
+
 ## Avvia una chat diretta
 
-1. Scegli **Nuova chat** (New chat) da Chat o dall'elenco **Inizia** (Get started).
-2. Usa **Cerca contatti...** (Search contacts...) per trovare un contatto salvato.
-3. Seleziona il contatto. White Noise crea e apre la conversazione.
+1. Scegli **Nuova chat** dalla schermata Chat o dall'elenco dei passaggi.
+2. In **Cerca per nome o indirizzo Nostr, oppure incolla una chiave pubblica...**, digita il nome del contatto, un indirizzo Nostr come `name@example.com` oppure incolla la sua chiave `npub`.
+3. Seleziona la persona. Quando incolli una chiave o trovi un indirizzo, compare **Avvia chat**, oppure **Apri chat** se hai già una chat con quella persona. White Noise crea e apre la conversazione.
 
-Puoi anche aprire la pagina di un contatto e scegliere **Avvia chat** (Start chat). Se la persona non è nella tua lista contatti, consulta [Contatti](/docs/using/contacts/linux).
+Se la ricerca mostra **Questa chiave contiene un errore di battitura.**, confronta ogni carattere con la chiave originale. Puoi anche aprire la scheda del contatto e scegliere **Avvia chat**. Per salvare un contatto, vedi [Contatti](/docs/using/contacts/linux).
 
-## Parti invece da un indirizzo Nostr
+Verifica la chiave pubblica attraverso un canale di cui ti fidi prima di usarla per aprire una chat. Chiunque può pubblicare un profilo con un nome e una foto che ti sono familiari.
 
-La ricerca contatti di una nuova chat è un selettore di contatti, non la schermata di inserimento indirizzo dell'app mobile. Per creare un gruppo con qualcuno che non è salvato come contatto:
+## Crea una chat di gruppo
 
-1. In **Nuova chat** (New chat), scegli **Nuovo gruppo** (New group).
-2. Inserisci un **Nome del gruppo** (Group name). La foto è facoltativa.
-3. In **First member** (primo membro), incolla l'npub della persona, oppure cerca e seleziona un contatto.
-4. Scegli **Create group** (crea gruppo). Se inserisci un indirizzo che richiede una ricerca, il pulsante può mostrare prima **Cerca** (Look up). Verifica che il profilo trovato appartenga alla persona giusta prima di creare il gruppo.
+1. In **Nuova chat**, scegli **Nuovo gruppo**.
+2. Inserisci un **Nome del gruppo**. La foto, la **Descrizione** e i **Messaggi effimeri** sono facoltativi.
+3. In **Membri**, cerca i contatti oppure incolla una o più chiavi pubbliche e scegli **Aggiungi**. Per un indirizzo Nostr, scegli **Cerca** e verifica che la persona trovata sia quella giusta.
+4. Scegli **Crea gruppo**.
 
-Un gruppo ha bisogno di un primo membro oltre a te. Questo crea un gruppo, non una ricerca speciale per chat diretta. Per gestirlo, consulta [Gruppi](/docs/using/groups/linux).
+Un gruppo richiede almeno un membro oltre a te. Per gestirlo, vedi [Gruppi](/docs/using/groups/linux).
 
-Se la creazione non riesce perché la persona non ha una chiave di invito, chiedile di aprire il suo client compatibile, connettersi ai relay e pubblicare un pacchetto chiavi (key package). Conferma la sua chiave pubblica attraverso un canale di cui ti fidi prima di riprovare.
+Se non puoi creare il gruppo perché alla persona manca una chiave per gli inviti, chiedile di aprire il proprio client compatibile, connettersi ai relay e pubblicare un pacchetto chiavi.
 
 ## Invia il tuo primo messaggio
 
-1. Apri la conversazione. Una chat vuota dice **Ancora nessun messaggio** e ti invita a inviare il primo messaggio.
+1. Apri la conversazione. Una chat vuota mostra **Ancora nessun messaggio**.
 2. Scrivi in **Invia un messaggio...**.
 3. Premi **Invio** (Enter) per inviare. Usa **Maiusc+Invio** (Shift+Enter) per andare a capo.
 
-Risultato atteso: il testo compare nella conversazione. Un esito di invio locale non dimostra che l'altra persona l'abbia ricevuto o letto. I messaggi scritti offline restano nella coda di invio del dispositivo finché non torna la connessione; non eliminare la cassaforte né rimuovere l'account per risolvere un problema di connessione.
+Il testo compare nella conversazione. Lo stato di invio sul tuo dispositivo non garantisce che l'altra persona abbia ricevuto o letto il messaggio. I messaggi scritti senza connessione restano in attesa di invio su questo dispositivo finché non si riconnette. Eliminare la cassaforte o rimuovere l'account non risolve un problema di connessione ed elimina i messaggi ancora in attesa.
 
-Se vedi **You can't send messages to someone you blocked** (non puoi inviare messaggi a qualcuno che hai bloccato), controlla l'identità della persona e scegli **Sblocca** (Unblock) solo se vuoi riprendere i messaggi diretti. Per altri errori, conserva i dettagli dell'errore e consulta [Problemi di consegna](/docs/troubleshooting/delivery) e [Diagnostica Linux](/docs/settings/linux/diagnostics).
+Se vedi **Non puoi inviare messaggi a qualcuno che hai bloccato.**, verifica l'identità della persona e scegli **Sblocca** solo se vuoi scambiare di nuovo messaggi diretti. Per altri problemi, conserva i dettagli dell'errore e vedi [Problemi di consegna](/docs/troubleshooting/delivery) e [diagnostica](/docs/settings/linux/diagnostics).
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo di composizione del messaggio con la bozza inventata Gli scoiattoli hanno preso in prestito l'ordine del giorno della riunione, con i controlli per allegati e microfono." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Una bozza inventata nel vero campo di composizione. La graffetta aggiunge allegati; il microfono avvia la registrazione. Non è stato inviato nulla. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo per scrivere il messaggio, con la bozza fittizia Gli scoiattoli hanno preso in prestito l'ordine del giorno e i comandi per allegare file e usare il microfono." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Una bozza fittizia nel campo per scrivere il messaggio in una versione precedente. La graffetta serve ad aggiungere allegati e il microfono avvia la registrazione. Non è stato inviato alcun messaggio. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Rispondi a un invito
 
-Una conversazione in sospeso mostra **Hai ricevuto un invito a questo gruppo.** Scegli **Accetta** per partecipare o **Rifiuta** per declinare. Leggi l'invito prima di accettare; non usare la rimozione dell'account come modo per rifiutarlo.
+Per una conversazione in attesa compare **Hai ricevuto un invito a questa chat.** o **Hai ricevuto un invito a questo gruppo.** Scegli **Accetta** per partecipare o **Rifiuta** per rifiutare l'invito. Se lo rifiuti, la chat sparisce dall'elenco. Per partecipare più tardi ti servirà un nuovo invito. Leggi l'invito prima di accettare. Per rifiutarlo usa il pulsante dedicato, evitando di rimuovere l'account.
 
-Per condividere il tuo indirizzo, apri **Impostazioni > Chiavi e identità > Identità**, poi usa **Copia** accanto a **Chiave pubblica (npub)**. Condividi l'npub, mai la tua chiave privata `nsec` né una password di backup.
+Per condividere il tuo indirizzo, apri **Impostazioni > Account e dispositivi**, poi usa **Copia** accanto a **Chiave pubblica (npub)**. Condividi la chiave npub e tieni per te la chiave segreta `nsec` e la password del backup.

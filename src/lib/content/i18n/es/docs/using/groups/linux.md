@@ -1,18 +1,19 @@
 # Grupos
 
-Crea un grupo, revisa invitaciones y gestiona miembros en White Noise para Linux.
+Crea y gestiona chats de grupo en White Noise para Windows y Linux.
 
-El texto sigue el [código fuente de Linux revisado](/docs/compatibility#linux). Las capturas muestran `v2026.10.6-build.1` con datos sintéticos sin conexión. Los controles pueden variar; no se han verificado la mensajería entre clientes distintos ni la recuperación completa.
+El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
 ## Crear un grupo
 
 1. En Chats, abre **New chat** (Nuevo chat) y luego elige **New group** (Nuevo grupo).
 2. Escribe un **Group name** (Nombre del grupo).
-3. Opcionalmente, haz clic en **Choose image** (Elegir imagen) o **Create from emoji** (Crear a partir de emoji) para la foto del grupo. **Remove** (Quitar) quita una foto que hayas seleccionado durante la configuración.
-4. En **First member** (Primer miembro), busca en tus contactos y selecciona a alguien, o pega una dirección de Nostr.
-5. Si aparece **Look up** (Buscar) para una dirección, completa la búsqueda y luego haz clic en **Create group** (Crear grupo).
+3. Si quieres una foto de grupo, elige **Choose image** o **Create from emoji**. Para quitar la foto durante la configuración, usa **Remove**.
+4. En **Members**, busca entre tus contactos o pega una o varias claves públicas y elige **Add**. Para buscar una dirección de Nostr, elige **Look up** y comprueba a quién encuentra.
+5. De forma opcional, añade una descripción en **Description** y fija un temporizador en **Disappearing messages**.
+6. Elige **Create group**.
 
-Linux requiere un primer miembro; no puedes usar este flujo para crear un grupo vacío. Después de crearlo, usa Members para invitar a más personas.
+**Create group** se habilita cuando el grupo tiene nombre y al menos una persona además de ti. Una vez creado el grupo, usa **Members** para invitar a más personas.
 
 ## Aceptar una invitación
 
@@ -20,11 +21,11 @@ Abre la conversación pendiente y revisa quién te invitó antes de hacer clic e
 
 ## Abrir los ajustes o los miembros del grupo
 
-Haz clic en el nombre o el avatar de la conversación, o en el control **Settings** (Configuración) del encabezado, para abrir **Group settings** (Configuración del grupo). El control independiente **Members** (Miembros) abre la lista de miembros.
+Haz clic en el nombre o avatar de la conversación, o en el control de configuración del encabezado, para abrir **Group settings**. El control **Members** abre la lista de miembros. Dentro de **Group settings**, **Group relays** muestra los relés que usa el grupo.
 
-Los miembros pueden ver el nombre, la descripción, la foto y el temporizador de mensajes temporales del grupo. Solo los administradores ven los controles para cambiar los detalles del grupo, invitar a personas y gestionar los permisos de administrador.
+Los miembros ven el nombre, la descripción, la foto y el temporizador de mensajes temporales del grupo. Solo los administradores ven los controles para cambiar los datos del grupo y gestionar los miembros y sus permisos.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Configuración del grupo ficticio de la expedición Acorn, con su foto, su descripción y el control Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Abre Group settings para editar un grupo que administras. La captura usa un grupo ficticio de un solo miembro; no se probó la entrega de invitaciones. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Configuración del grupo ficticio Acorn expedition, con su foto, descripción y el control Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Configuración de un grupo ficticio de un solo miembro en una versión anterior. No se comprobó la entrega de invitaciones. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Editar los detalles del grupo
 
@@ -50,7 +51,7 @@ Para un miembro existente, abre su menú **...**. Los administradores pueden ele
 
 En tu propia fila de administrador, **Step down** (Dejar de ser administrador) quita tus permisos de administrador y te mantiene en el grupo. Otro administrador debe devolverte esos permisos.
 
-Los miembros pueden usar **Nickname** (Apodo) en la fila de otra persona sin permisos de administrador. Escribe el apodo y pulsa Intro. Esto cambia una etiqueta local, no el nombre público de la persona ni la pertenencia al grupo.
+Los miembros pueden usar **Nickname** (Apodo) en la fila de otra persona sin permisos de administrador. Escribe el apodo y pulsa Enter. Esto cambia una etiqueta local, no el nombre público de la persona ni la pertenencia al grupo.
 
 ## Configurar los mensajes temporales
 
@@ -66,11 +67,15 @@ Para silenciar una conversación, haz clic derecho en su fila de la lista de cha
 
 > Al salir, dejas de recibir mensajes nuevos. Necesitas una nueva invitación para volver a unirte. Si otra persona necesita gestionar el grupo, promuévela antes de salir o de dejar de ser administrador.
 
-Abre Group settings, haz clic en **Leave group** (Salir del grupo) y confirma con **Leave** (Salir).
+Abre **Group settings**, haz clic en **Leave group**, lee **Leave this group?** y confirma con **Leave**.
+
+> **Antes de borrar un grupo:** Si eres su último miembro, **Group settings** muestra **Delete group** en lugar de **Leave group**. Al borrarlo se eliminan del dispositivo la conversación y sus mensajes de forma irreversible. Exporta primero lo que quieras conservar.
+
+Para borrarlo, elige **Delete group**, lee **Delete this group?** y elige **Delete**.
 
 ## Guardar una transcripción
 
-Group settings incluye **Export chat** (Exportar chat) con las opciones **HTML** y **Markdown**. Estas generan archivos legibles a partir de la ventana de chat cargada, no una copia de seguridad restaurable de la cuenta. Lee la advertencia y los pasos de la exportación en [Mensajes](/docs/using/messages/linux#export-a-conversation).
+En **Group settings**, **Export chat** ofrece **HTML** y **Markdown**. Las dos opciones generan archivos legibles a partir del historial cargado, no una copia de seguridad de la cuenta que se pueda restaurar. Lee el aviso y los pasos de exportación en [Mensajes](/docs/using/messages/linux#export-a-conversation).
 
 ## Relacionado
 

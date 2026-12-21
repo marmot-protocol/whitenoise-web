@@ -1,6 +1,6 @@
 # Mesajlar
 
-Sohbet başlatın; metin, özel emoji, çıkartma, sesli mesaj ve anket gönderin.
+Sohbet başlatın. Metin, özel emoji, çıkartma, sesli mesaj, profil ve anket gönderin.
 
 ## Sohbet başlatma
 
@@ -14,6 +14,10 @@ Yeni bir sohbet **Başlamak için ilk mesajı gönderin.** gösterir. **Sadece s
 
 Yazmak için mesaj alanına dokunun, ardından **Gönder**'e dokunun. Return yeni bir satır ekler. Yanıtlamak için mesajın eylemlerinden **Yanıtla**'yı seçin; mesaj alanının üstünde bir yanıt önizlemesi görünür ve **Cevabı iptal et** onu kaldırır. Fotoğraf, video, GIF ve dosyalar için [Medya ve indirmeler](/docs/using/media/ios) sayfasına bakın.
 
+Metin gönderilemeyecek kadar uzunsa mesaj alanı kaç karakteri çıkarmanız gerektiğini gösterir. Örneğin **12 karakter fazla** yazabilir. Mesajı kısaltıp gönderin.
+
+Mesajlarda Markdown biçimlendirmesi kullanabilirsiniz. Bir mesajdaki kod bloğunda **Kopyala** düğmesi kodu kopyalar.
+
 ### Basılı tutarak dikte etme
 
 **iOS 26 veya üzerinde**, klavyeyi açmadan konuşmanızı metin mesajına dönüştürebilirsiniz. Bu, sesinizin kaydını göndermekten farklıdır.
@@ -26,7 +30,7 @@ Yazmak için mesaj alanına dokunun, ardından **Gönder**'e dokunun. Return yen
 
 <figure><a href="/docs/ios/composer.svg"><img src="/docs/ios/composer.svg" alt="Artı, Yazmak için dokunun, dikte için basılı tutun ve sesli mesaj dalga biçimi bulunan iOS mesaj alanı." loading="lazy" width="1206" height="220" /></a><figcaption class="type-small">Yazmak için mesaj alanına dokunun veya dikte etmek için klavye gizliyken basılı tutun. Tamamlanmış bir dikteyi bırakmak onu gönderir. Bu görsel boşta duran denetimi gösterir, bir yazıya dökümü değil. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Tanıma erken durursa, bir mesajı düzenliyorsanız veya basılı tutma sırasında mesaj alanı değişirse tanınan metin, kontrol edip göndermeniz ya da kaydetmeniz için taslakta kalır. **Dikte erken durdu**, göndermeden önce mesajı kontrol etmenizi ister.
+Tanıma erken durduğunda, mesajı düzenlerken veya parmağınızı basılı tuttuğunuz sırada mesaj alanı değiştiğinde tanınan metin taslakta kalır. Kontrol edip kendiniz gönderin veya kaydedin. **Dikte erken durdu** bildirimi, metni göndermeden önce kontrol etmenizi ister. Parmağınızı kaldırdığınızda taslaktaki ekler hâlâ hazırlanıyorsa **Mesaj henüz gönderilmedi** görünür. Ekler hazır olunca mesajı gönderin.
 
 **Ayarlar > Görünüm > Dikte** içinde **Dikte için basılı tut** varsayılan olarak açıktır. **Konuşma modeli**, modelin hazır olup olmadığını gösterir; sunulursa **Konuşma modelini indir**'i kullanın. iOS'un önce Apple'dan bir model indirmesi gerekebilir. Bitmesini bekleyin, ardından yeniden deneyin. Her dil desteklenmez; özellik daha eski iOS sürümlerinde sunulmaz.
 
@@ -50,29 +54,45 @@ Seçici; yerleşik emojileri, yüklü emoji setlerini ve bu sohbette zaten alın
 
 Seçicinin arama alanının yanındaki **Emoji Setleri**'ni açın. **Keşfet**'e göz atın, bir set arayın veya bir yazarın `npub`'unu yapıştırın. **Bağlantıyla Ekle**, bir emoji setinin `naddr` değerini veya adresini kabul eder; **Bağlantıyı aç**'a dokunun. **Emoji listenizden**, mevcut olduğunda öneriler gösterir.
 
-Bir seti açın ve **Yükle**'ye dokunun. Emojileri yüklemeden sonra seçicide kullanılabilir olur. Bir yüklemeyi **İptal** edebilir, güncelleme sunulduğunda bir seti **Güncelle**yebilir veya **Kaldır**abilirsiniz. Başarısız bir görsel önizlemesinde **Tekrar dene** bulunur.
+Seti açın ve **Yükle** seçeneğine dokunun. Kurulumdan sonra emojileri seçim ekranında görünür. Kurulumu **İptal** ile iptal edebilir veya seti **Kaldır** ile kaldırabilirsiniz. Setin yeni bir sürümü varsa **Güncelle** görünür. Görsel önizlemesi yüklenmezse **Tekrar dene** seçeneğine dokunun.
 
 ## Çıkartmalar
 
-**+**'ya, ardından **Çıkartmalar**'a dokunun ve yüklü bir paket seçin. **Bir çıkartmaya dokunmak onu hemen gönderir**, taslağa eklemez. Bir mesajı düzenlerken çıkartmalar sunulmaz.
+**+**, ardından **Çıkartmalar** seçeneğine dokunun ve yüklü bir paketi seçin. **Bir çıkartmaya dokununca hemen gönderilir.** Taslakta beklemez. Mesaj düzenlerken çıkartma kullanılamaz.
 
-Varsayılan paketler, White Noise röleleriyle ilk eşitlemeden sonra gelebilir. Seçici **Çıkartma Yok** gösteriyorsa **Çıkartma Paketlerine Göz At**'a dokunun; aksi halde seçici araç çubuğundaki **Çıkartma Paketleri**'ni kullanın. **Keşfet**'e göz atın, arayın veya bir Sonar çıkartma paketi bağlantısı ya da `naddr` ile **Bağlantıyla Ekle > Bağlantıyı aç**'ı kullanın. Bir paketi açın ve **Ekle**'ye dokunun. Yüklü bir paketi kaldırmak için kaydırın veya ayrıntılarındaki **Kaldır**'ı kullanın.
+Varsayılan paketler White Noise röleleriyle ilk eşitlemeden sonra gelebilir. Seçim ekranında **Çıkartma Yok** görünürse **Çıkartma Paketlerine Göz At** seçeneğini kullanın. Aksi halde araç çubuğundan **Çıkartma Paketleri** menüsünü açın. **Keşfet** bölümüne göz atın veya paket arayın. Bağlantıyla paket eklemek için **Bağlantıyla Ekle > Bağlantıyı aç** seçeneğini kullanarak Sonar çıkartma paketi bağlantısını veya `naddr` adresini girin. Paketi açın ve **Ekle** seçeneğine dokunun. Yüklü bir paketi kaldırmak için paketi kaydırın veya ayrıntılarında **Kaldır** seçeneğine dokunun.
 
 > Çıkartmalar, her paketin yazarının seçtiği sunuculardan yüklenir. Bu sunucular IP adresinizi görebilir. Adlara ve sayılara göz atmak görselleri yüklemez, ancak bir paket önizlemesini açmak veya bir çıkartmayı yüklemek yükler.
 
 <figure><a href="/docs/ios/stickers.svg"><img src="/docs/ios/stickers.svg" alt="Marmot paketini, İptal'i, paket ekleme düğmesini ve görsel sunucusu gizlilik bildirimini gösteren iOS Çıkartmalar seçicisi." loading="lazy" width="1206" height="1350" /></a><figcaption class="type-small">Yüklü Marmot çıkartma paketi. Bir çıkartmaya dokunmak onu hemen gönderir; artı, Çıkartma Paketleri'ni açar. Bu ekran görüntüsü için hiçbir çıkartma gönderilmedi. Büyütmek için görsele dokunun.</figcaption></figure>
 
-Alınan çıkartmalar **Çıkartmayı yüklemek için dokunun** veya **Yeniden denemek için dokunun** gösterebilir. Otomatik yükleme, paketin yüklü olmasına ve fotoğraf otomatik indirme ayarlarınıza bağlıdır; bkz. [Medya ve indirmeler](/docs/using/media/ios#data-usage-settings).
+Gelen çıkartmalarda **Çıkartmayı yüklemek için dokunun** veya **Yeniden denemek için dokunun** görünebilir. Otomatik yükleme, paketin yüklü olmasına ve fotoğraflar ile sohbet ekleri için otomatik indirme ayarlarına bağlıdır. Bkz. [Medya ve indirmeler](/docs/using/media/ios#data-usage-settings).
+
+## Profil paylaşma
+
+**Birini seçtiğinizde profil kartı hemen gönderilir.** **+**, ardından **User** seçeneğine dokunun. **Kişiler** listesinden birini seçin veya **Name, npub, or NIP-05** alanında arayın. Kart kişinin herkese açık profil adını ve `npub` anahtarını içerir. Kendiniz için belirlediğiniz takma adlar paylaşılmaz. Profili açmak için sohbetteki karta dokunun.
+
+Birinin gönderdiği kişi kartı (vCard) kişinin adını ve ayrıntılarını mesajda gösterir. Telefon numaralarını ve e-posta adreslerini görmek için karta dokunun. Telefonunuzdaki bir kişiyi paylaşmak için **+**, ardından **Kişi** seçeneğine dokunun ve kişiyi seçin. Kişi kartı siz gönderene kadar taslakta kalır.
 
 ## Sesli mesaj kaydetme
 
 > **Bırakınca gönderilir:** bir sesli mesaj, dikte edilmiş metin değil kaydedilmiş sesi gönderir. Parmağınızı kaldırmak, kaydı mesaj alanında zaten bulunan her şeyle birlikte gönderir.
 
 1. Mesaj alanının sağındaki dalga biçimi düğmesi olan **Sesli mesaj**'a dokunup basılı tutun. Kısa bir basılı tutmadan sonra kayıt başlar; hızlı bir dokunuş kaydı başlatmaz.
-2. Göndermek için bırakın. Daha uzun bir kayıt için kilitlemek üzere yukarı kaydırın, ardından yukarı ok olan **Gönder**'e dokunun.
+2. Göndermek için bırakın. Daha uzun kayıtlarda kaydı kilitlemek için yukarı kaydırın. Göndermek için yukarı ok olan **Gönder** düğmesine dokunun. Önce dinlemek istiyorsanız **Durdur** düğmesine dokunun. Kayıt taslağınıza taşınır.
 3. Basılı tutarken iptal etmek için sola kaydırın veya kilitledikten sonra **Kaydı iptal et**'e dokunun.
 
-Kayıt sırasında düzenleme yapıyorsanız veya mesaj alanı değişirse kayıt bunun yerine taslakta kalır. Göndermeden önce gözden geçirin veya atmak için **Eki kaldır**'a dokunun.
+Kayıt en fazla 10 dakika sürebilir. Bu süre dolunca kayıt durur ve taslakta bekler. Kayıt sırasında düzenleme yapıyorsanız veya mesaj alanı değişirse kayıt yine taslakta kalır. Kaydı dinledikten sonra gönderin veya kaldırmak için **Eki kaldır** seçeneğine dokunun.
+
+### Sesli mesajları dinleme
+
+Sesli mesajı oynatmak için üzerine dokunun. Bittiğinde hemen altındaki mesaj da sesliyse ve önceden indirilmişse veya indirme ayarlarınız buna izin veriyorsa o da oynatılır. Sesli olmayan ilk mesajda oynatma durur.
+
+**iOS 26 veya sonrasında** gelen sesli mesajları metne çevirebilirsiniz. Mesaja basılı tutun ve **Yazıya Dök** seçeneğine dokunun. Metin, kaydın altında **Döküm** etiketiyle görünür. Aynı işlem menüsünden **Dökümü Gizle**, **Dökümü Göster** veya **Dökümü Kopyala** seçeneğini kullanabilirsiniz.
+
+- Yazıya dökme bu cihazda çalışır. Kayıt diline ait konuşma modelinin önceden yüklenmiş olması gerekir. Model yoksa **Bu dil için aygıtta kullanılabilir bir konuşma tanıma modeli yok.** görünür.
+- Önce kaydı indirin. **Yazıya dökmeden önce kaydı indirin.** ifadesi kaydın henüz cihazda olmadığını gösterir.
+- Yazıya dökülen metin gönderilmez ve kaydedilmez. Sohbetten çıkınca veya White Noise arka plana geçince silinir.
 
 ## Mesaj eylemleri
 
@@ -83,20 +103,38 @@ Eylemlerini açmak için bir mesaja basılı tutun. Liste, rolünüzün yanı s�
 - **Düzenle**: metni değiştirin ve **Kaydet**'e dokunun; ardından mesaj, **Orijinal** ve **Güncel** sürümleri içeren bir **Düzenleme geçmişi** tutar.
 - **İlet**: bir kopya göndermek için bir sohbet seçin; sohbetler yüklenmezse **Yeniden dene**'ye dokunun.
 - **Mesaj bilgisi**: mesajın **Tepkiler**'iyle birlikte **Durum**, **Gönderildi**, **Alındı** ve **Süresi doluyor**'u gösterir.
+- **Sesli Oku**: Cihaz size gelen bir metin mesajını sesli okur. Durdurmak için **Okumayı Durdur** seçeneğine dokunun.
+- **Yazıya Dök**: Size gelen sesli mesajı cihazda metne dönüştürür. Bkz. [Sesli mesajları dinleme](#listen-to-voice-messages).
 
 Birkaç mesaj seçiliyken **Seçili mesajları sil** ve **Seçili mesajları kopyala** kullanılabilir; **Seçili mesajları ilet** onları başka bir sohbete gönderir.
 
 Bir mesajdaki bağlantıya dokunmak bir seçenekler sayfası açar; bu yüzden açmadan önce bağlantının nereye gittiğini kontrol edin; **İptal** sayfayı kapatır.
 
+## Tepkiler
+
+Varsayılan tepkinizle tepki vermek için mesaja çift dokunun. Değiştirmediyseniz tepki 👍 olur. Kaldırmak için yeniden çift dokunun. Aynı mesaja başka tepkiler de verdiyseniz ikinci çift dokunuş tepki ayrıntılarını açar. Başka bir varsayılan emoji seçmek için **Ayarlar > Görünüm > Çift dokunma tepkisi** bölümünü açın. Bkz. [Ayarlar](/docs/settings/ios).
+
+Tepkiler mesajın altında küçük simgeler olarak görünür. Kimin tepki verdiğini görmek için bir simgeye dokunun. Tepki seçiciyi açmak için simgeyi basılı tutun. Tepki ayrıntılarındaki **Tüm tepkilerimi kaldır** seçeneği o mesaja verdiğiniz tüm tepkileri kaldırır.
+
+## Okunmamış mesajlar ve bahsetmeler
+
+Sohbette sizden bahseden okunmamış mesajlar varsa en alta kaydırma düğmesinin üzerinde sayı gösteren bir **@** düğmesi belirir. En eski okunmamış bahsetmeye gitmek için düğmeye dokunun. Bir sonraki bahsetmeye gitmek için tekrar dokunun.
+
+Daha sonra dönmek istediğiniz sohbeti sohbet listesinde kaydırın ve **Okunmamış olarak işaretle** seçeneğine dokunun. Sohbet siz yeniden açana kadar okunmamış olarak işaretli kalır.
+
 ## Anket oluşturma
 
 > **Göndermeden veya oy vermeden önce:** oylar anonim değildir ve her grup üyesi, her seçenek için kimin oy verdiğini görebilir.
 
-1. Bu sohbette bir anket başlatmak için mesaj alanından **Yeni anket**'i açın.
+1. Mesaj alanının yanındaki **+** düğmesine, ardından **Anket** seçeneğine dokunun. **Yeni anket** ekranı açılır.
 2. Bir **Soru** girin, ardından sunmak istediğiniz her seçenek için bir kez **Seçenek ekle**'ye dokunun.
 3. Ankete uygun şekilde **Birden fazla yanıta izin ver** ve **Bitiş**'i ayarlayın, ardından **Gönder**'e dokunun.
 
-**Oylar**, her seçeneği kimin seçtiğini listeler. Biri oy verene kadar **Henüz oy yok**, anket silinmişse **Anket kullanılamıyor** gösterir.
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Soru, Seçenek 1, Seçenek 2, Seçenek ekle, Birden fazla yanıta izin ver ve Bitiş alanlarını içeren Yeni anket sayfası." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Soru, seçenekler, birden fazla yanıt anahtarı ve bitiş süresi seçicisini gösteren Yeni anket sayfası. Yakalama sırasında anket gönderilmedi. Büyütmek için görsele dokunun.</figcaption></figure>
+
+**Bitiş** menüsünde **Hiçbir zaman**, **1 Saat**, **1 Gün**, **1 Hafta** ve **Özel Süre** seçenekleri vardır. **Özel Süre** seçilirse **Süre** değerini ve birimini belirleyin. Anket 1 saniye ile 30 gün arasında sürebilir.
+
+Anketin altında oy sayısı, **Birini seçin** veya **Bir veya daha fazlasını seçin** ve bitiş zamanı görünür. Anket sona erdiğinde **Anket kapandı** yazılır. **Oylar**, her seçeneği kimlerin seçtiğini gösterir. Henüz oy verilmediyse **Henüz oy yok**, anket silindiyse **Anket kullanılamıyor** görünür.
 
 ## Bir mesajı bildirme
 
@@ -114,9 +152,25 @@ Grup yöneticileri gruptaki mesaj bildirimlerini [Moderasyon](/docs/using/groups
 
 Silme istemi, mesajın yalnızca bu cihazdan mı yoksa herkes için mi kaldırılacağını sorar. Bazı mesajlar yalnızca bu cihazdan kaldırılabilir; grup yöneticileri ise bir mesajı herkes için kaldırabilir.
 
+## Ajanla sohbet etme
+
+Bir yapay zekâ ajanı kurulumdan sonra sohbete katılabilir. Bkz. [Yapay zekâ ajanları](/docs/settings/ios#ai-agents). Ajana diğer sohbet üyelerine yazdığınız gibi yazın. Ajanın adımları, planları ve sonuçları sohbette gösterilir.
+
+- **Eğik çizgi komutları:** Ajanın komutlarını görmek için mesaj alanına `/` yazın. Eklemek istediğiniz komuta dokunun.
+- **Ajan denetimleri:** Ajan bir oturum başlattıktan sonra sohbetin sağ üstündeki kaydırıcı simgesine dokunun. **Aracı Oturumu** ekranında ajanın **Ayarlar** ve **Eğik Çizgi Komutları** bölümleri bulunur. **Yeni Oturum** baştan başlar. **İzinler** altında **Kim istem gönderebilir** ve **Kim onaylayabilir**, ajana kimlerin görev verebileceğini ve eylemlerini onaylayabileceğini belirler. Bu izinleri yalnızca oturumun **Sahip** rolündeki kişi değiştirebilir.
+- **Etkinlik çubuğu:** Ajan çalışırken mesaj alanının üzerinde durumu görünür. Geçerli turu bitirmek için **Durdur** seçeneğine dokunun.
+- **Onaylar ve sorular:** **Onayınız gerekiyor** işaretli öğe yanıtınızı bekler. Sunulan seçeneklerden birini seçin veya **Yanıtınızı yazın…** alanına yanıtınızı yazıp **Yanıtı Gönder** seçeneğine dokunun. Yalnızca sizin ve ajanın bulunduğu sohbette, gizli bir soru için **Gizli yanıtı yazın…** alanı görünür. Yanıt sohbette görüntülenmez. Grup sohbetinde **Terminalde yanıtla** ifadesi görünür.
+- **Alt ajanlar:** Ajan işi bir alt ajana devrettiğinde adımları izlemek için **Konuyu Aç** seçeneğine dokunun. Konu dizisinden gönderdiğiniz mesajlar ana sohbete gider. Dönmek için **Ana Sohbete Dön** seçeneğine dokunun.
+
+## White Noise'u iPad'de kullanma
+
+iPad'de sohbet listesi açık sohbetin yanında kalır. Bir sohbet seçene kadar **Bir sohbet seçin** görünür. Fiziksel klavyede Command-N yeni bir mesaj başlatır, Command-F sohbetleri arar, Option-Yukarı Ok ve Option-Aşağı Ok önceki ya da sonraki sohbete geçer, Command-W ise sohbeti kapatır.
+
 ## İşler ters gittiğinde
 
 - **İletilemedi. Seçenekler için dokunun.**: mesaja, ardından **Tekrar dene**'ye dokunun; **Sil**, gönderilmemiş mesajı atar.
+- **Bu sohbetin rölelerinin hiçbiri kullanılamıyor, bu yüzden hiçbir şey gönderilmedi.**: Daha sonra tekrar deneyin. Mesajınız kimseye gönderilmedi.
+- **Bu sohbet kuantum güvenli şifrelemeye yükseltildi. Burada yeni mesajlar devre dışı bırakıldı.**: Bu, yükseltilen sohbetin eski kopyasıdır. Yükseltilmiş sohbette devam edin. Bkz. [Kuantuma dayanıklı şifreleme](/docs/using/groups/ios#quantum-safe-encryption).
 - Taslak çakışması: siz yazarken kayıtlı taslak değişti ve metniniz korundu. **Taslağımı Koru**'yu seçin ya da metninizin yerine geçmesi için **Kayıtlı Taslağı Kullan**'a dokunun.
 - **Bu kullanıcıyı engellediniz. Mesaj göndermek için engelini kaldırın.**: **Engeli Kaldır**'a dokunun veya **Profili Görüntüle**'ye dokunun.
 - **Sohbet yüklenemedi**: **Yeniden dene**'ye dokunun.

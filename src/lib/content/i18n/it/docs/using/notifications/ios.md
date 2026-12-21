@@ -30,7 +30,9 @@ Con **Menzioni nelle chat silenziate** attivo, continui a ricevere notifiche qua
 
 ## Anteprime nella schermata di blocco
 
-In **Tutti i profili su questo dispositivo**, **Anteprima delle notifiche** vale per ogni profilo. Scegli **Mittente e messaggio**, **Solo mittente** o **Generico**; la riga di esempio mostra cosa visualizza ciascuna modalità. Scegli un'anteprima con meno dettagli se altre persone possono vedere il tuo telefono.
+In **Tutti i profili su questo dispositivo**, **Anteprima delle notifiche** vale per ogni profilo. Scegli **Mittente e messaggio**, **Solo mittente** o **Generico**; la riga di esempio mostra cosa visualizza ciascuna modalità. Scegli un'anteprima con meno dettagli se altre persone possono vedere il tuo telefono. Una menzione in un'anteprima mostra il nome della persona, o un npub abbreviato quando il nome non è noto.
+
+Quando questo iPhone viene scollegato da un profilo, White Noise rimuove le notifiche di quel profilo da questo iPhone. Le notifiche degli altri tuoi profili restano.
 
 Le scelte dell'anteprima e delle menzioni restano non disponibili finché **Notifiche locali** non è attivo e le notifiche di iOS non sono consentite.
 

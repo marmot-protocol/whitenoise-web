@@ -18,6 +18,8 @@ Résultat attendu : **Création du groupe…** s’affiche, puis **Discussion c
 
 Ouvrez la conversation et touchez son en-tête. Les détails du groupe affichent **Groupe · N membres** et des actions rapides : **Muet** (**Réactiver le son** une fois en sourdine), **Éphémères** et **Rechercher**. Les admins voient aussi des options de gestion.
 
+Les détails du groupe affichent aussi **Chiffrement à sécurité quantique** lorsque la discussion l’utilise. **Mise à niveau vers la sécurité quantique…** indique que White Noise attend de recevoir la discussion mise à niveau.
+
 Touchez **Relais du groupe** pour voir et copier les relais que cette discussion est configurée pour utiliser. La liste n’indique pas si chaque relais est connecté en ce moment. Seuls les admins peuvent modifier ces relais, et leur modification n’est pas encore disponible dans White Noise.
 
 <figure><a href="/docs/android/group-actions.svg"><img src="/docs/android/group-actions.svg" alt="Actions rapides du groupe pour la sourdine, les messages éphémères et la recherche." loading="lazy" width="360" height="100" /></a><figcaption class="type-small">Muet, Éphémères et Rechercher ouvrent les commandes de cette conversation. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
@@ -41,7 +43,7 @@ Si l’envoi d’une image échoue, essayez un PNG ou un JPEG.
 
 > Les membres retirés perdent l’accès à la discussion et ne sont pas prévenus. Le retrait ne peut pas effacer les messages qu’ils ont déjà reçus.
 
-- **Ajouter :** touchez **Ajouter des membres** et choisissez des personnes. Un écran de vérification indique le groupe auquel vous ajoutez, les personnes sélectionnées et votre compte actif. Touchez **Ajouter un membre** ou **Ajouter des membres** pour envoyer les invitations, ou **Annuler**. Dans les groupes de 150 membres ou plus, les invitations supplémentaires peuvent ne pas être distribuées de façon fiable ; vous pouvez tout de même continuer.
+- **Ajouter** : touchez **Ajouter des membres**, puis choisissez les personnes. Un écran de vérification affiche le groupe, les personnes sélectionnées et le compte utilisé. Touchez **Ajouter un membre** ou **Ajouter des membres** pour envoyer les invitations, ou **Annuler**. Dans les groupes de 1 000 membres ou plus, White Noise prévient que les invitations supplémentaires risquent de ne pas être remises. Vous pouvez tout de même continuer.
 - **Retirer :** sur un membre, choisissez **Retirer du groupe** et confirmez.
 - **Accorder ou retirer le rôle d’admin :** sur un membre, choisissez **Accorder le rôle admin** ou **Révoquer le rôle admin**.
 - **Transférer l’administration :** touchez **Transférer l’administration** et choisissez un membre. Vous cessez immédiatement d’être admin.

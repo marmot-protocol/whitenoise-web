@@ -24,6 +24,15 @@ Tippe auf dem Bildschirm **Neuer Chat** auf **Zu White Noise einladen**. Tippe d
 
 Eine Gruppe, die nur mit dir beginnt, braucht einen Namen. Gruppen ohne Namen zeigen stattdessen die Namen ihrer Mitglieder an, und du kannst nach dem Erstellen der Gruppe Mitglieder hinzufügen.
 
+## Profil einer Person in einem Chat teilen
+
+**Wenn du eine Person auswählst, wird ihr Profil sofort gesendet.** Die Nachricht enthält ihren öffentlichen Namen und ihren npub, nie einen privaten Spitznamen, den du ihr gegeben hast.
+
+1. Tippe in einem Chat im Nachrichtenfeld auf **+** und dann auf **User** (Person).
+2. Wähle unter **Personen** jemanden aus, oder suche nach Name, npub oder NIP-05-Adresse.
+
+Erwartetes Ergebnis: White Noise zeigt die Nachricht als Profilkarte an, die beim Antippen das Profil öffnet. Andere Apps zeigen sie möglicherweise als Namen und npub im Klartext an.
+
 ## Anderen helfen, dich zu finden
 
 Tippe oben in den **Einstellungen** auf die Profilkarte, um **Teilen & Verbinden** zu öffnen. Dort kannst du deine Profil-URL oder dein Bild teilen oder deinen QR-Code anzeigen. Siehe [Dein Profil unter iOS](/docs/using/profiles/ios).

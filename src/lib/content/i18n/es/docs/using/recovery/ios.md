@@ -4,7 +4,9 @@ Tu llave privada (nsec) es lo que te permite volver a entrar en este perfil. Haz
 
 ## Qué restaura una copia de seguridad de la llave
 
-Una copia de seguridad de la llave privada restaura tu identidad: tu perfil y la capacidad de iniciar sesión como tú. El historial de mensajes y el estado del cifrado de grupos (MLS) viven en el dispositivo donde se crearon y no entran en la copia. Si te pasas a un iPhone nuevo solo con tu llave, tu identidad va contigo y tus conversaciones se quedan en el dispositivo antiguo. Para volver a unirte a los grupos desde un dispositivo nuevo, pide a los miembros que te inviten de nuevo.
+Una copia de seguridad de la llave privada restaura tu identidad: tu perfil y la capacidad de iniciar sesión como tú. El historial de mensajes y el estado del cifrado de grupos (MLS) se quedan en el dispositivo donde se crearon, fuera de la copia. Si te pasas a un iPhone nuevo solo con tu llave, tu identidad va contigo y tus conversaciones se quedan en el dispositivo antiguo. Mientras sigas con la sesión de este perfil abierta en White Noise en el dispositivo antiguo, puedes [vincular el iPhone nuevo](/docs/get-started/install/ios#link-this-iphone) para traer los chats. Los chats que requieren una actualización se activan cuando todos sus participantes actualizan White Noise. Sin un dispositivo vinculado, pide a los miembros que te inviten de nuevo para volver a unirte a los grupos.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Ajustes de Dispositivos con Añadir un dispositivo nuevo, Vincular a otro dispositivo, Inicios de sesión por revisar y Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Configuración &gt; Dispositivos gestiona los dispositivos vinculados y los inicios de sesión no reconocidos. No había ningún dispositivo vinculado durante la captura. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Importación de copias de seguridad cifradas
 
@@ -20,7 +22,7 @@ Abre **Configuración > Llaves del perfil**. En **Haz una copia de tu llave priv
 2. En la hoja **Llave privada cifrada**, escribe la contraseña en **Contraseña** y en **Confirmar contraseña** y luego toca **Exportar**.
 3. Se abre la hoja de compartir con tu copia de seguridad cifrada como texto ncryptsec1. Elige un destino seguro, como un gestor de contraseñas, y termina de guardarla allí.
 
-Resultado esperado: el texto ncryptsec1 está guardado en el lugar que elegiste. Tocar **Exportar** solo entrega el texto a la hoja de compartir, así que abre el destino y comprueba que la copia llegó. White Noise nunca guarda la contraseña. Usa una contraseña larga y única, y guárdala a salvo y separada de la copia de seguridad, porque necesitas ambas para restaurar.
+Resultado esperado: el texto ncryptsec1 está guardado en el lugar que elegiste. Tocar **Exportar** abre la hoja para compartir con el texto de la copia. Abre el destino y comprueba que la copia llegó. White Noise nunca guarda la contraseña. Debe tener al menos 12 caracteres, y **Exportar** no se activa hasta que ambos campos coinciden. Mientras escribes, un medidor indica de forma aproximada si la contraseña es **Débil**, **Aceptable** o **Fuerte**. Guarda la contraseña a salvo y separada de la copia de seguridad, porque necesitas ambas para restaurar.
 
 **Sin contraseña**
 
@@ -48,7 +50,7 @@ La pantalla **Recuperación del inicio de sesión** también tiene **Eliminar pe
 
 ## Cierra sesión
 
-En Configuración, toca **Cerrar sesión**. Deja **Borrar datos locales** desactivado y toca **Cerrar sesión** para conservar este perfil y sus chats en este dispositivo. Después, el perfil aparece en **Listo para iniciar sesión**, y su botón **Iniciar sesión** sigue pidiendo la llave privada. Toca **Iniciar sesión con otra cuenta** para usar una llave distinta. Activar **Borrar datos locales** borra en cambio los chats y archivos multimedia de este perfil, además de su llave secreta, de este dispositivo, así que haz primero una copia de seguridad de tu llave. El borrado puede tardar hasta un minuto; mantén White Noise abierto. Si aparece **Detalles de la limpieza**, falló parte de la limpieza y muestra lo que puede quedar.
+En Configuración, toca **Cerrar sesión**. Deja **Borrar datos locales** desactivado y toca **Cerrar sesión** para conservar este perfil y sus chats en este dispositivo. Después, el perfil aparece en **Listo para iniciar sesión**, y su botón **Iniciar sesión** sigue pidiendo la llave privada. Toca **Iniciar sesión con otra cuenta** para usar una llave distinta. Activar **Borrar datos locales** borra en cambio los chats y archivos multimedia de este perfil, además de su llave secreta, de este dispositivo, así que haz primero una copia de seguridad de tu llave. Si este perfil tiene otros dispositivos vinculados, estos conservan los chats en los que están y terminan de quitar este dispositivo de esos chats. Tú sales de los demás. Salir de los chats puede tardar hasta un minuto. Tus otros dispositivos vinculados tardan unos 30 segundos en quitar este dispositivo de sus chats. Mantén White Noise abierto hasta que termine la limpieza. Si aparece **Detalles de la limpieza**, falló parte de la limpieza y muestra lo que puede quedar. Su sección **Tus otros dispositivos** indica si no se pudo contactar con tus otros dispositivos. Puede que sigan mostrando este dispositivo hasta que lo quites desde uno de ellos.
 
 ## Elimina un perfil
 
@@ -60,6 +62,14 @@ En Configuración, toca **Cerrar sesión**. Deja **Borrar datos locales** desact
 4. En **Nombre del perfil**, escribe el nombre del perfil exactamente y luego toca **Eliminar perfil**. Esto puede tardar hasta un minuto, así que mantén White Noise abierto.
 
 Resultado esperado: se cierra la sesión del perfil y sus datos locales se eliminan de este iPhone. Si aparece **Detalles de la limpieza**, falló parte de la limpieza y muestra lo que puede quedar.
+
+Si este perfil tiene otros dispositivos vinculados, la advertencia lo indica: esos dispositivos conservan los chats en los que están y terminan de quitar este de ellos.
+
+## Cuando otro dispositivo desvincula este
+
+Si otro de tus dispositivos quita este iPhone, White Noise muestra **Dispositivo desvinculado**. Se cierra la sesión de ese perfil en este iPhone y deja de recibir sus mensajes. **Quitar de este dispositivo** elimina el perfil y sus chats de este iPhone. Tócalo para quitarlos, o toca **Más tarde** para conservar la copia local por ahora.
+
+Si más adelante vuelves a iniciar sesión con la misma llave, White Noise pregunta **¿Quitar el perfil desvinculado?** Quitarlo elimina la copia de los chats del perfil que hay en este dispositivo. Toca **Quitar e iniciar sesión** para continuar y, si quieres tener tus chats aquí, vuelve a [vincular este iPhone](/docs/get-started/install/ios#link-this-iphone). Toca **Cancelar** para detenerte.
 
 Para eliminar todos los perfiles y todos los datos de White Noise a la vez, usa **Borrar datos de la app**, descrito en Ajustes de privacidad y seguridad.
 

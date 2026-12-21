@@ -29,8 +29,7 @@ Edistymisilmaisin näkyy, kun White Noise valmistelee profiilikuvaa. Jos jakamin
 Avaa **Asetukset**. Profiilikortin alla oleva profiilinhallintarivi riippuu siitä, montako muuta profiilia on kirjautuneena tällä laitteella:
 
 - Kun vain nykyinen profiilisi on kirjautuneena, rivillä lukee **Lisää profiili**. Napauta sitä lisätäksesi toisen profiilin.
-- Kun yksi toinen profiili on kirjautuneena, rivillä näkyvät kyseisen profiilin kuva ja nimi. Napauta sitä avataksesi **Vaihda profiilia**, jossa voit vaihtaa profiilia tai lisätä profiilin.
-- Kun useita muita profiileja on kirjautuneena, rivillä lukee **Vaihda profiilia**. Napauta sitä ja valitse sitten kirjautunut profiili tai napauta **Lisää profiili**.
+- Kun yksi tai useampi muu profiili on kirjautuneena, rivillä näkyvät niiden kuvat ja teksti **Vaihda profiilia**. Napauta sitä ja valitse sitten kirjautunut profiili tai napauta **Lisää profiili**.
 
 ## Kirjaudu ulos
 
@@ -39,7 +38,7 @@ Avaa **Asetukset**. Profiilikortin alla oleva profiilinhallintarivi riippuu siit
 
 Odotettu tulos: olet kirjautunut ulos, ja tämä profiili ja sen keskustelut säilyvät tällä laitteella. Jos muita profiileja on kirjautuneena, valitse yksi jatkaaksesi tai napauta **Lisää profiili**. Kun myöhemmin avaat tervetulonäkymässä **Kirjaudu sisään**, tämä profiili näkyy kohdassa **Valmis kirjautumaan**. Sen **Kirjaudu sisään** -painike vaatii edelleen profiilin yksityisen avaimen. Jos haluat käyttää toista avainta, napauta **Kirjaudu sisään toisella tilillä**.
 
-Jos haluat poistaa tältä laitteelta myös tämän profiilin keskustelut, median ja salaisen avaimen, kytke **Tyhjennä paikalliset tiedot** päälle, kirjoita profiilin nimi kohtaan **Profiilin nimi** ja napauta **Kirjaudu ulos ja poista tiedot**. Poistut ryhmistäsi ja tarvitset uudet kutsut liittyäksesi uudelleen. Keskusteluista poistuminen voi kestää jopa minuutin, joten pidä White Noise auki, kunnes se on valmis. Jos osa siivouksesta epäonnistuu, **Siivouksen tiedot** listaa, mitä poistettiin ja mitä voi olla jäljellä.
+Jos haluat poistaa tältä laitteelta myös tämän profiilin keskustelut, median ja salaisen avaimen, kytke **Tyhjennä paikalliset tiedot** päälle, kirjoita profiilin nimi kohtaan **Profiilin nimi** ja napauta **Kirjaudu ulos ja poista tiedot**. Ilman muita yhdistettyjä laitteita poistut ryhmistäsi ja tarvitset uudet kutsut liittyäksesi uudelleen. Jos tällä profiililla on muita yhdistettyjä laitteita, ne pysyvät niissä keskusteluissa, joissa ne ovat, ja viimeistelevät tämän laitteen poistamisen niistä, ja sinä poistut vain muista keskusteluista. Keskusteluista poistuminen voi kestää jopa minuutin. Muut yhdistetyt laitteesi poistavat tämän laitteen keskusteluistaan noin 30 sekunnissa. Pidä White Noise auki, kunnes siivous on valmis. Jos osa siivouksesta epäonnistuu, **Siivouksen tiedot** listaa, mitä poistettiin ja mitä voi olla jäljellä.
 
 ## Poista profiili
 
@@ -49,7 +48,7 @@ Jos haluat poistaa tältä laitteelta myös tämän profiilin keskustelut, media
 2. Avaa **Asetukset** ja napauta **Poista profiili**.
 3. Lue yhteenveto siitä, mitä poistetaan.
 4. Kirjoita kohtaan **Profiilin nimi** profiilin nimi täsmälleen sellaisena kuin se näytetään.
-5. Napauta **Poista profiili** ja pidä White Noise auki. Keskusteluista poistuminen voi kestää jopa minuutin.
+5. Napauta **Poista profiili** ja pidä White Noise auki. Keskusteluista poistuminen voi kestää jopa minuutin. Muut yhdistetyt laitteesi poistavat tämän laitteen keskusteluistaan noin 30 sekunnissa.
 
 Odotettu tulos: profiili on poistunut tältä laitteelta. Jos siivous on kesken, **Siivouksen tiedot** näyttää, mitä voi olla jäljellä.
 

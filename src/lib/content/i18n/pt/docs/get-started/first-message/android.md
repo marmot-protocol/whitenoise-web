@@ -29,7 +29,7 @@ Uma mensagem pode ter até 8.000 caracteres. Uma mensagem mais longa não é env
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Campo de composição com o rascunho: The squirrels ate the meeting agenda." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Escreva em Mensagem e toque em Enviar. O rascunho é um dado de teste fictício. Selecione a imagem para ampliar.</figcaption></figure>
 
-Se não for possível iniciar a conversa, verifique sua conexão e toque em **Tentar novamente**. Se o White Noise mostrar **Conversa criada** com **Abrir conversa**, a conversa já foi criada e ainda vai aparecer na sua lista; aguarde um momento e toque em **Abrir conversa**. Se uma mensagem sua falhar, o White Noise mostra **Falha no envio**. Verifique sua conexão e escolha **Tentar novamente** na mensagem, ou **Descartar mensagem com falha** para removê-la da conversa. Alguns envios com falha oferecem apenas **Descartar**. Veja [Problemas de entrega](/docs/troubleshooting/delivery).
+Se não for possível iniciar a conversa, verifique sua conexão e toque em **Tentar novamente**. Se o White Noise mostrar **Conversa criada** com **Abrir conversa**, a conversa já foi criada e ainda vai aparecer na sua lista; aguarde um momento e toque em **Abrir conversa**. Se uma mensagem sua falhar, o White Noise mostra **Falha no envio**. Verifique sua conexão e escolha **Tentar novamente** na mensagem, ou **Descartar mensagem com falha** para removê-la da conversa. Algumas mensagens que não foram enviadas só podem ser descartadas. Veja [Problemas de entrega](/docs/troubleshooting/delivery).
 
 ## Permitir que outras pessoas escrevam para você
 

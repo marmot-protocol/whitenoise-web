@@ -9,7 +9,7 @@ Releiden avulla profiilisi voi julkaista tietoja, vastaanottaa keskustelukutsuja
 | Julkaisu | Missä julkaisen (Profiili) | Tilin releet | Julkaisee profiilisi ja tiedot siitä, miten sinut tavoittaa. Muokkaukset julkaistaan NIP-65-relelistanasi. |
 | Vastaanotto | Missä vastaanotan (Inbox) | Saapuvien viestien releet | Paikka, johon ihmiset lähettävät sinulle keskustelu- ja ryhmäkutsuja. Muokkaukset julkaistaan saapuvien viestien relelistanasi. |
 
-Alla olevat Androidin ja iOS:n relehallintalaitteet vaativat wss://-URL-osoitteita. Linuxin relehallintalaitteista kerrotaan oppaassa [Linuxin asetukset](/docs/settings/linux). Katso myös [macOS-asetukset](/docs/settings/macos#relays).
+Alla olevat Androidin ja iOS:n relehallintalaitteet vaativat wss://-URL-osoitteita. Windowsin ja Linuxin relehallintalaitteista kerrotaan oppaassa [Linuxin ja Windowsin asetukset](/docs/settings/linux). Katso myös [macOS-asetukset](/docs/settings/macos#relays).
 
 ## Android
 
@@ -29,11 +29,17 @@ Avaa rele ja napauta **Poista rele**, ja vahvista. Tämä profiili lakkaa käytt
 
 ### Relelistat
 
-Tilana näkyy Julkaistu, Puuttuu tai Tila ei saatavilla. **Päivitä tila** tarkistaa tilan uudelleen. **Julkaise puuttuvat listat** julkaisee puuttuvat listat, jotta ihmiset löytävät, mistä sinut tavoittaa. Jos julkaisu epäonnistuu, releasetuksesi säilyvät.
+Tila voi olla Julkaistu, Puuttuu tai Tila ei saatavilla. **Päivitä julkaistut listat** tarkistaa tilan uudelleen. **Julkaise puuttuvat listat** julkaisee puuttuvat listat, jotta muut tietävät, miten sinut tavoittaa. Jos julkaisu epäonnistuu, releasetuksesi säilyvät.
 
 Rele, jossa lukee **Vaatii huomiota**, tuotiin osoitteella, joka ei ole suojattu wss://-osoite tai jota ei voi käyttää. Sen roolimääritykset säilytettiin tuonnissa. Lisää suojattu korvaaja tai poista tuotu rele.
 
 Tuotu .onion-rele on merkitty tekstillä **Vaatii Torin**. White Noise ei yhdistä Torin kautta, joten se ohittaa kyseisen releen. Listojen muokkaaminen täällä julkaisee ne uudelleen ilman sitä.
+
+### Kutsujen välitys
+
+**Kutsujen välitys** tarkistaa listan **Missä vastaanotan** releet. **Tarkista saapuvien viestien releet** pyytää kutakin relettä etsimään kutsuja kuten kutsun lähettäjä, eikä muuta mitään. Kunkin releen kohdalla näkyy sitten **Vahvistettu saapuville viesteille**, **Ei vahvistettu saapuville viesteille** tai **Kieltäytyi välittämästä kutsujasi**.
+
+Jos kutsut eivät ehkä tavoita sinua, näet varoituksen, kuten **Vain yksi saapuvien viestien rele** tai **Osa saapuvien viestien releistä kieltäytyi**. Voit korjata saapuvien viestien listan valinnoilla **Lisää varalle saapuvien viestien rele**, **Lisää saapuvien viestien rele** ja **Poista saapuvien viestien listalta**. Muutokset julkaistaan vasta vahvistuksen jälkeen. Jos poistamasi rele on myös listalla **Missä julkaisen**, se pysyy siellä.
 
 ### Palauta oletukset
 
@@ -41,7 +47,7 @@ Tuotu .onion-rele on merkitty tekstillä **Vaatii Torin**. White Noise ei yhdist
 
 ### Tukikeskustelu
 
-**Keskustele tuen kanssa** (kohdassa **Asetukset > Ohjeet ja tuki**) edellyttää, että profiililla on julkaistu vastaanottorele. Jos tukinäkymässä lukee **Profiilin releet vaativat huomiota**, napauta **Avaa releet**.
+**Keskustele White Noisen tiimin kanssa** kohdassa **Asetukset > Ohjeet ja tuki** edellyttää, että profiililla on julkaistu saapuvien viestien rele. Jos tukinäkymässä lukee **Profiilin releet vaativat huomiota**, napauta **Avaa releet**.
 
 ## iOS
 
@@ -58,6 +64,8 @@ Poista rele pyyhkäisemällä sitä vasemmalle ja poistamalla se tai napauttamal
 
 **Julkaistut relelistat** sisältää laajennettavat **NIP-65**- ja **Saapuvien viestien releet** -rivit, joilla näkyvät kussakin listassa julkaistut releet ja lukumäärä. Alatunnisteessa lukee **Kaikki relelistat on julkaistu.**, tai siinä nimetään puuttuvat listat ja pyydetään lisäämään rele niiden julkaisemiseksi. Jos näkymä ei lataudu, napauta **Yritä uudelleen**.
 
+Kun kirjaudut sisään, White Noise tarkistaa tämän profiilin relelistat ja voi ehdottaa muutoksia ennen kuin jatkat. Poistettavaksi ehdotetun releen kohdalla voi näkyä syy, kuten ”Tämä rele on maksullinen.”, ”Tämä rele vaatii kirjautumista, jota White Noise ei pysty sille antamaan.” tai ”Tämä rele ei ole enää toiminnassa.” Jos tarkistus jäi kesken, ehdotuksen tallentaminen kysyy **Tallennetaanko ilman täyttä tarkistusta?**. **Tallenna silti** julkaisee muutoksen, ja siihen sisältyvät toimimattomat releet voivat estää muita löytämästä sinua tai tavoittamasta saapuvien viestien laatikkoasi. Jos rele rajoittaa tarkistusta, odota hetki ja yritä uudelleen.
+
 ## Kutsuavaimet
 
-Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissä, jotta muut voivat lisätä sinut ryhmiin. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity) ja Ryhmät: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios) tai [Linux](/docs/using/groups/linux). Katso macOS:lle [Ryhmät](/docs/using/groups/macos).
+Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissä, jotta muut voivat lisätä sinut ryhmiin. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity) ja Ryhmät: [Android](/docs/using/groups/android), [iOS](/docs/using/groups/ios), [macOS](/docs/using/groups/macos) tai [Windows ja Linux](/docs/using/groups/linux).

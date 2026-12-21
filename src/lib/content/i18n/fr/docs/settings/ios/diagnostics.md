@@ -44,7 +44,7 @@ Les exports conservent le JSONL d’origine complet, y compris les détails des 
 
 ## Autres outils
 
-Lorsque les **Outils de développement** sont activés, le **Mode débogage des discussions** ajoute des détails techniques de conversation, et **Paquets de clés** et **Diagnostics de démarrage** affichent des informations techniques pour les tests. **Envoi des journaux** indique l’état des envois de journaux de ce profil. Si l’envoi est en pause, **Reprendre l’envoi** réessaie. **Utilisation et diagnostic** propose une action **Actualiser** qui recharge votre choix de partage.
+Lorsque les **Outils de développement** sont activés, le **Mode débogage des discussions** ajoute des détails techniques de conversation, et **Paquets de clés** et **Diagnostics de démarrage** affichent des informations techniques pour les tests. **Simulate Lockdown Mode** (Simuler le mode Isolement) applique sur cet appareil, pour les tests, les réglages par défaut du [mode Isolement](/docs/using/privacy/ios#lockdown-mode) pour les médias, les avatars, les aperçus de liens et les GIF. **Envoi des journaux** indique l’état des envois de journaux de ce profil. Si l’envoi est en pause, **Reprendre l’envoi** réessaie. **Utilisation et diagnostic** propose une action **Actualiser** qui recharge votre choix de partage.
 
 ## Signaler un problème
 

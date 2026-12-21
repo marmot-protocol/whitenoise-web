@@ -18,7 +18,7 @@ Kişi White Noise'a yeniyse **Bir arkadaşını davet et**'e dokunun ve White No
 2. Uzun bir mesaj için **Mesaj alanını genişlet**'e dokunun veya mesaj alanını sürükleyerek boyutlandırın; yeniden küçültmek için **Mesaj alanını daralt**'a dokunun.
 3. Gruplarda, bahsetme seçicisinden birini seçerek ondan bahsedin; her girişte *ad* **adlı üyeden bahset** yazar.
 
-Metin dışında bir şey eklemek için **Ek ekle**'ye dokunun. Menü **Kamera**, **Fotoğraflar ve videolar**, **Dosyalar**, **Konum**, **Kişi**, **Cihaz kişisi** ve **Anket oluştur** seçeneklerini sunar. Medya için [Medya ve indirmeler](/docs/using/media/android) sayfasına bakın. Konum ve kişi öğeleri bu bilgileri sohbetteki herkesle paylaşır; bu yüzden göndermeden önce kontrol edin. **Konum**, haritada işaretlenen noktayı harita bağlantısı olarak bir kez gönderir. İşaret mevcut konumunuzda başlar ve göndermeden önce onu taşıyabilirsiniz. Ardından paylaşım durur.
+Metin dışında bir şey eklemek için **Ek ekle**'ye dokunun. Menü **Kamera**, **Fotoğraflar ve videolar**, **Dosyalar**, **GIF ara**, **Sesli not**, **Metni dikte et**, **Konum**, **Kişi**, **Cihaz kişisi** ve **Anket oluştur** seçeneklerini sunar. Medya için [Medya ve indirmeler](/docs/using/media/android) sayfasına bakın. Konum ve kişi öğeleri bu bilgileri sohbetteki herkesle paylaşır; bu yüzden göndermeden önce kontrol edin. **Konum**, haritada işaretlenen noktayı harita bağlantısı olarak bir kez gönderir. İşaret mevcut konumunuzda başlar ve göndermeden önce onu taşıyabilirsiniz. Ardından paylaşım durur.
 
 **Metni dikte et**, konuşmanızı gözden geçirip sonra **Yapıştır** veya **Gönder** yapabileceğiniz metne dönüştürür. Sohbete yalnızca metin girer; sesi, seçtiğiniz konuşma hizmeti işler. Ses göndermek için bunun yerine Medya ve indirmeler sayfasında anlatıldığı gibi ses denetimine basılı tutun. Sağlayıcı kurulumu ve dikte seçenekleri için [Metni dikte et](/docs/settings/android/dictation) sayfasına bakın.
 
@@ -62,7 +62,7 @@ Yüklenmemiş bir çıkartma **Yüklemek için dokun** veya **Yeniden denemek i�
 
 ### Bir mesajı sesli okuma
 
-Bir metin mesajına basılı tutun, ardından **Yüksek Sesle Oku**'yı seçin. Önce [konuşma motoru ayarlarını](/docs/settings/android#read-aloud) gözden geçirin: ayrı bir motor, şifresi çözülmüş mesaj metnini alabilir.
+Bir metin mesajına basılı tutun, ardından **Yüksek sesle oku**'yı seçin. Önce [konuşma motoru ayarlarını](/docs/settings/android#read-aloud) gözden geçirin: ayrı bir motor, şifresi çözülmüş mesaj metnini alabilir.
 
 Duraklatmak veya sürdürmek için **Okumayı duraklat** ve **Okumaya devam et**'i kullanın. Cümle okları ve mesaj atlama düğmeleri pasajlar arasında gezinir; hız denetimi oynatma hızını değiştirir. **Okumayı durdur** oynatmayı sonlandırır. Okunan mesaj hâlâ mevcutsa ona dönmek için denetim çubuğunun gövdesine dokunun.
 
@@ -78,9 +78,9 @@ Duraklatmak veya sürdürmek için **Okumayı duraklat** ve **Okumaya devam et**
 2. **Cihazda çevriliyor…** görünürken bekleyin; çeviri ardından özgün metnin yerini alır.
 3. Özgün metne dönmek için **Çevir**'e yeniden dokunun.
 
-Offline Translator yoksa mesaj onu yüklemenizi söyler. **Zapstore’dan yükle** veya **GitHub’dan yükle**'yi kullanın. Hedef dil, **Mesajları otomatik çevir** ve sohbet başına **Genel ayarı kullan**, **Açık** ile **Kapalı** seçenekleri için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasına bakın.
+Offline Translator yoksa mesaj onu yüklemenizi söyler; **Ayarlar > Ses ve dil > Çevir** bölümünü açın ve **Offline Translator’ı yükle** düğmesine dokunun. Hedef dil, **Mesajları otomatik çevir** ve **Sohbet ayarları** altındaki sohbet başına **Varsayılan**, **Açık** ile **Kapalı** seçenekleri için Ayarlar kılavuzundaki [Mesajları çevirme](/docs/settings/android/translation) sayfasına bakın.
 
-Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin. **Gönderilecek** satırı, çeviriyi hazırlanırken gösterir ve yer tutucuda "Çeviri burada görünür" yazar. Çeviri hazır olana kadar hiçbir şey gönderilmez ve **Gönder** çeviriyi iletir. Dikte ederken çeviri kapalıdır. Uygulama dili algılayamazsa biraz daha yazın.
+Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin. **Gönderilecek** satırı, çeviriyi hazırlanırken gösterir ve yer tutucuda "Çeviri burada görünür" yazar. Çeviri hazır olana kadar hiçbir şey gönderilmez ve **Gönder** çeviriyi iletir. **Çevir** açıkken dikte kullanırsanız dikte edilen metin dikte bittiğinde çevrilir. Uygulama dili algılayamazsa biraz daha yazın.
 
 ## Anket oluşturma ve oy verme
 
@@ -92,7 +92,7 @@ Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin
 4. **Anket bitişi** altında **Bitiş tarihi yok**, hazır bir seçenek veya **Özel zaman**'ı seçin. Özel bir süre 1 saniyeyle 30 gün arasında herhangi bir değer olabilir.
 5. **Anketi yayınla**'ya dokunun.
 
-Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** anketinde farklı bir seçeneğe dokunmak önceki seçiminizin yerini alır. **Çoklu seçim** anketinde bir seçeneğe dokunmak onu seçer veya seçimini kaldırır, ancak kalan son seçiminizi kaldıramazsınız. Her seçeneği kimin seçtiğini görmek için **Oyları gör**'e dokunun. Kapanmış bir anket artık oy kabul etmez.
+Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** anketinde farklı bir seçeneğe dokunmak önceki seçiminizin yerine geçer. **Çoklu seçim** anketinde seçenekleri işaretlemek veya işaretlerini kaldırmak için üzerlerine dokunun. Her iki anket türünde de tüm seçimlerinizi kaldırmak için **Oyu geri çek** düğmesine dokunun. Her seçeneği kimin belirlediğini görmek için **Oyları gör** düğmesine dokunun. Kapanan anket artık oy kabul etmez.
 
 ## Bir mesajla işlem yapma
 
@@ -103,10 +103,10 @@ Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** 
 - **Seç** çoklu seçimi başlatır, **Metin seç** ise metnin bir bölümünü vurgulamanızı sağlar.
 - **Kopyala** ve mesajı seçtiğiniz Android uygulamasına veren **Paylaş**. Bu uygulama White Noise'un dışındadır.
 - **Kaydet**, mesajın eklerini cihazınıza kaydeder.
-- **Yüksek Sesle Oku** ve hemen ardından listelenen bir kod okuma seçeneği.
+- **Yüksek sesle oku** ve hemen ardından listelenen bir kod okuma seçeneği.
 - **Çevir**: bkz. [Bir mesajı çevirme](#translate-a-message).
-- **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Yeniden dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
-- **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja Git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
+- **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Tekrar dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
+- **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
 - **Daha az göster**: genişlettiğiniz uzun bir mesajı daraltır.
 - **Bilgi**: **Durum**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
 - **Bildir**: bkz. [Bir mesajı bildirme](#report-a-message).
@@ -115,7 +115,7 @@ Mesaj alanı kısayolları, **Ek ekle** menü satırları, mesaj eylemleri, sohb
 
 ### Uzun mesajlar
 
-Uzun mesajlarda **Daha fazla oku** görünür. Mesajın tamamını sohbette göstermek için ona dokunun. Yeniden kısaltmak için mesaja basılı tutun ve **Daha az göster**'e dokunun. Sohbet ayrıntılarında **Uzun mesajları daralt** anahtarı ("Bu sohbetteki uzun mesajların önizlemesini gösterir.") bunu sohbet başına denetler. Varsayılan olarak açıktır.
+Uzun mesajlarda **Daha fazla oku** görünür. Mesajın tamamını sohbette göstermek için ona dokunun. Yeniden kısaltmak için mesaja basılı tutun ve **Daha az göster**'e dokunun. Sohbet ayrıntılarında **Sohbet ayarları > Uzun mesajları daralt** ("Bu sohbetteki uzun mesajların önizlemesini gösterir.") bunu sohbet başına denetler; varsayılan olarak profilinizin **Sohbet varsayılanları** değerini ve cihaz ayarını izler (varsayılan olarak açıktır).
 
 ### Nostr bağlantıları
 
@@ -123,11 +123,13 @@ Bir mesaj herkese açık bir gönderiye giden bir `nostr:` bağlantısı ya da o
 
 Kart; türünü, örneğin **Not**, **Makale**, **Video dosyası**, **Görsel**, **Dosya** veya **Yazılım sürümü**, yazarı ve bir önizlemeyi gösterir. Türüne bağlı olarak **Notun tamamını oku**, **Makaleyi oku**, **Videoyu oynat** veya **Görseli görüntüle**'ye dokunun ya da her şeyi görmek için **Etkinliğin tamamını göster**'e dokunun. **Etkinlik referansını kopyala** bağlantıyı kopyalar, **Etkinliği aç** ise onu başka bir uygulamada açar.
 
-Bir kart **Etkinlik bulunamadı**, **Bu etkinlik doğrulanamadı.** veya **Bu etkinlik yüklenemedi** gösteriyorsa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
+Bir kart **Etkinlik bulunamadı**, **Bu etkinlik doğrulanamadı.** veya **Bu etkinlik yüklenemedi** gösteriyorsa bağlantınızı kontrol edin ve **Tekrar dene**'ye dokunun.
 
 ### Bir mesaja tepki verme
 
 Bir mesaja basılı tutun, ardından bir tepkiye dokunun. Diğerleri için **Emoji seçiciyi aç**'a dokunun ve **Emoji ara**'yı kullanın. **Tepkileri yapılandır**, hızlı tepkilerinizi değiştirir: değiştirmek için bir emojiye dokunun veya **Tepki ekle**'yi kullanın. Kimin tepki verdiğini görmek için **Tepkiler**'i açın, **Tümü** ile filtreleyin ve kendi tepkinizin yanındaki **Kaldırmak için dokun**'a dokunun.
+
+**Tepkileri yapılandır** ekranında **Çift dokunma tepkisi** altında hızlı tepkilerinizden birini seçin. Tepkiyi göndermek için başkasının mesajının metnine iki kez dokunun. Kısayolu devre dışı bırakmak için **Kapalı** seçeneğini belirleyin.
 
 ### Bir mesajı düzenleme
 
@@ -163,7 +165,7 @@ Uygulama, zaten yüklenmiş olanların yanı sıra daha eski mesajlarda da arar.
 
 ### Tüm sohbetlerde arama
 
-Sohbet listesinde arama alanına (**Sohbet ara**) dokunun. Sonuçları daraltmak için **Filtreler**'i, sıfırlamak için **Tümünü temizle**'yi kullanın. Filtre grupları **Sohbetler**, **Gönderenler**, **Tarih**, **İçerik**, **Klasörler** ve **Sohbet türü**'dür (**Doğrudan sohbetler** veya **Gruplar**).
+Sohbet listesinde arama alanına (**Sohbet ara**) dokunun. Aramanızı sesli söylemek için alan boşken mikrofona dokunun. Sonuçları daraltmak için **Filtreler**, filtreleri sıfırlamak için **Tümünü temizle** seçeneğini kullanın. Filtre grupları **Sohbetler**, **Gönderenler**, **Tarih**, **İçerik**, **Klasörler** ve **Sohbet türü** (**Doğrudan sohbetler** veya **Gruplar**) seçenekleridir.
 
 - **Tarih**: **Son 7 gün**, **Son 30 gün** veya **Özel aralık…**. Bitiş tarihi başlangıç tarihiyle aynı gün veya sonrası olmalıdır.
 - **İçerik**: **Metin**, **Bağlantılar**, **Görseller ve video**, **Ses ve sesli mesaj**, **Dosyalar ve belgeler** veya **Herhangi bir ek**.
@@ -190,7 +192,7 @@ Birkaç sohbetle işlem yapmak için **Seç**'i seçin. **Sohbetleri seç** çub
 
 Ana ekranınızda en fazla sekiz son sohbeti görmek için başlatıcınızın widget listesinden **Konuşma widget’ı**'nı ekleyin. Yerleştirdiğinizde, izleyeceği profili seçin; bu başlangıçta etkin profilinizdir. Her profili dahil etmek için **Tüm hesapları dahil et ve her satırı etiketle**'yi veya yalnızca okunmamış sohbetleri listelemek için **Yalnızca okunmamış**'ı açın, ardından **Kaydet**'e dokunun.
 
-Her satır bir sohbetin adını ve **Okunmamış mesajlar** veya **Son konuşma** gösterir. Mesaj metni gizli kalır. **Tüm hesapları dahil et ve her satırı etiketle** açıkken profil adı her sohbet adından önce gelir. O sohbeti açmak için bir satıra dokunun, uygulamayı açmak için **White Noise**'a dokunun veya listeyi yenilemek için **Yeniden dene**'ye dokunun.
+Her satır bir sohbetin adını ve **Okunmamış mesajlar** veya **Son konuşma** gösterir. Mesaj metni gizli kalır. **Tüm hesapları dahil et ve her satırı etiketle** açıkken profil adı her sohbet adından önce gelir. O sohbeti açmak için bir satıra dokunun, uygulamayı açmak için **White Noise**'a dokunun veya listeyi yenilemek için **Tekrar dene**'ye dokunun.
 
 Telefonunuz kilitliyken veya White Noise cihaz kimlik doğrulamasını beklerken widget, sohbetlerinizin yerine **Konuşmalar kullanılamıyor** gösterir. Kilit ekranını ve White Noise kimlik doğrulamasını geçtikten sonra sohbetleriniz geri gelir.
 
@@ -216,8 +218,8 @@ Bildirilen bir mesaj **Bildirildi** gösterir. Yöneticiler, *ad* **tarafından 
 
 ## Sorun giderme
 
-- **Mesaj gönderilemedi. Lütfen tekrar deneyin.** veya **Bu mesaj gruba ulaşmadı**: **Yeniden dene**'ye dokunun ya da **Başarısız mesajı sil**'e dokunun.
-- Arama: **Eşleşme yok**, yazımı kontrol etmeniz gerektiği anlamına gelir; **Bu adres doğrulanamadı.** sonrasında **Yeniden dene**'ye dokunabilirsiniz. **Bazı ağ sonuçları eksik olabilir.**, listenin tam olmayabileceği anlamına gelir.
+- **Mesaj gönderilemedi. Lütfen tekrar deneyin.** veya **Bu mesaj gruba ulaşmadı**: **Tekrar dene**'ye dokunun ya da **Başarısız mesajı sil**'e dokunun.
+- Arama: **Eşleşme yok**, yazımı kontrol etmeniz gerektiği anlamına gelir; **Bu adres doğrulanamadı.** sonrasında **Tekrar dene**'ye dokunabilirsiniz. **Bazı ağ sonuçları eksik olabilir.**, listenin tam olmayabileceği anlamına gelir.
 - **Sohbet başlatılamadı**: bağlantınızı kontrol edip yeniden deneyin; **Kopyala** hata ayrıntılarını kopyalar.
 - Kişiyi engellediyseniz yeniden mesaj göndermek için **Engeli kaldır**'a dokunun.
 - Artık üye olmadığınızda veya grup dağıtıldığında mesaj alanının yerine bir bildirim görünebilir. White Noise bir grubu onarırken grup geçici olarak donduğunda da görünür.

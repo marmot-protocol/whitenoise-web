@@ -1,18 +1,18 @@
 # Nachrichten
 
-Schreibe Nachrichten, durchsuche den lokalen Verlauf und speichere Unterhaltungstranskripte in White Noise für Linux.
+So schreibst, suchst und exportierst du Nachrichten in White Noise für Windows und Linux.
 
-Der Text folgt dem [geprüften Linux-Quellcode](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; der Nachrichtenaustausch zwischen verschiedenen Apps und die vollständige Wiederherstellung wurden nicht überprüft.
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft.
 
 ## Schreiben und senden
 
-Öffne eine Unterhaltung, tippe in das Nachrichtenfeld und drücke zum Senden die Eingabetaste. Umschalt+Eingabe fügt eine neue Zeile ein. Markdown-Formatierung wird unterstützt, einschließlich Links und `$$`-Mathematikblöcken. Nutze **Mehr lesen**, um eine eingeklappte lange Nachricht zu erweitern.
+Schreibe im Nachrichtenfeld der Unterhaltung und drücke die Eingabetaste, um zu senden. Umschalt+Eingabe fügt einen Zeilenumbruch ein. Markdown-Formatierung wird unterstützt, darunter Links und Matheblöcke mit `$$`. Klappe eine gekürzte lange Nachricht mit **Mehr lesen** auf.
 
 Für eine neue Unterhaltung siehe [Nachricht senden](/docs/get-started/first-message/linux). Für Anhänge und Aufnahmen siehe [Fotos, Dateien und Sprachnachrichten](/docs/using/media/linux).
 
-Wenn eine Nachricht wegen eines Übertragungsfehlers in die Warteschlange kommt, kann sie erneut gesendet werden, sobald die Verbindung wieder besteht. Eine Zeile mit dem Status „in Warteschlange“ oder „wird gesendet“ ist keine Zustellbestätigung. Wenn eine Zeile **fehlgeschlagen · tippen zum Wiederholen** zeigt, klicke darauf, um es erneut zu versuchen. Mit dem Löschen-Symbol in einer ausstehenden Zeile kannst du sie verwerfen, sofern verfügbar.
+Wenn wegen eines Verbindungsproblems eine Nachricht in der Warteschlange bleibt, zeigt sie **Will retry automatically** (Automatischer neuer Versuch) an. White Noise sendet sie, sobald die Verbindung wieder da ist. In der Warteschlange oder während des Sendens ist die Zustellung noch nicht bestätigt. Wenn **Fehlgeschlagen** erscheint, wähle **Erneut versuchen**. Falls **Für mich löschen** für eine wartende Nachricht verfügbar ist, wird sie damit verworfen.
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Nachrichtenfeld mit dem fiktiven Entwurf „The squirrels borrowed the meeting agenda“ sowie Bedienelementen für Anhänge und Mikrofon." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Ein fiktiver Entwurf im echten Nachrichtenfeld. Die Büroklammer fügt Anhänge hinzu; das Mikrofon startet die Aufnahme. Es wurde nichts gesendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Nachrichtenfeld mit dem fiktiven Entwurf Die Eichhörnchen haben sich die Tagesordnung ausgeliehen sowie den Schaltflächen für Anhänge und Mikrofon." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Ein fiktiver Entwurf im Nachrichtenfeld einer früheren Version. Die Büroklammer fügt Anhänge hinzu, das Mikrofon startet die Aufnahme. Es wurde nichts gesendet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Antworten und reagieren
 
@@ -23,12 +23,12 @@ Klicke mit der rechten Maustaste auf eine Nachricht, um ihre Aktionen zu öffnen
 - Wähle ein Emoji aus der Reaktionsleiste oder öffne die Emoji-Auswahl für eine andere Reaktion.
 - Wähle **Text kopieren**, um den Nachrichtentext in die Zwischenablage zu legen.
 
-Das Menü hängt von der Nachricht ab. Eigene Emojis, Anhänge und deine eigenen Nachrichten können andere Aktionen anbieten.
+Das Menü hängt von der Nachricht ab. Deine eigenen Nachrichten sowie Nachrichten mit Anhängen oder benutzerdefinierten Emojis bieten unterschiedliche Aktionen.
 
 ## Eine Nachricht bearbeiten
 
 1. Klicke mit der rechten Maustaste auf eine von dir gesendete Nachricht und wähle **Nachricht bearbeiten**.
-2. Ändere ihren Text im Nachrichtenfeld. Das Banner **Nachricht wird bearbeitet** bestätigt, dass du bearbeitest und keine neue Nachricht schreibst.
+2. Ändere den Text im Nachrichtenfeld. Der Hinweis **Nachricht wird bearbeitet** bestätigt, dass du eine vorhandene Nachricht änderst.
 3. Drücke zum Absenden die Eingabetaste oder nutze **Abbrechen**, um die Nachricht unverändert zu lassen.
 
 Klicke auf die Bearbeitungsmarkierung der Nachricht, um den **Bearbeitungsverlauf** zu öffnen. Er zeigt das **Original**, falls vorhanden Zwischenbearbeitungen und den Text unter **Aktuell**. Das Bearbeiten ist kein Weg, Informationen zu löschen, die jemand bereits gelesen oder gespeichert hat.
@@ -52,7 +52,7 @@ So durchsuchst du mehrere Unterhaltungen:
 1. Drücke Strg+K, um **Alle Chats durchsuchen** zu öffnen.
 2. Gib den genauen Nachrichtentext ein. Das ist eine Textsuche, keine Suche mit regulären Ausdrücken.
 3. Filtere optional nach Chat, Anhangstyp oder Absender. Du kannst einen Absendernamen oder einen öffentlichen Schlüssel in Hex eingeben oder **Bekannte Absender** nutzen.
-4. Gib für Datumsangaben `YYYY-MM-DD` in **Starttag (UTC)** und **Endtag (UTC, einschließlich)** ein. Diese Datumsangaben beziehen sich auf UTC, nicht die lokale Zeitzone deines Desktops.
+4. Für einen Datumsbereich füllst du **Starttag** und **Endtag (einschließlich)** in deinem **Datumsformat** oder im Format `YYYY-MM-DD` aus. Die Tage richten sich nach der Zeitzone deines Computers.
 5. Klicke auf ein Ergebnis, um die Unterhaltung bei dieser Nachricht zu öffnen. Nutze **Weitere Ergebnisse** für eine weitere Seite mit Treffern.
 
 Die Suche in allen Chats umfasst archivierte Chats, durchsucht aber nur den lokal gespeicherten Verlauf. Sie kann keine Nachrichten finden, die nicht mit diesem Gerät synchronisiert wurden. Beim Öffnen eines älteren Ergebnisses wird der Verlauf bei Bedarf geladen; beim Öffnen eines archivierten Ergebnisses wird der Chat nicht aus dem Archiv geholt.
@@ -64,11 +64,11 @@ Wenn du die Suche schließt, bleiben Suchbegriff und Ergebnisse für das aktuell
 > Exportierte HTML- und Markdown-Dateien werden von White Noise nicht verschlüsselt. Sie legen Unterhaltungstext und Kennungen offen, und HTML kann Bilder einbetten. Jeder, der die Datei öffnen kann, kann sie lesen. Wähle Ziel und Empfänger sorgfältig.
 
 1. Öffne die Unterhaltung und lade den Teil des Verlaufs, den du brauchst.
-2. Öffne ihre **Gruppeneinstellungen** über den Namen der Unterhaltung oder das Bedienelement Einstellungen in der Kopfzeile.
+2. Öffne über den Namen der Unterhaltung oder die Schaltfläche für Einstellungen im Kopfbereich die **Gruppeneinstellungen**. Bei einem direkten Chat öffnest du so die **Chatdetails**.
 3. Wähle unter **Chat exportieren** entweder **HTML** oder **Markdown**. Du kannst auch mit der rechten Maustaste auf die Zeile in der Chatliste klicken und **Als HTML exportieren** oder **Als Markdown exportieren** wählen.
 4. Warte auf die Vorbereitung und wähle dann im Speichern-Dialog ein Ziel.
 
-Exporte umfassen das geladene Chatfenster, nicht unbedingt den gesamten Verlauf. HTML bereitet eingebettete Bilder im Hintergrund vor und zeigt den Bildfortschritt an. Ein Bild, das nicht abgerufen werden kann, wird als Hinweis auf ein nicht verfügbares Bild festgehalten. Wenn du den Chat verlässt oder das Konto wechselst, wird ein unfertiger Export verworfen.
+Ein Export aus der geöffneten Unterhaltung umfasst den dort geladenen Verlauf. Beim Export aus der Chatliste ist nur die neueste Seite mit Nachrichten enthalten. Keiner der Exporte enthält zwangsläufig den gesamten Verlauf. Ausgeblendete Nachrichten und Nachrichten blockierter Personen fehlen. Beim HTML-Export werden eingebettete Bilder im Hintergrund vorbereitet und die App zeigt den Fortschritt an. Für nicht abrufbare Bilder wird ein Hinweis eingefügt. Wenn du den Chat verlässt oder das Konto wechselst, wird ein laufender Export verworfen.
 
 Ein Transkript dient zum Lesen, nicht zum Wiederherstellen von Kontoschlüsseln oder des Verschlüsselungszustands einer Gruppe. Die separaten Wiederherstellungsfunktionen und ihre Grenzen findest du unter [Dein Konto sichern und wiederherstellen](/docs/using/recovery/linux).
 

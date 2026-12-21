@@ -11,12 +11,12 @@
         "lead": "Escribe a una persona o inicia un chat de grupo. No necesitas correo electrónico.",
         "download": "Descargar",
         "firstChat": "Cómo iniciar un chat",
-        "note": "Gratis, de código abierto y sin anuncios."
+        "note": "Gratis, de código abierto y sin anuncios. Para iPhone, Android, Mac, Windows y Linux."
     },
     "features": {
         "privateMessages": {
             "title": "Mensajes privados.\nGrupos privados.",
-            "description": "Comparte mensajes, fotos, notas de voz y archivos con una persona o con todo el grupo. Todo se cifra de extremo a extremo antes de salir de tu móvil para que solo las personas del chat puedan leerlo.",
+            "description": "Comparte mensajes, fotos, notas de voz y archivos con una persona o con todo el grupo. Todo se cifra de extremo a extremo antes de salir de tu dispositivo para que solo las personas del chat puedan leerlo.",
             "link": "Por qué importa la privacidad"
         },
         "profiles": {

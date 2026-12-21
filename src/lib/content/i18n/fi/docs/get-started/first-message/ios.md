@@ -6,7 +6,7 @@ Kahdenkeskisen keskustelun voi aloittaa kohdasta **Uusi viesti** henkilön Nostr
 
 ## Aloita keskustelu
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Keskustelut-työkalupalkki, jossa Uusi viesti -painike on oikeassa yläkulmassa." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Käytä Keskustelut-näkymässä Uusi viesti -painiketta oikeassa yläkulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Keskustelut-näkymä, jossa näkyvät profiilipainike, suodatin, haku, Uusi viesti -painike ja kuvitteellinen Acorn Council -ryhmä." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Käytä Keskustelut-näkymässä Uusi viesti -painiketta oikeassa yläkulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 1. Napauta **Keskustelut**-näkymässä **Uusi viesti**, niin **Uusi keskustelu** -näkymä aukeaa.
 2. Kirjoita henkilön Nostr-osoite tai npub tai napauta **Skannaa QR-koodi**, jos haluat skannata hänen profiilikoodinsa.
@@ -15,6 +15,8 @@ Kahdenkeskisen keskustelun voi aloittaa kohdasta **Uusi viesti** henkilön Nostr
 Jos sinulla on jo keskustelu kyseisen henkilön kanssa, White Noise pyytää valitsemaan olemassa olevan keskustelun tai napauttamaan **Aloita uusi keskustelu**. Jos haku ei löydä profiilia, varmista osoite henkilöltä itseltään. Jos haku tai keskustelun luominen epäonnistuu, tarkista yhteytesi ja napauta **Yritä uudelleen**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Uusi keskustelu -näkymä, jossa on Uusi ryhmä, Skannaa QR-koodi ja nimen tai npub-avaimen hakukenttä." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Hae nimellä tai npub-avaimella alareunassa tai valitse Skannaa QR-koodi. Tässä esimerkissä ei ole vielä yhteystietoja. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+iPadilla keskusteluluettelo ja avoin keskustelu voivat olla rinnakkain. Kunnes valitset keskustelun, oikealla puolella näkyy **Valitse keskustelu**.
 
 ## Lähetä ensimmäinen viesti
 

@@ -52,7 +52,7 @@ const platformLabels = {
     android: "Android",
     ios: "iOS",
     macos: "macOS",
-    linux: "Linux",
+    linux: "Linux & Windows",
     shared: "All platforms",
 };
 export function documentationApplicability(page: Pick<DocumentationPage, "category" | "platform">) {

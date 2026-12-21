@@ -33,7 +33,7 @@
             "ios": "Swift ile geliştirilmiş yerel iPhone uygulaması.",
             "android": "Kotlin ile geliştirilmiş yerel Android uygulaması.",
             "macos": "Swift ile geliştirilmiş yerel Mac uygulaması.",
-            "linux": "Odin ile geliştirilmiş yerel Linux uygulaması."
+            "linux": "Odin ile geliştirilmiş Linux ve Windows masaüstü uygulaması."
         }
     }
 }
