@@ -7,16 +7,18 @@ Gruplar, birkaç kişiyle birlikte sohbet etmenizi sağlar.
 1. **Yeni mesaj**'a, ardından üyeleri seçmeye başlamak için **Yeni grup**'a dokunun.
 2. **Ad, Nostr adresi veya npub** ile arama yaparak kişileri bulun. **Yapıştır**'a veya **QR kodu tara**'ya da dokunabilirsiniz. Doğrulanmamış bir adres için **Adres doğrulanmadı** görünür.
 3. **Seçilen kişiler**'i gözden geçirip **Devam**'a dokunun. Tek başınıza başlamak için **Diğer üyeler olmadan oluşturun**'a dokunun.
-4. **Grubu Kur** ekranında bir **Grup Adı**, isteğe bağlı bir **Açıklama** ve bir **Kaybolan mesajlar** ayarı girin. Görsel eklemek için **Fotoğraf Ekle**'ye dokunun. Fotoğraf veya GIF herkese açık bir görsel sunucusuna yüklenir ve bağlantıya sahip herkes onu görebilir; White Noise yüklemeden önce **Bu fotoğraf grup için kullanılsın mı?** sorusuyla onayınızı ister.
-5. **Grup Oluştur**'a dokunun.
+4. **Grubu kur** ekranında bir **Grup Adı**, isteğe bağlı bir **Açıklama** ve bir **Kaybolan mesajlar** ayarı girin. Görsel eklemek için **Fotoğraf ekle**'ye dokunun. Fotoğraf veya GIF herkese açık bir görsel sunucusuna yüklenir ve bağlantıya sahip herkes onu görebilir; White Noise yüklemeden önce **Bu fotoğraf grup için kullanılsın mı?** sorusuyla onayınızı ister.
+5. **Grup oluştur**'a dokunun.
 
-Beklenen sonuç: önce **Grup oluşturuluyor…**, ardından **Sohbet oluşturuldu** görünür. Kurulum başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun. Kurulumu geciktiren tek bir kişiyi atlamak için **Bu kişiyi kaldır ve devam et**'e dokunun. Yeni bir sohbetin sohbet listenize ulaşması biraz sürebilir; bekleyin, ardından **Sohbeti aç**'a dokunun.
+Beklenen sonuç: önce **Grup oluşturuluyor…**, ardından **Sohbet oluşturuldu** görünür. Kurulum başarısız olursa bağlantınızı kontrol edin ve **Tekrar dene**'ye dokunun. Kurulumu geciktiren tek bir kişiyi atlamak için **Bu kişiyi kaldır ve devam et**'e dokunun. Yeni bir sohbetin sohbet listenize ulaşması biraz sürebilir; bekleyin, ardından **Sohbeti aç**'a dokunun.
 
 <figure><a href="/docs/android/group-review.svg"><img src="/docs/android/group-review.svg" alt="Kaybolan mesajlar, örnek üyeler ve Grup Oluştur düğmesiyle grup kurulumu özeti." loading="lazy" width="360" height="480" /></a><figcaption class="type-small">Grup Oluştur'u seçmeden önce kaybolan mesaj ayarını ve seçilen üyeleri gözden geçirin. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Grup ayrıntılarını açma
 
 Sohbeti açın ve üst başlığına dokunun. Grup ayrıntılarında **Grup · N üye** ile **Sessize al** (sessize alındıktan sonra **Sesi aç**), **Kaybolan** ve **Ara** için hızlı eylemler görünür. Yöneticiler ayrıca yönetim seçeneklerini de görür.
+
+Sohbet kuantum güvenli şifreleme kullanıyorsa grup ayrıntılarında **Kuantum güvenli şifreleme** de görünür. **Kuantum güvenli düzeye yükseltiliyor…**, White Noise’un yükseltilen sohbetin gelmesini beklediğini gösterir.
 
 Bu sohbetin kullanacak şekilde yapılandırıldığı röleleri görüntülemek ve kopyalamak için **Grup aktarıcıları**'na dokunun. Liste, her rölenin şu anda bağlı olup olmadığını göstermez. Bu röleleri yalnızca yöneticiler değiştirebilir ve bunları düzenleme henüz White Noise'ta yok.
 
@@ -32,8 +34,8 @@ Web araması, sorgunuzu ve IP adresinizi DuckDuckGo'ya ve görsel barındırıc�
 
 1. Grup ayrıntılarında **Grup adını ve açıklamasını düzenle**'ye dokunun.
 2. **Grubu düzenle** ekranında **Grup Adı**'nı veya **Açıklama (isteğe bağlı)** alanını değiştirin.
-3. **Fotoğraf Ekle**'ye veya **Fotoğrafı Değiştir**'e dokunun, ardından Fotoğraflar'dan ya da Dosyalar'dan bir görsel seçin. **Web'de Resim Bul**'a da dokunabilirsiniz; bu, aramanızı ve IP adresinizi DuckDuckGo'ya ve görsel barındırıcılarına gönderir. Ya da **Emojiden oluştur**'a dokunup bir veya iki emoji seçebilirsiniz. **Fotoğrafı Kaldır**, mevcut görseli temizler.
-4. **Grubu Kaydet**'e dokunun.
+3. **Fotoğraf ekle**'ye veya **Fotoğrafı değiştir**'e dokunun, ardından Fotoğraflar'dan ya da Dosyalar'dan bir görsel seçin. **Web’de resim bul**'a da dokunabilirsiniz; bu, aramanızı ve IP adresinizi DuckDuckGo'ya ve görsel barındırıcılarına gönderir. Ya da **Emojiden oluştur**'a dokunup bir veya iki emoji seçebilirsiniz. **Fotoğrafı kaldır**, mevcut görseli temizler.
+4. **Grubu kaydet**'e dokunun.
 
 Bir görsel yüklenemezse PNG veya JPEG deneyin.
 
@@ -41,13 +43,13 @@ Bir görsel yüklenemezse PNG veya JPEG deneyin.
 
 > Gruptan çıkarılan üyeler sohbete erişimini kaybeder ve bilgilendirilmez. Çıkarma, onların zaten aldığı mesajları silemez.
 
-- **Ekleme:** **Üyeler ekle**'ye dokunun ve kişileri seçin. Onay ekranında kişileri ekleyeceğiniz grup, seçilen kişiler ve işlemi yaptığınız hesap görünür. Davetleri göndermek için **Üye ekle**'ye dokunun veya **İptal**'i seçin. 150 veya daha fazla üyesi olan gruplarda ek davetler güvenilir biçimde iletilmeyebilir; yine de devam edebilirsiniz.
+- **Ekleme:** **Üye ekle** seçeneğine dokunun ve kişileri seçin. İnceleme ekranı kişileri eklediğiniz grubu, seçtiğiniz kişileri ve işlemi yaptığınız hesabı gösterir. Davet göndermek için **Üye ekle**, vazgeçmek için **İptal** düğmesine dokunun. 1.000 veya daha fazla üyesi olan gruplarda White Noise, ek davetlerin güvenilir biçimde teslim edilemeyebileceği konusunda uyarır. Yine de devam edebilirsiniz.
 - **Çıkarma:** Bir üyede **Gruptan çıkar**'ı seçin ve onaylayın.
 - **Yönetici yapma veya yöneticiliği geri alma:** Bir üyede **Yönetici yetkisi ver** veya **Yöneticiliği geri al**'ı seçin.
 - **Yöneticiliği devretme:** **Yönetimi devret**'e dokunun ve bir üye seçin. Hemen yöneticilikten çekilirsiniz.
 - **Çekilme:** **Yöneticilikten çekil**'e dokunun. Başka bir yönetici sizi daha sonra yeniden yönetici yapabilir.
 
-Satırlarda **Yönetici** veya **Üye** görünür; bir değişiklik sırasında **Üye güncelleniyor…** görünür. Sohbette, işlem tamamlanana kadar **Davet bekliyor** veya **Üyenin kaldırılması bekleniyor** görünür. Üyeler yüklenemezse **Yeniden dene**'ye dokunun. Bir kişinin profilinden **Ortak Gruplar**'ı açıp **Bir gruba ekle** veya **Başka bir gruba ekle**'ye de dokunabilirsiniz.
+Satırlarda **Yönetici** veya **Üye** görünür; bir değişiklik sırasında **Üye güncelleniyor…** görünür. Sohbette, işlem tamamlanana kadar **Davet bekliyor** veya **Üyenin kaldırılması bekleniyor** görünür. Üyeler yüklenemezse **Tekrar dene**'ye dokunun. Bir kişinin profilinden **Ortak gruplar**'ı açıp **Bir gruba ekle** veya **Başka bir gruba ekle**'ye de dokunabilirsiniz.
 
 Bazı kişiler eklenemezse White Noise **Bazı kişiler eklenmedi** mesajını gösterir ve **Eklenmeyen kişi sayısı** başlığı altında listeler. Zaten üye olan bir kişi veya imza anahtarı mevcut bir üyeyle çakışan bir kişi yeniden eklenemez.
 
@@ -63,7 +65,7 @@ Yaptığınız bir değişiklik bir röle tarafından reddedildikten sonra **Gru
 
 ## Bir gruba davetler
 
-Bir davette sizi kimin davet ettiği (**… sohbete davet etti**) ve birden fazla profiliniz varsa profil adıyla birlikte **Davet edilen hesap** görünür. Katılmak için **Kabul et**'e, reddetmek için **Reddet**'e dokunun. Davet beklerken **Davet bekliyor** görünür. **Davet kontrol edilemedi** görünürse **Yeniden dene**'ye dokunun.
+Bir davette sizi kimin davet ettiği (**… sohbete davet etti**) ve birden fazla profiliniz varsa profil adıyla birlikte **Davet edilen hesap** görünür. Katılmak için **Kabul et**'e, reddetmek için **Reddet**'e dokunun. Davet beklerken **Davet bekliyor** görünür. **Davet kontrol edilemedi** görünürse **Tekrar dene**'ye dokunun.
 
 > Davet sizi yönetici yapıyorsa reddetmek **Yöneticilikten çekilip reddedilsin mi?** sorusunu getirir. Grubun üyeleri yöneticilikten çekildiğinizi görür.
 
@@ -126,7 +128,7 @@ Bu adımları yalnızca bir grup eşitlenmeyi bıraktığında kullanın. Bu old
 
 > Yeniden katılmak, bu cihazdaki grup şifreleme verilerini değiştirir. Geçmiş korunur. Yalnızca daveti gönderene güveniyorsanız yeniden katılın; grup sürümünün daha yeni olması tek başına yeterli kanıt değildir.
 
-**Gruba yeniden katıl**'a veya **Daveti reddet**'e dokunun; denetim başarısız olursa **Yeniden dene**'ye dokunun. **Kapat**, eksik önceki mesajlarla ilgili bir bildirimi kapatır.
+**Gruba yeniden katıl**'a veya **Daveti reddet**'e dokunun; denetim başarısız olursa **Tekrar dene**'ye dokunun. **Kapat**, eksik önceki mesajlarla ilgili bir bildirimi kapatır.
 
 **Bu cihazdaki kopyayı sıfırlama.**
 
@@ -136,7 +138,7 @@ Grup ayrıntılarında **Sıfırla ve yeni davet bekle**'ye, ardından **Sıfır
 
 Doğrudan sohbette aynı denetim **Bu cihazdan sil**, ardından **Bırak** şeklindedir. Bu hesap için sohbetin geçmişini ve şifreleme durumunu bu cihazda siler. Hiçbir şey gönderilmez; bu yüzden karşı taraf sizi sohbette görmeye devam edebilir ve diğer cihazlarınız kopyalarını korur. Yeniden konuşmak için yeni bir sohbet başlatın veya yeni bir daveti kabul edin.
 
-**Karantinadaki gruplar.** Bir grubun kayıtlı şifreleme durumu güvenli biçimde yüklenemediğinde grup karantinaya alınır. **Ayarlar > Yardım ve destek > Yardım > Hakkında ve lisanslar** içinde **Sürüm**'e yedi kez dokunarak geliştirici modunu açın. Ardından **Ayarlar > Yardım ve destek > Geliştirici Araçları > Karantinadaki gruplar**'a gidip **Kurtarmayı yeniden dene**'ye dokunun. Liste yüklenemezse **Grupları yenile**'ye dokunun. Kurtarma, tüm denetimleri yeniden çalıştırır ve geçmişi korur; sizi gruba yeniden katmaz. Başarılı olursa grup sohbet listenize geri döner. Karantinada kalırsa geçmiş yine de korunur; daha sonra tekrar deneyin.
+**Karantinadaki gruplar.** Bir grubun kayıtlı şifreleme durumu güvenli biçimde yüklenemediğinde grup karantinaya alınır. **Ayarlar > Yardım ve destek > Yardım > Hakkında ve lisanslar** içinde **Sürüm**'e yedi kez dokunarak geliştirici modunu açın. Ardından **Ayarlar > Yardım ve destek > Geliştirici araçları > Karantinadaki gruplar**'a gidip **Kurtarmayı yeniden dene**'ye dokunun. Liste yüklenemezse **Grupları yenile**'ye dokunun. Kurtarma, tüm denetimleri yeniden çalıştırır ve geçmişi korur; sizi gruba yeniden katmaz. Başarılı olursa grup sohbet listenize geri döner. Karantinada kalırsa geçmiş yine de korunur; daha sonra tekrar deneyin.
 
 **White Noise'u yeniden başlatın.** Bu bildirim, bir grup önceki durumu okunduktan sonra geri yüklenemediğinde sohbet başına bir kez görünür. Android ayarlarından White Noise'u zorla durdurun veya telefonunuzu yeniden başlatın, ardından White Noise'u açın.
 

@@ -13,7 +13,7 @@ Açık anahtarınızı paylaşmak güvenlidir. Özel anahtarınızı, sorun gide
 3. Rölelere bakın. Bir sohbetteki herkesin mesaj alışverişi için ortak bir yola ihtiyacı vardır. İkinizden biri özel bir röle listesi kullanıyorsa, ikinizin de en az bir ortak röleye ulaşabildiğinden emin olun.
 4. Başka bir sohbet başlatmadan önce her iki kişinin davet listelerine bakın. White Noise sunuyorsa bir yeniden deneme eylemini kullanın. Android'de aldığınız bir davet **Kabul et** ve **Reddet** ya da **Davet bekliyor** gösterir. **Davet kontrol edilemedi** yazıyorsa **Yeniden dene**'ye dokunun. Baştan başlamak, yinelenen bir sohbet oluşturabilir.
 5. Bir ajana yazmak için ajanın açık anahtarını Yeni mesaj ekranında ekleyin. Kurulum sırasında yetkilendirdiğiniz hesaptan kısa bir test mesajı gönderin. Ajan yanıt vermezse bağlayıcının çalıştığını ve hesabınızın izin verilen gönderenler listesinde olduğunu doğrulayın.
-6. 150 veya daha fazla üyesi olan gruplarda Android, ek davetlerin güvenilir biçimde teslim edilmeyebileceği konusunda uyarır. Yeni üyenin gruba katıldığını varsaymadan önce grubu görebildiğini doğrulayın.
+6. 1.000 veya daha fazla üyesi olan gruplarda Android, ek davetlerin güvenilir biçimde teslim edilmeyebileceği konusunda uyarır. Yeni üyenin gruba katıldığını varsaymadan önce grubu görebildiğini doğrulayın.
 7. Bir gruptan çıkarıldıysanız bir yöneticiden sizi yeniden eklemesini isteyin. Grupta olmadığınız sırada gönderilen mesajlara erişemezsiniz.
 
 ## Beklenen sonuç

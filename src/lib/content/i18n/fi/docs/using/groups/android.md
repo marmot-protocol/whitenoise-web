@@ -18,6 +18,8 @@ Odotettu tulos: näkyviin tulee **Luodaan ryhmää…** ja sitten **Keskustelu l
 
 Avaa keskustelu ja napauta sen otsikkoa. Ryhmän tiedoissa näkyy **Ryhmä · N jäsentä** sekä pikatoiminnot **Mykistä** (mykistyksen jälkeen **Poista mykistys**), **Katoavat** ja **Hae**. Ylläpitäjät näkevät myös hallinta-asetuksia.
 
+Keskustelun tiedoissa näkyy myös **Kvanttiturvallinen salaus**, kun keskustelu käyttää sitä. **Päivitetään kvanttiturvalliseksi…** tarkoittaa, että White Noise odottaa päivitetyn keskustelun saapumista.
+
 Napauta **Ryhmän releet**, niin näet ja voit kopioida releet, joita tämä keskustelu on määritetty käyttämään. Luettelo ei näytä, onko kukin rele parhaillaan yhteydessä. Vain ylläpitäjät voivat muuttaa näitä releitä, eikä niiden muokkaaminen ole vielä mahdollista White Noisessa.
 
 <figure><a href="/docs/android/group-actions.svg"><img src="/docs/android/group-actions.svg" alt="Ryhmän pikatoiminnot mykistämiseen, katoaviin viesteihin ja hakuun." loading="lazy" width="360" height="100" /></a><figcaption class="type-small">Mykistä, Katoavat ja Hae avaavat tämän keskustelun hallintatoiminnot. Suurenna kuva valitsemalla se.</figcaption></figure>
@@ -41,7 +43,7 @@ Jos kuvan lataus epäonnistuu, kokeile PNG- tai JPEG-muotoa.
 
 > Poistetut jäsenet menettävät pääsyn keskusteluun, eikä heille ilmoiteta asiasta. Poistaminen ei voi pyyhkiä viestejä, jotka he ovat jo vastaanottaneet.
 
-- **Lisää:** napauta **Lisää jäseniä** ja valitse henkilöt. Tarkistusnäkymässä näkyvät ryhmä, johon lisäät, valitut henkilöt ja käyttämäsi tili. Lähetä kutsut napauttamalla **Lisää jäsen** tai **Lisää jäseniä**, tai napauta **Peruuta**. Vähintään 150 jäsenen ryhmissä lisäkutsut eivät välttämättä mene luotettavasti perille, mutta voit silti jatkaa.
+- **Lisää:** napauta **Lisää jäseniä** ja valitse henkilöt. Tarkistusnäkymässä näkyvät ryhmä, valitut henkilöt ja tili, jolla teet muutoksen. Lähetä kutsut napauttamalla **Lisää jäsen** tai **Lisää jäseniä**, tai valitse **Peruuta**. Vähintään 1 000 jäsenen ryhmissä White Noise varoittaa, etteivät uudet kutsut välttämättä mene luotettavasti perille. Voit silti jatkaa.
 - **Poista:** valitse jäsenen kohdalla **Poista jäsen** ja vahvista.
 - **Tee ylläpitäjä tai poista ylläpitäjän oikeudet:** valitse jäsenen kohdalla **Tee ylläpitäjäksi** tai **Poista ylläpitäjän oikeudet**.
 - **Siirrä ylläpito:** napauta **Siirrä ylläpito** ja valitse jäsen. Luovut ylläpitäjän roolista heti.

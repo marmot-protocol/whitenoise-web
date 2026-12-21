@@ -12,15 +12,15 @@ White Noise exportiert Identitäts-Backups als NIP-49-Zeichenketten `ncryptsec1`
 
 ## Einladungsschlüssel
 
-Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf deinen Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Du brauchst mindestens einen veröffentlichten Einladungsschlüssel, um neue Gruppeneinladungen zu erhalten. Auf beiden Plattformen findest du in den Entwicklerwerkzeugen unter **Schlüsselpaket-Verwaltung** (Android) bzw. **Schlüsselpakete** (iOS) die Option **Neues Schlüsselpaket veröffentlichen**. Schalte unter iOS zuerst **Entwicklerwerkzeuge** ein. Unter Android findest du es unter **Einstellungen** > **Hilfe & Support** > **Entwicklertools** > **Schlüsselpaket-Verwaltung**; **Schlüsselpakete aktualisieren** veröffentlicht das aktuelle Schlüsselpaket erneut, ohne es zu ersetzen, und **Schlüsselpaket löschen** veröffentlicht ein Löschereignis und entfernt dieses Paket aus dem lokalen Cache. Siehe Gruppen für [Android](/docs/using/groups/android) oder [iOS](/docs/using/groups/ios).
+Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf deinen Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Du brauchst mindestens einen veröffentlichten Einladungsschlüssel, um neue Gruppeneinladungen zu erhalten. Schalte unter iOS zuerst **Entwicklerwerkzeuge** ein, öffne dann **Entwicklerwerkzeuge > Schlüsselpakete** und tippe auf **Neues Schlüsselpaket veröffentlichen**. Öffne unter Android **Einstellungen** > **Hilfe & Support** > **Entwicklertools** > **Schlüsselpaket-Verwaltung** und nutze **Neues Schlüsselpaket veröffentlichen**; **Schlüsselpakete aktualisieren** veröffentlicht das aktuelle Schlüsselpaket erneut, ohne es zu ersetzen, und **Schlüsselpaket löschen** veröffentlicht ein Löschereignis und entfernt dieses Paket aus dem lokalen Cache. Android führt Schlüsselpakete unter **Dieses Gerät** und **Weitere Schlüsselpakete** auf. Jedes Paket ist als **Veröffentlicht** oder **Nicht veröffentlicht** und als **Quantensicher** oder **Klassisch** gekennzeichnet. Wenn auf diesem Gerät ein quantensicheres Schlüsselpaket veröffentlicht ist, zeigt die Profilzeile oben in den Android-**Einstellungen** den Hinweis **Bereit für Quantensicherheit**. Siehe Gruppen für [Android](/docs/using/groups/android) oder [iOS](/docs/using/groups/ios).
 
 ## Android: Profilschlüssel
 
 Öffne **Einstellungen** > **Profil** > **Profilschlüssel**. Die Kopfzeile zeigt, ob das Profil **Lokale Signierung** oder **Externer Signierer** verwendet. Sie zeigt auch, ob die Kontositzung läuft, zusammen mit dem Verbindungsstatus.
 
 - **Öffentlicher Schlüssel**: **Öffentlichen Schlüssel kopieren** kopiert deinen öffentlichen Schlüssel.
-- **Privater Schlüssel** (nur bei lokaler Signierung): **Privaten Schlüssel anzeigen** zeigt den Schlüssel an, ohne ihn zu kopieren, und **Privaten Schlüssel kopieren** kopiert ihn. White Noise löscht diese Kopie nach etwa 60 Sekunden aus der Zwischenablage, es sei denn, du kopierst vorher etwas anderes, und Android kann das Löschen verspätet ausführen.
-- Wenn du dich mit Amber angemeldet hast, verwahrt Amber den privaten Schlüssel, also verwalte Backups in Amber.
+- **Privater Schlüssel** (nur bei lokaler Signierung): **Privaten Schlüssel anzeigen** zeigt den Schlüssel an, ohne ihn zu kopieren, und **Privaten Schlüssel kopieren** kopiert ihn. Beim Anzeigen oder Exportieren des privaten Schlüssels fragt die App nach deiner Geräte-Bildschirmsperre oder biometrischen Bestätigung, sofern eine eingerichtet ist. White Noise löscht diese Kopie nach etwa 60 Sekunden aus der Zwischenablage, es sei denn, du kopierst vorher etwas anderes, und Android kann das Löschen verspätet ausführen.
+- Wenn du dich mit Amber oder einer externen Signier-App angemeldet hast, verwahrt diese Signier-App den privaten Schlüssel, also verwalte Backups dort.
 
 ### Den privaten Schlüssel exportieren
 
@@ -35,7 +35,7 @@ Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf deinen Relays ve
 **Abmelden** steht unten in den **Einstellungen** und unter **Kontositzung** in den Profilschlüsseln.
 
 
-- **Bleibt auf diesem Gerät:** Deine Gruppen und dein Nachrichtenverlauf bleiben erhalten, ebenso deine Entwürfe. Das Profil bleibt auf diesem Gerät verfügbar, sodass du dich über die Kontoauswahl wieder anmelden kannst.
+- **Bleibt auf diesem Gerät:** Deine Gruppen, dein Nachrichtenverlauf und deine Textentwürfe bleiben erhalten. Ungesendete Sprachnachrichten werden gelöscht. Das Profil bleibt auf diesem Gerät verfügbar, sodass du dich über die Kontoauswahl wieder anmelden kannst.
 - **Was sich ändert:** Benachrichtigungen für dieses Konto enden, und temporäre App-Daten werden gelöscht.
 - **Einladungsschlüssel von Relays entfernen**: Standardmäßig an. Versucht, sie zu entfernen, damit du keine neuen Gruppeneinladungen erhältst, während du abgemeldet bist. Schalte es aus, um sie veröffentlicht zu lassen.
 
@@ -45,11 +45,13 @@ Wenn die App sagt, dass einige Einladungsschlüssel möglicherweise noch auf Rel
 
 > **Warnung:** Dadurch werden die Nachrichten und Gruppenverschlüsselungsdaten dieses Kontos dauerhaft gelöscht und sein Anmeldeschlüssel wird von diesem Gerät entfernt. Seine veröffentlichten Einladungsschlüssel werden ebenfalls von Relays entfernt. Du kannst dich mit demselben Schlüssel wieder anmelden, aber frühere Gruppen, Nachrichten und Medien sind von diesem Gerät weg. Sichere zuerst deinen privaten Schlüssel.
 
-1. Tippe unter **Kontositzung** in den **Profilschlüsseln** auf **Abmelden & löschen**, sobald du deinen privaten Schlüssel zuverlässig gesichert hast.
+1. Tippe in **Profilschlüssel** unter **Kontositzung** auf **Abmelden & löschen**, sobald du deinen privaten Schlüssel zuverlässig gesichert hast.
 2. Gib WIPE in das Bestätigungsfeld ein und tippe dann auf **Löschen**.
 3. Die App verlässt deine Gruppen und entfernt deine Einladungsschlüssel. Danach löscht sie die lokalen Daten und meldet, wie viele Gruppen verlassen und wie viele Schlüssel entfernt wurden.
 
 Wenn das Ergebnis **Lokale Daten nur unvollständig gelöscht** lautet, können noch Daten auf dem Gerät verbleiben.
+
+Um alle Profile und alle White-Noise-Daten auf einem Android-Gerät auf einmal zu entfernen, siehe [Alle App-Daten löschen](/docs/settings/android#erase-all-app-data).
 
 ## iOS: Profilschlüssel
 

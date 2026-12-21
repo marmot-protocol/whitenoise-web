@@ -12,15 +12,15 @@ White Noise vie identiteetin varmuuskopiot NIP-49-`ncryptsec1`-merkkijonoina, jo
 
 ## Kutsuavaimet
 
-Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissäsi, jotta muut voivat lisätä sinut ryhmiin. Tarvitset vähintään yhden julkaistun vastaanottaaksesi uusia ryhmäkutsuja. Molemmilla alustoilla kohdassa **Kehittäjätyökalut > Avainpaketit** on **Julkaise uusi avainpaketti**. iOS:ssä ota **Kehittäjätyökalut** ensin käyttöön. Androidissa se on kohdassa **Asetukset** > **Ohjeet ja tuki** > **Kehittäjätyökalut** > **Avainpaketit**; **Julkaise uudelleen** julkaisee nykyisen avainpaketin uudelleen korvaamatta sitä, ja **Poista avainpaketti** julkaisee poistotapahtuman ja tyhjentää kyseisen paketin paikallisesta välimuistista. Katso Ryhmät: [Android](/docs/using/groups/android) tai [iOS](/docs/using/groups/ios).
+Kutsuavaimet, joita kutsutaan myös avainpaketeiksi, julkaistaan releissäsi, jotta muut voivat lisätä sinut ryhmiin. Uusien ryhmäkutsujen vastaanottaminen vaatii vähintään yhden julkaistun avaimen. Ota iOS:ssä ensin käyttöön **Kehittäjätyökalut**, avaa sitten **Kehittäjätyökalut > Avainpaketit** ja napauta **Julkaise uusi avainpaketti**. Androidissa avaa **Asetukset** > **Ohjeet ja tuki** > **Kehittäjätyökalut** > **Avainpaketit** ja käytä valintaa **Julkaise uusi avainpaketti**. **Julkaise uudelleen** julkaisee nykyisen avainpaketin uudelleen korvaamatta sitä. **Poista avainpaketti** julkaisee poistotapahtuman ja poistaa paketin paikallisesta välimuistista. Android luettelee avainpaketit kohdissa **Tämä laite** ja **Muut avainpaketit**. Kunkin kohdalla näkyy **Julkaistu** tai **Ei julkaistu** sekä **Kvanttiturvallinen** tai **Perinteinen**. Kun laitteella on julkaistu kvanttiturvallinen avainpaketti, Androidin **Asetukset**-näkymän yläosan profiilirivillä lukee **Valmis kvanttiturvallisuuteen**. Katso Ryhmät: [Android](/docs/using/groups/android) tai [iOS](/docs/using/groups/ios).
 
 ## Android: profiilin avaimet
 
 Avaa **Asetukset** > **Tili** > **Profiilin avaimet**. Yläosassa näkyy, käyttääkö profiili paikallista allekirjoitusta (**Paikallinen allekirjoitus**) vai ulkoista allekirjoittajaa (**Ulkoinen allekirjoittaja**). Siinä näkyy myös, onko tilin istunto käynnissä, sekä yhteyden tila.
 
 - **Julkinen avain**: **Kopioi julkinen avain** kopioi julkisen avaimesi.
-- **Yksityinen avain** (vain paikallinen allekirjoitus): **Näytä yksityinen avain** paljastaa avaimen kopioimatta sitä, ja **Kopioi yksityinen avain** kopioi sen. White Noise tyhjentää kyseisen kopion leikepöydältä noin 60 sekunnin kuluttua, ellet kopioi ensin jotain muuta, ja Android voi suorittaa tyhjennyksen myöhässä.
-- Jos kirjauduit sisään Amberilla, yksityinen avain on Amberissa, joten hallitse varmuuskopioita Amberissa.
+- **Yksityinen avain** (vain paikallinen allekirjoitus): **Näytä yksityinen avain** paljastaa avaimen kopioimatta sitä, ja **Kopioi yksityinen avain** kopioi sen. Yksityisen avaimen käyttäminen tai vieminen pyytää laitteen näytön lukitusta tai biometristä vahvistusta, kun sellainen on asetettu. White Noise tyhjentää kyseisen kopion leikepöydältä noin 60 sekunnin kuluttua, ellet kopioi ensin jotain muuta, ja Android voi suorittaa tyhjennyksen myöhässä.
+- Jos kirjauduit sisään Amberilla tai etäallekirjoittajalla, yksityinen avain on kyseisessä allekirjoittajassa, joten hallitse varmuuskopioita siellä.
 
 ### Vie yksityinen avain
 
@@ -35,7 +35,7 @@ Avaa **Asetukset** > **Tili** > **Profiilin avaimet**. Yläosassa näkyy, käytt
 **Kirjaudu ulos** on **Asetukset**-näkymän alareunassa ja Profiilin avainten kohdassa **Tilin istunto**.
 
 
-- **Pysyy tällä laitteella:** Ryhmäsi ja viestihistoriasi säilyvät, samoin luonnoksesi. Profiili pysyy käytettävissä tällä laitteella, joten voit kirjautua takaisin sisään tilinvalitsimesta.
+- **Pysyy tällä laitteella:** Ryhmäsi, viestihistoriasi ja tekstiluonnoksesi säilyvät. Lähettämättömät ääniviestit poistetaan. Profiili pysyy käytettävissä tällä laitteella, joten voit kirjautua takaisin sisään tilinvalitsimesta.
 - **Mikä muuttuu:** Tämän tilin ilmoitukset loppuvat ja väliaikainen sovellusdata tyhjennetään.
 - **Poista kutsuavaimet releistä**: Oletuksena päällä. Yrittää poistaa ne, jotta et saa uusia ryhmäkutsuja uloskirjautuneena ollessasi. Poista käytöstä, jos haluat jättää ne julkaistuiksi.
 
@@ -45,11 +45,13 @@ Jos sovellus kertoo, että joitakin kutsuavaimia saattaa yhä olla releissä, ol
 
 > **Varoitus:** Tämä poistaa pysyvästi tämän tilin viestit ja ryhmien salaustiedot ja poistaa sen sisäänkirjautumisavaimen tältä laitteelta. Sen julkaistut kutsuavaimet poistetaan myös releistä. Voit kirjautua uudelleen sisään samalla avaimella, mutta aiemmat ryhmät, viestit ja media ovat poissa tältä laitteelta. Varmuuskopioi ensin yksityinen avaimesi.
 
-1. Napauta **Profiilin avaimet** -näkymässä kohdassa **Tilin istunto** **Kirjaudu ulos ja tyhjennä**, kun yksityinen avaimesi on varmuuskopioitu turvallisesti.
+1. Kun olet varmuuskopioinut yksityisen avaimesi, avaa **Profiilin avaimet**. Valitse kohdassa **Tilin istunto** **Kirjaudu ulos ja tyhjennä**.
 2. Kirjoita vahvistuskenttään WIPE ja napauta sitten **Tyhjennä**.
 3. Sovellus poistuu ryhmistäsi ja poistaa kutsuavaimesi. Sen jälkeen se tyhjentää paikalliset tiedot ja ilmoittaa, kuinka monesta ryhmästä poistuttiin ja kuinka monta avainta poistettiin.
 
 Jos tuloksena on **Paikallisten tietojen tyhjennys jäi kesken**, osa tiedoista voi olla yhä laitteella.
+
+Jos haluat poistaa Android-laitteelta kerralla kaikki profiilit ja kaikki White Noisen tiedot, katso [Tyhjennä kaikki sovelluksen tiedot](/docs/settings/android#erase-all-app-data).
 
 ## iOS: profiilin avaimet
 

@@ -4,7 +4,7 @@ Contacts help you find people and start conversations with them. You can also ke
 
 ## Find someone
 
-1. Open **New Message** and, in **Name or npub**, enter a name or an identifier such as an npub or a Nostr address. Tap **Paste** to drop in a key or link you copied.
+1. Open **New message** and, in **Name or npub**, enter a name or an identifier such as an npub or a Nostr address. Tap **Paste** to drop in a key or link you copied.
 2. To use a code instead, tap **Connect with QR** and scan the person's profile QR code.
 3. Pick the person from the results.
 
@@ -14,11 +14,11 @@ To bring in someone new, tap **Invite a friend** and share the invitation. It in
 
 ## Use a person's profile
 
-The **User Profile** screen shows the person's name, pictures, any **Verified Nostr address**, and Lightning address. Tap **Message** to chat. Tap their public key to copy the full key; it shows **Copied**. Under **Profile Actions**:
+The **User profile** screen shows the person's name, pictures, any **Verified Nostr address**, and Lightning address. Tap **Message** to chat. Tap their public key to copy the full key; it shows **Copied**. Under **Profile actions**:
 
-- **Add Contact** follows the person, and **Remove Contact** unfollows them.
+- **Add contact** follows the person, and **Remove contact** unfollows them.
 - **Start group** creates a group with them. **Add to a group** lists the groups you administer that they can still join; select groups and tap **Add to groups**.
-- **Groups in Common** lists the groups you share.
+- **Groups in common** lists the groups you share.
 - **Make admin in groups** promotes them in groups you administer where they are already a member.
 - **Mute in this group** and **Unmute in this group** appear when you open the profile from a group, and apply to that group.
 - **Block** and **Unblock** switch blocking on or off for this person.
@@ -42,7 +42,7 @@ Tap **Notifications**. Choose **Use defaults** or **Mute notifications from this
 - If White Noise rejects a recipient as invalid, enter an npub, a profile link, or a hex public key instead.
 - A block can save on your device before the network confirms it. Repeat the same block or unblock action to finish it.
 - If following or unfollowing fails to update, reconnect and try again.
-- When **Groups in Common** reports that some memberships are unavailable, tap **Retry** on that screen.
+- When **Groups in common** reports that some memberships are unavailable, tap **Retry** on that screen.
 
 ## Related
 

@@ -7,19 +7,39 @@ White Noise for Android toimii Android 11:ssä tai uudemmassa. Asennuksen jälke
 1. Androidilla suosittelemme asentamaan White Noisen [Zapstoresta](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
 2. Valitse White Noisen sivulla **Lataa** ja noudata Zapstoren asennusohjeita. Jos Zapstoressa ei ole puhelimellesi sopivaa versiota, käytä jotakin muuta latausvaihtoehtoa.
 3. Jos haluat käyttää Google Playta tai ladata sovelluksen GitHubista, katso nämä vaihtoehdot sivulta [Lataa](/download).
-4. Avaa White Noise, niin pääset tervetulonäkymään.
+4. Avaa White Noise.
 
-**Odotettu tulos:** tervetulonäkymässä on **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fiin tai mobiilidataan ja napauta **Yritä uudelleen**.
+**Odotettu tulos:** kun avaat sovelluksen ensimmäistä kertaa asennuksen jälkeen, näet tervehdyksen ja nimiehdotuksen. Katso [Aloita uudella asennuksella](#start-on-a-new-install). Muussa tapauksessa tervetulonäkymässä näkyvät **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fi- tai mobiiliverkkoon ja napauta **Yritä uudelleen**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Tervetulonäkymä, jossa on vaihtoehdot Kirjaudu sisään ja Rekisteröidy." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Valitse Rekisteröidy uutta profiilia varten tai Kirjaudu sisään, jos sinulla on jo identiteetti. Suurenna kuva valitsemalla se.</figcaption></figure>
+
+## Aloita uudella asennuksella
+
+Ensimmäisellä käynnistyskerralla White Noise ehdottaa nimeä ja näyttää viestin **Voit alkaa jutella. Kyllä, näin nopeasti.** Tässä vaiheessa mitään ei luoda eikä julkaista.
+
+**Nimi tulee osaksi julkista profiiliasi heti, kun White Noise luo tilisi.** Jos haluat vaihtaa nimen ennen tilin luomista, avaa **Vaihda nimi** napauttamalla tervehdystä. Muokkaa kenttää **Nimi** tai pyydä uutta ehdotusta ja napauta **Tallenna**. Nimi tallennetaan vain tälle laitteelle siihen asti, kunnes tili luodaan.
+
+Seuraavat valinnat luovat tilin, julkaisevat nimen ja jatkavat sitten valitsemaasi toimintoon:
+
+- **Jaa yhteystietosi**
+- **Uusi ryhmä**
+- **Juttele tiimin kanssa**
+- **Hae nimellä** sivulla **Etsi ihmisiä**
+- Liittämäsi tai skannaamasi yhteystiedon avaaminen sivulla **Etsi ihmisiä**
+
+**Etsi ihmisiä**, **Tutustu sovellukseen**, asetuspainike ja **Käytä nykyistä tiliä** eivät luo tiliä. Syötä sivulla **Etsi ihmisiä** npub tai yhteystietolinkki kenttään **Yhteystietolinkki tai julkinen avain**, tai napauta **Skannaa QR-koodi**. Kenttä ei hyväksy yksityistä avainta ja näyttää viestin **Pidä kirjautumistietosi salassa. Käytä julkista avainta tai yhteystietolinkkiä.**
+
+Tilin luonnin aikana White Noise näyttää viestin **Tiliäsi luodaan…**. Jos tilin luominen epäonnistuu, näet viestin **Tilin luominen epäonnistui. Yritä uudelleen tai kirjaudu tilille, joka sinulla jo on.** Jatka valitsemaasi toimintoa napauttamalla **Yritä uudelleen** tai kirjaudu sisään.
+
+Jos sinulla on jo tili, napauta **Käytä nykyistä tiliä**. Katso [Kirjaudu sisään olemassa olevalla identiteetillä](#sign-in-with-an-existing-identity).
 
 ## Luo uusi profiili
 
 **Ennen kuin rekisteröidyt, huomaa, että profiilisi on julkinen.** Kaikki verkossa näkevät julkaisemasi tiedot, myös kuvasi, joten harkitse lempinimen käyttöä oikean nimesi sijaan.
 
 1. Napauta tervetulonäkymässä **Rekisteröidy**, niin **Rekisteröidy**-lomake aukeaa.
-2. Tarkista **Nimi**, jonka muut näkevät. White Noise täyttää kenttään luodun nimen. Muokkaa sitä tai napauta **Ehdota nimeä**, jos haluat toisen. Jos tyhjennät kentän, White Noise julkaisee luodun nimen.
-3. Halutessasi lisää **Tietoja**-teksti tai napauta **Lisää kuva** ja valitse **Valitse kuvia** tai **Valitse tiedostoja**. **Etsi kuva verkosta** lähettää hakusi ja IP-osoitteesi DuckDuckGolle ja kuvia isännöiville palvelimille, joten voit välttää tämän valitsemalla kuvan laitteeltasi. Voit säätää kuvaa valinnoilla **Vaihda kuva** ja **Poista kuva**.
+2. Tarkista ehdotettu **Nimi**, jonka muut näkevät. Muokkaa nimeä tai napauta **Ehdota nimeä**, jos haluat toisen. Jos tyhjennät kentän, White Noise julkaisee luomansa nimen.
+3. Voit halutessasi kirjoittaa kuvauksen kenttään **Tietoja** tai napauttaa **Lisää kuva** ja valita **Valitse kuvista** tai **Valitse tiedostoista**. **Etsi kuva verkosta** lähettää hakusi ja IP-osoitteesi DuckDuckGolle ja kuvia tarjoaville palvelimille. Voit välttää tämän valitsemalla kuvan laitteeltasi. Voit muuttaa kuvaa valinnoilla **Vaihda kuva** tai **Poista kuva**.
 4. Napauta **Rekisteröidy** ja odota, kun White Noise näyttää tekstit **Luodaan identiteettiä**, **Lähetetään…** ja **Julkaistaan profiilia…**.
 
 <figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Rekisteröidy-lomake, jossa on Lisää kuva ja tyhjä Nimi-kenttä." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Lisää profiilikuva, jos haluat, ja kirjoita sitten nimi, jonka muut näkevät. Suurenna kuva valitsemalla se.</figcaption></figure>
@@ -32,7 +52,7 @@ Jos sinulla on salattu varmuuskopio, noudata ensin ohjetta [Salatun varmuuskopio
 
 Nostr-identiteetissä on kaksi avainta: julkinen avaimesi (npub) on osoite, jonka jaat muille, ja yksityinen avaimesi (nsec) kirjaa sinut sisään. Pidä nsec salassa, sillä jokainen, jolla se on, voi toimia nimissäsi.
 
-1. Napauta tervetulonäkymässä **Kirjaudu sisään**, niin yksityisen avaimen lomake aukeaa.
+1. Avaa yksityisen avaimen lomake napauttamalla tervetulonäkymässä **Kirjaudu sisään** tai uudella asennuksella **Käytä nykyistä tiliä**.
 2. Liitä tai kirjoita nsec kenttään **Anna yksityinen avain**. Jos haluat skannata sen, napauta **Skannaa QR-koodi** ja salli kameran käyttö.
 3. Napauta **Kirjaudu sisään** ja odota, kun näkyvissä on **Kirjaudutaan sisään…**. Sen jälkeen White Noise viimeistelee tilisi käyttöönoton. Kun kirjautuminen onnistuu, avainkenttä ja leikepöytä tyhjennetään.
 
@@ -40,7 +60,23 @@ Nostr-identiteetissä on kaksi avainta: julkinen avaimesi (npub) on osoite, jonk
 
 **Kirjaudu sisään Amberilla** näkyy vain, kun Amber-allekirjoitussovellus on asennettu. Napauta sitä, hyväksy identiteettipyyntö allekirjoittajassasi (vaihe 1/2) ja allekirjoita sitten identiteettitodiste (vaihe 2/2). Jos Amber ilmoittaa, että kirjautuminen peruttiin, aloita alusta tervetulonäkymästä.
 
-Jos tällä laitteella on tallennettuja profiileja, tervetulonäkymässä on **Jatka käyttäjänä** ja profiilin nimi tai **Valitse profiili**.
+Jos tälle laitteelle on tallennettu profiili, tervetulonäkymässä on **Jatka käyttäjänä** tai **Valitse profiili**.
+
+Jos toinen laitteesi on poistanut tallennetun profiilin linkityksen tähän laitteeseen, tervetulonäkymä tarjoaa profiilin poistamista tältä laitteelta. Poistaminen tyhjentää profiilin keskustelut ja tiedot tältä laitteelta. Muut laitteesi säilyttävät tietonsa. Jos syötät kyseisen profiilin yksityisen avaimen kirjautuaksesi sisään, White Noise pyytää ensin vahvistusta ja tarjoaa vaihtoehdon **Poista ja kirjaudu sisään**. Katso [Linkitetyt laitteet](/docs/using/devices/android#when-this-device-is-unlinked).
+
+### Kirjaudu sisään etäallekirjoittajalla
+
+Etäallekirjoittaja säilyttää yksityisen avaimesi allekirjoitussovelluksessa tai toisella laitteella. White Noise pyytää sitä hyväksymään jokaisen toiminnon. Pidä `bunker://`-linkki salassa, sillä se toimii kuten salasana. White Noise ei näytä eikä tallenna linkkiä.
+
+1. Napauta yksityisen avaimen lomakkeella **Käytä etäallekirjoittajaa**. Jos syötät avainkenttään `bunker://`-linkin ja napautat **Kirjaudu sisään**, White Noise avaa näkymän **Etäallekirjoittaja** ja käyttää antamaasi linkkiä.
+2. Valitse **Käytä bunker-linkkiä**, liitä tai skannaa allekirjoittajasi linkki ja napauta **Jatka**. Voit myös valita **Näytä yhteyskoodi**, jolloin allekirjoittajasi voi skannata koodin tältä näytöltä. Yhteyskoodi tavoittaa allekirjoittajasi releiden `relay.nsec.app` ja `nos.lol` kautta.
+3. Tarkista näkymässä **Salli tämä allekirjoittaja**, mitä käyttöoikeuksia White Noise pyytää allekirjoittajalta. Näet kaikki oikeudet napauttamalla **Näytä kaikki käyttöoikeudet**. Kaikki oikeudet tarvitaan, ja allekirjoittajan on hyväksyttävä ne. Napauta **Hyväksy ja yhdistä**.
+4. Hyväksy pyyntö allekirjoittajassa. Kun käytät bunker-linkkiä, White Noise näyttää viestin **Yhdistetään allekirjoittajaasi…**. Yhteyden muodostaminen voi kestää enintään 90 sekuntia. Jos käytät yhteyskoodia, skannaa kohdassa **Skannaa allekirjoittajallasi** näkyvä koodi tai napauta **Kopioi yhteyskoodi** ja liitä koodi allekirjoittajaan. White Noise poistaa kopioidun koodin leikepöydältä minuutin kuluttua.
+5. Jos White Noise näyttää viestin **Allekirjoittajasi tarvitsee lisätarkistuksen**, napauta **Avaa hyväksyntäsivu**, viimeistele tarkistus selaimessa ja napauta sitten **Olen valmis**.
+
+**Odotettu tulos:** White Noise näyttää viestin **Kirjaudutaan sisään…** ja jatkaa sitten tilin käyttöönottoon.
+
+Jos allekirjoittaja hylkää pyynnön, ei vastaa ajoissa tai ei ole tavoitettavissa, napauta **Yritä uudelleen**. Jos allekirjoittaja vastasi toisen tilin puolesta, ei tue White Noisen tarvitsemaa toimintoa tai katkaisi yhteyden, mitään ei tallenneta. Napauta **Aloita alusta** ja yhdistä allekirjoittaja uudelleen.
 
 Kirjautumisviestit ja toimintaohjeet:
 
@@ -54,9 +90,9 @@ Jos yhteyttä ei ole, White Noise ilmoittaa **Ei internetyhteyttä** ja pyytää
 
 ## Viimeistele tilin käyttöönotto
 
-Jos **Kirjaudu sisään** pysyy auki kirjautumisen jälkeen, White Noise tarkistaa tiliäsi vaiheittain. Edistymispalkki näyttää nykyisen vaiheen, ja sivulla näkyy yksi päätös kerrallaan. Tarkistukset kattavat profiilisi, seurattavien listan, luku- ja kirjoitusreleet, saapuvien viestien releet, laitteen käytön ja viestiavaimet. Näet tekstin **Yhdistetään tiliäsi…**, nykyisen vaiheen (**Vaihe X/Y**) ja kuinka monta vaihetta on valmiina. Jotkin tarkistukset kestävät pidempään. Napauta **Tiedot**, niin näet jokaisen tarkistuksen kohdassa **Käyttöönoton tarkistukset** tilalla, kuten **Odottaa**, **Tarkistetaan**, **Valmis**, **Vaatii huomiota**, **Yritä uudelleen**, **Odotetaan allekirjoittajaa** tai **Ohitettu**. **Muut vaihtoehdot** -kohdassa on lisää toimintoja.
+Jos **Tilin käyttöönotto** avautuu kirjautumisen jälkeen, White Noise tarkistaa tiliäsi vaiheittain. Edistymispalkki näyttää nykyisen vaiheen, ja näkymä pyytää yhtä päätöstä kerrallaan. Tarkistukset kattavat profiilisi, seurattavien luettelon, luku- ja kirjoitusreleet, saapuvien viestien releet, laitteen käytön ja viestiavaimet. Näet viestin **Yhdistetään tiliäsi…**, nykyisen vaiheen (**Vaihe X/Y**) ja valmiiden vaiheiden määrän. Jotkin tarkistukset kestävät pidempään. Napauta **Tiedot**, niin näet kunkin tarkistuksen tilan kohdassa **Käyttöönoton tarkistukset**. Tila voi olla esimerkiksi **Odottaa**, **Tarkistetaan**, **Valmis**, **Vaatii huomiota**, **Yritä uudelleen**, **Odotetaan allekirjoittajaa** tai **Ohitettu**. Lisää toimintoja on kohdassa **Muut vaihtoehdot**.
 
-Jos näkyviin tulee relepäätös, napauta **Tarkista ehdotetut muutokset** tai **Muokkaa releitä** ja tutki ehdotettuja luku- ja kirjoituslistoja. Suositukset säilyttävät nykyiset releet, mutta oma lista poistaa merkinnät, jotka jätät pois. Muutokset voivat vaikuttaa muihin Nostr-sovelluksiisi, joten tarkista listat ennen kuin valitset **Tallenna**. Valitse **Hylkää muutokset**, jos et halua julkaista niitä.
+Jos sovellus pyytää päättämään releistä, napauta **Tarkista ehdotetut muutokset** tai **Muokkaa releitä** ja tarkista ehdotetut luku- ja kirjoituslistat. Suositukset säilyttävät nykyiset releet. Jos luot oman listan, siitä pois jätetyt releet poistetaan. Muutokset voivat vaikuttaa muihin Nostr-sovelluksiisi, joten tarkista listat ennen kuin valitset **Tallenna**. Jos et halua julkaista muutoksia, valitse **Hylkää muutokset**. Jos joitakin releitä ei voi käyttää, poista ne listalta valitsemalla **Poista releet, joita ei voi käyttää**. Mitään ei julkaista ennen tallennusta.
 
 <figure><a href="/docs/android/setup-relays.svg"><img src="/docs/android/setup-relays.svg" alt="Tilin käyttöönoton vaihe 3/6, luku- ja kirjoitusreleet, esimerkkireleluetteloineen sekä Tallenna ja Hylkää muutokset." loading="lazy" width="360" height="665" /></a><figcaption class="type-small">Tarkista ehdotetut luku- ja kirjoitusreleet ja tallenna ne tai hylkää muutokset. Suurenna kuva valitsemalla se.</figcaption></figure>
 
@@ -64,9 +100,9 @@ Profiilipäätös (**Lisätäänkö profiili?**) tarjoaa vaihtoehdot **Lisää p
 
 <figure><a href="/docs/android/setup-checklist.svg"><img src="/docs/android/setup-checklist.svg" alt="Tilin käyttöönotto vaiheessa 1/6, Profiili, vaihtoehtoina Jatka ilman profiilia ja Lisää profiili." loading="lazy" width="360" height="380" /></a><figcaption class="type-small">Tilin käyttöönotossa kysytään, lisätäänkö profiili. Voit jatkaa ilman sitä ja lisätä sen myöhemmin. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-Seuraavaksi tulee **Keskustelut tällä laitteella** (näkyy myös nimellä **Yksi puhelin tiliä kohden**). Keskustelut eivät synkronoidu puhelinten välillä, joten käytä tiliä kerrallaan vain yhdellä puhelimella. Jos White Noise löytää viestiavaimia toisesta sovelluksesta tai laitteesta, tämä laite saa omat erilliset keskustelunsa, toisessa sovelluksessa olevat keskustelut jäävät sinne, ja uusi keskustelu kanssasi voi saapua kumpaan tahansa sovellukseen. Jos tarkistus ei onnistu, siitä kerrotaan ja annetaan sama varoitus. Lue varoitus ja jatka sitten napauttamalla painiketta, jolla vahvistat ymmärtäväsi sen.
+Seuraavaksi avautuu **Keskustelut tällä laitteella**. Siitä näet, löysikö White Noise merkkejä siitä, että olet aiemmin kirjautunut tilille toisella laitteella tai toisessa sovelluksessa. Jos merkkejä löytyi, voit linkittää tämän laitteen kirjautumisen jälkeen ja saada keskusteluja muilta laitteiltasi. Katso [Linkitetyt laitteet](/docs/using/devices/android). Jos tarkistus jäi kesken, White Noise varoittaa, etteivät toisen sovelluksen keskustelut tule automaattisesti näkyviin tässä sovelluksessa. Vahvista, että ymmärrät ilmoituksen, niin voit jatkaa.
 
-<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Tilin käyttöönoton vaihe 5/6, Keskustelut tällä laitteella, jossa kerrotaan, että toisen sovelluksen keskustelut jäävät sinne, sekä painikkeet vahvistamiseen ja jatkamiseen tai Tietojen katsomiseen." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Käyttöönotossa kerrotaan, että tämä laite pitää omat keskustelunsa, kun tilillä on jo viestiavaimia toisesta sovelluksesta tai laitteesta. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/setup-device.svg"><img src="/docs/android/setup-device.svg" alt="Tilin käyttöönoton vaihe 5/6, Keskustelut tällä laitteella, jossa kerrotaan, että toisen sovelluksen keskustelut jäävät sinne, sekä painikkeet vahvistamiseen ja jatkamiseen tai Tietojen katsomiseen." loading="lazy" width="360" height="500" /></a><figcaption class="type-small">Kuva versiosta 2026.11.17: käyttöönotto kertoo, etteivät toisen sovelluksen keskustelut tule näkyviin automaattisesti; versiossa 2026.12.18 voit linkittää tämän laitteen jälkikäteen. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Jos releeseen ei saada yhteyttä tai allekirjoittaja tarvitaan, valitse **Kokeile toista hakurelettä** tai **Yhdistä allekirjoittaja uudelleen**. Jos käyttöönotto pysähtyy, napauta **Jatka tarkistuksia**. Voit lopettaa valitsemalla **Peruuta käyttöönotto**.
 
@@ -74,14 +110,16 @@ Kun kaikki tarkistukset ovat valmiita, White Noise näyttää tekstin **Avataan 
 
 <figure><a href="/docs/android/setup-ready.svg"><img src="/docs/android/setup-ready.svg" alt="Avataan keskustelujasi -viesti ja Avaa keskustelut -painike." loading="lazy" width="360" height="135" /></a><figcaption class="type-small">Kaikkien kuuden vaiheen jälkeen käyttöönotto avaa keskustelusi. Suurenna kuva valitsemalla se.</figcaption></figure>
 
+Jos White Noise löysi tilin toiselta laitteelta, käyttöönoton jälkeen näkyy kysymys **Linkitetäänkö tämä laite?** Katso [Linkitä uusi laite](/docs/using/devices/android#link-a-new-device).
+
 ## Valitse, jaetaanko diagnostiikkaa
 
-Kun käyttöönotto on valmis, keskustelujesi päälle avautuu **Auta parantamaan White Noisea**. Siinä on kaksi kytkintä, jotka ovat pois päältä, kunnes kytket ne päälle:
+Kun olet alkanut käyttää White Noisea, keskusteluluetteloon tulee ilmoitus **Auta meitä korjaamaan virheet nopeammin**. Napauta **Tarkista ja jaa** avataksesi näkymän **Auta parantamaan White Noisea**. Molemmat jakamiskytkimet ovat aluksi pois käytöstä.
 
-- **Jaa käyttötiedot**: toimintojen käyttö ja sovelluksen suorituskyky.
-- **Jaa diagnostiikkalokit**: viestinnän tekniset tiedot.
+- **Jaa käyttötiedot** kertoo, mitä ominaisuuksia käytetään ja kuinka nopeasti ne toimivat.
+- **Jaa diagnostiikkalokit** jakaa tietoja viestien lähetyksestä, vastaanotosta ja synkronoinnista. Ne auttavat korjaamaan toimitusvirheitä.
 
-Vahvistuspainiketta ei ole. Valinta tallentuu, kun suljet näkymän, ja jos suljet sen valitsematta mitään, molemmat tallentuvat pois päältä. Voit muuttaa tätä myöhemmin kohdassa **Asetukset** > **Yksityisyys ja suojaus** > **Diagnostiikka ja parannukset**; katso [Yksityisyys](/docs/using/privacy/android#diagnostics).
+Vahvistuspainiketta ei ole. Valinta tallentuu, kun suljet näkymän, ja jos suljet sen valitsematta mitään, molemmat tallentuvat pois päältä. Uudessa asennuksessa White Noise säilyttää paikallisia diagnostiikkalokeja enintään 24 tuntia lähettämättä niitä, kunnes vastaat, ja valinnan **Jaa diagnostiikkalokit** ottaminen käyttöön voi lähettää laitteella jo olevia kelvollisia lokeja (katso [Milloin White Noise kysyy ensimmäisen kerran](/docs/settings/android/diagnostics#when-white-noise-first-asks)). Voit muuttaa tätä myöhemmin kohdassa **Asetukset** > **Yksityisyys ja suojaus** > **Diagnostiikka ja parannukset**; katso [Yksityisyys](/docs/using/privacy/android#diagnostics).
 
 ## Palauta keskeneräinen käyttöönotto
 

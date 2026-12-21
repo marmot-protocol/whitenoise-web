@@ -103,6 +103,14 @@
         "title": "Yksityisyys- ja suojausasetukset",
         "description": "Sovellusvalitsimen yksityisyys, automaattinen lukitus, estäminen, median ja linkkien lataaminen, lukitustila ja sovelluksen tietojen tyhjentäminen iPhonella."
     },
+    "using/devices/android": {
+        "title": "Linkitetyt laitteet",
+        "description": "Linkitä toinen laite White Noise -tiliisi Androidissa, tarkista synkronoinnin tila ja poista laite."
+    },
+    "using/agents/android": {
+        "title": "Keskustele tekoälyagenttien kanssa",
+        "description": "Seuraa, ohjaa, hyväksy ja pysäytä tekoälyagentin työtä White Noise -keskustelussa Androidissa."
+    },
     "troubleshooting/access": {
         "title": "Tilin käyttö",
         "description": "Saa White Noise -henkilöllisyytesi takaisin käyttöön ja opi, mitä yksityinen avain voi palauttaa."

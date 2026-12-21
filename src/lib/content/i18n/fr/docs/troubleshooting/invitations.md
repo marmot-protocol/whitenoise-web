@@ -13,7 +13,7 @@ Votre clé publique peut être partagée sans risque. Gardez votre clé privée 
 3. Vérifiez les relais. Toutes les personnes d’une conversation ont besoin d’un moyen commun d’échanger des messages. Si l’un des deux utilise une liste de relais personnalisée, vérifiez que les deux appareils peuvent joindre au moins un relais commun.
 4. Vérifiez les listes d’invitations des deux personnes avant de démarrer une autre conversation. Si White Noise vous propose de réessayer, utilisez cette option. Sur Android, une invitation reçue affiche **Accepter** et **Refuser**, ou **Invitation en attente**. Si elle indique **Impossible de vérifier l’invitation**, touchez **Réessayer**. Recommencer peut créer une conversation en double.
 5. Pour un agent, ajoutez la clé publique de l’agent dans Nouveau message. Envoyez un court message de test depuis le compte que vous avez autorisé pendant la configuration. Si l’agent reste silencieux, vérifiez que le connecteur est en cours d’exécution et que votre compte figure dans sa liste d’expéditeurs autorisés.
-6. Dans les groupes de 150 membres ou plus, Android avertit que les invitations supplémentaires pourraient ne pas être distribuées de façon fiable. Vérifiez que le nouveau membre voit le groupe avant de vous y fier.
+6. Dans les groupes de 1 000 membres ou plus, Android prévient que les invitations supplémentaires risquent de ne pas être remises. Vérifiez que le nouveau membre voit la discussion avant de compter sur sa présence.
 7. Si vous avez été retiré d’un groupe, demandez à un administrateur de vous ajouter de nouveau. Vous ne pourrez pas lire les messages envoyés pendant votre absence.
 
 ## Résultat attendu

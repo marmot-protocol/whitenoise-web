@@ -2,11 +2,11 @@
     "checkedAt": "2026-12-21",
     "android": {
         "minimumOS": "Android 11",
-        "channel": "GitHub Releases; screenshots use the separate CI preview channel",
+        "channel": "GitHub Releases; device captures use the separate CI preview channel",
         "releaseSource": "045fd9be34aa05de3347a9337622c6a671a8a703",
-        "evidence": "source-reviewed against the release; illustrations from the same source and a preview build",
+        "evidence": "source-reviewed against 2026.12.18 build 31; illustrations from the 2026.11.17 source and a preview build",
         "behaviorQualification": "Full end-to-end release validation pending",
-        "currentSource": "045fd9be34aa05de3347a9337622c6a671a8a703",
+        "currentSource": "a9e483251263dc3d31e32530527958b93eb4e98f",
         "releaseVersion": "2026.11.17",
         "captureSource": "045fd9be34aa05de3347a9337622c6a671a8a703"
     },

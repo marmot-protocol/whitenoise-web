@@ -175,6 +175,14 @@
         "title": "Compatibilidad",
         "description": "Consulta los requisitos de cada plataforma y las versiones de referencia con las que se verificó."
     },
+    "using/devices/android": {
+        "title": "Dispositivos vinculados",
+        "description": "Vincula otro dispositivo a tu cuenta de White Noise en Android, comprueba el estado de sincronización y quita el dispositivo."
+    },
+    "using/agents/android": {
+        "title": "Chatea con agentes de IA",
+        "description": "Sigue, orienta, aprueba y detén el trabajo de un agente de IA en un chat de White Noise para Android."
+    },
     "settings/android/translation": {
         "title": "Traducir mensajes",
         "description": "Instala Offline Translator y elige los idiomas de traducción."

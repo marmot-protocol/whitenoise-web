@@ -6,7 +6,7 @@ Una buona segnalazione descrive cosa è successo, dove è successo e cosa ti asp
 
 ## Dove segnalare
 
-Su Android, apri **Impostazioni > Aiuto e supporto > Chatta con l'assistenza**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Entrambe aprono l'aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
+Su Android, apri **Impostazioni > Aiuto e supporto > Parla con il team di White Noise**, che compare mentre un profilo è attivo. Su iOS, apri **Impostazioni > Chatta con il supporto**. Entrambe aprono l'aiuto dentro White Noise. Per un bug riproducibile, scegli il progetto interessato:
 
 - [Issue di Android](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [Issue di iOS](https://github.com/marmot-protocol/whitenoise-ios/issues)

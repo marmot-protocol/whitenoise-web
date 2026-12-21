@@ -18,7 +18,7 @@ Wenn die Person neu bei White Noise ist, tippe auf **Freund einladen** und teile
 2. Tippe bei einer langen Nachricht auf **Nachrichtenfeld maximieren** oder ziehe das Nachrichtenfeld, um die Größe zu ändern, und tippe auf **Nachrichtenfeld minimieren**, um es wieder klein zu machen.
 3. Erwähne in Gruppen jemanden, indem du die Person in der Erwähnungsauswahl wählst, wo jeder Eintrag *Name* **erwähnen** lautet.
 
-Um etwas anderes als Text hinzuzufügen, tippe auf **Anhang hinzufügen**. Das Menü bietet **Kamera**, **Fotos und Videos**, **Dateien**, **Standort**, **Kontakt**, **Gerätekontakt** und **Umfrage erstellen**. Zu Medien siehe [Medien und Downloads](/docs/using/media/android). Standort- und Kontaktelemente teilen diese Angaben mit allen im Chat, prüfe sie daher vor dem Senden. **Standort** sendet den auf der Karte markierten Punkt einmalig als Kartenlink. Die Markierung beginnt an deinem aktuellen Standort, und du kannst sie vor dem Senden verschieben. Danach endet das Teilen.
+Um etwas anderes als Text hinzuzufügen, tippe auf **Anhang hinzufügen**. Das Menü bietet **Kamera**, **Fotos und Videos**, **Dateien**, **GIFs suchen**, **Sprachnachricht**, **Text diktieren**, **Standort**, **Kontakt**, **Gerätekontakt** und **Umfrage erstellen**. Zu Medien siehe [Medien und Downloads](/docs/using/media/android). Standort- und Kontaktelemente teilen diese Angaben mit allen im Chat, prüfe sie daher vor dem Senden. **Standort** sendet den auf der Karte markierten Punkt einmalig als Kartenlink. Die Markierung beginnt an deinem aktuellen Standort, und du kannst sie vor dem Senden verschieben. Danach endet das Teilen.
 
 **Text diktieren** wandelt deine Sprache in Text um, den du prüfen und dann mit **Einfügen** oder **Nachricht senden** übernehmen kannst. Nur der Text gelangt in den Chat, und der von dir gewählte Spracherkennungsdienst verarbeitet das Audio. Um Audio zu senden, halte stattdessen das Sprachsteuerelement gedrückt, wie unter Medien und Downloads beschrieben. Siehe [Text diktieren](/docs/settings/android/dictation) für die Einrichtung des Anbieters und die Diktieroptionen.
 
@@ -78,9 +78,9 @@ Beim ersten Übersetzen warnt White Noise, dass Offline Translator Nachrichtente
 2. Warte, während **Übersetzung auf dem Gerät…** angezeigt wird; die Übersetzung ersetzt dann den Originaltext.
 3. Tippe erneut auf **Übersetzen**, um zum Original zurückzukehren.
 
-Wenn Offline Translator fehlt, weist dich eine Meldung darauf hin, dass du es installieren musst. Nutze **Über Zapstore installieren** oder **Über GitHub installieren**. Zur Zielsprache, zu **Nachrichten automatisch übersetzen** und zu den Auswahlmöglichkeiten pro Chat **Globale Einstellung verwenden**, **An** und **Aus** siehe [Nachrichten übersetzen](/docs/settings/android/translation) im Leitfaden zu den Einstellungen.
+Wenn Offline Translator fehlt, weist dich eine Meldung darauf hin, dass du es installieren musst; öffne **Einstellungen > Sprache & Stimme > Übersetzen** und tippe auf **Offline Translator installieren**. Zur Zielsprache, zu **Nachrichten automatisch übersetzen** und zu den Auswahlmöglichkeiten pro Chat **Standard**, **Ein** und **Aus** unter **Chat-Einstellungen** siehe [Nachrichten übersetzen](/docs/settings/android/translation) im Leitfaden zu den Einstellungen.
 
-Um zu übersetzen, was du schreibst, füge dem Nachrichtenfeld die Schnellaktion **Übersetzen** hinzu. Eine Zeile **Wird gesendet** zeigt die Übersetzung, während sie vorbereitet wird, und der Platzhalter lautet „Hier erscheint die Übersetzung“. Es wird nichts gesendet, bis die Übersetzung bereit ist, und mit **Nachricht senden** wird die Übersetzung gesendet. Die Übersetzung ist ausgeschaltet, während du diktierst. Wenn die App die Sprache nicht erkennen kann, schreibe etwas mehr.
+Um zu übersetzen, was du schreibst, füge dem Nachrichtenfeld die Schnellaktion **Übersetzen** hinzu. Eine Zeile **Wird gesendet** zeigt die Übersetzung, während sie vorbereitet wird, und der Platzhalter lautet „Hier erscheint die Übersetzung“. Es wird nichts gesendet, bis die Übersetzung bereit ist, und mit **Nachricht senden** wird die Übersetzung gesendet. Wenn du bei aktiviertem **Übersetzen** diktierst, wird der diktierte Text übersetzt, sobald das Diktat endet. Wenn die App die Sprache nicht erkennen kann, schreibe etwas mehr.
 
 ## Eine Umfrage erstellen und abstimmen
 
@@ -92,7 +92,7 @@ Um zu übersetzen, was du schreibst, füge dem Nachrichtenfeld die Schnellaktion
 4. Wähle unter **Umfrage endet** die Option **Kein Enddatum**, eine Voreinstellung oder **Benutzerdefinierte Zeit**. Eine benutzerdefinierte Zeit kann zwischen 1 Sekunde und 30 Tagen liegen.
 5. Tippe auf **Umfrage veröffentlichen**.
 
-Tippe in der Umfrage auf eine Option, um deine Stimme sofort zu senden. In einer Umfrage mit **Einfachauswahl** ersetzt das Antippen einer anderen Option deine vorherige Wahl. In einer Umfrage mit **Mehrfachauswahl** wählt das Antippen einer Option diese aus oder ab, aber du kannst deine letzte verbleibende Wahl nicht entfernen. Tippe auf **Stimmen ansehen**, um zu sehen, wer welche Option gewählt hat. Eine geschlossene Umfrage nimmt keine Stimmen mehr an.
+Tippe auf eine Antwort in der Umfrage, um deine Stimme sofort abzugeben. Bei **Einfachauswahl** ersetzt eine andere Antwort deine bisherige Auswahl. Bei **Mehrfachauswahl** kannst du Antworten durch Antippen an- und abwählen. Mit **Stimme zurückziehen** hebst du bei beiden Umfragearten deine gesamte Auswahl auf. Tippe auf **Stimmen ansehen**, um zu sehen, wer welche Antwort gewählt hat. In einer geschlossenen Umfrage kann nicht mehr abgestimmt werden.
 
 ## Aktionen für eine Nachricht
 
@@ -115,7 +115,7 @@ Halte einige Schaltflächen und Zeilen gedrückt, etwa Schnellaktionen im Nachri
 
 ### Lange Nachrichten
 
-Lange Nachrichten zeigen **Mehr lesen**. Tippe darauf, um die ganze Nachricht im Chat anzuzeigen. Um sie wieder zu verkürzen, halte die Nachricht gedrückt und tippe auf **Weniger anzeigen**. In den Chatdetails legt der Schalter **Lange Nachrichten einklappen** („Zeigt eine Vorschau langer Nachrichten in diesem Chat.“) dieses Verhalten pro Chat fest. Er ist standardmäßig eingeschaltet.
+Lange Nachrichten zeigen **Mehr lesen**. Tippe darauf, um die ganze Nachricht im Chat anzuzeigen. Um sie wieder zu verkürzen, halte die Nachricht gedrückt und tippe auf **Weniger anzeigen**. In den Chatdetails legt **Chat-Einstellungen > Lange Nachrichten einklappen** („Zeigt eine Vorschau langer Nachrichten in diesem Chat.“) dieses Verhalten pro Chat fest; standardmäßig gelten die **Chat-Standards** deines Profils und die Geräteeinstellung (standardmäßig eingeschaltet).
 
 ### Nostr-Links
 
@@ -128,6 +128,8 @@ Wenn eine Karte **Ereignis nicht gefunden**, **Dieses Ereignis konnte nicht veri
 ### Auf eine Nachricht reagieren
 
 Halte eine Nachricht gedrückt und tippe dann auf eine Reaktion. Für andere tippe auf **Emoji-Auswahl öffnen** und nutze **Emoji suchen**. **Reaktionen konfigurieren** ändert deine Schnellreaktionen: Tippe auf ein Emoji, um es zu ersetzen, oder nutze **Reaktion hinzufügen**. Um zu sehen, wer reagiert hat, öffne **Reaktionen**, filtere mit **Alle** und tippe neben deiner eigenen Reaktion auf **Zum Entfernen tippen**.
+
+Wähle unter **Reaktionen konfigurieren** bei **Reaktion bei Doppeltippen** eine deiner Schnellreaktionen. Tippe zweimal auf den Text einer Nachricht von jemand anderem, um die Reaktion zu senden. Mit **Aus** deaktivierst du die Geste.
 
 ### Eine Nachricht bearbeiten
 
@@ -163,7 +165,7 @@ Die App durchsucht auch ältere Nachrichten und nicht nur die bereits geladenen.
 
 ### In allen Chats suchen
 
-Tippe in der Chatliste auf das Suchfeld (**Chats suchen**). Nutze **Filter**, um die Ergebnisse einzugrenzen, und **Alle löschen**, um sie zurückzusetzen. Die Filtergruppen sind **Unterhaltungen**, **Absender**, **Datum**, **Inhalt**, **Ordner** und **Chat-Typ** (**Direktchats** oder **Gruppen**).
+Tippe in der Chatliste auf das Suchfeld **Chats suchen**. Wenn du die Suche sprechen möchtest, tippe bei leerem Feld auf das Mikrofon. Schränke die Ergebnisse mit **Filter** ein und setze sie mit **Alle löschen** zurück. Die Filtergruppen heißen **Unterhaltungen**, **Absender**, **Datum**, **Inhalt**, **Ordner** und **Chat-Typ** (**Direktchats** oder **Gruppen**).
 
 - **Datum**: **Letzte 7 Tage**, **Letzte 30 Tage** oder **Benutzerdefinierter Zeitraum…**. Das Enddatum muss auf oder nach dem Startdatum liegen.
 - **Inhalt**: **Text**, **Weblinks**, **Bilder & Videos**, **Sprache & Audio**, **Dateien & Dokumente** oder **Jeder Anhang**.

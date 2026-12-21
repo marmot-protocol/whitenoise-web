@@ -18,7 +18,7 @@ Si la personne n’utilise pas encore White Noise, touchez **Inviter un ami** et
 2. Pour un long message, touchez **Agrandir le champ de message** ou faites glisser la zone de saisie pour la redimensionner, et touchez **Réduire le champ de message** pour la rétrécir de nouveau.
 3. Dans les groupes, mentionnez quelqu’un en le choisissant dans le sélecteur de mentions, où chaque entrée indique **Mentionner** *nom*.
 
-Pour ajouter autre chose que du texte, touchez **Ajouter une pièce jointe**. Le menu propose **Appareil photo**, **Photos et vidéos**, **Fichiers**, **Localisation**, **Contact**, **Contact de l’appareil** et **Créer un sondage**. Pour les médias, voir [Médias et téléchargements](/docs/using/media/android). Les éléments de localisation et de contact partagent ces informations avec tout le monde dans la discussion ; vérifiez-les donc avant d’envoyer. **Localisation** envoie une seule fois l’emplacement épinglé sur la carte, sous forme de lien cartographique. Le repère part de votre position actuelle, et vous pouvez le déplacer avant l’envoi. Le partage s’arrête ensuite.
+Pour ajouter autre chose que du texte, touchez **Ajouter une pièce jointe**. Le menu propose **Appareil photo**, **Photos et vidéos**, **Fichiers**, **Rechercher des GIF**, **Note vocale**, **Dicter du texte**, **Localisation**, **Contact**, **Contact de l’appareil** et **Créer un sondage**. Pour les médias, voir [Médias et téléchargements](/docs/using/media/android). Les éléments de localisation et de contact partagent ces informations avec tout le monde dans la discussion ; vérifiez-les donc avant d’envoyer. **Localisation** envoie une seule fois l’emplacement épinglé sur la carte, sous forme de lien cartographique. Le repère part de votre position actuelle, et vous pouvez le déplacer avant l’envoi. Le partage s’arrête ensuite.
 
 **Dicter du texte** transforme votre voix en texte que vous pouvez relire puis **Coller** ou **Envoyer**. Seul le texte arrive dans la discussion, et le service vocal que vous choisissez traite l’audio. Pour envoyer de l’audio, maintenez plutôt la commande vocale, comme décrit dans Médias et téléchargements. Voir [Dicter du texte](/docs/settings/android/dictation) pour la configuration du fournisseur et les options de dictée.
 
@@ -78,9 +78,9 @@ La première fois que vous traduisez, White Noise vous avertit qu’Offline Tran
 2. Patientez pendant que **Traduction sur l’appareil…** s’affiche ; la traduction remplace ensuite le texte d’origine.
 3. Touchez de nouveau **Traduire** pour revenir à l’original.
 
-Si Offline Translator est absent, le message indique de l’installer. Utilisez **Installer depuis Zapstore** ou **Installer depuis GitHub**. Pour la langue cible, **Traduire automatiquement les messages** et les choix par discussion **Utiliser le réglage global**, **Activé** et **Désactivé**, voir [Traduire les messages](/docs/settings/android/translation) dans le guide des paramètres.
+Si Offline Translator est absent, le message indique de l’installer ; ouvrez **Paramètres > Voix et langue > Traduire** et touchez **Installer Offline Translator**. Pour la langue cible, **Traduire automatiquement les messages** et les choix par discussion **Par défaut**, **Activé** et **Désactivé** sous **Paramètres de la discussion**, voir [Traduire les messages](/docs/settings/android/translation) dans le guide des paramètres.
 
-Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone de saisie. Une ligne **Sera envoyé** montre la traduction au fur et à mesure de sa préparation, et l’indication de champ affiche « La traduction s'affiche ici ». Rien n’est envoyé tant que la traduction n’est pas prête, et **Envoyer** envoie la traduction. La traduction est désactivée pendant la dictée. Si l’application ne détecte pas la langue, écrivez un peu plus.
+Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone de saisie. Une ligne **Sera envoyé** montre la traduction au fur et à mesure de sa préparation, et l’indication de champ affiche « La traduction s'affiche ici ». Rien n’est envoyé tant que la traduction n’est pas prête, et **Envoyer** envoie la traduction. Si vous dictez pendant que **Traduire** est activé, le texte dicté est traduit à la fin de la dictée. Si l’application ne détecte pas la langue, écrivez un peu plus.
 
 ## Créer un sondage et y voter
 
@@ -92,7 +92,7 @@ Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone
 4. Sous **Fin du sondage**, choisissez **Sans limite**, un préréglage ou **Durée personnalisée**. Une durée personnalisée peut aller de 1 seconde à 30 jours.
 5. Touchez **Publier le sondage**.
 
-Touchez une option du sondage pour envoyer votre vote immédiatement. Dans un sondage à **Choix unique**, toucher une autre option remplace votre choix précédent. Dans un sondage à **Choix multiples**, toucher une option la sélectionne ou la désélectionne, mais vous ne pouvez pas retirer votre dernier choix restant. Touchez **Voir les votes** pour voir qui a choisi chaque option. Un sondage clos n’accepte plus de votes.
+Touchez une option du sondage pour voter immédiatement. Dans un sondage à **Choix unique**, toucher une autre option remplace votre choix précédent. Dans un sondage à **Choix multiples**, touchez les options pour les sélectionner ou les désélectionner. Pour effacer tous vos choix dans l’un ou l’autre type de sondage, touchez **Retirer mon vote**. Touchez **Voir les votes** pour voir qui a choisi chaque option. Un sondage clos n’accepte plus de votes.
 
 ## Agir sur un message
 
@@ -115,7 +115,7 @@ Maintenez appuyés certains boutons et lignes, comme les raccourcis de la zone d
 
 ### Longs messages
 
-Les longs messages affichent **Lire plus**. Touchez-le pour afficher le message entier dans la discussion. Pour n’en afficher de nouveau qu’un aperçu, maintenez appuyé le message et touchez **Afficher moins**. Dans les détails de la discussion, l’interrupteur **Réduire les longs messages** (« Afficher un aperçu des longs messages dans cette discussion. ») contrôle cela pour chaque discussion. Il est activé par défaut.
+Les longs messages affichent **Lire plus**. Touchez-le pour afficher le message entier dans la discussion. Pour n’en afficher de nouveau qu’un aperçu, maintenez appuyé le message et touchez **Afficher moins**. Dans les détails de la discussion, **Paramètres de la discussion > Réduire les longs messages** (« Afficher un aperçu des longs messages dans cette discussion. ») contrôle cela pour chaque discussion, en suivant par défaut **Valeurs par défaut des discussions** de votre profil et le réglage de l’appareil (activé par défaut).
 
 ### Liens Nostr
 
@@ -128,6 +128,8 @@ Si une carte affiche **Événement introuvable**, **Impossible de vérifier cet 
 ### Réagir à un message
 
 Maintenez appuyé un message, puis touchez une réaction. Pour d’autres, touchez **Ouvrir le sélecteur d’émojis** et utilisez **Rechercher des émojis**. **Configurer les réactions** modifie vos réactions rapides : touchez un emoji pour le remplacer, ou utilisez **Ajouter une réaction**. Pour voir qui a réagi, ouvrez **Réactions**, filtrez avec **Tous**, et touchez **Toucher pour retirer** à côté de votre propre réaction.
+
+Sous **Configurer les réactions**, choisissez une de vos réactions rapides dans **Réaction au double appui**. Touchez deux fois le texte du message de quelqu’un d’autre pour envoyer la réaction. Choisissez **Désactivé** pour désactiver ce raccourci.
 
 ### Modifier un message
 
@@ -163,7 +165,7 @@ L’application recherche aussi dans les anciens messages, pas seulement dans ce
 
 ### Rechercher dans toutes les discussions
 
-Dans la liste des discussions, touchez le champ de recherche (**Rechercher des discussions**). Utilisez **Filtres** pour affiner les résultats, et **Tout effacer** pour les réinitialiser. Les groupes de filtres sont **Discussions**, **Expéditeurs**, **Période**, **Contenu**, **Dossiers** et **Type de discussion** (**Discussions directes** ou **Groupes**).
+Dans la liste des discussions, touchez le champ **Rechercher des chats**. Pour dicter votre recherche, touchez le microphone lorsque le champ est vide. Affinez les résultats avec **Filtres** et réinitialisez-les avec **Tout effacer**. Les groupes de filtres sont **Discussions**, **Expéditeurs**, **Période**, **Contenu**, **Dossiers** et **Type de discussion** (**Discussions directes** ou **Groupes**).
 
 - **Période** : **7 derniers jours**, **30 derniers jours** ou **Plage personnalisée…**. La date de fin doit être égale ou postérieure à la date de début.
 - **Contenu** : **Texte**, **Liens**, **Images et vidéo**, **Voix et audio**, **Fichiers et documents** ou **Toute pièce jointe**.

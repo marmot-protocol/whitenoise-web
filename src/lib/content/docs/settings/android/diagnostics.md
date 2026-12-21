@@ -4,10 +4,19 @@ White Noise for Android has two optional sharing switches, and both apply to eve
 
 ## Open the controls
 
-1. Open **Settings > Privacy & Security**.
-2. Tap **Diagnostics & Improvements**. The row value shows On, Usage, Logs or Off. The screen opens with **Share usage and telemetry** and **Share group diagnostic logs**, then **Audit log delivery** and **Stored Diagnostic Logs**.
+1. Open **Settings > Privacy & security**.
+2. Tap **Diagnostics & improvements**. The row value shows On, Usage, Logs or Off. The screen opens with **Share usage and telemetry** and **Share group diagnostic logs**, then **Audit log delivery** and **Stored diagnostic logs**.
 
-If the screen shows **Couldn't load or save settings**, tap **Retry**. If it shows **Usage sharing now includes feature activity. Review and choose again.**, review the disclosure and choose again.
+If the screen shows **Couldn’t load or save settings.**, tap **Retry**. If it shows **Usage sharing now includes feature activity. Review and choose again.**, review the disclosure and choose again.
+
+## When White Noise first asks
+
+On a new install, White Noise records diagnostic logs on this device only, with uploads off. Once you have a conversation, or after about 5 minutes of use, the chat list shows **Help us fix bugs faster**.
+
+- **Review & share** opens **Help improve White Noise** with **Share usage** and **Share diagnostic logs**. **Details** under each one lists what it shares. Turning on **Share diagnostic logs** can also upload eligible logs already on the device. Each switch takes effect without a further confirmation popup.
+- **No thanks** leaves both off and deletes the logs kept since setup.
+
+Closing the sheet without sharing, or leaving the question unanswered for 24 hours, also stops recording and deletes those logs. Usage data is not collected before you turn on usage sharing.
 
 ## Share usage and telemetry
 
@@ -37,7 +46,7 @@ White Noise servers delete group diagnostic logs after 30 days, telemetry after 
 | Not configured, Unavailable in this build | Sharing is disabled in this build. |
 | Configuration rejected | The configuration was refused. |
 | Not loaded | The status hasn't loaded yet. |
-| Couldn't load or save settings | Tap **Retry**. |
+| Couldn’t load or save settings. | Tap **Retry**. |
 
 ## Audit log delivery
 
@@ -54,11 +63,11 @@ White Noise servers delete group diagnostic logs after 30 days, telemetry after 
 
 ## Export stored logs
 
-To export only some files, tap **Choose Audit Files**, select the files and tap **Export**. If there is nothing to export, the app says **No diagnostic logs to export**.
+To export only some files, tap **Choose audit files**, select the files and tap **Export**. If there is nothing to export, the app says **No diagnostic logs to export**.
 
 To export everything:
 
-1. Under **Stored Diagnostic Logs**, tap **Export Diagnostic Logs**.
+1. Under **Stored diagnostic logs**, tap **Export diagnostic logs**.
 2. Read the warning that logs contain technical identifiers and activity details, then tap **Continue**.
 3. Choose **Save to device** or **Share**.
 
@@ -66,17 +75,17 @@ The logs are packed into one .zip file. Share it only with someone you trust. If
 
 ## Clear stored logs
 
-1. Tap **Clear Diagnostic Logs**.
-2. Confirm with **Clear Logs**.
+1. Tap **Clear diagnostic logs**.
+2. Confirm with **Clear logs**.
 
 The dialog **Clear diagnostic logs?** warns that this permanently deletes the diagnostic logs for every profile from this device. Your sharing settings stay as they are, and copies already uploaded remain on the servers.
 
 ## Developer diagnostics
 
-Turn on **Developer mode** in **Settings > Help & support > Developer Tools**, then open **Diagnostics**. Its **Actions** menu has **Health & Performance** (Relay Health, Runtime and Performance logs), **Send to self** and **Clear**, and the screen lists Events. **Send to self** runs a delivery test. It creates a temporary group, sends a test message there and archives it.
+Turn on **Developer mode** in **Settings > Help & support > Developer tools**, then open **Diagnostics**. Its **Actions** menu has **Health & performance** (Relay health, Runtime and Performance logs), **Send to self** and **Clear**, and the screen lists Events. **Send to self** runs a delivery test. It creates a temporary group, sends a test message there and archives it.
 
 **Performance logs** collect privacy-safe timing events on this device for a limited time, stopping after 30 minutes or when White Noise restarts. **Copy performance logs** copies the events from the current or most recent session, and that session is also included in your next export of stored logs.
 
 ## Report a problem
 
-**Settings > Help & support > Help > Report a bug** opens a review screen that says nothing is attached, then opens an empty public GitHub form. Everything you add there becomes public, so if you attach logs, export them first and remove anything you want to keep private. You can also use **Chat with support**. See [Report a problem](/docs/troubleshooting/report-problem).
+**Settings > Help & support > Help > Report a bug** opens a review screen that says nothing is attached, then opens an empty public GitHub form. Everything you add there becomes public, so if you attach logs, export them first and remove anything you want to keep private. You can also tap **Talk to the White Noise team** in **Help & support**, then **Start chat** on **White Noise support**. The row appears only while a profile is active, and that profile needs a published receiving relay first. See [Report a problem](/docs/troubleshooting/report-problem).

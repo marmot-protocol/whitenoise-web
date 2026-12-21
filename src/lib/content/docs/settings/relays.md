@@ -15,13 +15,13 @@ The Android and iOS relay controls below require wss:// URLs. For Linux relay co
 
 <figure><a href="/docs/android/relays.svg"><img src="/docs/android/relays.svg" alt="Relays screen with published Where I post and Where I receive lists outlined, five profile relays and Add relay." loading="lazy" width="1080" height="2160" /></a><figcaption class="type-small">Relay lists shows whether Where I post and Where I receive are published. Profile relays lists each relay this profile uses. Select the image to enlarge.</figcaption></figure>
 
-Open **Settings > Account > Relays**. **Relay lists** shows whether your lists are published, and **Profile relays** lists each relay this profile uses. Tap a relay to open **Relay**, which shows its address and its **Use For** roles.
+Open **Settings > Account > Relays**. **Relay lists** shows whether your lists are published, and **Profile relays** lists each relay this profile uses. Tap a relay to open **Relay**, which shows its address and its **Use for** roles.
 
 ### Add a relay
 
 1. Tap **Add relay**.
 2. Enter a unique URL that starts with wss://.
-3. Under **Use For**, choose at least one role, then save.
+3. Under **Use for**, choose at least one role, then save.
 
 ### Remove a relay
 
@@ -29,19 +29,25 @@ Open the relay and tap **Remove relay**, then confirm. This profile stops using 
 
 ### Relay lists
 
-The status shows Published, Missing or Status unavailable. **Refresh status** checks the status again. **Publish missing lists** publishes the missing lists so people can find where to reach you. If publishing fails, your relay settings are kept.
+The status shows Published, Missing or Status unavailable. **Refresh published lists** checks the status again. **Publish missing lists** publishes the missing lists so people can find where to reach you. If publishing fails, your relay settings are kept.
 
 A relay marked **Needs attention** was imported with an address that is not a secure wss:// address, or that cannot be used. Its role assignments were kept during import. Add a secure replacement or remove the imported relay.
 
 An imported .onion relay is marked **Needs Tor**. White Noise does not connect through Tor, so it skips that relay. Editing the lists here republishes them without it.
 
+### Invitation delivery
+
+**Invitation delivery** checks the relays in your **Where I receive** list. **Check inbox relays** asks each one for your invitations, the way someone sending you one would, and changes nothing. Each relay then shows **Inbox verified**, **Inbox not verified** or **Refused your inbox**.
+
+A warning appears when invitations may not reach you, for example **Only one inbox relay** or **Some inbox relays refused your inbox**. **Add backup inbox relay**, **Add an inbox relay** and **Remove from inbox list** change your inbox list to fix it, and nothing is published until you confirm. If a relay you remove from the inbox list is also in **Where I post**, it stays there.
+
 ### Restore defaults
 
-> **Warning:** **Restore Default Relays** replaces this profile's relay list and role assignments with the defaults, and your custom relays are removed.
+> **Warning:** **Restore default relays** replaces this profile's relay list and role assignments with the defaults, and your custom relays are removed.
 
 ### Support chat
 
-**Chat with support** (under **Settings > Help & support**) needs a published receiving relay on the profile. If the support screen says **Profile relays need attention**, tap **Open Relays**.
+**Talk to the White Noise team** (under **Settings > Help & support**) needs a published receiving relay on the profile. If the support screen says **Profile relays need attention**, tap **Open relays**.
 
 ## iOS
 

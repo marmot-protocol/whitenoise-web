@@ -29,11 +29,17 @@ Abre el relé y toca **Eliminar relé**, y luego confirma. Este perfil deja de u
 
 ### Listas de relés
 
-El estado muestra Publicada, Falta o Estado no disponible. **Actualizar estado** vuelve a comprobar el estado. **Publicar listas faltantes** publica las listas que faltan para que las personas puedan encontrar dónde localizarte. Si falla la publicación, se conservan tus ajustes de relés.
+El estado indica Publicado, Falta o Estado no disponible. **Actualizar listas publicadas** vuelve a comprobar el estado. **Publicar listas faltantes** publica las listas que faltan para que puedan encontrar dónde contactarte. Si la publicación falla, se conserva la configuración de los relés.
 
 Un relé marcado como **Necesita atención** se importó con una dirección que no es una dirección wss:// segura o que no se puede usar. Sus asignaciones de funciones se conservaron durante la importación. Añade un reemplazo seguro o quita el relé importado.
 
 Un relé .onion importado se marca como **Necesita Tor**. White Noise no se conecta a través de Tor, así que omite ese relé. Al editar aquí las listas, se vuelven a publicar sin él.
+
+### Entrega de invitaciones
+
+**Entrega de invitaciones** comprueba los relés en tu lista **Dónde recibo**. **Comprobar relés de entrada** solicita las invitaciones a cada relé, tal como haría alguien que te enviara una, sin cambiar nada. Entonces cada relé indica **Bandeja verificada**, **Bandeja sin verificar** o **Rechazó tu bandeja**.
+
+Si las invitaciones podrían no llegarte, aparece una advertencia, como **Solo un relé de entrada** o **Algunos relés de entrada rechazaron tu bandeja**. **Añadir relé de entrada de respaldo**, **Añadir un relé de entrada** y **Quitar de la lista de entrada** permiten modificar tu lista de relés de entrada para corregirlo. No se publica nada hasta que confirmes. Si el relé que quitas de la lista de entrada también está en **Dónde publico**, se mantiene allí.
 
 ### Restaurar los valores predeterminados
 
@@ -41,7 +47,7 @@ Un relé .onion importado se marca como **Necesita Tor**. White Noise no se cone
 
 ### Chat de soporte
 
-**Chatear con soporte** (en **Configuración > Ayuda y soporte**) necesita un relé de recepción publicado en el perfil. Si la pantalla de soporte dice **Los relés del perfil requieren atención**, toca **Abrir relés**.
+**Habla con el equipo de White Noise**, en **Configuración** > **Ayuda y soporte**, requiere que el perfil tenga publicado un relé de recepción. Si la pantalla de soporte muestra **Los relés del perfil requieren atención**, toca **Abrir relés**.
 
 ## iOS
 

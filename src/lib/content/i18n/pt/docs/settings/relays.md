@@ -29,11 +29,17 @@ Abra o relay e toque em **Remover Relay?**, depois confirme. Este perfil deixa d
 
 ### Listas de relays
 
-O status mostra Publicado, Ausente ou Status indisponível. **Atualizar status** verifica o status novamente. **Publicar listas ausentes** publica as listas que faltam para que as pessoas encontrem onde alcançar você. Se a publicação falhar, suas configurações de relays são mantidas.
+O status mostra Publicado, Ausente ou Status indisponível. **Atualizar listas publicadas** verifica o status novamente. **Publicar listas ausentes** publica as listas pendentes para que as pessoas saibam onde falar com você. Se a publicação falhar, as configurações de relays são mantidas.
 
 Um relay marcado como **Precisa de atenção** foi importado com um endereço que não é um endereço wss:// seguro ou que não pode ser usado. As funções atribuídas a ele foram mantidas na importação. Adicione um substituto seguro ou remova o relay importado.
 
 Um relay .onion importado é marcado como **Precisa do Tor**. O White Noise não se conecta pelo Tor, então ignora esse relay. Ao editar as listas aqui, o White Noise as republica sem esse relay.
+
+### Entrega de convites
+
+**Entrega de convites** verifica os relays da sua lista **Onde recebo**. **Verificar relays de entrada** pede a cada relay seus convites, assim como faria quem estivesse enviando um, sem fazer alterações. Cada relay então mostra **Caixa de entrada verificada**, **Caixa de entrada não verificada** ou **Recusou sua caixa de entrada**.
+
+Se houver risco de os convites não chegarem, aparece um aviso como **Só um relay de entrada** ou **Alguns relays de entrada recusaram sua caixa**. **Adicionar relay de entrada reserva**, **Adicionar um relay de entrada** e **Remover da lista de entrada** mudam sua lista de relays de recebimento para corrigir o problema. Nada é publicado até você confirmar. Se um relay removido da lista de recebimento também estiver em **Onde publico**, ele continua lá.
 
 ### Restaurar os padrões
 
@@ -41,7 +47,7 @@ Um relay .onion importado é marcado como **Precisa do Tor**. O White Noise não
 
 ### Chat de suporte
 
-**Conversar com o suporte** (em **Configurações > Ajuda e suporte**) exige um relay de recebimento publicado no perfil. Se a tela de suporte mostrar **Os relés do perfil precisam de atenção**, toque em **Abrir relés**.
+**Fale com a equipe do White Noise**, em **Configurações** > **Ajuda e suporte**, exige um relay de recebimento publicado no perfil. Se a tela de suporte mostrar **Os relés do perfil precisam de atenção**, toque em **Abrir relés**.
 
 ## iOS
 

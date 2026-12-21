@@ -18,6 +18,8 @@ Erwartetes Ergebnis: **Gruppe wird erstellt…** erscheint, danach **Chat erstel
 
 Öffne die Unterhaltung und tippe auf die Kopfzeile. Die Gruppendetails zeigen **Gruppe · N Mitglieder** und Schnellaktionen für **Stummschalten** (nach dem Stummschalten **Stummschaltung aufheben**), **Selbstlöschend** und **Suchen**. Admins sehen außerdem Verwaltungsoptionen.
 
+In den Gruppendetails steht außerdem **Quantensichere Verschlüsselung**, wenn der Chat diese verwendet. **Aktualisierung auf quantensicher…** bedeutet, dass White Noise auf den aktualisierten Chat wartet.
+
 Tippe auf **Gruppen-Relays**, um die Relays anzuzeigen und zu kopieren, die für diesen Chat eingerichtet sind. Die Liste zeigt nicht, ob die einzelnen Relays gerade verbunden sind. Nur Admins können diese Relays ändern, und das Bearbeiten ist in White Noise noch nicht möglich.
 
 <figure><a href="/docs/android/group-actions.svg"><img src="/docs/android/group-actions.svg" alt="Schnellaktionen der Gruppe zum Stummschalten, für verschwindende Nachrichten und zur Suche." loading="lazy" width="360" height="100" /></a><figcaption class="type-small">Stummschalten, Selbstlöschend und Suchen öffnen Einstellungen für diese Unterhaltung. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
@@ -41,7 +43,7 @@ Wenn ein Bild nicht hochgeladen werden kann, versuche es mit einem PNG oder JPEG
 
 > Entfernte Mitglieder verlieren den Zugriff auf den Chat und werden nicht benachrichtigt. Durch das Entfernen können Nachrichten, die sie bereits erhalten haben, nicht gelöscht werden.
 
-- **Hinzufügen:** Tippe auf **Mitglieder hinzufügen** und wähle Personen aus. Ein Prüfbildschirm zeigt die Gruppe, zu der du hinzufügst, die ausgewählten Personen und das Konto, mit dem du handelst. Tippe auf **Mitglied hinzufügen** oder **Mitglieder hinzufügen**, um die Einladungen zu senden, oder auf **Abbrechen**. In Gruppen ab 150 Mitgliedern werden weitere Einladungen möglicherweise nicht zuverlässig zugestellt; du kannst trotzdem fortfahren.
+- **Hinzufügen:** Tippe auf **Mitglieder hinzufügen** und wähle Personen aus. Eine Übersicht zeigt die Gruppe, die ausgewählten Personen und das Konto, mit dem du handelst. Tippe auf **Mitglied hinzufügen** oder **Mitglieder hinzufügen**, um die Einladungen zu senden, oder auf **Abbrechen**. Bei Gruppen mit mindestens 1.000 Mitgliedern warnt White Noise, dass weitere Einladungen möglicherweise nicht zuverlässig zugestellt werden. Du kannst dennoch fortfahren.
 - **Entfernen:** Wähle bei einem Mitglied **Aus Gruppe entfernen** und bestätige.
 - **Admin machen oder Adminrechte entziehen:** Wähle bei einem Mitglied **Adminrechte gewähren** oder **Adminrechte entziehen**.
 - **Administration übertragen:** Tippe auf **Verwaltung übertragen** und wähle ein Mitglied. Du trittst sofort zurück.

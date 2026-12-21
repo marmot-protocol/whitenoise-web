@@ -13,7 +13,7 @@ Julkinen avaimesi on turvallista jakaa. Pidä yksityinen avaimesi salassa, myös
 3. Tarkista releet. Kaikilla keskustelun osapuolilla on oltava yhteinen tapa vaihtaa viestejä. Jos jommallakummalla on mukautettu relelista, varmista, että molemmat tavoittavat vähintään yhden yhteisen releen.
 4. Tarkista molempien kutsulistat, ennen kuin aloitat uuden keskustelun. Käytä uudelleenyritystoimintoa, jos White Noise tarjoaa sellaisen. Androidissa saamasi kutsun kohdalla näkyvät **Hyväksy** ja **Hylkää** tai **Kutsu odottaa**. Jos siinä lukee **Kutsua ei voitu tarkistaa**, napauta **Yritä uudelleen**. Uuden keskustelun aloittaminen voi luoda kaksoiskappaleen.
 5. Agentin kohdalla lisää agentin julkinen avain kohdassa Uusi viesti. Lähetä lyhyt testiviesti tililtä, jonka valtuutit käyttöönoton aikana. Jos agentti pysyy hiljaa, varmista, että liitin on käynnissä ja että tilisi on sen sallittujen lähettäjien listalla.
-6. Vähintään 150 jäsenen ryhmissä Android varoittaa, että lisäkutsuja ei ehkä toimiteta luotettavasti. Tarkista, että uusi jäsen näkee ryhmän, ennen kuin jatkat ryhmässä keskustelua.
+6. Kun ryhmässä on vähintään 1 000 jäsentä, Android varoittaa, etteivät uudet kutsut välttämättä mene luotettavasti perille. Varmista, että uusi jäsen näkee ryhmän, ennen kuin luotat kutsun menneen perille.
 7. Jos sinut poistettiin ryhmästä, pyydä ylläpitäjää lisäämään sinut uudelleen. Poissaolosi aikana lähetetyt viestit jäävät ulottumattomiisi.
 
 ## Odotettu tulos

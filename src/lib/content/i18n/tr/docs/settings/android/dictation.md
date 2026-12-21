@@ -8,13 +8,14 @@ Dikteyi kullanmak için önce bir konuşma hizmeti yükleyin.
 2. Yükledikten sonra açın ve kurulum adımlarını izleyin. Gerekirse bir konuşma modeli de indirin.
 3. Ardından White Noise'a dönün, **Ayarlar > Ses ve dil > Dikte** yolunu açın ve **Konuşma hizmeti** altından bir hizmet seçin.
 
-Hangi hizmetlerin göründüğü, cihazınızda nelerin yüklü olduğuna bağlıdır. Hiçbiri bulunamazsa uygulama bir tane yüklemenizi, etkinleştirmenizi ve kurulumunu bitirmenizi ister. Klavyenizin kendi sesle yazma özelliği de olabilir.
+Görünen hizmetler cihazınızda yüklü olanlara bağlıdır. Uygulama bir hizmet bulamazsa bir hizmet yükleyip etkinleştirmenizi ve kurulumunu tamamlamanızı ister. Offline Speech to Text yüklü olup henüz hazır değilse uygulama **Kurulumu tamamlamak için Offline Speech to Text’i bir kez açın, sonra tekrar deneyin.** mesajını gösterir. Klavyenizin kendi denetimleri arasında sesle yazma seçeneği bulunabilir.
 
 ## Mesaj dikte etme
 
 Offline Speech to Text ile ses bu cihazda işlenir. Cihazınızın konuşma hizmeti sesi sağlayıcısına gönderebilir; bu yüzden özel metin dikte etmeden önce hangi hizmeti kullandığınızı kontrol edin.
 
-Bir sohbette **Metni dikte et**'e dokunun. Konuşmanızı, gözden geçirip ardından **Yapıştır** veya **Gönder** yapabileceğiniz metne dönüştürür; yani hiçbir zaman bir kayıt göndermez. Ses göndermek için bunun yerine, [Sesli mesajlar](/docs/using/media/android#voice-messages) bölümünde açıklandığı gibi ses denetimini basılı tutun.
+Bir sohbette mesaj alanındaki **Metni dikte et** düğmesine dokunun. Araç çubuğunda yoksa **Ek ekle** menüsünde bulabilirsiniz. Uygulama konuşmanızı inceleyip **Yapıştır** veya **Mesaj gönder** seçeneğini
+ kullanabileceğiniz bir metne dönüştürür. Ses kaydı gönderilmez. Önceki konuşmanız hâlâ metne dönüştürülürken **Sonraki bölümü dikte et** seçeneğine dokunursanız kayıt hemen yeniden başlar ve önceki metin başa eklenir. Ses göndermek için [Sesli mesajlar](/docs/using/media/android#voice-messages) bölümünde açıklandığı gibi ses düğmesini basılı tutun.
 
 ## Dikte denetimleri
 
@@ -27,7 +28,7 @@ Bir sohbette **Metni dikte et**'e dokunun. Konuşmanızı, gözden geçirip ard�
 | Diğer sesleri duraklat | Siz dikte ederken müziği ve podcast'leri duraklatır ve sonra devam ettirir. White Noise’ta sesli okuma ve sesli mesajların oynatılması her zaman duraklatılır. |
 | Dikteyi bitir | **Yapıştır veya Gönder’i seçtiğimde** ya da listeden seçtiğiniz saniye sayısı kadar sessizlikten sonra. |
 | Bittiğinde | Dikte sessizlikle bittiğinde uygulanır. **Taslağa yapıştır**, metni önce gözden geçirmenize veya düzenlemenize izin verir. **Mesaj gönder**, yalnızca sohbet ve taslak değişmemişse gönderir. |
-| Android Ayarlarını Aç | Cihazınızın ses girişi ayarlarını açar; konuşma hizmetlerini ve klavye sesli yazmasını burada yönetirsiniz. Açılamazsa uygulama bunu söyler. |
+| Android ayarlarını aç | Cihazınızın ses girişi ayarlarını açar; konuşma hizmetlerini ve klavye sesli yazmasını burada yönetirsiniz. Açılamazsa uygulama bunu söyler. |
 
 Bu ayarlar yalnızca bu cihaz için geçerlidir. Gönderme engellenirse tanınan metin taslağa geri döner; bu yüzden yeniden göndermeden önce gözden geçirin.
 

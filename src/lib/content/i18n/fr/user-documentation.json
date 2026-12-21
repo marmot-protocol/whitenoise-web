@@ -230,5 +230,13 @@
     "using/privacy/linux": {
         "title": "Contrôles de confidentialité",
         "description": "Utilisez le verrouillage du coffre Linux, les contrôles des liens et des cartes, les aperçus de notifications, le blocage de contacts et les réglages de proxy sans supposer un chiffrement de dossier complet."
+    },
+    "using/devices/android": {
+        "title": "Appareils associés",
+        "description": "Associez un autre appareil à votre compte White Noise sur Android, vérifiez l’état de sa synchronisation et supprimez-le."
+    },
+    "using/agents/android": {
+        "title": "Discuter avec des agents IA",
+        "description": "Suivez, orientez, approuvez et arrêtez le travail d’un agent IA dans une discussion White Noise sur Android."
     }
 }

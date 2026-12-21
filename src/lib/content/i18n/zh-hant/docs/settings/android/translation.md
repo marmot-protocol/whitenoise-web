@@ -6,53 +6,56 @@
 
 ## 設定 Offline Translator
 
-目前審查過的 White Noise Android 版本，只能搭配由原開發者簽署的 Offline Translator 使用，版本為 0.8.3、0.8.4 和 0.8.5。White Noise 不會自動接受較新的版本。每個新版本都必須先檢查相容性，White Noise 才會支援。
+White Noise 只支援由原開發者簽署的 Offline Translator 0.8.3 或更新版本。它會拒絕由其他人簽署的版本，也不會將文字傳給該版本。
 
-1. 從發布者的 GitHub 版本安裝 [Offline Translator 0.8.5](https://github.com/DavidVentura/offline-translator/releases/tag/v0.8.5)。如果尚未安裝，當 Zapstore 提供受支援的版本時，**設定 > 語音與語言 > 翻譯** 會顯示 **從 Zapstore 安裝**，否則顯示 **從 GitHub 安裝**。目前 Zapstore 上列出的是較舊的版本，所以應用程式會開啟 GitHub。
+1. 開啟**設定 > 語音與語言 > 翻譯**，然後點一下**安裝 Offline Translator**。大多數手機會在 Zapstore 中開啟 Offline Translator，或在瀏覽器中開啟它的 Zapstore 頁面。其他裝置會開啟發布者的 GitHub 發布頁面 [Offline Translator 0.8.7](https://github.com/DavidVentura/offline-translator/releases/tag/v0.8.7)。
 2. 開啟 Offline Translator 並安裝你需要的語言包。請為你要翻譯的來源語言和目標語言各安裝一個語言包。
 3. 回到 White Noise。長按一則文字訊息，然後點按 **翻譯**。
 
-第一次翻譯時，應用程式會顯示隱私聲明。點按 **接受** 繼續。引擎會偵測訊息的語言，並翻譯成該聊天的目標語言。如果聊天沒有可用的目標語言，就會使用你裝置的語言。超過 16,384 個字元的訊息無法翻譯。
+首次翻譯時，應用程式會顯示隱私權通知。點一下**接受**以繼續。引擎會偵測訊息的語言，並翻譯成該聊天的目標語言。超過 16,384 個字元的訊息無法翻譯。
 
 譯文準備好後，訊息旁的按鈕可以在譯文和原文之間切換。當應用程式 **正在裝置上翻譯…** 時，它會顯示一圈進度環。訊息控制項請參閱[翻譯訊息](/docs/using/messages/android#translate-a-message)。
 
 ### 傳送前先翻譯
 
-將 **翻譯** 捷徑加入輸入框，或在那裡開啟 **翻譯**，就能翻譯你自己的文字。第一次使用時會顯示相同的隱私聲明。輸入框會顯示 **譯文顯示在這裡** 和 **將傳送**，並傳送譯文，而不是你的原文。當譯文缺少、處理中或已過期時，會無法傳送。傳出文字的目標語言會依每個聊天分別儲存。聽寫期間翻譯會關閉。如果應用程式無法偵測語言，它會請你多輸入一些文字。
+將**翻譯**捷徑加入訊息欄，或在訊息欄開啟**翻譯**，即可翻譯你輸入的文字。首次使用時會顯示同一則隱私權通知。訊息欄會顯示**譯文顯示在這裡**和**將傳送**，傳出的內容是譯文。如果缺少譯文、還在翻譯，或譯文已過期，就無法傳送。每個聊天會分別儲存傳出文字的目標語言。如果在開啟**翻譯**時使用聽寫，應用程式會在聽寫結束後翻譯內容。如果無法偵測語言，應用程式會請你再輸入一些文字。
 
 ### 疑難排解
 
-- **請安裝 Offline Translator 以在此裝置上翻譯。** 從上方的連結安裝。
-- **此引擎未經驗證或不受支援。未傳送任何文字。** 從上方的連結安裝受支援的版本。
+- **請安裝 Offline Translator 以在此裝置上翻譯。** 請依照上述步驟安裝。
+- **此引擎未經驗證或不受支援。未傳送任何文字。** 請依照上述步驟安裝原開發者發布的 Offline Translator。
+- **不支援此版本的 Offline Translator。請更新後重試。** 請將 Offline Translator 更新至 0.8.3 或更新版本。
+- **無法連線 Offline Translator。請先開啟一次，然後重試。** 開啟 Offline Translator，再回來重試。
+- **Offline Translator 已停止或耗時過長。請重試。** 請重試。翻譯較長的訊息需要較多時間。
 - **請選擇來源語言並重試。** 應用程式無法偵測語言。請在引擎中選擇語言，然後再試一次。
 - **請在引擎中安裝來源語言包。** 開啟 Offline Translator，安裝該語言的語言包，然後再試一次。
-- **此語言需要較新版本的 Offline Translator。請更新翻譯引擎後重試。** 將 Offline Translator 更新到受支援的版本，然後再試一次。
+- **此語言需要較新版本的 Offline Translator。請更新翻譯引擎後重試。** 更新 Offline Translator 後再試。
 - **翻譯失敗。請檢查引擎中的語言包後重試。** 開啟 Offline Translator，檢查你需要的語言包是否已安裝。
 - **翻譯無法使用。點選翻譯以重試。** 再次點按 **翻譯**。
 - **沒有應用程式能開啟 Offline Translator 或其下載頁面。請安裝網頁瀏覽器後重試。** 安裝網頁瀏覽器，然後再試一次。
-- **已儲存的目標語言在 Offline Translator 中無法使用。請選擇其他語言。** 選擇另一個 **目標語言**。
+- **已儲存的目標語言在 Offline Translator 中無法使用。請選擇其他語言。** 請選擇其他**目標語言**。
 
 ## 全域設定
 
-<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻譯設定，包含 Offline Translator 聲明、已關閉的自動翻譯訊息、目標語言和從 GitHub 安裝。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">翻譯設定會指出它推薦的引擎，並在你開啟自動翻譯之前說明文字在哪裡處理。選取圖片即可放大。</figcaption></figure>
+<figure><a href="/docs/android/translation-settings.svg"><img src="/docs/android/translation-settings.svg" alt="翻譯設定，包含 Offline Translator 聲明、已關閉的自動翻譯訊息、目標語言和從 GitHub 安裝。" loading="lazy" width="360" height="440" /></a><figcaption class="type-small">圖示為 2026.11.17 版本（當時的安裝按鈕文字為「從 GitHub 安裝」；2026.12.18 版本改為「安裝 Offline Translator」）。選取圖片即可放大。</figcaption></figure>
 
-開啟 **設定 > 語音與語言 > 翻譯**。此畫面推薦 Offline Translator（在你的裝置上翻譯），並重述上方的隱私警告。
+開啟**設定 > 語音與語言 > 翻譯**。畫面會再次顯示上述隱私權警告。這些設定適用於這部裝置。你可以在**設定 > 個人檔案 > 聊天預設設定**中為各個人檔案另行設定，也可在各聊天的**聊天設定**中個別設定。
 
 | 控制項 | 效果 |
 |---|---|
-| 自動翻譯訊息 | 為每個使用全域設定的聊天開啟或關閉自動翻譯。預設為關閉。 |
-| 目標語言 | 訊息要翻譯成的語言。預設為英文。從清單中選擇語言後，在你於 Offline Translator 中新增之前，它的語言包仍是未安裝的狀態。 |
-| 開啟翻譯引擎 | 開啟 Offline Translator，你可以在那裡安裝和管理語言包。如果尚未安裝，此控制項會改為顯示 **從 Zapstore 安裝** 或 **從 GitHub 安裝**。 |
+| 自動翻譯訊息 | 為未個別設定的所有聊天開啟或關閉自動翻譯。預設關閉。 |
+| 目標語言 | 訊息要翻譯成的語言。如果 Offline Translator 支援裝置使用的語言，就預設使用該語言，否則預設使用英文。在清單中選擇語言後，仍需在 Offline Translator 中安裝該語言套件。 |
+| 開啟 Offline Translator | 開啟 Offline Translator，以安裝和管理語言套件。如果尚未安裝，會顯示**安裝 Offline Translator**。 |
 
 訊息的 **翻譯** 不論此設定為何，一律可以使用。自動翻譯只會在聊天的有效設定為開啟時執行。
 
 ## 單一聊天
 
-開啟聊天的詳細資料，點按 **自動翻譯訊息**，即可為該聊天設定。這項選擇會依每個個人檔案分別儲存。變更會在你做出時立即生效，而 **關閉** 會關閉對話方塊。
+開啟聊天詳情，再開啟**聊天設定**，點一下**自動翻譯訊息**或**目標語言**，即可為此聊天個別設定。選擇會依個人檔案分別儲存，並立即生效。
 
-- **使用全域設定** 會依循 **設定 > 語音與語言 > 翻譯**。**開啟** 或 **關閉** 則只針對這個聊天覆寫它。
-- **使用全域目標語言** 預設為勾選。取消勾選即可為這個聊天選擇不同的 **目標語言**。
-- **開啟翻譯引擎** 會開啟 Offline Translator，或是在尚未安裝時顯示安裝動作。
+- **預設**會沿用個人檔案的**聊天預設設定**，而聊天預設設定會沿用裝置設定。旁邊會顯示將採用的值。
+- 選擇**開**、**關**或某種語言，只會影響這個聊天。
+- 這些選項下方是**開啟 Offline Translator**。如果尚未安裝，會顯示**安裝 Offline Translator**。
 
 變更模式不會改變目標語言。這些設定只儲存你的選擇，訊息文字和譯文不會存放在其中。
 

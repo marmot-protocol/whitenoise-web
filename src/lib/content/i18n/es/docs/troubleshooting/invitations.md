@@ -13,7 +13,7 @@ Tu clave pública se puede compartir sin riesgo. Mantén en secreto tu clave pri
 3. Revisa los relés. Todas las personas de una conversación necesitan una forma compartida de intercambiar mensajes. Si alguno de los dos usa una lista de relés personalizada, asegúrate de que ambos pueden acceder al menos a un relé en común.
 4. Revisa las listas de invitaciones de ambas personas antes de iniciar otra conversación. Usa una acción de reintento si White Noise la ofrece. En Android, una invitación que recibiste muestra **Aceptar** y **Rechazar**, o **Invitación pendiente**. Si dice **No se pudo comprobar la invitación**, toca **Reintentar**. Volver a empezar puede crear una conversación duplicada.
 5. Si se trata de un agente, añade la clave pública del agente en Nuevo mensaje. Envía un mensaje de prueba breve desde la cuenta que autorizaste durante la configuración. Si el agente sigue en silencio, confirma que el conector está en ejecución y que tu cuenta está en su lista de remitentes permitidos.
-6. En grupos de 150 miembros o más, Android avisa de que las invitaciones adicionales podrían no entregarse de forma fiable. Comprueba que el nuevo miembro ve el grupo antes de contar con ello.
+6. En grupos de 1000 miembros o más, Android advierte que las invitaciones adicionales podrían no llegar. Antes de contar con la incorporación del nuevo miembro, comprueba que vea el grupo.
 7. Si te expulsaron de un grupo, pide a un administrador que te vuelva a añadir. Los mensajes enviados mientras estabas fuera quedan fuera de tu alcance.
 
 ## Resultado esperado

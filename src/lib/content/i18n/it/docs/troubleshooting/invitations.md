@@ -13,7 +13,7 @@ La tua chiave pubblica si può condividere senza rischi. Tieni segreta la tua ch
 3. Controlla i relay. Tutti i partecipanti a una conversazione hanno bisogno di un modo condiviso per scambiarsi messaggi. Se uno di voi usa un elenco di relay personalizzato, assicurati che possiate raggiungere entrambi almeno un relay in comune.
 4. Controlla gli elenchi degli inviti di entrambe le persone prima di avviare un'altra conversazione. Se White Noise permette di riprovare, usa quell'opzione. Su Android, un invito che hai ricevuto mostra **Accetta** e **Rifiuta**, oppure **Invito in attesa**. Se dice **Impossibile verificare l’invito**, tocca **Riprova**. Ricominciare può creare una conversazione duplicata.
 5. Per un agente, aggiungi la chiave pubblica dell'agente in Nuovo messaggio. Invia un breve messaggio di prova dall'account che hai autorizzato durante la configurazione. Se l'agente resta in silenzio, conferma che il connettore sia in esecuzione e che il tuo account sia nel suo elenco dei mittenti consentiti.
-6. Nei gruppi di 150 o più membri, Android avvisa che gli inviti aggiuntivi potrebbero non essere consegnati in modo affidabile. Controlla che il nuovo membro veda il gruppo prima di farci affidamento.
+6. Nei gruppi di 1.000 o più membri, Android avvisa che gli inviti aggiuntivi potrebbero non essere consegnati in modo affidabile. Controlla che il nuovo membro veda il gruppo prima di farci affidamento.
 7. Se sei stato rimosso da un gruppo, chiedi a un amministratore di aggiungerti di nuovo. I messaggi inviati mentre non c'eri restano fuori dalla tua portata.
 
 ## Risultato atteso

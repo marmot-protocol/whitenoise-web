@@ -8,13 +8,13 @@ Para usar o ditado, instale primeiro um serviço de voz.
 2. Depois de instalar, abra-o e siga as etapas de configuração dele, incluindo qualquer download de modelo.
 3. Em seguida, volte ao White Noise, abra **Configurações > Voz e idioma > Ditado** e escolha um serviço em **Serviço de voz**.
 
-A lista de serviços depende do que está instalado no seu dispositivo. Se nenhum for encontrado, o app pede que você instale e ative um e conclua a configuração dele. Um teclado pode oferecer digitação por voz nos próprios controles.
+Os serviços exibidos dependem do que está instalado no seu dispositivo. Se nenhum for encontrado, o app pede que você instale e ative um deles e conclua a configuração. Se o Offline Speech to Text estiver instalado, mas ainda não estiver pronto, o app mostra **Abre o Offline Speech to Text uma vez para concluir a configuração e tenta novamente.** O teclado pode oferecer seu próprio recurso de digitação por voz.
 
 ## Ditar uma mensagem
 
 Com o Offline Speech to Text, o áudio é processado neste dispositivo. O serviço de voz do seu dispositivo pode enviar áudio ao provedor dele, então confira qual serviço você usa antes de ditar um texto privado.
 
-Em uma conversa, toque em **Ditar texto**. Ele transforma sua fala em texto que você pode revisar e depois **Colar** ou **Enviar**, então nunca envia uma gravação. Para enviar áudio, mantenha o controle de voz pressionado, como descrito em [Mensagens de voz](/docs/using/media/android#voice-messages).
+Em uma conversa, toque em **Ditar texto** no campo de mensagem ou, se a opção não estiver na barra de ferramentas, em **Adicionar anexo**. O app converte sua fala em texto que você pode revisar e depois **Colar** ou **Enviar**. Nenhuma gravação é enviada. Enquanto o trecho anterior ainda está sendo convertido em texto, **Ditar a próxima parte** inicia outra gravação na hora e coloca o texto anterior primeiro. Para enviar áudio, mantenha pressionado o botão de voz, conforme descrito em [Mensagens de voz](/docs/using/media/android#voice-messages).
 
 ## Controles de ditado
 
