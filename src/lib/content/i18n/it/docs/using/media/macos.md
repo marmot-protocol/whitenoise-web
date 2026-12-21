@@ -20,8 +20,8 @@ White Noise può scaricare automaticamente i contenuti ricevuti fino al limite i
 
 **Prima di aprire un file:** app, script e programmi di installazione possono eseguire programmi o cambiare le impostazioni del Mac. Per questi file, White Noise chiede se vuoi aprirli e offre **Apri comunque**. Apri un file solo se ti fidi del mittente e te lo aspettavi.
 
-- Per vedere una foto, facci clic. Per passare da una foto all’altra nella conversazione, usa **Immagine precedente** e **Immagine successiva**. Per conservarne una copia, scegli **Salva con nome…**.
-- Per aprire un file, facci clic. Al termine di un download, un avviso offre **Mostra nel Finder**.
+- Fai clic su una foto per aprirla. Per passare da una foto all’altra nella conversazione, usa **Immagine precedente** e **Immagine successiva**. Per conservarne una copia, scegli **Salva con nome…**.
+- Fai clic su un file per aprirlo. Al termine di un download, un avviso offre **Mostra nel Finder**.
 
 Per vedere tutti gli elementi condivisi in una chat, premi Ctrl-Comando-I per aprirne le informazioni e fai clic su **Vedi media condivisi**. Trovi le schede **Media** e **File**.
 
@@ -29,13 +29,13 @@ Per vedere tutti gli elementi condivisi in una chat, premi Ctrl-Comando-I per ap
 
 Fai clic su **Messaggio vocale** accanto al campo **Messaggio** per registrare. Fai clic su **Termina registrazione**, ascolta l’audio se vuoi, poi fai clic su **Invia**. **Elimina registrazione** scarta la registrazione.
 
-Per ascoltare più rapidamente un messaggio vocale ricevuto, usa **Velocità di riproduzione**. Fai clic su **Trascrivi** per ottenere il testo su questo Mac. La prima volta potrebbe servirti **Scarica modello vocale**. Con **Mostra trascrizione** e **Nascondi trascrizione** puoi mostrare o nascondere il testo.
+Per ascoltare più rapidamente un messaggio vocale ricevuto, usa **Velocità di riproduzione**. Fai clic su **Trascrivi** per ottenere il testo su questo Mac. La prima volta potresti dover fare clic su **Scarica modello vocale**. Con **Mostra trascrizione** e **Nascondi trascrizione** puoi mostrare o nascondere il testo.
 
 ## GIF
 
 Per abilitare la ricerca delle GIF, ti serve una chiave API di GIPHY da usare quando compili l’app. Segui il passaggio facoltativo di configurazione nelle [istruzioni di compilazione per Mac](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running).
 
-**Prima di cercare:** GIPHY riceve i termini di ricerca e il tuo indirizzo IP. Anche aprire una GIF ricevuta contatta GIPHY.
+**Prima di cercare:** GIPHY riceve i termini di ricerca e il tuo indirizzo IP. Anche quando apri una GIF ricevuta, l’app si connette a GIPHY.
 
 Scegli **Aggiungi allegato > GIF**, usa **Cerca su GIPHY** e fai clic su una GIF per inviarla. Le GIF ricevute mostrano **Carica GIF** finché non ci fai clic, a meno che tu non abbia attivato il caricamento automatico in [Impostazioni di privacy e sicurezza](/docs/using/privacy/macos#remote-content).
 
@@ -59,7 +59,7 @@ Queste impostazioni si applicano al profilo che stai usando. Apri Impostazioni, 
 
 - **Salva i download in** mostra la cartella. Per sceglierne un’altra, fai clic su **Cambia cartella…**, oppure attiva **Chiedi sempre dove salvare**.
 - **Limite di spazio per i download**, **Mantieni spazio libero** e **Dimensione massima dei download automatici** regolano quanto spazio usa White Noise. Se lo spazio finisce, i download si fermano e i file esistenti vengono conservati.
-- **Gestisci spazio** elenca gli **Allegati più grandi** e offre **Rimuovi allegati meno recenti** e, per ogni chat, **Rimuovi tutti gli allegati…**. Gli allegati rimossi restano visibili nei loro messaggi. Puoi scaricarli di nuovo finché sono disponibili.
+- **Gestisci spazio** elenca gli **Allegati più grandi** e offre **Rimuovi allegati meno recenti** e, per ogni chat, **Rimuovi tutti gli allegati…**. Gli allegati restano nei messaggi anche dopo averne rimosso le copie scaricate. Puoi scaricarli di nuovo finché sono disponibili.
 - **Cache dei media** contiene copie cifrate degli allegati su questo Mac. **Svuota cache…** le rimuove senza cancellare account, messaggi, bozze o impostazioni.
 
 ## Vedi anche

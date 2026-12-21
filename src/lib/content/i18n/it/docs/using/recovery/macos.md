@@ -15,10 +15,10 @@ Apri Impostazioni, poi **Chiavi del profilo**. In **Esegui il backup della chiav
 **Con una password (consigliato)**
 
 1. Fai clic su **Esporta con password…**.
-2. Compila i campi **Password** e **Conferma la password**. Scegli una password lunga e unica. Ti servirà per aprire il backup e White Noise non la conserva.
+2. Compila i campi **Password** e **Conferma la password**. Scegli una password lunga che non usi altrove. Ti servirà per aprire il backup e White Noise non la conserva.
 3. Fai clic su **Esporta**, scegli dove salvare il file e fai di nuovo clic su **Esporta**.
 
-Nella posizione che hai scelto trovi un file di testo con la chiave cifrata, che inizia con `ncryptsec1`. Conserva la password separatamente dal file. La schermata di accesso attuale richiede il nsec decifrato. Vedi anche [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
+Nella posizione che hai scelto trovi un file di testo con la chiave cifrata, che inizia con `ncryptsec1`. Conserva la password separatamente dal file. L’attuale schermata di accesso richiede il nsec in chiaro. Vedi anche [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
 
 **Senza password**
 
@@ -36,7 +36,7 @@ Se hai effettuato l’accesso con un firmatario remoto, alla voce **Chiave priva
 2. Incolla la chiave nel campo **Chiave privata**. Inizia con nsec.
 3. Fai clic su **Accedi** e completa i passaggi della configurazione.
 
-Se non riesce a riprendere una procedura di accesso salvata, White Noise propone **Recupera configurazione di accesso**. L’app disconnette il profilo e sostituisce la configurazione illeggibile. Le informazioni già pubblicate sui relay restano pubblicate. Per accedere di nuovo ti servirà la chiave privata o il firmatario remoto.
+Se non riesce a riprendere una procedura di accesso salvata, White Noise propone **Recupera configurazione di accesso**. L’app disconnette il profilo e sostituisce la configurazione che non riesce a leggere. Le informazioni già pubblicate sui relay restano intatte. Per accedere di nuovo ti servirà la chiave privata o il firmatario remoto.
 
 ## Collega questo Mac a un altro dispositivo
 
@@ -50,7 +50,7 @@ Collegare un dispositivo lo aggiunge al profilo. Quando approvi la richiesta, pu
 4. In **Confronta le emoji**, controlla che sull’altro dispositivo compaiano le stesse emoji nello stesso ordine. Fai clic su **Corrispondono** solo se coincidono.
 5. Per concludere, scegli **Collega dispositivo** sull’altro dispositivo. Tieni aperto White Noise su questo Mac finché non appare **Questo Mac è collegato**.
 
-**Se il nuovo dispositivo è un altro**
+**Se stai collegando un altro dispositivo da questo Mac**
 
 1. Sul nuovo dispositivo, accedi al profilo con la chiave privata.
 2. Sul nuovo dispositivo, apri Impostazioni, poi **Dispositivi**, e richiedi il collegamento.
@@ -61,7 +61,7 @@ Collegare un dispositivo lo aggiunge al profilo. Quando approvi la richiesta, pu
 
 Puoi collegare fino a 20 dispositivi. In **I tuoi dispositivi**, **Rimuovi dispositivo…** rimuove un dispositivo dalle tue chat, così non ne riceve più i messaggi. Per rimuovere questo Mac, esci dal profilo.
 
-**Controlla gli accessi:** in **Accessi**, White Noise elenca gli accessi al profilo che nessuno dei tuoi dispositivi riconosce. Se non sei stato tu, fai clic su **Non ero io…**. Qualcun altro potrebbe avere la tua chiave privata. Rimuovi i dispositivi che non riconosci e valuta se passare a un nuovo account.
+**Controlla gli accessi:** in **Accessi**, White Noise elenca gli accessi al profilo che nessuno dei tuoi dispositivi riconosce. Se un accesso non è tuo, fai clic su **Non ero io…**. Qualcun altro potrebbe avere la tua chiave privata. Rimuovi i dispositivi che non riconosci e valuta se passare a un nuovo account.
 
 ## Esci o elimina il profilo
 

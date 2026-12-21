@@ -49,11 +49,11 @@ Kirjautumisen jälkeen White Noise käy läpi tarkistuslistan **Profiilisi**, **
 **Ennen releluettelon tallentamista.** Tallennus julkaisee luettelon julkisena releluettelonasi ja korvaa aiemman luettelon. Pois jätetyt releet poistetaan. Tarkista jokainen osoite ennen hyväksymistä.
 
 - **Profiilisi**. Jos White Noise ei löydä profiilia, se pyytää luomaan sen. Valitse **Tallenna**, jos haluat julkaista profiilin, tai **Ei nyt**, jos haluat ohittaa vaiheen.
-- **Releesi** ja **Saapuvat viestit**. Saapuvien viestien releet vastaanottavat kutsuja uusiin keskusteluihin ja ryhmiin. Jos käyttökelpoista releluetteloa ei löydy, valitse **Käytä oletusreleitä** tai **Etsi releeni**, jos haluat hakea releeltä, jota olet käyttänyt aiemmin tällä profiililla. Haku ei julkaise mitään. Luku- ja kirjoitusoikeudet määritetään relekohtaisesti. Säilytä vähintään yksi kirjoitusrele. Tarkista luettelo ennen julkaisua valitsemalla **Tarkista muutokset**.
+- **Releesi** ja **Saapuvat viestit**. Saapuvien viestien releet vastaanottavat kutsuja uusiin keskusteluihin ja ryhmiin. Jos käyttökelpoista releluetteloa ei löydy, valitse **Käytä oletusreleitä** tai **Etsi releeni**, jos haluat hakea releeltä, jota olet käyttänyt aiemmin tällä profiililla. Haku ei julkaise mitään. Luku- ja kirjoitusroolit määritetään erikseen kullekin releelle. Säilytä vähintään yksi kirjoitusrele. Tarkista luettelo ennen julkaisua valitsemalla **Tarkista muutokset**.
 - **Keskustelut tällä Macilla**. Pelkkä kirjautuminen ei palauta aiempia keskusteluja tai viestejä. Jos käytät toista laitetta, säilytä sen sovellus ja tiedot, kunnes olet tarkistanut keskustelut tällä Macilla. Jos haluat tuoda keskustelut toisesta laitteesta, katso [Linkitä tämä Mac toiseen laitteeseen](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Suojattu viestintä** täytyy saada valmiiksi ennen Keskustelut-näkymän avaamista.
 
-Kun tarkistuslistalla lukee **Olet valmis keskustelemaan**, valitse **Avaa keskustelut**. Jos jokin vaihe epäonnistuu, valitse **Yritä uudelleen**. Keskeytä valitsemalla **Peruuta kirjautuminen**. Kirjautuminen tälle Macille keskeytyy. Profiiliin jo tehdyt muutokset säilyvät.
+Kun tarkistuslistalla lukee **Olet valmis keskustelemaan**, valitse **Avaa keskustelut**. Jos jokin vaihe epäonnistuu, valitse **Yritä uudelleen**. Keskeytä valitsemalla **Peruuta kirjautuminen**. Profiilia ei kirjata sisään tällä Macilla. Profiiliin jo tehdyt muutokset säilyvät.
 
 ## Jaettavien tietojen valinta
 

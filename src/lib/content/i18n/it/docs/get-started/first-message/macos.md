@@ -1,6 +1,6 @@
 # Invia un messaggio
 
-Entrambe le persone devono avere White Noise, o un altro client Marmot compatibile, già configurato e connesso. La chiave pubblica Nostr (un indirizzo che inizia con `npub`) identifica la persona. Per avviare una chat, l’app dell’altra persona deve aver pubblicato le chiavi d’invito. Se l’operazione non riesce, vedi [Problemi con gli inviti](/docs/troubleshooting/invitations).
+Entrambe le persone devono avere White Noise, o un altro client Marmot compatibile, già configurato e connesso. La chiave pubblica Nostr (un indirizzo che inizia con `npub`) identifica la persona. Per avviare una chat, l’app dell’altra persona deve aver pubblicato le chiavi d’invito. Se l’app non riesce a pubblicarle, vedi [Problemi con gli inviti](/docs/troubleshooting/invitations).
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos).
 
@@ -31,6 +31,6 @@ Se la persona che hai scelto non usa ancora White Noise, compare un avviso con i
 
 ## Accetta o rifiuta un invito
 
-Quando qualcuno ti invita, nell’elenco vedi la chat con l’indicazione **Invito in attesa** e nella conversazione compare **Qualcuno ti ha invitato a una chat sicura.** Fai clic su **Accetta** per partecipare o su **Rifiuta** per declinare. Se rifiuti, la chat sparisce dall’elenco. Per vedere solo gli inviti, seleziona **Inviti** nel filtro dell’elenco delle chat.
+Quando qualcuno ti invita, nell’elenco vedi la chat con l’indicazione **Invito in attesa** e nella conversazione compare **Qualcuno ti ha invitato a una chat sicura.** Per entrare nella chat, fai clic su **Accetta**. Per rifiutare l’invito, fai clic su **Rifiuta**. Se rifiuti, la chat sparisce dall’elenco. Per vedere solo gli inviti, seleziona **Inviti** nel filtro dell’elenco delle chat.
 
 Per ulteriori indicazioni, vedi [Problemi con gli inviti](/docs/troubleshooting/invitations).

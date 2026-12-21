@@ -17,7 +17,7 @@ Jos sivulla lukee **Ilmoitukset ovat pois päältä**, valitse **Avaa Järjestel
 
 Jokaisella profiililla on oma asetus. Ota **Paikalliset ilmoitukset** käyttöön, jos haluat saada profiilin ilmoituksia tällä Macilla White Noisen ollessa käynnissä.
 
-Jos haluat saada ilmoituksia myös Macin uudelleenkäynnistyksen jälkeen, ota **Käynnistä White Noise kirjautuessa** käyttöön kohdassa [Asetukset](/docs/settings/macos#preferences).
+Jos haluat saada ilmoituksia myös Macin uudelleenkäynnistyksen jälkeen, ota **Käynnistä White Noise kirjautuessa** käyttöön kohdassa [Yleiset](/docs/settings/macos#preferences).
 
 ## Ilmoitusten sisällön valinta
 

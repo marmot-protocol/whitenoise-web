@@ -14,8 +14,8 @@ Apri Impostazioni, poi **Privacy e sicurezza**. Le opzioni di condivisione si tr
 
 | Impostazione | Dati caricati |
 |---|---|
-| Condividi dati di utilizzo e telemetria | Dati sulla frequenza d’uso delle funzioni e misurazioni delle prestazioni dell’app. I dati di utilizzo usano identificativi di sessione temporanei. La telemetria usa un identificativo di installazione che puoi reimpostare. Non vengono inclusi identificativi di account o di gruppo. |
-| Condividi log diagnostici dei gruppi | Log tecnici che includono identificativi di gruppi e messaggi, data e ora e cambiamenti nella composizione dei gruppi. I membri sono identificati solo tramite riferimenti sottoposti a hashing. I log non contengono mai il testo dei messaggi, i nomi dei profili o dei gruppi né le chiavi private. |
+| Condividi dati di utilizzo e telemetria | Conteggi sull’uso delle funzioni e misurazioni delle prestazioni dell’app. I dati di utilizzo usano identificativi di sessione temporanei. La telemetria usa un identificativo di installazione che puoi reimpostare. Non vengono inclusi identificativi di account o di gruppo. |
+| Condividi log diagnostici dei gruppi | Log tecnici che includono identificativi di gruppi e messaggi, data e ora e cambiamenti nella composizione dei gruppi. I membri sono identificati solo tramite riferimenti sottoposti a hashing. I log non contengono mai il contenuto dei messaggi, i nomi dei profili o dei gruppi né le chiavi private. |
 
 > **Prima di attivare la condivisione dei log:** anche i log già salvati su questo Mac potrebbero essere caricati.
 
@@ -30,7 +30,7 @@ I server di White Noise eliminano i log diagnostici dei gruppi dopo 30 giorni, l
 - **Carica ora** invia i log archiviati senza aspettare il prossimo caricamento automatico.
 - **Elimina i log…** apre **Eliminare i log di diagnostica?** Fai clic su **Elimina i log** per rimuovere definitivamente da questo Mac tutta l’attività diagnostica registrata. L’impostazione di condivisione resta invariata e le copie già caricate restano sui server.
 
-Sotto **Conservazione dei log**, **Conserva i log per** imposta per quanti giorni i log restano su questo Mac e **Limite di spazio per account** limita lo spazio che possono occupare. I log più vecchi vengono cancellati automaticamente. Se si supera il limite di spazio, vengono cancellati per primi i log meno recenti che sono già stati inviati o non hanno una destinazione. Quelli in attesa di invio vengono conservati fino alla scadenza del periodo di conservazione.
+Sotto **Conservazione dei log**, **Conserva i log per** indica per quanti giorni conservare i log su questo Mac e **Limite di spazio per account** limita lo spazio che possono occupare. I log più vecchi vengono cancellati automaticamente. Se si supera il limite di spazio, vengono cancellati per primi i log meno recenti che sono già stati inviati o non hanno una destinazione. Quelli in attesa di invio vengono conservati fino alla scadenza del periodo di conservazione.
 
 ## Esporta i log di audit
 
@@ -41,7 +41,7 @@ I log possono includere identificativi di gruppi e messaggi. Controlla il file e
 
 ## Altri strumenti
 
-Con **Modalità sviluppatore** attiva, **Strumenti sviluppatore** mostra anche dove White Noise conserva i dati su questo Mac, con il pulsante **Mostra nel Finder**, e le pagine **Pacchetti chiavi** e **Gruppi in quarantena**. White Noise mette un gruppo in quarantena quando non riesce a caricare in sicurezza il suo stato di cifratura salvato su questo Mac. **Riprova ripristino** ripete il tentativo senza cancellare la cronologia né rientrare nel gruppo.
+Con **Modalità sviluppatore** attiva, **Strumenti sviluppatore** mostra anche dove White Noise conserva i dati su questo Mac, con il pulsante **Mostra nel Finder**, e le pagine **Pacchetti chiavi** e **Gruppi in quarantena**. White Noise mette un gruppo in quarantena quando non riesce a caricare in sicurezza lo stato di cifratura del gruppo salvato su questo Mac. **Riprova ripristino** ripete il tentativo senza cancellare la cronologia né rientrare nel gruppo.
 
 ## Segnala un problema
 

@@ -1,6 +1,6 @@
 # Impostazioni di macOS
 
-Apri **White Noise > Impostazioni…** o premi Comando-virgola. Le impostazioni si aprono nella finestra principale, con le pagine nella barra laterale. Per trovare un’impostazione per nome, scrivi nel campo **Cerca** in alto nella barra laterale.
+Apri **White Noise > Impostazioni…** o premi Comando-Virgola. Le impostazioni si aprono nella finestra principale, con le pagine nella barra laterale. Per trovare un’impostazione per nome, scrivi nel campo **Cerca** in alto nella barra laterale.
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos).
 
@@ -25,9 +25,9 @@ Il primo gruppo di pagine riguarda il tuo account: **Profilo**, **Chiavi del pro
 **Avvio**
 
 - **Avvia White Noise all’accesso** apre la finestra di White Noise quando accedi al Mac. Se macOS chiede l’autorizzazione, fai clic su **Apri le impostazioni degli elementi di login** e autorizza White Noise.
-- **Ripristina l’ultima chat selezionata** riapre l’ultima conversazione che avevi aperto all’avvio e quando cambi profilo.
+- **Ripristina l’ultima chat selezionata** riapre l’ultima conversazione che avevi aperto, sia all’avvio sia quando cambi profilo.
 
-In **Reazioni rapide** scegli le emoji che compaiono tra le azioni sui messaggi. Fai clic su una reazione per sostituirla o fai clic tenendo premuto Ctrl per spostarla. **Ripristina predefiniti** ripristina le emoji iniziali.
+In **Reazioni rapide** scegli le emoji che compaiono tra le azioni sui messaggi. Fai clic su una reazione per sostituirla o fai clic tenendo premuto Ctrl per spostarla. Usa **Ripristina predefiniti** per tornare alle emoji iniziali.
 
 ## Traduzione
 
@@ -37,7 +37,7 @@ Per tradurre un messaggio ricevuto, scegli **Traduci** nel suo menu. Apple Trans
 
 ## Dettatura
 
-Da macOS 26, nelle **Preferenze** trovi anche **Dettatura**. Attiva **Detta messaggi**, fai clic sul pulsante con la forma d’onda nel campo del messaggio e parla. Le parole appaiono nel campo, dove puoi controllarle prima di inviarle. macOS trascrive la tua voce su questo Mac e scarica il modello vocale da Apple. L’audio non viene salvato né inviato. Se in **Modello vocale** compare **Scarica**, fai prima clic su quel pulsante.
+Su macOS 26 o versioni successive, nelle **Preferenze** trovi anche **Dettatura**. Attiva **Detta messaggi**, fai clic sul pulsante con la forma d’onda nel campo del messaggio e parla. Le parole appaiono nel campo, dove puoi controllarle prima di inviarle. macOS trascrive la tua voce su questo Mac e scarica il modello vocale da Apple. L’audio non viene salvato né inviato. Se in **Modello vocale** compare **Scarica**, fai prima clic su quel pulsante.
 
 ## Relay
 
@@ -53,7 +53,7 @@ Per sapere come funzionano, vedi [Relay](/docs/settings/relays).
 
 ## Agenti IA
 
-Un agente gira su un tuo computer o server con un account separato. Puoi scrivergli come a qualsiasi contatto. Usa solo agenti di cui ti fidi.
+Un agente viene eseguito su un tuo computer o server con un account separato. Puoi scrivergli come a qualsiasi contatto. Usa solo agenti di cui ti fidi.
 
 In **Connettori**, fai clic su **Anteprima prompt** per leggere il prompt di configurazione. Poi fai clic su **Copia prompt** e incollalo nell’agente. Il prompt include il tuo npub, che è una chiave pubblica. La chiave privata non è inclusa. In **Configurazione manuale** trovi **Copia chiave pubblica** e un link alla **Documentazione del connettore per agenti**.
 

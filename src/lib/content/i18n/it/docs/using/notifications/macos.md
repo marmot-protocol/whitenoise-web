@@ -32,16 +32,16 @@ In **Anteprima**, scegli:
 ## Cosa non genera notifiche
 
 - La chat che hai aperto e che stai visualizzando.
-- Le chat silenziate. Per silenziare una chat, fai clic con il tasto destro nell’elenco e scegli **Silenzia**, oppure usa **Silenzia** nel suo pannello delle informazioni.
+- Le chat silenziate. Per silenziare una chat, fai clic con il tasto destro sulla chat nell’elenco e scegli **Silenzia**, oppure usa **Silenzia** nel suo pannello delle informazioni.
 - Le chat archiviate.
-- I messaggi di una chat a cui non hai ancora accettato l’invito. L’invito stesso genera una notifica.
+- I messaggi di una chat per cui non hai ancora accettato l’invito. L’invito genera una sola notifica.
 
 Se hai consentito le notifiche, l’icona di White Noise nel Dock mostra il numero di messaggi non letti.
 
 ## Se non ricevi notifiche
 
 1. Controlla che le notifiche di White Noise siano consentite nelle Impostazioni di Sistema.
-2. Controlla che **Notifiche locali** sia attiva per il profilo che stai usando.
+2. Controlla che l’opzione **Notifiche locali** sia attiva per il profilo che stai usando.
 3. Controlla che la chat non sia silenziata o archiviata.
 4. Tieni White Noise in esecuzione. L’app controlla se ci sono messaggi quando la apri.
 

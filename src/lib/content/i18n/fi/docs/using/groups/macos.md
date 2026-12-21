@@ -37,7 +37,7 @@ Ryhmän kaikki jäsenet näkevät nimen ja kuvauksen. Poista kuvaus jättämäll
 ## Jäsenten hallinta
 
 - Lisää henkilöitä valitsemalla kohdassa **Jäsenet** **Lisää jäseniä…**. Valitse henkilöt kentän **Nimi tai npub** avulla ja valitse sitten **Kutsu**.
-- Etsi henkilöä suuresta ryhmästä toiminnolla **Hae jäseniä** tai näytä kaikki jäsenet valitsemalla **Näytä kaikki jäsenet**. Painikkeessa näkyy myös jäsenten määrä.
+- Etsi henkilöä suuresta ryhmästä toiminnolla **Hae jäseniä** tai näytä kaikki jäsenet valitsemalla **Näytä kaikki jäsenet ([määrä])**.
 - Avaa jäsenen tiedot napsauttamalla häntä. Ylläpitäjille näkyvät lisäksi **Tee ylläpitäjäksi**, **Poista ylläpitäjän oikeudet** ja **Poista ryhmästä…**.
 
 ## Ylläpitäjän roolista luopuminen tai ryhmästä poistuminen

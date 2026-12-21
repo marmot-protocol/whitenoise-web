@@ -19,7 +19,7 @@ Jos sinulla on jo keskustelu henkilön kanssa, White Noise näyttää otsikon **
 1. Kirjoita **Viesti**-kenttään keskustelun alaosassa.
 2. Lähetä painamalla rivinvaihtonäppäintä. Aloita uusi rivi painamalla vaihto-rivinvaihto.
 
-**Viestin tila.** Tekstisi tulee näkyviin keskusteluun. Tila kertoo viestin etenemisestä tällä Macilla. Vastaanottaja voi vielä olla poissa verkosta tai hän ei ehkä ole lukenut viestiä.
+**Viestin tila.** Tekstisi tulee näkyviin keskusteluun. Tila kertoo vain siitä, miten viestin lähetys etenee tällä Macilla. Vastaanottaja voi vielä olla poissa verkosta tai hän ei ehkä ole lukenut viestiä.
 
 Jos viestin kohdalla lukee **Ei toimitettu**, valitse **Yritä uudelleen**. Katso [Toimitusongelmat](/docs/troubleshooting/delivery), jos viestien lähettäminen epäonnistuu toistuvasti.
 

@@ -1,6 +1,6 @@
 # Contatti
 
-Sul Mac, i tuoi contatti sono le persone che segui. Compaiono sotto **Contatti** quando avvii una chat. Nel pannello delle informazioni di ogni persona puoi scriverle, seguirla, assegnarle un soprannome o bloccarla.
+Sul Mac, i tuoi contatti sono le persone che segui. Compaiono sotto **Contatti** quando avvii una chat. Nel pannello delle informazioni di ogni persona puoi scriverle, seguirla, cambiare il nome che vedi o bloccarla.
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos).
 
@@ -26,7 +26,7 @@ Nelle chat, il soprannome prende il posto del nome del profilo. Lo vedi solo tu,
 1. Nel pannello delle informazioni della persona, fai clic sulla riga **Soprannome**.
 2. Scrivi il soprannome e fai clic su **Salva**.
 
-Per tornare al nome del profilo, apri di nuovo la riga e fai clic su **Rimuovi**.
+Per tornare al nome del profilo, fai di nuovo clic sulla riga e scegli **Rimuovi**.
 
 ## Gruppi in comune
 
@@ -43,7 +43,7 @@ I messaggi della persona vengono nascosti. Nella chat diretta con lei compare **
 
 Per sbloccarla, apri il suo pannello delle informazioni e fai clic su **Sblocca utente…**. Puoi anche usare **Utenti bloccati** in [Impostazioni di privacy e sicurezza](/docs/using/privacy/macos#blocked-users).
 
-## Conferma una nuova chiave
+## Conferma che la chiave è cambiata
 
 Se la chiave di sicurezza di una persona cambia, White Noise mostra un avviso nella chat e nel pannello delle informazioni. Verifica il cambiamento con la persona tramite un altro canale prima di fare clic su **Conferma nuova chiave**. Finché non confermi, non puoi accettare i suoi inviti né invitarla in nuove chat.
 

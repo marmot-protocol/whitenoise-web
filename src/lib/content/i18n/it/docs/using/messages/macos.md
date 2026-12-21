@@ -1,6 +1,6 @@
 # Messaggi
 
-Scrivi, rispondi, aggiungi reazioni, modifica e organizza i messaggi in White Noise per macOS. Per file, GIF e sticker, vedi [Contenuti multimediali e download](/docs/using/media/macos).
+In White Noise per macOS puoi scrivere, modificare e organizzare i messaggi, rispondere e aggiungere reazioni. Per file, GIF e sticker, vedi [Contenuti multimediali e download](/docs/using/media/macos).
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos).
 
@@ -18,13 +18,13 @@ Se un messaggio mostra **Non consegnato**, fai clic su **Riprova**. Lo stato di 
 
 ## Rispondi, reagisci e usa le altre azioni
 
-Passa il puntatore su un messaggio per mostrare **Reagisci**, **Rispondi** e **Altro**. Per il menu completo, fai clic sul messaggio con il tasto destro.
+Passa il puntatore sopra un messaggio per mostrare **Reagisci**, **Rispondi** e **Altro**. Per il menu completo, fai clic sul messaggio con il tasto destro.
 
 - **Rispondi** aggiunge una citazione del messaggio sopra il campo di scrittura. Fai clic su **Annulla risposta** per rimuoverla.
 - **Reagisci** offre reazioni rapide. **Altre emoji** apre il selettore completo. Facendo doppio clic su un messaggio, aggiungi la reazione che hai impostato in [Aspetto](/docs/settings/macos#appearance). Per rimuoverla, fai clic sulla reazione sotto il messaggio.
 - **Copia testo** copia il testo del messaggio.
 - **Inoltra…** apre **Inoltra a**. Scegli una o più chat e usa **Cerca chat** per restringere l’elenco.
-- **Info messaggio…** mostra chi ha inviato il messaggio, quando, il suo stato e quando scade.
+- **Info messaggio…** mostra il mittente, l’ora di invio, lo stato e la scadenza del messaggio.
 - **Traduci** traduce il messaggio sul Mac e lo mostra nella lingua che hai scelto. Vedi [Impostazioni di macOS](/docs/settings/macos#translation). Fai clic su **Mostra originale** per tornare al messaggio originale.
 
 ## Modifica un messaggio
@@ -35,7 +35,7 @@ Un messaggio modificato mostra **Modificato**. Fai clic sull’indicazione per a
 
 ## Elimina i messaggi
 
-> **Attenzione:** **Elimina per tutti** rimuove il messaggio per tutti i membri della chat.
+> **Attenzione:** **Elimina per tutti** rimuove il messaggio dalla chat di tutti i membri.
 
 1. Nel menu del messaggio, scegli **Elimina…**.
 2. In **Eliminare il messaggio?**, fai clic su **Elimina da questo dispositivo** per nasconderlo solo su questo Mac, oppure scegli **Elimina per tutti**.

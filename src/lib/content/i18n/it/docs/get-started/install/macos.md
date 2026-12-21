@@ -4,9 +4,9 @@ White Noise per macOS richiede un Mac con chip Apple e macOS 15.6 o versione suc
 
 Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Le guide di questa app non includono ancora schermate.
 
-## Procurati l’app
+## Compila l’app
 
-Per usare l’app per Mac, segui le [istruzioni di compilazione su GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Per la prima compilazione servono Xcode con gli strumenti Swift 6 e una connessione a Internet. Per le nuove modalità di distribuzione, controlla la pagina [Scarica](/download).
+Per usare l’app per Mac, segui le [istruzioni di compilazione su GitHub](https://github.com/marmot-protocol/whitenoise-mac/blob/master/README.md#building-and-running). Per la prima compilazione servono Xcode con gli strumenti Swift 6 e una connessione a Internet. Per eventuali nuove opzioni di distribuzione, consulta la pagina [Scarica](/download).
 
 > **Prima di compilare:** avviando il progetto da Xcode ottieni un’app di sviluppo chiamata **White Noise Dev**. I suoi dati sono separati da quelli dell’app White Noise normale. I profili e le chat che crei in una non compaiono nell’altra. Se provi ad accedere con un’identità che usi davvero, fai prima un backup della sua chiave privata.
 
@@ -46,14 +46,14 @@ Con un firmatario remoto, la chiave privata resta nell’app del firmatario e Wh
 
 Dopo l’accesso, White Noise esegue questi controlli: **Il tuo profilo**, **Persone che segui**, **I tuoi relay**, **Posta in arrivo**, **Chat su questo Mac** e **Messaggi sicuri**. Accanto a ogni voce vedi **In attesa**, **Controllo…**, **Fine** o **Saltato**. Le voci con **Controlla o salta** o **Risolvi per continuare** richiedono un intervento. Per aprirle, fai clic su **Controlla e continua**.
 
-**Prima di salvare un elenco di relay:** quando lo salvi, l’elenco viene pubblicato e sostituisce quello precedente. Le voci che hai omesso vengono rimosse. Controlla ogni indirizzo prima di confermare.
+**Prima di salvare un elenco di relay:** il nuovo elenco diventa il tuo elenco pubblico di relay e sostituisce quello precedente. Le voci che ometti vengono rimosse. Controlla ogni indirizzo prima di confermare.
 
 - **Il tuo profilo**. Se White Noise non trova un profilo, ti chiede di crearne uno. Fai clic su **Salva** per pubblicarlo o su **Non ora** per saltare il passaggio.
 - **I tuoi relay** e **Posta in arrivo**. I relay della posta in arrivo ricevono gli inviti a nuove chat e gruppi. Se non viene trovato un elenco utilizzabile, scegli **Usa i relay predefiniti** o **Trova i miei relay** per cercare un relay che hai già usato con questo profilo. La ricerca non pubblica nulla. Le funzioni di lettura e scrittura si impostano per ogni relay. Mantieni almeno un relay di scrittura. Fai clic su **Rivedi modifiche** per controllare l’elenco prima della pubblicazione.
 - **Chat su questo Mac**. Accedere non basta per recuperare chat e messaggi esistenti. Se usi un altro dispositivo, conserva l’app e i dati finché non hai controllato le chat sul Mac. Per trasferirle, vedi [Collega questo Mac a un altro dispositivo](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - **Messaggi sicuri**. Questa voce deve essere pronta prima di poter aprire le chat.
 
-Quando compare **Puoi iniziare a chattare**, fai clic su **Apri le chat**. Se un passaggio non riesce, fai clic su **Riprova**. Per interrompere la procedura, fai clic su **Annulla accesso**. L’accesso del profilo su questo Mac viene annullato. Le modifiche già apportate al profilo vengono conservate.
+Quando compare **Puoi iniziare a chattare**, fai clic su **Apri le chat**. Se un passaggio non riesce, fai clic su **Riprova**. Per interrompere la procedura, fai clic su **Annulla accesso**. Su questo Mac il profilo resta disconnesso. Le modifiche già apportate al profilo vengono conservate.
 
 ## Scegli cosa condividere
 

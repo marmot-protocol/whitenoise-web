@@ -2,12 +2,12 @@
 
 Il tuo profilo contiene nome, foto, indirizzo Nostr e una breve descrizione. Queste informazioni sono pubbliche. Le persone le vedono quando ti cercano o chattano con te. Chiunque può trovarle, anche usando altre app sulla stessa rete, e le foto possono restare online dopo che le hai rimosse.
 
-Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Per aprire le impostazioni, scegli **White Noise > Impostazioni…** o premi Comando-virgola.
+Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Per aprire le impostazioni, scegli **White Noise > Impostazioni…** o premi Comando-Virgola.
 
 ## Modifica i tuoi dati
 
 1. Nelle impostazioni, fai clic su **Profilo**.
-2. Aggiorna **Nome**, **Informazioni** e **Indirizzo Nostr**. L’indirizzo Nostr è facoltativo e ha una forma come name@example.com. White Noise mostra **Verificato** o **Non verificato** accanto all’indirizzo.
+2. Aggiorna **Nome**, **Informazioni** e **Indirizzo Nostr**. L’indirizzo Nostr è facoltativo e ha un formato simile a name@example.com. White Noise mostra **Verificato** o **Non verificato** accanto all’indirizzo.
 3. Per impostare una foto, fai clic su **Aggiungi foto** o **Cambia foto**, poi scegli **Scegli file…** o **Trova un'immagine sul web…**. La ricerca sul web invia i termini di ricerca a Openverse.
 4. Fai clic su **Salva** oppure su **Annulla** per scartare le modifiche.
 
@@ -33,7 +33,7 @@ La sessione termina. L’account e i suoi dati locali restano su questo Mac, cos
 
 > **Attenzione:** attivare **Cancella i dati da questo Mac** rimuove l’account e tutti i suoi dati locali da questo Mac. L’operazione è irreversibile. Fai prima un backup della chiave privata.
 
-Per cancellare i dati quando esci, attiva **Cancella i dati da questo Mac**, scrivi il nome del profilo in **Nome del profilo**, poi fai clic su **Esci e cancella i dati**. Se questo Mac è collegato ad altri tuoi dispositivi, questi conservano le proprie chat e completano la rimozione del Mac da quelle chat. L’operazione può richiedere circa 30 secondi.
+Per cancellare i dati quando esci, attiva **Cancella i dati da questo Mac**, scrivi il nome del profilo in **Nome del profilo**, poi fai clic su **Esci e cancella i dati**. Se questo Mac è collegato ad altri tuoi dispositivi, questi restano nelle chat a cui partecipano e completano la rimozione del Mac da quelle chat. L’operazione può richiedere circa 30 secondi.
 
 ## Elimina un profilo
 

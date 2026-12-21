@@ -8,7 +8,7 @@ Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#m
 
 1. Scegli **File > Nuova chat…** o premi Comando-N, poi fai clic su **Nuovo gruppo**.
 2. Scegli i membri, poi fai clic su **Continua**.
-3. In **Configura il gruppo**, compila **Nome del gruppo (obbligatorio)**. Se vuoi, imposta **Messaggi a scomparsa**.
+3. In **Configura il gruppo**, inserisci un nome nel campo **Nome del gruppo (obbligatorio)**. Se vuoi, imposta **Messaggi a scomparsa**.
 4. Fai clic su **Crea**.
 
 Se una persona che hai scelto non usa ancora White Noise, l’app ti avvisa che non verrà aggiunta al gruppo e mostra **Invitare**. Invitala a usare l’app e aggiungila quando avrà completato la configurazione.
@@ -36,7 +36,7 @@ Tutti i membri del gruppo vedranno questo nome e questa descrizione. Per rimuove
 
 ## Gestisci i membri
 
-- Per aggiungere persone, fai clic su **Aggiungi membri…** sotto **Membri**, selezionale con **Nome o npub**, poi fai clic su **Invitare** (o **Invita [numero]** se hai selezionato più persone).
+- Per aggiungere persone, fai clic su **Aggiungi membri…** sotto **Membri**, cercale nel campo **Nome o npub** e selezionale, poi fai clic su **Invitare** (o **Invita [numero]** se hai selezionato più persone).
 - Per trovare una persona in un gruppo numeroso, usa **Cerca membri**. Per mostrare l’elenco completo, fai clic su **Vedi tutti i [numero] membri**.
 - Fai clic su un membro per aprirne le informazioni. Gli amministratori vedono anche **Diventa amministratore**, **Rimuovi amministratore** e **Rimuovi dal gruppo…**.
 
@@ -56,7 +56,7 @@ Gli amministratori trovano **Termina gruppo…** in fondo alle informazioni del 
 
 Quando un gruppo è terminato, nelle sue informazioni compare **Rimuovi da questo dispositivo…**, che cancella la cronologia locale del gruppo dal Mac.
 
-Gli amministratori vedono anche **Elimina gruppo locale…**. Questa azione cancella la cronologia e lo stato del gruppo su questo Mac. Non lascia il gruppo né lo chiude per gli altri membri. Per rientrare da questo Mac ti servirà un nuovo invito.
+Gli amministratori vedono anche **Elimina gruppo locale…**. Questa azione cancella la cronologia e lo stato del gruppo su questo Mac. Resti nel gruppo e gli altri membri possono continuare a usarlo. Per rientrare da questo Mac ti servirà un nuovo invito.
 
 ## Segnalazioni
 

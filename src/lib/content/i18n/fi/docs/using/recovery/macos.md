@@ -1,6 +1,6 @@
 # Tilin varmuuskopiointi ja palautus
 
-Yksityinen avaimesi (nsec) auttaa pääsemään takaisin tähän profiiliin. Varmuuskopioi se ennen uloskirjautumista, profiilin poistamista, sovellustietojen tyhjentämistä tai siirtymistä toiselle Macille.
+Pääset takaisin tähän profiiliin yksityisellä avaimellasi (nsec). Varmuuskopioi se ennen uloskirjautumista, profiilin poistamista, sovellustietojen tyhjentämistä tai siirtymistä toiselle Macille.
 
 Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos).
 
