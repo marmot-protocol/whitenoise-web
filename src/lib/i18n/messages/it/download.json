@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak o tarball (x86-64 e ARM64)."
+            "requires": "AppImage e Flatpak per x86-64. Tarball per x86-64 e ARM64."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Avvia una chat o partecipa",
         "start": "Per avviare una chat, usa il link al profilo o il codice QR dell’altra persona. Se deve ancora installare White Noise, inviale il {link}.",
         "downloadLink": "link per il download",
-        "join": "Se un amico ti ha inviato un link per il download, crea un profilo e inviagli il link al tuo profilo pubblico. In {settings}, tocca il tuo profilo, poi {shareProfile} e {shareProfileUrl}. Quando il suo invito compare in {chats}, aprilo e tocca {accept}.",
+        "join": "Se un amico ti ha inviato un link per il download, crea un profilo e inviagli il link al tuo profilo pubblico. Su iPhone o Android, apri {settings}, tocca il tuo profilo, poi {shareProfile} e {shareProfileUrl}; quando il suo invito compare in {chats}, aprilo e tocca {accept}. Per Linux, segui la guida per Linux qui sotto.",
         "app": {
             "settings": "Impostazioni",
             "shareProfile": "Condividi profilo (Condividi e connetti su Android)",

@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak veya tarball (x86-64 ve ARM64)."
+            "requires": "x86-64 için AppImage ve Flatpak. x86-64 ve ARM64 için tarball paketleri."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Sohbet başlatın veya sohbete katılın",
         "start": "Sohbet başlatmak için karşı tarafın profil bağlantısını veya QR kodunu kullanın. Henüz White Noise kullanmıyorsa {link} gönderin.",
         "downloadLink": "indirme bağlantısını",
-        "join": "Bir arkadaşınız size indirme bağlantısı gönderdiyse bir profil oluşturun ve herkese açık profil bağlantınızı ona gönderin. {settings} bölümünde önce profilinize, sonra {shareProfile} ve {shareProfileUrl} seçeneklerine dokunun. Davet {chats} bölümünde göründüğünde açın ve {accept} düğmesine dokunun.",
+        "join": "Bir arkadaşınız size indirme bağlantısı gönderdiyse bir profil oluşturun ve herkese açık profil bağlantınızı ona gönderin. iPhone veya Android’de {settings} bölümünü açın, önce profilinize, sonra {shareProfile} ve {shareProfileUrl} seçeneklerine dokunun; davet {chats} bölümünde göründüğünde açın ve {accept} düğmesine dokunun. Linux için aşağıdaki Linux kılavuzunu izleyin.",
         "app": {
             "settings": "Ayarlar",
             "shareProfile": "Profili paylaş (Android’de Paylaş ve bağlan)",

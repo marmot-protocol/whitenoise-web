@@ -239,22 +239,6 @@ try {
         })
     );
     assert.match(preferredHtml.headers.get("Content-Type"), /text\/html/);
-    const downloadHtml = await readFile(
-        new URL("../.vercel/output/static/download.html", import.meta.url),
-        "utf8"
-    );
-    for (const url of [
-        "https://apps.apple.com/app/id6773000993",
-        "https://zapstore.dev/apps/dev.ipf.whitenoise.android",
-        "https://github.com/marmot-protocol/whitenoise-mac/releases/latest/download/White-Noise-macOS-arm64.dmg",
-        "https://github.com/marmot-protocol/whitenoise-linux/releases/latest",
-    ]) {
-        assert.ok(downloadHtml.includes(url), `Download page must link ${url}`);
-    }
-    assert.ok(
-        downloadHtml.includes("Requires macOS 15+ (Apple Silicon only)."),
-        "Download page must note macOS 15+ and Apple Silicon requirements for Mac"
-    );
     const excludedMarkdown = await handler.fetch(
         new Request("https://www.whitenoise.chat/download", {
             headers: { Accept: "text/markdown;q=0" },

@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak oder Tarball (x86-64 und ARM64)."
+            "requires": "AppImage und Flatpak für x86-64. Tarballs für x86-64 und ARM64."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Einen Chat starten oder einem beitreten",
         "start": "Nutze den Profil-Link oder QR-Code der anderen Person, um einen Chat zu starten. Wenn sie White Noise noch nicht hat, schick ihr den {link}.",
         "downloadLink": "Download-Link",
-        "join": "Wenn du einen Download-Link von jemandem bekommen hast, erstelle ein Profil und schick der Person deinen öffentlichen Profil-Link. Tippe unter {settings} auf dein Profil, dann auf {shareProfile} und {shareProfileUrl}. Sobald die Einladung unter {chats} erscheint, öffne sie und tippe auf {accept}.",
+        "join": "Wenn du einen Download-Link von jemandem bekommen hast, erstelle ein Profil und schick der Person deinen öffentlichen Profil-Link. Öffne auf iPhone oder Android {settings}, tippe auf dein Profil, dann auf {shareProfile} und {shareProfileUrl}; sobald die Einladung unter {chats} erscheint, öffne sie und tippe auf {accept}. Für Linux folge der Linux-Anleitung unten.",
         "app": {
             "settings": "Einstellungen",
             "shareProfile": "Profil teilen (auf Android: Teilen und verbinden)",

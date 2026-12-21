@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage、Flatpak 或 tarball（x86-64 和 ARM64）。"
+            "requires": "x86-64 提供 AppImage 和 Flatpak；x86-64 和 ARM64 提供 tarball。"
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "发起或加入聊天",
         "start": "要发起聊天，请使用对方的个人资料链接或二维码。如果对方还没有 White Noise，请把{link}发给对方。",
         "downloadLink": "下载链接",
-        "join": "如果朋友发给你一个下载链接，请创建个人资料，然后把你的公开个人资料链接发给对方。在{settings}中点按你的个人资料，再依次点按{shareProfile}和{shareProfileUrl}。看到对方的邀请出现在{chats}中后，打开邀请并点按{accept}。",
+        "join": "如果朋友发给你一个下载链接，请创建个人资料，然后把你的公开个人资料链接发给对方。在 iPhone 或 Android 上，打开{settings}，点按你的个人资料，再依次点按{shareProfile}和{shareProfileUrl}；看到对方的邀请出现在{chats}中后，打开邀请并点按{accept}。如使用 Linux，请参阅下方的 Linux 指南。",
         "app": {
             "settings": "设置",
             "shareProfile": "分享个人资料（Android 上为“分享与连接”）",

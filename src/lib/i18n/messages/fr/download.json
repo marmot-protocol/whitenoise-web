@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak ou archive tarball (x86-64 et ARM64)."
+            "requires": "AppImage et Flatpak pour x86-64. Archives tarball pour x86-64 et ARM64."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Démarrer ou rejoindre une discussion",
         "start": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de l’autre personne. Si elle doit installer White Noise, envoyez-lui le {link}.",
         "downloadLink": "lien de téléchargement",
-        "join": "Si un proche vous a envoyé un lien de téléchargement, créez un profil et envoyez-lui le lien public de votre profil. Dans {settings}, touchez votre profil, puis {shareProfile} et {shareProfileUrl}. Lorsque son invitation apparaît dans {chats}, ouvrez-la et touchez {accept}.",
+        "join": "Si un proche vous a envoyé un lien de téléchargement, créez un profil et envoyez-lui le lien public de votre profil. Sur iPhone ou Android, ouvrez {settings}, touchez votre profil, puis {shareProfile} et {shareProfileUrl} ; lorsque son invitation apparaît dans {chats}, ouvrez-la et touchez {accept}. Pour Linux, suivez le guide Linux ci-dessous.",
         "app": {
             "settings": "Paramètres",
             "shareProfile": "Partager le profil (Partager et connecter sur Android)",

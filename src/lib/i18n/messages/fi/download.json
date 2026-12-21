@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak tai tarball-paketti (x86-64 ja ARM64)."
+            "requires": "AppImage ja Flatpak x86-64:lle. Tarball-paketit x86-64:lle ja ARM64:lle."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Aloita keskustelu tai liity siihen",
         "start": "Aloita keskustelu toisen henkilön profiililinkin tai QR-koodin avulla. Jos hän tarvitsee White Noisen, lähetä hänelle {link}.",
         "downloadLink": "latauslinkki",
-        "join": "Jos ystäväsi lähetti sinulle latauslinkin, luo profiili ja lähetä hänelle julkinen profiililinkkisi. Avaa {settings}, napauta profiiliasi ja valitse sitten {shareProfile} ja {shareProfileUrl}. Kun kutsu tulee näkyviin kohdassa {chats}, avaa se ja napauta {accept}.",
+        "join": "Jos ystäväsi lähetti sinulle latauslinkin, luo profiili ja lähetä hänelle julkinen profiililinkkisi. Avaa iPhonella tai Androidilla {settings}, napauta profiiliasi ja valitse sitten {shareProfile} ja {shareProfileUrl}; kun kutsu tulee näkyviin kohdassa {chats}, avaa se ja napauta {accept}. Katso Linuxia varten alla oleva Linux-ohje.",
         "app": {
             "settings": "Asetukset",
             "shareProfile": "Jaa profiili",

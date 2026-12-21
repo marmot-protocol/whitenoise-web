@@ -25,7 +25,7 @@
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage, Flatpak, or tarball (x86-64 and ARM64)."
+            "requires": "AppImage and Flatpak for x86-64. Tarballs for x86-64 and ARM64."
         }
     },
     "stores": {
@@ -37,7 +37,7 @@
         "heading": "Start or join a chat",
         "start": "To start a chat, use the other person’s profile link or QR code. If they need White Noise, send them the {link}.",
         "downloadLink": "download link",
-        "join": "If a friend sent you a download link, create a profile and send them your public profile link. In {settings}, tap your profile, then {shareProfile} and {shareProfileUrl}. When their invitation appears in {chats}, open it and tap {accept}.",
+        "join": "If a friend sent you a download link, create a profile and send them your public profile link. On iPhone or Android, open {settings}, tap your profile, then {shareProfile} and {shareProfileUrl}; when their invitation appears in {chats}, open it and tap {accept}. For Linux, follow the Linux guide below.",
         "app": {
             "settings": "Settings",
             "shareProfile": "Share Profile",
