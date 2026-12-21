@@ -15,6 +15,8 @@ Jos jollakulla valitsemallasi henkilöllä ei vielä ole White Noisea, sovellus 
 
 Ryhmä avautuu ja White Noise lähettää kutsut valitsemillesi henkilöille.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Macin White Noisen Määritä ryhmä -paneeli, jossa näkyvät ryhmän nimi, Katoavat viestit -valitsin, valittu jäsen ja Luo-painike." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Määritä ryhmä -näkymä, jossa on ryhmän nimi, katoavien viestien ajastin ja valittu synteettinen jäsen. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Ryhmän tietojen avaaminen
 
 Valitse ryhmä ja sitten **Näytä > Näytä inspektori** tai paina ctrl-komento-I. Voit valita myös **Keskustelu > Näytä keskustelun tiedot**. Tietonäkymässä näkyvät ryhmän nimi ja kuvaus, pikatoiminnot, jäsenet ja tila.
@@ -25,6 +27,8 @@ Pikatoiminnot ovat seuraavat.
 - **Katoavat** asettaa ajastimen uusille viesteille. Valitse **Pois**, valmis kesto tai **Mukautettu…**. Jos joku on ilman verkkoyhteyttä viestin lähettämisestä ajastimen päättymiseen saakka, viesti voi jäädä häneltä saamatta.
 - **Arkistoi** piilottaa ryhmän aktiivisten keskustelujen luettelosta. Etsi se uudelleen suodattimella **Arkistoidut**.
 - **Muokkaa** näkyy, jos saat muuttaa ryhmän tietoja.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Macin White Noisen ryhmän tietojen inspektori, jossa näkyvät pikatoiminnot, Kvanttiturvallinen-tila, Näytä jaettu media, Jäsenet ja Ilmiannot." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Ryhmän tiedot näyttävät pikatoiminnot, salaustilan, kohdan Näytä jaettu media, Jäsenet ja Ilmiannot. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Nimen, kuvauksen tai kuvan muokkaaminen
 

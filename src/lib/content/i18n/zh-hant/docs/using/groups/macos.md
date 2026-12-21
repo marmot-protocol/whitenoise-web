@@ -15,6 +15,8 @@
 
 建立完成後，群聊會開啟，White Noise 會向你選取的人發出邀請。
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="macOS 版 White Noise 中的「設定群組」面板，顯示群組名稱、「限時訊息」選擇器、已選成員與「建立」按鈕。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">包含群組名稱、限時訊息計時器與已選合成成員的「設定群組」畫面。選取圖片可放大檢視。</figcaption></figure>
+
 ## 開啟群組資訊
 
 選擇群組，然後選擇 **顯示方式 > 顯示檢閱器**，或按 Control-Command-I。你也可以選擇 **對話 > 顯示聊天資訊**。資訊面板會顯示群組名稱、描述、快捷操作、成員和狀態。
@@ -25,6 +27,8 @@
 - **限時** 可為新訊息設定計時器。你可以選擇 **關閉**、固定時間或 **自訂…**。如果成員從訊息傳送後一直離線到計時結束，可能會錯過該訊息。
 - **封存** 會從目前聊天清單中隱藏群組。使用 **已封存** 篩選即可找到。
 - 如果你有權變更群組資訊，面板會顯示 **編輯**。
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="macOS 版 White Noise 中的群組資訊檢閱器，顯示快捷操作、「量子安全」狀態、「查看共享媒體」、「成員」與「檢舉」。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">群組資訊顯示快捷操作、加密狀態、「查看共享媒體」、「成員」與「檢舉」。選取圖片可放大檢視。</figcaption></figure>
 
 ## 編輯名稱、描述或頭像
 

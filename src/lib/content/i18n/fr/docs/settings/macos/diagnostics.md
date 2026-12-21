@@ -6,6 +6,8 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 À la première ouverture de la liste des discussions, le panneau **Aidez-nous à améliorer White Noise** propose les deux mêmes réglages. Ils sont désactivés au départ. Si vous fermez le panneau sans en activer un, l’application enregistre les deux comme désactivés. Vous pouvez les modifier plus tard.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Panneau Aidez-nous à améliorer White Noise dans White Noise pour macOS avec les deux commutateurs de partage facultatifs désactivés." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Le panneau de premier lancement Aidez-nous à améliorer White Noise avec les deux choix de partage désactivés par défaut. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Ouvrir les commandes
 
 Ouvrez les Paramètres, puis **Confidentialité et sécurité**. Les réglages de partage se trouvent sous **Diagnostic et améliorations**.

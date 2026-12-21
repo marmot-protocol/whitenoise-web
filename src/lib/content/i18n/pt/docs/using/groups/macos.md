@@ -15,6 +15,8 @@ Se alguém que você escolheu ainda não usa o White Noise, o app avisa que essa
 
 O grupo abre e o White Noise envia convites às pessoas que você escolheu.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Painel Configurar grupo no White Noise para macOS com o nome do grupo, seletor de Mensagens temporárias, membro selecionado e botão Criar." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Configurar grupo com um nome de grupo, temporizador de mensagens temporárias e um membro sintético selecionado. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Abrir as informações do grupo
 
 Selecione o grupo e escolha **Visualizar > Mostrar Inspetor** ou pressione Control + Command + I. Você também pode escolher **Conversa > Mostrar informações da conversa**. O painel mostra o nome e a descrição do grupo, ações rápidas, membros e o status.
@@ -25,6 +27,8 @@ As ações rápidas são:
 - **Temporárias**, que define um temporizador para mensagens novas. Escolha **Desativado**, um período fixo ou **Personalizado…**. Quem estiver desconectado durante todo o período entre o envio de uma mensagem e o fim do temporizador pode deixar de recebê-la.
 - **Arquivar**, que retira o grupo da lista de conversas ativas. Use o filtro **Arquivados** para encontrá-lo novamente.
 - **Editar**, que aparece se você tem permissão para alterar os dados do grupo.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Inspetor de informações do grupo no White Noise para macOS mostrando ações rápidas, status Quanticamente seguro, Ver mídia compartilhada, Membros e Denúncias." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">As informações do grupo mostram ações rápidas, status de criptografia, Ver mídia compartilhada, Membros e Denúncias. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Editar nome, descrição ou foto
 

@@ -42,8 +42,8 @@
 需要搭載 Apple 晶片且執行 macOS 15.6 或更新版本的 Mac。請從[下載](/download)或 [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) 取得經 Developer ID 公證的磁碟映像檔（`White-Noise-macOS-arm64.dmg`），或從[原始碼儲存庫](https://github.com/marmot-protocol/whitenoise-mac)自行建置；請參閱[安裝並設定 White Noise](/docs/get-started/install/macos)。
 
 - 發行版本：`v2026.12.21`，建置編號 34，提交 `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`，核對日期為 2026 年 12 月 21 日。直接提供的 DMG 版本包含透過 Sparkle 2 進行的自動更新（**White Noise > 檢查更新項目…**）。
-- 佐證：`v2026.12.21`（建置編號 34）的原始碼審查。macOS 指南目前尚無擷圖。
-- 待驗證項目：完整的端對端訊息傳送、通知、裝置連結及復原。
+- 擷圖：十六張英文擷圖，擷取自 macOS 27.2.1 上未經修改的 `v2026.12.21`（建置編號 34）本機 Debug 組建，使用合成的個人檔案與一個包含兩名成員的虛構群組，且診斷分享處於關閉狀態。擷取後已移除隔離的開發資料。
+- 待驗證項目：跨獨立裝置的端對端訊息傳送、桌面通知操作、裝置連結及復原。
 
 ### 代理程式連接器電腦
 

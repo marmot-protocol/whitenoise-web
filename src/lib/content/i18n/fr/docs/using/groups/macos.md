@@ -15,6 +15,8 @@ Si une personne choisie n’est pas encore sur White Noise, White Noise indique 
 
 Résultat attendu : le groupe s’ouvre et White Noise envoie une invitation aux personnes que vous avez choisies.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Volet Configurer le groupe dans White Noise pour macOS avec le nom du groupe, le sélecteur Messages éphémères, un membre sélectionné et le bouton Créer." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Configurer le groupe avec un nom de groupe, un minuteur de messages éphémères et un membre synthétique sélectionné. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Ouvrir les infos du groupe
 
 Sélectionnez le groupe, puis choisissez **Présentation > Afficher l’inspecteur** ou appuyez sur Contrôle + Commande + I. Vous pouvez aussi choisir **Conversation > Afficher les infos de la discussion**. Le volet d’informations affiche le nom et la description du groupe, des actions rapides, les membres et l’état.
@@ -25,6 +27,8 @@ Les actions rapides sont :
 - **Éphémère**, qui définit un minuteur pour les nouveaux messages : **Désactivé**, une durée fixe ou **Personnalisé…**. Si quelqu’un reste hors ligne entre l’envoi d’un message et la fin de son minuteur, il peut le manquer.
 - **Archiver**, qui masque le groupe de la liste des discussions actives. Utilisez le filtre **Archivés** pour le retrouver.
 - **Modifier**, qui apparaît si vous êtes autorisé à modifier les détails du groupe.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Inspecteur des infos du groupe dans White Noise pour macOS affichant les actions rapides, l’état Résistant au quantique, Voir les médias partagés, Membres et Signalements." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Les infos du groupe affichent les actions rapides, l’état du chiffrement, Voir les médias partagés, Membres et Signalements. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Modifier le nom, la description ou la photo
 

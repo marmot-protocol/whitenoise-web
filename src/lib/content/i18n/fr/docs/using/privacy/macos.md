@@ -22,6 +22,8 @@ Certains contenus sont hébergés sur des serveurs externes à vos discussions. 
 
 Vos recherches sont aussi envoyées aux services concernés lorsque vous cherchez sur GIPHY un GIF à envoyer ou une photo de profil sur le web.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Paramètres Confidentialité et sécurité dans White Noise pour macOS affichant les commutateurs Contenu distant et Diagnostic et améliorations." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Confidentialité et sécurité contrôle Contenu distant, Diagnostic et améliorations ainsi que les journaux conservés. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Personnes bloquées
 
 Bloquer quelqu’un masque ses messages et vous empêche de lui écrire dans les discussions directes. Votre historique est conservé.

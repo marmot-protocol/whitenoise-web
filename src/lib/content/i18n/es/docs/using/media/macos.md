@@ -62,6 +62,8 @@ Estos ajustes se aplican al perfil actual. Abre Configuración y luego **Uso de 
 - **Gestionar almacenamiento** muestra los **Archivos adjuntos más grandes** y ofrece **Eliminar archivos adjuntos antiguos** y, en cada chat, **Eliminar todos los archivos adjuntos…**. Los mensajes conservan sus adjuntos. Puedes volver a descargarlos mientras sigan disponibles.
 - **Almacenamiento multimedia** contiene copias cifradas de archivos adjuntos en este Mac. **Borrar caché…** elimina esas copias sin borrar las cuentas, los mensajes, los borradores ni los ajustes. Las cachés de contenido multimedia compartido y de vistas previas de enlaces cifradas también se borran cuando cierras sesión, desvinculas o eliminas una cuenta.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Ajustes de Uso de datos en White Noise para macOS con carpeta de descargas, límites de almacenamiento, Gestionar almacenamiento y Almacenamiento multimedia." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Uso de datos controla las carpetas de descargas, los límites de almacenamiento, Gestionar almacenamiento y el Almacenamiento multimedia cifrado. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Más información
 
 - [Mensajes](/docs/using/messages/macos)

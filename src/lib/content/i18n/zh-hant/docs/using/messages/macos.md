@@ -16,6 +16,8 @@
 
 如果訊息顯示 **未交付**，點一下 **重試**。傳送狀態僅反映這台 Mac 的傳送情況，無法確認收件人是否已讀。
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="macOS 版 White Noise 畫面，顯示一個包含虛構訊息的合成群組對話與訊息輸入列。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">macOS 對話檢視畫面，帶有附件選單、「輸入訊息」欄、「表情符號」、「語音訊息」與聽寫控制項。選取圖片可放大檢視。</figcaption></figure>
+
 ## 回覆、回應及其他操作
 
 將指針移到訊息上，可以看到 **回應**、**回覆** 和 **更多**。右鍵點一下訊息可開啟完整選單。

@@ -22,6 +22,8 @@ Osa sisällöstä ladataan keskustelujesi ulkopuolisilta palvelimilta. Lataamine
 
 Kun etsit lähetettävää GIF-kuvaa GIPHYstä tai profiilikuvaa verkosta, hakusi välitetään kyseiselle palvelulle.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Macin White Noisen Yksityisyys ja suojaus -asetukset, joissa näkyvät Etäsisältö- sekä Diagnostiikka ja parannukset -kytkimet." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Yksityisyys ja suojaus hallitsee kohtia Etäsisältö, Diagnostiikka ja parannukset sekä tallennettuja lokeja. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Estetyt käyttäjät
 
 Esto piilottaa henkilön viestit ja estää viestien lähettämisen hänelle suorissa keskusteluissa. Aiempi viestihistoria säilyy.

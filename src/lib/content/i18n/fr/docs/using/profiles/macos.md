@@ -13,6 +13,8 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 Résultat attendu : le profil affiche vos informations mises à jour.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Paramètres Profil dans White Noise pour macOS affichant la barre latérale des paramètres, la carte de profil et les champs Nom, Adresse Nostr et À propos." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Paramètres Profil avec Nom, Adresse Nostr, À propos et Ajouter un profil dans la barre latérale. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Partager votre clé publique
 
 Votre clé publique (npub) est ce que les autres utilisent pour vous trouver. Dans les Paramètres, ouvrez **Clés du profil**. Sous **Clé publique**, cliquez sur **Copier le npub**, ou sur **Afficher le code QR du npub** pour obtenir un code que quelqu’un peut scanner.

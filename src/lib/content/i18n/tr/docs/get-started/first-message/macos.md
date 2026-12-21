@@ -14,12 +14,16 @@ White Noise kişiyi ararken panelde **Ağınızda aranıyor...** yazar. **Eşle�
 
 Bu kişiyle zaten bir sohbetiniz varsa White Noise, **… ile yapılan görüşmeler** başlığında kişinin adını gösterir. Bir görüşmeyi sürdürmek için listeden seçin veya **Yeni görüşme başlat** düğmesini tıklayın.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Yapay bir profil için kişi arama sonucunu gösteren macOS için White Noise Yeni Sohbet arama paneli." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Birini bulmak için Yeni Sohbet’e bir npub yapıştırın veya bir ad yazın. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## İlk mesajınızı gönderin
 
 1. Görüşmenin altındaki **Mesaj** alanına yazın.
 2. Mesajı göndermek için Return tuşuna basın. Yeni satıra geçmek için Shift-Return tuşlarına basın.
 
 Yazdığınız metin sohbette görünür. Durum, yalnızca bu Mac’teki ilerlemeyi gösterir. Alıcı hâlâ çevrimdışı olabilir veya mesajı henüz okumamış olabilir.
+
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="Kurgusal mesajlar ve mesaj yazma alanıyla yapay bir grup sohbetini gösteren macOS için White Noise." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Gönderilmiş mesajları ve mesaj yazma çubuğunu gösteren yapay bir grup sohbeti. Büyütmek için görsele tıklayın.</figcaption></figure>
 
 Mesajın yanında **Teslim edilmedi** yazıyorsa **Yeniden dene** düğmesini tıklayın. Mesajlar gönderilememeye devam ederse [Teslim sorunları](/docs/troubleshooting/delivery) kılavuzuna bakın.
 

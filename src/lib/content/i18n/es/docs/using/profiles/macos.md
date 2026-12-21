@@ -13,6 +13,8 @@ Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#
 
 En el perfil aparecen tus datos actualizados.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Ajustes de Perfil en White Noise para macOS con la barra lateral de configuración, la tarjeta de perfil y los campos Nombre, Dirección Nostr y Acerca de." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Ajustes de Perfil con Nombre, Dirección Nostr, Acerca de y Añadir perfil en la barra lateral. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Comparte tu clave pública
 
 Las personas usan tu clave pública (npub) para encontrarte. En Configuración, abre **Llaves del perfil**. En **Llave pública**, haz clic en **Copiar npub** o en **Mostrar código QR del npub** para que alguien pueda escanearlo.

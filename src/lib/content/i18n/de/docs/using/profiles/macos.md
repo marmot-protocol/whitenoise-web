@@ -13,6 +13,8 @@ Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos). Um d
 
 Erwartetes Ergebnis: Das Profil zeigt deine aktualisierten Angaben.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Einstellungen unter „Profil“ in White Noise für macOS mit der Seitenleiste der Einstellungen, Profilkarte sowie den Feldern „Name“, „Nostr-Adresse“ und „Über“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Die Einstellungen unter „Profil“ mit „Name“, „Nostr-Adresse“, „Über“ und „Profil hinzufügen“ in der Seitenleiste. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Deinen öffentlichen Schlüssel teilen
 
 Über deinen öffentlichen Schlüssel (npub) finden dich andere. Öffne in den Einstellungen **Profilschlüssel**. Klicke unter **Öffentlicher Schlüssel** auf **npub kopieren** oder auf **npub-QR-Code anzeigen**, um einen Code zu zeigen, den jemand scannen kann.

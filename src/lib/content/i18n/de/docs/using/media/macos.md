@@ -62,6 +62,8 @@ Diese Einstellungen gelten für das aktuelle Profil. Öffne die Einstellungen un
 - **Speicher verwalten** listet **Größte Anhänge** auf und bietet **Ältere Anhänge entfernen** sowie pro Chat **Alle Anhänge entfernen …** an. Entfernte Anhänge bleiben in ihren Nachrichten und lassen sich erneut herunterladen, solange sie verfügbar sind.
 - Der **Medien-Cache** enthält verschlüsselte Kopien von Anhängen auf diesem Mac. **Cache leeren …** entfernt diese Kopien, ohne Konten, Nachrichten, Entwürfe oder Einstellungen zu löschen. Geteilte Medien und verschlüsselte Caches für Linkvorschauen werden außerdem geleert, wenn du dich abmeldest, ein Konto trennst oder es entfernst.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Einstellungen unter „Datennutzung“ in White Noise für macOS mit Download-Ordner, Speichergrenzen, „Speicher verwalten“ und „Medien-Cache“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Unter „Datennutzung“ steuerst du Download-Ordner, Speichergrenzen, „Speicher verwalten“ und den verschlüsselten „Medien-Cache“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Weitere Informationen
 
 - [Nachrichten](/docs/using/messages/macos)

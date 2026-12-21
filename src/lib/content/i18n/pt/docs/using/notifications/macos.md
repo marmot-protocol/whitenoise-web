@@ -29,6 +29,8 @@ Em **Pré-visualização**, escolha:
 - **Apenas o remetente**: mostra quem enviou a mensagem, sem o texto.
 - **Ocultar tudo**: mostra um aviso genérico, sem remetente ou texto.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Configurações de Notificações no White Noise para macOS mostrando Permitir notificações, Notificações locais e opções de Pré-visualização." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Configurações de Notificações mostrando status de permissão, Notificações locais e opções de Pré-visualização. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Agir a partir de uma notificação
 
 As notificações de mensagens incluem **Responder** (digite o texto em **Mensagem** e clique em **Enviar**) e **Marcar como lida** para que você possa responder sem trazer o White Noise para o primeiro plano. Ambas as ações exigem desbloquear o Mac antes de serem executadas.

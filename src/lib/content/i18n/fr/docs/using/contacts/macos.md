@@ -12,6 +12,8 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 Si la personne n’est pas encore sur White Noise, cliquez sur **Inviter** pour partager une invitation à télécharger l’application.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Volet de recherche Nouvelle discussion dans White Noise pour macOS affichant un résultat de recherche de contact pour un profil synthétique." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Recherchez un profil synthétique par npub ou par nom dans Nouvelle discussion. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Ouvrir les informations d’une personne
 
 - Dans une discussion directe, choisissez **Présentation > Afficher l’inspecteur** ou appuyez sur Contrôle + Commande + I.

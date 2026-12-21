@@ -6,6 +6,8 @@ macOS 版 White Noise 提供兩項可選的分享設定，均適用於這台 Mac
 
 首次進入聊天介面時，**協助改進 White Noise** 面板會提供相同的兩項設定。兩項預設都關閉。如果未開啟任何選項就關閉面板，應用程式會將兩項都記錄為關閉。日後你可以變更這些設定。
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="macOS 版 White Noise 中的「協助改進 White Noise」面板，兩項可選分享開關均處於關閉狀態。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">首次執行時顯示的「協助改進 White Noise」面板，兩項分享選項預設均為關閉。選取圖片可放大檢視。</figcaption></figure>
+
 ## 開啟診斷控制項
 
 開啟設定，再選擇 **隱私權與安全性**。分享設定位於 **診斷與改進** 下。

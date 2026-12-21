@@ -63,6 +63,8 @@ Puedes vincular hasta 20 dispositivos. En **Tus dispositivos**, **Quitar disposi
 
 **Revisa los inicios de sesión.** En **Inicios de sesión**, White Noise muestra los inicios de sesión de tu perfil que ninguno de tus dispositivos reconoce. Si tú no hiciste uno de esos inicios de sesión, haz clic en **No fui yo…**. Es posible que otra persona tenga tu clave privada. Quita los dispositivos que no reconozcas y considera cambiar a una cuenta nueva.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Ajustes de Dispositivos en White Noise para macOS con Añadir dispositivo, Vincular este Mac e Inicios de sesión no reconocidos." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Ajustes de Dispositivos con Añadir dispositivo, Vincular este Mac y la lista de Inicios de sesión no reconocidos. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Importar una copia de seguridad cifrada
 
 White Noise exporta copias de seguridad de identidad protegidas con contraseña como cadenas NIP-49 `ncryptsec1`. Las pantallas de inicio de sesión actuales requieren una clave privada descifrada (`nsec`). Antes de eliminar un perfil o borrar los datos de la app, mantén una instalación existente con la sesión iniciada y confirma que dispones de un método local de confianza para descifrar tu copia de seguridad `ncryptsec1`. Consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).

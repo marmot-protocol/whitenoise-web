@@ -62,6 +62,8 @@ White Noise 可以自动下载收到的媒体，文件大小不得超过数据�
 - **管理存储空间** 中列有 **最大的附件**，并提供 **移除较早的附件** 和针对每个聊天的 **移除所有附件…**。移除的附件仍显示在原消息中，只要文件仍可用，就可以重新下载。
 - **媒体缓存** 在这台 Mac 上保存附件的加密副本。**清除缓存…** 会移除这些副本，保留账号、消息、草稿和设置。退出登录、取消关联或移除账号时，共享媒体和加密链接预览缓存也会一并清除。
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="macOS 版 White Noise 中的“数据用量”设置，显示下载文件夹、存储限制、“管理存储空间”和“媒体缓存”。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“数据用量”用于控制下载文件夹、存储限制、“管理存储空间”和加密的“媒体缓存”。点选图片可放大。</figcaption></figure>
+
 ## 相关阅读
 
 - [消息](/docs/using/messages/macos)

@@ -22,6 +22,8 @@
 
 在 GIPHY 上搜尋要傳送的 GIF，或在網路上搜尋個人檔案照片，也會將搜尋內容傳送給對應的服務。
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="macOS 版 White Noise 中的「隱私權與安全性」設定，顯示「遠端內容」與「診斷與改進」開關。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">「隱私權與安全性」可控制「遠端內容」、「診斷與改進」與已儲存的日誌。選取圖片可放大檢視。</figcaption></figure>
+
 ## 封鎖使用者
 
 封鎖會隱藏此人的訊息，你也無法在一對一聊天中向對方傳送訊息。現有歷史記錄會保留。

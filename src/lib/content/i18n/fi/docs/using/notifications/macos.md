@@ -29,6 +29,8 @@ Valitse kohdassa **Esikatselu** haluamasi vaihtoehto.
 - **Vain lähettäjä** näyttää lähettäjän ilman viestin tekstiä.
 - **Piilota kaikki** näyttää yleisen ilmoituksen ilman lähettäjää ja viestin tekstiä.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Macin White Noisen Ilmoitukset-asetukset, joissa näkyvät Salli ilmoitukset, Paikalliset ilmoitukset ja Esikatselu-vaihtoehdot." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Ilmoitukset-asetukset, joissa näkyvät käyttöoikeuden tila, Paikalliset ilmoitukset ja Esikatselu-valinnat. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Toiminnot suoraan ilmoituksesta
 
 Viesti-ilmoituksissa on toiminnot **Vastaa** (kirjoita teksti kenttään **Viesti** ja valitse **Lähetä**) ja **Merkitse luetuksi**, jotta voit reagoida tuomatta White Noisea etualalle. Molemmat toiminnot edellyttävät Macin lukituksen avaamista ennen suorittamista.

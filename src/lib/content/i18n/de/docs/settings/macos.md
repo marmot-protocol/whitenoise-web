@@ -20,6 +20,8 @@ Die erste Gruppe von Seiten betrifft dein Konto: **Profil**, **Profilschlüssel*
 - **Sprache**: **System** folgt der Sprache deines Macs. Bei jeder anderen Auswahl wechselt White Noise sofort die Sprache.
 - **Doppelklick-Reaktion**: das Emoji, das hinzugefügt wird, wenn du doppelt auf eine Nachricht klickst.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Einstellungen unter „Erscheinungsbild“ in White Noise für macOS mit Design, „Sprache“ und „Doppelklick-Reaktion“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Unter „Erscheinungsbild“ legst du Design, App-Sprache und Doppelklick-Reaktion fest. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Voreinstellungen
 
 **Start**
@@ -28,6 +30,8 @@ Die erste Gruppe von Seiten betrifft dein Konto: **Profil**, **Profilschlüssel*
 - **Letzten ausgewählten Chat wiederherstellen** kehrt zu der Unterhaltung zurück, die du zuletzt geöffnet hattest, beim Start und wenn du das Profil wechselst.
 
 **Schnellreaktionen** legt die Emojis fest, die in den Nachrichtenaktionen erscheinen. Klicke auf eine Reaktion, um sie zu ersetzen, oder klicke bei gedrückter ctrl-Taste darauf, um sie zu verschieben. **Standardwerte wiederherstellen** stellt die ursprüngliche Auswahl wieder her.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Einstellungen unter „Voreinstellungen“ in White Noise für macOS mit „Start“, „Schnellreaktionen“, „Übersetzung“ und „Diktat“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">„Voreinstellungen“ enthält „Start“, „Schnellreaktionen“, „Übersetzung“ und „Diktat“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ### Übersetzung
 
@@ -50,6 +54,8 @@ Ab macOS 26 enthält **Voreinstellungen** auch **Diktat**. Schalte **Nachrichten
 **Bevor du Standardwerte wiederherstellst:** **Standardwerte wiederherstellen …** ersetzt beide Relay-Listen dieses Kontos durch die Standardwerte, und Relays, die du hinzugefügt hast, werden entfernt.
 
 Wie Relays funktionieren, erfährst du unter [Relays](/docs/settings/relays).
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Einstellungen unter „Relays“ in White Noise für macOS mit „Konto-Relays“, Verbindungsstatus, „Standardwerte wiederherstellen“ und „Relay hinzufügen“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">„Relays“ zeigt „Konto-Relays“, Verbindungsstatus, „Standardwerte wiederherstellen“ und „Relay hinzufügen“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## KI-Agenten
 

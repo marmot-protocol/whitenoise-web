@@ -22,6 +22,8 @@ Bazı içerikler sohbetlerinizin dışındaki sunuculardan yüklenir. İçerik y
 
 Göndermek üzere GIPHY’de GIF aradığınızda veya web’de profil fotoğrafı aradığınızda da arama sorgunuz ilgili hizmete iletilir.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Uzak İçerik ile Teşhis ve iyileştirmeler anahtarlarını gösteren macOS için White Noise Gizlilik ve güvenlik ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Gizlilik ve güvenlik; Uzak İçerik, Teşhis ve iyileştirmeler ile saklanan günlükleri denetler. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Engellenen kullanıcılar
 
 Birini engellediğinizde mesajları gizlenir ve bire bir sohbetlerde o kişiye mesaj gönderemezsiniz. Mevcut geçmiş korunur.

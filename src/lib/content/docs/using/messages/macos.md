@@ -16,6 +16,8 @@ Type in the **Message** field at the bottom of a conversation.
 
 If a message shows **Not delivered**, click **Retry**. A sent status reflects this Mac only; it doesn't show that the recipient read the message.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise for macOS showing a synthetic group conversation with fictional messages and the message composer." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">The macOS conversation view with the attachment menu, Message field, Emoji, Voice Message and dictation controls. Select the image to enlarge.</figcaption></figure>
+
 ## Reply, react and other actions
 
 Hover over a message to show **React**, **Reply** and **More**, or right-click the message for the full menu.

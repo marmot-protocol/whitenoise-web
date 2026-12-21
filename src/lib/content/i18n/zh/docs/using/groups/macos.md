@@ -15,6 +15,8 @@
 
 创建完成后，群聊会打开，White Noise 会向你选中的人发出邀请。
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="macOS 版 White Noise 中的“设置群组”面板，显示群组名称、“阅后即焚消息”选择器、已选成员和“创建”按钮。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">包含群组名称、阅后即焚消息计时器和已选合成成员的“设置群组”界面。点选图片可放大。</figcaption></figure>
+
 ## 打开群组信息
 
 选择群组，然后选择 **显示 > 显示检查器**，或按 Control-Command-I。你也可以选择 **对话 > 显示聊天信息**。信息面板会显示群组名称、描述、快捷操作、成员和状态。
@@ -25,6 +27,8 @@
 - **限时** 可为新消息设置计时器。你可以选择 **关闭**、固定时长或 **自定义…**。如果成员从消息发送后一直离线到计时结束，可能会错过该消息。
 - **归档** 会从当前聊天列表中隐藏群组。使用 **已归档** 筛选即可找到。
 - 如果你有权更改群组信息，面板会显示 **编辑**。
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="macOS 版 White Noise 中的群组信息检查器，显示快捷操作、“量子安全”状态、“查看共享媒体”、“成员”和“举报”。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">群组信息显示快捷操作、加密状态、“查看共享媒体”、“成员”和“举报”。点选图片可放大。</figcaption></figure>
 
 ## 编辑名称、描述或头像
 

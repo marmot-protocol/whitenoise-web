@@ -12,6 +12,8 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 Jos henkilö ei vielä käytä White Noisea, valitse **Kutsu**, niin voit jakaa kutsun sovelluksen lataamiseen.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Macin White Noisen Uusi keskustelu -hakupaneeli, jossa näkyy yhteystietohaun tulos synteettiselle profiilille." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Hae synteettistä profiilia npub-avaimella tai nimellä Uusi keskustelu -näkymässä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Henkilön tietojen avaaminen
 
 - Valitse suorassa keskustelussa **Näytä > Näytä inspektori** tai paina ctrl-komento-I.

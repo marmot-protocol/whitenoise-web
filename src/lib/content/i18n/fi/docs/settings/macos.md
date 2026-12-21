@@ -20,6 +20,8 @@ Ensimmäinen sivuryhmä koskee tiliäsi. Siihen kuuluvat **Profiili**, **Profiil
 - Asetuksen **Kieli** valinta **Järjestelmä** noudattaa Macin kieltä. Muut valinnat vaihtavat White Noisen kielen heti.
 - **Kaksoisklikkausreaktio** määrittää emojin, joka lisätään, kun kaksoisnapsautat viestiä.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Macin White Noisen Ulkoasu-asetukset, joissa näkyvät Ulkoasu-teema, Kieli ja Kaksoisklikkausreaktio." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Ulkoasu hallitsee teemaa, sovelluksen kieltä ja kaksoisklikkausreaktiota. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Yleiset
 
 **Käynnistys**
@@ -28,6 +30,8 @@ Ensimmäinen sivuryhmä koskee tiliäsi. Siihen kuuluvat **Profiili**, **Profiil
 - **Palauta viimeksi valittu keskustelu** palaa viimeksi auki olleeseen keskusteluun sovelluksen käynnistyessä ja profiilia vaihdettaessa.
 
 **Pikareaktiot** määrittää viestin toimintojen yhteydessä näkyvät emojit. Vaihda reaktio napsauttamalla sitä tai siirrä sitä napsauttamalla ctrl-näppäin painettuna. **Palauta oletukset** palauttaa alkuperäiset reaktiot.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Macin White Noisen Yleiset-asetukset, joissa näkyvät Käynnistys, Pikareaktiot, Käännös ja Sanelu." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Yleiset sisältää kohdat Käynnistys, Pikareaktiot, Käännös ja Sanelu. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ### Käännös
 
@@ -50,6 +54,8 @@ Releiden avulla tili voi julkaista profiilinsa ja vastaanottaa kutsuja uusiin ke
 **Ennen oletusten palauttamista.** **Palauta oletukset…** korvaa tilin molemmat releluettelot oletusluetteloilla ja poistaa lisäämäsi releet.
 
 Katso oppaasta [Releet](/docs/settings/relays), miten releet toimivat.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Macin White Noisen Releet-asetukset, joissa näkyvät Tilin releet, yhteyden tila, Palauta oletukset ja Lisää rele." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Releet näyttää kohdat Tilin releet, yhteyden tila, Palauta oletukset ja Lisää rele. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Tekoälyagentit
 

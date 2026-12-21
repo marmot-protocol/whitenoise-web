@@ -12,6 +12,8 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 Kişi henüz White Noise kullanmıyorsa onu uygulamayı indirmeye davet etmek için **Davet etmek** seçeneğini tıklayın.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Yapay bir profil için kişi arama sonucunu gösteren macOS için White Noise Yeni Sohbet arama paneli." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Yeni Sohbet içinde yapay bir profili npub veya adla arayın. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Kişinin bilgilerini açın
 
 - Bire bir sohbette **Görüntü > Denetçiyi Göster** komutunu seçin veya Kontrol-Komut-I tuşlarına basın.

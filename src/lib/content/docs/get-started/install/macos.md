@@ -2,7 +2,7 @@
 
 White Noise for macOS runs on a Mac with Apple silicon and macOS 15.6 or newer. Create a new profile or sign in with a Nostr identity you already have.
 
-Text follows the [reviewed macOS source](/docs/compatibility#macos). The guides for this app have no screenshots yet.
+Text follows the [reviewed macOS source](/docs/compatibility#macos). Screenshots show a local build of `v2026.12.21` (build 34) with synthetic profiles.
 
 ## Get the app
 
@@ -16,6 +16,8 @@ To build the app yourself instead, follow the [build instructions on GitHub](htt
 
 **Expected result:** White Noise opens on a welcome screen with **Sign In** and **Sign Up**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="White Noise for macOS welcome screen with Sign In and Sign Up buttons." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">The macOS welcome screen with Sign In and Sign Up. Select the image to enlarge.</figcaption></figure>
+
 ## Create a new profile
 
 **Your profile is public.** Anyone can see your name, photo and About, including people using other apps on the same network. You can use a nickname as your name. Photos may stay online even after you remove them from your profile.
@@ -27,6 +29,8 @@ To build the app yourself instead, follow the [build instructions on GitHub](htt
 
 If you leave before finishing, White Noise asks **Discard This Profile?** Click **Discard** to drop what you entered, or **Cancel** to keep editing.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Create Your Profile screen in White Noise for macOS showing Name, About, Add Photo, public visibility note and Create Profile." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Create Your Profile with a synthetic name and About text. Select the image to enlarge.</figcaption></figure>
+
 ## Sign in with a private key
 
 Your public key (`npub`) is the address you share with people. Your private key (`nsec`) signs you in. Anyone who has your `nsec` can use your profile, and White Noise can't recover a lost one.
@@ -36,6 +40,8 @@ Your public key (`npub`) is the address you share with people. Your private key 
 3. Click **Sign In**.
 
 If White Noise says **That private key isn’t valid. Check it and try again.**, check that you copied the whole key. The sign-in screen accepts an `nsec`, not an encrypted `ncryptsec1` backup; see [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Sign In screen in White Noise for macOS with an empty Private Key field and Use a Remote Signer button." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Sign In accepts an nsec private key or switches to Use a Remote Signer. Select the image to enlarge.</figcaption></figure>
 
 ## Sign in with a remote signer
 

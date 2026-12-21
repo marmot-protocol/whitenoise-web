@@ -2,7 +2,7 @@
 
 White Noise pour macOS fonctionne sur un Mac doté d’une puce Apple avec macOS 15.6 ou une version plus récente. Créez un profil ou connectez-vous avec une identité Nostr que vous possédez déjà.
 
-Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#macos). Les guides de cette application n’ont pas encore de captures d’écran.
+Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#macos). Les captures d’écran montrent une version locale de `v2026.12.21` (build 34) avec des profils synthétiques.
 
 ## Obtenir l’application
 
@@ -16,6 +16,8 @@ Pour compiler l’application vous-même, suivez les [instructions de compilatio
 
 **Résultat attendu :** White Noise s’ouvre sur un écran de bienvenue avec **Se connecter** et **S'inscrire**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Écran de bienvenue de White Noise pour macOS avec les boutons Se connecter et S'inscrire." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">L’écran de bienvenue sur macOS avec Se connecter et S'inscrire. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Créer un nouveau profil
 
 **Votre profil est public.** Tout le monde peut voir votre nom, votre photo et votre texte À propos, y compris les personnes qui utilisent d’autres applications sur le même réseau. Vous pouvez utiliser un pseudonyme comme nom. Les photos peuvent rester en ligne même après leur suppression de votre profil.
@@ -27,6 +29,8 @@ Pour compiler l’application vous-même, suivez les [instructions de compilatio
 
 Si vous partez avant d’avoir terminé, White Noise demande **Abandonner ce profil ?** Cliquez sur **Abandonner** pour effacer ce que vous avez saisi, ou sur **Annuler** pour continuer la modification.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Écran Créez votre profil dans White Noise pour macOS affichant Nom, À propos, Ajouter une photo, la note de visibilité publique et Créer le profil." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Créez votre profil avec un nom synthétique et un texte À propos. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Se connecter avec une clé privée
 
 Votre clé publique (`npub`) est l’adresse que vous partagez avec les autres. Votre clé privée (`nsec`) vous permet de vous connecter. Toute personne qui possède votre `nsec` peut utiliser votre profil. White Noise ne peut pas récupérer une clé privée perdue.
@@ -36,6 +40,8 @@ Votre clé publique (`npub`) est l’adresse que vous partagez avec les autres. 
 3. Cliquez sur **Se connecter**.
 
 Si White Noise affiche **Cette clé privée n’est pas valide. Vérifiez-la et réessayez.**, vérifiez que vous avez copié la clé entière. L’écran de connexion accepte une clé `nsec`, et non une sauvegarde chiffrée `ncryptsec1` ; voir [Import d’une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Écran Se connecter dans White Noise pour macOS avec un champ Clé privée vide et le bouton Utiliser un signataire distant." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Se connecter accepte une clé privée nsec ou permet de passer à Utiliser un signataire distant. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Se connecter avec un signataire distant
 

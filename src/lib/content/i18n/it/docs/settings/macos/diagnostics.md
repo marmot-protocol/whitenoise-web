@@ -6,6 +6,8 @@ Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#m
 
 La prima volta che apri le chat, la finestra **Aiutaci a migliorare White Noise** ti propone le stesse due impostazioni. Entrambe sono disattivate. Se chiudi la finestra senza attivarne una, White Noise le registra entrambe come disattivate. Puoi cambiarle in seguito.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Finestra Aiutaci a migliorare White Noise in White Noise per macOS con entrambi gli interruttori di condivisione facoltativa disattivati." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">La finestra Aiutaci a migliorare White Noise al primo avvio, con entrambe le opzioni di condivisione disattivate per impostazione predefinita. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Apri le impostazioni
 
 Apri Impostazioni, poi **Privacy e sicurezza**. Le opzioni di condivisione si trovano sotto **Diagnostica e miglioramenti**.

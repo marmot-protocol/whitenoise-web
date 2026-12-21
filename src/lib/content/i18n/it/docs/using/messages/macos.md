@@ -16,6 +16,8 @@ Scrivi nel campo **Messaggio** in fondo alla conversazione.
 
 Se un messaggio mostra **Non consegnato**, fai clic su **Riprova**. Lo stato di invio riguarda solo questo Mac e non indica se il destinatario ha letto il messaggio.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise per macOS con una conversazione di gruppo sintetica con messaggi fittizi e il campo di scrittura dei messaggi." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">La vista conversazione di macOS con il menu degli allegati, il campo Messaggio, Emoji, Messaggio vocale e i controlli di dettatura. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Rispondi, reagisci e usa le altre azioni
 
 Passa il puntatore sopra un messaggio per mostrare **Reagisci**, **Rispondi** e **Altro**. Per il menu completo, fai clic sul messaggio con il tasto destro.

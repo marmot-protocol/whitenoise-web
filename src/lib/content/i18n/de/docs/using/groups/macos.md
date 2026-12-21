@@ -15,6 +15,8 @@ Wenn eine der ausgewählten Personen White Noise noch nicht nutzt, weist die App
 
 Die Gruppe öffnet sich und White Noise sendet Einladungen an die ausgewählten Personen.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Bereich „Gruppe einrichten“ in White Noise für macOS mit Gruppenname, Auswahl für „Verschwindende Nachrichten“, gewähltem Mitglied und dem Button „Erstellen“." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">„Gruppe einrichten“ mit Gruppenname, Timer für verschwindende Nachrichten und einem ausgewählten synthetischen Mitglied. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Gruppeninfo öffnen
 
 Wähle die Gruppe und dann **Darstellung > Infofenster einblenden** oder drücke ctrl-Befehlstaste-I. Du kannst auch **Gespräch > Chatinfos anzeigen** wählen. Das Infofenster zeigt den Gruppennamen und die Beschreibung, Schnellaktionen, Mitglieder und den Status.
@@ -25,6 +27,8 @@ Diese Schnellaktionen stehen zur Verfügung.
 - **Selbstlöschend** stellt einen Timer für neue Nachrichten ein. Wähle **Aus**, eine feste Dauer oder **Eigene …**. Wenn jemand vom Senden einer Nachricht bis zum Ablauf ihres Timers durchgehend offline ist, kann die Person die Nachricht verpassen.
 - **Archivieren** blendet die Gruppe in der Liste der aktiven Chats aus. Über den Filter **Archiviert** findest du sie wieder.
 - **Bearbeiten** erscheint, wenn du die Gruppendetails ändern darfst.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Gruppeninfo-Fenster in White Noise für macOS mit Schnellaktionen, Status „Quantensicher“, „Geteilte Medien anzeigen“, „Mitglieder“ und „Meldungen“." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Die Gruppeninfo zeigt Schnellaktionen, Verschlüsselungsstatus, „Geteilte Medien anzeigen“, „Mitglieder“ und „Meldungen“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Namen, Beschreibung oder Bild ändern
 

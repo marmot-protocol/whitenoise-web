@@ -20,6 +20,8 @@ Le premier groupe de pages concerne votre compte : **Profil**, **Clés du profil
 - **Langue** : **Système** suit la langue de votre Mac. Les autres choix modifient White Noise immédiatement.
 - **Réaction au double-clic** : l’emoji ajouté lorsque vous double-cliquez sur un message.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Paramètres Apparence dans White Noise pour macOS affichant le thème Apparence, Langue et Réaction au double-clic." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Apparence contrôle le thème, la langue de l’application et la réaction au double-clic. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Préférences
 
 **Démarrage**
@@ -28,6 +30,8 @@ Le premier groupe de pages concerne votre compte : **Profil**, **Clés du profil
 - **Restaurer la dernière discussion sélectionnée** revient à la dernière conversation que vous aviez ouverte, au lancement et lorsque vous changez de profil.
 
 **Réactions rapides** définit les emojis affichés dans les actions des messages. Cliquez sur une réaction pour la remplacer, ou cliquez dessus en maintenant la touche Contrôle enfoncée pour la déplacer. **Rétablir les valeurs par défaut** remet l’ensemble d’origine.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Paramètres Préférences dans White Noise pour macOS affichant Démarrage, Réactions rapides, Traduction et Dictée." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Préférences regroupe Démarrage, Réactions rapides, Traduction et Dictée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ### Traduction
 
@@ -50,6 +54,8 @@ Les relais permettent à ce compte de publier son profil et de recevoir des invi
 **Avant de rétablir les valeurs par défaut :** **Rétablir les valeurs par défaut…** remplace les deux listes de relais de ce compte par les valeurs par défaut, et les relais que vous avez ajoutés sont supprimés.
 
 Voir [Relais](/docs/settings/relays) pour comprendre le fonctionnement des relais.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Paramètres Relais dans White Noise pour macOS affichant Relais du compte, l’état de connexion, Rétablir les valeurs par défaut et Ajouter un relais." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relais affiche Relais du compte, l’état de connexion, Rétablir les valeurs par défaut et Ajouter un relais. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Agents IA
 

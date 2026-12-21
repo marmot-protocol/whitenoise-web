@@ -16,6 +16,8 @@ Saisissez votre texte dans le champ **Message** en bas de la discussion.
 
 Si un message affiche **Non livré**, cliquez sur **Réessayer**. Le statut « envoyé » s’applique à ce Mac uniquement. Il ne vous dit pas si le destinataire a lu le message.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise pour macOS affichant une conversation de groupe synthétique avec des messages fictifs et la zone de saisie." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">La vue de conversation macOS avec le menu des pièces jointes, le champ Message, Émoji, Message vocal et les commandes de dictée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Répondre, réagir et autres actions
 
 Survolez un message pour afficher **Réagir**, **Répondre** et **Plus**. Pour ouvrir le menu complet, faites un clic droit sur le message.

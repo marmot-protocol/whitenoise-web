@@ -22,6 +22,8 @@ Some content loads from servers outside your chats, and loading it reveals your 
 
 Searching GIPHY for a GIF to send, and searching the web for a profile picture, also send your search to those services.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Privacy & Security settings in White Noise for macOS showing Remote Content and Diagnostics & Improvements toggles." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Privacy &amp; Security controls Remote Content, Diagnostics &amp; Improvements and stored logs. Select the image to enlarge.</figcaption></figure>
+
 ## Blocked users
 
 Blocking hides someone's messages and prevents sending to them in direct chats. Existing history is retained.

@@ -29,6 +29,8 @@ Vous pouvez choisir le contenu des notifications sous **Aperçu**.
 - **Expéditeur uniquement** : la personne qui a envoyé le message, sans le texte.
 - **Tout masquer** : une notification générique, sans expéditeur ni texte.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Paramètres Notifications dans White Noise pour macOS affichant Autoriser les notifications, Notifications locales et les options Aperçu." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Paramètres Notifications affichant l’état d’autorisation, Notifications locales et les choix d’Aperçu. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Agir depuis une notification
 
 Les notifications de message incluent **Répondre** (saisissez votre texte dans **Message** puis cliquez sur **Envoyer**) et **Marquer comme lu** pour vous permettre de réagir sans ramener White Noise au premier plan. Ces deux actions nécessitent de déverrouiller votre Mac avant de s’exécuter.

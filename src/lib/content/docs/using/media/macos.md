@@ -62,6 +62,8 @@ These settings apply to the current profile. Open Settings, then **Data Usage**.
 - **Manage Storage** lists **Largest Attachments** and offers **Remove Older Attachments** and, per chat, **Remove All Attachments…**. Removed attachments stay in their messages, and you can download them again while they're still available.
 - **Media Cache** holds encrypted copies of attachments on this Mac. **Clear Cache…** removes them without removing accounts, messages, drafts or settings. Shared media and encrypted link-preview caches are also cleared when you sign out, unlink or remove an account.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Data Usage settings in White Noise for macOS showing download folder, storage limits, Manage Storage and Media Cache." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Data Usage controls download folders, storage limits, Manage Storage and the encrypted Media Cache. Select the image to enlarge.</figcaption></figure>
+
 ## Related
 
 - [Messages](/docs/using/messages/macos)

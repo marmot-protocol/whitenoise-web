@@ -29,6 +29,8 @@ In **Anteprima**, scegli:
 - **Solo mittente** indica chi ha inviato il messaggio senza mostrarne il testo.
 - **Nascondi tutto** mostra un avviso generico senza mittente né testo.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Impostazioni Notifiche in White Noise per macOS con Consenti notifiche, Notifiche locali e opzioni di Anteprima." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Impostazioni Notifiche con lo stato dell’autorizzazione, Notifiche locali e scelte di Anteprima. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Agisci da una notifica
 
 Le notifiche dei messaggi includono **Rispondi** (scrivi nel campo **Messaggio** e fai clic su **Invia**) e **Segna come letto**, così puoi rispondere senza portare White Noise in primo piano. Entrambe le azioni richiedono di sbloccare il Mac prima di essere eseguite.

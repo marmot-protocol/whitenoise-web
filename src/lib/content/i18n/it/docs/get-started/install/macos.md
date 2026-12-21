@@ -2,7 +2,7 @@
 
 White Noise per macOS richiede un Mac con chip Apple e macOS 15.6 o versione successiva. Puoi creare un profilo o accedere con un’identità Nostr che usi già.
 
-Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Le guide di questa app non includono ancora schermate.
+Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#macos). Gli screenshot mostrano una build locale di `v2026.12.21` (build 34) con profili sintetici.
 
 ## Ottieni l’app
 
@@ -16,6 +16,8 @@ Se invece preferisci compilare l’app in autonomia, segui le [istruzioni di com
 
 **Risultato atteso:** White Noise apre una schermata di benvenuto con i pulsanti **Accedi** e **Registrati**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Schermata di benvenuto di White Noise per macOS con i pulsanti Accedi e Registrati." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">La schermata di benvenuto di macOS con Accedi e Registrati. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Crea un profilo
 
 **Il tuo profilo è pubblico.** Chiunque può vedere nome, foto e informazioni del profilo, anche usando un’altra app sulla stessa rete. Come nome puoi usare un soprannome. Le foto potrebbero restare online anche dopo averle rimosse dal profilo.
@@ -27,6 +29,8 @@ Se invece preferisci compilare l’app in autonomia, segui le [istruzioni di com
 
 Se esci prima di finire, White Noise chiede **Scartare questo profilo?** Fai clic su **Scarta** per eliminare i dati inseriti oppure su **Annulla** per continuare a modificarli.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Schermata Crea il tuo profilo in White Noise per macOS con Nome, Informazioni, Aggiungi foto, l’avviso sulla visibilità pubblica e Crea profilo." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Crea il tuo profilo con un nome sintetico e un testo in Informazioni. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Accedi con una chiave privata
 
 La chiave pubblica (`npub`) è l’indirizzo che condividi. Con la chiave privata (`nsec`) accedi al profilo. Chiunque abbia il tuo `nsec` può usare il tuo profilo. Se lo perdi, White Noise non può recuperarlo.
@@ -36,6 +40,8 @@ La chiave pubblica (`npub`) è l’indirizzo che condividi. Con la chiave privat
 3. Fai clic su **Accedi**.
 
 Se White Noise mostra **Questa chiave privata non è valida. Controllala e riprova.**, verifica di aver copiato tutta la chiave. La schermata di accesso richiede un `nsec`, non un backup cifrato `ncryptsec1`; vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Schermata Accedi in White Noise per macOS con il campo Chiave privata vuoto e il pulsante Usa un firmatario remoto." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Accedi accetta una chiave privata nsec oppure passa a Usa un firmatario remoto. Seleziona l’immagine per ingrandirla.</figcaption></figure>
 
 ## Accedi con un firmatario remoto
 

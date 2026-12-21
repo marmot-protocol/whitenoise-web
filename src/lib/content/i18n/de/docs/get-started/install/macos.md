@@ -2,7 +2,7 @@
 
 White Noise für macOS läuft auf einem Mac mit Apple-Chip und macOS 15.6 oder neuer. Erstelle ein neues Profil oder melde dich mit einer Nostr-Identität an, die du bereits hast.
 
-Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos). Die Anleitungen für diese App haben noch keine Bildschirmfotos.
+Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos). Die Screenshots zeigen einen lokalen Build von `v2026.12.21` (Build 34) mit synthetischen Profilen.
 
 ## App beziehen
 
@@ -16,6 +16,8 @@ Wenn du die App stattdessen selbst bauen möchtest, folge der [Build-Anleitung a
 
 **Erwartetes Ergebnis:** White Noise öffnet sich mit einem Willkommensbildschirm mit **Anmelden** und **Registrieren**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Willkommensbildschirm von White Noise für macOS mit den Buttons „Anmelden“ und „Registrieren“." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Der macOS-Willkommensbildschirm mit „Anmelden“ und „Registrieren“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Neues Profil erstellen
 
 **Dein Profil ist öffentlich.** Jeder kann deinen Namen, dein Foto und **Über** sehen, auch Personen, die andere Apps im selben Netzwerk nutzen. Du kannst einen Spitznamen als Namen verwenden. Fotos können online bleiben, auch nachdem du sie aus deinem Profil entfernt hast.
@@ -27,6 +29,8 @@ Wenn du die App stattdessen selbst bauen möchtest, folge der [Build-Anleitung a
 
 Wenn du abbrichst, bevor du fertig bist, fragt White Noise **Dieses Profil verwerfen?** Klicke auf **Verwerfen**, um deine Eingaben zu verwerfen, oder auf **Abbrechen**, um das Profil weiter zu bearbeiten.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Bildschirm „Erstelle dein Profil“ in White Noise für macOS mit „Name“, „Über“, „Foto hinzufügen“, dem Hinweis zur öffentlichen Sichtbarkeit und „Profil erstellen“." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">„Erstelle dein Profil“ mit einem synthetischen Namen und Über-Text. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Mit einem privaten Schlüssel anmelden
 
 Dein öffentlicher Schlüssel (`npub`) ist die Adresse, die du mit anderen teilst. Mit deinem privaten Schlüssel (`nsec`) meldest du dich an. Jeder, der deinen `nsec` hat, kann dein Profil nutzen, und White Noise kann einen verlorenen nicht wiederherstellen.
@@ -36,6 +40,8 @@ Dein öffentlicher Schlüssel (`npub`) ist die Adresse, die du mit anderen teils
 3. Klicke auf **Anmelden**.
 
 Wenn White Noise **Dieser private Schlüssel ist ungültig. Überprüfe ihn und versuche es erneut.** meldet, prüfe, ob du den ganzen Schlüssel kopiert hast. Der Anmeldebildschirm akzeptiert einen `nsec`, kein verschlüsseltes `ncryptsec1`-Backup; siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Bildschirm „Anmelden“ in White Noise für macOS mit einem leeren Feld „Privater Schlüssel“ und dem Button „Remote-Signer verwenden“." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">„Anmelden“ akzeptiert einen privaten nsec-Schlüssel oder wechselt zu „Remote-Signer verwenden“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Mit einem Remote-Signer anmelden
 

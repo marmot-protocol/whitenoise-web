@@ -20,6 +20,8 @@
 - 在 **語言** 中選擇 **跟隨系統** 會使用 Mac 的語言。選擇其他語言會立即更新 White Noise 介面。
 - **連按兩下回應** 用於設定連按兩下訊息時新增的表情符號。
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="macOS 版 White Noise 中的「外觀」設定，顯示外觀主題、「語言」與「連按兩下回應」。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">「外觀」可控制主題、應用程式語言與連按兩下回應。選取圖片可放大檢視。</figcaption></figure>
+
 ## 偏好設定
 
 **啟動**
@@ -28,6 +30,8 @@
 - **還原上次選擇的聊天** 會在啟動應用程式或切換個人檔案時，回到你上次開啟的對話。
 
 **快捷回應** 用於設定訊息操作中顯示的表情符號。點一下某個表情回應可替換它，按住 Control 並點一下可移動它。**還原預設值** 可復原最初的表情回應。
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="macOS 版 White Noise 中的「偏好設定」，顯示「啟動」、「快捷回應」、「翻譯」與「聽寫」。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">「偏好設定」包含「啟動」、「快捷回應」、「翻譯」與「聽寫」。選取圖片可放大檢視。</figcaption></figure>
 
 ### 翻譯
 
@@ -50,6 +54,8 @@
 **復原預設設定前：** **還原預設值…** 會將該帳號的兩份中繼站清單都替換為預設清單，並移除你新增的中繼站。
 
 有關中繼站的工作方式，請參閱[中繼站](/docs/settings/relays)。
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="macOS 版 White Noise 中的「中繼」設定，顯示「帳戶中繼」、連線狀態、「還原預設值」與「新增中繼」。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">「中繼」顯示「帳戶中繼」、連線狀態、「還原預設值」與「新增中繼」。選取圖片可放大檢視。</figcaption></figure>
 
 ## AI 代理
 

@@ -37,8 +37,11 @@
         "minimumOS": "macOS 15.6",
         "architectures": ["Apple silicon (arm64)"],
         "channel": "GitHub Releases: Developer ID notarized Direct DMG with Sparkle 2 updates; also buildable from source",
-        "evidence": "source-reviewed against v2026.12.21 (build 34)",
-        "behaviorQualification": "Full end-to-end delivery, notification, device-linking and recovery validation pending"
+        "evidence": "source-reviewed against v2026.12.21 (build 34); selected screens navigated in a local macOS build",
+        "screenshots": "Sixteen local macOS build captures covering onboarding, chat, group setup and Settings using synthetic profiles and a fictional two-member group",
+        "captureEvidence": "Local Debug build of v2026.12.21 (34) on macOS 27.2.1; isolated dev data removed after capture",
+        "capturedAt": "2026-12-21",
+        "behaviorQualification": "Full end-to-end delivery across separate devices, notifications, device-linking and recovery validation pending"
     },
     "linux": {
         "source": "7d961e3526b534bd7283e5d409677806c5c64f2c",

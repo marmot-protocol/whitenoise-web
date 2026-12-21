@@ -13,6 +13,8 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 Päivitetyt tiedot näkyvät profiilissa.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Macin White Noisen Profiili-asetukset, joissa näkyvät asetusten sivupalkki, profiilikortti sekä Nimi-, Nostr-osoite- ja Tietoja-kentät." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Profiili-asetukset, joissa ovat Nimi, Nostr-osoite, Tietoja sekä Lisää profiili sivupalkissa. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Oman julkisen avaimen jakaminen
 
 Muut löytävät sinut julkisen avaimesi (npub) avulla. Avaa asetuksista **Profiilin avaimet**. Valitse kohdassa **Julkinen avain** **Kopioi npub** tai **Näytä npubin QR-koodi**, jos haluat näyttää toiselle skannattavan koodin.

@@ -12,6 +12,8 @@ Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#m
 
 Se la persona non usa ancora White Noise, fai clic su **Invitare** per condividere un invito a scaricare l’app.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Pannello di ricerca Nuova chat in White Noise per macOS con il risultato della ricerca di un contatto per un profilo sintetico." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Cerca un profilo sintetico per npub o per nome in Nuova chat. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Apri le informazioni di una persona
 
 - In una chat diretta, scegli **Vista > Mostra inspector** o premi Ctrl-Comando-I.

@@ -13,6 +13,8 @@ Il testo si basa sul [codice sorgente esaminato per macOS](/docs/compatibility#m
 
 Il profilo mostra le informazioni aggiornate.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Impostazioni Profilo in White Noise per macOS con la barra laterale delle impostazioni, la scheda del profilo e i campi Nome, Indirizzo Nostr e Informazioni." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Impostazioni Profilo con Nome, Indirizzo Nostr, Informazioni e Aggiungi profilo nella barra laterale. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Condividi la chiave pubblica
 
 Gli altri usano la tua chiave pubblica (npub) per trovarti. Nelle impostazioni apri **Chiavi del profilo**. In **Chiave pubblica**, fai clic su **Copia npub** oppure su **Mostra il codice QR del npub** per mostrare un codice che un’altra persona può scansionare.

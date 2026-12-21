@@ -63,6 +63,8 @@ En fazla 20 cihaz bağlayabilirsiniz. **Cihazlarınız** bölümündeki **Cihaz�
 
 **Oturum açma işlemlerini kontrol edin.** White Noise, cihazlarınızın hiçbirinin tanımadığı profil oturum açma işlemlerini **Oturum Açmalar** altında listeler. Bu işlemlerden birini siz yapmadıysanız **Bu ben değildim…** düğmesini tıklayın. Başka biri özel anahtarınızı ele geçirmiş olabilir. Tanımadığınız cihazları kaldırın ve yeni bir hesaba geçmeyi değerlendirin.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Cihaz Ekle, Bu Mac’i Bağla ve tanınmayan Oturum Açmalar listesini gösteren macOS için White Noise Cihazlar ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Cihaz Ekle, Bu Mac’i Bağla ve tanınmayan Oturum Açmalar listesini içeren Cihazlar ayarları. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Şifreli yedeği içe aktarma
 
 White Noise, parolayla korunan kimlik yedeklerini NIP-49 `ncryptsec1` dizeleri olarak dışa aktarır. Mevcut oturum açma ekranları şifresi çözülmüş bir özel anahtar (`nsec`) gerektirir. Bir profili silmeden veya uygulama verilerini silmeden önce mevcut bir kurulumda oturumunuzu açık tutun ve `ncryptsec1` yedeğinizin şifresini çözmek için güvenilir bir yerel yönteminiz olduğunu doğrulayın. Bkz. [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import).

@@ -2,7 +2,7 @@
 
 White Noise toimii Applen sirulla varustetussa Macissa, jossa on macOS 15.6 tai uudempi. Luo uusi profiili tai kirjaudu sisään nykyisellä Nostr-identiteetilläsi.
 
-Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos). Tämän sovelluksen oppaissa ei vielä ole kuvakaappauksia.
+Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos). Kuvakaappaukset ovat julkaisun `v2026.12.21` (koonti 34) paikallisesta koontiversiosta synteettisillä profiileilla.
 
 ## Hanki sovellus
 
@@ -16,6 +16,8 @@ Jos haluat koostaa sovelluksen itse, noudata [GitHubin koontiohjeita](https://gi
 
 **Tervetulonäkymä.** White Noise avautuu näkymään, jossa ovat **Kirjaudu sisään** ja **Rekisteröidy**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Macin White Noisen tervetulonäkymä, jossa ovat Kirjaudu sisään- ja Rekisteröidy-painikkeet." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">macOS:n tervetulonäkymä, jossa ovat Kirjaudu sisään ja Rekisteröidy. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Uuden profiilin luominen
 
 **Profiilisi on julkinen.** Kuka tahansa voi nähdä nimesi, kuvasi ja esittelysi, myös samaa verkkoa muilla sovelluksilla käyttävät ihmiset. Voit käyttää nimenä lempinimeä. Kuvat voivat jäädä verkkoon, vaikka poistaisit ne profiilistasi.
@@ -27,6 +29,8 @@ Jos haluat koostaa sovelluksen itse, noudata [GitHubin koontiohjeita](https://gi
 
 Jos poistut ennen kuin olet valmis, White Noise kysyy **Hylätäänkö tämä profiili?**. Valitse **Hylkää**, jos haluat poistaa antamasi tiedot, tai **Peruuta**, jos haluat jatkaa muokkaamista.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Macin White Noisen Luo profiilisi -näkymä, jossa näkyvät Nimi, Tietoja, Lisää kuva, huomautus julkisuudesta ja Luo profiili." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Luo profiilisi -näkymä synteettisellä nimellä ja Tietoja-tekstillä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Kirjautuminen yksityisellä avaimella
 
 Julkinen avaimesi (`npub`) on osoite, jonka jaat muille. Yksityisellä avaimellasi (`nsec`) kirjaudut sisään. Kuka tahansa, jolla on `nsec`-avaimesi, voi käyttää profiiliasi. White Noise ei voi palauttaa kadonnutta avainta.
@@ -36,6 +40,8 @@ Julkinen avaimesi (`npub`) on osoite, jonka jaat muille. Yksityisellä avaimella
 3. Valitse **Kirjaudu sisään**.
 
 Jos White Noise ilmoittaa **Yksityinen avain ei kelpaa. Tarkista se ja yritä uudelleen.**, varmista, että kopioit avaimen kokonaan. Kirjautumisnäkymä hyväksyy `nsec`-avaimen, ei salattua `ncryptsec1`-varmuuskopiota. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Macin White Noisen Kirjaudu sisään -näkymä, jossa on tyhjä Yksityinen avain -kenttä ja Käytä etäallekirjoittajaa -painike." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Kirjaudu sisään hyväksyy nsec-yksityisavaimen tai vaihtaa Käytä etäallekirjoittajaa -toimintoon. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Kirjautuminen etäallekirjoittajalla
 

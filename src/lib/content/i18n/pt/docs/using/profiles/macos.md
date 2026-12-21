@@ -13,6 +13,8 @@ O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compati
 
 O perfil mostra as informações atualizadas.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Configurações de Perfil no White Noise para macOS mostrando a barra lateral de configurações, o cartão de perfil e os campos Nome, Endereço Nostr e Sobre." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Configurações de Perfil com Nome, Endereço Nostr, Sobre e Adicionar perfil na barra lateral. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Compartilhar sua chave pública
 
 As pessoas usam sua chave pública (npub) para encontrar você. Nas configurações, abra **Chaves do perfil**. Em **Chave pública**, clique em **Copiar npub** ou em **Mostrar o código QR do npub** para exibir um código que outra pessoa pode escanear.

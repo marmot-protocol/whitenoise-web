@@ -29,6 +29,8 @@ Under **Preview**, choose:
 - **Sender only**: who the message is from, without the text.
 - **Hide all**: a generic notice with no sender or text.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Notifications settings in White Noise for macOS showing Allow Notifications, Local notifications and Preview options." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Notifications settings showing permission status, Local notifications and Preview choices. Select the image to enlarge.</figcaption></figure>
+
 ## Act from a notification
 
 Message notifications include **Reply** (enter text in **Message** and click **Send**) and **Mark as Read** so you can respond without bringing White Noise to the front. Both actions require unlocking your Mac before they run.

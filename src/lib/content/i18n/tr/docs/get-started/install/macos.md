@@ -2,7 +2,7 @@
 
 macOS için White Noise, Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü Mac’lerde çalışır. Yeni bir profil oluşturun veya mevcut Nostr kimliğinizle oturum açın.
 
-Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır. Bu uygulamanın kılavuzlarında henüz ekran görüntüsü yoktur.
+Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır. Ekran görüntüleri, yapay profillerle `v2026.12.21` (derleme 34) sürümünün yerel bir derlemesini gösterir.
 
 ## Uygulamayı edinin
 
@@ -16,6 +16,8 @@ Uygulamayı kendiniz derlemek isterseniz [GitHub’daki derleme talimatlarını]
 
 White Noise açıldığında karşılama ekranında **Oturum aç** ve **Kayıt Ol** seçenekleri görünür.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Oturum aç ve Kayıt Ol düğmelerini içeren macOS için White Noise karşılama ekranı." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Oturum aç ve Kayıt Ol seçeneklerinin bulunduğu macOS karşılama ekranı. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Yeni bir profil oluşturun
 
 **Profiliniz herkese açıktır.** Aynı ağdaki başka uygulamaları kullananlar da dahil olmak üzere herkes adınızı, fotoğrafınızı ve hakkınızdaki açıklamayı görebilir. Ad olarak takma ad kullanabilirsiniz. Profilinizden kaldırdığınız fotoğraflar internette kalabilir.
@@ -27,6 +29,8 @@ White Noise açıldığında karşılama ekranında **Oturum aç** ve **Kayıt O
 
 İşlemi bitirmeden çıkarsanız White Noise **Bu Profilden Vazgeçilsin mi?** diye sorar. Girdiklerinizi silmek için **Vazgeç**, düzenlemeye devam etmek için **İptal** düğmesini tıklayın.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Ad, Hakkında, Fotoğraf Ekle, herkese açık görünürlük notu ve Profil Oluştur düğmesini gösteren macOS için White Noise Profilinizi Oluşturun ekranı." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Yapay bir ad ve Hakkında metniyle Profilinizi Oluşturun ekranı. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Özel anahtarla oturum açın
 
 Açık anahtarınız (`npub`), başkalarıyla paylaştığınız adrestir. Özel anahtarınız (`nsec`) oturum açmanızı sağlar. `nsec` anahtarınıza sahip olan herkes profilinizi kullanabilir. White Noise kaybettiğiniz bir anahtarı kurtaramaz.
@@ -36,6 +40,8 @@ Açık anahtarınız (`npub`), başkalarıyla paylaştığınız adrestir. Özel
 3. **Oturum aç** düğmesini tıklayın.
 
 White Noise **Bu özel anahtar geçerli değil. Kontrol edip tekrar deneyin.** uyarısını gösterirse anahtarın tamamını kopyaladığınızı kontrol edin. Oturum açma ekranı şifreli bir `ncryptsec1` yedeği değil, bir `nsec` kabul eder; [Şifreli yedeği içe aktarma](/docs/settings/identity#encrypted-backup-import) bölümüne bakın.
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Boş Özel anahtar alanı ve Uzak İmzalayıcı Kullan düğmesiyle macOS için White Noise Oturum aç ekranı." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Oturum aç ekranı bir nsec özel anahtarı kabul eder veya Uzak İmzalayıcı Kullan seçeneğine geçer. Büyütmek için görsele tıklayın.</figcaption></figure>
 
 ## Uzak imzalayıcıyla oturum açın
 

@@ -63,6 +63,8 @@ Puoi collegare fino a 20 dispositivi. In **I tuoi dispositivi**, **Rimuovi dispo
 
 **Controlla gli accessi:** in **Accessi**, White Noise elenca gli accessi al profilo che nessuno dei tuoi dispositivi riconosce. Se un accesso non è tuo, fai clic su **Non ero io…**. Qualcun altro potrebbe avere la tua chiave privata. Rimuovi i dispositivi che non riconosci e valuta se passare a un nuovo account.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Impostazioni Dispositivi in White Noise per macOS con Aggiungi dispositivo, Collega questo Mac e Accessi non riconosciuti." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Impostazioni Dispositivi con Aggiungi dispositivo, Collega questo Mac e l’elenco degli Accessi non riconosciuti. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Importare un backup cifrato
 
 White Noise esporta i backup dell’identità protetti da password come stringhe NIP-49 `ncryptsec1`. Le attuali schermate di accesso richiedono una chiave privata decifrata (`nsec`). Prima di eliminare un profilo o cancellare i dati dell’app, mantieni connessa un’installazione esistente e verifica di avere un metodo affidabile per decifrare in locale il backup `ncryptsec1`. Vedi [Importare un backup cifrato](/docs/settings/identity#encrypted-backup-import).

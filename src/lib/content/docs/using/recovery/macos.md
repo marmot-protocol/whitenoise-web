@@ -63,6 +63,8 @@ You can link up to 20 devices. In **Your Devices**, **Remove Device…** removes
 
 **Check sign-ins:** under **Sign-Ins**, White Noise lists sign-ins to your profile that none of your devices recognizes. If one wasn't you, click **This Wasn’t Me…**. Someone else may have your private key: remove any device you don't recognize, and consider moving to a new account.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Devices settings in White Noise for macOS showing Add Device, Link This Mac and unrecognized Sign-Ins." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Devices settings with Add Device, Link This Mac and the unrecognized Sign-Ins list. Select the image to enlarge.</figcaption></figure>
+
 ## Encrypted backup import
 
 White Noise exports password-protected identity backups as NIP-49 `ncryptsec1` strings. The current sign-in screens require a decrypted private key (`nsec`). Before you delete a profile or erase app data, keep an existing installation signed in and confirm a trusted local method to decrypt your `ncryptsec1` backup. See [Encrypted backup import](/docs/settings/identity#encrypted-backup-import).

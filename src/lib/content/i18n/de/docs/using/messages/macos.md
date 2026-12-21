@@ -16,6 +16,8 @@ Schreibe in das Feld **Nachricht** unten im Gespräch.
 
 Wenn eine Nachricht **Nicht geliefert** anzeigt, klicke auf **Erneut versuchen**. Der Sendestatus gilt für diesen Mac. Er zeigt nicht, ob die andere Person die Nachricht gelesen hat.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise für macOS mit einer synthetischen Gruppenunterhaltung, fiktiven Nachrichten und der Eingabeleiste." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Die macOS-Gesprächsansicht mit Anhangsmenü, dem Feld „Nachricht“, „Emoji“, „Sprachnachricht“ und der Diktatsteuerung. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Antworten, reagieren und weitere Aktionen
 
 Bewege den Zeiger über eine Nachricht, um **Reagieren**, **Antworten** und **Mehr** zu sehen. Per Rechtsklick öffnest du das vollständige Menü.

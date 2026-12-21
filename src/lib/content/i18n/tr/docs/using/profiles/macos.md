@@ -13,6 +13,8 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 Güncellenen bilgiler profilinizde görünür.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Ayarlar kenar çubuğu, profil kartı, Ad, Nostr adresi ve Hakkında alanlarını gösteren macOS için White Noise Profil ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Kenar çubuğunda Profil Ekle seçeneği ile Ad, Nostr adresi ve Hakkında alanlarını içeren Profil ayarları. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Açık anahtarınızı paylaşın
 
 İnsanlar sizi bulmak için açık anahtarınızı (npub) kullanır. Ayarlar’da **Profil anahtarları** bölümünü açın. **Açık anahtar** altında **npub’u kopyala** düğmesini tıklayın. Başka birinin tarayabileceği bir kod için **npub QR kodunu göster** düğmesini tıklayın.

@@ -16,6 +16,8 @@ Digite no campo **Mensagem** na parte inferior de uma conversa.
 
 Se a mensagem mostrar **Não entregue**, clique em **Tentar novamente**. O status de envio indica o progresso neste Mac e não confirma que a outra pessoa leu a mensagem.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise para macOS mostrando uma conversa de grupo sintética com mensagens fictícias e o campo de composição de mensagens." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">A visualização de conversa no macOS com o menu de anexos, campo Mensagem, Emoji, Mensagem de voz e controles de ditado. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Responder, reagir e outras ações
 
 Passe o cursor sobre uma mensagem para ver **Reagir**, **Responder** e **Mais**. Para abrir o menu inteiro, clique com o botão direito na mensagem.

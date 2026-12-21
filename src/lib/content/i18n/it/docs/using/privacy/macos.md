@@ -22,6 +22,8 @@ Alcuni contenuti vengono caricati da server esterni alla chat. Quando li carichi
 
 Anche quando cerchi su GIPHY una GIF da inviare o cerchi sul web una foto per il profilo, i termini di ricerca vengono inviati ai rispettivi servizi.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Impostazioni Privacy e sicurezza in White Noise per macOS con gli interruttori Contenuti remoti e Diagnostica e miglioramenti." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Privacy e sicurezza controlla Contenuti remoti, Diagnostica e miglioramenti e i log archiviati. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Utenti bloccati
 
 Quando blocchi una persona, i suoi messaggi vengono nascosti e non puoi più scriverle nelle chat dirette. La cronologia esistente viene conservata.

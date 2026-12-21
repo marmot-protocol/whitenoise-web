@@ -20,6 +20,8 @@
 - 在 **语言** 中选择 **跟随系统** 会使用 Mac 的语言。选择其他语言会立即更新 White Noise 界面。
 - **双击回应** 用于设置双击消息时添加的表情符号。
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="macOS 版 White Noise 中的“外观”设置，显示外观主题、“语言”和“双击回应”。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“外观”用于控制主题、应用语言和双击回应。点选图片可放大。</figcaption></figure>
+
 ## 偏好设置
 
 **启动**
@@ -28,6 +30,8 @@
 - **恢复上次选择的聊天** 会在启动应用或切换个人资料时，回到你上次打开的对话。
 
 **快捷回应** 用于设置消息操作中显示的表情符号。点击某个表情回应可替换它，按住 Control 并点击可移动它。**恢复默认值** 可恢复最初的表情回应。
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="macOS 版 White Noise 中的“偏好设置”，显示“启动”、“快捷回应”、“翻译”和“听写”。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“偏好设置”包含“启动”、“快捷回应”、“翻译”和“听写”。点选图片可放大。</figcaption></figure>
 
 ### 翻译
 
@@ -50,6 +54,8 @@
 **恢复默认设置前：** **恢复默认值…** 会将该账号的两份中继列表都替换为默认列表，并移除你添加的中继。
 
 有关中继的工作方式，请参阅[中继](/docs/settings/relays)。
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="macOS 版 White Noise 中的“中继”设置，显示“账户中继”、连接状态、“恢复默认值”和“添加中继”。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“中继”显示“账户中继”、连接状态、“恢复默认值”和“添加中继”。点选图片可放大。</figcaption></figure>
 
 ## AI 代理
 

@@ -63,6 +63,8 @@ Vous pouvez associer jusqu’à 20 appareils. Sous **Vos appareils**, **Retirer 
 
 **Vérifier les connexions :** sous **Connexions**, White Noise répertorie les connexions à votre profil qu’aucun de vos appareils ne reconnaît. Si vous n’êtes pas à l’origine d’une connexion, cliquez sur **Ce n’était pas moi…**. Il se peut que quelqu’un d’autre ait votre clé privée. Retirez les appareils que vous ne reconnaissez pas et envisagez de passer à un nouveau compte.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Paramètres Appareils dans White Noise pour macOS affichant Ajouter un appareil, Associer ce Mac et les Connexions non reconnues." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Paramètres Appareils avec Ajouter un appareil, Associer ce Mac et la liste des Connexions non reconnues. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Importer une sauvegarde chiffrée
 
 White Noise exporte les sauvegardes d’identité protégées par mot de passe sous forme de chaînes NIP-49 `ncryptsec1`. Les écrans de connexion actuels exigent une clé privée déchiffrée (`nsec`). Avant de supprimer un profil ou d’effacer les données de l’application, gardez une installation existante connectée et vérifiez que vous disposez d’une méthode locale de confiance pour déchiffrer votre sauvegarde `ncryptsec1`. Voir [Importer une sauvegarde chiffrée](/docs/settings/identity#encrypted-backup-import).

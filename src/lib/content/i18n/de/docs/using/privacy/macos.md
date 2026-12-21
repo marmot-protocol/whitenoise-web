@@ -22,6 +22,8 @@ Manche Inhalte werden von Servern außerhalb deiner Chats geladen, und beim Lade
 
 Wenn du bei GIPHY nach einem GIF zum Senden suchst oder im Web nach einem Profilbild, wird deine Suche ebenfalls an diese Dienste gesendet.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Einstellungen unter „Datenschutz & Sicherheit“ in White Noise für macOS mit Schaltern für „Externe Inhalte“ und „Diagnose & Verbesserungen“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Unter „Datenschutz &amp; Sicherheit“ steuerst du „Externe Inhalte“, „Diagnose &amp; Verbesserungen“ und gespeicherte Protokolle. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Blockierte Nutzer
 
 Blockieren blendet die Nachrichten einer Person aus und verhindert in Direktchats, dass du ihr etwas sendest. Der bisherige Verlauf bleibt erhalten.

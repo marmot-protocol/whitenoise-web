@@ -12,6 +12,8 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos).
 
 If they aren't on White Noise yet, click **Invite** to share an invitation to download the app.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="New Chat search panel in White Noise for macOS showing a contact lookup result for a synthetic profile." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Look up a synthetic profile by npub or name in New Chat. Select the image to enlarge.</figcaption></figure>
+
 ## Open a person's info
 
 - In a direct chat, choose **View > Show Inspector** or press Control-Command-I.

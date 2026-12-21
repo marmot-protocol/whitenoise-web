@@ -13,6 +13,8 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos). To open Set
 
 Expected result: the profile shows your updated details.
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="Profile settings in White Noise for macOS showing the settings sidebar, profile card, Name, Nostr address and About fields." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Profile settings with Name, Nostr address, About and Add Profile in the sidebar. Select the image to enlarge.</figcaption></figure>
+
 ## Share your public key
 
 Your public key (npub) is what people use to find you. In Settings, open **Profile Keys**. Under **Public Key**, click **Copy npub**, or click **Show npub QR code** for a code someone can scan.

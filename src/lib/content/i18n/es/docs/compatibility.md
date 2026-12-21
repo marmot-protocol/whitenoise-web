@@ -42,8 +42,8 @@ Los controles para crear un chat nuevo difieren entre estas versiones de referen
 Requiere macOS 15.6 o posterior en una Mac con chip de Apple. Consigue la imagen de disco notarizada con Developer ID (`White-Noise-macOS-arm64.dmg`) desde [Descargar](/download) o [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), o compílala desde el [repositorio del código fuente](https://github.com/marmot-protocol/whitenoise-mac); consulta [Instala y configura White Noise](/docs/get-started/install/macos).
 
 - Versión: `v2026.12.21`, compilación 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, comprobada el 21 de diciembre de 2026. Las compilaciones directas en DMG incluyen actualizaciones automáticas mediante Sparkle 2 (**White Noise > Buscar actualizaciones…**).
-- Evidencia: revisión del código fuente de `v2026.12.21` (compilación 34). Las guías de macOS aún no tienen capturas de pantalla.
-- Comprobaciones pendientes: entrega completa de mensajes de extremo a extremo, notificaciones, vinculación de dispositivos y recuperación.
+- Capturas de pantalla: dieciséis capturas en inglés tomadas de una compilación local Debug sin modificar de `v2026.12.21` (compilación 34) en macOS 27.2.1, con perfiles sintéticos y un grupo ficticio de dos miembros, con el uso compartido de diagnósticos desactivado. Los datos de desarrollo aislados se eliminaron después de la captura.
+- Comprobaciones pendientes: entrega de extremo a extremo entre dispositivos separados, acciones desde notificaciones de escritorio, vinculación de dispositivos y recuperación.
 
 ### Computadora del conector de agentes
 

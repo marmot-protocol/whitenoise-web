@@ -63,6 +63,8 @@ Você pode vincular até 20 dispositivos. Em **Seus dispositivos**, **Remover di
 
 **Confira os logins:** Em **Logins**, o White Noise lista os logins no seu perfil que nenhum dos seus dispositivos reconhece. Se encontrar um que você não fez, clique em **Não fui eu…**. Outra pessoa pode ter a chave privada. Remova os dispositivos que você não reconhece e considere mudar para uma conta nova.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Configurações de Dispositivos no White Noise para macOS mostrando Adicionar dispositivo, Vincular este Mac e Logins não reconhecidos." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Configurações de Dispositivos com Adicionar dispositivo, Vincular este Mac e a lista de Logins não reconhecidos. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Importação de backup criptografado
 
 O White Noise exporta backups de identidade protegidos por senha como strings NIP-49 `ncryptsec1`. As telas de login atuais exigem uma chave privada descriptografada (`nsec`). Antes de excluir um perfil ou apagar os dados do app, mantenha uma instalação existente conectada e confirme um método local confiável para descriptografar seu backup `ncryptsec1`. Veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).

@@ -16,6 +16,8 @@
 
 如果消息显示 **未交付**，点击 **重试**。发送状态仅反映这台 Mac 的发送情况，无法确认收件人是否已读。
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="macOS 版 White Noise 界面，显示一个包含虚构消息的合成群组对话和消息输入栏。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">macOS 对话视图，带有附件菜单、“输入消息”栏、“表情符号”、“语音消息”和听写控件。点选图片可放大。</figcaption></figure>
+
 ## 回复、回应及其他操作
 
 将指针移到消息上，可以看到 **回应**、**回复** 和 **更多**。右键点击消息可打开完整菜单。

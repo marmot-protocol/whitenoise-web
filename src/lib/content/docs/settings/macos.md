@@ -20,6 +20,8 @@ The first group of pages is about your account: **Profile**, **Profile Keys**, *
 - **Language**: **System** follows your Mac language. Other choices update White Noise immediately.
 - **Double-Click Reaction**: the emoji added when you double-click a message.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Appearance settings in White Noise for macOS showing Appearance theme, Language and Double-Click Reaction." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Appearance controls theme, app language and double-click reaction. Select the image to enlarge.</figcaption></figure>
+
 ## Preferences
 
 **Startup**
@@ -28,6 +30,8 @@ The first group of pages is about your account: **Profile**, **Profile Keys**, *
 - **Restore last selected chat** returns to the conversation you last had open, on launch and when you switch profiles.
 
 **Quick Reactions** sets the emoji shown in message actions. Click a reaction to replace it, or Control-click it to move it. **Restore Defaults** puts back the original set.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Preferences settings in White Noise for macOS showing Startup, Quick Reactions, Translation and Dictation." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Preferences holds Startup, Quick Reactions, Translation and Dictation. Select the image to enlarge.</figcaption></figure>
 
 ### Translation
 
@@ -50,6 +54,8 @@ Relays let this account publish its profile and receive invitations to new chats
 **Before you restore defaults:** **Restore Defaults…** replaces both relay lists for this account with the defaults, and relays you added are removed.
 
 See [Relays](/docs/settings/relays) for how relays work.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Relays settings in White Noise for macOS showing Account Relays, connection status, Restore Defaults and Add Relay." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relays shows Account Relays, connection status, Restore Defaults and Add Relay. Select the image to enlarge.</figcaption></figure>
 
 ## AI Agents
 

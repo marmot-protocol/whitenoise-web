@@ -20,6 +20,8 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 - **Dil** ayarında **Sistem**, Mac’inizin dilini kullanır. Başka bir dil seçerseniz White Noise hemen o dile geçer.
 - **Çift Tıklama Tepkisi**, bir mesaja çift tıkladığınızda eklenen emojiyi belirler.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Görünüm teması, Dil ve Çift Tıklama Tepkisi seçeneklerini gösteren macOS için White Noise Görünüm ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Görünüm; temayı, uygulama dilini ve çift tıklama tepkisini denetler. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Tercihler
 
 **Başlangıç**
@@ -28,6 +30,8 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 - **Son seçilen sohbeti geri yükle**, uygulamayı başlattığınızda veya profil değiştirdiğinizde en son açık olan görüşmeyi yeniden açar.
 
 **Hızlı tepkiler**, mesaj işlemlerinde gösterilen emojileri belirler. Bir tepkiyi değiştirmek için üzerine tıklayın. Yerini değiştirmek için Kontrol tuşunu basılı tutarak tıklayın. **Varsayılanları geri yükle** ilk emoji grubunu geri getirir.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Başlangıç, Hızlı tepkiler, Çeviri ve Dikte bölümlerini gösteren macOS için White Noise Tercihler ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Tercihler; Başlangıç, Hızlı tepkiler, Çeviri ve Dikte ayarlarını barındırır. Büyütmek için görsele tıklayın.</figcaption></figure>
 
 ### Çeviri
 
@@ -50,6 +54,8 @@ Röleler, bu hesabın profilini yayımlamasını ve yeni sohbet davetleri almas�
 **Varsayılanları geri yüklemeden önce** bu işlemin kapsamını kontrol edin. **Varsayılanları Geri Yükle…** bu hesaba ait iki röle listesini de varsayılanlarla değiştirir. Eklediğiniz röleler kaldırılır.
 
 Rölelerin nasıl çalıştığını öğrenmek için [Röleler](/docs/settings/relays) kılavuzuna bakın.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Hesap relayleri, bağlantı durumu, Varsayılanları Geri Yükle ve Relay ekle seçeneklerini gösteren macOS için White Noise Relayler ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relayler; Hesap relayleri, bağlantı durumu, Varsayılanları Geri Yükle ve Relay ekle seçeneklerini gösterir. Büyütmek için görsele tıklayın.</figcaption></figure>
 
 ## Yapay zekâ ajanları
 

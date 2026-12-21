@@ -62,6 +62,8 @@ Bu ayarlar yalnızca geçerli profili etkiler. Ayarlar’ı ve ardından **Veri 
 - **Depolama alanını yönet**, **En büyük ekler** listesini gösterir. **Eski ekleri kaldır** ve her sohbet için **Tüm ekleri kaldır…** seçeneklerini sunar. Yerel kopyalarını kaldırdığınız ekler mesajlarda görünmeye devam eder. Erişilebilir oldukları sürece ekleri yeniden indirebilirsiniz.
 - **Medya önbelleği**, eklerin şifreli kopyalarını bu Mac’te tutar. **Önbelleği temizle…** bu kopyaları kaldırır. Hesaplar, mesajlar, taslaklar ve ayarlar korunur. Paylaşılan medya ve şifreli bağlantı önizleme önbellekleri, oturumu kapattığınızda, bağlantıyı kaldırdığınızda veya bir hesabı sildiğinizde de temizlenir.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="İndirme klasörü, depolama sınırları, Depolama alanını yönet ve Medya önbelleği seçeneklerini gösteren macOS için White Noise Veri Kullanımı ayarları." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Veri Kullanımı; indirme klasörlerini, depolama sınırlarını, Depolama alanını yönet seçeneğini ve şifreli Medya önbelleğini denetler. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## İlgili konular
 
 - [Mesajlar](/docs/using/messages/macos)

@@ -20,6 +20,8 @@ El primer grupo de páginas reúne los ajustes de tu cuenta. Incluye **Perfil**,
 - En **Idioma**, **Sistema** usa el idioma del Mac. Si eliges otro idioma, White Noise se actualiza al instante.
 - En **Reacción con doble clic**, elige el emoji que se añade cuando haces doble clic en un mensaje.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Ajustes de Apariencia en White Noise para macOS con tema de Apariencia, Idioma y Reacción con doble clic." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Apariencia controla el tema, el idioma de la app y la reacción con doble clic. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Preferencias
 
 **Inicio**
@@ -28,6 +30,8 @@ El primer grupo de páginas reúne los ajustes de tu cuenta. Incluye **Perfil**,
 - **Restaurar el último chat seleccionado** vuelve al último chat abierto cuando inicias la app o cambias de perfil.
 
 **Reacciones rápidas** controla qué emojis aparecen en el menú de acciones del mensaje. Haz clic en una reacción para cambiarla o mantén pulsada la tecla Control mientras haces clic para moverla. **Restaurar valores predeterminados** recupera los emojis originales.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Ajustes de Preferencias en White Noise para macOS con Inicio, Reacciones rápidas, Traducción y Dictado." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Preferencias reúne Inicio, Reacciones rápidas, Traducción y Dictado. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ### Traducción
 
@@ -50,6 +54,8 @@ Los relés permiten que esta cuenta publique su perfil y reciba invitaciones a c
 **Antes de restaurar los valores predeterminados**, ten en cuenta que **Restaurar valores predeterminados…** sustituye las dos listas de relés de esta cuenta por las listas predeterminadas. Se quitan los relés que hayas añadido.
 
 Consulta [Relés](/docs/settings/relays) para saber cómo funcionan.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Ajustes de Relés en White Noise para macOS con Relés de la cuenta, estado de conexión, Restaurar valores predeterminados y Añadir relé." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relés muestra Relés de la cuenta, el estado de conexión, Restaurar valores predeterminados y Añadir relé. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Agentes de IA
 

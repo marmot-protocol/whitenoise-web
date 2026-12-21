@@ -6,6 +6,8 @@ O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compati
 
 Na primeira vez que você abre a lista de conversas, o painel **Ajude a melhorar o White Noise** mostra essas duas opções. Ambas vêm desativadas. Se você fechar o painel sem ativar nenhuma, as duas ficam marcadas como desativadas. Você pode mudar a escolha depois.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Painel Ajude a melhorar o White Noise no White Noise para macOS com as duas opções de compartilhamento opcional desativadas." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">O painel Ajude a melhorar o White Noise no primeiro acesso, com as duas escolhas de compartilhamento desativadas por padrão. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Abrir os controles
 
 Abra as configurações e selecione **Privacidade e segurança**. As opções de compartilhamento estão em **Diagnóstico e melhorias**.

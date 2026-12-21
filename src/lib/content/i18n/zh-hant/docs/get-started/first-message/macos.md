@@ -14,12 +14,16 @@ White Noise 尋找此人時，面板會顯示 **正在搜尋你的網路...**。
 
 如果你們已有聊天，White Noise 會顯示帶有對方姓名的 **與[姓名]的對話**。選擇一個對話繼續，或點一下 **開始新的對話**。
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="macOS 版 White Noise 中的「新聊天」搜尋面板，顯示一個合成個人檔案的聯絡人尋找結果。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">在「新聊天」中貼上 npub 或輸入名稱以尋找聯絡人。選取圖片可放大檢視。</figcaption></figure>
+
 ## 傳送第一條訊息
 
 1. 在對話底部的 **輸入訊息** 輸入欄中輸入內容。
 2. 按 Return 傳送。若想換行，請按 Shift-Return。
 
 **預期結果：** 文字會出現在聊天中。狀態僅表示這台 Mac 上的進度。收件人可能仍處於離線狀態，或還沒有讀到訊息。
+
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="macOS 版 White Noise 畫面，顯示一個包含虛構訊息的合成群組對話與訊息輸入列。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">顯示已傳送訊息與訊息輸入列的合成群組對話。選取圖片可放大檢視。</figcaption></figure>
 
 如果訊息顯示 **未交付**，請點一下 **重試**。如果多次傳送失敗，請參閱[訊息送達問題](/docs/troubleshooting/delivery)。
 

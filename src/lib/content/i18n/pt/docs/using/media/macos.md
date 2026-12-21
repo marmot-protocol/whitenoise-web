@@ -62,6 +62,8 @@ Essas configurações se aplicam ao perfil atual. Abra as configurações e sele
 - **Gerenciar armazenamento** lista os **Maiores anexos**. Você pode usar **Remover anexos antigos** ou, em uma conversa específica, **Remover todos os anexos…**. Os anexos removidos continuam nas mensagens e você pode baixá-los de novo enquanto estiverem disponíveis.
 - **Cache de mídia** guarda cópias criptografadas dos anexos neste Mac. **Limpar cache…** apaga essas cópias e mantém as contas, mensagens, rascunhos e configurações. Os caches de mídia compartilhada e de pré-visualizações de links criptografadas também são limpos quando você sai, desvincula ou remove uma conta.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Configurações de Uso de dados no White Noise para macOS mostrando pasta de downloads, limites de armazenamento, Gerenciar armazenamento e Cache de mídia." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Uso de dados controla pastas de downloads, limites de armazenamento, Gerenciar armazenamento e o Cache de mídia criptografado. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Veja também
 
 - [Mensagens](/docs/using/messages/macos)

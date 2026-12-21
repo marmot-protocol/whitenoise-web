@@ -12,6 +12,8 @@
 
 如果对方还没有使用 White Noise，点击 **邀请**，分享下载邀请。
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="macOS 版 White Noise 中的“新聊天”搜索面板，显示一个合成个人资料的联系人查找结果。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">在“新聊天”中通过 npub 或名称查找合成个人资料。点选图片可放大。</figcaption></figure>
+
 ## 打开联系人信息
 
 - 在私聊中，选择 **显示 > 显示检查器**，或按 Control-Command-I。

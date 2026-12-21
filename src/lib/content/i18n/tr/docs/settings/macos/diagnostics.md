@@ -6,6 +6,8 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 Sohbetler ekranına ilk kez ulaştığınızda **White Noise’u geliştirmeye yardım et** penceresi aynı iki ayarı sunar. İkisi de başlangıçta kapalıdır. Hiçbirini açmadan pencereyi kapatırsanız iki ayar da kapalı olarak kaydedilir. Daha sonra bu ayarları değiştirebilirsiniz.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Her iki isteğe bağlı paylaşım anahtarı da kapalı olan macOS için White Noise’u geliştirmeye yardım et penceresi." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">İlk çalıştırmada her iki paylaşım seçeneği de varsayılan olarak kapalı gelen White Noise’u geliştirmeye yardım et penceresi. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Denetimleri açın
 
 Ayarlar’ı, ardından **Gizlilik ve güvenlik** bölümünü açın. Paylaşım ayarları **Teşhis ve iyileştirmeler** altında bulunur.

@@ -2,7 +2,7 @@
 
 White Noise para macOS funciona en un Mac con chip de Apple y macOS 15.6 o posterior. Crea un perfil nuevo o inicia sesión con una identidad de Nostr que ya tengas.
 
-Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#macos). Las guías de esta app aún no tienen capturas de pantalla.
+Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#macos). Las capturas de pantalla muestran una compilación local de `v2026.12.21` (compilación 34) con perfiles sintéticos.
 
 ## Consigue la app
 
@@ -16,6 +16,8 @@ Si prefieres compilar la app tú mismo, sigue las [instrucciones de compilación
 
 En la pantalla de bienvenida de White Noise verás **Iniciar sesión** y **Registrarse**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Pantalla de bienvenida de White Noise para macOS con los botones Iniciar sesión y Registrarse." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">La pantalla de bienvenida de macOS con Iniciar sesión y Registrarse. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Crea un perfil nuevo
 
 **Tu perfil es público.** Cualquier persona puede ver tu nombre, tu foto y tu descripción, incluso si usa otra app de la misma red. Puedes usar un apodo como nombre. Las fotos pueden seguir en Internet después de que las quites del perfil.
@@ -27,6 +29,8 @@ En la pantalla de bienvenida de White Noise verás **Iniciar sesión** y **Regis
 
 Si sales antes de terminar, verás la pregunta **¿Descartar este perfil?** Haz clic en **Descartar** para eliminar lo que hayas introducido o en **Cancelar** para seguir editando.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Pantalla Crea tu perfil en White Noise para macOS con Nombre, Acerca de, Añadir foto, el aviso de visibilidad pública y Crear perfil." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Crea tu perfil con un nombre sintético y texto en Acerca de. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Inicia sesión con una clave privada
 
 Tu clave pública (`npub`) es la dirección que compartes con otras personas. Tu clave privada (`nsec`) te permite iniciar sesión. Cualquier persona que tenga tu `nsec` puede usar tu perfil. White Noise no puede recuperar una clave que hayas perdido.
@@ -36,6 +40,8 @@ Tu clave pública (`npub`) es la dirección que compartes con otras personas. Tu
 3. Haz clic en **Iniciar sesión**.
 
 Si la clave falla, comprueba que la hayas copiado entera. El aviso que aparece es **Esa llave privada no es válida. Revísala e inténtalo de nuevo.** La pantalla de inicio de sesión exige un `nsec`. Si tienes una copia cifrada `ncryptsec1`, consulta [Importar una copia de seguridad cifrada](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Pantalla Iniciar sesión en White Noise para macOS con el campo Llave privada vacío y el botón Usar un firmante remoto." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Iniciar sesión acepta una clave privada nsec o permite cambiar a Usar un firmante remoto. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Inicia sesión con un firmante remoto
 

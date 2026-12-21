@@ -20,6 +20,8 @@ Il primo gruppo di pagine riguarda il tuo account: **Profilo**, **Chiavi del pro
 - In **Lingua**, **Sistema** usa la lingua del Mac. Le altre scelte cambiano subito la lingua di White Noise.
 - **Reazione con doppio clic** imposta l’emoji che aggiungi quando fai doppio clic su un messaggio.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Impostazioni di Aspetto in White Noise per macOS con il tema Aspetto, Lingua e Reazione con doppio clic." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Aspetto controlla il tema, la lingua dell’app e la reazione con doppio clic. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Preferenze
 
 **Avvio**
@@ -28,6 +30,8 @@ Il primo gruppo di pagine riguarda il tuo account: **Profilo**, **Chiavi del pro
 - **Ripristina l’ultima chat selezionata** riapre l’ultima conversazione che avevi aperto, sia all’avvio sia quando cambi profilo.
 
 In **Reazioni rapide** scegli le emoji che compaiono tra le azioni sui messaggi. Fai clic su una reazione per sostituirla o fai clic tenendo premuto Ctrl per spostarla. Usa **Ripristina predefiniti** per tornare alle emoji iniziali.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Impostazioni Preferenze in White Noise per macOS con Avvio, Reazioni rapide, Traduzione e Dettatura." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Preferenze raccoglie Avvio, Reazioni rapide, Traduzione e Dettatura. Seleziona l’immagine per ingrandirla.</figcaption></figure>
 
 ### Traduzione
 
@@ -50,6 +54,8 @@ I relay permettono all’account di pubblicare il profilo e ricevere inviti a nu
 **Prima di ripristinare i valori predefiniti:** **Ripristina predefiniti…** sostituisce entrambi gli elenchi di relay di questo account con quelli predefiniti. I relay che hai aggiunto vengono rimossi.
 
 Per sapere come funzionano, vedi [Relay](/docs/settings/relays).
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Impostazioni Relay in White Noise per macOS con Relay dell’account, stato della connessione, Ripristina predefiniti e Aggiungi relay." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relay mostra Relay dell’account, stato della connessione, Ripristina predefiniti e Aggiungi relay. Seleziona l’immagine per ingrandirla.</figcaption></figure>
 
 ## Agenti IA
 

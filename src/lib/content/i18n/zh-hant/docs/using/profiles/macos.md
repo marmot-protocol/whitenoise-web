@@ -13,6 +13,8 @@
 
 儲存後，個人檔案會顯示更新後的資訊。
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="macOS 版 White Noise 中的「個人檔案」設定，顯示設定側邊欄、個人檔案卡片，以及「名稱」、「Nostr 位址」與「關於」欄位。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">包含「名稱」、「Nostr 位址」、「關於」與側邊欄中「新增帳號」的「個人檔案」設定。選取圖片可放大檢視。</figcaption></figure>
+
 ## 分享公開金鑰
 
 其他人可以透過你的公開金鑰（npub）找到你。在設定中開啟 **帳號金鑰**。在 **公鑰** 下點一下 **複製 npub**，或點一下 **顯示 npub QR 碼** 顯示供他人掃描的 QR 碼。

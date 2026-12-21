@@ -29,6 +29,8 @@ En **Vista previa**, elige una de estas opciones.
 - **Solo el remitente** muestra quién lo envió y oculta el texto.
 - **Ocultar todo** muestra un aviso genérico sin remitente ni texto.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Ajustes de Notificaciones en White Noise para macOS con Permitir notificaciones, Notificaciones locales y las opciones de Vista previa." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Los ajustes de Notificaciones muestran el estado de los permisos, Notificaciones locales y las opciones de Vista previa. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Actúa desde una notificación
 
 Las notificaciones de mensajes incluyen **Responder** (escribe el texto en **Mensaje** y haz clic en **Enviar**) y **Marcar como leído** para que puedas responder sin traer White Noise al frente. Ambas acciones requieren desbloquear el Mac antes de ejecutarse.

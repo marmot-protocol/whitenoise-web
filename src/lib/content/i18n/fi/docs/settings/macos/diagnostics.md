@@ -6,6 +6,8 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 Kun avaat Keskustelut-näkymän ensimmäisen kerran, **Auta parantamaan White Noisea** tarjoaa samat kaksi asetusta. Kumpikin on aluksi pois päältä. Jos suljet näkymän ottamatta kumpaakaan käyttöön, valinnaksi tallentuu, että molemmat ovat pois käytöstä. Voit muuttaa asetuksia myöhemmin.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Macin White Noisen Auta parantamaan White Noisea -näkymä, jossa molemmat valinnaiset jakamiskytkimet ovat pois päältä." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Ensimmäisen käyttökerran Auta parantamaan White Noisea -näkymä, jossa molemmat jakamisvalinnat ovat oletuksena pois päältä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Jakamisasetusten avaaminen
 
 Avaa asetukset ja **Yksityisyys ja suojaus**. Jakamisasetukset ovat kohdassa **Diagnostiikka ja parannukset**.

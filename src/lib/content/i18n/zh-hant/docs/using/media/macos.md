@@ -62,6 +62,8 @@ White Noise 可以自動下載收到的媒體，檔案大小不得超過資料�
 - **管理儲存空間** 中列有 **最大的附件**，並提供 **移除較早的附件** 和針對每個聊天的 **移除所有附件…**。移除的附件仍顯示在原訊息中，只要檔案仍可用，就可以重新下載。
 - **媒體快取** 在這台 Mac 上儲存附件的加密副本。**清除快取…** 會移除這些副本，保留帳號、訊息、草稿和設定。登出、取消連結或移除帳號時，共享媒體與加密連結預覽快取也會一併清除。
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="macOS 版 White Noise 中的「資料用量」設定，顯示下載資料夾、儲存空間限制、「管理儲存空間」與「媒體快取」。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">「資料用量」可控制下載資料夾、儲存空間限制、「管理儲存空間」與加密的「媒體快取」。選取圖片可放大檢視。</figcaption></figure>
+
 ## 相關指南
 
 - [訊息](/docs/using/messages/macos)

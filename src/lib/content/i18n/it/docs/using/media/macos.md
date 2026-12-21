@@ -62,6 +62,8 @@ Queste impostazioni si applicano al profilo che stai usando. Apri Impostazioni, 
 - **Gestisci spazio** elenca gli **Allegati più grandi** e offre **Rimuovi allegati meno recenti** e, per ogni chat, **Rimuovi tutti gli allegati…**. Gli allegati restano nei messaggi anche dopo averne rimosso le copie scaricate. Puoi scaricarli di nuovo finché sono disponibili.
 - **Cache dei media** contiene copie cifrate degli allegati su questo Mac. **Svuota cache…** le rimuove senza cancellare account, messaggi, bozze o impostazioni. Le cache dei media condivisi e delle anteprime cifrate dei link vengono svuotate anche quando esci, scolleghi o rimuovi un account.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Impostazioni Utilizzo dati in White Noise per macOS con cartella dei download, limiti di spazio, Gestisci spazio e Cache dei media." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Utilizzo dati controlla la cartella dei download, i limiti di spazio, Gestisci spazio e la Cache dei media cifrata. Seleziona l’immagine per ingrandirla.</figcaption></figure>
+
 ## Vedi anche
 
 - [Messaggi](/docs/using/messages/macos)

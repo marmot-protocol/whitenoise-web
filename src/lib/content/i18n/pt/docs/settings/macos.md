@@ -20,6 +20,8 @@ O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do
 - Em **Idioma**, **Sistema** usa o idioma do Mac. As outras opções mudam o idioma do White Noise imediatamente.
 - Em **Reação com clique duplo**, escolha o emoji que o app adiciona quando você clica duas vezes em uma mensagem.
 
+<figure><a href="/docs/macos/appearance.svg"><img src="/docs/macos/appearance.svg" alt="Configurações de Aparência no White Noise para macOS mostrando o tema Aparência, Idioma e Reação com clique duplo." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Aparência controla o tema, o idioma do app e a reação com clique duplo. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Preferências
 
 **Inicialização**
@@ -28,6 +30,8 @@ O primeiro grupo de páginas reúne os ajustes da conta: **Perfil**, **Chaves do
 - Ao iniciar o app ou trocar de perfil, **Restaurar a última conversa selecionada** reabre a conversa que você estava vendo.
 
 **Reações rápidas** define os emojis que aparecem nas ações da mensagem. Clique em uma reação para substituí-la. Para movê-la, pressione Control ao clicar. **Restaurar padrões** recupera o conjunto original.
+
+<figure><a href="/docs/macos/preferences.svg"><img src="/docs/macos/preferences.svg" alt="Configurações de Preferências no White Noise para macOS mostrando Inicialização, Reações rápidas, Tradução e Ditado." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Preferências reúne Inicialização, Reações rápidas, Tradução e Ditado. Selecione a imagem para ampliar.</figcaption></figure>
 
 ### Tradução
 
@@ -50,6 +54,8 @@ Os relays permitem que a conta publique o perfil e receba convites para novas co
 **Antes de restaurar os padrões:** **Restaurar padrões…** substitui as duas listas de relays da conta pelas listas padrão e remove os relays que você adicionou.
 
 Veja [Relays](/docs/settings/relays) para saber como eles funcionam.
+
+<figure><a href="/docs/macos/relays.svg"><img src="/docs/macos/relays.svg" alt="Configurações de Relays no White Noise para macOS mostrando Relays da conta, status de conexão, Restaurar padrões e Adicionar relay." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Relays mostra Relays da conta, status de conexão, Restaurar padrões e Adicionar relay. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Agentes de IA
 

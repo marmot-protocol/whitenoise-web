@@ -2,7 +2,7 @@
 
 O White Noise para macOS funciona em um Mac com Apple silicon e macOS 15.6 ou posterior. Crie um perfil ou entre com uma identidade Nostr que você já tem.
 
-O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos). Os guias deste app ainda não têm capturas de tela.
+O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos). As capturas de tela mostram uma compilação local de `v2026.12.21` (build 34) com perfis sintéticos.
 
 ## Obter o app
 
@@ -16,6 +16,8 @@ Se preferir compilar o app por conta própria, siga as [instruções de compila�
 
 **Resultado esperado:** O White Noise abre na tela de boas-vindas com **Entrar** e **Cadastrar**.
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="Tela de boas-vindas do White Noise para macOS com os botões Entrar e Cadastrar." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">A tela de boas-vindas no macOS com Entrar e Cadastrar. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Criar um perfil
 
 **Seu perfil é público.** Qualquer pessoa pode ver seu nome, foto e descrição, inclusive quem usa outros apps na mesma rede. Você pode usar um apelido como nome. As fotos podem continuar na internet mesmo depois que você as remove do perfil.
@@ -27,6 +29,8 @@ Se preferir compilar o app por conta própria, siga as [instruções de compila�
 
 Se você sair antes de concluir, o White Noise pergunta **Descartar este perfil?**. Clique em **Descartar** para apagar o que digitou ou em **Cancelar** para continuar editando.
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="Tela Crie seu perfil no White Noise para macOS mostrando Nome, Sobre, Adicionar foto, o aviso de visibilidade pública e Criar perfil." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Crie seu perfil com um nome sintético e um texto em Sobre. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Entrar com uma chave privada
 
 Sua chave pública (`npub`) é o endereço que você compartilha com outras pessoas. Para entrar, use sua chave privada (`nsec`). Qualquer pessoa que tenha seu `nsec` pode usar seu perfil. Se perder a chave, o White Noise não pode recuperá-la.
@@ -36,6 +40,8 @@ Sua chave pública (`npub`) é o endereço que você compartilha com outras pess
 3. Clique em **Entrar**.
 
 Se o White Noise mostrar **Essa chave privada não é válida. Verifique-a e tente novamente.**, confira se você copiou toda a chave. A tela de login aceita um `nsec`, e não um backup criptografado `ncryptsec1`; veja [Importação de backup criptografado](/docs/settings/identity#encrypted-backup-import).
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="Tela Entrar no White Noise para macOS com o campo Chave privada vazio e o botão Usar um assinador remoto." loading="lazy" width="480" height="680" /></a><figcaption class="type-small">Entrar aceita uma chave privada nsec ou muda para Usar um assinador remoto. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Entrar com um assinador remoto
 

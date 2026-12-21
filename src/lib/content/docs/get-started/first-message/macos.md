@@ -14,12 +14,16 @@ While White Noise looks the person up, the pane shows **Searching your network..
 
 If you already have a chat with that person, White Noise shows **Conversations with** their name. Choose a conversation to continue, or click **Start New Conversation**.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="New Chat search panel in White Noise for macOS showing a contact lookup result for a synthetic profile." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Paste an npub or type a name in New Chat to find someone. Select the image to enlarge.</figcaption></figure>
+
 ## Send your first message
 
 1. Type in the **Message** field at the bottom of the conversation.
 2. Press Return to send. Press Shift-Return to start a new line instead.
 
 **Expected result:** your text appears in the chat. Its status reports progress on this Mac only, and the recipient may still be offline or yet to read it.
+
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise for macOS showing a synthetic group conversation with fictional messages and the message composer." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">A synthetic group conversation showing sent messages and the composer bar. Select the image to enlarge.</figcaption></figure>
 
 If a message shows **Not delivered**, click **Retry**. See [Delivery problems](/docs/troubleshooting/delivery) if messages keep failing.
 

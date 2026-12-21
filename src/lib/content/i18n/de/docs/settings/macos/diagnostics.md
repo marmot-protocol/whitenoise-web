@@ -6,6 +6,8 @@ Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos).
 
 Wenn du Chats zum ersten Mal erreichst, bietet ein Fenster **Hilf, White Noise zu verbessern** dieselben zwei Einstellungen an. Beide sind anfangs aus, und wenn du es schließt, ohne eine einzuschalten, werden beide als aus gespeichert. Du kannst sie später ändern.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Fenster „Hilf, White Noise zu verbessern“ in White Noise für macOS mit beiden ausgeschalteten optionalen Freigabeschaltern." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Das beim ersten Start gezeigte Fenster „Hilf, White Noise zu verbessern“, in dem beide Freigabeoptionen standardmäßig aus sind. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Die Einstellungen öffnen
 
 Öffne die Einstellungen und dann **Datenschutz & Sicherheit**. Die Freigabeeinstellungen stehen unter **Diagnose & Verbesserungen**.

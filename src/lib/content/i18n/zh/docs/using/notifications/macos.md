@@ -29,6 +29,8 @@ macOS 版 White Noise 运行时，会在这台 Mac 上显示消息通知。Mac �
 - **仅发件人** 仅显示发送者。
 - **全部隐藏** 显示通用通知，隐藏发送者和消息文本。
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="macOS 版 White Noise 中的“通知”设置，显示“允许通知”、“本地通知”和“预览”选项。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“通知”设置，显示权限状态、“本地通知”和“预览”选项。点选图片可放大。</figcaption></figure>
+
 ## 从通知中直接操作
 
 消息通知包含 **回复**（在 **输入消息** 中输入文字后点击 **发送**）和 **标记为已读**，让你无需将 White Noise 切到前台即可回应。两项操作都需要先解锁 Mac 才能执行。

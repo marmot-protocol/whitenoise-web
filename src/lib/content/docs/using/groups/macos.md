@@ -15,6 +15,8 @@ If someone you chose isn't on White Noise yet, White Noise says they won't be ad
 
 Expected result: the group opens and White Noise sends invitations to the people you chose.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Set Up Group panel in White Noise for macOS with group name, Disappearing messages selector, selected member and Create button." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Set Up Group with a group name, disappearing-message timer and a selected synthetic member. Select the image to enlarge.</figcaption></figure>
+
 ## Open group info
 
 Select the group, then choose **View > Show Inspector** or press Control-Command-I. You can also choose **Conversation > Show Chat Info**. The info pane shows the group name and description, quick actions, members and status.
@@ -25,6 +27,8 @@ The quick actions are:
 - **Disappearing**, which sets a timer for new messages: **Off**, a fixed length, or **Custom…**. If someone stays offline from the time a message is sent until its timer runs out, they may miss it.
 - **Archive**, which hides the group from the active chat list. Use the **Archived** filter to find it again.
 - **Edit**, which appears if you're allowed to change the group's details.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Group info inspector in White Noise for macOS showing quick actions, Quantum-Safe status, View Shared Media, Members and Reports." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Group info shows quick actions, encryption status, View Shared Media, Members and Reports. Select the image to enlarge.</figcaption></figure>
 
 ## Edit the name, description or picture
 

@@ -42,8 +42,8 @@ New-chat controls differ between these baselines. The released build opens an ad
 Requires macOS 15.6 or newer on a Mac with Apple silicon. Get the Developer ID notarized disk image (`White-Noise-macOS-arm64.dmg`) from [Download](/download) or [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest), or build it from the [source repository](https://github.com/marmot-protocol/whitenoise-mac); see [Install and set up White Noise](/docs/get-started/install/macos).
 
 - Release: `v2026.12.21`, build 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, checked on December 21, 2026. Direct DMG builds include automatic updates via Sparkle 2 (**White Noise > Check for Updates…**).
-- Evidence: source review of `v2026.12.21` (build 34). The macOS guides do not have screenshots yet.
-- Missing checks: full end-to-end message delivery, notifications, device linking and recovery.
+- Screenshots: sixteen English captures from an unchanged local Debug build of `v2026.12.21` (build 34) on macOS 27.2.1, using synthetic profiles and a fictional two-member group with diagnostics sharing off. Isolated development data was removed after capture.
+- Missing checks: end-to-end delivery across separate devices, desktop notification actions, device linking and recovery.
 
 ### Agent connector computer
 

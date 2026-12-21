@@ -14,12 +14,16 @@ Kun White Noise etsii henkilöä, näkymässä lukee **Haetaan verkostostasi...*
 
 Jos sinulla on jo keskustelu henkilön kanssa, White Noise näyttää otsikon **Keskustelut käyttäjän [nimi] kanssa**, jossa näkyy henkilön nimi. Valitse keskustelu, jota haluat jatkaa, tai valitse **Aloita uusi keskustelu**.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Macin White Noisen Uusi keskustelu -hakupaneeli, jossa näkyy yhteystietohaun tulos synteettiselle profiilille." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Etsi henkilö liittämällä npub tai kirjoittamalla nimi Uusi keskustelu -näkymässä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Ensimmäisen viestin lähettäminen
 
 1. Kirjoita **Viesti**-kenttään keskustelun alaosassa.
 2. Lähetä painamalla rivinvaihtonäppäintä. Aloita uusi rivi painamalla vaihto-rivinvaihto.
 
 **Viestin tila.** Tekstisi tulee näkyviin keskusteluun. Tila kertoo vain siitä, miten viestin lähetys etenee tällä Macilla. Vastaanottaja voi vielä olla poissa verkosta tai hän ei ehkä ole lukenut viestiä.
+
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="Macin White Noise näyttämässä synteettistä ryhmäkeskustelua kuvitteellisine viesteineen ja viestinkirjoituskenttineen." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Synteettinen ryhmäkeskustelu, jossa näkyvät lähetetyt viestit ja kirjoituspalkki. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Jos viestin kohdalla lukee **Ei toimitettu**, valitse **Yritä uudelleen**. Katso [Toimitusongelmat](/docs/troubleshooting/delivery), jos viestien lähettäminen epäonnistuu toistuvasti.
 

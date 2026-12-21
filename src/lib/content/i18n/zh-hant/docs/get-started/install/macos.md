@@ -2,7 +2,7 @@
 
 macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版本的 Mac。你可以建立新的個人檔案，也可以使用現有的 Nostr 身分登入。
 
-本指南依據[已審閱的 macOS 原始碼](/docs/compatibility#macos)。該應用程式的指南尚無擷圖。
+本指南依據[已審閱的 macOS 原始碼](/docs/compatibility#macos)。擷圖顯示的是使用合成個人檔案的 `v2026.12.21`（建置編號 34）本機組建。
 
 ## 取得應用程式
 
@@ -16,6 +16,8 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 
 **預期結果：** White Noise 會開啟歡迎介面，顯示 **登入** 和 **註冊**。
 
+<figure><a href="/docs/macos/welcome.svg"><img src="/docs/macos/welcome.svg" alt="macOS 版 White Noise 歡迎畫面，包含「登入」與「註冊」按鈕。" loading="lazy" width="480" height="680" /></a><figcaption class="type-small">包含「登入」與「註冊」的 macOS 歡迎畫面。選取圖片可放大檢視。</figcaption></figure>
+
 ## 建立新的個人檔案
 
 **你的個人檔案是公開的。** 任何人都可以看到你的名稱、照片和簡介，包括同一網路上使用其他應用程式的人。你可以使用暱稱作為名稱。照片從個人檔案中移除後，仍可能留在網路上。
@@ -27,6 +29,8 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 
 如果中途離開，White Noise 會顯示 **要捨棄此個人檔案嗎？** 提示。點一下 **捨棄** 可捨棄輸入的內容，點一下 **取消** 可繼續編輯。
 
+<figure><a href="/docs/macos/sign-up.svg"><img src="/docs/macos/sign-up.svg" alt="macOS 版 White Noise 中的「建立你的個人資料」畫面，顯示「名稱」、「關於」、「新增照片」、公開可見提示與「建立個人檔案」。" loading="lazy" width="480" height="680" /></a><figcaption class="type-small">填有合成名稱與「關於」文字的「建立你的個人資料」畫面。選取圖片可放大檢視。</figcaption></figure>
+
 ## 使用私鑰登入
 
 公開金鑰（`npub`）是可以分享給別人的位址。登入需要私鑰（`nsec`）。任何拿到你的 `nsec` 的人都能使用你的個人檔案。White Noise 無法找回遺失的私鑰。
@@ -36,6 +40,8 @@ macOS 版 White Noise 需要搭載 Apple 晶片且執行 macOS 15.6 或更高版
 3. 點一下 **登入**。
 
 如果 White Noise 顯示 **此私鑰無效。請檢查後再試一次。**，請確認複製了完整金鑰。登入介面只接受 `nsec`，無法直接用加密的 `ncryptsec1` 備份登入。請參閱[匯入加密備份](/docs/settings/identity#encrypted-backup-import)。
+
+<figure><a href="/docs/macos/sign-in.svg"><img src="/docs/macos/sign-in.svg" alt="macOS 版 White Noise 中的「登入」畫面，包含空白的「私密金鑰」欄位與「使用遠端簽章器」按鈕。" loading="lazy" width="480" height="680" /></a><figcaption class="type-small">「登入」畫面接受 nsec 私鑰，或可切換至「使用遠端簽章器」。選取圖片可放大檢視。</figcaption></figure>
 
 ## 使用遠端簽章器登入
 

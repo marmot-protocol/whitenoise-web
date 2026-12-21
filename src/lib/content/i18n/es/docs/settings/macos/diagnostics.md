@@ -6,6 +6,8 @@ Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#
 
 Al llegar a los chats por primera vez, aparece **Ayuda a mejorar White Noise** con esos mismos dos ajustes. Ambos están desactivados al principio. Si cierras la ventana sin activar ninguno, ambos quedan registrados como desactivados. Puedes cambiarlos más adelante.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Panel Ayuda a mejorar White Noise en White Noise para macOS con ambos interruptores opcionales para compartir desactivados." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">El panel inicial Ayuda a mejorar White Noise con ambas opciones para compartir desactivadas de forma predeterminada. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Abre los controles
 
 Abre Configuración y luego **Privacidad y seguridad**. Los ajustes para compartir datos están en **Diagnóstico y mejoras**.

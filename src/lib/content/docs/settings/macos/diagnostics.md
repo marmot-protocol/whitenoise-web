@@ -6,6 +6,8 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos).
 
 The first time you reach Chats, a **Help Improve White Noise** sheet offers the same two settings. Both start off, and closing it without turning one on records both as off. You can change them later.
 
+<figure><a href="/docs/macos/diagnostics-consent.svg"><img src="/docs/macos/diagnostics-consent.svg" alt="Help Improve White Noise sheet in White Noise for macOS with both optional sharing switches turned off." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">The first-run Help Improve White Noise sheet with both sharing choices off by default. Select the image to enlarge.</figcaption></figure>
+
 ## Open the controls
 
 Open Settings, then **Privacy & Security**. The sharing settings are under **Diagnostics & Improvements**.

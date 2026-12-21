@@ -42,8 +42,8 @@ Yeni sohbet denetimleri bu temeller arasında farklıdır. Yayımlanmış yapı,
 Apple çipli ve macOS 15.6 veya daha yeni bir sürüm yüklü bir Mac gerekir. Developer ID ile noter onaylı disk görüntüsünü (`White-Noise-macOS-arm64.dmg`) [İndir](/download) sayfasından veya [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) üzerinden edinin ya da [kaynak kod deposundan](https://github.com/marmot-protocol/whitenoise-mac) derleyin; bkz. [White Noise'ı yükleme ve kurma](/docs/get-started/install/macos).
 
 - Sürüm: `v2026.12.21`, derleme 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, 21 Aralık 2026’da denetlendi. Doğrudan DMG derlemeleri, Sparkle 2 üzerinden otomatik güncellemeleri içerir (**White Noise > Güncellemeleri Denetle…**).
-- Kanıt: `v2026.12.21` (derleme 34) kaynak kod incelemesi. macOS kılavuzlarında henüz ekran görüntüsü yok.
-- Eksik denetimler: tam uçtan uca mesaj teslimi, bildirimler, cihaz bağlama ve kurtarma.
+- Ekran görüntüleri: macOS 27.2.1 üzerinde `v2026.12.21` (derleme 34) sürümünün değiştirilmemiş yerel bir Debug derlemesinden, tanılama paylaşımı kapalıyken yapay profiller ve iki üyeli kurgusal bir grup kullanılarak alınmış on altı İngilizce ekran görüntüsü. Yalıtılmış geliştirme verileri yakalama sonrasında kaldırıldı.
+- Eksik denetimler: ayrı cihazlar arasında uçtan uca teslim, masaüstü bildirim işlemleri, cihaz bağlama ve kurtarma.
 
 ### Ajan bağlayıcısının çalıştığı bilgisayar
 

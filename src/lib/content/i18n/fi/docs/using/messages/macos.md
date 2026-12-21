@@ -16,6 +16,8 @@ Kirjoita keskustelun alaosassa olevaan **Viesti**-kenttään.
 
 Jos viestin kohdalla lukee **Ei toimitettu**, valitse **Yritä uudelleen**. Lähetystila kuvaa vain tämän Macin tilannetta. Se ei kerro, lukiko vastaanottaja viestin.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="Macin White Noise näyttämässä synteettistä ryhmäkeskustelua kuvitteellisine viesteineen ja viestinkirjoituskenttineen." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">macOS:n keskustelunäkymä, jossa ovat liitevalikko, Viesti-kenttä, Emoji, Ääniviesti ja sanelun säätimet. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Vastaaminen, reagointi ja muut toiminnot
 
 Siirrä osoitin viestin päälle, niin näet **Reagoi**, **Vastaa** ja **Lisää**. Avaa koko valikko napsauttamalla viestiä hiiren kakkospainikkeella.

@@ -13,6 +13,8 @@
 
 保存后，个人资料会显示更新后的信息。
 
+<figure><a href="/docs/macos/profile.svg"><img src="/docs/macos/profile.svg" alt="macOS 版 White Noise 中的“个人资料”设置，显示设置侧边栏、个人资料卡片以及“名称”、“Nostr 地址”和“关于”栏。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">包含“名称”、“Nostr 地址”、“关于”以及侧边栏中“添加账号”的“个人资料”设置。点选图片可放大。</figcaption></figure>
+
 ## 分享公钥
 
 其他人可以通过你的公钥（npub）找到你。在设置中打开 **账号密钥**。在 **公钥** 下点击 **复制 npub**，或点击 **显示 npub 二维码** 显示供他人扫描的二维码。

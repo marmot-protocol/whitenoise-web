@@ -12,6 +12,8 @@
 
 如果對方還沒有使用 White Noise，點一下 **邀請**，分享下載邀請。
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="macOS 版 White Noise 中的「新聊天」搜尋面板，顯示一個合成個人檔案的聯絡人尋找結果。" loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">在「新聊天」中透過 npub 或名稱尋找合成個人檔案。選取圖片可放大檢視。</figcaption></figure>
+
 ## 開啟聯絡人資訊
 
 - 在一對一聊天中，選擇 **顯示方式 > 顯示檢閱器**，或按 Control-Command-I。

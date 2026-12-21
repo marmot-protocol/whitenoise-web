@@ -62,6 +62,8 @@ Ces réglages s’appliquent au profil actuel. Ouvrez les paramètres, puis **Ut
 - **Gérer le stockage** répertorie les **Pièces jointes les plus volumineuses** et propose **Supprimer les anciennes pièces jointes**. Pour une discussion en particulier, utilisez **Supprimer toutes les pièces jointes…**. Les pièces jointes supprimées restent dans leurs messages et peuvent être téléchargées à nouveau tant qu’elles sont disponibles.
 - **Cache des médias** conserve des copies chiffrées des pièces jointes sur ce Mac. **Vider le cache…** les supprime sans effacer les comptes, messages, brouillons ni réglages. Les caches des médias partagés et des aperçus de liens chiffrés sont également vidés lorsque vous vous déconnectez, dissociez ou supprimez un compte.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Paramètres Utilisation des données dans White Noise pour macOS affichant le dossier de téléchargement, les limites de stockage, Gérer le stockage et Cache des médias." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Utilisation des données contrôle les dossiers de téléchargement, les limites de stockage, Gérer le stockage et le Cache des médias chiffré. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Voir aussi
 
 - [Messages](/docs/using/messages/macos)

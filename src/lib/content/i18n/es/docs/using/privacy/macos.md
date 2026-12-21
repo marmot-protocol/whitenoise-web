@@ -22,6 +22,8 @@ Algunos contenidos se cargan desde servidores externos al chat. Al cargarlos, re
 
 Si buscas en GIPHY un GIF para enviarlo o buscas en la web una foto de perfil, también envías tu búsqueda a esos servicios.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Ajustes de Privacidad y seguridad en White Noise para macOS con los interruptores de Contenido remoto y Diagnóstico y mejoras." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Privacidad y seguridad controla Contenido remoto, Diagnóstico y mejoras y los registros almacenados. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Usuarios bloqueados
 
 Al bloquear a alguien, se ocultan sus mensajes y ya no puedes enviarle mensajes en chats directos. El historial existente se conserva.

@@ -16,6 +16,8 @@ Görüşmenin altındaki **Mesaj** alanına yazın.
 
 Bir mesajda **Teslim edilmedi** yazıyorsa **Yeniden dene** düğmesini tıklayın. Gönderim durumu yalnızca bu Mac’teki ilerlemeyi gösterir. Alıcının mesajı okuduğunu göstermez.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="Kurgusal mesajlar ve mesaj yazma alanıyla yapay bir grup sohbetini gösteren macOS için White Noise." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Ek menüsü, Mesaj alanı, Emoji, Sesli mesaj ve dikte denetimleriyle macOS görüşme görünümü. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Yanıtlayın, tepki verin ve diğer işlemleri kullanın
 
 **Tepki ver**, **Yanıtla** ve **Daha fazla** seçeneklerini görmek için işaretçiyi mesajın üzerine getirin. Menünün tamamını açmak için mesaja sağ tıklayın.

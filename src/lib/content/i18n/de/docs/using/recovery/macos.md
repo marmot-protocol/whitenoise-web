@@ -63,6 +63,8 @@ Du kannst bis zu 20 Geräte verknüpfen. Unter **Deine Geräte** entfernt **Ger�
 
 **Prüfe deine Anmeldungen.** Unter **Anmeldungen** listet White Noise die Anmeldungen bei deinem Profil auf, die keines deiner Geräte erkennt. Wenn eine davon nicht von dir stammt, klicke auf **Das war ich nicht …**. Jemand anderes könnte deinen privaten Schlüssel haben. Entferne alle Geräte, die du nicht kennst, und erwäge den Wechsel zu einem neuen Konto.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Einstellungen unter „Geräte“ in White Noise für macOS mit „Gerät hinzufügen“, „Diesen Mac verknüpfen“ und nicht erkannten „Anmeldungen“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Die Einstellungen unter „Geräte“ mit „Gerät hinzufügen“, „Diesen Mac verknüpfen“ und der Liste nicht erkannter „Anmeldungen“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Import eines verschlüsselten Backups
 
 White Noise exportiert passwortgeschützte Identitäts-Backups als NIP-49-Zeichenketten `ncryptsec1`. Die aktuellen Anmeldebildschirme verlangen einen entschlüsselten privaten Schlüssel (`nsec`). Bevor du ein Profil löschst oder App-Daten entfernst, lass eine bestehende Installation angemeldet und vergewissere dich, dass du eine vertrauenswürdige lokale Methode zum Entschlüsseln deines `ncryptsec1`-Backups hast. Siehe [Import eines verschlüsselten Backups](/docs/settings/identity#encrypted-backup-import).

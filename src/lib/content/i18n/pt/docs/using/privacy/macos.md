@@ -22,6 +22,8 @@ Alguns conteúdos são carregados de servidores externos às conversas. Ao carre
 
 Se você pesquisar no GIPHY para enviar um GIF ou na internet para escolher uma foto de perfil, os termos da pesquisa também são enviados a esses serviços.
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="Configurações de Privacidade e segurança no White Noise para macOS mostrando as opções de Conteúdo remoto e Diagnóstico e melhorias." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Privacidade e segurança controla Conteúdo remoto, Diagnóstico e melhorias e logs armazenados. Selecione a imagem para ampliar.</figcaption></figure>
+
 ## Usuários bloqueados
 
 Bloquear uma pessoa oculta as mensagens dela e impede que você envie mensagens a ela em conversas diretas. O histórico existente é mantido.

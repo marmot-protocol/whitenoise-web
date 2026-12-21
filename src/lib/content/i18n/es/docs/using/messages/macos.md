@@ -16,6 +16,8 @@ Escribe en el campo **Mensaje** al final de una conversación.
 
 Si un mensaje muestra **No entregado**, haz clic en **Reintentar**. El estado de envío refleja lo que ocurre en este Mac y no indica si la otra persona leyó el mensaje.
 
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise para macOS mostrando una conversación de grupo sintética con mensajes ficticios y el campo para escribir mensajes." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">La vista de conversación en macOS con el menú de adjuntos, el campo Mensaje, Emoji, Mensaje de voz y los controles de dictado. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Responde, reacciona y usa otras acciones
 
 Coloca el puntero sobre un mensaje para ver **Reaccionar**, **Responder** y **Más**. Para abrir el menú completo, haz clic secundario en el mensaje.

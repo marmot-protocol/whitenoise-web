@@ -15,6 +15,8 @@ Seçtiğiniz biri henüz White Noise kullanmıyorsa uygulama, kişinin bu gruba 
 
 Grup açılır ve White Noise, seçtiğiniz kişilere davet gönderir.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Grup adı, Kaybolan mesajlar seçicisi, seçili üye ve Oluştur düğmesiyle macOS için White Noise Grubu Ayarla paneli." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Grup adı, kaybolan mesaj zamanlayıcısı ve seçili bir yapay üyeyle Grubu Ayarla ekranı. Büyütmek için görsele tıklayın.</figcaption></figure>
+
 ## Grup bilgilerini açın
 
 Grubu seçin ve **Görüntü > Denetçiyi Göster** komutunu seçin veya Kontrol-Komut-I tuşlarına basın. **Konuşma > Sohbet Bilgilerini Göster** komutunu da seçebilirsiniz. Bilgi panelinde grup adı ve açıklaması, hızlı işlemler, üyeler ve grubun durumu görünür.
@@ -25,6 +27,8 @@ Hızlı işlemler şunlardır.
 - **Kaybolan**, yeni mesajlar için zamanlayıcı ayarlar. **Kapalı**, hazır bir süre veya **Özel…** seçeneğini seçin. Bir kişi, mesajın gönderilmesinden zamanlayıcının dolmasına kadar çevrimdışı kalırsa mesajı göremeyebilir.
 - **Arşivle**, grubu etkin sohbet listesinden gizler. Grubu yeniden bulmak için **Arşivlenmiş** filtresini kullanın.
 - **Düzenle**, grup bilgilerini değiştirme yetkiniz varsa görünür.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Hızlı işlemleri, Kuantum Güvenli durumunu, Paylaşılan medyayı gör seçeneğini, Üyeler ve Bildirimler bölümlerini gösteren macOS için White Noise grup bilgileri denetçisi." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Grup bilgileri; hızlı işlemleri, şifreleme durumunu, Paylaşılan medyayı gör, Üyeler ve Bildirimler bölümlerini gösterir. Büyütmek için görsele tıklayın.</figcaption></figure>
 
 ## Adı, açıklamayı veya görseli değiştirin
 

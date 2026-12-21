@@ -44,8 +44,8 @@ Uuden keskustelun hallintalaitteet poikkeavat näissä versioissa toisistaan. Ju
 Tarvitset Macin, jossa on Applen siru ja macOS 15.6 tai uudempi. Hanki Developer ID -notarisoitu levytiedosto (`White-Noise-macOS-arm64.dmg`) sivulta [Lataa](/download) tai [GitHub Releases](https://github.com/marmot-protocol/whitenoise-mac/releases/latest) -sivulta tai koosta sovellus [lähdekoodista](https://github.com/marmot-protocol/whitenoise-mac). Katso [White Noisen asennus ja käyttöönotto](/docs/get-started/install/macos).
 
 - Julkaisu: `v2026.12.21`, koonti 34, commit `8b8a10744f2c1e4993c4151e5f4efcf75f2d984c`, tarkistettu 21. joulukuuta 2026. Suorissa DMG-koontiversioissa on automaattiset päivitykset Sparkle 2:n kautta (**White Noise > Tarkista päivitykset…**).
-- Tarkistustapa: julkaisun `v2026.12.21` (koonti 34) lähdekoodin tarkistus. macOS-oppaissa ei vielä ole kuvakaappauksia.
-- Tarkistamatta: täysi päästä päähän -viestien toimitus, ilmoitukset, laitteiden linkitys ja palauttaminen.
+- Kuvakaappaukset: kuusitoista englanninkielistä kuvaa muuttamattomasta paikallisesta Debug-koontiversiosta julkaisusta `v2026.12.21` (koonti 34) macOS 27.2.1:ssä, käyttäen synteettisiä profiileja ja kuvitteellista kahden jäsenen ryhmää diagnostiikan jakamisen ollessa pois päältä. Erilliset kehitystiedot poistettiin kuvauksen jälkeen.
+- Tarkistamatta: päästä päähän -toimitus erillisten laitteiden välillä, työpöytäilmoitusten toiminnot, laitteiden linkitys ja palauttaminen.
 
 ### Agenttiliittimen tietokone
 

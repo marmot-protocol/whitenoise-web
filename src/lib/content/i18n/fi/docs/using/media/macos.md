@@ -62,6 +62,8 @@ Nämä asetukset koskevat nykyistä profiilia. Avaa asetukset ja **Datan käytt�
 - **Hallitse tallennustilaa** luettelee **Suurimmat liitteet** ja tarjoaa toiminnon **Poista vanhemmat liitteet** sekä keskustelukohtaisen toiminnon **Poista kaikki liitteet…**. Poistetut liitteet pysyvät viesteissään, ja voit ladata ne uudelleen, kunhan ne ovat vielä saatavilla.
 - **Mediavälimuisti** sisältää liitteiden salattuja kopioita tällä Macilla. **Tyhjennä välimuisti…** poistaa kopiot poistamatta tilejä, viestejä, luonnoksia tai asetuksia. Jaetun median ja salattujen linkkiesikatselujen välimuistit tyhjennetään myös, kun kirjaudut ulos, purat linkityksen tai poistat tilin.
 
+<figure><a href="/docs/macos/data-usage.svg"><img src="/docs/macos/data-usage.svg" alt="Macin White Noisen Datan käyttö -asetukset, joissa näkyvät latauskansio, tallennusrajat, Hallitse tallennustilaa ja Mediavälimuisti." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Datan käyttö hallitsee latauskansioita, tallennusrajoja, kohtaa Hallitse tallennustilaa ja salattua Mediavälimuistia. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Aiheeseen liittyvät oppaat
 
 - [Viestit](/docs/using/messages/macos)

@@ -63,6 +63,8 @@
 
 **檢查登入：** 在 **登入** 下，White Noise 會列出你的裝置均無法識別的登入記錄。如果不是你本人登入的，請點一下 **這不是我…**。有人可能拿到了你的私鑰。請移除不認識的裝置，並考慮換用新帳號。
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="macOS 版 White Noise 中的「裝置」設定，顯示「加入裝置」、「連結這台 Mac」與無法識別的「登入」記錄。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">包含「加入裝置」、「連結這台 Mac」與無法識別的「登入」清單的「裝置」設定。選取圖片可放大檢視。</figcaption></figure>
+
 ## 加密備份匯入
 
 White Noise 會將受密碼保護的身分備份匯出為 NIP-49 `ncryptsec1` 字串。目前的登入畫面需要已解密的私鑰（`nsec`）。在刪除個人檔案或清除應用程式資料之前，請讓現有安裝保持登入狀態，並確認一種可信任的本機方法來解密你的 `ncryptsec1` 備份。請參閱[加密備份匯入](/docs/settings/identity#encrypted-backup-import)。

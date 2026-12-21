@@ -15,6 +15,8 @@ Si alguien a quien elegiste aún no usa White Noise, la app te avisa de que esa 
 
 El grupo se abre y White Noise envía invitaciones a las personas que elegiste.
 
+<figure><a href="/docs/macos/new-group.svg"><img src="/docs/macos/new-group.svg" alt="Panel Configurar grupo en White Noise para macOS con nombre del grupo, selector de Mensajes temporales, miembro seleccionado y botón Crear." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Configurar grupo con nombre del grupo, temporizador de mensajes temporales y un miembro sintético seleccionado. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Abre la información del grupo
 
 Selecciona el grupo y elige **Visualización > Mostrar inspector** o pulsa Control + Comando + I. También puedes elegir **Conversación > Mostrar información del chat**. El panel de información muestra el nombre y la descripción del grupo, sus acciones rápidas, sus miembros y su estado.
@@ -25,6 +27,8 @@ Puedes usar estas acciones rápidas.
 - **Temporales** configura un temporizador para los mensajes nuevos. Elige **Desactivado**, una duración fija o **Personalizado…**. Si alguien está sin conexión desde que se envía un mensaje hasta que vence su temporizador, puede que no llegue a verlo.
 - **Archivar** oculta el grupo de la lista de chats activos. Usa el filtro **Archivados** para volver a encontrarlo.
 - **Editar** aparece si tienes permiso para cambiar los datos del grupo.
+
+<figure><a href="/docs/macos/group-info.svg"><img src="/docs/macos/group-info.svg" alt="Inspector de información del grupo en White Noise para macOS con acciones rápidas, estado Cuánticamente seguro, Ver contenido compartido, Miembros y Denuncias." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">La información del grupo muestra acciones rápidas, estado de cifrado, Ver contenido compartido, Miembros y Denuncias. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Edita el nombre, la descripción o la foto
 

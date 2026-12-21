@@ -63,6 +63,8 @@
 
 **检查登录：** 在 **登录** 下，White Noise 会列出你的设备均无法识别的登录记录。如果不是你本人登录的，请点击 **这不是我…**。有人可能拿到了你的私钥。请移除不认识的设备，并考虑换用新账号。
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="macOS 版 White Noise 中的“设备”设置，显示“添加设备”、“关联这台 Mac”和无法识别的“登录”记录。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">包含“添加设备”、“关联这台 Mac”和无法识别的“登录”列表的“设备”设置。点选图片可放大。</figcaption></figure>
+
 ## 导入加密备份
 
 White Noise 会把受密码保护的身份备份导出为 NIP-49 `ncryptsec1` 字符串。当前的登录界面需要解密后的私钥（`nsec`）。在删除个人资料或抹掉应用数据之前，请保持现有安装处于登录状态，并确认一种可信的本地方法来解密你的 `ncryptsec1` 备份。请参阅[导入加密备份](/docs/settings/identity#encrypted-backup-import)。

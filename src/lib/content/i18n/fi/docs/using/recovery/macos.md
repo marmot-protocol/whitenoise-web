@@ -63,6 +63,8 @@ Voit linkittää enintään 20 laitetta. Kohdan **Laitteesi** toiminto **Poista 
 
 **Kirjautumisten tarkistaminen.** White Noise näyttää kohdassa **Kirjautumiset** profiilisi kirjautumiset, joita mikään laitteistasi ei tunnista. Jos et kirjautunut itse, valitse **Se en ollut minä…**. Jollakulla toisella saattaa olla yksityinen avaimesi. Poista tunnistamattomat laitteet ja harkitse siirtymistä uudelle tilille.
 
+<figure><a href="/docs/macos/devices.svg"><img src="/docs/macos/devices.svg" alt="Macin White Noisen Laitteet-asetukset, joissa näkyvät Lisää laite, Linkitä tämä Mac ja tunnistamattomat kirjautumiset kohdassa Kirjautumiset." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Laitteet-asetukset, joissa ovat Lisää laite, Linkitä tämä Mac ja tunnistamattomat kirjautumiset kohdassa Kirjautumiset. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Salatun varmuuskopion tuonti
 
 White Noise vie salasanalla suojatut identiteetin varmuuskopiot NIP-49-`ncryptsec1`-merkkijonoina. Nykyiset kirjautumisnäkymät vaativat salauksesta puretun yksityisen avaimen (`nsec`). Ennen kuin poistat profiilin tai tyhjennät sovelluksen tiedot, pidä olemassa oleva asennus kirjautuneena sisään ja varmista luotettava paikallinen tapa purkaa `ncryptsec1`-varmuuskopiosi salaus. Katso [Salatun varmuuskopion tuonti](/docs/settings/identity#encrypted-backup-import).

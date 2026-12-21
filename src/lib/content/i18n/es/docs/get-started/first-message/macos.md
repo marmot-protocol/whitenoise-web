@@ -14,12 +14,16 @@ Mientras White Noise busca a la persona, el panel muestra **Buscando en tu red..
 
 Si ya tienes un chat con esa persona, White Noise muestra **Conversaciones con** seguido de su nombre. Elige una conversación para continuar o haz clic en **Iniciar nueva conversación**.
 
+<figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Panel de búsqueda Nuevo chat en White Noise para macOS con el resultado de búsqueda de un contacto de un perfil sintético." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Pega un npub o escribe un nombre en Nuevo chat para encontrar a alguien. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Envía tu primer mensaje
 
 1. Escribe en el campo **Mensaje** al final de la conversación.
 2. Pulsa Retorno para enviar. Para empezar otra línea, pulsa Mayús + Retorno.
 
 Tu texto aparece en el chat. Su estado solo indica el progreso en este Mac. Es posible que la otra persona siga sin conexión o aún no lo haya leído.
+
+<figure><a href="/docs/macos/conversation.svg"><img src="/docs/macos/conversation.svg" alt="White Noise para macOS mostrando una conversación de grupo sintética con mensajes ficticios y el campo para escribir mensajes." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Una conversación de grupo sintética que muestra mensajes enviados y la barra para escribir mensajes. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Si un mensaje muestra **No entregado**, haz clic en **Reintentar**. Si los mensajes siguen fallando, consulta [Problemas de entrega](/docs/troubleshooting/delivery).
 

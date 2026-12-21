@@ -29,6 +29,8 @@ Wähle unter **Vorschau**:
 - **Nur Absender**: von wem die Nachricht kommt, ohne den Text.
 - **Alles ausblenden**: ein allgemeiner Hinweis ohne Absender und Text.
 
+<figure><a href="/docs/macos/notifications.svg"><img src="/docs/macos/notifications.svg" alt="Einstellungen unter „Benachrichtigungen“ in White Noise für macOS mit „Mitteilungen erlauben“, „Lokale Benachrichtigungen“ und den Optionen unter „Vorschau“." loading="lazy" width="760" height="672" /></a><figcaption class="type-small">Die Einstellungen für „Benachrichtigungen“ mit Berechtigungsstatus, „Lokale Benachrichtigungen“ und den Auswahlmöglichkeiten unter „Vorschau“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Direkt aus einer Benachrichtigung handeln
 
 Nachrichtenbenachrichtigungen enthalten **Antworten** (gib Text in **Nachricht** ein und klicke auf **Senden**) und **Als gelesen markieren**, damit du reagieren kannst, ohne White Noise in den Vordergrund zu holen. Beide Aktionen erfordern, dass dein Mac entsperrt ist, bevor sie ausgeführt werden.

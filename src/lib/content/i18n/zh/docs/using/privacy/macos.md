@@ -22,6 +22,8 @@
 
 在 GIPHY 上搜索要发送的 GIF，或在网上搜索个人资料照片，也会将搜索内容发送给对应的服务。
 
+<figure><a href="/docs/macos/privacy-security.svg"><img src="/docs/macos/privacy-security.svg" alt="macOS 版 White Noise 中的“隐私与安全”设置，显示“远程内容”和“诊断与改进”开关。" loading="lazy" width="760" height="672" /></a><figcaption class="type-small">“隐私与安全”用于控制“远程内容”、“诊断与改进”和已存储的日志。点选图片可放大。</figcaption></figure>
+
 ## 屏蔽用户
 
 屏蔽会隐藏此人的消息，你也无法在私聊中向对方发送消息。现有历史记录会保留。
