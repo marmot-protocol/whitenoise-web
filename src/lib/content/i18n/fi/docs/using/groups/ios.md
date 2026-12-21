@@ -21,6 +21,8 @@ Odotettu tulos: uusi ryhmä ilmestyy keskusteluihisi. Avaa se napauttamalla sit�
 
 Avaa keskustelu ja napauta sen otsikkoa. **Ryhmän tiedot** -näkymässä näkyy **Ryhmä · N jäsentä** sekä pikatoiminnot **Mykistä**, **Katoavat** ja **Hae**. Niiden alla ovat keskustelun [salauksen tila](#quantum-safe-encryption) ja sen [yhdistettyjen laitteiden](#linked-devices-in-a-chat) tila. Muut kuin ylläpitäjät näkevät tekstin **Vain ylläpitäjät voivat lisätä ja hallita jäseniä.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Kuvitteellisen Acorn Council -ryhmän Ryhmän tiedot, jossa näkyvät Mykistä, Katoavat, Hae, Kvanttiturvallinen-tila ja Asetukset." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Kuvitteellisen yhden jäsenen Acorn Council -ryhmän Ryhmän tiedot, jossa näkyvät pikatoiminnot, Kvanttiturvallinen-tila ja keskustelun asetukset. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 **Jaettu media** esikatselee viimeisimpiä kuvia ja videoita; napauttamalla **Näytä jaettu media** näet kaiken. Jos keskustelussa ei ole kuvia tai videoita, rivillä voi niiden sijaan näkyä määrä, kuten **3 tiedostoa**, **2 linkkiä** tai **4 ääniviestiä**. Osio on piilossa, jos mitään ei ole jaettu.
 
 Kun **Kehittäjätyökalut** on päällä, Ryhmän tiedoissa on myös **Keskustelun kehittäjätyökalut**. Sen **Kopioi jäsenluettelo** kopioi jokaisen jäsenen npub-avaimen, nimet ja ylläpitäjän tilan leikepöydälle CSV-muodossa.
@@ -55,6 +57,8 @@ Jos keskustelu vielä synkronoituu tai ryhmän viimeisin muutos ei ole saavuttan
 
 Avaa keskustelun tiedoissa **Releet**, niin näet palvelimet, joita tämä keskustelu käyttää. Luetteloa ei voi muokata. Tilisi relelistan muuttaminen ei muuta olemassa olevan ryhmän reititystä.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Ryhmän releet -luettelo, jossa näkyvät kuvitteellisen Acorn Council -ryhmän vain luku -tilassa olevat releet." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Kuvitteellisen Acorn Council -ryhmän vain luku -tilassa oleva Releet-näkymä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 ## Tarkista ryhmän ilmiannot
 
 Aktiiviset ryhmän ylläpitäjät voivat avata **Moderointi**-näkymän ryhmän tiedoista. Jokaisessa kohdassa näkyvät ilmianto ja viesti, jos se on saatavilla. Napauta **Ohita** sulkeaksesi ilmiannon poistamatta viestiä tai **Poista** nähdäksesi **Poista viesti** -vahvistuksen.
@@ -62,6 +66,8 @@ Aktiiviset ryhmän ylläpitäjät voivat avata **Moderointi**-näkymän ryhmän 
 > Poisto vaikuttaa jäseniin, jotka käyttävät yhteensopivia sovelluksia. Vanhemmat sovellukset voivat säilyttää viestin, ja tallennetut kopiot jäävät hallintasi ulkopuolelle.
 
 Napauta **Yritä uudelleen**, jos luettelon lataus epäonnistuu, tai **Lataa lisää** nähdäksesi lisää ilmiantoja. **Tallennettu. Toimituksen vahvistusta odotetaan.** tarkoittaa, että toiminto odottaa yhä vahvistusta.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Ryhmän moderointi -näkymä, jossa näkyy Ei tarkistettavia ilmiantoja." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderointi ryhmän ylläpitäjille, kun odottavia ilmiantoja ei ole. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Ilmoitukset ja katoavat viestit
 

@@ -8,7 +8,7 @@ La maggior parte di questi controlli si trova in Impostazioni sotto **Privacy e 
 - **Richiedi Face ID**, **Richiedi Touch ID**, **Richiedi Optic ID** o **Richiedi codice** blocca White Noise quando lo lasci. L'interruttore indica il metodo che ha il tuo iPhone, e il codice del tuo iPhone è l'alternativa. Imposta prima un codice sull'iPhone, altrimenti l'interruttore non è disponibile.
 - **Blocco automatico** compare quando il blocco è attivo e imposta quando White Noise si blocca. Per i ritardi disponibili consulta le [impostazioni di iOS](/docs/settings/ios#privacy--security).
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacy e sicurezza con Nascondi contenuti sensibili e Richiedi Face ID disattivati, più la diagnostica e Cancella i dati dell’app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Build precedente 2026.11.10 (48), prima dell'aggiunta di Media & External Content. In questo esempio non sono attivi né Nascondi contenuti sensibili né il blocco dell'app. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacy e sicurezza con gli interruttori di Sicurezza dell’app, i controlli di Media &amp; External Content, Utenti bloccati e Diagnostica." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Privacy e sicurezza controlla Sicurezza dell’app, Media &amp; External Content, Utenti bloccati e Diagnostica. In questo esempio non sono attivi né Nascondi contenuti sensibili né il blocco dell'app. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Contenuti multimediali ed esterni
 

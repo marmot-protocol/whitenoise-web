@@ -15,7 +15,7 @@ Diğer satırlar dört grupta toplanır:
 
 En altta **Profili Sil** ve **Oturumu Kapat** ile uygulama sürümü (White Noise · sürüm) yer alır. iPad'de Ayarlar kenar çubuğunda, **Paylaş ve bağlan** ve **Cihazlar** ise ana alanda açılır.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Yapay profili ve ana ayar hedeflerini gösteren iOS Ayarlar." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Ayarlar gruplanmadan ve Cihazlar eklenmeden önceki 2026.11.10 (48) sürümü. Bu örnekte tek bir profilde oturum açık. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Kuantum güvenli rozetli yapay profili ve Cihazlar, Data &amp; Storage ile Yapay zeka ajanları dahil gruplanmış ayarları gösteren iOS Ayarlar." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Hesap ve uygulama denetimlerine göre gruplanmış Ayarlar ve yapay profilin yanında Kuantum güvenli rozeti. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Profiller
 
@@ -31,6 +31,8 @@ En altta **Profili Sil** ve **Oturumu Kapat** ile uygulama sürümü (White Nois
 Bağlı cihaz sohbetlerinizi alır ve sizin adınıza mesaj okuyup gönderebilir. Yalnızca bizzat kurduğunuz ve önünüzde olan bir cihazı bağlayın. White Noise sizden cihaz bağlamanızı veya emojileri karşılaştırmanızı istemek için iletişime geçmez. Biri sizden bunlardan birini isterse bu bir dolandırıcılıktır.
 
 **Ayarlar > Cihazlar** bölümünü açın. Önce **Bu Cihaz**, ardından **Diğer Cihazlarınız** listelenir. Her satır cihazın adını, uygulamasını, son etkinlik zamanını ve varsa **Etkin değil** veya **30 gündür görülmedi** gibi bir durumu gösterir. Cihaz henüz bağlı değilse ekranda **Bu cihaz başka hiçbir cihaza bağlı değil.** yazılır.
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Yeni Cihaz Ekle, Başka Bir Cihaza Bağla, İncelenecek Girişler ve Device Group Repair seçeneklerini gösteren Cihazlar ayarları." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Cihazlar bölümü bağlama eylemlerini, İncelenecek Girişler ve Device Group Repair seçeneklerini gösterir. Yakalama sırasında hiçbir cihaz bağlanmadı. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ### Yeni bir cihaz bağlama
 
@@ -103,7 +105,7 @@ Başka bir cihazınız bu cihazı kaldırırsa **Cihazın Bağlantısı Kaldır�
 
 Return yeni satır ekler. Bu sürümde **Return Key Sends** ayarı yoktur. Bağlantı önizlemeleri **Gizlilik ve güvenlik** bölümüne taşındı. Bkz. [Gizlilik ve güvenlik](#privacy--security). Dikte, sesi kaydetmeden veya göndermeden konuşmayı cihazda yazıya döker. iOS, Apple'dan bir konuşma modeli indirebilir. İptal etme, kilitleme, desteklenen diller ve bırakıp gönderme için [Dikte için basılı tutma](/docs/using/messages/ios#hold-to-dictate) bölümüne bakın.
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Sistem teması, Standart yoğunluk, Dil ve kapalı Bağlantı önizlemelerini göster içeren Görünüm ayarları." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Bağlantı önizlemelerini göster ayarının burada yer aldığı önceki 2026.11.16 (52) sürümü. Dikte bölümü aşağıda yer alır. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Tema, Yoğunluk, Dil, Çift dokunma tepkisi ve Dikte seçeneklerini içeren Görünüm ayarları." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Görünüm; Tema, Yoğunluk, Dil, Çift dokunma tepkisi ve Dikte ayarlarını denetler. Büyütmek için görsele dokunun.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Dikte için basılı tut açık, Konuşma modeli Hazır ve göndermek için bırakma, kilitlemek için yukarı kaydırma veya iptal etmek için sola kaydırma yönergelerini içeren Dikte ayarları." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Görünüm, iOS 26 veya daha yenisinde Dikte için basılı tut ve Konuşma modeli ayarlarını içerir. Hazır, simülatörün bildirdiği model durumudur; doğrulanmış bir konuşma yazıya dökme sonucu değildir. Büyütmek için görsele dokunun.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Ajanınız kendi bilgisayarınızda veya sunucunuzda ayrı bir Marmot hesabı ol
 4. Ajan npub anahtarını paylaştığında onu **Yeni sohbet** üzerinden kişi olarak ekleyin ve sohbete başlayın.
 
 **Desteklenen Ajanlar**, istemi kullanabilen ajanları listeler. **Manuel kurulum** bölümünde npub anahtarınız, kopyalama düğmesi ve **Ajan bağlayıcı belgeleri** bağlantısı bulunur.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Yapay zeka ajanları hakkında, Ajan kurulum istemi ve Desteklenen Ajanlar bölümlerini gösteren Yapay zeka ajanları ayarları." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Yapay zeka ajanları bölümü Ajan kurulum istemi ve Desteklenen Ajanlar listesini içerir. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Destek ve bağış
 

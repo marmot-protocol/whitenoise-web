@@ -6,7 +6,7 @@
 
 ## 开始聊天
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="“聊天”工具栏，右上角是“新消息”按钮。" loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">在“聊天”界面，使用右上角的“新消息”按钮。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="“聊天”界面，显示个人资料按钮、筛选、搜索、“新消息”按钮和虚构的 Acorn Council 群组。" loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">在“聊天”界面，使用右上角的“新消息”按钮。点选图片可放大。</figcaption></figure>
 
 1. 在**聊天**中，点按**新消息**，打开**新聊天**界面。
 2. 输入对方的 Nostr 地址或 npub，或点按**扫码**扫描对方的个人资料二维码。

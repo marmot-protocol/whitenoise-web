@@ -21,6 +21,8 @@ Beklenen sonuç: yeni grup sohbetlerinizde görünür. Açmak için ona dokunun.
 
 Sohbeti açın ve üst taraftaki başlığa dokunun. **Grup bilgisi** ekranında **Grup · N üye** bilgisi ve **Sessize Al**, **Kaybolan** ile **Ara** kısayolları görünür. Altlarında sohbetin [şifreleme durumu](#quantum-safe-encryption) ve [bağlı cihazların durumu](#linked-devices-in-a-chat) gösterilir. Yönetici olmayanlar **Yalnızca yöneticiler üye ekleyebilir veya yönetebilir.** açıklamasını görür.
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Kurgusal Acorn Council grubu için Sessize Al, Kaybolan, Ara, Kuantum güvenli durumu ve Ayarlar’ı gösteren Grup bilgisi ekranı." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Tek üyeli kurgusal Acorn Council grubunun kısayollarını, Kuantum güvenli durumunu ve sohbet ayarlarını gösteren Grup bilgisi ekranı. Büyütmek için görsele dokunun.</figcaption></figure>
+
 **Paylaşılan Medya**, son paylaşılan fotoğraf ve videoların önizlemesini gösterir. Tümünü görmek için **Paylaşılan medyayı gör** seçeneğine dokunun. Sohbette fotoğraf veya video yoksa burada **3 dosya**, **2 bağlantı** veya **4 sesli mesaj** gibi bir sayı gösterilebilir. Paylaşım yoksa bölüm görünmez.
 
 **Geliştirici araçları** açıkken Grup bilgileri ekranında **Sohbet geliştirici araçları** da bulunur. **Üye listesini kopyala**, üyelerin npub anahtarlarını, adlarını ve yönetici olup olmadıklarını CSV olarak panoya kopyalar.
@@ -55,6 +57,8 @@ Sohbet hâlâ eşitleniyorsa veya grubun son değişikliği tüm rölelerine ula
 
 Konuşma ayrıntılarında, bu konuşmanın kullandığı sunucuları görmek için **Röleler**'i açın. Liste salt okunurdur. Hesap röle listenizi değiştirmek, mevcut bir grubun yönlendirmesini değiştirmez.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Kurgusal Acorn Council grubunun kullandığı salt okunur röleleri gösteren Grup röleleri listesi." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Kurgusal Acorn Council grubu için salt okunur Röleler ekranı. Büyütmek için görsele dokunun.</figcaption></figure>
+
 ## Grup bildirimlerini inceleme
 
 Etkin grup yöneticileri Grup bilgisi'nden **Moderasyon**'u açabilir. Her giriş, bildirimi ve mevcutsa mesajı gösterir. Mesajı silmeden bildirimi kapatmak için **Kapat**'a dokunun ya da **Mesajı Sil** onayını incelemek için **Sil**'e dokunun.
@@ -62,6 +66,8 @@ Etkin grup yöneticileri Grup bilgisi'nden **Moderasyon**'u açabilir. Her giri�
 > Silme, uyumlu istemciler kullanan üyeleri etkiler. Eski istemciler mesajı tutabilir ve kaydedilmiş kopyalar sizin denetiminizin dışında kalır.
 
 Liste yüklenemezse **Yeniden dene**'ye, daha fazla bildirim görmek için **Daha fazla yükle**'ye dokunun. **Kaydedildi; teslimat onayı bekleniyor.** ifadesi, eylemin hâlâ onay beklediği anlamına gelir.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="İncelenecek bildirim yok. mesajını gösteren Grup moderasyonu ekranı." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Bekleyen bildirim olmadığında grup yöneticilerinin gördüğü Moderasyon ekranı. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Bildirimler ve kaybolan mesajlar
 

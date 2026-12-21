@@ -8,7 +8,7 @@
 - **需要 Face ID**、**需要 Touch ID**、**需要 Optic ID** 或**需要密碼**會在你離開 White Noise 時將其鎖定。開關的名稱會對應你的 iPhone 所具備的方式，而你的 iPhone 密碼是備用方式。請先設定 iPhone 密碼，否則此開關無法使用。
 - **自動鎖定**會在鎖定開啟後出現，並設定 White Noise 何時鎖定。可用的延遲時間請參閱 [iOS 設定](/docs/settings/ios#privacy--security)。
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="「隱私與安全」，其中「隱藏敏感內容」和「需要 Face ID」皆為關閉，另有診斷和「清除 App 資料」。" loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">較早的 2026.11.10 (48) 組建，當時還沒有 Media & External Content。此範例中，「隱藏敏感內容」和應用程式鎖定都未啟用。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="「隱私與安全」，顯示應用程式安全開關、Media & External Content 控制項、已封鎖使用者和診斷。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">「隱私與安全」控制應用程式安全、Media &amp; External Content、已封鎖使用者和診斷。此範例中，「隱藏敏感內容」和應用程式鎖定都未啟用。選取圖片可放大檢視。</figcaption></figure>
 
 ## 媒體與外部內容
 

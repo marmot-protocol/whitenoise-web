@@ -15,7 +15,7 @@ The other rows come in four groups:
 
 **Delete Profile** and **Sign Out** are at the bottom, followed by the app version (White Noise · version). On iPad, Settings opens in the sidebar, and **Share & Connect** and **Devices** open in the main area.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS Settings showing the synthetic profile and the main settings destinations." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Earlier build 2026.11.10 (48), before Settings was grouped and Devices was added. This example has one signed-in profile. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS Settings showing the synthetic profile with Quantum-Safe badge and grouped settings including Devices, Data & Storage and AI Agents." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Settings grouped by account and app controls, with the Quantum-Safe badge beside the synthetic profile. Select the image to enlarge.</figcaption></figure>
 
 ## Profiles
 
@@ -31,6 +31,8 @@ The other rows come in four groups:
 A linked device gets your chats and can read and send messages as you. Link only a device you're setting up yourself and have in front of you. White Noise never contacts you to ask you to link a device or compare emoji, so if someone asks you to do either, it's a scam.
 
 Open **Settings > Devices**. **This Device** is listed first, then **Your Other Devices**. Each row shows the device name, the app, when it was last active and any status, such as **Inactive** or **Not seen for 30 days**. If this device isn't linked yet, the screen says **This device isn’t linked to any other devices.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Devices settings showing Add a New Device, Link to Another Device, Sign-Ins to Review and Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Devices shows linking actions, Sign-Ins to Review and Device Group Repair. No device was linked during capture. Select the image to enlarge.</figcaption></figure>
 
 ### Link a new device
 
@@ -103,7 +105,7 @@ If **Someone else may have your private key** appears, White Noise detected acti
 
 Return adds a new line; there is no **Return Key Sends** toggle in this build. Link previews moved to **Privacy & Security**; see [Privacy & security](#privacy--security). Dictation transcribes speech on this device without saving or sending its audio, but iOS may download a speech model from Apple. See [Hold to dictate](/docs/using/messages/ios#hold-to-dictate) for cancellation, locking, supported languages and release-to-send behavior.
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Appearance settings with System theme, Standard density, Language and Show Link Previews off." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Earlier build 2026.11.16 (52), which still had Show Link Previews here. The Dictation section follows below. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Appearance settings with Theme, Density, Language, Double-Tap Reaction and Dictation." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Appearance controls Theme, Density, Language, Double-Tap Reaction and Dictation. Select the image to enlarge.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Dictation settings with Hold to Dictate on, Speech Model Ready and instructions to release to send, slide up to lock or left to cancel." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Appearance includes Hold to Dictate and Speech Model on iOS 26 or later. Ready is the simulator’s reported model status, not a verified speech transcription. Select the image to enlarge.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Your agent runs on your own machine or server as a separate Marmot account, and 
 4. When the agent shares its npub, add it as a contact from **New Chat** and start chatting.
 
 **Supported Agents** lists the agents the prompt works with. **Manual Setup** shows your npub with a copy button and links to **Agent connector documentation**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="AI Agents settings showing About AI Agents, the Agent setup prompt and Supported Agents." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">AI Agents holds the Agent setup prompt and Supported Agents list. Select the image to enlarge.</figcaption></figure>
 
 ## Support and donate
 

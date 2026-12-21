@@ -9,7 +9,7 @@ O White Noise para iOS funciona no iOS 18 ou posterior. Depois de instalá-lo, v
 
 **Resultado esperado:** a tela de boas-vindas mostra **Cadastrar-se** e **Entrar**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Boas-vindas ao White Noise com Concordar e continuar." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Compilação anterior 2026.11.10 (48), que tinha um botão Concordar e continuar. Agora, tocar em Entrar ou Cadastrar-se aceita os termos indicados. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Tela de boas-vindas do White Noise com os botões Entrar e Cadastrar-se." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">A tela de boas-vindas com Entrar e Cadastrar-se. Na primeira abertura, tocar em qualquer um dos botões aceita os termos indicados. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Criar um perfil novo
 
@@ -35,7 +35,7 @@ Sua chave pública (npub) é o endereço que você compartilha com as pessoas, e
 2. Digite sua **Chave privada**, que começa com nsec. Você também pode escanear um código QR que a contenha.
 3. Toque em **Entrar** e aguarde enquanto o White Noise prepara sua conta.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Painel Entrar com um campo de chave privada vazio e o controle de escaneamento de QR." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">O campo da chave privada está em branco neste exemplo. Nunca compartilhe uma captura de tela que contenha sua chave privada. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Painel Entrar com um campo de chave privada vazio, botão de colar e controle de escaneamento de QR." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">O campo da chave privada está em branco neste exemplo. Nunca compartilhe uma captura de tela que contenha sua chave privada. Selecione a imagem para ampliar.</figcaption></figure>
 
 Depois que você entrar, uma lista **Preparando tudo para conversar** verifica seu perfil, as pessoas que você segue, os relays, a caixa de entrada de mensagens, as conversas neste dispositivo e as mensagens seguras. Toque em **Revisar e continuar** em qualquer item que precise da sua atenção e confira cada proposta antes de aprová-la. Quando tudo estiver pronto, toque em **Abrir conversas**.
 

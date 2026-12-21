@@ -9,7 +9,7 @@ iOS için White Noise, iOS 18 ve üzerinde çalışır. Kurduktan sonra yeni bir
 
 **Beklenen sonuç:** karşılama ekranında **Kaydol** ve **Oturum Aç** görünür.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Kabul Et ve Devam Et düğmesiyle White Noise'a hoş geldiniz ekranı." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Eski 2026.11.10 (48) yapısında Kabul Et ve Devam Et düğmesi vardı. Şimdi Oturum Aç veya Kaydol’a dokunarak bağlantıdaki koşulları kabul edersiniz. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Oturum Aç ve Kaydol düğmeleri bulunan White Noise karşılama ekranı." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">Oturum Aç ve Kaydol düğmelerini gösteren karşılama ekranı. İlk açılışta bu düğmelerden birine dokunmak bağlantıdaki koşulları kabul ettiğiniz anlamına gelir. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Yeni bir profil oluşturun
 
@@ -35,7 +35,7 @@ Açık anahtarınız (npub) insanlarla paylaştığınız adrestir, özel anahta
 2. **Özel anahtar**'ınızı girin; nsec ile başlar. Onu içeren bir QR kodunu da tarayabilirsiniz.
 3. **Oturum Aç**'a dokunun ve White Noise hesabınızı hazırlarken bekleyin.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Boş bir özel anahtar alanı ve QR tarama denetimi bulunan Oturum Aç sayfası." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">Bu örnekte özel anahtar alanı boştur. Özel anahtarınızı içeren bir ekran görüntüsünü asla paylaşmayın. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Boş bir özel anahtar alanı, yapıştırma düğmesi ve QR tarama denetimi bulunan Oturum Aç sayfası." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">Bu örnekte özel anahtar alanı boştur. Özel anahtarınızı içeren bir ekran görüntüsünü asla paylaşmayın. Büyütmek için görsele dokunun.</figcaption></figure>
 
 Giriş yaptıktan sonra bir **Sohbete hazırlanılıyor** kontrol listesi profilinizi, takip ettiğiniz kişileri, röleleri, mesaj gelen kutusunu, bu cihazdaki sohbetleri ve güvenli mesajlaşmayı kontrol eder. İlgilenmenizi gerektiren her öğe için **İncele ve Devam Et**'e dokunun ve onaylamadan önce her öneriyi kontrol edin. Her şey hazır olduğunda **Sohbetleri aç**'a dokunun.
 

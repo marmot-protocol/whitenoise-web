@@ -6,7 +6,7 @@
 
 ## 開始聊天
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="「聊天」工具列，右上角有「新訊息」按鈕。" loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">在「聊天」中，使用右上角的「新訊息」按鈕。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="「聊天」畫面，顯示個人檔案按鈕、篩選、搜尋、「新訊息」按鈕和虛構的 Acorn Council 群組。" loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">在「聊天」中，使用右上角的「新訊息」按鈕。選取圖片可放大檢視。</figcaption></figure>
 
 1. 在**聊天**中，點一下**新訊息**以開啟**新聊天**畫面。
 2. 輸入對方的 Nostr 位址或 npub，或點一下**掃描 QR 碼**來掃描對方的個人檔案 QR 碼。

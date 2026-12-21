@@ -76,7 +76,7 @@ L’écran **Utilisation des données** s’appelle désormais **Data & Storage*
 
 Les médias des invitations que vous n’avez pas acceptées attendent toujours que vous les touchiez. Lorsque le mode Isolement d’iOS est activé, les téléchargements automatiques sont d’abord réglés sur **Désactivé** ; voir [Mode Isolement](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Utilisation des données avec les choix de téléchargement automatique pour Photos, Audio, Vidéos et Fichiers, chargement des GIF distants désactivé et qualité des médias envoyés Standard." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Version antérieure 2026.11.16 (52) : l’écran s’appelait alors Utilisation des données et comportait un commutateur pour les GIF distants. Il s’appelle désormais Data & Storage, comme décrit ci-dessus. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Paramètres Data &amp; Storage montrant les commandes de Téléchargement automatique, Qualité des médias envoyés et Gérer le stockage." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage contrôle Téléchargement automatique, Qualité des médias envoyés et Gérer le stockage. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ### Images, aperçus de liens et GIF
 
@@ -101,7 +101,7 @@ La version examinée n’a plus d’écran **Stockage des téléchargements**. L
 
 Ouvrez **Paramètres > Data & Storage**, puis touchez **Gérer le stockage**. **Stockage utilisé** indique ce que ce profil conserve sur cet appareil.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gérer le stockage sans pièce jointe, Conserver les médias réglé sur Toujours et commandes de cache vides." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Le stockage est compté par profil. Ce profil n’a aucune pièce jointe ; aucune action de suppression n’a été utilisée pour la capture. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gérer le stockage montrant Stockage utilisé, Conserver les médias réglé sur Toujours, Cache et Pièces jointes les plus volumineuses." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Le stockage est compté par profil. Ce profil n’a aucune pièce jointe ; aucune action de suppression n’a été utilisée pour la capture. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 - **Conserver les médias** définit combien de temps conserver les pièces jointes : **Toujours**, **1 an**, **6 mois** ou **30 jours**. Si vous raccourcissez la durée, confirmez votre choix. Les pièces jointes dont le délai est déjà dépassé sont supprimées immédiatement. Les autres sont supprimées à l’expiration de leur délai.
 - **Vider le cache** supprime les photos de profil et de groupe téléchargées. Elles se téléchargent de nouveau quand vous en avez besoin.

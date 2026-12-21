@@ -9,7 +9,7 @@ White Noise for iOS toimii iOS 18:ssa tai uudemmassa. Asennuksen jälkeen voit l
 
 **Odotettu tulos:** tervetulonäkymässä on **Rekisteröidy** ja **Kirjaudu sisään**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Tervetuloa White Noiseen ja Hyväksy ja jatka." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), jossa oli Hyväksy ja jatka -painike. Nykyään painikkeen Kirjaudu sisään tai Rekisteröidy napauttaminen hyväksyy linkitetyt ehdot. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="White Noisen tervetulonäkymä, jossa on Kirjaudu sisään- ja Rekisteröidy-painikkeet." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">Tervetulonäkymä, jossa on Kirjaudu sisään ja Rekisteröidy. Ensimmäisellä käynnistyskerralla kumman tahansa painikkeen napauttaminen hyväksyy linkitetyt ehdot. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Luo uusi profiili
 
@@ -35,7 +35,7 @@ Julkinen avaimesi (npub) on osoite, jonka jaat muille, ja yksityinen avaimesi (n
 2. Anna **Yksityinen avain**, joka alkaa merkeillä nsec. Voit myös skannata QR-koodin, jossa se on.
 3. Napauta **Kirjaudu sisään** ja odota, kun White Noise valmistelee tiliäsi.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Kirjaudu sisään -taulu, jossa on tyhjä yksityisen avaimen kenttä ja QR-skannauspainike." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">Yksityisen avaimen kenttä on tässä esimerkissä tyhjä. Älä koskaan jaa kuvakaappausta, jossa näkyy yksityinen avaimesi. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Kirjaudu sisään -taulu, jossa on tyhjä yksityisen avaimen kenttä, liitä-painike ja QR-skannauspainike." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">Yksityisen avaimen kenttä on tässä esimerkissä tyhjä. Älä koskaan jaa kuvakaappausta, jossa näkyy yksityinen avaimesi. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Kirjautumisen jälkeen **Valmistaudutaan keskusteluun** -tarkistuslista tarkistaa profiilisi, seuraamasi henkilöt, releet, saapuvien viestien vastaanoton, keskustelut tällä laitteella ja suojatun viestinnän. Napauta **Tarkista ja jatka** jokaisen kohdan kohdalla, joka vaatii huomiotasi, ja tarkista jokainen ehdotus ennen hyväksymistä. Kun kaikki on valmista, napauta **Avaa keskustelut**.
 

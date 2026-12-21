@@ -8,7 +8,7 @@ La mayoría de estos controles están en Configuración, en **Privacidad y segur
 - **Requerir Face ID**, **Requerir Touch ID**, **Requerir Optic ID** o **Requerir código** bloquea White Noise cuando sales de la aplicación. El interruptor indica el método que tiene tu iPhone, y el código de tu iPhone es la alternativa. Configura primero un código en el iPhone, o el interruptor no estará disponible.
 - **Bloqueo automático** aparece cuando el bloqueo está activado y define cuándo se bloquea White Noise. Consulta la [configuración de iOS](/docs/settings/ios#privacy--security) para ver los retrasos disponibles.
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacidad y seguridad con Ocultar contenido sensible y Requerir Face ID desactivados, además del diagnóstico y Borrar datos de la app." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Compilación anterior 2026.11.10 (48), antes de que se añadiera Media & External Content. En este ejemplo, ni Ocultar contenido sensible ni el bloqueo de la aplicación están activados. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacidad y seguridad con los interruptores de Seguridad de la app, los controles de Media &amp; External Content, Usuarios bloqueados y Diagnóstico." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Privacidad y seguridad controla Seguridad de la app, Media &amp; External Content, Usuarios bloqueados y Diagnóstico. En este ejemplo, ni Ocultar contenido sensible ni el bloqueo de la aplicación están activados. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Multimedia y contenido externo
 

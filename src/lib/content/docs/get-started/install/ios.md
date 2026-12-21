@@ -9,7 +9,7 @@ White Noise for iOS runs on iOS 18 or later. After you install it, you can creat
 
 **Expected result:** the welcome screen shows **Sign Up** and **Sign In**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Welcome to White Noise with Agree & Continue." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Earlier build 2026.11.10 (48), which had an Agree & Continue button. Now, tapping Sign In or Sign Up accepts the linked terms. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="White Noise welcome screen with Sign In and Sign Up buttons." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">The welcome screen with Sign In and Sign Up. On first launch, tapping either button accepts the linked terms. Select the image to enlarge.</figcaption></figure>
 
 ## Create a new profile
 
@@ -35,7 +35,7 @@ Your public key (npub) is the address you share with people, and your private ke
 2. Enter your **Private Key**, which starts with nsec. You can also scan a QR code that contains it.
 3. Tap **Sign In** and wait while White Noise prepares your account.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Sign In sheet with an empty private-key field and QR scan control." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">The private-key field is blank in this example. Never share a screenshot containing your private key. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Sign In sheet with an empty private-key field, paste button and QR scan control." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">The private-key field is blank in this example. Never share a screenshot containing your private key. Select the image to enlarge.</figcaption></figure>
 
 After you sign in, a **Getting ready to chat** checklist checks your profile, people you follow, relays, message inbox, chats on this device and secure messaging. Tap **Review and Continue** for any item that needs your attention, and check each proposal before you approve it. When everything is ready, tap **Open Chats**.
 

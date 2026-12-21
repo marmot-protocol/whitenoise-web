@@ -130,6 +130,8 @@ Jos haluat palata keskusteluun myöhemmin, pyyhkäise sitä keskusteluluetteloss
 2. Kirjoita **Kysymys** ja napauta **Lisää vaihtoehto** kerran jokaista tarjottavaa vaihtoehtoa kohden.
 3. Aseta **Salli useita vastauksia** ja **Päättyy** kyselyyn sopiviksi ja napauta sitten **Lähetä**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Uusi kysely -taulu, jossa on Kysymys, Vaihtoehto 1, Vaihtoehto 2, Lisää vaihtoehto, Salli useita vastauksia ja Päättyy." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Uusi kysely -taulu, jossa on Kysymys, vaihtoehdot, usean vastauksen kytkin ja päättymisajan valitsin. Kuvauksen aikana ei lähetetty kyselyä. Suurenna kuva valitsemalla se.</figcaption></figure>
+
 **Päättyy** tarjoaa vaihtoehdot **Ei koskaan**, **1 tunti**, **1 päivä**, **1 viikko** ja **Mukautettu aika**. Kun valitset **Mukautettu aika**, anna **Kesto** ja valitse yksikkö; kysely voi olla käynnissä 1 sekunnista 30 päivään.
 
 Kyselyn alla alatunnisteessa näkyvät äänten määrä, **Valitse yksi** tai **Valitse yksi tai useampi** sekä kyselyn päättymisaika. Päättyneessä kyselyssä näkyy **Äänestys päättyi**. **Äänet** luettelee, kuka valitsi minkäkin vaihtoehdon. Siinä näkyy **Ei vielä ääniä**, kunnes joku äänestää, ja **Kysely ei ole saatavilla**, jos kysely poistettiin.

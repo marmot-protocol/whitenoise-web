@@ -76,7 +76,7 @@ Jos White Noise näyttää **Tallennustila ei riitä**, vapauta tilaa tältä la
 
 Hyväksymättömien kutsujen media odottaa aina napautusta. Kun iOS:n lukitustila on päällä, automaattiset lataukset ovat aluksi **Pois**; katso [Lukitustila](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Datan käyttö -näkymä, jossa Kuvien, Äänen, Videoiden ja Tiedostojen automaattisen latauksen valinnat, etä-GIFien lataus pois päältä ja Normaali Lähetetyn median laatu." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.16 (52): näkymän nimi oli silloin Datan käyttö, ja siinä oli etä-GIFien kytkin. Nyt se on Data & Storage, kuten yllä kuvataan. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Data &amp; Storage -asetukset, joissa näkyvät Automaattinen lataus -säätimet, Lähetetyn median laatu ja Hallitse tallennustilaa." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage hallitsee asetuksia Automaattinen lataus, Lähetetyn median laatu ja Hallitse tallennustilaa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ### Kuvat, linkkien esikatselut ja GIFit
 
@@ -101,7 +101,7 @@ Tarkistetussa versiossa ei enää ole **Download Storage** -näkymää (latauste
 
 Avaa **Asetukset > Data & Storage** ja napauta sitten **Hallitse tallennustilaa**. **Käytetty tallennustila** näyttää, mitä tämä profiili säilyttää tällä laitteella.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Hallitse tallennustilaa -näkymä ilman liitteitä, Säilytä media -asetuksena Ikuisesti ja tyhjät välimuistisäätimet." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Tallennustila lasketaan profiilikohtaisesti. Tällä profiililla ei ole liitteitä, eikä kuvakaappauksessa käytetty poistotoimintoa. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Hallitse tallennustilaa -näkymä, jossa näkyvät Käytetty tallennustila, Säilytä media asetuksella Ikuisesti, Välimuisti ja Suurimmat liitteet." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Tallennustila lasketaan profiilikohtaisesti. Tällä profiililla ei ole liitteitä, eikä kuvakaappauksessa käytetty poistotoimintoa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 - **Säilytä media** määrittää, kuinka kauan liitteitä säilytetään: **Ikuisesti**, **1 vuosi**, **6 kuukautta** tai **30 päivää**. Lyhyemmän ajanjakson valinta on vahvistettava, minkä jälkeen vanhemmat liitteet poistetaan heti ja jatkossa niiden vanhetessa.
 - **Tyhjennä välimuisti** poistaa ladatut profiili- ja ryhmäkuvat. Ne latautuvat uudelleen, kun tarvitset niitä.

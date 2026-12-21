@@ -6,7 +6,7 @@ Kahdenkeskisen keskustelun voi aloittaa kohdasta **Uusi viesti** henkilön Nostr
 
 ## Aloita keskustelu
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Keskustelut-työkalupalkki, jossa Uusi viesti -painike on oikeassa yläkulmassa." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Käytä Keskustelut-näkymässä Uusi viesti -painiketta oikeassa yläkulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Keskustelut-näkymä, jossa näkyvät profiilipainike, suodatin, haku, Uusi viesti -painike ja kuvitteellinen Acorn Council -ryhmä." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Käytä Keskustelut-näkymässä Uusi viesti -painiketta oikeassa yläkulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 1. Napauta **Keskustelut**-näkymässä **Uusi viesti**, niin **Uusi keskustelu** -näkymä aukeaa.
 2. Kirjoita henkilön Nostr-osoite tai npub tai napauta **Skannaa QR-koodi**, jos haluat skannata hänen profiilikoodinsa.

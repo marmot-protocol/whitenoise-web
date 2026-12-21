@@ -6,6 +6,8 @@
 
 私鑰備份可以還原你的身分，也就是你的個人檔案和以自己身分登入的能力。訊息記錄和群組加密（MLS）狀態保存在原本建立它們的裝置上，並未包含在備份中。只帶著私鑰換到新 iPhone 時，你的身分會一併移轉，對話仍留在舊裝置上。只要舊裝置上的 White Noise 仍登入此個人檔案，就可以將[新 iPhone 連結](/docs/get-started/install/ios#link-this-iphone)到舊裝置，把聊天帶過來。等待成員更新的聊天會在所有成員更新 White Noise 後自動開啟裝置連結。如果你沒有連結裝置，請其他成員重新邀請你加入群組。
 
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="裝置設定，顯示新增新裝置、連結到另一台裝置、待查看的登入和 Device Group Repair。" loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">「設定 &gt; 裝置」用來管理已連結裝置和無法辨識的登入。擷取畫面時未連結任何裝置。選取圖片可放大。</figcaption></figure>
+
 ## 加密備份匯入
 
 White Noise 會將身分備份匯出為受你的密碼短語保護的 NIP-49 `ncryptsec1` 字串。目前的登入畫面需要解密後的私鑰，在這些指南中顯示為 `nsec`。在你刪除身分或其應用程式資料之前，請讓現有的個人檔案在其裝置上保持登入，並保留 `ncryptsec1` 備份及其密碼短語。請向執行環境或應用程式的維護者詢問可信任的 NIP-49 本機解密方法，並在移除任何內容之前，確認它能產生你的 `nsec`。請將金鑰和密碼短語保存在你信任的裝置上；避免使用線上轉換工具和網頁上傳。

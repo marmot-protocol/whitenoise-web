@@ -15,7 +15,7 @@
 
 **刪除個人檔案** 和 **退出** 位於底部，下面是應用程式版本（White Noise · 版本）。在 iPad 上，設定會在側邊欄開啟，**分享與連結** 和 **裝置** 則在主要區域開啟。
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS 設定畫面，顯示測試用的個人檔案及主要設定入口。" loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">較早的 2026.11.10（48）版，當時設定尚未分組，也還沒有裝置選項。範例中只有一個已登入的個人檔案。選取圖片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS 設定畫面，顯示帶有抗量子安全徽章的合成個人檔案，以及包含裝置、Data & Storage 和 AI 代理的分組設定。" loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">依帳號和應用程式控制項分組的設定，合成個人檔案旁帶有抗量子安全徽章。選取圖片可放大。</figcaption></figure>
 
 ## 個人檔案
 
@@ -31,6 +31,8 @@
 已連結的裝置會收到你的聊天，並可以讀取訊息、以你的身分傳送訊息。請只連結你正在親自設定、就在你面前的裝置。White Noise 絕不會聯絡你，請你連結裝置或比對表情符號。如果有人要求你這樣做，就是詐騙。
 
 開啟 **設定** > **裝置**。清單最上方是 **此裝置**，下方是 **你的其他裝置**。每一列會顯示裝置名稱、應用程式、上次使用時間和狀態，例如 **不活躍** 或 **30 天未出現**。如果這台裝置尚未連結，畫面會顯示 **此裝置未連結任何其他裝置。**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="裝置設定，顯示新增新裝置、連結到另一台裝置、待查看的登入和 Device Group Repair。" loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">「裝置」顯示連結動作、待查看的登入和 Device Group Repair。擷取畫面時未連結任何裝置。選取圖片可放大。</figcaption></figure>
 
 ### 連結新裝置
 
@@ -103,7 +105,7 @@
 
 Return 鍵可換行。這個版本沒有 **Return Key Sends** 開關。連結預覽已移到 **隱私與安全**，請參閱[隱私與安全](#privacy--security)。聽寫會在這台裝置將語音轉成文字，不會儲存或傳送錄音，但 iOS 可能會從 Apple 下載語音模型。有關取消、鎖定、支援的語言及放開即傳送的操作，請參閱[按住聽寫](/docs/using/messages/ios#hold-to-dictate)。
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="外觀設定顯示系統主題、標準密度、語言，以及關閉的連結預覽。" loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">較早的 2026.11.16（52）版，當時「顯示連結預覽」仍在這裡。下方是聽寫區塊。選取圖片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="外觀設定，包含主題、密度、語言、雙擊回應和聽寫。" loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">「外觀」控制主題、密度、語言、雙擊回應和聽寫。選取圖片可放大。</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="聽寫設定，按住聽寫為開啟，語音模型為就緒，並附有說明：放開即傳送，向上滑動可鎖定，向左滑動可取消。" loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">在 iOS 26 或更新版本上，外觀包含按住聽寫和語音模型。就緒是模擬器回報的模型狀態，並非已驗證的語音轉寫。選取圖片即可放大。</figcaption></figure>
 
@@ -179,6 +181,8 @@ Return 鍵可換行。這個版本沒有 **Return Key Sends** 開關。連結預
 4. 代理分享它的 npub 後，你可以從 **新聊天** 將它新增為聯絡人並開始聊天。
 
 **支援的代理** 會列出能使用提示詞的代理。**手動設定** 會顯示你的 npub 和複製按鈕，並提供 **代理連接器文件** 的連結。
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="AI 代理設定，顯示關於 AI 代理、代理安裝提示詞和支援的代理。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">「AI 代理」包含代理安裝提示詞和支援的代理清單。選取圖片可放大。</figcaption></figure>
 
 ## 支援和捐贈
 

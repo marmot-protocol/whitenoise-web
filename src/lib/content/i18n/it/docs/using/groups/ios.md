@@ -21,6 +21,8 @@ Risultato atteso: il nuovo gruppo compare tra le tue chat. Toccalo per aprirlo. 
 
 Apri la conversazione e tocca la sua intestazione. **Info gruppo** mostra **Gruppo · N membri** e azioni rapide per **Silenzia**, **Effimeri** e **Cerca**. Sotto ci sono lo [stato della cifratura](#quantum-safe-encryption) della chat e lo stato dei suoi [dispositivi collegati](#linked-devices-in-a-chat). Chi non è admin vede **Solo gli amministratori possono aggiungere o gestire i membri.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Info gruppo per il gruppo fittizio Acorn Council con Silenzia, Effimeri, Cerca, stato Quantum-safe e Impostazioni." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Info gruppo per il gruppo fittizio con un solo membro Acorn Council, con le azioni rapide, lo stato Quantum-safe e le impostazioni della chat. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+
 **Media condivisi** mostra un'anteprima delle foto e dei video recenti; tocca **Vedi media condivisi** per vedere tutto. Se la chat non ha foto o video, la riga può mostrare invece un conteggio come **3 file**, **2 link** o **4 messaggi vocali**. La sezione è nascosta quando non è stato condiviso nulla.
 
 Con **Strumenti di sviluppo** attivo, Info gruppo offre anche **Strumenti di sviluppo della chat**. Il suo **Copia elenco membri** copia negli appunti, in formato CSV, l'npub, i nomi e lo stato di amministratore di ogni membro.
@@ -55,6 +57,8 @@ Se la chat si sta ancora sincronizzando, o l'ultima modifica del gruppo non è a
 
 Nei dettagli della conversazione, apri **Relay** per vedere i server usati da questa conversazione. L'elenco è di sola lettura. Cambiare l'elenco dei relay del tuo account non cambia l'instradamento di un gruppo esistente.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Elenco dei Relay del gruppo con i relay di sola lettura usati dal gruppo fittizio Acorn Council." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Schermata Relay di sola lettura per il gruppo fittizio Acorn Council. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+
 ## Esaminare le segnalazioni del gruppo
 
 Gli admin attivi del gruppo possono aprire **Moderazione** da Info gruppo. Ogni voce mostra la segnalazione e il messaggio, quando è disponibile. Tocca **Ignora** per chiudere la segnalazione senza eliminare il messaggio, oppure **Elimina** per vedere la conferma **Elimina messaggio**.
@@ -62,6 +66,8 @@ Gli admin attivi del gruppo possono aprire **Moderazione** da Info gruppo. Ogni 
 > L'eliminazione riguarda i membri che usano client compatibili. I client meno recenti possono conservare il messaggio, e le copie salvate restano fuori dal tuo controllo.
 
 Tocca **Riprova** se l'elenco non si carica, oppure **Carica altro** per vedere altre segnalazioni. **Salvato; conferma di consegna in attesa.** significa che l'azione è ancora in attesa di conferma.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Schermata Moderazione del gruppo che mostra Nessuna segnalazione da esaminare." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderazione per gli admin del gruppo quando non ci sono segnalazioni in sospeso. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Notifiche e messaggi effimeri
 

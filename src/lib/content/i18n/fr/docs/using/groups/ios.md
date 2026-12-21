@@ -21,6 +21,8 @@ Résultat attendu : le nouveau groupe apparaît dans vos discussions. Touchez-l
 
 Ouvrez la conversation et touchez son en-tête. **Infos du groupe** affiche **Groupe · N membres** et des actions rapides : **Mettre en sourdine**, **Éphémère** et **Rechercher**. En dessous figurent l’[état du chiffrement](#quantum-safe-encryption) de la discussion et l’état de ses [appareils associés](#linked-devices-in-a-chat). Les non-admins voient **Seuls les administrateurs peuvent ajouter ou gérer des membres.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Infos du groupe pour le groupe fictif Acorn Council montrant Mettre en sourdine, Éphémère, Rechercher, l’état Résistant au quantique et Paramètres." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Infos du groupe pour le groupe fictif d’un seul membre Acorn Council, montrant les actions rapides, l’état Résistant au quantique et les paramètres de la discussion. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 **Médias partagés** donne un aperçu des photos et vidéos récentes ; touchez **Voir les médias partagés** pour tout afficher. Si la discussion ne contient ni photos ni vidéos, la ligne peut afficher à la place un nombre comme **3 files** (3 fichiers), **2 links** (2 liens) ou **4 voice messages** (4 messages vocaux). La section est masquée lorsque rien n’a été partagé.
 
 Lorsque les **Outils de développement** sont activés, les infos du groupe proposent aussi **Outils de développement du chat**. Son action **Copier la liste des membres** copie dans le presse-papiers, au format CSV, le npub, les noms et le statut d’administrateur de chaque membre.
@@ -55,6 +57,8 @@ Si la discussion est encore en cours de synchronisation, ou si la dernière modi
 
 Dans les détails de la conversation, ouvrez **Relais** pour voir les serveurs utilisés par cette conversation. La liste est en lecture seule. Modifier la liste de relais de votre compte ne change pas le routage d’un groupe existant.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Liste Relais du groupe montrant les relais en lecture seule utilisés par le groupe fictif Acorn Council." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Écran Relais en lecture seule pour le groupe fictif Acorn Council. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 ## Examiner les signalements du groupe
 
 Les admins actifs du groupe peuvent ouvrir **Modération** depuis les infos du groupe. Chaque entrée affiche le signalement et le message lorsqu’il est disponible. Touchez **Ignorer** pour clore le signalement sans supprimer le message, ou **Supprimer** pour consulter la confirmation **Supprimer le message**.
@@ -62,6 +66,8 @@ Les admins actifs du groupe peuvent ouvrir **Modération** depuis les infos du g
 > La suppression concerne les membres qui utilisent des clients compatibles. Les clients plus anciens peuvent conserver le message, et les copies enregistrées échappent à votre contrôle.
 
 Touchez **Réessayer** si le chargement de la liste échoue, ou **Charger plus** pour voir d’autres signalements. **Enregistré ; la confirmation de livraison est en attente.** signifie que l’action attend encore une confirmation.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Écran Modération du groupe affichant Aucun signalement à examiner." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Modération pour les admins du groupe lorsqu’il n’y a aucun signalement en attente. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Notifications et messages éphémères
 

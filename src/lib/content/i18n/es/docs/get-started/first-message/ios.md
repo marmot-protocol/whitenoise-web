@@ -6,7 +6,7 @@ Puedes iniciar un chat directo desde **Nuevo mensaje** con la dirección de Nost
 
 ## Inicia un chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra de herramientas de Chats con el botón Nuevo mensaje en la parte superior derecha." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">En Chats, usa el botón Nuevo mensaje de la parte superior derecha. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Pantalla Chats con el botón de perfil, filtro, búsqueda, el botón Nuevo mensaje y el grupo ficticio Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">En Chats, usa el botón Nuevo mensaje de la parte superior derecha. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 1. En **Chats**, toca **Nuevo mensaje** para abrir la pantalla **Nuevo chat**.
 2. Introduce la dirección de Nostr o el npub de la persona, o toca **Escanear código QR** para escanear el código de su perfil.

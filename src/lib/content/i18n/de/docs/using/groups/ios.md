@@ -21,6 +21,8 @@ Erwartetes Ergebnis: Die neue Gruppe erscheint in deinen Chats. Tippe darauf, um
 
 Öffne die Unterhaltung und tippe auf die Kopfzeile. **Gruppeninfo** zeigt **Gruppe · N Mitglieder** und Schnellaktionen für **Stummschalten**, **Selbstlöschend** und **Suchen**. Darunter stehen der [Verschlüsselungsstatus](#quantum-safe-encryption) des Chats und sein Status für [verknüpfte Geräte](#linked-devices-in-a-chat). Personen ohne Adminrechte sehen **Nur Administratoren können Mitglieder hinzufügen oder verwalten.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Gruppeninfo für die fiktive Gruppe Acorn Council mit Stummschalten, Selbstlöschend, Suchen, Status Quantensicher und Einstellungen." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Gruppeninfo für die fiktive Gruppe Acorn Council mit einem Mitglied, mit Schnellaktionen, Status Quantensicher und Chateinstellungen. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 **Geteilte Medien** zeigt eine Vorschau der letzten Fotos und Videos; tippe auf **Geteilte Medien anzeigen**, um alles zu sehen. Wenn der Chat keine Fotos oder Videos enthält, zeigt die Zeile stattdessen möglicherweise eine Anzahl wie **3 Dateien**, **2 Links** oder **4 Sprachnachrichten**. Der Abschnitt ist ausgeblendet, wenn nichts geteilt wurde.
 
 Wenn **Entwicklerwerkzeuge** an sind, bietet die Gruppeninfo außerdem **Chat-Entwicklerwerkzeuge**. Dort kopiert **Mitgliederliste kopieren** den npub, die Namen und den Adminstatus jedes Mitglieds als CSV in die Zwischenablage.
@@ -55,6 +57,8 @@ Wenn der Chat noch synchronisiert wird oder die letzte Änderung der Gruppe nich
 
 Öffne in den Unterhaltungsdetails **Relais**, um die Server zu sehen, die diese Unterhaltung verwendet. Die Liste ist schreibgeschützt. Wenn du die Relay-Liste deines Kontos änderst, ändert sich das Routing einer bestehenden Gruppe nicht.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Liste der Gruppen-Relays mit den schreibgeschützten Relays der fiktiven Gruppe Acorn Council." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Schreibgeschützter Bildschirm Relais für die fiktive Gruppe Acorn Council. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 ## Gruppenmeldungen prüfen
 
 Aktive Gruppen-Admins können in der Gruppeninfo **Moderation** öffnen. Jeder Eintrag zeigt die Meldung und, sofern verfügbar, die Nachricht. Tippe auf **Schließen**, um die Meldung zu schließen, ohne die Nachricht zu löschen, oder auf **Löschen**, um die Bestätigung **Nachricht löschen** anzuzeigen.
@@ -62,6 +66,8 @@ Aktive Gruppen-Admins können in der Gruppeninfo **Moderation** öffnen. Jeder E
 > Das Löschen betrifft Mitglieder mit kompatiblen Apps. Ältere Apps behalten die Nachricht möglicherweise, und gespeicherte Kopien liegen außerhalb deiner Kontrolle.
 
 Tippe auf **Erneut versuchen**, wenn die Liste nicht geladen werden kann, oder auf **Mehr laden**, um weitere Meldungen zu sehen. **Gespeichert; Zustellbestätigung steht noch aus.** bedeutet, dass die Aktion noch auf Bestätigung wartet.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Bildschirm für Gruppenmoderation mit der Anzeige Keine Meldungen zu prüfen." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderation für Gruppen-Admins, wenn keine offenen Meldungen vorliegen. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Benachrichtigungen und verschwindende Nachrichten
 

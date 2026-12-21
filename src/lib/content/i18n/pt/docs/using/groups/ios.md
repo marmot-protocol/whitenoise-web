@@ -21,6 +21,8 @@ Resultado esperado: o novo grupo aparece em suas conversas. Toque nele para abri
 
 Abra a conversa e toque no cabeçalho. **Dados do grupo** mostra **Grupo · N membros** e ações rápidas para **Silenciar**, **Temporárias** e **Pesquisar**. Abaixo ficam o [status da criptografia](#quantum-safe-encryption) e o dos [dispositivos vinculados](#linked-devices-in-a-chat) da conversa. Quem não é administrador vê **Somente administradores podem adicionar ou gerenciar membros.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Dados do grupo para o grupo fictício Acorn Council mostrando Silenciar, Temporárias, Pesquisar, status Seguro contra quântica e Configurações." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Dados do grupo para o grupo fictício de um só membro Acorn Council, mostrando ações rápidas, status Seguro contra quântica e configurações da conversa. Selecione a imagem para ampliá-la.</figcaption></figure>
+
 **Mídia compartilhada** mostra uma prévia das fotos e dos vídeos recentes. Toque em **Ver mídia compartilhada** para ver tudo. Se a conversa não tiver fotos nem vídeos, a linha pode mostrar uma contagem, como **3 arquivos**, **2 links** ou **4 mensagens de voz**. A seção fica oculta quando ninguém compartilhou nada.
 
 Com as **Ferramentas de desenvolvedor** ativadas, os dados do grupo também oferecem **Ferramentas de desenvolvedor do bate-papo**. A opção **Copiar lista de membros** copia o npub, os nomes e o status de administrador de cada membro para a área de transferência em formato CSV.
@@ -55,6 +57,8 @@ Se a conversa ainda estiver sincronizando, ou se a última alteração do grupo 
 
 Nos detalhes da conversa, abra **Relés** para ver os servidores usados por esta conversa. A lista é somente leitura. Alterar a lista de relays da sua conta não muda o roteamento de um grupo existente.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Lista Relés do grupo mostrando os relays somente leitura usados pelo grupo fictício Acorn Council." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Tela Relés somente leitura para o grupo fictício Acorn Council. Selecione a imagem para ampliá-la.</figcaption></figure>
+
 ## Revisar denúncias do grupo
 
 Os administradores ativos do grupo podem abrir **Moderação** nos dados do grupo. Cada entrada mostra a denúncia e a mensagem, quando disponível. Toque em **Dispensar** para encerrar a denúncia sem excluir a mensagem, ou em **Excluir** para revisar a confirmação de **Eliminar mensagem**.
@@ -62,6 +66,8 @@ Os administradores ativos do grupo podem abrir **Moderação** nos dados do grup
 > A exclusão afeta os membros que usam clientes compatíveis. Clientes mais antigos podem manter a mensagem, e as cópias salvas continuam fora do seu controle.
 
 Toque em **Tentar novamente** se a lista não carregar, ou em **Carregar mais** para ver mais denúncias. **Salvo; a confirmação de entrega está pendente.** significa que a ação ainda aguarda confirmação.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Tela Moderação do grupo mostrando Não há denúncias para analisar." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderação para administradores do grupo quando não há denúncias pendentes. Selecione a imagem para ampliá-la.</figcaption></figure>
 
 ## Notificações e mensagens temporárias
 

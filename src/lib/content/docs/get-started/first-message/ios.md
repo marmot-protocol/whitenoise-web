@@ -6,7 +6,7 @@ You can start a direct chat from **New Message** using the person's Nostr addres
 
 ## Start a chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Chats toolbar with the New Message button at the upper right." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">On Chats, use the New Message button at the upper right. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Chats screen showing the profile button, filter, search, New Message button and fictional Acorn Council group." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">On Chats, use the New Message button at the upper right. Select the image to enlarge.</figcaption></figure>
 
 1. In **Chats**, tap **New Message** to open the **New Chat** screen.
 2. Enter the person's Nostr address or npub, or tap **Scan QR Code** to scan their profile code.

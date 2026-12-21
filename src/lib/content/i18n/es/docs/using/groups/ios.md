@@ -21,6 +21,8 @@ Resultado esperado: el nuevo grupo aparece en tus chats. Tócalo para abrirlo. U
 
 Abre la conversación y toca su encabezado. **Información del grupo** muestra **Grupo · N miembros** y acciones rápidas para **Silenciar**, **Temporales** y **Buscar**. Debajo están el [estado del cifrado](#quantum-safe-encryption) del chat y el estado de sus [dispositivos vinculados](#linked-devices-in-a-chat). Quienes no son administradores ven **Sólo los administradores pueden agregar o administrar miembros.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Información del grupo ficticio Acorn Council con Silenciar, Temporales, Buscar, el estado Resistente a la computación cuántica y Configuración." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Información del grupo ficticio Acorn Council de un solo miembro, con acciones rápidas, el estado Resistente a la computación cuántica y ajustes del chat. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 **Archivos multimedia compartidos** muestra una vista previa de las fotos y los videos recientes; toca **Ver contenido compartido** para verlo todo. Si el chat no tiene fotos ni videos, la fila puede mostrar en su lugar un recuento como **3 archivos**, **2 enlaces** o **4 mensajes de voz**. La sección se oculta cuando no se ha compartido nada.
 
 Con **Herramientas de desarrollo** activadas, la información del grupo también ofrece **Herramientas de desarrollo del chat**. Su opción **Copiar lista de miembros** copia al portapapeles, en formato CSV, el npub, los nombres y el estado de administrador de cada miembro.
@@ -55,6 +57,8 @@ Si el chat aún se está sincronizando, o el último cambio del grupo no ha lleg
 
 En los detalles de la conversación, abre **Relés** para ver los servidores que usa esta conversación. La lista es de solo lectura. Cambiar la lista de relés de tu cuenta no cambia el enrutamiento de un grupo existente.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Lista de Relés del grupo con los relés de solo lectura que usa el grupo ficticio Acorn Council." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Pantalla Relés de solo lectura del grupo ficticio Acorn Council. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 ## Revisar las denuncias del grupo
 
 Los administradores activos del grupo pueden abrir **Moderación** desde la información del grupo. Cada entrada muestra la denuncia y el mensaje, cuando está disponible. Toca **Descartar** para cerrar la denuncia sin eliminar el mensaje, o **Eliminar** para revisar la confirmación de **Eliminar mensaje**.
@@ -62,6 +66,8 @@ Los administradores activos del grupo pueden abrir **Moderación** desde la info
 > Eliminar afecta a los miembros que usan clientes compatibles. Los clientes más antiguos pueden conservar el mensaje, y las copias guardadas quedan fuera de tu control.
 
 Toca **Reintentar** si la lista no se carga, o **Cargar más** para ver más denuncias. **Guardado; la confirmación de entrega está pendiente.** significa que la acción aún está esperando confirmación.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Pantalla de moderación del grupo con el mensaje No hay reportes que revisar." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderación para los administradores del grupo cuando no hay denuncias pendientes. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Notificaciones y mensajes temporales
 

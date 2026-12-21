@@ -76,7 +76,7 @@ La pantalla **Uso de datos** ahora se llama **Data & Storage** (Datos y almacena
 
 El contenido multimedia de las invitaciones que no has aceptado siempre espera a que lo toques. Mientras el modo de aislamiento (Lockdown Mode) de iOS está activado, las descargas automáticas empiezan en **Desactivado**; consulta [Modo de aislamiento](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Uso de datos con las opciones de descarga automática de Fotos, Audio, Videos y Archivos, la carga de GIFs remotos desactivada y la Calidad del multimedia enviado en Estándar." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Compilación anterior 2026.11.16 (52): la pantalla se llamaba entonces Uso de datos y tenía un interruptor para los GIFs remotos. Ahora es Data & Storage, como se describe arriba. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Ajustes de Data &amp; Storage con los controles de Descarga automática, Calidad del multimedia enviado y Gestionar almacenamiento." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage controla Descarga automática, Calidad del multimedia enviado y Gestionar almacenamiento. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ### Imágenes, vistas previas de enlaces y GIFs
 
@@ -101,7 +101,7 @@ La versión revisada ya no tiene una pantalla de **Almacenamiento de descargas**
 
 Abre **Configuración > Data & Storage** y toca **Gestionar almacenamiento**. **Almacenamiento usado** muestra lo que este perfil conserva en este dispositivo.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gestionar almacenamiento sin adjuntos, con Conservar archivos multimedia en Siempre y los controles de caché vacíos." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">El almacenamiento se cuenta por perfil. Este perfil no tiene adjuntos; no se usó ninguna acción de eliminación para la captura. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gestionar almacenamiento con Almacenamiento usado, Conservar archivos multimedia en Siempre, Caché y Archivos adjuntos más grandes." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">El almacenamiento se cuenta por perfil. Este perfil no tiene adjuntos; no se usó ninguna acción de eliminación para la captura. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 - **Conservar archivos multimedia** define cuánto tiempo se conservan los adjuntos: **Siempre**, **1 año**, **6 meses** o **30 días**. Un período más corto te pide confirmar y luego elimina los adjuntos más antiguos ahora y a medida que van cumpliendo ese tiempo.
 - **Borrar caché** elimina las fotos de perfil y de grupo descargadas. Se vuelven a descargar cuando las necesitas.

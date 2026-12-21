@@ -130,6 +130,8 @@ Para volver a un chat más tarde, deslízalo en la lista de chats y toca **Marca
 2. Escribe una **Pregunta** y luego toca **Añadir opción** una vez por cada alternativa que quieras ofrecer.
 3. Ajusta **Permitir varias respuestas** y **Termina** según la encuesta, y luego toca **Enviar**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Hoja Nueva encuesta con Pregunta, Opción 1, Opción 2, Añadir opción, Permitir varias respuestas y Termina." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">La hoja Nueva encuesta con Pregunta, opciones, el interruptor para varias respuestas y el selector de vencimiento. No se envió ninguna encuesta durante la captura. Selecciona la imagen para ampliarla.</figcaption></figure>
+
 **Termina** ofrece **Nunca**, **1 hora**, **1 día**, **1 semana** y **Tiempo personalizado**. Con **Tiempo personalizado**, introduce una **Duración** y elige una unidad; una encuesta puede durar de 1 segundo a 30 días.
 
 Debajo de una encuesta, el pie muestra el número de votos, **Elige una** o **Elige una o más**, y cuándo termina la encuesta. Una encuesta cerrada muestra **Encuesta cerrada**. **Votos** enumera quién eligió cada opción. Muestra **Aún no hay votos** hasta que alguien vota, y **Encuesta no disponible** si la encuesta se eliminó.

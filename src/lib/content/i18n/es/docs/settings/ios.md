@@ -15,7 +15,7 @@ Las demás filas se reparten en cuatro grupos:
 
 **Eliminar perfil** y **Cerrar sesión** están al final, seguidos de la versión de la app (White Noise · versión). En iPad, Configuración se abre en la barra lateral, y **Compartir y conectar** y **Dispositivos** se abren en el área principal.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Configuración de iOS con el perfil sintético y los principales apartados de configuración." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Compilación anterior 2026.11.10 (48), antes de que Configuración se agrupara y se añadiera Dispositivos. Este ejemplo tiene un perfil con la sesión iniciada. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Configuración de iOS con el perfil sintético con la insignia Resistente a la computación cuántica y los ajustes agrupados, incluidos Dispositivos, Data &amp; Storage y Agentes de IA." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Configuración agrupada por controles de cuenta y de la app, con la insignia Resistente a la computación cuántica junto al perfil sintético. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Perfiles
 
@@ -31,6 +31,8 @@ Las demás filas se reparten en cuatro grupos:
 Un dispositivo vinculado recibe tus chats y puede leer y enviar mensajes en tu nombre. Vincula solo un dispositivo que estés configurando tú y que tengas delante. White Noise nunca se pone en contacto contigo para pedirte que vincules un dispositivo o que compares emojis, así que, si alguien te pide cualquiera de las dos cosas, es una estafa.
 
 Abre **Configuración > Dispositivos**. **Este dispositivo** aparece primero y después **Tus otros dispositivos**. Cada fila muestra el nombre del dispositivo, la app, cuándo estuvo activo por última vez y cualquier estado, como **Inactivo** o **Sin actividad desde hace 30 días**. Si este dispositivo aún no está vinculado, la pantalla dice **Este dispositivo no está vinculado a ningún otro dispositivo.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Ajustes de Dispositivos con Añadir un dispositivo nuevo, Vincular a otro dispositivo, Inicios de sesión por revisar y Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Dispositivos muestra las acciones de vinculación, Inicios de sesión por revisar y Device Group Repair. No había ningún dispositivo vinculado durante la captura. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ### Vincula un dispositivo nuevo
 
@@ -103,7 +105,7 @@ Si aparece **Puede que otra persona tenga tu clave privada**, White Noise detect
 
 Intro añade una nueva línea; en esta compilación no hay un interruptor **Return Key Sends**. Las vistas previas de enlaces se movieron a **Privacidad y seguridad**; consulta [Privacidad y seguridad](#privacy--security). El dictado transcribe la voz en este dispositivo sin guardar ni enviar su audio, pero iOS puede descargar un modelo de voz de Apple. Consulta [Mantener para dictar](/docs/using/messages/ios#hold-to-dictate) para ver la cancelación, el bloqueo, los idiomas compatibles y el comportamiento de soltar para enviar.
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Ajustes de Apariencia con el tema Sistema, la densidad Estándar, Idioma y Mostrar vistas previas de enlaces desactivado." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Compilación anterior 2026.11.16 (52), que todavía tenía aquí Mostrar vistas previas de enlaces. La sección Dictado va a continuación. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Ajustes de Apariencia con Tema, Densidad, Idioma, Reacción al tocar dos veces y Dictado." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Apariencia controla Tema, Densidad, Idioma, Reacción al tocar dos veces y Dictado. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Ajustes de Dictado con Mantener para dictar activado, Modelo de voz Listo e instrucciones para soltar y enviar, deslizar hacia arriba para bloquear o hacia la izquierda para cancelar." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Apariencia incluye Mantener para dictar y Modelo de voz en iOS 26 o posterior. Listo es el estado del modelo que informa el simulador, no una transcripción de voz verificada. Selecciona la imagen para ampliarla.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Tu agente se ejecuta en tu propia máquina o servidor como una cuenta de Marmot 
 4. Cuando el agente comparta su npub, añádelo como contacto desde **Nuevo chat** y empieza a chatear.
 
 **Agentes compatibles** enumera los agentes con los que funciona el prompt. **Configuración manual** muestra tu npub con un botón de copiar y enlaza a la **Documentación del conector de agentes**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Ajustes de Agentes de IA con Acerca de los agentes de IA, el Prompt de configuración del agente y Agentes compatibles." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Agentes de IA reúne el Prompt de configuración del agente y la lista de Agentes compatibles. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Soporte y donaciones
 

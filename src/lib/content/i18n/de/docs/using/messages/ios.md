@@ -130,6 +130,8 @@ Um später zu einem Chat zurückzukehren, wische ihn in der Chatliste und tippe 
 2. Gib eine **Frage** ein und tippe dann für jede Auswahlmöglichkeit, die du anbieten möchtest, einmal auf **Option hinzufügen**.
 3. Stelle **Mehrere Antworten erlauben** und **Endet** passend zur Umfrage ein und tippe dann auf **Senden**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Blatt „Neue Umfrage“ mit Frage, Option 1, Option 2, Option hinzufügen, Mehrere Antworten erlauben und Endet." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Das Blatt „Neue Umfrage“ mit Frage, Optionen, dem Schalter für mehrere Antworten und der Auswahl für das Ablaufdatum. Während der Aufnahme wurde keine Umfrage gesendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+
 **Endet** bietet **Nie**, **1 Stunde**, **1 Tag**, **1 Woche** und **Eigene Dauer**. Gib bei **Eigene Dauer** eine **Dauer** ein und wähle eine Einheit; eine Umfrage kann von 1 Sekunde bis 30 Tage laufen.
 
 Unter einer Umfrage zeigt die Fußzeile die Anzahl der Stimmen, **Eine Antwort wählen** oder **Eine oder mehrere wählen** und wann die Umfrage endet. Eine abgeschlossene Umfrage zeigt **Umfrage beendet**. **Stimmen** listet auf, wer welche Option gewählt hat. Dort steht **Noch keine Stimmen**, bis jemand abstimmt, und **Umfrage nicht verfügbar**, wenn die Umfrage gelöscht wurde.

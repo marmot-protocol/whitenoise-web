@@ -15,7 +15,7 @@
 
 **删除个人资料** 和 **退出** 位于底部，下面是应用版本（White Noise · 版本）。在 iPad 上，设置会在侧边栏开启，**分享与连接** 和 **设备** 则在主要区域开启。
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS 设置界面，显示测试用的个人资料及主要设置入口。" loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">较早的 2026.11.10（48）版，当时设置尚未分组，也还没有设备选项。范例中只有一个已登录的个人资料。选取图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS 设置界面，显示带有抗量子安全徽标的合成个人资料，以及包括设备、Data & Storage 和 AI 代理在内的分组设置。" loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">按账号和应用控件分组的设置，合成个人资料旁带有抗量子安全徽标。点选图片可放大。</figcaption></figure>
 
 ## 个人资料
 
@@ -31,6 +31,8 @@
 已关联的设备会收到你的聊天，并可以读取消息、以你的身份发送消息。请只关联你正在亲自设置、就在你面前的设备。White Noise 绝不会联系你，请你关联设备或比对表情符号。如果有人要求你这样做，就是诈骗。
 
 开启 **设置** > **设备**。列表最上方是 **此设备**，下方是 **你的其他设备**。每一列会显示设备名称、应用、上次使用时间和状态，例如 **不活跃** 或 **30 天未出现**。如果这台设备尚未关联，界面会显示 **此设备未关联任何其他设备。**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="设备设置，显示添加新设备、关联到另一台设备、待查看的登录和 Device Group Repair。" loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">“设备”显示关联操作、待查看的登录和 Device Group Repair。截图时未关联任何设备。点选图片可放大。</figcaption></figure>
 
 ### 关联新设备
 
@@ -103,7 +105,7 @@
 
 Return 键可换行。这个版本没有 **Return Key Sends** 开关。链接预览已移到 **隐私与安全**，请参阅[隐私与安全](#privacy--security)。听写会在这台设备将语音转成文字，不会保存或发送录音，但 iOS 可能会从 Apple 下载语音模型。有关取消、锁定、支持的语言及放开即发送的操作，请参阅[按住听写](/docs/using/messages/ios#hold-to-dictate)。
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="外观设置显示系统主题、标准密度、语言，以及关闭的链接预览。" loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">较早的 2026.11.16（52）版，当时“显示链接预览”仍在这里。下方是听写区块。选取图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="外观设置，包含主题、密度、语言、双击回应和听写。" loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">“外观”控制主题、密度、语言、双击回应和听写。点选图片可放大。</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="听写设置，“按住听写”已开启，“语音模型”为“就绪”，并有松开即发送、上滑锁定或左滑取消的说明。" loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">在 iOS 26 或更高版本上，外观包含“按住听写”和“语音模型”。“就绪”是模拟器报告的模型状态，并非经过验证的语音转写。点选图片可放大。</figcaption></figure>
 
@@ -179,6 +181,8 @@ Return 键可换行。这个版本没有 **Return Key Sends** 开关。链接预
 4. 代理分享它的 npub 后，你可以从 **新聊天** 将它添加为联系人并开始聊天。
 
 **支持的代理** 会列出能使用提示词的代理。**手动设置** 会显示你的 npub 和复制按钮，并提供 **代理连接器文档** 的链接。
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="AI 代理设置，显示关于 AI 代理、代理安装提示词和支持的代理。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">“AI 代理”包含代理安装提示词和支持的代理列表。点选图片可放大。</figcaption></figure>
 
 ## 支持和捐赠
 

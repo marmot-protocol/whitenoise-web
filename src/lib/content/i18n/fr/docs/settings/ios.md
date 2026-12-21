@@ -15,7 +15,7 @@ Les autres lignes sont réparties en quatre groupes :
 
 **Supprimer le profil** et **Se déconnecter** se trouvent en bas, suivis de la version de l’application (White Noise · version). Sur iPad, les Paramètres s’ouvrent dans la barre latérale, et **Partager et se connecter** et **Appareils** s’ouvrent dans la zone principale.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Paramètres iOS montrant le profil synthétique et les principales destinations des paramètres." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Version antérieure 2026.11.10 (48), avant le regroupement des Paramètres et l’ajout d’Appareils. Cet exemple a un seul profil connecté. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Paramètres iOS montrant le profil synthétique avec le badge Résistant au quantique et les paramètres regroupés, dont Appareils, Data &amp; Storage et Agents IA." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Paramètres regroupés par commandes de compte et d’application, avec le badge Résistant au quantique à côté du profil synthétique. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Profils
 
@@ -31,6 +31,8 @@ Les autres lignes sont réparties en quatre groupes :
 Un appareil associé reçoit vos discussions et peut lire et envoyer des messages en votre nom. N’associez qu’un appareil que vous configurez vous-même et que vous avez devant vous. White Noise ne vous contacte jamais pour vous demander d’associer un appareil ou de comparer des emojis : si quelqu’un vous demande l’un ou l’autre, c’est une arnaque.
 
 Ouvrez **Paramètres > Appareils**. **Cet appareil** apparaît en premier, puis **Vos autres appareils**. Chaque ligne affiche le nom de l’appareil, l’application, sa dernière activité et un éventuel état, comme **Inactif** ou **Inactif depuis 30 jours**. Si cet appareil n’est pas encore associé, l’écran indique **Cet appareil n’est associé à aucun autre appareil.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Paramètres Appareils montrant Ajouter un nouvel appareil, Associer à un autre appareil, Connexions à examiner et Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Appareils affiche les actions d’association, Connexions à examiner et Device Group Repair. Aucun appareil n’a été associé pendant la capture. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ### Associer un nouvel appareil
 
@@ -103,7 +105,7 @@ Si **Quelqu’un d’autre a peut-être votre clé privée** apparaît, White No
 
 Retour ajoute une nouvelle ligne ; il n’y a pas de commutateur **Return Key Sends** dans cette version. Les aperçus de liens ont été déplacés dans **Confidentialité et sécurité** ; voir [Confidentialité et sécurité](#privacy--security). La dictée transcrit la voix sur cet appareil sans enregistrer ni envoyer son audio, mais iOS peut télécharger un modèle vocal depuis Apple. Voir [Dictée par appui prolongé](/docs/using/messages/ios#hold-to-dictate) pour l’annulation, le verrouillage, les langues prises en charge et l’envoi au relâchement.
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Paramètres d’apparence avec le thème Système, la densité Standard, la Langue et Afficher les aperçus de liens désactivé." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Version antérieure 2026.11.16 (52), qui comportait encore Afficher les aperçus de liens ici. La section Dictée suit plus bas. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Paramètres d’apparence avec Thème, Densité, Langue, Réaction par double appui et Dictée." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Apparence contrôle Thème, Densité, Langue, Réaction par double appui et Dictée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Paramètres de dictée avec Maintenir pour dicter activé, Modèle vocal Prêt et les instructions : relâcher pour envoyer, glisser vers le haut pour verrouiller ou vers la gauche pour annuler." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Apparence inclut Maintenir pour dicter et Modèle vocal sous iOS 26 ou version ultérieure. Prêt est l’état du modèle indiqué par le simulateur, et non une transcription vocale vérifiée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Votre agent s’exécute sur votre propre machine ou serveur sous la forme d’u
 4. Lorsque l’agent partage son npub, ajoutez-le comme contact depuis **Nouvelle discussion** et commencez à discuter.
 
 **Agents pris en charge** liste les agents avec lesquels le prompt fonctionne. **Configuration manuelle** affiche votre npub avec un bouton de copie et renvoie vers la **Documentation du connecteur d'agent**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Paramètres Agents IA montrant À propos des agents IA, le Prompt de configuration de l'agent et Agents pris en charge." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Agents IA contient le Prompt de configuration de l'agent et la liste Agents pris en charge. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Assistance et dons
 

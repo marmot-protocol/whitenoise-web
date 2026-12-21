@@ -15,7 +15,7 @@ Muut rivit on jaettu neljään ryhmään:
 
 **Poista profiili** ja **Kirjaudu ulos** ovat alareunassa, ja niiden jälkeen näkyy sovelluksen versio (White Noise · versio). iPadilla Asetukset avautuvat sivupalkkiin, ja **Jaa ja yhdistä** sekä **Laitteet** avautuvat pääalueelle.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS:n asetukset, joissa näkyvät synteettinen profiili ja tärkeimmät asetuskohteet." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), ennen kuin Asetukset jaettiin ryhmiin ja Laitteet lisättiin. Tässä esimerkissä on yksi sisäänkirjautunut profiili. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS:n asetukset, joissa näkyvät synteettinen profiili ja Kvanttiturvallinen-merkki sekä ryhmitellyt asetukset, mukaan lukien Laitteet, Data &amp; Storage ja Tekoälyagentit." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Tilin ja sovelluksen hallintalaitteiden mukaan ryhmitellyt asetukset, ja Kvanttiturvallinen-merkki synteettisen profiilin vieressä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Profiilit
 
@@ -31,6 +31,8 @@ Muut rivit on jaettu neljään ryhmään:
 Yhdistetty laite saa keskustelusi ja voi lukea ja lähettää viestejä nimissäsi. Yhdistä vain laite, jonka otat itse käyttöön ja joka on edessäsi. White Noise ei koskaan ota sinuun yhteyttä pyytääkseen yhdistämään laitteen tai vertaamaan emojeja, joten jos joku pyytää sinua tekemään jommankumman, kyse on huijauksesta.
 
 Avaa **Asetukset > Laitteet**. Ensimmäisenä on **Tämä laite**, sitten **Muut laitteesi**. Jokaisella rivillä näkyvät laitteen nimi, sovellus, milloin laite oli viimeksi aktiivinen ja mahdollinen tila, kuten **Passiivinen** tai **Ei nähty 30 päivään**. Jos tätä laitetta ei ole vielä yhdistetty, näkymässä lukee **Tätä laitetta ei ole yhdistetty muihin laitteisiin.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Laitteet-asetukset, joissa näkyvät Lisää uusi laite, Yhdistä toiseen laitteeseen, Tarkistettavat kirjautumiset ja Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Laitteet-näkymässä näkyvät yhdistämistoiminnot, Tarkistettavat kirjautumiset ja Device Group Repair. Kuvauksen aikana ei yhdistetty yhtään laitetta. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ### Yhdistä uusi laite
 
@@ -103,7 +105,7 @@ Jos näkyviin tulee **Jollakulla muulla voi olla yksityinen avaimesi**, White No
 
 Return lisää uuden rivin; tässä koontiversiossa ei ole **Return Key Sends** -kytkintä. Linkkien esikatselut siirtyivät kohtaan **Yksityisyys ja suojaus**; katso [Yksityisyys ja suojaus](#privacy--security). Sanelu litteroi puheen tällä laitteella tallentamatta tai lähettämättä sen ääntä, mutta iOS voi ladata puhemallin Applelta. Peruuttamisesta, lukitsemisesta, tuetuista kielistä ja sormen nostamalla lähettämisestä kerrotaan kohdassa [Sanele pitämällä painettuna](/docs/using/messages/ios#hold-to-dictate).
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Ulkoasun asetukset: Järjestelmä-teema, Normaali tiheys, Kieli ja Näytä linkkien esikatselut pois päältä." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.16 (52), jossa Näytä linkkien esikatselut oli vielä tässä. Sanelu-osio on alempana. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Ulkoasun asetukset: Teema, Tiheys, Kieli, Kaksoisnapautusreaktio ja Sanelu." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Ulkoasu hallitsee asetuksia Teema, Tiheys, Kieli, Kaksoisnapautusreaktio ja Sanelu. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Sanelun asetukset: Sanele pitämällä painettuna päällä, Puhemalli Valmis ja ohje: vapauta lähettääksesi, liu'uta ylös lukitaksesi tai vasemmalle peruuttaaksesi." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Ulkoasu sisältää iOS 26:ssa tai uudemmassa Sanele pitämällä painettuna -asetuksen ja Puhemallin. Valmis on simulaattorin ilmoittama mallin tila, ei varmennettu puheen litterointi. Suurenna kuva valitsemalla se.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Agenttisi toimii omalla koneellasi tai palvelimellasi erillisenä Marmot-tilinä
 4. Kun agentti jakaa npubinsa, lisää se yhteystiedoksi kohdasta **Uusi keskustelu** ja aloita keskustelu.
 
 **Tuetut agentit** luettelee agentit, joiden kanssa kehote toimii. **Manuaalinen käyttöönotto** näyttää npubisi kopiointipainikkeen kanssa ja linkittää kohteeseen **Agentin connector-ohjeet**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Tekoälyagentit-asetukset, joissa näkyvät Tietoja tekoälyagenteista, Agentin asennuskehote ja Tuetut agentit." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Tekoälyagentit-näkymässä ovat Agentin asennuskehote ja Tuetut agentit -luettelo. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Tuki ja lahjoitus
 

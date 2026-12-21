@@ -6,7 +6,7 @@ Vous pouvez démarrer une discussion directe depuis **Nouveau message** avec l�
 
 ## Démarrer une discussion
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barre d’outils Discussions avec le bouton Nouveau message en haut à droite." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Dans Discussions, utilisez le bouton Nouveau message en haut à droite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Écran Discussions montrant le bouton de profil, le filtre, la recherche, le bouton Nouveau message et le groupe fictif Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Dans Discussions, utilisez le bouton Nouveau message en haut à droite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 1. Dans **Discussions**, touchez **Nouveau message** pour ouvrir l’écran **Nouvelle discussion**.
 2. Saisissez l’adresse Nostr ou le npub de la personne, ou touchez **Scanner le code QR** pour scanner son code de profil.

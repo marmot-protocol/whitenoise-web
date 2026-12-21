@@ -9,7 +9,7 @@ White Noise para iOS funciona en iOS 18 o posterior. Después de instalarlo, pue
 
 **Resultado esperado:** la pantalla de bienvenida muestra **Registrarse** e **Iniciar sesión**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenida a White Noise con Aceptar y continuar." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Compilación anterior 2026.11.10 (48), que tenía un botón Aceptar y continuar. Ahora, al tocar Iniciar sesión o Registrarse aceptas los términos enlazados. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Pantalla de bienvenida de White Noise con los botones Iniciar sesión y Registrarse." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">La pantalla de bienvenida con Iniciar sesión y Registrarse. La primera vez que la abres, al tocar cualquiera de los dos botones aceptas los términos enlazados. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Crea un perfil nuevo
 
@@ -35,7 +35,7 @@ Tu llave pública (npub) es la dirección que compartes con los demás, y tu lla
 2. Introduce tu **Llave privada**, que empieza por nsec. También puedes escanear un código QR que la contenga.
 3. Toca **Iniciar sesión** y espera mientras White Noise prepara tu cuenta.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Hoja de inicio de sesión con un campo de llave privada vacío y el control de escaneo QR." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">En este ejemplo, el campo de llave privada está en blanco. Nunca compartas una captura de pantalla que contenga tu llave privada. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Hoja de inicio de sesión con un campo de llave privada vacío, un botón de pegar y el control de escaneo QR." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">En este ejemplo, el campo de llave privada está en blanco. Nunca compartas una captura de pantalla que contenga tu llave privada. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Después de iniciar sesión, una lista de comprobación **Preparando todo para chatear** comprueba tu perfil, las personas a las que sigues, los relays, la bandeja de mensajes, los chats de este dispositivo y la mensajería segura. Toca **Revisar y continuar** en cualquier elemento que necesite tu atención y comprueba cada propuesta antes de aprobarla. Cuando todo esté listo, toca **Abrir chats**.
 

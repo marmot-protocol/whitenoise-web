@@ -8,7 +8,7 @@ Bu denetimlerin çoğu Ayarlar'da **Gizlilik ve güvenlik** altındadır.
 - **Face ID iste**, **Touch ID iste**, **Optic ID iste** veya **Şifre iste**, White Noise'tan ayrıldığınızda onu kilitler. Anahtar, iPhone'unuzun sahip olduğu yöntemin adını taşır ve iPhone şifreniz yedek yöntemdir. Önce bir iPhone şifresi ayarlayın; aksi hâlde anahtar kullanılamaz.
 - **Otomatik kilit**, uygulama kilidi etkinleştirildiğinde görünür ve White Noise'un ne zaman kilitleneceğini belirler. Kullanılabilir gecikmeler için [iOS ayarları](/docs/settings/ios#privacy--security) sayfasına bakın.
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Hassas İçeriği Gizle ve Face ID iste kapalı; tanılama ve Uygulama Verilerini Sil ile birlikte Gizlilik ve güvenlik." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Media & External Content eklenmeden önceki 2026.11.10 (48) yapısı. Bu örnekte ne Hassas İçeriği Gizle ne de uygulama kilidi etkindir. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Uygulama güvenliği anahtarlarını, Media &amp; External Content denetimlerini, Engellenen Kullanıcılar ve Tanılama bölümlerini gösteren Gizlilik ve güvenlik." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Gizlilik ve güvenlik; Uygulama güvenliği, Media &amp; External Content, Engellenen Kullanıcılar ve Tanılama ayarlarını denetler. Bu örnekte ne Hassas İçeriği Gizle ne de uygulama kilidi etkindir. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ## Medya ve harici içerik
 

@@ -76,7 +76,7 @@ White Noise **Yeterli depolama alanı yok** gösterirse bu cihazda yer açın, a
 
 Kabul etmediğiniz davetlerdeki medyayı yüklemek için her zaman dokunmanız gerekir. iOS Kilitleme Modu etkinken otomatik indirme varsayılan olarak **Kapalı** olur. Bkz. [Kilitleme Modu](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Fotoğraflar, Ses, Videolar ve Dosyalar için otomatik indirme seçenekleri, kapalı uzak GIF yükleme ve Standart Gönderilen Medya Kalitesi bulunan Veri kullanımı." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Önceki 2026.11.16 (52) sürümü. Ekranın adı Veri kullanımıydı ve uzak GIF ayarı buradaydı. Artık yukarıda anlatıldığı gibi Data & Storage adını taşıyor. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Otomatik indirme denetimlerini, Gönderilen medya kalitesi ve Depolama alanını yönet seçeneklerini gösteren Data &amp; Storage ayarları." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage; Otomatik indirme, Gönderilen medya kalitesi ve Depolama alanını yönet seçeneklerini denetler. Büyütmek için görsele dokunun.</figcaption></figure>
 
 ### Görseller, bağlantı önizlemeleri ve GIF'ler
 
@@ -101,7 +101,7 @@ Görseller yüklenmediğinde sohbetin üstündeki resimde küçük bir rozet gö
 
 **Ayarlar > Data & Storage** bölümünü açın ve **Depolama alanını yönet** seçeneğine dokunun. **Kullanılan depolama alanı**, bu profilin cihazda sakladığı verileri gösterir.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Ek içermeyen, Medyayı sakla seçeneği Süresiz olarak ayarlanmış ve önbellek denetimleri boş olan Depolama alanını yönet ekranı." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Depolama profil başına sayılır. Bu profilde ek yok; ekran görüntüsü için hiçbir kaldırma eylemi kullanılmadı. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Kullanılan depolama alanı, Süresiz olarak ayarlanmış Medyayı sakla, Önbellek ve En büyük ekler bölümlerini gösteren Depolama alanını yönet ekranı." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Depolama profil başına sayılır. Bu profilde ek yok; ekran görüntüsü için hiçbir kaldırma eylemi kullanılmadı. Büyütmek için görsele dokunun.</figcaption></figure>
 
 - **Medyayı sakla**, eklerin ne kadar süre saklanacağını belirler: **Süresiz**, **1 yıl**, **6 ay** veya **30 gün**. Daha kısa bir süre onayınızı ister, ardından daha eski ekleri şimdi ve eskidikçe kaldırır.
 - **Önbelleği temizle**, indirilen profil ve grup fotoğraflarını kaldırır. Gerektiğinde yeniden indirilirler.

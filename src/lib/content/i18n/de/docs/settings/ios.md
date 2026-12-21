@@ -15,7 +15,7 @@ Die übrigen Zeilen sind in vier Gruppen angeordnet:
 
 **Profil löschen** und **Abmelden** stehen ganz unten, gefolgt von der App-Version (White Noise · Version). Auf dem iPad öffnen sich die Einstellungen in der Seitenleiste, und **Teilen & Verbinden** und **Geräte** öffnen sich im Hauptbereich.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS-Einstellungen mit dem synthetischen Profil und den wichtigsten Einstellungsbereichen." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Früherer Build 2026.11.10 (48), bevor die Einstellungen gruppiert wurden und Geräte hinzukam. Dieses Beispiel hat ein angemeldetes Profil. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="iOS-Einstellungen mit dem synthetischen Profil samt Quantensicher-Badge und gruppierten Einstellungen einschließlich Geräte, Data &amp; Storage und KI-Agenten." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Einstellungen gruppiert nach Konto- und App-Steuerungen, mit dem Quantensicher-Badge neben dem synthetischen Profil. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Profile
 
@@ -31,6 +31,8 @@ Die übrigen Zeilen sind in vier Gruppen angeordnet:
 Ein verknüpftes Gerät bekommt deine Chats und kann in deinem Namen Nachrichten lesen und senden. Verknüpfe nur ein Gerät, das du selbst einrichtest und vor dir hast. White Noise kontaktiert dich nie, um dich zu bitten, ein Gerät zu verknüpfen oder Emojis zu vergleichen. Wenn dich also jemand um eines davon bittet, ist es Betrug.
 
 Öffne **Einstellungen > Geräte**. **Dieses Gerät** steht ganz oben, danach **Deine anderen Geräte**. Jede Zeile zeigt den Gerätenamen, die App, wann das Gerät zuletzt aktiv war, und einen eventuellen Status wie **Inaktiv** oder **Seit 30 Tagen nicht gesehen**. Wenn dieses Gerät noch nicht verknüpft ist, steht auf dem Bildschirm **Dieses Gerät ist mit keinen anderen Geräten verknüpft.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Geräteeinstellungen mit Neues Gerät hinzufügen, Mit anderem Gerät verknüpfen, Zu prüfende Anmeldungen und Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Geräte zeigt Verknüpfungsaktionen, Zu prüfende Anmeldungen und Device Group Repair. Während der Aufnahme war kein Gerät verknüpft. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ### Neues Gerät verknüpfen
 
@@ -103,7 +105,7 @@ Wenn **Möglicherweise hat jemand anderes deinen privaten Schlüssel** erscheint
 
 Die Eingabetaste fügt eine neue Zeile ein; in diesem Build gibt es keinen Schalter **Return Key Sends**. Linkvorschauen sind nach **Datenschutz & Sicherheit** umgezogen; siehe [Datenschutz & Sicherheit](#privacy--security). Das Diktat transkribiert Sprache auf diesem Gerät, ohne ihr Audio zu speichern oder zu senden, aber iOS lädt möglicherweise ein Sprachmodell von Apple herunter. Zu Abbrechen, Sperren, unterstützten Sprachen und dem Verhalten beim Loslassen zum Senden siehe [Zum Diktieren halten](/docs/using/messages/ios#hold-to-dictate).
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Darstellungseinstellungen mit Design System, Dichte Standard, Sprache und ausgeschalteten Linkvorschauen." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Früherer Build 2026.11.16 (52), in dem „Linkvorschauen anzeigen“ noch hier stand. Darunter folgt der Abschnitt Diktat. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Einstellungen für Erscheinungsbild mit Design, Dichte, Sprache, Doppeltipp-Reaktion und Diktat." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Erscheinungsbild steuert Design, Dichte, Sprache, Doppeltipp-Reaktion und Diktat. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Diktateinstellungen mit eingeschaltetem Zum Diktieren halten, Sprachmodell Bereit und der Anleitung: zum Senden loslassen, nach oben wischen zum Sperren oder nach links zum Abbrechen." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Die Darstellung enthält Zum Diktieren halten und Sprachmodell ab iOS 26. Bereit ist der vom Simulator gemeldete Modellstatus, keine verifizierte Sprachtranskription. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Dein Agent läuft auf deiner eigenen Maschine oder deinem eigenen Server als sep
 4. Wenn der Agent seinen npub teilt, füge ihn über **Neuer Chat** als Kontakt hinzu und beginne zu chatten.
 
 **Unterstützte Agenten** listet die Agenten auf, mit denen der Prompt funktioniert. **Manuelle Einrichtung** zeigt deinen npub mit einer Kopier-Schaltfläche und verlinkt auf **Dokumentation der Agent-Konnektoren**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Einstellungen für KI-Agenten mit Über KI-Agenten, dem Agent-Einrichtungs-Prompt und Unterstützte Agenten." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">KI-Agenten enthält den Agent-Einrichtungs-Prompt und die Liste Unterstützte Agenten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Support und Spenden
 

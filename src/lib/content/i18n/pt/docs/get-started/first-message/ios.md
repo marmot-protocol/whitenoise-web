@@ -6,7 +6,7 @@ Você pode iniciar um chat direto em **Nova mensagem** usando o endereço Nostr 
 
 ## Iniciar um chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra de ferramentas de Bate-papos com o botão Nova mensagem no canto superior direito." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Em Bate-papos, use o botão Nova mensagem no canto superior direito. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Tela Bate-papos mostrando o botão de perfil, filtro, pesquisa, botão Nova mensagem e o grupo fictício Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Em Bate-papos, use o botão Nova mensagem no canto superior direito. Selecione a imagem para ampliar.</figcaption></figure>
 
 1. Em **Bate-papos**, toque em **Nova mensagem** para abrir a tela **Novo chat**.
 2. Digite o endereço Nostr ou o npub da pessoa, ou toque em **Escanear código QR** para escanear o código do perfil dela.

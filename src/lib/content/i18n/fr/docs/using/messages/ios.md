@@ -130,6 +130,8 @@ Pour revenir plus tard à une discussion, balayez-la dans la liste des discussio
 2. Saisissez une **Question**, puis touchez **Ajouter une option** une fois pour chaque choix à proposer.
 3. Réglez **Autoriser plusieurs réponses** et **Se termine** selon le sondage, puis touchez **Envoyer**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Feuille Nouveau sondage avec Question, Option 1, Option 2, Ajouter une option, Autoriser plusieurs réponses et Se termine." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">La feuille Nouveau sondage avec Question, les options, le commutateur de réponses multiples et le sélecteur d’expiration. Aucun sondage n’a été envoyé pendant la capture. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+
 **Se termine** propose **Jamais**, **1 heure**, **1 jour**, **1 semaine** et **Durée personnalisée**. Avec **Durée personnalisée**, saisissez une **Durée** et choisissez une unité ; un sondage peut durer de 1 seconde à 30 jours.
 
 Sous un sondage, le pied de page affiche le nombre de votes, **Choisissez une réponse** ou **Choisissez une ou plusieurs réponses**, et la date et l’heure de fin, lorsqu’elles sont définies. Un sondage terminé affiche **Sondage clos**. **Votes** liste qui a choisi chaque option. Il affiche **Aucun vote pour l’instant** tant que personne n’a voté, et **Sondage indisponible** si le sondage a été supprimé.

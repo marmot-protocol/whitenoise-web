@@ -9,7 +9,7 @@ White Noise pour iOS fonctionne sous iOS 18 ou version ultérieure. Une fois l�
 
 **Résultat attendu :** l’écran de bienvenue affiche **S’inscrire** et **Se connecter**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Bienvenue dans White Noise avec Accepter et continuer." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Version antérieure 2026.11.10 (48), qui comportait un bouton Accepter et continuer. Désormais, toucher Se connecter ou S’inscrire vaut acceptation des conditions liées. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Écran de bienvenue de White Noise avec les boutons Se connecter et S’inscrire." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">L’écran de bienvenue avec Se connecter et S’inscrire. Au premier lancement, toucher l’un ou l’autre bouton vaut acceptation des conditions liées. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Créer un nouveau profil
 
@@ -35,7 +35,7 @@ Votre clé publique (npub) est l’adresse que vous partagez avec les autres, et
 2. Saisissez votre **Clé privée**, qui commence par nsec. Vous pouvez aussi scanner un QR code qui la contient.
 3. Touchez **Se connecter** et patientez pendant que White Noise prépare votre compte.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Feuille Se connecter avec un champ de clé privée vide et une commande de scan de QR code." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">Le champ de clé privée est vide dans cet exemple. Ne partagez jamais une capture d’écran contenant votre clé privée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Feuille Se connecter avec un champ de clé privée vide, un bouton Coller et une commande de scan de QR code." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">Le champ de clé privée est vide dans cet exemple. Ne partagez jamais une capture d’écran contenant votre clé privée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 Après votre connexion, une liste **Préparation de vos discussions** vérifie votre profil, les personnes que vous suivez, les relais, la boîte de réception des messages, les discussions sur cet appareil et la messagerie sécurisée. Touchez **Examiner et continuer** pour tout élément qui demande votre attention, et vérifiez chaque proposition avant de l’approuver. Lorsque tout est prêt, touchez **Ouvrir les discussions**.
 

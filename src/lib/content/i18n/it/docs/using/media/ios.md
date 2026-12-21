@@ -76,7 +76,7 @@ La schermata **Utilizzo dati** ora si chiama **Data & Storage** (dati e archivia
 
 I contenuti negli inviti che non hai accettato aspettano sempre un tocco. Mentre la modalità di isolamento (Lockdown Mode) di iOS è attiva, i download automatici partono da **Disattivato**; vedi [Modalità di isolamento](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Utilizzo dati con le scelte di download automatico per Foto, Audio, Video e File, caricamento delle GIF remote disattivato e Qualità dei media inviati Standard." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Build precedente 2026.11.16 (52): allora la schermata si chiamava Utilizzo dati e aveva un interruttore per le GIF remote. Ora è Data & Storage, come descritto sopra. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Impostazioni di Data &amp; Storage con i controlli di Download automatico, Qualità dei media inviati e Gestisci spazio." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage controlla Download automatico, Qualità dei media inviati e Gestisci spazio. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ### Immagini, anteprime dei link e GIF
 
@@ -101,7 +101,7 @@ La versione esaminata non ha più una schermata **Archiviazione download**. Le v
 
 Apri **Impostazioni > Data & Storage**, poi tocca **Gestisci spazio**. **Spazio utilizzato** mostra cosa conserva questo profilo su questo dispositivo.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gestisci spazio senza allegati, Conserva media impostato su Per sempre e controlli della cache vuoti." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Lo spazio è conteggiato per profilo. Questo profilo non ha allegati; per l'acquisizione non è stata usata alcuna azione di rimozione. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gestisci spazio con Spazio utilizzato, Conserva media impostato su Per sempre, Cache e Allegati più grandi." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Lo spazio è conteggiato per profilo. Questo profilo non ha allegati; per l'acquisizione non è stata usata alcuna azione di rimozione. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 - **Conserva media** imposta per quanto tempo conservare gli allegati: **Per sempre**, **1 anno**, **6 mesi** o **30 giorni**. Se scegli un periodo più breve, l’app chiede conferma e rimuove subito gli allegati che hanno già superato quel periodo. Gli altri vengono rimossi allo scadere del periodo.
 - **Svuota cache** rimuove le foto del profilo e dei gruppi scaricate. Si scaricano di nuovo quando ti servono.

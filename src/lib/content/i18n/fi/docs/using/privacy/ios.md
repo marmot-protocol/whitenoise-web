@@ -8,7 +8,7 @@ Suurin osa näistä asetuksista on Asetuksissa kohdassa **Yksityisyys ja suojaus
 - **Vaadi Face ID**, **Vaadi Touch ID**, **Vaadi Optic ID** tai **Vaadi pääsykoodi** lukitsee White Noisen, kun poistut siitä. Kytkimen nimi kertoo iPhonesi käyttämän tavan, ja iPhonen pääsykoodi on varavaihtoehto. Aseta ensin iPhonen pääsykoodi, tai muuten kytkin ei ole käytettävissä.
 - **Automaattinen lukitus** tulee näkyviin, kun lukitus on päällä, ja määrittää, milloin White Noise lukittuu. Käytettävissä olevat viiveet löytyvät sivulta [iOS:n asetukset](/docs/settings/ios#privacy--security).
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Yksityisyys ja suojaus, jossa Piilota arkaluonteinen sisältö ja Vaadi Face ID ovat pois päältä, sekä diagnostiikka ja Tyhjennä sovelluksen tiedot." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Aiempi koontiversio 2026.11.10 (48), ennen kuin Media & External Content lisättiin. Tässä esimerkissä Piilota arkaluonteinen sisältö ja sovelluksen lukitus eivät ole käytössä. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Yksityisyys ja suojaus, jossa näkyvät Sovelluksen suojaus -kytkimet, Media &amp; External Content -säätimet, Estetyt käyttäjät ja Diagnostiikka." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Yksityisyys ja suojaus hallitsee osioita Sovelluksen suojaus, Media &amp; External Content, Estetyt käyttäjät ja Diagnostiikka. Tässä esimerkissä Piilota arkaluonteinen sisältö ja sovelluksen lukitus eivät ole käytössä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 ## Media ja ulkoinen sisältö
 

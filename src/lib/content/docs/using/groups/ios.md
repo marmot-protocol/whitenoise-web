@@ -21,6 +21,8 @@ Expected result: the new group appears in your chats. Tap it to open it. A group
 
 Open the conversation and tap its header. **Group Info** shows **Group · N members** and quick actions for **Mute**, **Disappearing** and **Search**. Below them are the chat's [encryption status](#quantum-safe-encryption) and its [linked devices](#linked-devices-in-a-chat) status. Non-admins see **Only admins can add or manage members.**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="Group Info for the fictional Acorn Council group showing Mute, Disappearing, Search, Quantum-Safe status and Settings." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Group Info for the fictional one-member Acorn Council group, showing quick actions, Quantum-Safe status and chat settings. Select the image to enlarge.</figcaption></figure>
+
 **Shared Media** previews recent photos and videos; tap **View Shared Media** for everything. If the chat has no photos or videos, the row may show a count such as **3 files**, **2 links** or **4 voice messages** instead. The section is hidden when nothing has been shared.
 
 With **Developer Tools** on, Group Info also offers **Chat Developer Tools**. Its **Copy Member List** copies each member's npub, names and admin status to the clipboard as CSV.
@@ -55,6 +57,8 @@ If the chat is still syncing, or the group's last change hasn't reached all of i
 
 In the conversation details, open **Relays** to see the servers used by this conversation. The list is read-only. Changing your account relay list does not change an existing group's routing.
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="Group Relays list showing the read-only relays used by the fictional Acorn Council group." loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">Read-only Relays screen for the fictional Acorn Council group. Select the image to enlarge.</figcaption></figure>
+
 ## Review group reports
 
 Active group admins can open **Moderation** from Group Info. Each entry shows the report and the message when it is available. Tap **Dismiss** to close the report without deleting the message, or **Delete** to review the **Delete Message** confirmation.
@@ -62,6 +66,8 @@ Active group admins can open **Moderation** from Group Info. Each entry shows th
 > Deletion affects members using compatible clients. Older clients may retain the message, and saved copies remain outside your control.
 
 Tap **Retry** if the list fails to load, or **Load more** to see more reports. **Saved; delivery confirmation is pending.** means the action is still waiting for confirmation.
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="Group Moderation screen showing No reports to review." loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">Moderation for group admins when there are no pending reports. Select the image to enlarge.</figcaption></figure>
 
 ## Notifications and disappearing messages
 

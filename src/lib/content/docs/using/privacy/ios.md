@@ -8,7 +8,7 @@ Most of these controls are in Settings under **Privacy & Security**.
 - **Require Face ID**, **Require Touch ID**, **Require Optic ID** or **Require passcode** locks White Noise when you leave it. The toggle names the method your iPhone has, and your iPhone passcode is the fallback. Set an iPhone passcode first, or the toggle is unavailable.
 - **Auto-Lock** appears once the lock is on and sets when White Noise locks. See [iOS settings](/docs/settings/ios#privacy--security) for the available delays.
 
-<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacy & Security with Hide Sensitive Content and Require Face ID off, plus diagnostics and Erase App Data." loading="lazy" width="1206" height="2160" /></a><figcaption class="type-small">Earlier build 2026.11.10 (48), before Media & External Content was added. Neither Hide Sensitive Content nor the app lock is enabled in this example. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/privacy.svg"><img src="/docs/ios/privacy.svg" alt="Privacy & Security showing App Security toggles, Media & External Content controls, Blocked Users and Diagnostics." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Privacy &amp; Security controls App Security, Media &amp; External Content, Blocked Users and Diagnostics. Neither Hide Sensitive Content nor the app lock is enabled in this example. Select the image to enlarge.</figcaption></figure>
 
 ## Media and external content
 

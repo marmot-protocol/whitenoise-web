@@ -15,7 +15,7 @@ Le altre righe sono divise in quattro gruppi:
 
 **Elimina profilo** ed **Esci** sono in fondo, seguiti dalla versione dell'app (White Noise · versione). Su iPad le Impostazioni si aprono nella barra laterale, mentre **Condividi e connetti** e **Dispositivi** si aprono nell'area principale.
 
-<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Impostazioni di iOS con il profilo di esempio e le sezioni principali." loading="lazy" width="1206" height="2240" /></a><figcaption class="type-small">Build precedente 2026.11.10 (48), prima che le Impostazioni fossero divise in gruppi e che venisse aggiunto Dispositivi. Questo esempio ha un solo profilo connesso. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/settings.svg"><img src="/docs/ios/settings.svg" alt="Impostazioni di iOS con il profilo sintetico con il badge Quantum-safe e le impostazioni raggruppate tra cui Dispositivi, Data &amp; Storage e Agenti IA." loading="lazy" width="1206" height="2420" /></a><figcaption class="type-small">Impostazioni raggruppate per controlli dell'account e dell'app, con il badge Quantum-safe accanto al profilo sintetico. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Profili
 
@@ -31,6 +31,8 @@ Le altre righe sono divise in quattro gruppi:
 Un dispositivo collegato riceve le tue chat e può leggere e inviare messaggi a tuo nome. Collega solo un dispositivo che stai configurando tu e che hai davanti. White Noise non ti contatta mai per chiederti di collegare un dispositivo o di confrontare delle emoji, quindi se qualcuno ti chiede di fare una di queste cose, è una truffa.
 
 Apri **Impostazioni > Dispositivi**. **Questo dispositivo** è elencato per primo, poi **I tuoi altri dispositivi**. Ogni riga mostra il nome del dispositivo, l'app, quando è stato attivo l'ultima volta ed eventuali stati, come **Inattivo** o **Non visto da 30 giorni**. Se questo dispositivo non è ancora collegato, la schermata dice **Questo dispositivo non è collegato ad altri dispositivi.**
+
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="Impostazioni di Dispositivi con Aggiungi un nuovo dispositivo, Collega a un altro dispositivo, Accessi da controllare e Device Group Repair." loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">Dispositivi mostra le azioni di collegamento, Accessi da controllare e Device Group Repair. Nessun dispositivo è stato collegato durante la cattura. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ### Collega un nuovo dispositivo
 
@@ -103,7 +105,7 @@ Se compare **Qualcun altro potrebbe avere la tua chiave privata**, White Noise h
 
 Invio aggiunge una nuova riga; in questa build non c'è un interruttore **Il tasto Invio invia**. Le anteprime dei link sono state spostate in **Privacy e sicurezza**; vedi [Privacy e sicurezza](#privacy--security). La dettatura trascrive il parlato su questo dispositivo senza salvare né inviare il suo audio, ma iOS può scaricare un modello vocale da Apple. Vedi [Tieni premuto per dettare](/docs/using/messages/ios#hold-to-dictate) per l'annullamento, il blocco, le lingue supportate e il comportamento di invio al rilascio.
 
-<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Impostazioni di Aspetto con tema Sistema, densità Standard, Lingua e Mostra anteprime dei link disattivato." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Build precedente 2026.11.16 (52), che aveva ancora qui Mostra anteprime dei link. La sezione Dettatura segue più in basso. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/appearance.svg"><img src="/docs/ios/appearance.svg" alt="Impostazioni di Aspetto con Tema, Densità, Lingua, Reazione al doppio tocco e Dettatura." loading="lazy" width="1206" height="2280" /></a><figcaption class="type-small">Aspetto controlla Tema, Densità, Lingua, Reazione al doppio tocco e Dettatura. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 <figure><a href="/docs/ios/dictation.svg"><img src="/docs/ios/dictation.svg" alt="Impostazioni della dettatura con Tieni premuto per dettare attivo, Modello vocale Pronto e istruzioni per rilasciare e inviare, scorrere verso l'alto per bloccare o a sinistra per annullare." loading="lazy" width="1206" height="780" /></a><figcaption class="type-small">Aspetto include Tieni premuto per dettare e Modello vocale su iOS 26 o successivo. Pronto è lo stato del modello riportato dal simulatore, non una trascrizione vocale verificata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
@@ -179,6 +181,8 @@ Il tuo agente gira sul tuo computer o server come account Marmot separato, e qui
 4. Quando l'agente condivide il suo npub, aggiungilo come contatto da **Nuova chat** e inizia a chattare.
 
 **Agenti supportati** elenca gli agenti con cui funziona il prompt. **Configurazione manuale** mostra il tuo npub con un pulsante di copia e rimanda alla **Documentazione del connettore per agenti**.
+
+<figure><a href="/docs/ios/ai-agents.svg"><img src="/docs/ios/ai-agents.svg" alt="Impostazioni di Agenti IA con Informazioni sugli agenti IA, il Prompt di configurazione dell'agente e Agenti supportati." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Agenti IA contiene il Prompt di configurazione dell'agente e l'elenco Agenti supportati. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Supporto e donazioni
 

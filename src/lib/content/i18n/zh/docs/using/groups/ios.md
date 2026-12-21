@@ -21,6 +21,8 @@
 
 开启对话后，点按顶端标题。 **群组信息** 会显示 **群组 · N 位成员**，以及 **静音**、 **限时** 和 **搜索** 等快速操作。下方会显示这个聊天的[加密状态](#quantum-safe-encryption)和[关联设备状态](#linked-devices-in-a-chat)。非管理员会看到 **只有管理员可以添加或管理成员。**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="虚构的 Acorn Council 群组的群组信息，显示静音、限时、搜索、抗量子安全状态和设置。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">虚构的单人群组 Acorn Council 的群组信息，显示快捷操作、抗量子安全状态和聊天设置。点按图片可放大。</figcaption></figure>
+
 **共享媒体** 会预览近期的照片和视频。若要浏览全部内容，请点按 **查看共享媒体**。如果没有照片或视频，这一行可能显示其他类型的数量，例如 **3 个文件**、**2 个链接** 或 **4 条语音消息**。没有人分享过内容时，不会显示这个部分。
 
 开启 **开发者工具** 后，群组信息也会显示 **聊天开发者工具**。其中的 **复制成员列表** 会将每位成员的 npub、名称和管理员身份以 CSV 格式复制到剪贴板。
@@ -55,6 +57,8 @@
 
 在对话详情中，打开 **中继** 可查看此对话使用的服务器。该列表是只读的。更改你账号的中继列表不会改变已有群组的路由。
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="群组中继列表，显示虚构的 Acorn Council 群组使用的只读中继。" loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">虚构的 Acorn Council 群组的只读“中继”界面。点按图片可放大。</figcaption></figure>
+
 ## 查看群组举报
 
 仍在群组中的管理员可以在群组信息中打开 **内容管理**。每一条记录都会显示举报内容，以及可用时的相关消息。点按 **关闭** 可在不删除消息的情况下关闭举报，点按 **删除** 则会进入 **删除消息** 确认页面。
@@ -62,6 +66,8 @@
 > 删除会影响使用兼容客户端的成员。较旧的客户端可能仍会保留该消息，已保存的副本也不在你的控制范围内。
 
 如果列表加载失败，请点按 **重试**；点按 **加载更多** 可查看更多举报。**已保存；正在等待送达确认。** 表示该操作仍在等待确认。
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="群组内容管理界面，显示“没有待审核的举报。”" loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">没有待处理举报时群组管理员看到的“内容管理”界面。点按图片可放大。</figcaption></figure>
 
 ## 通知和阅后即焚消息
 

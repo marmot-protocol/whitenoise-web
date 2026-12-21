@@ -6,7 +6,7 @@ Puoi avviare una chat diretta da **Nuovo messaggio** usando l'indirizzo Nostr o 
 
 ## Avvia una chat
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Barra degli strumenti di Chat con il pulsante Nuovo messaggio in alto a destra." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">In Chat, usa il pulsante Nuovo messaggio in alto a destra. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Schermata Chat con il pulsante del profilo, il filtro, la ricerca, il pulsante Nuovo messaggio e il gruppo fittizio Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">In Chat, usa il pulsante Nuovo messaggio in alto a destra. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 1. In **Chat**, tocca **Nuovo messaggio** per aprire la schermata **Nuova chat**.
 2. Inserisci l'indirizzo Nostr o l'npub della persona, oppure tocca **Scansiona codice QR** per scansionare il suo codice del profilo.

@@ -6,7 +6,7 @@ Kişinin Nostr adresini veya npub'unu kullanarak **Yeni mesaj** üzerinden doğr
 
 ## Sohbet başlatın
 
-<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Sağ üstte Yeni mesaj düğmesi bulunan Sohbetler araç çubuğu." loading="lazy" width="1206" height="210" /></a><figcaption class="type-small">Sohbetler ekranında sağ üstteki Yeni mesaj düğmesini kullanın. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Profil düğmesi, filtre, arama, Yeni mesaj düğmesi ve kurgusal Acorn Council grubunu gösteren Sohbetler ekranı." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Sohbetler ekranında sağ üstteki Yeni mesaj düğmesini kullanın. Büyütmek için görsele dokunun.</figcaption></figure>
 
 1. **Sohbetler** ekranında **Yeni sohbet** ekranını açmak için **Yeni mesaj**'a dokunun.
 2. Kişinin Nostr adresini veya npub'unu girin ya da profil kodunu taramak için **QR kodu tara**'ya dokunun.

@@ -76,7 +76,7 @@ A tela **Uso de dados** agora se chama **Data & Storage** (dados e armazenamento
 
 A mídia de convites que você ainda não aceitou sempre aguarda um toque. Enquanto o Modo de Isolamento do iOS estiver ativo, os downloads automáticos começam em **Desativado**. Veja [Modo de Isolamento](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Uso de dados com as opções de download automático de Fotos, Áudio, Vídeos e Arquivos, carregamento de GIFs remotos desativado e Qualidade da mídia enviada em Padrão." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Versão anterior 2026.11.16 (52), quando a tela se chamava Uso de dados e tinha um controle para GIFs remotos. Agora a tela é Data & Storage, descrita acima. Selecione a imagem para ampliá-la.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Configurações de Data &amp; Storage mostrando controles de Download automático, Qualidade da mídia enviada e Gerenciar armazenamento." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage controla Download automático, Qualidade da mídia enviada e Gerenciar armazenamento. Selecione a imagem para ampliá-la.</figcaption></figure>
 
 ### Imagens, prévias de links e GIFs
 
@@ -101,7 +101,7 @@ A versão revisada não tem mais a tela **Armazenamento de downloads**. Versões
 
 Abra **Configurações > Data & Storage** e toque em **Gerenciar armazenamento**. **Armazenamento usado** mostra o que este perfil mantém neste dispositivo.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gerenciar armazenamento sem anexos, Manter mídia em Para sempre e controles de cache vazios." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">O armazenamento é contado por perfil. Este perfil não tem anexos; nenhuma ação de remoção foi usada na captura. Selecione a imagem para ampliá-la.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Gerenciar armazenamento mostrando Armazenamento usado, Manter mídia em Para sempre, Cache e Maiores anexos." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">O armazenamento é contado por perfil. Este perfil não tem anexos; nenhuma ação de remoção foi usada na captura. Selecione a imagem para ampliá-la.</figcaption></figure>
 
 - **Manter mídia** define por quanto tempo manter os anexos: **Para sempre**, **1 ano**, **6 meses** ou **30 dias**. Se você escolher um prazo mais curto, o app pede confirmação e remove na hora os anexos que já passaram desse prazo. Os demais são removidos quando o prazo termina.
 - **Limpar cache** remove as fotos de perfil e de grupo baixadas. Elas são baixadas de novo quando você precisar delas.

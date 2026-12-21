@@ -76,7 +76,7 @@ Der Bildschirm **Datennutzung** heißt jetzt **Data & Storage** (Daten & Speiche
 
 Medien in Einladungen, die du nicht angenommen hast, warten immer auf ein Antippen. Solange der iOS-Blockierungsmodus an ist, stehen automatische Downloads anfangs auf **Aus**; siehe [Blockierungsmodus](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Datennutzung mit den Auswahlmöglichkeiten für den automatischen Download von Fotos, Audio, Videos und Dateien, ausgeschaltetem Laden externer GIFs und der Qualität gesendeter Medien auf Standard." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Früherer Build 2026.11.16 (52): Der Bildschirm hieß damals Datennutzung und hatte einen Schalter für externe GIFs. Heute heißt er Data & Storage, wie oben beschrieben. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Einstellungen unter Data &amp; Storage mit den Steuerungen für Automatischer Download, Qualität gesendeter Medien und Speicher verwalten." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage steuert Automatischer Download, Qualität gesendeter Medien und Speicher verwalten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ### Bilder, Link-Vorschauen und GIFs
 
@@ -101,7 +101,7 @@ Die geprüfte Version hat keinen Bildschirm **Download-Speicher** mehr. Frühere
 
 Öffne **Einstellungen > Data & Storage** und tippe dann auf **Speicher verwalten**. **Belegter Speicher** zeigt, was dieses Profil auf diesem Gerät belegt.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Speicher verwalten ohne Anhänge, mit Medien behalten auf Für immer und leeren Cache-Steuerelementen." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Der Speicher wird pro Profil gezählt. Dieses Profil hat keine Anhänge; für die Aufnahme wurde keine Entfernen-Aktion verwendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Speicher verwalten mit Belegter Speicher, Medien behalten auf Für immer, Cache und Größte Anhänge." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Der Speicher wird pro Profil gezählt. Dieses Profil hat keine Anhänge; für die Aufnahme wurde keine Entfernen-Aktion verwendet. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 - **Medien behalten** legt fest, wie lange Anhänge aufbewahrt werden: **Für immer**, **1 Jahr**, **6 Monate** oder **30 Tage**. Bei einem kürzeren Zeitraum wirst du um Bestätigung gebeten, danach werden ältere Anhänge jetzt und mit zunehmendem Alter entfernt.
 - **Cache leeren** entfernt heruntergeladene Profil- und Gruppenbilder. Sie werden bei Bedarf erneut heruntergeladen.

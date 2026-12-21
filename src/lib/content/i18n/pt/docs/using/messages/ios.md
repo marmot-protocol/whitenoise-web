@@ -130,6 +130,8 @@ Para voltar à conversa mais tarde, deslize sobre ela na lista de conversas e to
 2. Digite uma **Pergunta** e toque em **Adicionar opção** uma vez para cada escolha que você quer oferecer.
 3. Defina **Permitir várias respostas** e **Termina** conforme a enquete e toque em **Enviar**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Painel Nova enquete com Pergunta, Opção 1, Opção 2, Adicionar opção, Permitir várias respostas e Termina." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">O painel Nova enquete com Pergunta, opções, opção de várias respostas e seletor de encerramento. Nenhuma enquete foi enviada durante a captura. Selecione a imagem para ampliá-la.</figcaption></figure>
+
 Em **Termina**, você pode escolher **Nunca**, **1 hora**, **1 dia**, **1 semana** ou **Tempo personalizado**. Em **Tempo personalizado**, informe uma **Duração** e escolha a unidade. A enquete pode durar de 1 segundo a 30 dias.
 
 O rodapé da enquete mostra o número de votos, **Escolha uma** ou **Escolha uma ou mais**, e o horário de encerramento. Em uma enquete encerrada, aparece **Enquete encerrada**. **Votos** lista quem escolheu cada opção. Aparece **Nenhum voto ainda** até que alguém vote e **Enquete indisponível** se a enquete foi excluída.

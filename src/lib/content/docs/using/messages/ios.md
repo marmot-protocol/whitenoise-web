@@ -130,6 +130,8 @@ To come back to a chat later, swipe it in the chat list and tap **Mark as unread
 2. Enter a **Question**, then tap **Add Option** once for each choice you want to offer.
 3. Set **Allow Multiple Answers** and **Ends** to suit the poll, then tap **Send**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="New Poll sheet with Question, Option 1, Option 2, Add Option, Allow Multiple Answers and Ends." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">The New Poll sheet with Question, options, multiple-answer toggle and expiration picker. No poll was sent during capture. Select the image to enlarge.</figcaption></figure>
+
 **Ends** offers **Never**, **1 Hour**, **1 Day**, **1 Week** and **Custom Time**. With **Custom Time**, enter a **Duration** and choose a unit; a poll can run from 1 second to 30 days.
 
 Under a poll, the footer shows the vote count, **Select one** or **Select one or more**, and when the poll ends. A closed poll shows **Poll closed**. **Votes** lists who chose each option. It shows **No votes yet** until someone votes, and **Poll unavailable** if the poll was deleted.

@@ -76,7 +76,7 @@ The **Data Usage** screen is now called **Data & Storage**. Open **Settings**, t
 
 Media in invitations you haven't accepted always waits for a tap. While iOS Lockdown Mode is on, automatic downloads start out **Off**; see [Lockdown Mode](/docs/using/privacy/ios#lockdown-mode).
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Data Usage with Photos, Audio, Videos and Files auto-download choices, remote GIF loading off and Standard Sent Media Quality." loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">Earlier build 2026.11.16 (52): the screen was then called Data Usage and had a remote GIF switch. It is now Data & Storage, as described above. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Data & Storage settings showing Auto-Download controls, Sent Media Quality and Manage Storage." loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage controls Auto-Download, Sent Media Quality and Manage Storage. Select the image to enlarge.</figcaption></figure>
 
 ### Pictures, link previews and GIFs
 
@@ -101,7 +101,7 @@ The reviewed build no longer has a **Download Storage** screen. Earlier builds o
 
 Open **Settings > Data & Storage**, then tap **Manage Storage**. **Storage Used** shows what this profile keeps on this device.
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Manage Storage with no attachments, Keep Media set to Forever and empty cache controls." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Storage is counted per profile. This profile has no attachments; no removal action was used for the capture. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="Manage Storage showing Storage Used, Keep Media set to Forever, Cache and Largest Attachments." loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">Storage is counted per profile. This profile has no attachments; no removal action was used for the capture. Select the image to enlarge.</figcaption></figure>
 
 - **Keep Media** sets how long to keep attachments: **Forever**, **1 Year**, **6 Months** or **30 Days**. A shorter period asks you to confirm, then removes older attachments now and as they age.
 - **Clear Cache** removes downloaded profile and group pictures. They download again when you need them.

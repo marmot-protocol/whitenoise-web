@@ -9,7 +9,7 @@ White Noise for iOS 可在 iOS 18 或更新版本上執行。安裝後，你可�
 
 **預期結果：**歡迎畫面會顯示**註冊**和**登入**。
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="「歡迎使用 White Noise」畫面與「同意並繼續」。" loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">較早的 2026.11.10 (48) 組建仍有「同意並繼續」按鈕。現在，點一下「登入」或「註冊」即表示接受連結中的條款。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="White Noise 歡迎畫面，附有「登入」和「註冊」按鈕。" loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">附有「登入」和「註冊」的歡迎畫面。第一次開啟時，點一下任一按鈕即表示接受連結中的條款。選取圖片可放大檢視。</figcaption></figure>
 
 ## 建立新的個人檔案
 
@@ -35,7 +35,7 @@ White Noise for iOS 可在 iOS 18 或更新版本上執行。安裝後，你可�
 2. 輸入你的**私鑰**，它以 nsec 開頭。你也可以掃描包含它的 QR 碼。
 3. 點一下**登入**，等待 White Noise 準備你的帳號。
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="「登入」面板，有空白的私鑰欄位和 QR 掃描控制項。" loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">此範例中的私鑰欄位是空白的。切勿分享含有你私鑰的螢幕截圖。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="「登入」面板，有空白的私鑰欄位、貼上按鈕和 QR 掃描控制項。" loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">此範例中的私鑰欄位是空白的。切勿分享含有你私鑰的螢幕截圖。選取圖片可放大檢視。</figcaption></figure>
 
 登入後，**正在為聊天做準備**檢查清單會檢查你的個人檔案、你追蹤的人、中繼、訊息收件匣、此裝置上的聊天以及安全訊息傳遞。任何需要你注意的項目，請點一下**查看並繼續**，並在核准之前檢查每項提議。一切就緒後，點一下**開啟聊天**。
 

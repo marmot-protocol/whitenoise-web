@@ -130,6 +130,8 @@ Daha sonra dönmek istediğiniz sohbeti sohbet listesinde kaydırın ve **Okunma
 2. Bir **Soru** girin, ardından sunmak istediğiniz her seçenek için bir kez **Seçenek ekle**'ye dokunun.
 3. Ankete uygun şekilde **Birden fazla yanıta izin ver** ve **Bitiş**'i ayarlayın, ardından **Gönder**'e dokunun.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Soru, Seçenek 1, Seçenek 2, Seçenek ekle, Birden fazla yanıta izin ver ve Bitiş alanlarını içeren Yeni anket sayfası." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Soru, seçenekler, birden fazla yanıt anahtarı ve bitiş süresi seçicisini gösteren Yeni anket sayfası. Yakalama sırasında anket gönderilmedi. Büyütmek için görsele dokunun.</figcaption></figure>
+
 **Bitiş** menüsünde **Hiçbir zaman**, **1 Saat**, **1 Gün**, **1 Hafta** ve **Özel Süre** seçenekleri vardır. **Özel Süre** seçilirse **Süre** değerini ve birimini belirleyin. Anket 1 saniye ile 30 gün arasında sürebilir.
 
 Anketin altında oy sayısı, **Birini seçin** veya **Bir veya daha fazlasını seçin** ve bitiş zamanı görünür. Anket sona erdiğinde **Anket kapandı** yazılır. **Oylar**, her seçeneği kimlerin seçtiğini gösterir. Henüz oy verilmediyse **Henüz oy yok**, anket silindiyse **Anket kullanılamıyor** görünür.

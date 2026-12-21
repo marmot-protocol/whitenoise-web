@@ -130,6 +130,8 @@ Per tornare a una chat più tardi, scorrila nell'elenco delle chat e tocca **Seg
 2. Inserisci una **Domanda**, poi tocca **Aggiungi opzione** una volta per ogni scelta che vuoi offrire.
 3. Imposta **Consenti più risposte** e **Termina** in base al sondaggio, poi tocca **Invia**.
 
+<figure><a href="/docs/ios/poll-composer.svg"><img src="/docs/ios/poll-composer.svg" alt="Pannello Nuovo sondaggio con Domanda, Opzione 1, Opzione 2, Aggiungi opzione, Consenti più risposte e Termina." loading="lazy" width="1206" height="1640" /></a><figcaption class="type-small">Il pannello Nuovo sondaggio con Domanda, opzioni, interruttore per le risposte multiple e selettore di scadenza. Nessun sondaggio è stato inviato durante la cattura. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+
 **Termina** offre **Mai**, **1 ora**, **1 giorno**, **1 settimana** e **Durata personalizzata**. Con **Durata personalizzata**, inserisci una **Durata** e scegli un'unità; un sondaggio può durare da 1 secondo a 30 giorni.
 
 Sotto un sondaggio, il piè di pagina mostra il numero di voti, **Scegli una risposta** o **Scegli una o più risposte**, e quando termina il sondaggio. Un sondaggio chiuso mostra **Sondaggio chiuso**. **Voti** elenca chi ha scelto ciascuna opzione. Mostra **Ancora nessun voto** finché qualcuno non vota, e **Sondaggio non disponibile** se il sondaggio è stato eliminato.

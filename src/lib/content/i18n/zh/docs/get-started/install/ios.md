@@ -9,7 +9,7 @@ White Noise for iOS 需要 iOS 18 或更高版本。安装之后，你可以创�
 
 **预期结果：**欢迎界面会显示**注册**和**登录**。
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="欢迎使用 White Noise，带有“同意并继续”。" loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">较早的 2026.11.10 (48) 构建仍有“同意并继续”按钮。现在，点按“登录”或“注册”即表示接受条款。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="White Noise 欢迎界面，带有“登录”和“注册”按钮。" loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">带有“登录”和“注册”的欢迎界面。首次打开时，点按任一按钮即表示接受所链接的条款。点选图片可放大。</figcaption></figure>
 
 ## 创建新的个人资料
 
@@ -35,7 +35,7 @@ White Noise for iOS 需要 iOS 18 或更高版本。安装之后，你可以创�
 2. 输入你的**私钥**，它以 nsec 开头。你也可以扫描包含它的二维码。
 3. 点按**登录**，等待 White Noise 准备你的账号。
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="登录面板，包含空的私钥栏和二维码扫描控件。" loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">此示例中私钥栏是空白的。切勿分享包含你私钥的截图。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="登录面板，包含空的私钥栏、粘贴按钮和二维码扫描控件。" loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">此示例中私钥栏是空白的。切勿分享包含你私钥的截图。点选图片可放大。</figcaption></figure>
 
 登录后，**正在为聊天做准备**清单会检查你的个人资料、你关注的人、中继器、消息收件箱、此设备上的聊天以及安全消息传递。对于需要你处理的项目，请点按**查看并继续**，并在批准之前检查每项提议。一切就绪后，点按**打开聊天**。
 

@@ -400,7 +400,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Chats/ChatsListView.swift",
             "guide": "/docs/get-started/first-message/ios#start-a-chat",
             "visual": "ios-chats",
-            "reason": "A navigated local iOS Simulator capture from an earlier build illustrates this destination; it does not qualify the reviewed source build."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the Chats toolbar and fictional Acorn Council group."
         },
         {
             "platform": "ios",
@@ -471,8 +471,8 @@
             "id": "PollComposerView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Conversation/PollComposerView.swift",
             "guide": "/docs/using/messages/ios#create-a-poll",
-            "visual": "text",
-            "reason": "The linked instructions describe this screen; another image is optional."
+            "visual": "ios-poll-composer",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the New Poll composer sheet."
         },
         {
             "platform": "ios",
@@ -495,24 +495,24 @@
             "id": "GroupDetailsView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Group/GroupDetailsView.swift",
             "guide": "/docs/using/groups/ios#open-group-info",
-            "visual": "delegated",
-            "reason": "iOS capture handoff: issue14."
+            "visual": "ios-group-info",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Group Info, Quantum-Safe status and Settings for the fictional Acorn Council group."
         },
         {
             "platform": "ios",
             "id": "GroupModerationView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Group/GroupModerationView.swift",
             "guide": "/docs/using/groups/ios#review-group-reports",
-            "visual": "delegated",
-            "reason": "iOS capture handoff: issue14."
+            "visual": "ios-group-moderation",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the Group Moderation view."
         },
         {
             "platform": "ios",
             "id": "GroupRelaysView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Group/GroupRelaysView.swift",
             "guide": "/docs/using/groups/ios#view-group-relays",
-            "visual": "delegated",
-            "reason": "iOS capture handoff: issue14."
+            "visual": "ios-group-relays",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the read-only Group Relays list."
         },
         {
             "platform": "ios",
@@ -560,7 +560,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Onboarding/ImportIdentityView.swift",
             "guide": "/docs/get-started/install/ios#sign-in-with-an-existing-identity",
             "visual": "ios-sign-in",
-            "reason": "A navigated local iOS Simulator capture from an earlier build illustrates this destination; it does not qualify the reviewed source build."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the blank Private Key field and QR scan control."
         },
         {
             "platform": "ios",
@@ -568,7 +568,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Onboarding/WelcomeView.swift",
             "guide": "/docs/get-started/install/ios#get-the-app",
             "visual": "ios-welcome",
-            "reason": "A local iOS Simulator capture from an earlier build shows an older layout of this destination; a current capture is tracked in issue14."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Sign In and Sign Up."
         },
         {
             "platform": "ios",
@@ -599,8 +599,8 @@
             "id": "AIAgentsSettingsView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/AIAgentsSettingsView.swift",
             "guide": "/docs/settings/ios#ai-agents",
-            "visual": "text",
-            "reason": "The linked instructions describe this screen; another image is optional."
+            "visual": "ios-ai-agents",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the Agent setup prompt and Supported Agents."
         },
         {
             "platform": "ios",
@@ -616,7 +616,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/AppearanceSettingsView.swift",
             "guide": "/docs/settings/ios#appearance",
             "visual": "ios-appearance",
-            "reason": "A local iOS Simulator capture from an earlier build shows an older layout of this destination; a current capture is tracked in issue14."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Theme, Density, Language, Double-Tap Reaction and Dictation."
         },
         {
             "platform": "ios",
@@ -632,7 +632,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/DataAndStorageView.swift",
             "guide": "/docs/using/media/ios#data-usage-settings",
             "visual": "ios-data-usage",
-            "reason": "A local iOS Simulator capture from an earlier build shows an older layout of this destination; a current capture is tracked in issue14."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Data & Storage auto-download, Sent Media Quality and Manage Storage."
         },
         {
             "platform": "ios",
@@ -720,7 +720,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/PrivacySecuritySettingsView.swift",
             "guide": "/docs/using/privacy/ios#app-security",
             "visual": "ios-privacy",
-            "reason": "A local iOS Simulator capture from an earlier build shows an older layout of this destination; a current capture is tracked in issue14."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows App Security and Media & External Content controls."
         },
         {
             "platform": "ios",
@@ -752,7 +752,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/SettingsView.swift",
             "guide": "/docs/settings/ios#settings-layout",
             "visual": "ios-settings",
-            "reason": "A local iOS Simulator capture from an earlier build shows an older layout of this destination; a current capture is tracked in issue14."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows the grouped Settings layout with Devices, Data & Storage and AI Agents."
         },
         {
             "platform": "ios",
@@ -991,8 +991,8 @@
             "id": "LinkedDevicesView",
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Devices/LinkedDevicesView.swift",
             "guide": "/docs/settings/ios#devices",
-            "visual": "text",
-            "reason": "The linked instructions describe this screen; another image is optional."
+            "visual": "ios-devices",
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Devices, Add a New Device, Link to Another Device and Sign-Ins to Review."
         },
         {
             "platform": "ios",
@@ -1064,7 +1064,7 @@
             "source": "https://github.com/marmot-protocol/whitenoise-ios/blob/0d165f0a4243c55a2b9b3594cb31cea6380441cc/whitenoise-ios/Settings/ManageStorageView.swift",
             "guide": "/docs/using/media/ios#manage-storage",
             "visual": "ios-manage-storage",
-            "reason": "The linked instructions describe this screen; another image is optional."
+            "reason": "Local iOS Simulator capture of 2026.12.18 (61) shows Storage Used, Keep Media, Cache and Largest Attachments."
         },
         {
             "platform": "ios",

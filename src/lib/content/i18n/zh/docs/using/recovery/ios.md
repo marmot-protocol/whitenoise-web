@@ -6,6 +6,8 @@
 
 私钥备份可以还原你的身份，也就是你的个人资料和以自己身份登录的能力。消息记录和群组加密（MLS）状态保存在最初创建它们的设备上，并未包含在备份中。只带着私钥换到新 iPhone 时，你可以用同一身份登录，对话仍留在旧设备上。只要旧设备上的 White Noise 仍登录此个人资料，就可以将[新 iPhone 关联](/docs/get-started/install/ios#link-this-iphone)到旧设备，把聊天带过来。等待成员更新的聊天会在所有成员更新 White Noise 后自动开启设备关联。如果你没有关联设备，请其他成员重新邀请你加入群组。
 
+<figure><a href="/docs/ios/devices.svg"><img src="/docs/ios/devices.svg" alt="设备设置，显示添加新设备、关联到另一台设备、待查看的登录和 Device Group Repair。" loading="lazy" width="1206" height="2200" /></a><figcaption class="type-small">“设置 &gt; 设备”用于管理已关联设备和未识别的登录。截图时未关联任何设备。点选图片可放大。</figcaption></figure>
+
 ## 加密备份导入
 
 White Noise 会把身份备份导出为受你的口令保护的 NIP-49 `ncryptsec1` 字符串。当前的登录界面需要解密后的私钥，在这些指南中显示为 `nsec`。在你删除某个身份或其应用数据之前，请让现有的个人资料在其设备上保持登录状态，并保留好 `ncryptsec1` 备份及其口令。请向运行时或应用的维护者询问在本地解密 NIP-49 的可信方法，并在移除任何内容之前确认它能得到你的 `nsec`。请把密钥和口令保存在你信任的设备上；避免使用在线转换工具和网页上传。

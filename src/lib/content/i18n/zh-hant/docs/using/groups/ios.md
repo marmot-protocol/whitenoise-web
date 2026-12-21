@@ -21,6 +21,8 @@
 
 開啟對話後，輕點頂端標題。 **群組資訊** 會顯示 **群組 · N 位成員**，以及 **靜音**、 **限時** 和 **搜尋** 等快速操作。下方會顯示這個聊天的[加密狀態](#quantum-safe-encryption)和[連結裝置狀態](#linked-devices-in-a-chat)。非管理員會看到 **只有管理員可以新增或管理成員。**
 
+<figure><a href="/docs/ios/group-info.svg"><img src="/docs/ios/group-info.svg" alt="虛構的 Acorn Council 群組的群組資訊，顯示靜音、限時、搜尋、抗量子安全狀態和設定。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">虛構的單一成員群組 Acorn Council 的群組資訊，顯示快速操作、抗量子安全狀態和聊天設定。點按圖片可放大。</figcaption></figure>
+
 **共享媒體** 會預覽近期的照片和影片。若要瀏覽全部內容，請輕點 **查看共享媒體**。如果沒有照片或影片，這一列可能顯示 **3 個檔案**、 **2 個連結** 或 **4 則語音訊息** 等數量。沒有人分享過內容時，不會顯示這個區塊。
 
 開啟 **開發者工具** 後，群組資訊也會顯示 **聊天開發者工具**。其中的 **複製成員清單** 會將每位成員的 npub、名稱和管理員身分以 CSV 格式複製到剪貼簿。
@@ -55,6 +57,8 @@
 
 在對話詳細資料中，開啟 **中繼站** 即可查看此對話使用的伺服器。這份清單是唯讀的。變更你的帳號中繼站清單不會改變現有群組的路由。
 
+<figure><a href="/docs/ios/group-relays.svg"><img src="/docs/ios/group-relays.svg" alt="群組中繼站清單，顯示虛構的 Acorn Council 群組使用的唯讀中繼站。" loading="lazy" width="1206" height="860" /></a><figcaption class="type-small">虛構的 Acorn Council 群組的唯讀「中繼站」畫面。點按圖片可放大。</figcaption></figure>
+
 ## 檢視群組檢舉
 
 目前有效的群組管理員可以從群組資訊開啟 **內容管理**。每個項目會顯示檢舉內容，以及（若可取得）對應的訊息。點按 **關閉** 可在不刪除訊息的情況下結束該檢舉，或點按 **刪除** 以檢視 **刪除訊息** 確認畫面。
@@ -62,6 +66,8 @@
 > 刪除會影響使用相容用戶端的成員。較舊的用戶端可能仍保留該訊息，而已儲存的副本也不在你的控制範圍內。
 
 如果清單載入失敗，請點按 **重試**，或點按 **載入更多** 查看更多檢舉。**已儲存；正在等待送達確認。** 表示該操作仍在等待確認。
+
+<figure><a href="/docs/ios/group-moderation.svg"><img src="/docs/ios/group-moderation.svg" alt="群組內容管理畫面，顯示「沒有待審核的檢舉。」" loading="lazy" width="1206" height="660" /></a><figcaption class="type-small">沒有待處理檢舉時群組管理員看到的「內容管理」畫面。點按圖片可放大。</figcaption></figure>
 
 ## 通知和限時訊息
 

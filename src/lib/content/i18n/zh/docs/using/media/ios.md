@@ -76,7 +76,7 @@
 
 尚未接受的邀请中的媒体，必须点按才会加载。开启 iOS 锁定模式时，自动下载默认为 **关闭** ，详见[锁定模式](/docs/using/privacy/ios#lockdown-mode)。
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="数据使用画面显示照片、音频、视频和文件的自动下载选择。远程 GIF 加载已关闭，发送媒体质量为标准。" loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">较早的版本 2026.11.16（52）中，这个画面名为「数据使用」，并包含远程 GIF 开关。现在称为 Data & Storage，请参考上方的说明。选取图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Data & Storage 设置，显示自动下载控件、发送媒体画质和管理存储空间。" loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage 用于控制自动下载、发送媒体画质和管理存储空间。点按图片可放大。</figcaption></figure>
 
 ### 图片、链接预览和 GIF
 
@@ -101,7 +101,7 @@
 
 依序开启 **设置** 与 **Data & Storage** ，再点按 **管理存储空间** 。 **已用存储空间** 会显示此个人资料保存在这台设备上的内容。
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="管理存储空间页面，没有附件，保留媒体设为永久，缓存控件为空。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">存储空间按个人资料统计。此个人资料没有附件；截图时未执行任何移除操作。点按图片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="管理存储空间页面，显示已用存储空间、保留媒体设为永久、缓存和最大的附件。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">存储空间按个人资料统计。此个人资料没有附件；截图时未执行任何移除操作。点按图片可放大。</figcaption></figure>
 
 - **保留媒体** 设置附件保留多久：**永久**、**1 年**、**6 个月** 或 **30 天**。选择较短的期限时会请你确认，然后立即移除较早的附件，之后随着时间推移也会陆续移除。
 - **清除缓存** 会移除已下载的个人资料和群组图片。在你需要时它们会重新下载。

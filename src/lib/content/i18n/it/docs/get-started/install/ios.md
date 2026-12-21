@@ -9,7 +9,7 @@ White Noise per iOS funziona su iOS 18 o versioni successive. Dopo l'installazio
 
 **Risultato atteso:** la schermata di benvenuto mostra **Registrati** e **Accedi**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Ti diamo il benvenuto su White Noise con Accetta e continua." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Build precedente 2026.11.10 (48), che aveva un pulsante Accetta e continua. Ora toccare Accedi o Registrati equivale ad accettare i termini collegati. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Schermata di benvenuto di White Noise con i pulsanti Accedi e Registrati." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">La schermata di benvenuto con Accedi e Registrati. Al primo avvio, toccare uno dei due pulsanti equivale ad accettare i termini collegati. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Crea un nuovo profilo
 
@@ -35,7 +35,7 @@ La tua chiave pubblica (npub) è l'indirizzo che condividi con le persone, mentr
 2. Inserisci la tua **Chiave privata**, che inizia con nsec. Puoi anche scansionare un codice QR che la contiene.
 3. Tocca **Accedi** e attendi mentre White Noise prepara il tuo account.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Pannello Accedi con un campo della chiave privata vuoto e il controllo per la scansione QR." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">In questo esempio il campo della chiave privata è vuoto. Non condividere mai uno screenshot che contiene la tua chiave privata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Pannello Accedi con un campo della chiave privata vuoto, il pulsante Incolla e il controllo per la scansione QR." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">In questo esempio il campo della chiave privata è vuoto. Non condividere mai uno screenshot che contiene la tua chiave privata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 Dopo l'accesso, un elenco **Preparazione per la chat** controlla il tuo profilo, le persone che segui, i relay, la casella dei messaggi, le chat su questo dispositivo e la messaggistica sicura. Tocca **Controlla e continua** per ogni voce che richiede la tua attenzione e controlla ogni proposta prima di approvarla. Quando tutto è pronto, tocca **Apri le chat**.
 

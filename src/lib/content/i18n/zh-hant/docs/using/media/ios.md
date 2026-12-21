@@ -76,7 +76,7 @@
 
 尚未接受的邀請中的媒體，必須輕點才會載入。開啟 iOS 封閉模式時，自動下載預設為 **關閉** ，詳見[封閉模式](/docs/using/privacy/ios#lockdown-mode)。
 
-<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="資料使用畫面顯示相片、音訊、影片和檔案的自動下載選擇。遠端 GIF 載入已關閉，傳送媒體品質為標準。" loading="lazy" width="1206" height="1950" /></a><figcaption class="type-small">較早的版本 2026.11.16（52）中，這個畫面名為「資料使用」，並包含遠端 GIF 開關。現在稱為 Data & Storage，請參考上方的說明。選取圖片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/data-usage.svg"><img src="/docs/ios/data-usage.svg" alt="Data & Storage 設定，顯示自動下載控制項、傳送媒體畫質和管理儲存空間。" loading="lazy" width="1206" height="2050" /></a><figcaption class="type-small">Data &amp; Storage 用於控制自動下載、傳送媒體畫質和管理儲存空間。點按圖片可放大。</figcaption></figure>
 
 ### 圖片、連結預覽和 GIF
 
@@ -101,7 +101,7 @@
 
 依序開啟 **設定** 與 **Data & Storage** ，再輕點 **管理儲存空間** 。 **已使用的儲存空間** 會顯示此個人檔案保存在這台裝置上的內容。
 
-<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="管理儲存空間畫面，沒有附件，保留媒體設為永久，快取控制項為空。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">儲存空間依個人檔案計算。此個人檔案沒有附件；擷取畫面時未執行任何移除操作。點按圖片可放大。</figcaption></figure>
+<figure><a href="/docs/ios/manage-storage.svg"><img src="/docs/ios/manage-storage.svg" alt="管理儲存空間畫面，顯示已使用的儲存空間、保留媒體設為永久、快取和最大的附件。" loading="lazy" width="1206" height="2380" /></a><figcaption class="type-small">儲存空間依個人檔案計算。此個人檔案沒有附件；擷取畫面時未執行任何移除操作。點按圖片可放大。</figcaption></figure>
 
 - **保留媒體** 設定附件的保留時間：**永久**、**1 年**、**6 個月** 或 **30 天**。選擇較短的期限時會要求你確認，然後立即移除較舊的附件，之後隨著時間推移也會陸續移除。
 - **清除快取** 會移除已下載的個人檔案和群組圖片。你需要時它們會再次下載。

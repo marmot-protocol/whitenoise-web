@@ -9,7 +9,7 @@ White Noise für iOS läuft ab iOS 18. Nach der Installation kannst du ein neues
 
 **Erwartetes Ergebnis:** Der Begrüßungsbildschirm zeigt **Registrieren** und **Anmelden**.
 
-<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Willkommen bei White Noise mit „Zustimmen & Fortfahren“." loading="lazy" width="1206" height="1620" /></a><figcaption class="type-small">Früherer Build 2026.11.10 (48), der noch einen Button „Zustimmen & Fortfahren“ hatte. Jetzt akzeptierst du die verlinkten Bedingungen, indem du auf „Anmelden“ oder „Registrieren“ tippst. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/welcome.svg"><img src="/docs/ios/welcome.svg" alt="Begrüßungsbildschirm von White Noise mit den Buttons „Anmelden“ und „Registrieren“." loading="lazy" width="1206" height="1520" /></a><figcaption class="type-small">Der Begrüßungsbildschirm mit „Anmelden“ und „Registrieren“. Beim ersten Start akzeptierst du mit einem Tippen auf einen der beiden Buttons die verlinkten Bedingungen. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 ## Neues Profil erstellen
 
@@ -35,7 +35,7 @@ Dein öffentlicher Schlüssel (npub) ist die Adresse, die du mit anderen teilst,
 2. Gib unter **Privater Schlüssel** deinen Schlüssel ein, der mit nsec beginnt. Du kannst auch einen QR-Code scannen, der ihn enthält.
 3. Tippe auf **Anmelden** und warte, während White Noise dein Konto vorbereitet.
 
-<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Anmeldeblatt mit einem leeren Feld für den privaten Schlüssel und einem Bedienelement zum Scannen eines QR-Codes." loading="lazy" width="1158" height="780" /></a><figcaption class="type-small">Das Feld für den privaten Schlüssel ist in diesem Beispiel leer. Teile niemals einen Screenshot, der deinen privaten Schlüssel enthält. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/ios/sign-in.svg"><img src="/docs/ios/sign-in.svg" alt="Anmeldeblatt mit einem leeren Feld für den privaten Schlüssel, einer Schaltfläche zum Einfügen und einem Bedienelement zum Scannen eines QR-Codes." loading="lazy" width="1206" height="900" /></a><figcaption class="type-small">Das Feld für den privaten Schlüssel ist in diesem Beispiel leer. Teile niemals einen Screenshot, der deinen privaten Schlüssel enthält. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 Nach der Anmeldung prüft eine Checkliste **Alles fürs Chatten vorbereiten** dein Profil, die Personen, denen du folgst, Relays, den Nachrichteneingang, Chats auf diesem Gerät und sichere Nachrichten. Tippe bei jedem Punkt, der deine Aufmerksamkeit braucht, auf **Prüfen und fortfahren** und kontrolliere jeden Vorschlag, bevor du ihn genehmigst. Wenn alles bereit ist, tippe auf **Chats öffnen**.
 
