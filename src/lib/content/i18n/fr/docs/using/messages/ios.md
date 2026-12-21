@@ -132,7 +132,7 @@ Pour revenir plus tard à une discussion, balayez-la dans la liste des discussio
 
 **Se termine** propose **Jamais**, **1 heure**, **1 jour**, **1 semaine** et **Durée personnalisée**. Avec **Durée personnalisée**, saisissez une **Durée** et choisissez une unité ; un sondage peut durer de 1 seconde à 30 jours.
 
-Sous un sondage, le pied de page affiche le nombre de votes, **Choisissez une réponse** ou **Choisissez une ou plusieurs réponses**, et la date de fin du sondage. Un sondage terminé affiche **Sondage clos**. **Votes** liste qui a choisi chaque option. Il affiche **Aucun vote pour l’instant** tant que personne n’a voté, et **Sondage indisponible** si le sondage a été supprimé.
+Sous un sondage, le pied de page affiche le nombre de votes, **Choisissez une réponse** ou **Choisissez une ou plusieurs réponses**, et la date et l’heure de fin, lorsqu’elles sont définies. Un sondage terminé affiche **Sondage clos**. **Votes** liste qui a choisi chaque option. Il affiche **Aucun vote pour l’instant** tant que personne n’a voté, et **Sondage indisponible** si le sondage a été supprimé.
 
 ## Signaler un message
 

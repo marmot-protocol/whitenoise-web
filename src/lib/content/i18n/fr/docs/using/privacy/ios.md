@@ -21,7 +21,7 @@ Charger une image, un aperçu de lien ou un GIF depuis le serveur de quelqu’un
 | Link Previews (Aperçus de liens) | De qui les aperçus de liens se chargent automatiquement dans les discussions. Un aperçu communique votre adresse IP au site lié et à l’hébergeur de l’image. |
 | Remote GIFs (GIF distants) | De qui les GIF se chargent automatiquement. Charger un GIF communique votre adresse IP et le GIF demandé à GIPHY. |
 
-Chaque ligne propose **Désactivé** (touchez pour charger manuellement), **Contacts** (les personnes que vous suivez et les discussions individuelles acceptées) ou **Accepted Chats** (Discussions acceptées : vos contacts, plus toutes les discussions et tous les groupes acceptés). Les invitations en attente attendent toujours que vous touchiez. Une modification s’applique immédiatement. **Reset to Defaults** (Rétablir les valeurs par défaut) apparaît après que vous avez modifié une ligne et rétablit les quatre. Si vous aviez activé ou désactivé l’ancien réglage d’aperçu des liens ou de GIF distants, ce choix est repris sous la forme **Accepted Chats** ou **Désactivé**.
+Chaque ligne propose **Désactivé** (touchez pour charger manuellement), **Contacts** (les personnes que vous suivez et les discussions individuelles acceptées) ou **Accepted Chats** (Discussions acceptées : vos contacts, plus toutes les discussions et tous les groupes acceptés). Dans une invitation en attente, le contenu ne se charge que si vous le touchez. Une modification s’applique immédiatement. **Reset to Defaults** (Rétablir les valeurs par défaut) apparaît après que vous avez modifié une ligne et rétablit les quatre. Si vous aviez activé ou désactivé l’ancien réglage d’aperçu des liens ou de GIF distants, ce choix est repris sous la forme **Accepted Chats** ou **Désactivé**.
 
 ## Mode Isolement
 
@@ -64,7 +64,7 @@ Tout le monde peut voir votre nom, votre photo et votre bio, y compris les perso
 2. Saisissez les trois mots affichés, exactement tels qu’ils sont écrits.
 3. Confirmez.
 
-Si vous voyez « L’effacement n’a pas été terminé. Certaines données peuvent subsister. », laissez ce message à l’écran et notez ses détails. Si l’écran propose une action de nouvelle tentative ou de récupération, utilisez-la. Sinon, contactez l’assistance avec les détails avant de faire autre chose, comme supprimer l’application.
+Si vous voyez « L’effacement n’a pas été terminé. Certaines données peuvent subsister. Réessayez. », laissez ce message à l’écran et notez ses détails. Si l’écran propose une action de nouvelle tentative ou de récupération, utilisez-la. Sinon, contactez l’assistance avec les détails avant de faire autre chose, comme supprimer l’application.
 
 ## Voir aussi
 

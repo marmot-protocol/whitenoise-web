@@ -57,7 +57,7 @@ Ouvrez **Paramètres > Clés du profil**. **Clé publique** n’affiche que votr
 
 Sous **Sauvegardez votre clé privée** :
 
-- **Sauvegarder avec un mot de passe** ouvre la feuille **Clé privée chiffrée**. Saisissez un **Mot de passe** d’au moins 12 caractères et répétez-le dans **Confirmer le mot de passe**, puis touchez **Exporter** pour partager une sauvegarde ncryptsec1. Ce mot de passe est nécessaire pour ouvrir la sauvegarde, et White Noise ne le stocke jamais. Un indicateur évalue le mot de passe comme **Faible**, **Moyen** ou **Fort**, à titre indicatif. **Exporter** reste indisponible tant que le mot de passe n’est pas assez long et que les deux champs ne correspondent pas.
+- **Sauvegarder avec un mot de passe** ouvre la feuille **Clé privée chiffrée**. Saisissez un **Mot de passe** d’au moins 12 caractères et répétez-le dans **Confirmer le mot de passe**, puis touchez **Exporter** pour partager une sauvegarde ncryptsec1. Ce mot de passe est nécessaire pour ouvrir la sauvegarde, et White Noise ne le stocke jamais. Un indicateur évalue le mot de passe comme **Faible**, **Moyen** ou **Fort**, à titre indicatif. **Exporter** n’est disponible que si le mot de passe compte au moins 12 caractères et que les deux champs correspondent.
 - **Sauvegarder sans mot de passe** demande **Exporter sans mot de passe ?**. Touchez **Exporter la clé** pour partager la clé en clair et la marquer définitivement comme manipulée de façon non sécurisée.
 
 ## iOS : déconnexion et suppression du profil
