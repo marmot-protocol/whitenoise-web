@@ -21,7 +21,7 @@ Resultado esperado: el nuevo grupo aparece en tus chats. Tócalo para abrirlo. U
 
 Abre la conversación y toca su encabezado. **Información del grupo** muestra **Grupo · N miembros** y acciones rápidas para **Silenciar**, **Temporales** y **Buscar**. Debajo están el [estado del cifrado](#quantum-safe-encryption) del chat y el estado de sus [dispositivos vinculados](#linked-devices-in-a-chat). Quienes no son administradores ven **Sólo los administradores pueden agregar o administrar miembros.**
 
-**Archivos multimedia compartidos** muestra una vista previa de las fotos y los videos recientes; toca **Ver contenido compartido** para verlo todo. Si el chat no tiene fotos ni videos, la fila puede mostrar en su lugar un recuento como **3 files**, **2 links** o **4 voice messages** (3 archivos, 2 enlaces o 4 mensajes de voz). La sección se oculta cuando no se ha compartido nada.
+**Archivos multimedia compartidos** muestra una vista previa de las fotos y los videos recientes; toca **Ver contenido compartido** para verlo todo. Si el chat no tiene fotos ni videos, la fila puede mostrar en su lugar un recuento como **3 archivos**, **2 enlaces** o **4 mensajes de voz**. La sección se oculta cuando no se ha compartido nada.
 
 Con **Herramientas de desarrollo** activadas, la información del grupo también ofrece **Herramientas de desarrollo del chat**. Su opción **Copiar lista de miembros** copia al portapapeles, en formato CSV, el npub, los nombres y el estado de administrador de cada miembro.
 
@@ -90,7 +90,7 @@ Quienes no son administradores ven el temporizador actual como de solo lectura, 
 
 - **Finalizar (administradores):** toca **Finalizar grupo** y confirma en **¿Terminar este grupo?** Mientras se procesa se muestra **Terminando grupo…** y después **Grupo terminado**. El chat muestra **Finalizaste el grupo**, y los demás miembros ven que lo finalizaste.
 
-**Finalizar grupo** no está disponible mientras algunos miembros usen una versión antigua de White Noise, por ejemplo con **Miembros que deben actualizar White Noise antes de que puedas finalizar este grupo: 2**. **Waiting on:** (esperando a:) indica sus nombres. Si aparece **Uno de tus dispositivos debe actualizar White Noise.**, actualiza primero White Noise en tu otro dispositivo.
+**Finalizar grupo** no está disponible mientras algunos miembros usen una versión antigua de White Noise, por ejemplo con **Miembros que deben actualizar White Noise antes de que puedas finalizar este grupo: 2**. **Esperando a:** indica sus nombres. Si aparece **Uno de tus dispositivos debe actualizar White Noise.**, actualiza primero White Noise en tu otro dispositivo.
 
 ## Cifrado resistente a la computación cuántica
 
@@ -121,7 +121,7 @@ Cuando vinculas otro dispositivo en [Configuración > Dispositivos](/docs/settin
 - **Activadas**: los miembros pueden añadir sus otros dispositivos a este chat.
 - **Activándose automáticamente**: la app de todos está lista, y los dispositivos vinculados se activarán pronto.
 - **Esperando actualizaciones de la app**: algunos miembros deben actualizar White Noise.
-- **Un dispositivo debe volver a unirse**: un dispositivo debe salir del chat y volver a ser añadido.
+- **Un dispositivo debe volver a unirse**: un dispositivo debe salir del chat y alguien debe añadirlo de nuevo.
 - **Límite de dispositivos alcanzado**: un miembro tiene demasiados dispositivos en este chat. Quitar un dispositivo sobrante permite activar los dispositivos vinculados.
 - **Dispositivos vinculados no disponibles**: este chat antiguo no puede usar dispositivos vinculados. Inicia un chat nuevo con contactos actualizados para usar allí tus dispositivos vinculados.
 

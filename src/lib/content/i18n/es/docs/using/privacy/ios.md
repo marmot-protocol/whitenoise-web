@@ -16,18 +16,18 @@ Cargar una imagen, una vista previa de enlace o un GIF desde el servidor de otra
 
 | Fila | Qué controla |
 |---|---|
-| Chat Avatars (avatares del chat) | Las fotos de perfil, y cuándo aparecen las fotos de perfil y de grupo sin tocarlas. Los perfiles bloqueados y las invitaciones no aceptadas siguen ocultos. |
+| Chat Avatars (avatares del chat) | Controla cuándo se cargan las fotos de perfil y cuándo aparecen las fotos de perfil y de grupo sin tocarlas. Las de perfiles bloqueados e invitaciones pendientes siguen ocultas. |
 | Chat Attachments (adjuntos del chat) | De quién se descargan las fotos, el audio, los videos y los archivos según tus ajustes de Descarga automática en **Data & Storage** (Datos y almacenamiento). |
 | Link Previews (vistas previas de enlaces) | De quién se cargan automáticamente las vistas previas de enlaces en los chats. Una vista previa comparte tu dirección IP con el sitio web enlazado y con el que aloja la imagen. |
 | Remote GIFs (GIFs remotos) | De quién se cargan automáticamente los GIFs. Cargar un GIF comparte tu dirección IP y el GIF solicitado con GIPHY. |
 
-Cada fila ofrece **Desactivado** (toca para cargar manualmente), **Contacts** (contactos: las personas a las que sigues y los chats 1 a 1 aceptados) o **Accepted Chats** (chats aceptados: los contactos, más todos los chats y grupos aceptados). Las invitaciones pendientes siempre esperan a que toques. Un cambio se aplica de inmediato. **Reset to Defaults** (restablecer valores predeterminados) aparece después de cambiar una fila y restablece las cuatro. Si habías activado o desactivado el antiguo ajuste de vistas previas de enlaces o de GIFs remotos, esa elección se mantiene como **Accepted Chats** o **Desactivado**.
+Cada fila ofrece **Desactivado** (toca para cargar manualmente), **Contacts** (contactos: las personas a las que sigues y los chats 1 a 1 aceptados) o **Accepted Chats** (chats aceptados: los contactos, más todos los chats y grupos aceptados). El contenido de las invitaciones pendientes solo se carga si lo tocas. Los cambios se aplican de inmediato. **Reset to Defaults** (restablecer valores predeterminados) aparece después de cambiar una fila y restablece las cuatro. Si habías activado o desactivado el antiguo ajuste de vistas previas de enlaces o de GIFs remotos, esa elección se mantiene como **Accepted Chats** o **Desactivado**.
 
 ## Modo de aislamiento
 
 Cuando el modo de aislamiento (Lockdown Mode) de iOS está activado, White Noise establece **Desactivado** como valor predeterminado de las cuatro filas y muestra encima de ellas un aviso Lockdown Mode Is On (el modo de aislamiento está activado). Las filas que no hayas cambiado solo cargan entonces imágenes, adjuntos, vistas previas de enlaces y GIFs cuando los tocas. Sin el modo de aislamiento, el valor predeterminado es **Accepted Chats**.
 
-Una fila que hayas configurado tú mantiene tu elección tanto si el modo de aislamiento está activado como si no, así que activarlo no deshace una elección que hiciste antes. Mientras el modo de aislamiento está activado, el botón de restablecer dice **Reset to Lockdown Mode Defaults** (restablecer los valores predeterminados del modo de aislamiento). **Data & Storage** también indica que las descargas automáticas están desactivadas de forma predeterminada mientras el modo de aislamiento está activado.
+Los ajustes que ya cambiaste se conservan al activar o desactivar el modo de aislamiento. Mientras el modo de aislamiento está activado, el botón de restablecer dice **Reset to Lockdown Mode Defaults** (restablecer los valores predeterminados del modo de aislamiento). **Data & Storage** también indica que las descargas automáticas están desactivadas de forma predeterminada mientras el modo de aislamiento está activado.
 
 ## Dispositivos vinculados
 

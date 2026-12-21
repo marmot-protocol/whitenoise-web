@@ -5,7 +5,7 @@
     },
     "settings/ios": {
         "title": "Configuración de iOS",
-        "description": "Encuentra un ajuste de White Noise en iPhone, vincula tus dispositivos y mira qué cambia cada ajuste."
+        "description": "Encuentra ajustes de White Noise en iPhone, consulta qué cambia cada uno y vincula tus dispositivos."
     },
     "settings/android/diagnostics": {
         "title": "Diagnósticos de Android y registros locales",
@@ -69,7 +69,7 @@
     },
     "using/messages/ios": {
         "title": "Mensajes",
-        "description": "Envía texto, dicta un mensaje, reacciona, comparte perfiles, chatea con un agente y usa emoji personalizados, stickers, mensajes de voz y encuestas en iPhone."
+        "description": "Envía mensajes de texto y voz, usa el dictado, reacciona, comparte perfiles, chatea con un agente y usa emojis personalizados, stickers y encuestas en iPhone."
     },
     "using/media/android": {
         "title": "Contenido multimedia y descargas",
@@ -101,7 +101,7 @@
     },
     "using/privacy/ios": {
         "title": "Ajustes de privacidad y seguridad",
-        "description": "Privacidad del selector de aplicaciones, bloqueo automático, bloqueo de personas, carga de multimedia y enlaces, modo de aislamiento y borrado de los datos de la aplicación en iPhone."
+        "description": "Privacidad del selector de aplicaciones, bloqueo automático, bloqueo de personas, carga de contenido multimedia y enlaces, modo de aislamiento y borrado de los datos de la aplicación en iPhone."
     },
     "troubleshooting/access": {
         "title": "Acceso a la cuenta",

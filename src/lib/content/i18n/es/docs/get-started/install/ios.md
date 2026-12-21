@@ -5,7 +5,7 @@ White Noise para iOS funciona en iOS 18 o posterior. Después de instalarlo, pue
 ## Consigue la aplicación
 
 1. Ve a [Descarga](/download) y sigue la opción de iOS que aparece en esa página.
-2. Abre White Noise. La primera vez, la pantalla de bienvenida enlaza los Términos del servicio y la Política de uso aceptable encima de sus botones. Revísalos primero, porque al tocar **Iniciar sesión** o **Registrarse** los aceptas.
+2. Abre White Noise. La primera vez, la pantalla de bienvenida muestra enlaces a los Términos del servicio y a la Política de uso aceptable encima de los botones. Revísalos primero, porque al tocar **Iniciar sesión** o **Registrarse** aceptas ambos.
 
 **Resultado esperado:** la pantalla de bienvenida muestra **Registrarse** e **Iniciar sesión**.
 
@@ -70,7 +70,7 @@ Si los emojis no coinciden, toca **No coinciden**. Los dispositivos no se vincul
 
 Si la vinculación se detiene, la pantalla explica el motivo, por ejemplo cuando tardó demasiado o el otro dispositivo necesita una actualización. Toca **Reintentar** con ambos dispositivos abiertos, o **Cerrar**.
 
-Los chats que están listos aparecen a medida que tu otro dispositivo añade este. Los chats anteriores se quedan en tu otro dispositivo hasta que todos actualicen White Noise, y después se activan automáticamente. Toca **¿Por qué no están mis chats aquí?** en una lista de chats vacía, o **Más información** en el aviso **¿Faltan chats anteriores?**, para saber más.
+Los chats que admiten la vinculación aparecen a medida que tu otro dispositivo añade este. Los chats anteriores se quedan en tu otro dispositivo hasta que todos sus participantes actualicen White Noise. Después se activan automáticamente. Toca **¿Por qué no están mis chats aquí?** en una lista de chats vacía, o **Más información** en el aviso **¿Faltan chats anteriores?**, para saber más.
 
 Si prefieres no vincularlo, puedes empezar de cero. White Noise deja entonces de preguntarte por tus inicios de sesión anteriores, y aquí solo aparecen los chats a los que te inviten a partir de ahora. Aún puedes vincular este dispositivo más tarde. Abre **Configuración** → **Dispositivos**, toca **No, empezar de cero** en **Inicios de sesión por revisar** y confirma.
 

@@ -30,7 +30,7 @@ Con **Menciones en chats silenciados** activado, las menciones que te hagan sigu
 
 ## Vistas previas en la pantalla de bloqueo
 
-En **Todos los perfiles de este dispositivo**, **Vista previa de notificaciones** se aplica a todos los perfiles. Elige **Remitente y mensaje**, **Solo el remitente** o **Genérico**; la línea de ejemplo muestra lo que presenta cada modo. Elige una vista previa más reducida si otras personas pueden ver tu teléfono. Una mención en una vista previa muestra el nombre de la persona, o un npub abreviado cuando no se conoce el nombre.
+En **Todos los perfiles de este dispositivo**, **Vista previa de notificaciones** se aplica a todos los perfiles. Elige **Remitente y mensaje**, **Solo el remitente** o **Genérico**; la línea de ejemplo muestra lo que presenta cada modo. Si otras personas pueden ver tu teléfono, elige una vista previa que muestre menos información. Cuando aparece una mención en la vista previa, se muestra el nombre de la persona o su npub abreviado si no se conoce su nombre.
 
 Cuando este iPhone se desvincula de un perfil, White Noise quita de este iPhone las notificaciones de ese perfil. Las notificaciones de tus otros perfiles se mantienen.
 

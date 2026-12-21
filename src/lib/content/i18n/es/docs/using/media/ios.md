@@ -5,7 +5,7 @@ Envía fotos, videos, mensajes de voz, GIF y stickers, mira lo que recibes y con
 ## Antes de compartir
 
 - Los metadatos identificativos, como la ubicación, se eliminan de las fotos y los videos antes de enviarlos. Los demás archivos se envían tal cual, así que revisa primero si contienen datos incrustados.
-- La búsqueda de GIF envía tu búsqueda y tu dirección IP a GIPHY. Cargar un GIF recibido también contacta con GIPHY. De forma predeterminada, los GIF de los chats aceptados se cargan automáticamente; consulta [Ajustes de Uso de datos](#data-usage-settings).
+- La búsqueda de GIF envía tu búsqueda y tu dirección IP a GIPHY. Cargar un GIF recibido también contacta con GIPHY. De forma predeterminada, los GIF de los chats aceptados se cargan automáticamente; consulta [Ajustes de datos y almacenamiento](#data-usage-settings).
 - Los paquetes de stickers y los conjuntos de emoji pueden cargar sus imágenes desde servidores elegidos por sus autores. Esos servidores pueden ver tu dirección IP. Consulta [Emoji personalizados](/docs/using/messages/ios#custom-emoji) y [Stickers](/docs/using/messages/ios#stickers).
 - Compartir contenido multimedia con otra app le da a esa app el contenido que elijas.
 
@@ -19,7 +19,7 @@ Si ves **El acceso a la cámara está desactivado**, toca **Abrir Configuración
 
 ## Añadir un GIF u otro adjunto
 
-Toca **+** junto al cuadro de escritura y elige **Fotos y videos**, **Archivos** o **GIFs**. En las versiones que ofrecen búsqueda de GIF (**Con tecnología de** GIPHY), el aviso de privacidad anterior aparece antes de que busques. **Cancelar** cierra la búsqueda. Estos adjuntos esperan en tu borrador hasta que los envíes; toca **Quitar archivo adjunto** para descartar uno. Los videos y los archivos deben pesar menos de 512 MiB cada uno.
+Toca **+** junto al campo de mensaje y elige **Fotos y videos**, **Archivos** o **GIFs**. En las versiones que ofrecen búsqueda de GIF (**Con tecnología de** GIPHY), el aviso de privacidad anterior aparece antes de que busques. **Cancelar** cierra la búsqueda. Estos adjuntos esperan en tu borrador hasta que los envíes; toca **Quitar archivo adjunto** para descartar uno. Los videos y los archivos deben pesar menos de 512 MiB cada uno.
 
 También puedes pegar fotos o archivos copiados en el campo de mensaje. Se añaden a tu borrador como adjuntos. Un mensaje puede llevar hasta 10 adjuntos y un archivo de audio; si pegas más audio, White Noise conserva solo el primero.
 
@@ -35,7 +35,7 @@ Para enviar un archivo desde otra app, abre la hoja de compartir de iOS o el men
 2. Suelta para enviar. Para una grabación más larga, desliza hacia arriba para bloquearla. Toca **Enviar**, la flecha hacia arriba, para enviarla, o toca **Detener** para escucharla primero desde tu borrador.
 3. Desliza hacia la izquierda mientras mantienes pulsado para cancelar, o usa **Cancelar grabación** después de bloquearla.
 
-Las grabaciones se detienen a los 10 minutos y esperan en tu borrador. Si estás editando o el cuadro de escritura cambia durante la grabación, la grabación terminada también permanece en tu borrador. **Quitar archivo adjunto** descarta esa grabación del borrador. Para reproducir, transcribir o escuchar varios mensajes de voz seguidos, consulta [Escuchar mensajes de voz](/docs/using/messages/ios#listen-to-voice-messages).
+Las grabaciones se detienen a los 10 minutos y esperan en tu borrador. Si estás editando o el campo de mensaje cambia durante la grabación, la grabación terminada también permanece en tu borrador. **Quitar archivo adjunto** descarta esa grabación del borrador. Para reproducir o transcribir un mensaje de voz, o para escuchar varios seguidos, consulta [Escuchar mensajes de voz](/docs/using/messages/ios#listen-to-voice-messages).
 
 ## Ver, reproducir y guardar contenido multimedia
 
@@ -89,7 +89,7 @@ Abre **Configuración > Privacidad y seguridad**. En **Media & External Content*
 
 Cada uno empieza en **Accepted Chats**, o en **Desactivado** mientras el modo de aislamiento está activado. Las elecciones que hiciste en versiones anteriores se mantienen. **Reset to Defaults** (restablecer valores predeterminados) restaura los valores predeterminados.
 
-Cuando las imágenes están retenidas, la imagen del chat en la parte superior de la conversación muestra una pequeña insignia. Tócala para cargar las fotos de perfil y de grupo de ese chat.
+Si las imágenes no se cargan automáticamente, la imagen del chat en la parte superior de la conversación muestra una pequeña insignia. Tócala para cargar las fotos de perfil y de grupo de ese chat.
 
 ## Almacenamiento de descargas
 

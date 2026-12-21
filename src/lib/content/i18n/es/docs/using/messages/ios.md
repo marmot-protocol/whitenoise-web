@@ -14,9 +14,9 @@ Un chat nuevo muestra **Envía el primer mensaje para comenzar.** En un grupo qu
 
 Toca el campo de mensaje para escribir y luego toca **Enviar**. Intro añade una nueva línea. Para responder, elige **Responder** en las acciones del mensaje; aparece una vista previa de la respuesta sobre el campo de mensaje, y **Cancelar respuesta** la quita. Para fotos, video, GIF y archivos, consulta [Contenido multimedia y descargas](/docs/using/media/ios).
 
-Si el texto es demasiado largo para enviarlo, el campo de mensaje indica cuántos caracteres debes quitar, por ejemplo **12 characters over** (12 caracteres de más). Acorta el mensaje y envíalo.
+Si el texto es demasiado largo para enviarlo, el campo de mensaje indica cuántos caracteres debes quitar, por ejemplo **12 caracteres de más**. Acorta el mensaje y envíalo.
 
-Los mensajes pueden incluir formato Markdown. Un bloque de código en un mensaje tiene un botón **Copiar** que copia su código.
+Los mensajes pueden incluir formato Markdown. En un bloque de código, toca **Copiar** para copiar el código.
 
 ### Mantener pulsado para dictar
 
@@ -114,7 +114,7 @@ Tocar un enlace de un mensaje abre una hoja de opciones, así que comprueba adó
 
 Toca dos veces un mensaje para reaccionar con tu reacción predeterminada, 👍 salvo que la cambies. Vuelve a tocar dos veces para quitarla. Si también has añadido otras reacciones a ese mensaje, el segundo doble toque abre los detalles de las reacciones. Para elegir otro emoji predeterminado, abre **Configuración > Apariencia > Reacción al tocar dos veces**; consulta [Configuración](/docs/settings/ios).
 
-Las reacciones aparecen como pequeñas píldoras debajo del mensaje. Toca una píldora para ver quién reaccionó. Mantén pulsada una píldora para abrir el selector de reacciones. En los detalles de las reacciones, **Eliminar todas mis reacciones** quita todas las reacciones que añadiste a ese mensaje.
+Las reacciones aparecen como pequeños botones debajo del mensaje. Toca uno para ver quién reaccionó. Mantenlo pulsado para abrir el selector de reacciones. En los detalles de las reacciones, **Eliminar todas mis reacciones** quita todas las reacciones que añadiste a ese mensaje.
 
 ## Mensajes no leídos y menciones
 
@@ -152,7 +152,7 @@ El aviso de eliminación pregunta si quieres quitar el mensaje solo de este disp
 
 ## Chatear con un agente
 
-Un agente de IA puede unirse a un chat cuando configures uno; consulta [Agentes de IA](/docs/settings/ios#ai-agents). Escríbele como a cualquier otro miembro del chat. Sus pasos, planes y resultados aparecen como elementos en el chat.
+Un agente de IA puede unirse a un chat cuando configures uno; consulta [Agentes de IA](/docs/settings/ios#ai-agents). Escríbele como a cualquier otro miembro del chat. Sus pasos, planes y resultados aparecen en el chat.
 
 - **Comandos con barra:** escribe `/` en el campo de mensaje para ver los comandos del agente y toca uno para insertarlo.
 - **Controles del agente:** cuando el agente inicia una sesión, toca el botón de controles deslizantes de la esquina superior derecha del chat para abrir **Sesión del agente**. Enumera la **Configuración** y los **Comandos con barra** del agente. **Nueva sesión** empieza de nuevo. En **Permisos**, **Quién puede consultar** y **Quién puede aprobar** definen qué miembros pueden darle trabajo al agente y aprobar sus acciones. Solo el **Propietario** de la sesión puede cambiarlos.

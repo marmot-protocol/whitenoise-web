@@ -46,7 +46,7 @@ Ambos dispositivos necesitan una versión actualizada de White Noise y deben est
 
 El dispositivo nuevo muestra entonces **Dispositivo vinculado**, y puedes ponerle nombre allí con **Guardar nombre**. Los chats aparecen en él a medida que tu otro dispositivo lo añade. Los chats anteriores se activan cuando todos sus participantes actualizan White Noise. Consulta [Dispositivos vinculados en un chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
-**Añadir un dispositivo nuevo**, en **Configuración > Dispositivos**, muestra estos pasos en el dispositivo que tiene tus chats y espera la solicitud. Si este dispositivo ya está vinculado a otros, vincularlo a otro dispositivo lo pasa a la lista de ese dispositivo.
+En el dispositivo que ya tiene tus chats, toca **Añadir un dispositivo nuevo** en **Configuración > Dispositivos** para ver estos pasos y esperar la solicitud. Si ese dispositivo ya está vinculado a otros, al vincularlo a otro dispositivo pasa a la lista de este último.
 
 Si los emojis son distintos, toca **No coinciden**. Los dispositivos no se vinculan. Si no esperabas emojis distintos, puede que otra persona tenga tu llave privada.
 
@@ -129,9 +129,9 @@ Si las notificaciones están desactivadas, toca **Permitir notificaciones** o **
 Abre **Configuración > Data & Storage** (Datos y almacenamiento). Sustituye a las filas separadas Uso de datos y Gestionar almacenamiento.
 
 - **Chat Attachments** (adjuntos del chat): elige de quién se descargan automáticamente las fotos, el audio, los videos y los archivos: **Desactivado**, **Contacts** (contactos: las personas a las que sigues y los chats 1 a 1 aceptados) o **Accepted Chats** (chats aceptados: los contactos, más todos los chats y grupos aceptados). El valor predeterminado es **Accepted Chats**, o **Desactivado** mientras el modo de aislamiento (Lockdown Mode) de iOS está activado. Siempre puedes tocar un archivo multimedia para descargarlo. El mismo ajuste aparece en **Privacidad y seguridad**.
-- **Descarga automática**: Define Fotos, Audio, Videos y Archivos en **Nunca**, **Solo Wi-Fi** o **Wi-Fi y datos móviles**. Solo Wi-Fi excluye los puntos de acceso personales y el modo de datos reducidos. Estas filas muestran Desactivado y no se pueden cambiar mientras **Chat Attachments** está en **Desactivado**. **Restablecer los ajustes de descarga automática** aparece después de cambiar los valores predeterminados.
-- **Calidad del multimedia enviado**: En **Multimedia enviado**, elige **Estándar** o **Alta** para **Fotos y notas de voz**. Los metadatos de las fotos que permiten identificarte, incluida la ubicación, se eliminan en ambos niveles. Los videos conservan su calidad original, pero se les eliminan los metadatos de ubicación, dispositivo y fecha antes de enviarlos, aunque esta pantalla diga que los videos se envían sin cambios.
-- **Gestionar almacenamiento**: En **Storage** (almacenamiento). Consulta [Gestionar almacenamiento](#manage-storage).
+- **Descarga automática**: define Fotos, Audio, Videos y Archivos en **Nunca**, **Solo Wi-Fi** o **Wi-Fi y datos móviles**. Solo Wi-Fi excluye los puntos de acceso personales y el modo de datos reducidos. Estas filas muestran Desactivado y no se pueden cambiar mientras **Chat Attachments** está en **Desactivado**. **Restablecer los ajustes de descarga automática** aparece después de cambiar los valores predeterminados.
+- **Calidad del multimedia enviado**: en **Multimedia enviado**, elige **Estándar** o **Alta** para **Fotos y notas de voz**. Los metadatos de las fotos que permiten identificarte, incluida la ubicación, se eliminan en ambos niveles. Los videos conservan su calidad original, pero se les eliminan los metadatos de ubicación, dispositivo y fecha antes de enviarlos, aunque esta pantalla diga que los videos se envían sin cambios.
+- **Gestionar almacenamiento**: en **Storage** (almacenamiento). Consulta [Gestionar almacenamiento](#manage-storage).
 
 La carga automática de GIFs remotos se configura ahora en **Privacidad y seguridad**; consulta [Privacidad y seguridad](#privacy--security). La compilación revisada ya no ofrece la antigua pantalla de ajustes **Almacenamiento de descargas**.
 
