@@ -270,9 +270,9 @@ Les **Téléchargements automatiques** vous permettent de définir une règle di
 - **Réinitialiser les paramètres de téléchargement** restaure la règle par défaut pour chaque type de média.
 - **Aperçus des images dans la discussion** est désactivé par défaut. Lorsqu’il est activé, les liens Blossom JPEG directs dans une discussion affichent un aperçu de l’image. Charger un aperçu peut révéler votre adresse IP à l’hébergeur de l’image. Lorsqu’il est désactivé, le lien reste un lien ordinaire.
 - **Charger automatiquement les GIF distants** est désactivé par défaut. Le chargement d’un GIF communique votre adresse IP et le GIF demandé à GIPHY. Si l’option est désactivée, touchez un GIF pour le charger.
-- **Qualité des médias** pour les médias envoyés : Basse (environ 150 Ko par photo), Normale (environ 500 Ko), Élevée (environ 1,5 Mo) ou Originale. La qualité s’applique aux nouvelles photos et aux messages vocaux.
+- **Qualité des médias** pour les médias envoyés : Faible (environ 150 Ko par photo), Normale (environ 500 Ko), Élevée (environ 1,5 Mo) ou Originale. La qualité s’applique aux nouvelles photos et aux messages vocaux.
 
-Les photos perdent toujours leurs informations de localisation et d’appareil, même en Originale. Les vidéos perdent leurs balises de fichier, et l’audio importé est envoyé tel quel. Voir [Médias](/docs/using/media/android).
+Les photos perdent toujours leurs informations de localisation et d’appareil, même avec **Originale**. Les vidéos perdent leurs balises de fichier, et l’audio importé est envoyé tel quel. Voir [Médias](/docs/using/media/android).
 
 **Mode faible consommation de données** suspend les téléchargements automatiques de médias, limite à « Faible » la qualité des photos envoyées, des messages vocaux et des vidéos enregistrées avec l’appareil photo de White Noise, arrête le chargement des photos de profil en arrière-plan et reporte les vérifications automatiques de mises à jour. Lorsque vous le désactivez, vos réglages de téléchargement et de qualité s’appliquent de nouveau.
 
@@ -280,7 +280,7 @@ Les photos perdent toujours leurs informations de localisation et d’appareil, 
 
 > **Avertissement :** cette action supprime définitivement tous les profils de cet appareil, avec leurs discussions, messages, médias et clés enregistrées. Elle retire aussi leurs clés d’invitation des relais et efface les réglages, brouillons, notifications, raccourcis et contenus de widgets de White Noise. Les fichiers que vous avez enregistrés sur le téléphone sont conservés. Sauvegardez vos clés privées au préalable si vous souhaitez vous reconnecter.
 
-Touchez **Effacer toutes les données de l’app**, vérifiez la liste puis saisissez **Effacer** pour confirmer. Si l’authentification de l’appareil est activée, l’application vous demande d’abord de déverrouiller l’écran. White Noise se ferme à la fin de l’effacement et affiche l’écran de bienvenue au prochain lancement.
+Touchez **Effacer toutes les données de l’app**, vérifiez la liste puis saisissez **Effacer** pour confirmer. Si l’authentification de l’appareil est activée, l’application vous demande d’abord de vous authentifier avec le verrouillage de l’écran. White Noise se ferme à la fin de l’effacement et affiche l’écran de bienvenue au prochain lancement.
 
 ## Agents IA
 

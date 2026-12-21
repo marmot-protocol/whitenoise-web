@@ -20,7 +20,7 @@ Ces réglages limitent ce que les autres personnes et applications peuvent voir 
 
 Résultat attendu : une fois que vous êtes resté absent plus longtemps que la durée de verrouillage automatique, White Noise vous demande de vous authentifier à votre retour. Un changement rapide d’application dans cette durée peut rouvrir l’application sans invite.
 
-Pour désactiver l’authentification de l’appareil ou choisir une durée plus longue sous **Verrouillage automatique**, vous devez d’abord déverrouiller l’écran. Après le redémarrage du téléphone, White Noise demande le déverrouillage quelle que soit la durée définie sous **Verrouillage automatique**. Tant que l’authentification de l’appareil est active, l’aperçu de White Noise est masqué dans les applications récentes, même lorsque **Sécurité de l'écran** est désactivé. Si vous supprimez le verrouillage de l’écran du téléphone, White Noise s’ouvre sans le demander jusqu’à ce que vous en configuriez un nouveau.
+Pour désactiver l’authentification de l’appareil ou choisir une durée plus longue sous **Verrouillage automatique**, vous devez d’abord vous authentifier avec le verrouillage de l’écran. Après le redémarrage du téléphone, White Noise demande le déverrouillage quelle que soit la durée définie sous **Verrouillage automatique**. Tant que l’authentification de l’appareil est active, l’aperçu de White Noise est masqué dans les applications récentes, même lorsque **Sécurité de l'écran** est désactivée. Si vous supprimez le verrouillage de l’écran du téléphone, White Noise s’ouvre sans le demander jusqu’à ce que vous en configuriez un nouveau.
 
 ## Personnes bloquées
 

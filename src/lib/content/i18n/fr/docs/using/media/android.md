@@ -4,7 +4,7 @@ Envoyez des photos, des vidéos, des fichiers et des messages vocaux, consultez 
 
 ## Avant de partager
 
-- Les photos sont toujours débarrassées de leurs informations de localisation et d’appareil, même en qualité **Original**.
+- Les photos sont toujours débarrassées de leurs informations de localisation et d’appareil, même avec la qualité **Originale**.
 - Avant qu’une vidéo soit jointe, White Noise supprime les informations privées comme la localisation. S’il n’y parvient pas, il ne joint pas la vidéo et affiche « Impossible de retirer les informations privées, comme la localisation, de cette vidéo. Elle n’a donc pas été jointe. » Il en va de même pour les fichiers vidéo.
 - Les photos et vidéos de votre galerie sont envoyées sous des noms de fichier aléatoires. Les fichiers choisis dans **Fichiers** conservent leurs noms.
 - Avant l’envoi, White Noise retire les métadonnées des PDF, par exemple l’auteur, les dates et les applications qui ont créé le fichier. Un PDF signé, protégé par mot de passe ou que White Noise ne peut pas nettoyer sans risque conserve ses métadonnées. White Noise vous demande alors de confirmer l’envoi. Voir [Métadonnées des PDF](#pdf-metadata).
@@ -64,7 +64,7 @@ Touchez **Enregistrer** quand vous avez terminé. Fermer l’éditeur avec des m
 Les messages vocaux envoient de l’audio, tandis que **Dicter du texte** envoie du texte (voir [Messages](/docs/using/messages/android)). Un enregistrement s’arrête au bout de cinq minutes, et White Noise vous prévient 30 secondes avant.
 
 1. Maintenez **Maintenir pour enregistrer** enfoncé pour commencer l’enregistrement. Si l’enregistrement est trop court, White Noise affiche **Maintenir plus longtemps**.
-2. Relâchez pour vérifier l’enregistrement, faites glisser le doigt sur le côté pour annuler ou vers le haut pour verrouiller l’enregistrement et continuer les mains libres. Une pression brève ou **Note vocale** dans **Ajouter une pièce jointe** démarre aussi un enregistrement verrouillé. Lorsqu’il indique **Verrouillé**, vous pouvez toucher **Mettre l\u0027enregistrement en pause** et **Reprendre**, puis **Arrêter l’enregistrement** quand vous avez terminé.
+2. Relâchez pour vérifier l’enregistrement, faites glisser le doigt sur le côté pour annuler ou vers le haut pour verrouiller l’enregistrement et continuer les mains libres. Une pression brève ou **Note vocale** dans **Ajouter une pièce jointe** démarre aussi un enregistrement verrouillé. Lorsque **Verrouillé** s’affiche, vous pouvez toucher **Mettre l’enregistrement en pause** et **Reprendre**, puis **Arrêter l’enregistrement** quand vous avez terminé.
 3. Dans **Vérifier le message vocal**, touchez **Lire le message vocal** pour l’écouter, puis touchez **Envoyer** ou **Réenregistrer**, ou **Abandonner** l’enregistrement.
 
 **Supprimer** efface l’enregistrement. White Noise affiche d’abord **Supprimer le message vocal ?** Pour envoyer un enregistrement dès que vous relâchez le bouton, consultez [Messages vocaux](/docs/settings/android#voice-notes).
