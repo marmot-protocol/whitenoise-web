@@ -8,6 +8,7 @@ Scegli cosa mostrano le notifiche, come White Noise le riceve in background e qu
 2. Accetta la richiesta di autorizzazione di Android.
 
 White Noise può mostrarti prima **Scopri quando qualcuno risponde**, per esempio dopo che apri una chat. Tocca **Attiva le notifiche** per vedere la richiesta di Android. Se tocchi **Non ora**, White Noise non ti farà di nuovo la domanda da solo. Puoi comunque toccare **Consenti le notifiche** più tardi.
+
 Se rifiuti, White Noise mostra **Autorizzazione di notifica negata**. La schermata mostra poi **Le notifiche sono disattivate**. Tocca quell'avviso per aprire le impostazioni di Android, attiva le notifiche per White Noise, poi torna indietro.
 
 <figure><a href="/docs/android/notifications.svg"><img src="/docs/android/notifications.svg" alt="Impostazioni delle notifiche con le scelte Nome e messaggio, Solo nome e Nascosto evidenziate." loading="lazy" width="1080" height="1730" /></a><figcaption class="type-small">Anteprima notifiche controlla se gli avvisi includono i nomi e il testo dei messaggi. Seleziona l'immagine per ingrandirla.</figcaption></figure>
@@ -23,6 +24,7 @@ In **Anteprima notifiche**, scegline una:
 Finché non accetti l'invito a un gruppo, ti avvisa solo l'invito. Dice **Invito a** e il nome del gruppo, oppure **Apri White Noise per visualizzare l’invito** quando il gruppo non ha un nome, e non nomina mai chi ti ha invitato. I messaggi, le reazioni e le modifiche amministrative in quel gruppo restano silenziosi finché non accetti.
 
 Se Android nasconde i contenuti sensibili delle notifiche sulla schermata di blocco, le notifiche di White Noise mostrano lì solo il nome White Noise e **Nuova notifica**.
+
 La scelta dell'anteprima vale per ogni account su questo dispositivo. Se il salvataggio non riesce, compare una riga **Riprova** con la nota **Le modifiche potrebbero andare perse dopo il riavvio.** Tocca **Riprova** finché non scompare. Tieni premuta un'impostazione di notifica per vederne una breve spiegazione.
 
 ## Immagini nelle notifiche
@@ -53,7 +55,7 @@ In **Accesso rapido**:
 - **Mostra nell'elenco delle chat** aggiunge all’elenco delle chat un pulsante che apre le stesse opzioni.
 - **Aggiungi alle Impostazioni rapide** aggiunge il riquadro **Profilo di notifica** alle Impostazioni rapide di Android. Il riquadro attiva un profilo finché non lo disattivi. Se l’opzione non compare, aggiungi il riquadro dalla schermata di modifica delle Impostazioni rapide.
 
-Quando un profilo è attivo, l’elenco delle chat mostra un avviso come «Solo le chat consentite possono inviarti notifiche». Toccalo per cambiare o disattivare il profilo. Un profilo che attivi manualmente ha la precedenza sulla programmazione. Se lo disattivi durante l’intervallo programmato, resta spento fino alla fine di quell’intervallo.
+Quando un profilo è attivo, l’elenco delle chat mostra un avviso come «Ti avvisano solo le chat consentite.». Toccalo per cambiare o disattivare il profilo. Un profilo che attivi manualmente ha la precedenza sulla programmazione. Se lo disattivi durante l’intervallo programmato, resta spento fino alla fine di quell’intervallo.
 
 ## Rispondi da una notifica
 

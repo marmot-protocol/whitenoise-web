@@ -14,7 +14,7 @@ Nei gruppi gli agenti di solito rispondono solo ai messaggi che li menzionano o 
 
 Quando un agente ha lavorato in una chat, il campo del messaggio mostra il pulsante dell’agente. Toccalo per vederne lo stato: **Pronto**, **Al lavoro**, **Ti sta aspettando** o **In attesa di una risposta**.
 
-- Se c’è un solo agente, il menu mostra le impostazioni che condivide, come il modello, e **Altre impostazioni** per le altre. **Suggerimenti. La disponibilità dipende dall’agente.**
+- Se c’è un solo agente, il menu mostra le impostazioni che condivide, come il modello, e **Altre impostazioni** per le altre. Queste impostazioni sono indicate come **Suggerimenti. La disponibilità dipende dall’agente.**
 - Se ci sono più agenti, il menu li elenca. Tocca la freccia accanto a un agente per aprirne i comandi oppure **Dettagli dell’agente** per una panoramica.
 - Nei gruppi, **Menziona nei miei messaggi** seleziona l’agente a cui vanno i tuoi messaggi. Ogni messaggio che invii inizia quindi con una menzione di quell’agente. La scelta vale per questa chat su questo dispositivo finché non la cancelli, scegli un altro agente o l’agente lascia il gruppo. White Noise non invia nulla finché non invii un messaggio.
 
@@ -24,7 +24,7 @@ Quando un agente ha lavorato in una chat, il campo del messaggio mostra il pulsa
 
 Mentre l’agente lavora, il suo intervento mostra **Al lavoro**, poi **Finito**, **Non completato** o **Interrotto**, con la durata. Tocca la prima riga dell’intervento per vederne i passaggi, per esempio i comandi eseguiti con **Input ricevuto** e **Output prodotto**, e i punti del piano contrassegnati come **Fatto**, **In corso** o **Da fare**. Da **Attività** in **Dettagli dell’agente** si apre **Attività dell'agente**, che elenca le operazioni dell’agente in questa parte della chat. Usa **Meno recente** e **Più recente** per scorrerle.
 
-Se l’agente avvia altri agenti a cui delega parte del lavoro, una barra sopra il campo del messaggio ne mostra il numero. Tocca **Apri discussione** per seguire le loro attività. Questi agenti non ricevono messaggi diretti, quindi scrivi nella chat principale.
+Se l’agente avvia dei subagenti, una barra sopra il campo del messaggio ne mostra il numero. Tocca **Apri discussione** per seguire il loro lavoro. I subagenti non ricevono messaggi diretti, quindi scrivi nella chat principale.
 
 ## Interrompi un intervento
 
@@ -50,7 +50,7 @@ Alcune domande richiedono informazioni private, per esempio una password:
 
 Gli agenti possono condividere comandi. **Comandi dell’agente** nel campo del messaggio li elenca. Se ne tocchi uno, viene aggiunto alla bozza e puoi modificarlo prima di inviarlo.
 
-Se un agente non può leggere un allegato, prima dell’invio il campo del messaggio mostra il suo nome e ti avverte che non può leggere il file. Per sapere cosa ricevono gli agenti, vedi [File per gli agenti](/docs/agents/files).
+Se un agente non può leggere un allegato, prima dell’invio il campo del messaggio mostra il suo nome e ti avverte che non può leggere il file. Per sapere cosa ricevono gli agenti, vedi [File dell’agente](/docs/agents/files).
 
 ## Notifiche
 

@@ -5,7 +5,7 @@ White Noise per Android ha due interruttori di condivisione facoltativi, ed entr
 ## Aprire i controlli
 
 1. Apri **Impostazioni > Privacy e sicurezza**.
-2. Tocca **Diagnostica e miglioramenti**. Il valore della riga può essere Attivo, Utilizzo, Registri o Disattivato. La schermata si apre con **Condividi utilizzo e telemetria** e **Condividi i log diagnostici dei gruppi**, poi **Invio dei log di audit** e **Log diagnostici memorizzati**.
+2. Tocca **Diagnostica e miglioramenti**. Il valore della riga può essere Attivo, Utilizzo, Registri o Condivisione disattivata. La schermata si apre con **Condividi utilizzo e telemetria** e **Condividi i log diagnostici dei gruppi**, poi **Invio dei log di audit** e **Log diagnostici memorizzati**.
 
 Se la schermata mostra **Impossibile caricare o salvare le impostazioni.**, tocca **Riprova**. Se mostra **La condivisione dell’uso ora include l’attività delle funzioni. Controlla e scegli di nuovo.**, controlla l'informativa e scegli di nuovo.
 
@@ -82,7 +82,7 @@ La finestra **Cancellare i log diagnostici?** avvisa che questo elimina in modo 
 
 ## Diagnostica per sviluppatori
 
-Attiva **Modalità sviluppatore** in **Impostazioni > Aiuto e supporto > Strumenti per sviluppatori**, poi apri **Diagnostica**. Il suo menu **Azioni** ha **Stato e prestazioni** (Relay Health, Durata e log delle prestazioni), **Invia a se stesso** e **Cancella**, e la schermata elenca gli Eventi. **Invia a se stesso** esegue un test di consegna. Crea un gruppo temporaneo, vi invia un messaggio di prova e poi archivia il gruppo.
+Attiva **Modalità sviluppatore** in **Impostazioni > Aiuto e supporto > Strumenti per sviluppatori**, poi apri **Diagnostica**. Il suo menu **Azioni** ha **Stato e prestazioni** (Stato dei relay, Durata e Log delle prestazioni), **Invia a se stesso** e **Cancella**, e la schermata elenca gli Eventi. **Invia a se stesso** esegue un test di consegna. Crea un gruppo temporaneo, vi invia un messaggio di prova e poi archivia il gruppo.
 
 I **Log delle prestazioni** raccolgono su questo dispositivo misurazioni dei tempi di esecuzione che tutelano la privacy per un tempo limitato, e si fermano dopo 30 minuti o al riavvio di White Noise. **Copia log delle prestazioni** copia gli eventi della sessione attuale o di quella più recente, e quella sessione è inclusa anche nella tua prossima esportazione dei log salvati.
 

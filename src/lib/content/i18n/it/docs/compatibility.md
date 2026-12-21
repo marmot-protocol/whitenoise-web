@@ -48,7 +48,7 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 - Le schermate del dispositivo usano dati di prova sintetici e mostrano come muoversi nell’app. La consegna dei messaggi tra dispositivi reali non rientrava nelle prove. Altre illustrazioni usano i rendering di riferimento dell’interfaccia salvati nel repository del progetto Android per la versione 2026.11.17. Mostrano i comandi senza attestare che le funzionalità siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- Su Android, collega i tuoi dispositivi per usarvi lo stesso account. Nei gruppi compatibili i dispositivi possono entrare nelle chat e ricevere i messaggi precedenti. Vedi [Dispositivi collegati](/docs/using/devices/android).
+- Su Android, collega i tuoi dispositivi per usarvi lo stesso account. Nelle chat compatibili i dispositivi possono entrare e ricevere i messaggi precedenti. Vedi [Dispositivi collegati](/docs/using/devices/android).
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).

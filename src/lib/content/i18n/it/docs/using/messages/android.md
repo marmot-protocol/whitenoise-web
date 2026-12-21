@@ -129,7 +129,7 @@ Se una scheda mostra **Evento non trovato**, **Impossibile verificare questo eve
 
 Tocca e tieni premuto un messaggio, poi tocca una reazione. Per altre, tocca **Apri selettore emoji** e usa **Cerca emoji**. **Configura reazioni** cambia le tue reazioni rapide: tocca un'emoji per sostituirla, oppure usa **Aggiungi una reazione**. Per vedere chi ha reagito, apri **Reazioni**, filtra con **Tutti** e tocca **Tocca per rimuovere** accanto alla tua reazione.
 
-In **Configura reazioni**, scegli una delle reazioni rapide in **Reazione al doppio tocco**. Tocca due volte il testo del messaggio di un’altra persona per inviare la reazione. Scegli **Disattivati** per disattivare la scorciatoia.
+In **Configura reazioni**, scegli una delle reazioni rapide in **Reazione al doppio tocco**. Tocca due volte il testo del messaggio di un’altra persona per inviare la reazione. Scegli **Disattivato** per disattivare la scorciatoia.
 
 ### Modificare un messaggio
 

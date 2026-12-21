@@ -15,7 +15,7 @@ I controlli dei relay di Android e iOS qui sotto richiedono URL wss://. Per i co
 
 <figure><a href="/docs/android/relays.svg"><img src="/docs/android/relays.svg" alt="Schermata dei relay con gli elenchi pubblicati Dove pubblico e Dove ricevo evidenziati, cinque relay del profilo e Aggiungi Relay." loading="lazy" width="1080" height="2160" /></a><figcaption class="type-small">Elenchi di relay mostra se Dove pubblico e Dove ricevo sono pubblicati. Relay del profilo elenca ogni relay usato da questo profilo. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
-Apri **Impostazioni > Profilo > Relay di rete**. **Elenchi di relay** mostra se i tuoi elenchi sono pubblicati, e **Relay del profilo** elenca ogni relay usato da questo profilo. Tocca un relay per aprire **Relè**, che mostra il suo indirizzo e i suoi ruoli sotto **Usa per**.
+Apri **Impostazioni > Profilo > Relay di rete**. **Elenchi di relay** mostra se i tuoi elenchi sono pubblicati, e **Relay del profilo** elenca ogni relay usato da questo profilo. Tocca un relay per aprire **Relay**, che mostra il suo indirizzo e i suoi ruoli sotto **Usa per**.
 
 ### Aggiungere un relay
 

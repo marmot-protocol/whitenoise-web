@@ -44,10 +44,10 @@ Modifica il tuo nome, la tua immagine e gli altri dettagli del profilo. Vedi [Pr
 |---|---|
 | Condividi URL del profilo | Apre la condivisione di Android con un link al tuo profilo. |
 | Condividi immagine del profilo | Condivide una scheda immagine che dice: Sei su White Noise? Scrivimi qui. |
-| **Salva nella galleria** | Salva l’immagine della scheda del profilo. Se il salvataggio fallisce, l’app mostra **Impossibile salvare l'immagine**. |
+| Salva nella galleria | Salva l’immagine della scheda del profilo. Se il salvataggio fallisce, l’app mostra **Impossibile salvare l'immagine**. |
 | Copia chiave pubblica | Copia la tua chiave pubblica. |
 | Codice QR del profilo | Qualcuno può inquadrare questo codice per connettersi con te. |
-| **Scansiona codice QR** | Scansiona il codice di un’altra persona. Sono accettati solo i codici che contengono un profilo White Noise. |
+| Scansiona codice QR | Scansiona il codice di un’altra persona. Sono accettati solo i codici che contengono un profilo White Noise. |
 
 ### Chiavi del profilo
 
@@ -78,8 +78,8 @@ Questa schermata controlla dove il tuo profilo pubblica informazioni e riceve in
 | Controllo | Effetto |
 |---|---|
 | Comportamento del tasto Invio | **Invia messaggio** oppure **Nuova riga**. Con una tastiera fisica, Maiusc+Invio inserisce sempre una nuova riga. |
-| **Messaggi di gruppo larghi** | Nasconde le foto dei mittenti accanto ai messaggi di gruppo in arrivo per allargare i fumetti. I nomi restano dentro i messaggi. |
-| **Comprimi i messaggi lunghi** | Mostra un’anteprima dei messaggi lunghi. |
+| Messaggi di gruppo larghi | Nasconde le foto dei mittenti accanto ai messaggi di gruppo in arrivo per allargare i fumetti. I nomi restano dentro i messaggi. |
+| Comprimi i messaggi lunghi | Mostra un’anteprima dei messaggi lunghi. |
 | Cambio rapido di account | Mostra gli altri tuoi profili accanto al tuo avatar, così puoi passare da uno all'altro con un tocco. |
 
 ### Campo del messaggio
@@ -131,17 +131,17 @@ Le cartelle dividono il tuo elenco di chat in gruppi di chat, ed eliminare una c
 |---|---|
 | Nome cartella, Descrizione | Etichette della cartella. |
 | Includi tutte le chat attive | Include ogni chat attiva. |
-| **Includi sempre le chat** / **Chat incluse** | Le chat che aggiungi qui restano nella cartella anche se non rientrano nelle regole. |
-| **Chat escluse** | Chat che hai rimosso dalla cartella. Deselezionane una per aggiungerla di nuovo. |
-| **Filtri** | Le chat vengono abbinate automaticamente. Vedi sotto. |
+| Includi sempre le chat / Chat incluse | Le chat che aggiungi qui restano nella cartella anche se non rientrano nelle regole. |
+| Chat escluse | Chat che hai rimosso dalla cartella. Deselezionane una per aggiungerla di nuovo. |
+| Filtri | Le chat vengono abbinate automaticamente. Vedi sotto. |
 | Mostra anche se vuota | Mantiene visibile la cartella quando nessuna chat corrisponde. |
 | Ordina chat per | Attività più recente, Nome A–Z o Non lette prima. Gli inviti e le chat fissate compaiono sempre per primi, e le chat fissate mantengono l'ordine che hai impostato. |
 | Anteprima | Mostra quali chat corrispondono prima di salvare. |
 | Elimina cartella | Rimuove la cartella e mantiene le tue chat. |
 
-Se esci con modifiche non salvate, l’app ti propone **Scarta la proposta** o **Continua a modificare**. Se il salvataggio non riesce, le tue modifiche restano sullo schermo così puoi riprovare.
+Se esci con modifiche non salvate, l’app ti propone **Annulla modifiche** o **Continua a modificare**. Se il salvataggio non riesce, le tue modifiche restano sullo schermo così puoi riprovare.
 
-**Filtri** può usare lo stato di lettura, le menzioni non lette, le persone (una, tutte o escluse), la presenza di bozze, i messaggi in uscita in attesa, lo stato silenziato o archiviato, le chat accettate, il tipo di conversazione, il testo contenuto nel titolo e lo stato fissato. Puoi aggiungere anche chiavi pubbliche come npub o in esadecimale. Puoi raggruppare le condizioni con **Tutti i criteri** o **Qualsiasi criterio**, e **Escludi corrispondenze (NON)** esclude le chat che corrispondono a una condizione o a un gruppo di condizioni. Un insieme di regole può avere fino a 4 livelli e 64 condizioni o gruppi. Le opzioni predefinite includono **Tutto letto** e **Menzioni non lette**. Tutti letti significa che tutti i messaggi sono stati letti e non indica se un agente ha finito il suo lavoro.
+**Filtri** può usare lo stato di lettura, le menzioni non lette, le persone (una, tutte o escluse), la presenza di bozze, i messaggi in uscita in attesa, lo stato silenziato o archiviato, le chat accettate, il tipo di conversazione, il testo contenuto nel titolo e lo stato fissato. Puoi aggiungere anche chiavi pubbliche come npub o in esadecimale. Puoi raggruppare le condizioni con **Tutti i criteri** o **Qualsiasi criterio**, e **Escludi corrispondenze (NON)** esclude le chat che corrispondono a una condizione o a un gruppo di condizioni. Un insieme di regole può avere fino a 4 livelli e 64 condizioni o gruppi. Le opzioni predefinite includono **Tutto letto** e **Menzioni non lette**. Tutto letto significa che tutti i messaggi sono stati letti e non indica se un agente ha finito il suo lavoro.
 
 Alcune cartelle usano regole salvate più vecchie. Per queste, le chat che corrispondono a una qualsiasi persona o parola chiave devono anche soddisfare ogni categoria selezionata, e una chat rimossa che corrisponde ancora torna nella cartella. Se un insieme di regole non può essere letto, l'abbinamento automatico viene disattivato finché non sostituisci le regole. **Sostituisci regole** mantiene il nome della cartella e le chat incluse.
 
@@ -153,7 +153,7 @@ Alcune cartelle usano regole salvate più vecchie. Per queste, le chat che corri
 |---|---|---|
 | Tema | Predefinito di sistema, Chiaro, Scuro, AMOLED | Predefinito di sistema segue il tuo dispositivo. AMOLED usa sfondi neri puri con contorni dei fumetti personalizzabili. |
 | Colore azione | Un'unica tonalità per tema | Si applica al profilo attivo e lascia invariati gli sfondi e le superfici neutre. È nascosto in AMOLED, dove i pulsanti di azione sono sempre bianchi. **Ripristina valori predefiniti** annulla la tua modifica. |
-| **Colori dei fumetti** | **I tuoi messaggi**, **Altri messaggi** | Imposta i colori dei fumetti per il tema attivo sul dispositivo. In AMOLED questi colori si applicano ai contorni e l’interno resta nero puro. Ogni profilo può scegliere i propri in **Impostazioni predefinite delle chat** e ogni chat nelle proprie **Impostazioni chat**. Salvare **Predefinito** rimuove i colori scelti qui da tutti i temi. |
+| Colori dei fumetti | **I tuoi messaggi**, **Altri messaggi** | Imposta i colori dei fumetti per il tema attivo sul dispositivo. In AMOLED questi colori si applicano ai contorni e l’interno resta nero puro. Ogni profilo può scegliere i propri in **Impostazioni predefinite delle chat** e ogni chat nelle proprie **Impostazioni chat**. Salvare **Predefinito** rimuove i colori scelti qui da tutti i temi. |
 | Carattere dell'app | Sistema e altri caratteri | Imposta il carattere dell'app. |
 | Dimensione del testo | Piccolo, Predefinito, Grande, Molto grande | Applicata in aggiunta all'impostazione della dimensione del carattere del tuo dispositivo. |
 | Data e ora | Automatico, Data, Ora; 12 ore o 24 ore | **Automatico segue la lingua dell’app e la tua regione.** |
@@ -226,12 +226,12 @@ Le anteprime dei messaggi e le altre opzioni di notifica sono trattate in [Notif
 |---|---|
 | Sicurezza dello schermo | Blocca gli screenshot e le anteprime in Recenti. Disattivala per consentire gli screenshot. |
 | Tastiera in incognito | Chiede alla tua tastiera di non imparare da ciò che scrivi. Alcune tastiere lo ignorano, quindi non si può garantire. |
-| **Cancella quando scollegato** | Quando un altro dei tuoi dispositivi scollega questo, elimina dal dispositivo chat, media e chiavi del profilo appena riceve la notifica di scollegamento. Un dispositivo spento o offline li conserva fino alla prossima connessione. |
+| Cancella quando scollegato | Quando un altro dei tuoi dispositivi scollega questo, elimina dal dispositivo chat, media e chiavi del profilo appena riceve la notifica di scollegamento. Un dispositivo spento o offline li conserva fino alla prossima connessione. |
 | Richiedi l’autenticazione del dispositivo | Ti chiede di autenticarti con il metodo di sblocco del dispositivo quando torni in White Noise. Imposta prima un blocco schermo, usando **Apri le impostazioni di sicurezza di Android**. |
 | Blocco automatico | Imposta per quanto tempo White Noise può restare in background prima di richiedere di nuovo l’autenticazione, da subito a 15 minuti. |
 | Persone bloccate | Elenca le persone che hai bloccato. Da lì puoi sbloccarle. |
 | Messaggi effimeri predefiniti | Si applicano alle nuove chat e ai nuovi gruppi che questo profilo avvia. Le conversazioni esistenti mantengono la loro impostazione, e puoi cambiarla in seguito per ciascuna. |
-| **Diagnostica e miglioramenti** | Condivisione facoltativa dei dati di utilizzo e log tecnici. Vedi [Diagnostica di Android](/docs/settings/android/diagnostics). |
+| Diagnostica e miglioramenti | Condivisione facoltativa dei dati di utilizzo e log tecnici. Vedi [Diagnostica di Android](/docs/settings/android/diagnostics). |
 
 Sicurezza dello schermo, tastiera in incognito, cancellazione allo scollegamento e autenticazione del dispositivo sono impostazioni del dispositivo. Vedi [Privacy](/docs/using/privacy/android).
 
@@ -247,7 +247,7 @@ Sicurezza dello schermo, tastiera in incognito, cancellazione allo scollegamento
 2. Verifica che nessuno possa vedere lo schermo, tocca **Mostra** e annota le parole di recupero. Tienile in un posto sicuro, perché servono per ripristinare il backup. Poi tocca **Le ho salvate**.
 3. Digita le due parole richieste dall’app per confermare.
 
-Il dispositivo che ha attivato i backup ne salva uno circa una volta al giorno mentre è in carica e connesso al Wi-Fi. Per ripristinarlo, entra prima nelle chat dal nuovo dispositivo, poi inserisci tutte le parole di recupero e tocca **Ripristina cronologia**. **Ottieni nuove parole di recupero** fa sì che i nuovi backup usino le nuove parole. Per quelli precedenti servono ancora le vecchie. **Disattiva backup** interrompe i nuovi backup e lascia online quelli già salvati. Se compare **This version of White Noise can't make or restore history backups yet.**, la funzione non è ancora disponibile per il tuo profilo.
+Il dispositivo che ha attivato i backup ne salva uno circa una volta al giorno mentre è in carica e connesso al Wi-Fi. Per ripristinarlo, entra prima nelle chat dal nuovo dispositivo, poi inserisci tutte le parole di recupero e tocca **Ripristina cronologia**. **Ottieni nuove parole di recupero** fa sì che i nuovi backup usino le nuove parole. Per quelli precedenti servono ancora le vecchie. **Disattiva backup** interrompe i nuovi backup e lascia online quelli già salvati. Se compare **Questa versione di White Noise non può ancora creare o ripristinare backup della cronologia.**, la funzione non è ancora disponibile per il tuo profilo.
 
 ### Gestisci spazio di archiviazione
 
@@ -296,20 +296,20 @@ Usa **Agenti IA** per collegare un assistente che gira su un computer o server c
 
 | Riga | Effetto |
 |---|---|
-| **Scopri White Noise** | Una breve introduzione all’app per argomento, dalla ricerca di persone e gruppi fino a privacy e agenti IA. La chat di prova non invia nulla. |
+| Scopri White Noise | Una breve introduzione all’app per argomento, dalla ricerca di persone e gruppi fino a privacy e agenti IA. La chat di prova non invia nulla. |
 | Aiuto > Segnala un bug | Apre una schermata di revisione. Non viene allegato nulla, e le issue di GitHub sono pubbliche, quindi controlla ciò che aggiungi. Tocca **Apri GitHub** per aprire il modulo della issue nel browser. Vedi [Segnala un problema](/docs/troubleshooting/report-problem#android-bug-report-screen). |
 | Aiuto > Informazioni e licenze | Mostra la versione, la build e la versione di MarmotKit, le licenze open source e l'informativa sulla privacy. |
-| **Parla con il team di White Noise** | Apre **Assistenza White Noise**, dove **Avvia chat** avvia una chat con l’assistenza dal profilo attivo o apre quella esistente. La riga compare solo quando un profilo è attivo e quel profilo deve prima avere un relay di ricezione pubblicato. Se manca, tocca **Apri relay**. |
+| Parla con il team di White Noise | Apre **Assistenza White Noise**, dove **Avvia chat** avvia una chat con l’assistenza dal profilo attivo o apre quella esistente. La riga compare solo quando un profilo è attivo e quel profilo deve prima avere un relay di ricezione pubblicato. Se manca, tocca **Apri relay**. |
 | Dona | Apre la pagina delle donazioni nel browser. Donare è facoltativo, e l'app non invia alcun dato a quella pagina. |
-| **Strumenti per sviluppatori** | Vedi sotto. |
+| Strumenti per sviluppatori | Vedi sotto. |
 
 ## Strumenti per sviluppatori
 
 Gli **Strumenti per sviluppatori** servono solo per lo sviluppo e i test, perché possono esporre informazioni tecniche e cambiare il comportamento dell'app. Apri **Impostazioni > Aiuto e supporto > Strumenti per sviluppatori**. Per mostrare la riga **Sviluppatore** in **Informazioni e licenze**, tocca **Versione** sette volte. L'app conferma che gli strumenti sono sbloccati.
 
-- **Modalità sviluppatore** è un interruttore. Quando è attivo, aggiunge **Gruppi in quarantena**, **Debug dello streaming**, **Diagnostica** e **Review environment**.
+- **Modalità sviluppatore** è un interruttore. Quando è attivo, aggiunge **Gruppi in quarantena**, **Streaming debug**, **Diagnostica** e **Review environment**.
 - **Gestione pacchetti chiavi** è sempre mostrata. Elenca le tue chiavi di invito pubblicate. Vedi [Identità e chiavi](/docs/settings/identity).
 - **Gruppi in quarantena** elenca i gruppi che non è stato possibile caricare in modo sicuro. **Riprova recupero** mantiene la tua cronologia e lascia invariata la tua appartenenza al gruppo.
-- **Debug dello streaming** mostra gli eventi dello stream dell'agente e della segnalazione MLS all'interno delle conversazioni.
+- **Streaming debug** mostra gli eventi dello stream dell'agente e della segnalazione MLS all'interno delle conversazioni.
 - **Diagnostica** mostra lo stato dei relay e i dettagli interni di MLS. Vedi [Diagnostica di Android](/docs/settings/android/diagnostics).
 - **Review environment** crea una conversazione di prova con un secondo profilo. L’operazione aggiunge il profilo e pubblica sui relay eventi reali di profilo, pacchetto di chiavi, gruppo e messaggi. **Clear saved demo setup** rimuove solo la configurazione salvata e lascia il profilo, la conversazione e gli eventi pubblicati.

@@ -34,7 +34,7 @@ La ricerca sul web invia la tua query e il tuo indirizzo IP a DuckDuckGo e agli 
 
 1. Nei dettagli del gruppo, tocca **Modifica nome e descrizione del gruppo**.
 2. In **Modifica gruppo**, cambia il **Nome del Gruppo** o la **Descrizione (facoltativa)**.
-3. Tocca **Aggiungi foto** o **Cambia foto**, poi scegli un'immagine da Foto o File. Puoi anche toccare **Cerca immagine sul web**, che invia la tua ricerca e il tuo indirizzo IP a DuckDuckGo e agli host delle immagini, oppure toccare **Crea con emoji** e scegliere una o due emoji. **Rimuovi foto** elimina l'immagine attuale.
+3. Tocca **Aggiungi foto** o **Cambia foto**, poi scegli un'immagine da Foto o File. Puoi anche toccare **Cerca immagine sul web**, che invia la tua ricerca e il tuo indirizzo IP a DuckDuckGo e agli host delle immagini, oppure toccare **Crea da emoji** e scegliere una o due emoji. **Rimuovi foto** elimina l'immagine attuale.
 4. Tocca **Salva gruppo**.
 
 Se il caricamento di un'immagine non riesce, prova con un PNG o un JPEG.

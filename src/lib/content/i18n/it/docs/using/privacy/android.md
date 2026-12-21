@@ -45,7 +45,7 @@ In **Privacy dei messaggi**, **Messaggi effimeri predefiniti** imposta per quant
 
 ## Diagnostica
 
-La condivisione resta disattivata finché non la scegli. Apri **Privacy e sicurezza** e, sotto **Diagnostica**, tocca **Diagnostica e miglioramenti**. La riga mostra Attivato, Utilizzo, Log o Disattivato. Entrambi gli interruttori valgono per tutti i profili sul dispositivo.
+La condivisione resta disattivata finché non la scegli. Apri **Privacy e sicurezza** e, sotto **Diagnostica**, tocca **Diagnostica e miglioramenti**. La riga mostra Attivo, Utilizzo, Registri o Condivisione disattivata. Entrambi gli interruttori valgono per tutti i profili sul dispositivo.
 
 - **Condividi utilizzo e telemetria** condivide l'uso delle funzioni e le prestazioni dell'app, con un ID di sessione temporaneo e un ID di installazione che puoi reimpostare. Non include mai ID di account o di gruppo.
 - **Condividi i log diagnostici dei gruppi** invia i log tecnici dei gruppi al servizio di raccolta dei log di audit di White Noise, gestito dalla Internet Privacy Foundation. Attivarlo può anche caricare log già memorizzati su questo dispositivo. I log possono includere ID di gruppi e messaggi, indirizzi dei relay, timestamp, riferimenti pseudonimi agli account, un ID di installazione, il modello del dispositivo e la versione dell'app. Non includono mai il contenuto dei messaggi né le chiavi private.

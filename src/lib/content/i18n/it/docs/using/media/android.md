@@ -70,6 +70,7 @@ I messaggi vocali inviano audio, mentre **Detta testo** invia invece testo (vedi
 **Scarta** elimina la registrazione, quindi White Noise chiede prima **Eliminare il messaggio vocale?**. Per inviare una registrazione appena rilasci il pulsante, vedi [Messaggi vocali](/docs/settings/android#voice-notes).
 
 La registrazione continua anche se lasci la chat, e i relativi comandi restano sullo schermo. L’elenco delle chat indica le chat con una registrazione in corso o un messaggio vocale non inviato. Puoi registrare un solo messaggio alla volta.
+
 Quando un'altra app sta usando il microfono, chiudila lì e riprova. Un'interruzione che ferma la registrazione lascia comunque l'audio acquisito da rivedere prima dell'invio. **Registrazione non disponibile** significa che la registrazione non ha potuto essere ripristinata, quindi tocca **Registra di nuovo**.
 
 ### Trascrivere un messaggio vocale ricevuto
@@ -87,7 +88,7 @@ La trascrizione compare sotto il messaggio vocale con l’etichetta **Trascrizio
 - I file PDF e HTML si aprono nel lettore di White Noise. Tocca **Condividi**, oppure apri **Altre opzioni** per **Salva** e **Apri in un’altra app**. Pizzica o tocca due volte una pagina PDF per ingrandirla. L'HTML si apre su **Anteprima**, senza immagini, stili o contenuti incorporati, e **Sorgente** mostra il codice del file. Un link nel file chiede conferma prima di aprirsi. Se un file non può essere visualizzato in anteprima, tocca **Riprova** o **Apri in un’altra app**.
 - **Troppo grande per l'anteprima**: salva o condividi il file per vederlo in un'altra app.
 - Le foto e i video salvati vanno nella galleria. I documenti salvati vanno in **Download/White Noise**, a meno che tu non cambi **Salva i documenti in** in **Impostazioni > Dati e archiviazione > Gestisci spazio di archiviazione**, scegliendo tra **Download**, **Scegli cartella…** e **Chiedi ogni volta**.
-- File APK: installali solo da una fonte di cui ti fidi. Un’app installata può accedere al dispositivo e ai tuoi dati, quindi quando tocchi un APK compare **Installare un’app da questa chat?**. Tocca **Continua** per continuare. Se vedi **This build can't install APK attachments.**, salva il file e aprilo con un programma di installazione fidato.
+- File APK: installali solo da una fonte di cui ti fidi. Un’app installata può accedere al dispositivo e ai tuoi dati, quindi quando tocchi un APK compare **Installare un’app da questa chat?**. Tocca **Continua** per continuare. Se vedi **Questa versione non può installare allegati APK.**, salva il file e aprilo con un programma di installazione fidato.
 
 ## Sfogliare i contenuti condivisi
 

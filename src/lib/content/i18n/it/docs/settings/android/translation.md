@@ -23,17 +23,17 @@ Per tradurre il tuo testo, aggiungi la scorciatoia **Traduci** al campo del mess
 ### Risoluzione dei problemi
 
 - **Installa Offline Translator per tradurre su questo dispositivo:** installalo dal link qui sopra.
-- **This engine is unverified or unsupported. No text was sent**: installa Offline Translator dal suo sviluppatore originale seguendo i passaggi sopra.
-- **This Offline Translator version isn’t supported. Update it, then retry**: aggiorna Offline Translator alla versione 0.8.3 o successiva.
-- **Couldn’t reach Offline Translator. Open it once, then retry**: apri Offline Translator, poi torna indietro e riprova.
-- **Offline Translator stopped or took too long. Retry**: riprova. I messaggi lunghi richiedono più tempo per essere tradotti.
+- **Questo motore non è verificato o supportato. Nessun testo è stato inviato:** installa Offline Translator dal suo sviluppatore originale seguendo i passaggi sopra.
+- **Questa versione di Offline Translator non è supportata. Aggiornala e riprova:** aggiorna Offline Translator alla versione 0.8.3 o successiva.
+- **Impossibile raggiungere Offline Translator. Aprilo una volta e riprova:** apri Offline Translator, poi torna indietro e riprova.
+- **Offline Translator si è fermato o ha impiegato troppo tempo. Riprova:** riprova. I messaggi lunghi richiedono più tempo per essere tradotti.
 - **Scegli una lingua di origine e riprova:** l'app non è riuscita a rilevare la lingua. Sceglila nel motore, poi riprova.
 - **Installa il pacchetto della lingua di origine nel motore:** apri Offline Translator, installa il pacchetto per quella lingua, poi riprova.
-- **This language needs a newer Offline Translator**: aggiorna Offline Translator e poi riprova.
+- **Questa lingua richiede una versione più recente di Offline Translator:** aggiorna Offline Translator e poi riprova.
 - **Traduzione non riuscita. Controlla i pacchetti linguistici e riprova:** apri Offline Translator e controlla che i pacchetti che ti servono siano installati.
 - **Traduzione non disponibile. Tocca Traduci per riprovare:** tocca di nuovo **Traduci**.
 - **Nessuna app è riuscita ad aprire Offline Translator o la sua pagina di download:** installa un browser web, poi riprova.
-- **The saved target language is not available in Offline Translator**: scegli un’altra **Lingua di destinazione**.
+- **La lingua di destinazione salvata non è disponibile in Offline Translator:** scegli un’altra **Lingua di destinazione**.
 
 ## Impostazioni globali
 
@@ -43,9 +43,9 @@ Apri **Impostazioni > Voce e lingua > Traduci**. La schermata ripete l’avviso 
 
 | Controllo | Effetto |
 |---|---|
-| **Traduci automaticamente i messaggi** | Attiva o disattiva la traduzione automatica per tutte le chat che non hanno un valore proprio. All’inizio è disattivata. |
-| **Lingua di destinazione** | La lingua in cui vengono tradotti i messaggi. All’inizio coincide con la lingua del dispositivo se Offline Translator la supporta, altrimenti è l’inglese. La scelta di una lingua dall’elenco non installa il relativo pacchetto. Aggiungilo in Offline Translator. |
-| **Apri Offline Translator** | Apre Offline Translator, dove puoi installare e gestire i pacchetti di lingua. Se non è installato, questo comando mostra **Installa Offline Translator**. |
+| Traduci automaticamente i messaggi | Attiva o disattiva la traduzione automatica per tutte le chat che non hanno un valore proprio. All’inizio è disattivata. |
+| Lingua di destinazione | La lingua in cui vengono tradotti i messaggi. All’inizio coincide con la lingua del dispositivo se Offline Translator la supporta, altrimenti è l’inglese. La scelta di una lingua dall’elenco non installa il relativo pacchetto. Aggiungilo in Offline Translator. |
+| Apri Offline Translator | Apre Offline Translator, dove puoi installare e gestire i pacchetti di lingua. Se non è installato, questo comando mostra **Installa Offline Translator**. |
 
 L'opzione **Traduci** su un singolo messaggio resta disponibile con qualsiasi impostazione. La traduzione automatica viene eseguita solo dove l'impostazione effettiva della chat è attiva.
 
