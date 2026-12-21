@@ -233,35 +233,35 @@
     },
     "settings/macos": {
         "title": "macOS 设置",
-        "description": "在 Mac 上找到 White Noise 的各项设置，了解它们的作用。"
+        "description": "查找 Mac 上 White Noise 的各项设置，了解各设置会影响哪些功能。"
     },
     "settings/macos/diagnostics": {
         "title": "macOS 诊断和本地日志",
-        "description": "选择 White Noise 在 macOS 上分享的诊断数据，并上传、清除或导出 Mac 上的日志。"
+        "description": "选择 macOS 版 White Noise 分享的诊断数据，上传、清除或导出 Mac 上的日志。"
     },
     "get-started/install/macos": {
         "title": "安装并设置 White Noise",
-        "description": "在搭载 Apple 芯片的 Mac 上安装 White Noise，再创建个人资料或登录。"
+        "description": "在搭载 Apple 芯片的 Mac 上获取 White Noise，然后创建个人资料或登录。"
     },
     "get-started/first-message/macos": {
         "title": "发送消息",
-        "description": "在 Mac 上的 White Noise 中找到联系人、发起聊天并回应邀请。"
+        "description": "在 Mac 上的 White Noise 中查找联系人、开始聊天和回应邀请。"
     },
     "using/profiles/macos": {
         "title": "你的个人资料",
-        "description": "在 Mac 上编辑和分享个人资料、切换个人资料、退出登录或删除个人资料。"
+        "description": "在 Mac 上编辑和分享个人资料、在多个个人资料之间切换、退出登录和删除个人资料。"
     },
     "using/contacts/macos": {
         "title": "联系人",
-        "description": "在 Mac 上查看关注的人、保存昵称、将人加入群聊，或屏蔽和举报某人。"
+        "description": "在 Mac 上查看你关注的人、保存昵称、将联系人添加到群组，以及屏蔽或举报某人。"
     },
     "using/groups/macos": {
         "title": "群组",
-        "description": "在 Mac 上创建群聊，管理成员和管理员，退出或关闭群聊，以及处理举报。"
+        "description": "在 Mac 上创建群组、管理成员和管理员、退出或解散群组，以及处理举报。"
     },
     "using/messages/macos": {
         "title": "消息",
-        "description": "在 Mac 上回复消息和添加表情回应，也可以编辑、转发、翻译、搜索、删除和举报消息。"
+        "description": "在 Mac 上回复、回应、编辑、转发、翻译、搜索、删除或举报消息。"
     },
     "using/media/macos": {
         "title": "媒体和下载",
@@ -269,14 +269,14 @@
     },
     "using/notifications/macos": {
         "title": "通知",
-        "description": "在 Mac 上允许通知、按个人资料启用通知，并选择通知显示的内容。"
+        "description": "在 Mac 上允许通知、按个人资料开启通知，以及设置通知显示的内容。"
     },
     "using/recovery/macos": {
         "title": "备份并恢复你的账号",
-        "description": "备份私钥、使用私钥登录，并将 Mac 关联到其他设备。"
+        "description": "备份私钥、使用私钥登录，并将 Mac 关联到你的其他设备。"
     },
     "using/privacy/macos": {
         "title": "隐私和安全设置",
-        "description": "在 Mac 上管理远程内容、屏蔽名单和诊断数据，以及清除应用数据。"
+        "description": "在 Mac 上管理远程内容、屏蔽用户、诊断和抹掉应用数据的设置。"
     }
 }
