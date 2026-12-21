@@ -9,7 +9,7 @@ Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compat
 1. Avaa Chats-näkymässä **New chat** ja valitse sitten **New group**.
 2. Anna ryhmän nimi kenttään **Group name**.
 3. Voit lisätä ryhmän kuvan valitsemalla **Choose image** tai **Create from emoji**. **Remove** poistaa määrityksen aikana valitsemasi kuvan.
-4. Etsi kohdassa **Members** kontakteja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
+4. Etsi kohdassa **Members** yhteystietoja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
 5. Voit lisätä kuvauksen kenttään **Description** ja valita ajastimen kohdassa **Disappearing messages**.
 6. Valitse **Create group**.
 
@@ -29,7 +29,7 @@ Jäsenet näkevät ryhmän nimen, kuvauksen, kuvan ja katoavien viestien ajastim
 
 ## Muokkaa ryhmän tietoja
 
-Avaa ylläpitäjänä Ryhmän asetukset:
+Avaa ylläpitäjänä ryhmän asetukset (Group settings):
 
 - Kirjoita uusi nimi kenttään **Group name** ja valitse **Rename**.
 - Valitse kuvauksen vierestä **Edit**, muuta kuvausta ja valitse **Save**. **Cancel** säilyttää nykyisen kuvauksen.
@@ -49,7 +49,7 @@ Avaa nykyisen jäsenen **...**-valikko. Ylläpitäjä voi valita **Promote**, **
 
 > Jäsenen poistaminen katkaisee hänen pääsynsä uusiin ryhmäviesteihin. Se ei voi pyyhkiä viestejä, tiedostoja, vientejä tai kuvakaappauksia, jotka hän on jo säilyttänyt.
 
-Oman ylläpitäjärivisi **Step down** poistaa ylläpito-oikeutesi ja jättää sinut ryhmään. Toinen ylläpitäjä voi palauttaa oikeudet.
+Oman ylläpitäjärivisi **Step down** poistaa ylläpito-oikeutesi ja jättää sinut ryhmään. Oikeudet voi palauttaa vain toinen ylläpitäjä.
 
 Jäsenet voivat käyttää **Nickname**-toimintoa toisen henkilön rivillä ilman ylläpito-oikeuksia. Kirjoita lempinimi ja paina Enter. Toiminto muuttaa paikallisen nimityksen. Henkilön julkinen nimi ja ryhmäjäsenyys säilyvät.
 
@@ -57,9 +57,9 @@ Jäsenet voivat käyttää **Nickname**-toimintoa toisen henkilön rivillä ilma
 
 > Ajastimen muuttaminen vaikuttaa keskustelussa jo oleviin viesteihin sekä uusiin viesteihin. Se koskee kaikkia. Ajastin ei voi poistaa kopioita, jotka joku on tallentanut, vienyt, välittänyt eteenpäin tai kaapannut näytöltä.
 
-Avaa ylläpitäjänä ryhmän asetukset ja valitse kohdassa **Disappearing messages** **Off**, **1h**, **1d**, **1w** tai **4w**. Tarkista kehote ja ota muutos käyttöön valitsemalla **Change timer**. Muut jäsenet näkevät nykyisen ajastimen ilman muutostoimintoja.
+Avaa ylläpitäjänä ryhmän asetukset ja valitse kohdassa **Disappearing messages** **Off**, **1h**, **1d**, **1w** tai **4w**. Tarkista kehote ja ota muutos käyttöön valitsemalla **Change timer**. Muut kuin ylläpitäjät näkevät nykyisen ajastimen ilman muutostoimintoja.
 
-## Mykistäminen, arkistointi tai poistuminen
+## Mykistä, arkistoi tai poistu
 
 Mykistä keskustelu napsauttamalla sen riviä keskusteluluettelossa hiiren kakkospainikkeella ja valitsemalla **Mute**. **Unmute** palauttaa ilmoitukset. Asetus on erillään yleisistä [ilmoitusasetuksista](/docs/using/notifications/linux).
 

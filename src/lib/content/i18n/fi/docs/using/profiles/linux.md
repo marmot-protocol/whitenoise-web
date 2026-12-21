@@ -52,9 +52,9 @@ Ohje tilin luomiseen ja kirjautumiseen on oppaassa [Asenna White Noise ja ota se
 
 <a id="sign-out-or-remove-an-account"></a>
 
-## Uloskirjautuminen tai tilin tyhjentäminen
+## Kirjaudu ulos tai tyhjennä tili
 
-> **Ennen uloskirjautumista.** **Sign out** poistaa tilin yksityiset kontaktimuistiinpanot ja -kuvat tältä laitteelta.
+> **Ennen uloskirjautumista.** **Sign out** poistaa tilin yhteystietojen yksityiset muistiinpanot ja kuvat tältä laitteelta.
 
 Profiilisivun **Sign out** näyttää kysymyksen **Sign out of this account?**. Paikallinen tili säilyttää avaimensa ja keskustelunsa tämän laitteen holvissa, joten voit kirjautua takaisin ilman salaista avaintasi. Etäallekirjoittajaa käyttävän tilin keskustelut säilyvät, ja kirjautuessasi takaisin yhdistät allekirjoittajan uudelleen.
 

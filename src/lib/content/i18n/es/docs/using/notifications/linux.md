@@ -38,7 +38,7 @@ Un mensaje entrante puede generar un aviso cuando miras otro chat o cuando la ap
 
 Las conversaciones silenciadas, tus propios mensajes y los de las personas bloqueadas no generan avisos. Las ediciones, reacciones, eliminaciones y mensajes del sistema tampoco generan avisos de mensajes nuevos. Las cuentas conectadas pueden recibir mensajes en segundo plano mientras consultas otra cuenta.
 
-Para recibir avisos, White Noise debe seguir en ejecución y la cuenta debe estar conectada. **Lock now** cierra las conexiones de mensajería hasta que vuelvas a introducir la contraseña de la bóveda. Si cierras la aplicación, no recibirás avisos mediante un servicio push.
+Para recibir avisos, White Noise debe seguir en ejecución y la cuenta debe estar conectada. **Lock now** cierra las conexiones de mensajería hasta que vuelvas a introducir la contraseña de la bóveda. No hay ningún servicio push que te avise mientras la aplicación está cerrada.
 
 ## Si faltan alertas o sonidos
 

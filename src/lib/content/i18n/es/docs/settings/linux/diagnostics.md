@@ -18,21 +18,21 @@ Cuando está activado, comparte tiempos de rendimiento agregados y diagnósticos
 
 El colector también recibe tu dirección IP. Estos diagnósticos excluyen el contenido de los mensajes y los identificadores de cuentas o grupos. Esta versión no tiene configurada la exportación de eventos de uso. El nombre del control no significa que se recopile todo tipo de datos de uso.
 
-El colector de métricas predeterminado es `https://otlp.ipf.dev/v1/metrics`. Puedes cambiar el destino en el archivo de configuración `observability.toml`. Según la aplicación, la política de conservación de los datos de escritorio no se ha verificado. Los plazos de las guías para móviles no se aplican aquí.
+El colector de métricas predeterminado es `https://otlp.ipf.dev/v1/metrics`. Puedes cambiar el destino en el archivo de configuración `observability.toml`. Según la aplicación, la política de conservación de los datos de escritorio no se ha verificado. Los plazos de conservación de las guías para móviles no garantizan nada sobre la aplicación de escritorio.
 
 Desactiva el interruptor para detener los futuros envíos de diagnósticos. Los datos ya enviados no se pueden recuperar. Si falla el cambio del ajuste, la app muestra **Couldn't change diagnostics sharing. Please try again.** Un cambio fallido no confirma que el uso compartido esté activado.
 
 ## Registrar e inspeccionar los registros de auditoría
 
-Abre **Settings > Advanced** y busca **Audit logs**. Actívalo solo si necesitas registrar actividad de diagnóstico de los grupos. La página indica que los identificadores se someten a una función hash. Revisa los registros antes de publicarlos, aunque los identificadores aparezcan como hashes.
+Abre **Settings > Advanced** y busca **Audit logs**. Actívalo solo si necesitas registrar actividad de diagnóstico de los grupos. La página indica que los identificadores se someten a una función hash. El hash por sí solo no hace que un registro sea seguro para publicarlo.
 
 Elige **Refresh** para recargar **Audit log files**. Cada fila muestra un nombre de archivo, un tamaño y, cuando está disponible, la hora de modificación. Una lista vacía dice **No audit log files.**
 
-La página ofrece un interruptor de registro y la eliminación de archivos, no los controles **Export Latest Audit Log** ni **Share group diagnostic logs** de los móviles. Desactivar el uso compartido de métricas no desactiva este registrador.
+La página ofrece un interruptor de registro y la eliminación de archivos, no los controles **Exportar los registros de auditoría recientes** ni **Compartir registros de diagnóstico de grupos** de las aplicaciones móviles. Desactivar el uso compartido de métricas no desactiva este registrador.
 
-El cliente también tiene configurado un colector de registros de auditoría en `https://otlp.whitenoise.chat/v1/logs`, salvo que cambies el destino. Las pantallas de la aplicación no indican cuándo sube archivos el servicio ni cuánto tiempo los guarda. La lista de registros locales no garantiza que los archivos se queden en el equipo. Las exclusiones de identificadores descritas para las métricas no se aplican a los registros de auditoría.
+El cliente también tiene configurado un colector de registros de auditoría en `https://otlp.whitenoise.chat/v1/logs`, salvo que cambies el destino. Las pantallas de la aplicación no indican cuándo sube archivos el servicio ni cuánto tiempo los guarda. La lista de registros locales no garantiza que los archivos se queden en el equipo. Tampoco des por hecho que las exclusiones de identificadores de las métricas se aplican a los registros de auditoría.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configuración de Audit logs en una versión anterior, con la grabación desactivada, Refresh y una lista de archivos vacía." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">El registro de auditoría se activa por separado de los diagnósticos compartidos. Esta cuenta aislada no tiene archivos de auditoría. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configuración de Audit logs en una versión anterior, con el registro desactivado, Refresh y una lista de archivos vacía." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">El registro de auditoría se activa por separado de los diagnósticos compartidos. Esta cuenta aislada no tiene archivos de auditoría. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Eliminar un registro
 

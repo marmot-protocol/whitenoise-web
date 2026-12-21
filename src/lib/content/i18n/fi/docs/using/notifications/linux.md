@@ -30,7 +30,7 @@ Windowsissa ilmoitus tulee tilapäiseltä White Noise -kuvakkeelta ilmoitusaluee
 
 Mykistys muuttaa paikallista asetustasi, ei ryhmän jäsenyyttä eikä muiden asetuksia. Se on eri asia kuin työpöytäilmoitusten poistaminen käytöstä koko sovelluksessa.
 
-Keskustelun otsikon kello avaa keskustelun **Mentions**-saapuneet-kansion. Mykistys ja sen poisto ovat keskusteluluettelon valikossa toimintoina Mute ja Unmute.
+Keskustelun otsikon kellokuvake avaa keskustelun **Mentions**-näkymän. Se ei ole mykistyskytkin: mykistä ja poista mykistys keskusteluluettelon valikon toiminnoilla Mute ja Unmute.
 
 ## Ymmärrä, milloin ilmoitus lähetetään
 

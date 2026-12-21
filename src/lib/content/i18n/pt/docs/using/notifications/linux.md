@@ -6,7 +6,7 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 
 ## Escolher o que aparece na sua área de trabalho
 
-> As notificações da área de trabalho são mostradas fora da conversa criptografada. A central de notificações ou a tela de bloqueio do seu desktop pode expô-las. Desativar as prévias das mensagens oculta o texto da mensagem, não o título da notificação.
+> As notificações da área de trabalho são mostradas fora da conversa criptografada. A central de notificações ou a tela de bloqueio do seu computador pode expô-las. Desativar as prévias das mensagens oculta o texto da mensagem, não o título da notificação.
 
 1. Abra **Settings > Notifications** (Configurações > Notificações).
 2. Em **Desktop alerts**, use **Desktop notifications** para ativar ou desativar os alertas de mensagens.
@@ -24,7 +24,7 @@ No Windows, o alerta aparece como uma notificação de um ícone temporário do 
 
 ## Silenciar uma conversa
 
-1. Clique com o botão direito na linha da conversa na lista de chats.
+1. Clique com o botão direito na linha da conversa na lista de conversas.
 2. Escolha **Mute** (Silenciar).
 3. Para restaurar os alertas depois, clique com o botão direito na linha e escolha **Unmute** (Reativar som).
 

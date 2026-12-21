@@ -16,7 +16,7 @@ Guarde a senha do cofre em segurança. Se esquecê-la, para voltar a usar o apli
 
 ## Entender o que fica armazenado localmente
 
-O cofre protege os segredos da conta e uma chave usada por armazenamentos locais criptografados, como a fila de envios e o cache de mídia. A criptografia cobre esses armazenamentos. O White Noise guarda as configurações, incluindo rascunhos, apelidos privados e o estado de bloqueio, em um arquivo separado. Os identificadores de mensagens ocultas também ficam separados. A senha do cofre não protege esses arquivos.
+O cofre protege os segredos da conta e uma chave usada por armazenamentos locais criptografados, como a fila de envios e o cache de mídia. A criptografia cobre esses armazenamentos, não a pasta inteira. O White Noise guarda as configurações, incluindo rascunhos, apelidos privados e o estado de bloqueio, em um arquivo separado. Os identificadores de mensagens ocultas também ficam separados. A senha do cofre não protege esses arquivos.
 
 Os arquivos que você salva ou exporta ficam fora dessa proteção também. Proteja a conta e o armazenamento do computador e confira os backups antes de compartilhá-los. **Settings > Privacy & storage > Data folder** mostra a pasta de dados do aplicativo. No Linux, alguns arquivos de configuração podem estar em outro local.
 
@@ -61,6 +61,6 @@ A opção de bloquear e denunciar dos aplicativos móveis não está disponível
 
 Em **Settings > Connection > SOCKS5 proxy**, use **Use a SOCKS5 proxy**. Salve as alterações e reinicie o aplicativo para aplicá-las. Os nomes dos relays são resolvidos pelo proxy, enquanto a verificação de servidores de mídia ainda utiliza o DNS local. Navegadores externos, outros aplicativos e as verificações de atualização no Windows não passam pelo proxy. A opção vale apenas para as conexões do White Noise.
 
-**Share usage and diagnostics** e **Audit logs** são opções separadas e vêm desativadas. As métricas podem incluir um identificador da instalação, detalhes sobre o aplicativo e o dispositivo e rótulos dos relays. O serviço de coleta recebe seu endereço IP. Os logs de auditoria incluem atividade de diagnóstico e hashes de identificadores. A retenção no servidor e a forma como os logs são enviados ao serviço de coleta não foram verificadas. Consulte [Diagnóstico e logs locais](/docs/settings/linux/diagnostics) antes de ativar as opções.
+**Share usage and diagnostics** e **Audit logs** são opções separadas e vêm desativadas. As métricas podem incluir um identificador da instalação, detalhes sobre o aplicativo e o dispositivo e rótulos dos relays. O serviço de coleta recebe seu endereço IP. Os logs de auditoria incluem atividade de diagnóstico e hashes de identificadores. A retenção no servidor e a forma como os logs são enviados ao serviço de coleta não foram verificadas. Consulte [Diagnóstico e logs locais](/docs/settings/linux/diagnostics) antes de ativar as opções ou compartilhar logs.
 
 Seu perfil Nostr e sua foto de perfil são públicos. Use um nome e uma foto que você se sinta à vontade para publicar; os anexos dos chats criptografados seguem um caminho diferente. Veja [Seu perfil](/docs/using/profiles/linux) e a [política de privacidade](/privacy).

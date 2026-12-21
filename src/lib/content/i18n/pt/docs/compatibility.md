@@ -29,11 +29,11 @@ As capturas de tela do Android em outros idiomas foram feitas com a compilação
 
 ### Linux e Windows
 
-O aplicativo para computador funciona no Windows 10 ou mais recente e no Linux. As [versões no GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) incluem um instalador e um ZIP portátil para Windows x86-64, um AppImage e um Flatpak para x86-64 e arquivos compactados portáteis para x86-64 e ARM64. Os arquivos compactados portáteis exigem glibc 2.39 ou mais recente. Veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
+O aplicativo para computador funciona no Windows 10 ou mais recente e no Linux. As [versões no GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) incluem um instalador e um ZIP portátil para Windows x86-64, um AppImage e um Flatpak para x86-64 e tarballs portáteis para x86-64 e ARM64. Os tarballs portáteis exigem glibc 2.39 ou mais recente. Veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
 
 - Versão estável mais recente: `v2026.11.27-build.2`, publicada em 27 de novembro de 2026.
 - Código-fonte revisado: o commit da versão, `084ac37092f613167f255546fb26e331540aeb98`.
-- Origem das capturas: a versão anterior `v2026.10.6-build.1`, compilação `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Foi verificado o hash do arquivo compactado portátil para x86-64. A navegação no aplicativo foi testada com o driver de vídeo simulado do SDL, contas fictícias e conexão de rede desligada. As legendas indicam onde a versão atual tem outra aparência.
+- Origem das capturas: a versão anterior `v2026.10.6-build.1`, compilação `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Foi verificado o hash do tarball portátil para x86-64. A navegação no aplicativo foi testada com o driver de vídeo simulado do SDL, contas fictícias e conexão de rede desligada. As legendas indicam onde a versão atual tem outra aparência.
 - Verificações no Windows: a lista de arquivos da versão, o arquivo `SHA256SUMS.txt`, o cabeçalho do instalador, que não tem assinatura de código, e a lista de arquivos do ZIP portátil. O local de instalação, a pasta de dados, as atualizações e o funcionamento da desinstalação foram conferidos no código do aplicativo e no atualizador Velopack 1.2.158.
 - Verificações pendentes: execução dos dois pacotes para Windows, instalação do AppImage e do Flatpak, assinadores remotos, dispositivos vinculados, recuperação completa, integração com as notificações do sistema e entrega de mensagens entre clientes diferentes.
 

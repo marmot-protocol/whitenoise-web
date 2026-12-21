@@ -25,13 +25,13 @@ O backup das configurações `.wnbk` inclui:
 - IDs de mensagens ocultas.
 - Emojis personalizados e temas do usuário.
 
-Ele não restaura as chaves secretas das contas, o estado MLS, o histórico de mensagens, a fila de envios sem conexão, as notas e fotos privadas dos contatos ou os arquivos de mídia, figurinhas e GIFs associados ao cofre. Evite apagar a instalação original se você salvou apenas um arquivo `.wnbk`.
+Ele não restaura as chaves secretas das contas, o estado MLS, o histórico de mensagens, a fila de envios sem conexão, as notas e fotos privadas dos contatos ou os arquivos de mídia, figurinhas e GIFs associados ao cofre. Não apague a instalação original se você salvou apenas um arquivo `.wnbk`.
 
 ### Senha do cofre
 
 A senha do cofre desbloqueia o cofre criptografado deste dispositivo. Ela não oferece recuperação sem o cofre e os dados relacionados do app.
 
-Uma chave pode recuperar sua identidade sem recuperar as conversas. Mantenha o dispositivo antigo e os dados do aplicativo até confirmar o que foi recuperado. Estes guias não descrevem uma migração completa dos dados ou uma recuperação de conversas entre plataformas que tenha sido verificada. Se perder o estado local de um grupo, peça um novo convite a um administrador. O histórico antigo não voltará.
+Uma chave pode recuperar sua identidade sem recuperar as conversas. Mantenha o dispositivo antigo e os dados do aplicativo até confirmar o que foi recuperado. Estes guias não descrevem uma migração completa dos dados ou uma recuperação de conversas entre plataformas que tenha sido verificada. Se perder o estado local de um grupo, peça um novo convite a um administrador. Não conte com a volta do histórico antigo.
 
 ## Antes de desinstalar ou reinstalar no Windows
 
@@ -68,7 +68,7 @@ Para entrar com um nsec recuperado, siga [Instalar e configurar o White Noise](/
 
 O White Noise não consegue mostrar ou exportar a chave secreta da identidade de um assinador remoto. Faça o backup no próprio assinador e guarde as instruções de recuperação dele. Quando precisar, reconecte com **Connect with a bunker link** ou **Pair with a remote signer**. O backup das configurações não inclui o assinador. Reconectar o assinador não recupera o histórico de mensagens.
 
-## Vincule outro dispositivo
+## Vincular outro dispositivo
 
 Mantenha o computador original e o backup da identidade até que as conversas de que você precisa apareçam no computador novo. A vinculação não foi testada para estes guias. Algumas conversas exigem que um administrador habilite os dispositivos vinculados. Mensagens antigas podem demorar a chegar.
 
@@ -112,4 +112,4 @@ Quando aparecer **Sign out and wipe your profile?**, escolha **Sign out and wipe
 
 > **Antes de apagar um cofre:** apagar o cofre na tela de senha é uma redefinição que apaga os dados e não recupera a senha. A ação apaga todas as contas do cofre neste computador, com os dados de acesso, os envios pendentes, a mídia em cache e as figurinhas e os GIFs salvos. Um backup `.wnbk` não recupera esses dados. Outros dispositivos, perfis públicos e participação em grupos não mudam.
 
-Se esquecer a senha, **Forgot password?** explica as opções disponíveis. **Review local data deletion** lista o que será removido. **Keep vault** mantém o cofre e **Delete vault** o apaga. Evite apagar o cofre para resolver uma senha incorreta. Preserve os dados existentes do aplicativo e confira seus backups de identidade ou do assinador antes de redefinir qualquer coisa. Veja [Problemas de acesso](/docs/troubleshooting/access) para descrever o problema.
+Se esquecer a senha, **Forgot password?** explica as opções disponíveis. **Review local data deletion** lista o que será removido. **Keep vault** mantém o cofre e **Delete vault** o apaga. Não apague o cofre para tentar resolver uma senha incorreta. Preserve os dados existentes do aplicativo e confira seus backups de identidade ou do assinador antes de redefinir qualquer coisa. Veja [Problemas de acesso](/docs/troubleshooting/access) para descrever o problema.

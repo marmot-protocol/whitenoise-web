@@ -6,14 +6,14 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 
 ## Enviar fotos o archivos
 
-1. Abre la conversación y haz clic en el clip del cuadro de escritura.
+1. Abre la conversación y haz clic en el clip del cuadro de redacción.
 2. Elige uno o varios archivos en el selector de archivos.
-3. Revisa los adjuntos preparados sobre el cuadro de escritura. Haz clic en el control de quitar de un adjunto si elegiste el archivo equivocado.
-4. Pulsa Intro para enviar. Puedes enviar adjuntos sin añadir texto.
+3. Revisa los adjuntos preparados sobre el cuadro de redacción. Haz clic en el control de quitar de un adjunto si elegiste el archivo equivocado.
+4. Pulsa Enter para enviar. Puedes enviar adjuntos sin añadir texto.
 
 También puedes pegar una imagen o archivos copiados en el cuadro de redacción con Ctrl+V. Si el tipo de archivo o la imagen del portapapeles es compatible, queda listo como adjunto.
 
-Los adjuntos del chat usan la vía cifrada de Marmot para contenido multimedia. Las fotos de perfil son distintas: se publican en un servidor público. Consulta [Tu perfil](/docs/using/profiles/linux).
+Los adjuntos del chat usan la vía cifrada de Marmot para contenido multimedia. Las fotos de perfil son distintas: se publican y cualquiera puede verlas. Consulta [Tu perfil](/docs/using/profiles/linux).
 
 <figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Cuadro de redacción con el borrador ficticio The squirrels borrowed the meeting agenda y los controles para adjuntar archivos y grabar audio." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Un borrador ficticio en el cuadro de redacción de una versión anterior. El clip añade adjuntos y el micrófono inicia la grabación. No se envió ningún mensaje. Selecciona la imagen para ampliarla.</figcaption></figure>
 
@@ -21,12 +21,12 @@ Los adjuntos del chat usan la vía cifrada de Marmot para contenido multimedia. 
 
 El botón de micrófono empieza a grabar con el dispositivo de entrada predeterminado del sistema. En el escritorio basta con un clic. En el teléfono tienes que mantener pulsado el control.
 
-1. Haz clic en el micrófono del cuadro de escritura.
+1. Haz clic en el micrófono del cuadro de redacción.
 2. Espera a que **Starting microphone…** dé paso al temporizador **Recording**. Mientras hablas, comprueba el tiempo y el medidor del nivel de entrada.
-3. Haz clic en **Send** (Enviar) o pulsa Intro para detener la grabación y enviarla como un adjunto WAV.
+3. Haz clic en **Send** (Enviar) o pulsa Enter para detener la grabación y enviarla como un adjunto WAV.
 4. Para descartarla, haz clic en **Cancel** (Cancelar) o pulsa Esc.
 
-**Send** envía la grabación directamente, sin vista previa en el borrador. Si White Noise no puede abrir el micrófono, revisa el dispositivo de entrada y sus permisos en la configuración del sistema y vuelve a intentarlo. En Windows, comprueba que esté activado **Permitir que las aplicaciones de escritorio accedan al micrófono** en **Privacidad y seguridad > Micrófono** (**Privacidad > Micrófono** en Windows 10).
+**Send** envía la grabación directamente, sin vista previa en el borrador. Si White Noise no puede abrir el micrófono, revisa el dispositivo de entrada y sus permisos en la configuración del sistema y vuelve a intentarlo. En Windows, comprueba que esté activado **Permitir que las aplicaciones de escritorio accedan al micrófono** en Configuración de Windows, en **Privacidad y seguridad > Micrófono** (**Privacidad > Micrófono** en Windows 10).
 
 ## Reproducir y previsualizar adjuntos
 
@@ -36,7 +36,7 @@ Las miniaturas y vistas previas de PDF ofrecen **Fullscreen** (Pantalla completa
 
 Las vistas previas GLB muestran escenas estáticas que puedes girar, ampliar e inspeccionar. El visor no carga recursos externos del modelo y omite las animaciones y algunas funciones avanzadas o de compresión, aunque estén presentes en el archivo original.
 
-Un tipo de archivo no compatible aún se puede guardar. Una vista previa no garantiza que un archivo sea seguro para ejecutarlo en otro programa.
+Los tipos de archivo no compatibles también se pueden guardar. Una vista previa no garantiza que un archivo sea seguro para ejecutarlo en otro programa.
 
 En Linux, las aplicaciones webxdc (`.xdc`) se ejecutan en un visor aparte. En Windows aparecen como tarjetas y no se pueden ejecutar. El resto de los adjuntos funciona igual que en Linux.
 

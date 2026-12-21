@@ -8,15 +8,15 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 
 Elige **Lock now** en la barra de estado o en el menú de la lista de chats, o pulsa **Ctrl+P** y búscalo en la lista de comandos. Al bloquear se cierran las conexiones de la aplicación y se borran la clave de la bóveda y el estado de sesión. La ventana queda abierta en la pantalla de contraseña. Introduce la contraseña de la bóveda para reconectar.
 
-Si usas un firmante remoto, la cuenta se desconecta cuando bloqueas o reinicias White Noise. Su clave de identidad secreta permanece en el firmante. En la bóveda se guardan las claves de sesión del cliente y las claves locales del dispositivo.
+Si usas un firmante remoto, la cuenta se desconecta cuando bloqueas o reinicias White Noise. Su clave privada de identidad permanece en el firmante. En la bóveda se guardan las claves de sesión del cliente y las claves locales del dispositivo.
 
-**Close to tray** oculta la ventana y deja abierta la bóveda. Estas guías no cubren el bloqueo automático por inactividad, el inicio de sesión con datos biométricos ni el bloqueo de capturas. Bloquea también la pantalla del equipo cuando te alejes.
+**Close to tray** solo oculta la ventana y deja abierta la bóveda. Estas guías no cubren el bloqueo automático por inactividad, el inicio de sesión con datos biométricos ni el bloqueo de capturas. Bloquea también la pantalla del equipo cuando te alejes.
 
 Guarda bien la contraseña de la bóveda. Si la olvidas, tendrás que borrar la bóveda y sus secretos cifrados para seguir usando White Noise en el equipo. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) antes de cambiar de dispositivo o de borrar los datos.
 
 ## Entiende qué se guarda localmente
 
-La bóveda protege los secretos de las cuentas y una clave que se usa para cifrar datos locales como los envíos en cola y la caché multimedia. El cifrado queda limitado a esos datos. White Noise guarda la configuración, como los borradores, los apodos privados y el estado de bloqueo, en otro archivo, y guarda por separado los identificadores de mensajes ocultos. La contraseña de la bóveda no protege esos archivos.
+La bóveda protege los secretos de las cuentas y una clave que se usa para cifrar datos locales como los envíos en cola y la caché multimedia. Cifra esos datos, no toda la carpeta. White Noise guarda la configuración, como los borradores, los apodos privados y el estado de bloqueo, en otro archivo, y guarda por separado los identificadores de mensajes ocultos. La contraseña de la bóveda no protege esos archivos.
 
 Los archivos que guardas o exportas quedan fuera de esa protección. Protege tu cuenta del equipo y su almacenamiento, y revisa las copias de seguridad antes de compartirlas. **Settings > Privacy & storage > Data folder** indica dónde están los datos de la aplicación. En Linux, algunos archivos de configuración pueden estar en otras carpetas.
 
@@ -40,7 +40,7 @@ La primera tarjeta de ubicación pide tu permiso antes de cargar datos del mapa.
 
 **Open locations in** elige OpenStreetMap, Apple Maps, Kagi Maps o Google Maps para el enlace externo de la tarjeta. Al abrir el enlace, envías la ubicación al sitio elegido. La tarjeta sigue usando OpenStreetMap.
 
-**Send location**, dentro de **More tools** en el cuadro de redacción, comparte el punto que marcas en el mapa. El punto se envía cuando eliges **Send location**. En Linux, **Use current location** pide tu ubicación al sistema. En Windows, esa opción indica que no pudo obtenerla. Coloca el marcador manualmente.
+**Send location**, dentro de **More tools** en el cuadro de redacción, envía al chat el punto que marcas en el mapa. No se envía nada hasta que eliges **Send location**. En Linux, **Use current location** pide tu ubicación al sistema. En Windows, esa opción indica que no pudo obtenerla. Coloca el marcador manualmente.
 
 ## Vistas previas de notificaciones
 
@@ -53,13 +53,13 @@ Los remitentes bloqueados y las conversaciones silenciadas no generan avisos. Co
 1. Abre la página de contacto de la persona.
 2. Elige **Block**, lee **Block this contact?** y confirma con **Block**.
 
-El bloqueo es local y privado. Los mensajes de la persona quedan ocultos hasta que decidas mostrarlos. Su chat directo se queda sin cuadro de redacción y conserva el historial. Elige **Unblock** en la página del contacto o en el chat directo para volver a intercambiar mensajes. La persona sigue en los grupos compartidos y conserva las copias de mensajes en sus dispositivos.
+El bloqueo es local y no se publica nada. Los mensajes de la persona quedan ocultos hasta que decidas mostrarlos. Su chat directo se queda sin cuadro de redacción y conserva el historial. Elige **Unblock** en la página del contacto o en el chat directo para volver a intercambiar mensajes. La persona sigue en los grupos compartidos y las copias de los mensajes en otros dispositivos se conservan.
 
 **Block and Report** solo está en las aplicaciones móviles. Consulta [Contactos](/docs/using/contacts/linux) para encontrar a alguien y gestionar las etiquetas locales.
 
 ## Límites del proxy y del diagnóstico
 
-En **Settings > Connection > SOCKS5 proxy** está **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores, otras aplicaciones y las comprobaciones de actualizaciones en Windows no pasan por el proxy. El ajuste solo cubre las conexiones propias de White Noise.
+En **Settings > Connection > SOCKS5 proxy** está **Use a SOCKS5 proxy**. Guarda los cambios y reinicia para aplicarlos. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores externos, otras aplicaciones y las comprobaciones de actualizaciones en Windows no pasan por el proxy. El ajuste solo cubre las conexiones propias de White Noise.
 
 **Share usage and diagnostics** y **Audit logs** son dos opciones independientes y desactivadas de forma predeterminada. Las métricas pueden incluir un identificador de instalación, datos de la aplicación y del dispositivo y etiquetas de relés. El colector recibe tu dirección IP. Los registros de auditoría contienen datos de diagnóstico e identificadores transformados con una función hash. No se han verificado los plazos de conservación ni el envío de datos al colector de auditoría. Consulta [Registros locales y diagnósticos](/docs/settings/linux/diagnostics) antes de activar estas opciones o compartir registros.
 

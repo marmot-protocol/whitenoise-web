@@ -70,7 +70,7 @@ Fechar a pesquisa mantém a consulta e os resultados da conta atual. Trocar de c
 
 A exportação pela conversa aberta inclui o histórico carregado nela. A exportação pela lista de conversas inclui a página mais recente de mensagens. As duas opções podem incluir apenas parte do histórico. Mensagens ocultas e mensagens de pessoas bloqueadas ficam de fora. A opção HTML prepara imagens incorporadas em segundo plano e mostra o progresso. Se uma imagem não puder ser obtida, o arquivo informa que ela está indisponível. Sair da conversa ou trocar de conta cancela uma exportação em andamento.
 
-Uma transcrição serve para leitura, não para restaurar chaves da conta nem o estado de criptografia do grupo. Veja [Fazer backup e recuperar sua conta](/docs/using/recovery/linux) para os controles de recuperação separados e seus limites.
+Uma transcrição serve para leitura, não para restaurar chaves da conta nem o estado de criptografia do grupo. Veja [Faça backup e recupere sua conta](/docs/using/recovery/linux) para os controles de recuperação separados e seus limites.
 
 ## Excluir uma mensagem
 

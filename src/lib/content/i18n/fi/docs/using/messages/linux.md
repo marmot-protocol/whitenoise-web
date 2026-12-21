@@ -6,7 +6,7 @@ Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compat
 
 ## Kirjoita ja lähetä
 
-Kirjoita keskustelun viestikenttään ja lähetä painamalla Enter. Shift+Enter lisää rivinvaihdon. Markdown-muotoilu tukee myös linkkejä ja matemaattisia `$$`-lohkoja. Laajenna kutistettu pitkä viesti valitsemalla **Read more**.
+Kirjoita keskustelun viestikenttään ja lähetä painamalla Enter. Shift+Enter lisää rivinvaihdon. Markdown-muotoilua tuetaan, myös linkit ja matemaattiset `$$`-lohkot. Laajenna kutistettu pitkä viesti valitsemalla **Read more**.
 
 Uudesta keskustelusta katso [Lähetä viesti](/docs/get-started/first-message/linux). Liitteistä ja nauhoituksesta katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
 
@@ -16,7 +16,7 @@ Kun yhteysongelma siirtää viestin jonoon, sen rivillä lukee **Will retry auto
 
 ## Vastaa ja reagoi
 
-Napsauta viestiä hiiren kakkospainikkeella avataksesi sen toiminnot.
+Avaa viestin toiminnot napsauttamalla viestiä hiiren kakkospainikkeella.
 
 - Valitse **Reply**, jos haluat lainata viestiä seuraavassa viestissäsi. Tarkista viestikentän yläpuolella oleva vastauspalkki ja lähetä viesti. **Cancel** poistaa vastauksen kohteen.
 - Avaa viestille erillinen ketju valitsemalla **Reply in thread**.
@@ -39,7 +39,7 @@ Napsauta viestin muokkausmerkintää, niin **Edit history** avautuu. Siinä näk
 
 1. Napsauta viestiä hiiren kakkospainikkeella ja valitse **Forward**.
 2. Käytä näkymässä **Forward to** tarvittaessa toimintoa **Filter chats**.
-3. Napsauta kohdekeskustelua välittääksesi viestin.
+3. Välitä viesti napsauttamalla kohdekeskustelua.
 
 Liitteet ladataan ja valmistellaan taustalla. Tilarivi nimeää kohteen ja pysyy näkyvissä, jos vaihdat keskustelua. Jos välittäminen epäonnistuu, avaa kohdekeskustelu ja yritä uudelleen epäonnistuneen viestin riviltä.
 
@@ -61,7 +61,7 @@ Haun sulkeminen säilyttää hakuehdot ja tulokset nykyisellä tilillä. Tilin v
 
 ## Vie keskustelu
 
-> White Noise ei salaa viedyjä HTML- ja Markdown-tiedostoja. Ne paljastavat keskustelun tekstin ja tunnisteet, ja HTML voi upottaa kuvia. Kuka tahansa, joka voi avata tiedoston, voi lukea sen. Valitse kohde ja vastaanottajat huolellisesti.
+> White Noise ei salaa vietyjä HTML- ja Markdown-tiedostoja. Ne paljastavat keskustelun tekstin ja tunnisteet, ja HTML voi upottaa kuvia. Kuka tahansa, joka voi avata tiedoston, voi lukea sen. Valitse kohde ja vastaanottajat huolellisesti.
 
 1. Avaa keskustelu ja lataa tarvitsemasi osa historiasta.
 2. Avaa keskustelun nimestä tai otsikon asetuspainikkeesta **Group settings** tai suorassa keskustelussa **Chat details**.
@@ -82,4 +82,4 @@ Napsauta viestiä hiiren kakkospainikkeella ja valitse **Delete for me**, jos ha
 
 - [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux)
 - [Ryhmät](/docs/using/groups/linux)
-- [Yksityisyyden säätimet](/docs/using/privacy/linux)
+- [Yksityisyyden hallinta](/docs/using/privacy/linux)

@@ -47,7 +47,7 @@ Essas alterações são compartilhadas com o grupo. Se uma foto não puder ser d
 
 Para um membro existente, abra o menu **...** dele. Os administradores podem escolher **Promote** (Promover), **Demote** (Rebaixar) ou **Remove** (Remover) e revisar a confirmação. Tornar alguém administrador dá a essa pessoa permissão para adicionar e remover membros e alterar os detalhes do grupo. Revogar o cargo mantém a pessoa no grupo como membro comum.
 
-> Remover um membro corta o acesso às novas mensagens do grupo. Isso não apaga mensagens, arquivos, exportações nem capturas de tela que ele já guardou.
+> Remover um membro corta o acesso dele às novas mensagens do grupo. Isso não apaga mensagens, arquivos, exportações nem capturas de tela que ele já guardou.
 
 Na sua própria linha de administrador, **Step down** (Deixar o cargo) remove seus direitos de administrador e mantém você no grupo. Outro administrador precisa devolver esses direitos.
 
@@ -59,7 +59,7 @@ Os membros podem usar **Nickname** (Apelido) na linha de outra pessoa sem ser ad
 
 Como administrador, abra Group settings e escolha **Off** (Desativado), **1h**, **1d**, **1w** ou **4w** em **Disappearing messages** (Mensagens temporárias). Revise o aviso e clique em **Change timer** (Alterar temporizador) para aplicar. Quem não é administrador vê o temporizador atual, sem controles para alterá-lo.
 
-## Silencie, arquive ou saia do grupo
+## Silenciar, arquivar ou sair do grupo
 
 Para silenciar uma conversa, clique com o botão direito na linha dela na lista de conversas e escolha **Mute** (Silenciar). **Unmute** (Ativar som) reativa os alertas. Isso é separado das [configurações de notificação](/docs/using/notifications/linux) globais.
 

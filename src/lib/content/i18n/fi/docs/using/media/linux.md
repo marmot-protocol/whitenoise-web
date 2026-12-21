@@ -32,7 +32,7 @@ Mikrofonipainike aloittaa tallennuksen järjestelmän oletusäänitulosta. Työp
 
 Kuvat voivat näkyä albumeina, ja videoita ja ääntä voi toistaa suoraan keskustelussa toistosäätimillä. Liitteen esikatselu avautuu, kun avaat liitteen. Tuettuja esikatseluja ovat PDF-tiedostot, arkistot, lähdekooditiedostot syntaksikorostuksella sekä STL-, OBJ-, FBX- ja GLB-mallit.
 
-PDF-tiedostojen ruuduissa ja esikatseluissa on **Fullscreen**. Se täyttää sovellusikkunan kokonaan. Siirry asiakirjassa sivupainikkeilla. **Exit fullscreen** palauttaa esikatseluun ja Escape sulkee sen.
+PDF-tiedostojen ruuduissa ja esikatseluissa on **Fullscreen**. Se täyttää sovellusikkunan, ei koko näyttöä. Siirry asiakirjassa sivupainikkeilla. **Exit fullscreen** palauttaa esikatseluun ja Escape sulkee sen.
 
 GLB-esikatselu näyttää paikallaan pysyvän näkymän, jota voi kiertää ja zoomata ja jossa on tarkastustyökalu. Animaatiota ja joitakin pakattuja tai edistyneitä malliominaisuuksia ei tueta. Katselin ei hae mallin ulkoisia resursseja. Vaikka ominaisuudet eivät näy avatussa tiedostossa, ne voivat silti olla alkuperäisessä tiedostossa.
 
@@ -54,7 +54,7 @@ Keskustelun otsikon **Files** avaa keskustelun tiedostoselaimen. Jaettu media n�
 2. Ota toiminto käyttöön ja valitse ladattava **Transcription model**. Odota, että malli on käytettävissä.
 3. Muunna ääniliitteen puhe tekstiksi paikallisesti toiminnolla **Transcribe**.
 
-M4A-liitteet käyttävät äänikorttia ja sen Litteroi-toimintoa, myös tiedostot, jotka jokin toinen sovellus merkitsee tyypillä `video/mp4`. Mallien lataaminen vaatii verkkoyhteyden. Itse puheentunnistus toimii laitteellasi.
+M4A-liitteet käyttävät äänikorttia ja sen Transcribe-toimintoa, myös tiedostot, jotka jokin toinen sovellus merkitsee tyypillä `video/mp4`. Mallien lataaminen vaatii verkkoyhteyden. Itse puheentunnistus toimii laitteellasi.
 
 Kun puheentunnistus on käytössä, viestikentässä näkyy **Dictate**. Se muuntaa puheesi luonnostekstiksi eikä lähetä mitään automaattisesti. Tarkista teksti ennen lähettämistä. Lähetä oma äänesi yllä olevilla mikrofonin tallennusohjeilla.
 
@@ -75,5 +75,5 @@ Jos latausongelmat toistuvat, katso [diagnostiikka ja paikalliset lokit](/docs/s
 ## Aiheeseen liittyvää
 
 - [Viestit](/docs/using/messages/linux)
-- [Yksityisyyden säätimet](/docs/using/privacy/linux)
+- [Yksityisyyden hallinta](/docs/using/privacy/linux)
 - [Linuxin ja Windowsin asetukset](/docs/settings/linux)

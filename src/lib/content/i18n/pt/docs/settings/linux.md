@@ -4,7 +4,7 @@ Abra **Settings** na barra de navegação. As páginas de configurações são a
 
 As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux, salvo quando indicado. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorias das configurações em uma versão anterior, incluindo aparência, configurações gerais, notificações, chaves e identidade, armazenamento e configurações avançadas." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Configurações em uma versão anterior. Na versão atual, as categorias se chamam Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced e Help &amp; about. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Categorias das configurações em uma versão anterior, incluindo Appearance, General, Notifications, Keys and identity, Storage e Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Configurações em uma versão anterior. Na versão atual, as categorias se chamam Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced e Help &amp; about. Selecione a imagem para ampliar.</figcaption></figure>
 
 <a id="linux-settings"></a>
 <a id="network-and-identity"></a>
@@ -15,7 +15,7 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 - **Keys & identity**: copie ou mostre sua **Public key (npub)**.
 - **Device vault**: **Change vault password** e, para contas com chave local, **Export encrypted key (ncryptsec)**.
 - **Key packages**: use **Publish** e **Refresh** para publicar e atualizar as chaves de convite que permitem que outras pessoas adicionem você às conversas.
-- **Security actions**: **Rotate key package now** invalida o pacote de chaves atual e envia um novo. O pacote não funciona como backup da conta. **Reveal secret key (nsec)** mostra a chave secreta de uma conta local.
+- **Security actions**: **Rotate key package now** invalida o pacote de chaves atual e envia um novo. Essa ação não é um backup da conta. **Reveal secret key (nsec)** mostra a chave secreta de uma conta local.
 
 Esta tela não mostra nem exporta chaves secretas de assinadores remotos. Leia [Faça backup e recupere sua conta](/docs/using/recovery/linux) antes de mudar senhas, vincular dispositivos ou remover contas. No seu perfil, você pode trocar de conta ou usar **Sign out** e **Sign out and wipe**.
 
@@ -56,8 +56,8 @@ Pressione Enter para enviar uma mensagem ou Shift+Enter para inserir uma nova li
 ## Idioma e fala
 
 - **Language and formats**: **Interface language**, **Time format** e **Date format**. O texto do aplicativo está disponível em inglês, italiano, alemão, japonês e coreano.
-- **Message translation** traduz as mensagens recebidas no seu dispositivo após um download de cerca de 2,5 GB. Ativar **Enable local translation** aceita os termos e a política de usos proibidos do Gemma. A opção está disponível apenas nas versões nativas para Linux, como AppImage e Flatpak. No Windows e nos arquivos compactados portáteis, a página mostra **Message translation is available in native Linux builds.**
-- **Speech to text** e **Read aloud** funcionam no dispositivo depois que você baixa os modelos correspondentes. Veja [Fotos, arquivos e mensagens de voz](/docs/using/media/linux).
+- **Message translation** traduz as mensagens recebidas no seu dispositivo após um download de cerca de 2,5 GB. Ativar **Enable local translation** aceita os termos e a política de usos proibidos do Gemma. A opção está disponível apenas nas versões nativas para Linux, como AppImage e Flatpak. No Windows e nos tarballs portáteis, a página mostra **Message translation is available in native Linux builds.**
+- **On this device**: **Speech to text** e **Read aloud**. Ativar **Speech to text** adiciona **Transcription model**, e ativar **Read aloud** adiciona **Speech model**. Cada recurso funciona no seu dispositivo depois que você baixa o modelo correspondente nele. Veja [Fotos, arquivos e mensagens de voz](/docs/using/media/linux).
 
 <a id="storage"></a>
 
@@ -75,7 +75,7 @@ No Linux, a pasta de dados pode conter apenas parte dos arquivos do aplicativo. 
 
 ## Conexão
 
-**Relay status** mostra o estado da conexão. **Published outbox relays** e **Published inbox relays** são suas listas de relays publicadas. Use **Republish relay lists** para publicá-las novamente. Os **Event fetch relays** abrem links para eventos Nostr. As conversas usam outros relays. Veja [Relays](/docs/settings/relays).
+**Relay status** mostra o estado da conexão. **Published outbox relays** e **Published inbox relays** são suas listas de relays publicadas. Use **Republish relay lists** para publicá-las novamente. Os **Event fetch relays** são usados para abrir eventos Nostr vinculados e não são os relays das suas conversas. Veja [Relays](/docs/settings/relays).
 
 Esta página também inclui **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** e **Open git patches in**. Veja [Controles de privacidade](/docs/using/privacy/linux).
 
@@ -88,8 +88,8 @@ Esta página também inclui **Link previews**, **Trusted link sites**, **Locatio
 
 - **Audit logs** grava arquivos de auditoria dos grupos neste dispositivo e vem desativado. Veja [Diagnóstico](/docs/settings/linux/diagnostics).
 - **Graphics**: **Renderer**. Se a janela não for exibida corretamente, experimente OpenGL ou CPU e reinicie o White Noise.
-- **Startup**: **Launch at login**, **Start minimized to tray**, **Close to tray** e **Restore last selected chat on launch**. Iniciar minimizado tem efeito na próxima vez que você abre o aplicativo. Com **Close to tray**, fechar a janela mantém o White Noise em execução na área de notificação.
-- **AI agents** oferece instruções para configurar conectores de agentes. Leia as instruções antes de colar em um agente que você usa e em que confia. Elas incluem o npub público da conta ativa e não incluem a chave secreta. O White Noise não instala o conector para você.
+- **Startup**: **Launch at login**, **Start minimized to tray**, **Close to tray** e **Restore last selected chat on launch**. Iniciar minimizado tem efeito na próxima vez que você abrir o aplicativo. Com **Close to tray**, fechar a janela mantém o White Noise em execução na área de notificação.
+- **AI agents** oferece instruções para configurar conectores de agentes. Leia as instruções antes de colá-las em um agente que você executa e em que confia. Elas incluem o npub público da conta ativa e não incluem a chave secreta. O White Noise não instala o conector para você.
 - **Developer**: **Developer mode** adiciona **Debug** e **KP inspector**. O modo não é necessário para trocar mensagens.
 
 No Windows, **Launch at login** adiciona uma entrada `WhiteNoise` aos programas de inicialização da sua conta de usuário. Se mover a pasta portátil, desative e reative a opção para atualizar o caminho.

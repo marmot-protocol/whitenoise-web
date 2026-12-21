@@ -48,7 +48,7 @@ La guía de configuración actual del sitio web menciona Mac y Linux. Se descono
 - Las capturas de pantalla de los dispositivos usan datos de prueba sintéticos y muestran cómo moverse por la app. La entrega de mensajes entre dispositivos reales quedó fuera de su alcance. Otras ilustraciones de la app usan las imágenes de referencia de la interfaz que el proyecto de Android tiene incluidas en el código fuente revisado. Ilustran los controles sin afirmar que esas funciones se ejecutaran en un dispositivo.
 - Las guías se comprobaron con estos códigos fuente y no se han probado de extremo a extremo en cada versión.
 - Tampoco se ha probado el funcionamiento conjunto de distintas versiones de la app ni de distintos clientes.
-- Los dispositivos vinculados son una función nueva en Linux y Windows y aún no se han probado para estas guías. Una segunda instalación solo sincroniza tu historial si vinculas los dispositivos.
+- Los dispositivos vinculados son una función nueva en Linux y Windows y aún no se han probado para estas guías. Sin vincularlos, una segunda instalación no sincroniza tu historial.
 - Los conectores de agentes se ejecutan en tu Mac o tu computadora Linux, separados de la app del teléfono.
 
 Para el código fuente fijado de MDK, la cadena de herramientas de Rust y el resultado de las pruebas específicas, consulta [Guía rápida para compilar](/docs/build/quickstart).

@@ -4,7 +4,7 @@ Avaa **Settings** sivupalkista. Asetussivut on ryhmitelty luokkiin. **Search set
 
 Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia, ellei kohdassa toisin mainita. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Aiemman julkaisun asetusluokkia, kuten ulkoasu, yleiset, ilmoitukset, avaimet ja identiteetti, tallennustila ja lisäasetukset." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Aiemman julkaisun asetukset. Nykyisen julkaisun luokat ovat Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced ja Help &amp; about. Suurenna valitsemalla kuva.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Aiemman julkaisun asetusluokkia, kuten Appearance, General, Notifications, Keys and identity, Storage ja Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Aiemman julkaisun asetukset. Nykyisen julkaisun luokat ovat Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced ja Help &amp; about. Suurenna valitsemalla kuva.</figcaption></figure>
 
 <a id="linux-settings"></a>
 <a id="network-and-identity"></a>
@@ -44,7 +44,7 @@ Etäallekirjoittajan salaisia avaimia ei voi näyttää tai viedä täällä. Lu
 
 - **Customize composer** määrittää, mitkä pikatoiminnot näkyvät luonnoksen vieressä.
 - **Quick reactions** -kohdassa voi määrittää enintään 16 pikareaktiota kohtaan **One-tap reactions**.
-- **Custom emoji** -kohdassa voi hallita lähetettyjä emojeja ja selata emojisarjoja valitsemalla **Browse emoji sets**. Sarjojen esikatselu ja tuonti muodostavat yhteyden kuvapalvelimiin.
+- **Custom emoji** -kohdassa voi hallita itse ladattuja emojeja ja selata emojisarjoja valitsemalla **Browse emoji sets**. Sarjojen esikatselu ja tuonti muodostavat yhteyden kuvapalvelimiin.
 - **GM button** määrittää, mitä GM-painike lähettää.
 - **Folders** järjestää keskustelut ja määrittää niiden automaattisen kansioinnin säännöt. Katso [Viestit](/docs/using/messages/linux).
 
@@ -57,7 +57,7 @@ Enter lähettää viestin ja Shift+Enter lisää rivinvaihdon.
 
 - **Language and formats** sisältää asetukset **Interface language**, **Time format** ja **Date format**. Sovelluksen käyttöliittymä on saatavilla englanniksi, italiaksi, saksaksi, japaniksi ja koreaksi.
 - **Message translation** kääntää saapuvat viestit laitteellasi noin 2,5 Gt:n latauksen jälkeen. Kun otat **Enable local translation** -asetuksen käyttöön, hyväksyt Gemman käyttöehdot ja kiellettyä käyttöä koskevan käytännön. Toiminto on saatavilla vain natiiveissa Linux-koontiversioissa, kuten AppImagessa ja Flatpakissa. Windowsissa ja siirrettävissä tar-paketeissa sivulla lukee **Message translation is available in native Linux builds.**
-- **Speech to text** ja **Read aloud** toimivat laitteellasi, kun olet ladannut niiden mallit. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
+- **On this device** sisältää asetukset **Speech to text** ja **Read aloud**. Kun otat **Speech to text** -asetuksen käyttöön, näkyviin tulee **Transcription model**, ja kun otat **Read aloud** -asetuksen käyttöön, näkyviin tulee **Speech model**. Kumpikin toimii laitteellasi, kun olet ladannut sen mallin laitteelle. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
 
 <a id="storage"></a>
 
@@ -71,7 +71,7 @@ Enter lähettää viestin ja Shift+Enter lisää rivinvaihdon.
 
 > **Ennen tyhjentämistä tai tuontia.** Välimuistin tyhjentäminen poistaa paikallisesti välimuistiin tallennetut liitteet. Varmuuskopion tuonti korvaa laitteen asetukset, luonnokset, mukautetut emojit ja teemat. Varmuuskopio ei sisällä tiliavaimia, ryhmien salaustilaa eikä viestihistoriaa. Säilytä erillinen identiteetin varmuuskopio ja lue ensin [palautusopas](/docs/using/recovery/linux).
 
-Linuxissa tietokansio ei sisällä kaikkia sovellustiedostoja. Asetukset voivat olla erillisessä asetuskansiossa.
+Linuxissa tietokansio ei välttämättä sisällä kaikkia sovellustiedostoja. Asetukset voivat olla erillisessä asetuskansiossa.
 
 ## Yhteys
 

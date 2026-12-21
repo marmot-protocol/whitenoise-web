@@ -1,6 +1,6 @@
 # Yksityisyyden hallinta
 
-White Noisen tietosuoja-asetukset Windowsissa ja Linuxissa koskevat laiteholvia, ilmoituksia, verkkopyyntöjä ja kontaktien paikallista estämistä. Salatut keskustelut pitävät viestien sisällön yksityisenä. Julkinen profiilisi, ladatut tiedostot ja osa sovellusasetuksista jäävät suojauksen ulkopuolelle.
+White Noisen tietosuoja-asetukset Windowsissa ja Linuxissa koskevat laiteholvia, ilmoituksia, verkkopyyntöjä ja yhteystietojen paikallista estämistä. Salatut keskustelut pitävät viestien sisällön yksityisenä. Julkinen profiilisi, ladatut tiedostot ja osa sovellusasetuksista jäävät suojauksen ulkopuolelle.
 
 Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia, ellei kohdassa toisin mainita. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
@@ -20,7 +20,7 @@ Holvi suojaa tilien salaisuudet ja avaimen, jolla salataan paikallisia tietovara
 
 Myös itse tallentamasi ja viemäsi tiedostot ovat suojauksen ulkopuolella. Suojaa tietokoneesi käyttäjätili ja tallennustila ja tarkista varmuuskopiot ennen jakamista. **Settings > Privacy & storage > Data folder** näyttää sovelluksen tietokansion. Linuxissa siinä ei välttämättä näy kaikkia erillisiä asetustiedostoja.
 
-Windowsissa tietokansio on `%LOCALAPPDATA%\whitenoise` sekä asennusohjelmalla että siirrettävällä zip-paketilla. White Noisen poistaminen tai asennusohjelman suorittaminen uudelleen poistaa kansion sisällön. Lue ensin varoitus oppaasta [Asenna White Noise ja ota se käyttöön](/docs/get-started/install/linux#windows).
+Windowsissa tietokansio on `%LOCALAPPDATA%\whitenoise` sekä asennusohjelmalla että siirrettävällä zip-paketilla. White Noisen asennuksen poistaminen tai asennusohjelman suorittaminen uudelleen poistaa kansion sisällön. Lue ensin varoitus oppaasta [Asenna White Noise ja ota se käyttöön](/docs/get-started/install/linux#windows).
 
 ## Rajoita automaattisia linkkipyyntöjä
 
@@ -50,7 +50,7 @@ Estetyt lähettäjät ja mykistetyt keskustelut eivät aiheuta ilmoituksia. Muut
 
 ## Estä yhteystieto
 
-1. Avaa henkilön kontaktisivu.
+1. Avaa henkilön yhteystietosivu.
 2. Valitse **Block**, lue **Block this contact?** ja vahvista valitsemalla **Block**.
 
 Esto on paikallinen eikä julkaise mitään. Henkilön viestit ovat piilossa, kunnes näytät ne. Suorasta keskustelusta hänen kanssaan poistuu viestikenttä. Historia säilyy. Voit jatkaa viestintää valitsemalla **Unblock** hänen sivullaan tai suorassa keskustelussa. Henkilö jää yhteisiin ryhmiin, ja muilla laitteilla olevat viestikopiot säilyvät.

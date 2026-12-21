@@ -4,7 +4,7 @@ As duas pessoas precisam ter o White Noise ou outro cliente Marmot compatível, 
 
 As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
-## Verifique sua configuração
+## Verificar sua configuração
 
 Antes de você iniciar a primeira conversa, a tela Chats mostra uma lista curta de etapas. Confira **Connect to relays** e **Publish your key package** primeiro. Use **Check now** para tentar conectar aos relays novamente, **Check for a key package** para procurar um pacote existente e **Publish** se ainda não houver um publicado. Quando essa etapa for concluída, aparece **Key package published**.
 
@@ -22,10 +22,10 @@ Se a busca mostrar **This key has a typo.**, compare cada caractere com a chave 
 
 Confirme a chave pública por um canal de sua confiança antes de usá-la para começar uma conversa. Qualquer pessoa pode publicar um perfil com um nome e uma foto que você reconhece.
 
-## Comece uma conversa em grupo
+## Iniciar um grupo
 
 1. Em **New chat**, escolha **New group** (Novo grupo).
-2. Digite um **Group name**. A foto, **Description** e **Disappearing messages** são opcionais.
+2. Digite um nome em **Group name**. A foto, **Description** e **Disappearing messages** são opcionais.
 3. Em **Members**, procure contatos ou cole uma ou mais chaves públicas e escolha **Add**. Para um endereço Nostr, escolha **Look up** e confira se a pessoa encontrada é a certa.
 4. Escolha **Create group**.
 
@@ -47,6 +47,6 @@ Se aparecer **You can't send messages to someone you blocked.**, confira a ident
 
 ## Responder a um convite
 
-Uma conversa pendente mostra **You were invited to this chat.** ou **You were invited to this group.** Escolha **Accept** para participar ou **Decline** para recusar. Recusar remove a conversa da lista. Para entrar depois, você precisará de outro convite. Leia o convite antes de aceitar. Para recusar um convite, use o botão correspondente sem remover a conta.
+Uma conversa pendente mostra **You were invited to this chat.** ou **You were invited to this group.** Escolha **Accept** para participar ou **Decline** para recusar. Recusar remove a conversa da lista. Para entrar depois, você precisará de outro convite. Leia o convite antes de aceitar. Não remova a conta como forma de recusar um convite.
 
 Para compartilhar seu endereço, abra **Settings > Account & devices** e use **Copy** ao lado de **Public key (npub)**. Compartilhe a chave npub e mantenha em segredo sua chave `nsec` e a senha do backup.

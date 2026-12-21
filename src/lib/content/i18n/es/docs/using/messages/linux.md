@@ -6,7 +6,7 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 
 ## Escribir y enviar
 
-Escribe en el cuadro de redacción de la conversación y pulsa Intro para enviar. Mayús+Intro inserta una línea nueva. Puedes usar formato Markdown, como enlaces y bloques de fórmulas con `$$`. Usa **Read more** para desplegar un mensaje largo.
+Escribe en el cuadro de redacción de la conversación y pulsa Enter para enviar. Shift+Enter inserta una línea nueva. Puedes usar formato Markdown, como enlaces y bloques de fórmulas con `$$`. Usa **Read more** para desplegar un mensaje largo.
 
 Para una conversación nueva, consulta [Enviar un mensaje](/docs/get-started/first-message/linux). Para los adjuntos y la grabación, consulta [Fotos, archivos y mensajes de voz](/docs/using/media/linux).
 
@@ -18,7 +18,7 @@ Si un problema de conexión deja un mensaje en cola, el mensaje muestra **Will r
 
 Haz clic derecho en un mensaje para abrir sus acciones.
 
-- Elige **Reply** (Responder) para citarlo en tu siguiente mensaje. Comprueba el banner de respuesta sobre el cuadro de escritura y luego envía. **Cancel** (Cancelar) quita el mensaje al que respondes.
+- Elige **Reply** (Responder) para citarlo en tu siguiente mensaje. Comprueba el banner de respuesta sobre el cuadro de redacción y luego envía. **Cancel** (Cancelar) quita el mensaje al que respondes.
 - Elige **Reply in thread** (Responder en un hilo) para abrir un hilo aparte para el mensaje.
 - Elige un emoji de la tira de reacciones, o abre el selector de emojis para otra reacción.
 - Elige **Copy text** (Copiar texto) para poner el cuerpo del mensaje en el portapapeles.
@@ -29,7 +29,7 @@ Las opciones del menú varían según el mensaje. Los tuyos y los que tienen adj
 
 1. Haz clic derecho en un mensaje que enviaste y elige **Edit message** (Editar mensaje).
 2. Cambia el texto en el cuadro de redacción. El aviso **Editing message** confirma que estás editando un mensaje existente.
-3. Pulsa Intro para enviarlo, o usa **Cancel** para dejar el mensaje sin cambios.
+3. Pulsa Enter para enviarlo, o usa **Cancel** para dejar el mensaje sin cambios.
 
 Haz clic en la marca de editado del mensaje para abrir **Edit history** (Historial de ediciones). Muestra el texto **Original**, las ediciones intermedias cuando están disponibles y el texto **Current** (Actual). Editar no es una forma de borrar información que alguien ya leyó o guardó.
 
@@ -41,11 +41,11 @@ Haz clic en la marca de editado del mensaje para abrir **Edit history** (Histori
 2. En **Forward to** (Reenviar a), usa **Filter chats** (Filtrar chats) si hace falta.
 3. Haz clic en el chat de destino para reenviar el mensaje.
 
-Los adjuntos se descargan y se preparan en segundo plano. Una franja de estado nombra el destino y sigue visible si cambias de chat. Si el reenvío falla, abre el chat de destino y reintenta su fila fallida.
+Los adjuntos se descargan y se preparan en segundo plano. Una franja de estado nombra el destino y sigue visible si cambias de chat. Si el reenvío falla, abre el chat de destino y vuelve a intentar el envío del mensaje que falló.
 
 ## Buscar mensajes
 
-Para la conversación abierta, haz clic en **Search** (Buscar) en su encabezado, escribe en **Search messages** (Buscar mensajes) y pulsa Intro. Esc vuelve a la cronología normal.
+Para la conversación abierta, haz clic en **Search** (Buscar) en su encabezado, escribe en **Search messages** (Buscar mensajes) y pulsa Enter. Esc vuelve a la cronología normal.
 
 Para buscar en varias conversaciones:
 

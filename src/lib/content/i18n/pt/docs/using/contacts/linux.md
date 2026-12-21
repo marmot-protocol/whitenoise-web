@@ -4,15 +4,15 @@
 
 As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
-## Abrir um contato e iniciar um chat
+## Abrir um contato e iniciar uma conversa
 
 1. Selecione uma pessoa na lista People.
-2. Revise o nome e a chave pública. A página também mostra o estado do key package, os relays em comum e os grupos em comum, quando disponíveis.
+2. Revise o nome e a chave pública. A página também mostra o estado do pacote de chaves, os relays em comum e os grupos em comum, quando disponíveis.
 3. Clique em **Start chat** (Iniciar chat).
 
-Você também pode usar **New chat** (Novo chat) em Chats e pesquisar no seletor de contatos. Veja [Enviar uma mensagem](/docs/get-started/first-message/linux).
+Você também pode usar **New chat** (Nova conversa) em Chats e pesquisar no seletor de contatos. Veja [Enviar uma mensagem](/docs/get-started/first-message/linux).
 
-Um nome de exibição não é um identificador único. Compare a chave pública da pessoa por um canal em que você já confie antes de confiar em um nome ou em uma imagem familiar.
+Um nome de exibição não é um identificador único. Compare a chave pública da pessoa por um canal em que você já confie antes de se basear em um nome ou em uma imagem familiar.
 
 ## Dar um apelido privado a alguém
 
@@ -22,7 +22,7 @@ Um nome de exibição não é um identificador único. Compare a chave pública 
 
 O apelido muda o nome que você vê no dispositivo. O perfil público da pessoa no Nostr permanece igual. Limpe o campo e pressione Enter para remover o apelido. Os apelidos ficam neste dispositivo, mas fazem parte das exportações de contatos. Mantenha os arquivos exportados em um local privado.
 
-## Adicione uma nota e uma foto privadas
+## Adicionar uma nota e uma foto privadas
 
 > **Antes de sair da conta:** sair da conta apaga as notas e fotos privadas deste dispositivo. Os backups das configurações não as incluem.
 

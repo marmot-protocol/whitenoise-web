@@ -25,19 +25,19 @@ La copia de la configuración `.wnbk` incluye estos datos.
 - Identificadores de mensajes ocultos.
 - Emojis personalizados y temas de usuario.
 
-Quedan fuera las claves secretas de las cuentas, el estado MLS, el historial de mensajes, los envíos en cola cuando no hay conexión, las notas y fotos privadas de los contactos y los archivos multimedia, pegatinas y GIF que dependen de la bóveda. Conserva la instalación original si solo has guardado un archivo `.wnbk`.
+Quedan fuera las claves secretas de las cuentas, el estado MLS, el historial de mensajes, los envíos en cola cuando no hay conexión, las notas y fotos privadas de los contactos y los archivos multimedia, pegatinas y GIF que dependen de la bóveda. No borres la instalación original si solo has guardado un archivo `.wnbk`.
 
 ### Contraseña de la bóveda
 
 La contraseña desbloquea la bóveda cifrada de este dispositivo. Para recuperar los datos con ella, necesitas la bóveda y los archivos de la aplicación asociados.
 
-Con una clave puedes recuperar la identidad aunque hayas perdido las conversaciones. Conserva el dispositivo anterior y los datos de la aplicación hasta que compruebes qué has recuperado. Estas guías no describen un procedimiento verificado para migrar todos los datos o restaurar conversaciones entre plataformas. Si pierdes el estado local de un grupo, pide una nueva invitación a uno de sus administradores. No cuentes con recuperar el historial anterior.
+Una clave puede recuperar tu identidad sin recuperar tus conversaciones. Conserva el dispositivo anterior y los datos de la aplicación hasta que compruebes qué has recuperado. Estas guías no describen un procedimiento verificado para migrar todos los datos o restaurar conversaciones entre plataformas. Si pierdes el estado local de un grupo, pide una nueva invitación a uno de sus administradores. No cuentes con recuperar el historial anterior.
 
 ## Antes de desinstalar o reinstalar en Windows
 
 > **Antes de desinstalar o volver a ejecutar el instalador en Windows:** Las dos acciones borran la bóveda del dispositivo, las claves de cuentas locales, los chats y la configuración de ese equipo. Windows trata la carpeta de instalación `%LOCALAPPDATA%\WhiteNoise` y la carpeta de datos `%LOCALAPPDATA%\whitenoise` como una sola. Ambas acciones vacían esa carpeta, incluso después de usar el ZIP portátil. Exporta primero la identidad de cada cuenta local y, si quieres, haz una copia de la configuración. Guarda las copias fuera de esa carpeta.
 
-Para actualizar White Noise en Windows, usa el actualizador de la aplicación, que se describe en [Mantener White Noise al día](/docs/get-started/install/linux#keep-white-noise-up-to-date). Si ejecutas otra vez el instalador, se borrarán los datos mencionados arriba.
+Para actualizar White Noise en Windows, usa el actualizador de la aplicación, que se describe en [Mantener White Noise al día](/docs/get-started/install/linux#keep-white-noise-up-to-date). Volver a ejecutar el instalador no actualiza la aplicación: borra los datos mencionados arriba.
 
 ## Exportar una identidad local
 
@@ -60,7 +60,7 @@ En **Security actions**, **Reveal secret key (nsec)** ofrece **Reveal**, seguido
 
 El formulario de inicio de sesión **Import a secret key (nsec)** no tiene un campo de contraseña para descifrar una exportación NIP-49 `ncryptsec`. **Import settings backup** solo admite copias de la configuración en formato `.wnbk`.
 
-Antes de quitar la cuenta original o sus datos, consigue un método local de confianza para descifrar la exportación NIP-49 y confirma que puedes recuperar el nsec correcto. Conserva la instalación original hasta comprobar la recuperación. Evita subir la clave y la contraseña a sitios web.
+Antes de quitar la cuenta original o sus datos, consigue un método local de confianza para descifrar la exportación NIP-49 y confirma que puedes recuperar el nsec correcto. Conserva la instalación original hasta comprobar la recuperación. No subas la clave ni la contraseña a ningún sitio web.
 
 Para iniciar sesión con un nsec recuperado, sigue [Instala y configura White Noise](/docs/get-started/install/linux). Esto te permite acceder a la identidad sin restaurar la base de datos de mensajes anterior.
 
@@ -102,7 +102,7 @@ La pantalla de cuenta también ofrece **Import settings backup** para el mismo f
 
 Si conoces la contraseña de la bóveda, puedes cambiarla en **Settings > Account & devices > Device vault**. Elige **Change...** junto a **Change vault password**, escribe la contraseña actual y la nueva, vuelve a escribirla para confirmarla y elige **Change password**. Las contraseñas de las claves exportadas y de los archivos `.wnbk` anteriores siguen siendo las mismas.
 
-> **Antes de cerrar sesión:** Se borran de este dispositivo las notas y fotos privadas de los contactos de esta cuenta.
+> **Antes de cerrar sesión:** Al cerrar sesión se borran de este dispositivo las notas y fotos privadas de los contactos de esta cuenta.
 
 **Sign out** en tu perfil conserva las claves y los chats de esta cuenta en la bóveda del dispositivo. Puedes volver a iniciar sesión con una cuenta local sin introducir tu clave secreta. Si usas un firmante remoto, vuelve a conectarlo para iniciar sesión.
 
@@ -112,4 +112,4 @@ Al borrar la cuenta, aparece **Sign out and wipe your profile?**. Elige **Sign o
 
 > **Antes de borrar una bóveda:** Borrar la bóveda desde la pantalla de contraseña elimina datos de forma irreversible y no recupera la contraseña. Al hacerlo, pierdes todas las cuentas de esa bóveda en el equipo, el acceso a ellas, los envíos pendientes, los archivos multimedia en caché y las pegatinas y GIF guardados. Una copia `.wnbk` no restituye esos datos. Los demás dispositivos, los perfiles públicos y la pertenencia a los grupos se conservan.
 
-Si olvidas la contraseña, **Forgot password?** explica qué puedes hacer. **Review local data deletion** indica qué se pierde al borrar la bóveda. **Keep vault** la conserva y **Delete vault** la borra. Si la contraseña no funciona, deja la bóveda intacta. Conserva los datos de la aplicación y comprueba tus copias de identidad o del firmante antes de restablecer nada. Consulta [Problemas de acceso](/docs/troubleshooting/access) para ver cómo describir el problema.
+Si olvidas la contraseña, **Forgot password?** explica qué puedes hacer. **Review local data deletion** indica qué se pierde al borrar la bóveda. **Keep vault** la conserva y **Delete vault** la borra. No borres la bóveda para resolver un problema de contraseña incorrecta. Conserva los datos de la aplicación y comprueba tus copias de identidad o del firmante antes de restablecer nada. Consulta [Problemas de acceso](/docs/troubleshooting/access) para ver cómo describir el problema.

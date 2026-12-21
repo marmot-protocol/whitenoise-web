@@ -22,7 +22,7 @@ Si la búsqueda muestra **This key has a typo.**, compara cada carácter con la 
 
 Confirma una clave pública por un canal de confianza antes de usarla para iniciar un chat. Cualquiera puede publicar un perfil con un nombre y una foto que te resulten familiares.
 
-## Iniciar un grupo
+## Inicia un grupo
 
 1. En **New chat**, elige **New group**.
 2. Escribe un nombre en **Group name**. La foto, la descripción (**Description**) y los mensajes temporales (**Disappearing messages**) son opcionales.
@@ -39,7 +39,7 @@ Si no puedes crearlo porque la persona no tiene una clave de invitación, pídel
 2. Escribe en **Send a message...**.
 3. Pulsa **Enter** para enviar. Usa **Shift+Enter** para una línea nueva.
 
-Tu texto aparece en la conversación al enviarlo. Que aparezca en tu aplicación no confirma que la otra persona lo haya recibido o leído. Los mensajes que escribas sin conexión esperan en la cola de envío de este dispositivo hasta que se reconecte. Borrar la bóveda o quitar la cuenta descarta los mensajes pendientes y deja sin resolver el problema de conexión.
+Tu texto aparece en la conversación al enviarlo. Que aparezca en tu aplicación no confirma que la otra persona lo haya recibido o leído. Los mensajes que escribas sin conexión esperan en la cola de envío de este dispositivo hasta que se reconecte. Borrar la bóveda o quitar la cuenta no soluciona un problema de conexión y descarta los mensajes que siguen pendientes.
 
 Si aparece **You can't send messages to someone you blocked.**, verifica la identidad de la persona y elige **Unblock** solo si quieres volver a intercambiar mensajes directos. Si se produce otro fallo, guarda los detalles del error y consulta [Problemas de entrega](/docs/troubleshooting/delivery) y [Diagnóstico](/docs/settings/linux/diagnostics).
 
@@ -47,6 +47,6 @@ Si aparece **You can't send messages to someone you blocked.**, verifica la iden
 
 ## Responde a una invitación
 
-En una conversación pendiente aparece **You were invited to this chat.** o **You were invited to this group.**. Elige **Accept** para unirte o **Decline** para rechazar la invitación. Si la rechazas, el chat desaparece de tu lista y necesitas otra invitación si luego quieres unirte. Lee la invitación antes de aceptarla. Usa **Decline** para rechazarla sin quitar la cuenta.
+En una conversación pendiente aparece **You were invited to this chat.** o **You were invited to this group.** Elige **Accept** para unirte o **Decline** para rechazar la invitación. Si la rechazas, el chat desaparece de tu lista y necesitas otra invitación si luego quieres unirte. Lee la invitación antes de aceptarla; no quites la cuenta como forma de rechazarla.
 
 Para compartir tu dirección, abre **Settings > Account & devices** y elige **Copy** junto a **Public key (npub)**. Comparte el npub y mantén en secreto tu clave `nsec` y la contraseña de tus copias de seguridad.

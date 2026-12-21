@@ -51,7 +51,7 @@ Para un miembro existente, abre su menú **...**. Los administradores pueden ele
 
 En tu propia fila de administrador, **Step down** (Dejar de ser administrador) quita tus permisos de administrador y te mantiene en el grupo. Otro administrador debe devolverte esos permisos.
 
-Los miembros pueden usar **Nickname** (Apodo) en la fila de otra persona sin permisos de administrador. Escribe el apodo y pulsa Intro. Esto cambia una etiqueta local, no el nombre público de la persona ni la pertenencia al grupo.
+Los miembros pueden usar **Nickname** (Apodo) en la fila de otra persona sin permisos de administrador. Escribe el apodo y pulsa Enter. Esto cambia una etiqueta local, no el nombre público de la persona ni la pertenencia al grupo.
 
 ## Configurar los mensajes temporales
 
@@ -75,7 +75,7 @@ Para borrarlo, elige **Delete group**, lee **Delete this group?** y elige **Dele
 
 ## Guardar una transcripción
 
-En **Group settings**, **Export chat** ofrece **HTML** y **Markdown**. Las dos opciones generan archivos que puedes leer a partir del historial cargado. Para respaldar la identidad de la cuenta hace falta una copia por separado. Lee el aviso y los pasos de exportación en [Mensajes](/docs/using/messages/linux#export-a-conversation).
+En **Group settings**, **Export chat** ofrece **HTML** y **Markdown**. Las dos opciones generan archivos legibles a partir del historial cargado, no una copia de seguridad de la cuenta que se pueda restaurar. Lee el aviso y los pasos de exportación en [Mensajes](/docs/using/messages/linux#export-a-conversation).
 
 ## Relacionado
 

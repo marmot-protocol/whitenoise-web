@@ -20,9 +20,9 @@ Un nombre para mostrar no es un identificador único. Compara la clave pública 
 2. Escribe una etiqueta en **Nickname**.
 3. Pulsa Enter para guardarla.
 
-El apodo solo cambia cómo aparece la persona en tu equipo. Su perfil público de Nostr sigue igual. Para quitar el apodo, vacía el campo y pulsa Intro. Los apodos se quedan en este dispositivo, pero se incluyen en las exportaciones de contactos. Guarda esas exportaciones en privado.
+El apodo solo cambia cómo aparece la persona en tu equipo. Su perfil público de Nostr sigue igual. Para quitar el apodo, vacía el campo y pulsa Enter. Los apodos se quedan en este dispositivo, pero se incluyen en las exportaciones de contactos. Guarda esas exportaciones en privado.
 
-## Añadir una nota y una foto privadas
+## Añade una nota y una foto privadas
 
 > **Antes de cerrar sesión:** Al cerrar sesión se borran de este dispositivo las notas y fotos privadas de los contactos de la cuenta. Las copias de seguridad de la configuración no las incluyen.
 
@@ -31,7 +31,7 @@ El apodo solo cambia cómo aparece la persona en tu equipo. Su perfil público d
 3. Escribe en **Private note** y usa **Choose photo** o **Change photo** para añadir una foto que solo tú puedas ver. **Remove private photo** la quita.
 4. Elige **Save**.
 
-La nota y la foto se cifran con la bóveda de tu dispositivo. Se mantienen privadas y quedan fuera de las exportaciones de contactos.
+La nota y la foto se cifran con la bóveda de tu dispositivo. Nunca se publican y quedan fuera de las exportaciones de contactos.
 
 ## Copia o muestra la clave pública de un contacto
 
@@ -69,7 +69,7 @@ Si falla la importación, corrige el registro indicado y vuelve a importar. Si f
 
 En la página del contacto, elige **Remove contact**, lee **Remove this contact?** y confirma con **Remove**.
 
-Puedes bloquear a alguien sin eliminar su contacto. Elige **Block** y confirma para ocultar sus mensajes e impedir el intercambio de mensajes directos. El bloqueo es privado y **Unblock** lo revierte. La otra persona sigue en los grupos compartidos y conserva los mensajes que ya recibió. Consulta [Controles de privacidad](/docs/using/privacy/linux).
+Bloquear es una acción local independiente. Elige **Block** y confirma para ocultar sus mensajes y dejar de intercambiar mensajes directos. Este bloqueo no publica nada. **Unblock** lo revierte. Bloquear no quita a la persona de un grupo compartido ni borra los mensajes que ya recibió; consulta [Controles de privacidad](/docs/using/privacy/linux).
 
 ## Relacionado
 

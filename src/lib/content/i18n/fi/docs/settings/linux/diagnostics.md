@@ -22,13 +22,13 @@ Oletusarvoinen mittarikeräin on `https://otlp.ipf.dev/v1/metrics`. Kohdetta voi
 
 Poista kytkin käytöstä, jos haluat pysäyttää tulevat diagnostiikkalähetykset. Jo lähetettyjä tietoja ei voi perua. Jos asetuksen muuttaminen epäonnistuu, sovellus näyttää tekstin **Couldn't change diagnostics sharing. Please try again.** Älä pidä epäonnistunutta muutosta vahvistuksena siitä, että jakaminen on käytössä.
 
-## Tallenna ja tarkastele audit-lokeja
+## Tallenna ja tarkastele tarkastuslokeja
 
 Avaa **Settings > Advanced** ja etsi **Audit logs**. Ota **Audit logs** käyttöön vain, jos tarvitset ryhmän diagnostiikkalokia. Sivu kertoo, että tunnisteista lasketaan tiivisteet. Pelkät tiivisteet eivät tee lokista turvallista julkaista.
 
 Lataa **Audit log files** uudelleen valitsemalla **Refresh**. Jokaisella rivillä näkyy tiedostonimi, koko ja muokkausaika, jos se on saatavilla. Tyhjässä luettelossa lukee **No audit log files.**
 
-Sivulla voit kytkeä tallennuksen päälle tai pois ja poistaa tiedostoja. Mobiilisovelluksen toimintoja **Export Latest Audit Log** ja **Jaa ryhmien diagnostiikkalokit** ei ole. Mittarien jakamisen poistaminen käytöstä ei pysäytä tätä tallennusta.
+Sivulla voit kytkeä tallennuksen päälle tai pois ja poistaa tiedostoja. Mobiilisovellusten toimintoja **Vie uusimmat audit-lokit** ja **Jaa ryhmien diagnostiikkalokit** ei ole. Mittarien jakamisen poistaminen käytöstä ei pysäytä tätä tallennusta.
 
 Asiakasohjelma määrittää myös tarkastuslokien keräimeksi osoitteen `https://otlp.whitenoise.chat/v1/logs`, ellei määritystä muuteta. Sovelluksen näkymistä ei selviä, miten palvelu vastaanottaa lähetyksiä tai kuinka kauan se säilyttää niitä. Paikallinen lokiluettelo ei takaa, ettei lokeja voitaisi lähettää. Mittarivirran tunnisterajaukset eivät välttämättä koske tarkastuslokeja.
 

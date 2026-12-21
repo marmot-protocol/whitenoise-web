@@ -21,17 +21,17 @@ Etäallekirjoittajan oma varmuuskopio suojaa kyseisen allekirjoittajan hallinnoi
 `.wnbk`-asetusvarmuuskopio sisältää seuraavat tiedot.
 
 - Asetukset ja luonnokset.
-- Yksityiset lempinimet ja estotilan.
+- Yksityiset lempinimet ja estotila.
 - Piilotettujen viestien tunnukset.
 - Omat emojit ja käyttäjän teemat.
 
-Se ei palauta tilien salaisia avaimia, MLS-tilaa, viestihistoriaa, offline-lähetysjonoa, yksityisiä kontaktimuistiinpanoja tai -kuvia eikä holviin sidottua mediaa, tarroja tai GIF-tiedostoja. Älä poista alkuperäistä asennusta, jos olet tallentanut vain `.wnbk`-tiedoston.
+Se ei palauta tilien salaisia avaimia, MLS-tilaa, viestihistoriaa, offline-lähetysjonoa, yhteystietojen yksityisiä muistiinpanoja tai kuvia eikä holviin sidottua mediaa, tarroja tai GIF-tiedostoja. Älä poista alkuperäistä asennusta, jos olet tallentanut vain `.wnbk`-tiedoston.
 
 ### Holvin salasana
 
 Holvin salasanasi avaa tämän laitteen salatun holvin lukituksen. Se ei tarjoa palautusta ilman holvia ja siihen liittyviä sovellustietoja.
 
-Voit palauttaa identiteettisi avaimella, vaikka keskustelut eivät palautuisi. Säilytä vanha laite ja sen sovellustiedot, kunnes tiedät, mitä on palautettu. Nämä oppaat eivät kuvaa varmennettua koko tilan siirtoa tai keskustelujen palautusta eri alustojen välillä. Jos paikallinen ryhmätila katoaa, pyydä ryhmän ylläpitäjältä uusi kutsu. Vanha historia ei välttämättä palaudu.
+Voit palauttaa identiteettisi avaimella, vaikka keskustelut eivät palautuisi. Säilytä vanha laite ja sen sovellustiedot, kunnes tiedät, mitä on palautettu. Nämä oppaat eivät kuvaa varmennettua koko tilan siirtoa tai keskustelujen palautusta eri alustojen välillä. Jos paikallinen ryhmätila katoaa, pyydä ryhmän ylläpitäjältä uusi kutsu. Älä odota vanhan historian palautuvan.
 
 ## Ennen asennuksen poistamista tai uudelleenasennusta Windowsissa
 
@@ -41,7 +41,7 @@ Päivitä Windowsin White Noise sen omalla päivitystoiminnolla, joka on kuvattu
 
 ## Vie paikallinen identiteetti
 
-> **Ennen vientiä:** Jokainen, jolla on nsec-avaimesi, voi toimia nimissäsi. Sama pätee jokaiseen, jolla on salattu avainvienti ja sen salasana. Käytä luotettua tallennustilaa ja säilytä salasana erillään viennistä.
+> **Ennen vientiä.** Jokainen, jolla on nsec-avaimesi, voi toimia nimissäsi. Sama pätee jokaiseen, jolla on salattu avainvienti ja sen salasana. Käytä luotettua tallennustilaa ja säilytä salasana erillään viennistä.
 
 1. Vaihda tiliin, jonka haluat varmuuskopioida.
 2. Avaa **Settings > Account & devices**.
@@ -68,7 +68,7 @@ Kun haluat kirjautua palautetulla nsec-avaimella, noudata ohjetta [Asenna White 
 
 White Noise ei voi näyttää eikä viedä etäallekirjoittajan salaista identiteettiavainta. Varmuuskopioi se itse allekirjoittajassa. Pidä palautusohjeet saatavilla ja yhdistä tarvittaessa uudelleen valitsemalla **Connect with a bunker link** tai **Pair with a remote signer**. Asetusten varmuuskopio ei varmuuskopioi allekirjoittajaa. Allekirjoittajan yhdistäminen uudelleen ei palauta viestihistoriaa.
 
-## Toisen laitteen linkittäminen
+## Linkitä toinen laite
 
 Säilytä alkuperäinen tietokone ja identiteetin varmuuskopio, kunnes tarvitsemasi keskustelut näkyvät uudessa tietokoneessa. Linkitystä ei ole testattu näitä oppaita varten. Joissakin keskusteluissa ylläpitäjän on otettava linkitetyt laitteet käyttöön. Vanhojen viestien saapuminen voi kestää.
 
@@ -102,7 +102,7 @@ Tilinvalintanäkymässä on samalle tiedostomuodolle **Import settings backup**.
 
 Voit vaihtaa tiedossasi olevan holvin salasanan kohdassa **Settings > Account & devices > Device vault**. Valitse **Change...** kohdan **Change vault password** vierestä. Kirjoita nykyinen salasana, uusi salasana ja sen vahvistus. Valitse sitten **Change password**. Tämä ei muuta aiemmin vietyjen avainten eikä `.wnbk`-tiedostojen salasanoja.
 
-> **Ennen uloskirjautumista.** Uloskirjautuminen poistaa tämän tilin yksityiset kontaktimuistiinpanot ja -kuvat tältä laitteelta.
+> **Ennen uloskirjautumista.** Uloskirjautuminen poistaa tämän tilin yhteystietojen yksityiset muistiinpanot ja kuvat tältä laitteelta.
 
 Profiilin toiminto **Sign out** säilyttää tämän tilin avaimet ja keskustelut laiteholvissa, joten voit kirjautua uudelleen ilman salaista avaintasi. Jos käytät etäallekirjoittajaa, yhdistä se uudelleen kirjautuessasi.
 
@@ -112,4 +112,4 @@ Ennen tyhjentämistä sovellus kysyy **Sign out and wipe your profile?**. Vahvis
 
 > **Ennen holvin poistamista.** Holvin poistaminen salasananäkymässä tyhjentää tiedot. Se ei palauta salasanaa. Toiminto poistaa tämän tietokoneen holvista jokaisen tilin käyttöoikeuksineen, lähettämistä odottavat viestit, välimuistiin tallennetun median sekä tallennetut tarrat ja GIF-tiedostot. `.wnbk`-varmuuskopio ei korvaa niitä. Muut laitteet, julkiset profiilit ja ryhmäjäsenyydet säilyvät ennallaan.
 
-Jos unohdat salasanan, **Forgot password?** selittää vaihtoehdot. **Review local data deletion** luettelee holvin mukana poistuvat tiedot. **Keep vault** säilyttää holvin ja **Delete vault** poistaa sen. Älä poista holvia väärän salasanan vianetsinnän yhteydessä. Säilytä nykyiset sovellustiedot ja tarkista identiteetin tai allekirjoittajan erilliset varmuuskopiot ennen nollausta. Katso [Kirjautumisongelmat](/docs/troubleshooting/access), jos tarvitset apua ongelman kuvaamiseen.
+Jos unohdat salasanan, **Forgot password?** selittää vaihtoehdot. **Review local data deletion** luettelee holvin mukana poistuvat tiedot. **Keep vault** säilyttää holvin ja **Delete vault** poistaa sen. Älä poista holvia yrittäessäsi ratkaista väärän salasanan ongelmaa. Säilytä nykyiset sovellustiedot ja tarkista identiteetin tai allekirjoittajan erilliset varmuuskopiot ennen nollausta. Katso [Kirjautumisongelmat](/docs/troubleshooting/access), jos tarvitset apua ongelman kuvaamiseen.

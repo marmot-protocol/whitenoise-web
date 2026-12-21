@@ -4,7 +4,7 @@ Edita tu perfil público de Nostr y elige qué cuenta quieres usar en White Nois
 
 El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
-> Los datos de tu perfil y tu foto son públicos. La foto de perfil se sube a un servidor público de imágenes Blossom. Los adjuntos de los chats cifrados se guardan por separado. Publica solo la información que quieras mostrar.
+> Los datos de tu perfil y tu foto son públicos. La foto de perfil se sube a un servidor público de imágenes Blossom, a diferencia de los adjuntos cifrados de los chats. Publica solo la información que quieras mostrar.
 
 ## Edita tus datos
 
@@ -20,7 +20,7 @@ Pulsa Tab para moverte entre campos. **Cancel text edit** descarta el borrador d
 
 <figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="Perfil ficticio Tame Badger con Edit profile y un código QR de clave pública en una versión anterior." loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">Edición del perfil y código para compartir la clave pública de una cuenta ficticia sin conexión, en una versión anterior. El perfil de la captura no se publicó. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-## Cambia tu imagen
+## Cambia tu foto
 
 > **Antes de cambiar tu foto:** La foto nueva se sube y se publica en cuanto la eliges, por separado del formulario de texto. **Cancel text edit** deja la foto publicada.
 
@@ -52,7 +52,7 @@ Comprueba la cuenta activa antes de editar un perfil o enviar un mensaje. Cambia
 
 <a id="sign-out-or-remove-an-account"></a>
 
-## Cerrar sesión o borrar una cuenta
+## Cierra sesión o borra una cuenta
 
 > **Antes de cerrar sesión:** **Sign out** borra de este dispositivo las notas y fotos privadas de los contactos de la cuenta.
 

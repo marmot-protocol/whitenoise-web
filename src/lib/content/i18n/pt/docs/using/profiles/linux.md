@@ -14,7 +14,7 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 4. Preencha **DISPLAY NAME** e, se quiser, **ABOUT**, **VERIFIED ADDRESS** (um endereço Nostr NIP-05, como `name@example.com`) e **LIGHTNING** (`you@wallet.com`). É necessário um nome de exibição para publicar.
 5. Leia o aviso acima do botão e escolha **Publish text changes**.
 
-> **Antes de publicar:** o seu nome de exibição, o texto de apresentação, o endereço verificado e o endereço Lightning ficam públicos nos relays do Nostr.
+> **Antes de publicar:** ao publicar, o seu nome de exibição, o texto de apresentação, o endereço verificado e o endereço Lightning ficam públicos nos relays do Nostr.
 
 Pressione Tab para ir de um campo para outro. **Cancel text edit** descarta o rascunho do texto sem publicá-lo.
 
@@ -38,7 +38,7 @@ Compartilhe a chave pública `npub` e mantenha sua chave privada `nsec` em sigil
 
 Clique em outra conta na lista de contas do perfil. Você também pode clicar no avatar na barra lateral esquerda para abrir o seletor **Accounts** (Contas) e escolher uma conta ali.
 
-Contas com chave local e com assinador remoto podem ser usadas lado a lado. As contas conectadas continuam recebendo mensagens em segundo plano. O app normalmente abre a conta que você usou por último; se essa conta usa um assinador remoto, ele começa em uma conta local enquanto o assinador se reconecta.
+Contas com chave local e com assinador remoto podem ser usadas lado a lado. As contas conectadas continuam recebendo mensagens em segundo plano. O app normalmente abre a conta que você usou por último; se essa conta usa um assinador remoto, o app abre primeiro uma conta local enquanto o assinador se reconecta.
 
 Verifique a conta ativa antes de editar um perfil ou enviar uma mensagem. Ao trocar de conta, o app limpa o termo pesquisado e os resultados da busca global de conversas.
 
@@ -52,7 +52,7 @@ Para criar uma conta ou entrar, veja [Instalar e configurar o White Noise](/docs
 
 <a id="sign-out-or-remove-an-account"></a>
 
-## Saia da conta ou apague os dados da conta
+## Sair da conta ou apagar os dados da conta
 
 > **Antes de sair:** **Sign out** apaga deste dispositivo as notas e fotos privadas dos contatos desta conta.
 

@@ -15,7 +15,7 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 - En **Keys & identity** puedes copiar o mostrar tu clave pública (**Public key (npub)**).
 - En **Device vault** puedes usar **Change vault password** y, si usas una cuenta con clave local, **Export encrypted key (ncryptsec)**.
 - En **Key packages**, usa **Publish** y **Refresh** para publicar o renovar las claves de invitación que permiten que otras personas te añadan a sus chats.
-- En **Security actions**, **Rotate key package now** invalida el paquete actual y sube uno nuevo. Para guardar una copia de la cuenta, usa la exportación de claves. **Reveal secret key (nsec)** muestra la clave secreta de una cuenta local.
+- En **Security actions**, **Rotate key package now** invalida el paquete actual y sube uno nuevo. No es una copia de seguridad de la cuenta. **Reveal secret key (nsec)** muestra la clave secreta de una cuenta local.
 
 Desde aquí no puedes mostrar ni exportar las claves secretas de un firmante remoto. Lee [Copia de seguridad y recuperación de tu cuenta](/docs/using/recovery/linux) antes de cambiar contraseñas, vincular dispositivos o quitar cuentas. Puedes cambiar de cuenta y usar **Sign out** o **Sign out and wipe** desde tu perfil.
 
@@ -48,7 +48,7 @@ En **Desktop alerts** están **Desktop notifications**, **Desktop alert sound**,
 - En **GM button** eliges lo que envía el botón GM.
 - En **Folders** organizas los chats y configuras las reglas para moverlos automáticamente. Consulta [Mensajes](/docs/using/messages/linux).
 
-Intro envía el mensaje y Mayús+Intro inserta una línea nueva.
+Enter envía el mensaje y Shift+Enter inserta una línea nueva.
 
 <a id="general--language"></a>
 <a id="speech"></a>
@@ -57,7 +57,7 @@ Intro envía el mensaje y Mayús+Intro inserta una línea nueva.
 
 - En **Language and formats** están **Interface language**, **Time format** y **Date format**. La interfaz está disponible en inglés, italiano, alemán, japonés y coreano.
 - **Message translation** traduce los mensajes recibidos en tu dispositivo tras descargar unos 2,5 GB. Al activar **Enable local translation**, aceptas los términos y la política de usos prohibidos de Gemma. Solo se ofrece en compilaciones nativas de Linux, como AppImage y Flatpak. En Windows y en los archivos tar portátiles, aparece **Message translation is available in native Linux builds.**
-- **Speech to text** y **Read aloud** funcionan en tu dispositivo una vez que descargas sus modelos. Consulta [Fotos, archivos y mensajes de voz](/docs/using/media/linux).
+- En **On this device** están **Speech to text** y **Read aloud**. Al activar **Speech to text** se añade **Transcription model**, y al activar **Read aloud** se añade **Speech model**. Cada función se ejecuta en tu dispositivo una vez que descargas allí su modelo. Consulta [Fotos, archivos y mensajes de voz](/docs/using/media/linux).
 
 <a id="storage"></a>
 
@@ -75,11 +75,11 @@ En Linux, algunos archivos de la aplicación pueden estar fuera de la carpeta de
 
 ## Conexión
 
-**Relay status** muestra el estado de la conexión. **Published outbox relays** y **Published inbox relays** son tus listas de relés publicadas, y **Republish relay lists** permite volver a publicarlas. **Event fetch relays** se usan para abrir los eventos de Nostr enlazados. Los chats usan sus propios relés. Consulta [Relés](/docs/settings/relays).
+**Relay status** muestra el estado de la conexión. **Published outbox relays** y **Published inbox relays** son tus listas de relés publicadas, y **Republish relay lists** permite volver a publicarlas. **Event fetch relays** se usan para abrir los eventos de Nostr enlazados. No son los relés de tus chats. Consulta [Relés](/docs/settings/relays).
 
 Aquí también están **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** y **Open git patches in**. Consulta [Controles de privacidad](/docs/using/privacy/linux).
 
-En **SOCKS5 proxy**, activa **Use a SOCKS5 proxy**, escribe la dirección IP numérica y el puerto, elige **Save** y reinicia White Noise. **Use username and password** guarda las credenciales en tu bóveda. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores y otras aplicaciones no usan este ajuste. En Windows, tampoco lo usan las comprobaciones de actualizaciones. En Linux, las comprobaciones de AppImage se desactivan mientras haya un proxy configurado.
+En **SOCKS5 proxy**, activa **Use a SOCKS5 proxy**, escribe la dirección IP numérica y el puerto, elige **Save** y reinicia White Noise. **Use username and password** guarda las credenciales en tu bóveda. El proxy resuelve los nombres de los relés, mientras que las comprobaciones de servidores multimedia siguen usando el DNS local. Los navegadores externos y otras aplicaciones no usan este ajuste. En Windows, tampoco lo usan las comprobaciones de actualizaciones. En Linux, las comprobaciones de actualizaciones del AppImage se desactivan mientras haya un proxy configurado.
 
 <a id="general--startup"></a>
 <a id="advanced-ai-agents-and-about"></a>
@@ -98,4 +98,4 @@ En Windows, **Launch at login** añade una entrada `WhiteNoise` a los programas 
 
 - En **Support**, **Reach out to support** abre un chat privado con el equipo de soporte de White Noise. **Keyboard shortcuts** muestra los atajos de teclado.
 - **Troubleshooting** enlaza a la ayuda para problemas habituales.
-- En Windows y AppImage, **Updates** muestra el estado de las actualizaciones y ofrece **Check now**. AppImage también tiene **Automatically download updates**. En otros paquetes de Linux aparece la versión, sin controles de actualización. Consulta [Mantener White Noise al día](/docs/get-started/install/linux#keep-white-noise-up-to-date).
+- La versión de la aplicación y **Updates**. En Windows y en el AppImage, **Updates** muestra el estado de las actualizaciones y ofrece **Check now**. El AppImage también tiene **Automatically download updates**. Los demás paquetes de Linux no muestran controles de actualización. Consulta [Mantener White Noise al día](/docs/get-started/install/linux#keep-white-noise-up-to-date).

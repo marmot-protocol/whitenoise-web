@@ -189,7 +189,7 @@
     },
     "using/contacts/linux": {
         "title": "Yhteystiedot",
-        "description": "Selaa ja jaa kontakteja, säilytä yksityisiä lempinimiä, muistiinpanoja ja kuvia, tuo tai vie CSV- ja JSON-tiedostoja sekä poista tai estä henkilöitä Windowsissa tai Linuxissa."
+        "description": "Selaa ja jaa yhteystietoja, säilytä yksityisiä lempinimiä, muistiinpanoja ja kuvia, tuo tai vie CSV- ja JSON-tiedostoja sekä poista tai estä henkilöitä Windowsissa tai Linuxissa."
     },
     "using/groups/linux": {
         "title": "Ryhmät",
@@ -229,6 +229,6 @@
     },
     "using/privacy/linux": {
         "title": "Yksityisyyden hallinta",
-        "description": "Käytä holvin lukitusta, linkki- ja sijaintiasetuksia, ilmoitusten esikatselua, kontaktien estoa ja välityspalvelinta Windowsissa tai Linuxissa. Kaikkia kansion tietoja ei salata."
+        "description": "Käytä holvin lukitusta, linkki- ja sijaintiasetuksia, ilmoitusten esikatselua, yhteystietojen estoa ja välityspalvelinta Windowsissa tai Linuxissa. Kaikkia kansion tietoja ei salata."
     }
 }

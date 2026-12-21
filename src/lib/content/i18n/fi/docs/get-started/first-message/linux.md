@@ -15,18 +15,18 @@ Pidä etäallekirjoittaja auki ja hyväksy pyynnöt siellä, jos tilisi käyttä
 ## Aloita kahdenkeskinen keskustelu
 
 1. Valitse **New chat** Chats-näkymässä tai tarkistuslistassa.
-2. Kirjoita kenttään **Search by name or Nostr address, or paste a public key...** kontaktin nimi tai Nostr-osoite, esimerkiksi `name@example.com`, tai liitä hänen `npub`-avaimensa.
+2. Kirjoita kenttään **Search by name or Nostr address, or paste a public key...** yhteystiedon nimi tai Nostr-osoite, esimerkiksi `name@example.com`, tai liitä hänen `npub`-avaimensa.
 3. Valitse henkilö. Kun olet liittänyt avaimen tai löytänyt osoitteen, näkyviin tulee **Start chat** tai **Open chat**, jos sinulla on jo keskustelu hänen kanssaan. White Noise luo ja avaa keskustelun.
 
-Jos haussa näkyy **This key has a typo.**, vertaa jokaista merkkiä alkuperäiseen avaimeen. Voit myös avata henkilön kontaktisivun ja valita **Start chat**. Katso [Yhteystiedot](/docs/using/contacts/linux), jos haluat tallentaa henkilön.
+Jos haussa näkyy **This key has a typo.**, vertaa jokaista merkkiä alkuperäiseen avaimeen. Voit myös avata henkilön yhteystietosivun ja valita **Start chat**. Katso [Yhteystiedot](/docs/using/contacts/linux), jos haluat tallentaa henkilön.
 
 Varmista julkinen avain luotettavan kanavan kautta ennen kuin aloitat keskustelun sen avulla. Kuka tahansa voi julkaista profiilin tutulla nimellä ja kuvalla.
 
-## Ryhmäkeskustelun aloittaminen
+## Aloita ryhmäkeskustelu
 
 1. Valitse **New chat** -näkymässä **New group**.
 2. Anna ryhmälle nimi kenttään **Group name**. Kuva, **Description** ja **Disappearing messages** ovat valinnaisia.
-3. Etsi kohdassa **Members** kontakteja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
+3. Etsi kohdassa **Members** yhteystietoja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
 4. Valitse **Create group**.
 
 Ryhmässä täytyy olla sinun lisäksesi vähintään yksi jäsen. Katso hallintaohjeet oppaasta [Ryhmät](/docs/using/groups/linux).
@@ -39,7 +39,7 @@ Jos ryhmän luonti epäonnistuu, koska henkilöllä ei ole kutsuavainta, pyydä 
 2. Kirjoita kenttään **Send a message...**.
 3. Lähetä painamalla **Enter**. Tee rivinvaihto näppäimillä **Shift+Enter**.
 
-Tekstisi tulee näkyviin keskusteluun. Paikallinen lähetystulos ei todista, että vastaanottaja on saanut tai lukenut viestin. Ilman verkkoyhteyttä kirjoitetut viestit odottavat laitteen lähetysjonossa, kunnes yhteys palaa. Holvin poistaminen tai tilin poistaminen ei korjaa yhteysongelmaa ja hävittää vielä jonossa olevat viestit.
+Tekstisi tulee näkyviin keskusteluun. Paikallinen lähetystulos ei todista, että vastaanottaja on saanut tai lukenut viestin. Ilman verkkoyhteyttä kirjoitetut viestit odottavat laitteen lähetysjonossa, kunnes yhteys palaa. Holvin tai tilin poistaminen ei korjaa yhteysongelmaa, ja se hävittää vielä jonossa olevat viestit.
 
 Jos näet ilmoituksen **You can't send messages to someone you blocked.**, tarkista henkilön identiteetti ja valitse **Unblock** vain, jos haluat jatkaa suoraa viestintää. Jos lähetys epäonnistuu muusta syystä, säilytä virhetiedot ja katso [Toimitusongelmat](/docs/troubleshooting/delivery) ja [diagnostiikka](/docs/settings/linux/diagnostics).
 

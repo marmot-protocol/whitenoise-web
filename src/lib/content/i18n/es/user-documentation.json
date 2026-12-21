@@ -213,7 +213,7 @@
     },
     "settings/linux/diagnostics": {
         "title": "Registros locales y diagnósticos en Linux y Windows",
-        "description": "Consulta qué datos se comparten al activar los diagnósticos en Windows o Linux, cómo se registran y eliminan las auditorías y qué se sabe sobre la conservación de datos."
+        "description": "Consulta qué datos se comparten al activar los diagnósticos en Windows o Linux, cómo funciona el registro de auditoría independiente, cómo borrar los archivos y qué se sabe sobre la conservación de datos."
     },
     "get-started/install/linux": {
         "title": "Instala y configura White Noise",

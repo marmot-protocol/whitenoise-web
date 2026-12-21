@@ -13,7 +13,7 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 
 Você também pode colar uma imagem ou arquivos copiados no campo de mensagem com Ctrl+V. Se o formato for compatível, o arquivo ou a imagem será incluído no rascunho como anexo.
 
-O Marmot criptografa os anexos das conversas. As fotos de perfil são publicadas e ficam visíveis para qualquer pessoa. Veja [Seu perfil](/docs/using/profiles/linux).
+O Marmot criptografa os anexos das conversas. Já as fotos de perfil são publicadas e ficam visíveis para qualquer pessoa. Veja [Seu perfil](/docs/using/profiles/linux).
 
 <figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Campo de mensagem com o rascunho fictício Os esquilos pegaram emprestada a pauta da reunião, além dos controles de anexo e microfone." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Rascunho fictício no campo de mensagem em uma versão anterior. O clipe adiciona anexos e o microfone inicia a gravação. Nenhuma mensagem foi enviada. Selecione a imagem para ampliar.</figcaption></figure>
 
@@ -68,9 +68,9 @@ Links de mapas também podem mostrar cartões com a localização. O primeiro ca
 
 ## Se um arquivo não chegar ou não abrir
 
-Clique na imagem com falha ou no aviso para tentar novamente o download da mídia. Para uma mensagem de saída marcada como **Failed**, escolha **Retry**. Confira a conexão e leia a mensagem de estado antes de enviar outra cópia.
+Clique na imagem com falha ou no aviso para tentar novamente o download da mídia. Para uma mensagem de saída marcada como **Failed**, escolha **Retry**. Confira a conexão e leia a mensagem de status antes de enviar outra cópia.
 
-Para problemas recorrentes de download, veja [Diagnóstico e logs locais](/docs/settings/linux/diagnostics). Evite incluir anexos privados ou o texto descriptografado de mensagens em uma denúncia pública de erro.
+Para problemas recorrentes de download, veja [Diagnóstico e logs locais](/docs/settings/linux/diagnostics). Evite incluir anexos privados ou o texto descriptografado de mensagens em um relatório de erro público.
 
 ## Relacionados
 

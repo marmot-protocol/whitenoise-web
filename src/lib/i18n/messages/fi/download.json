@@ -21,17 +21,17 @@
         },
         "windows": {
             "name": "Windows",
-            "requires": "Vaatii Windows 10:n tai uudemman 64-bittisessä tietokoneessa, jossa on Intel- tai AMD-suoritin. Asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja kannettava zip-paketti toimii ilman asennusta."
+            "requires": "Vaatii Windows 10:n tai uudemman 64-bittisessä tietokoneessa, jossa on Intel- tai AMD-suoritin. Asennusohjelma ei tarvitse järjestelmänvalvojan oikeuksia, ja siirrettävä zip-paketti toimii ilman asennusta."
         },
         "linux": {
             "name": "Linux",
-            "requires": "AppImage ja Flatpak x86-64:lle sekä kannettavat tar-paketit x86-64:lle ja ARM64:lle. Tar-paketit vaativat glibc 2.39:n tai uudemman."
+            "requires": "AppImage ja Flatpak x86-64:lle sekä siirrettävät tar-paketit x86-64:lle ja ARM64:lle. Tar-paketit vaativat glibc 2.39:n tai uudemman."
         }
     },
     "stores": {
         "githubRelease": "GitHub-julkaisu",
         "windowsInstaller": "Asennusohjelma (.exe)",
-        "windowsPortable": "Kannettava (.zip)"
+        "windowsPortable": "Siirrettävä (.zip)"
     },
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {
