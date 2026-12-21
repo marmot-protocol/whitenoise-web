@@ -19,8 +19,8 @@ Richiede iOS 18 o successivo. Scaricala dall'App Store; vedi [Download](/downloa
 
 Richiede Android 11 o successivo. Scaricala da Zapstore (consigliato), Google Play o GitHub; vedi [Download](/download).
 
-- Versione: `android-v2026.11.17`, build 27, sorgente `045fd9be34aa05de3347a9337622c6a671a8a703`.
-- Prove: revisione del sorgente della versione. Screenshot in inglese acquisiti su un dispositivo con la build di anteprima CI della [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), sorgente `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37, dati di prova sintetici, navigata su un dispositivo. Quella build precede la versione di quattro modifiche al caricamento di contenuti multimediali e immagini, le scorciatoie nell'intestazione della chat, il lettore di PDF e HTML e una correzione della pagina Membri. Nessuna di queste cambia le schermate mostrate.
+- Sorgente esaminato: versione 2026.12.18, build 31, commit `a9e483251263dc3d31e32530527958b93eb4e98f`.
+- Prove: revisione del sorgente. Gli screenshot in inglese sono stati acquisiti navigando su un dispositivo con la build di anteprima CI della [pull request 3879](https://github.com/marmot-protocol/whitenoise-android/pull/3879), sorgente `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221`, Android SDK 37 e dati di prova sintetici. La build precede la versione 2026.11.17. Da allora alcune schermate sono cambiate. Dove gli screenshot differiscono dall’app, il testo della guida segue il sorgente esaminato.
 - Verifiche mancanti: test completo della consegna.
 
 Gli screenshot Android nelle altre lingue provengono dalla build di anteprima CI di [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289), con dati di prova sintetici.
@@ -45,10 +45,10 @@ La guida di configurazione attuale sul sito elenca Mac e Linux. Il supporto per 
 
 - Le istruzioni per iOS e Android usano i sorgenti esaminati indicati sopra. Gli screenshot di iOS coprono due build locali identificate separatamente. Se un controllo è diverso, confronta la versione della tua app con quella di riferimento della piattaforma e aggiorna l'app quando è disponibile una versione più recente.
 - Le istruzioni per Linux usano il sorgente esaminato indicato sopra, che può includere controlli più recenti della versione pubblica. L'app Linux usa una cassaforte cifrata con una password e ha una propria procedura di backup; le istruzioni di ripristino per il telefono non si applicano a quella cassaforte.
-- Gli screenshot dei dispositivi usano dati di prova sintetici e mostrano come muoversi nell'app. La consegna dei messaggi tra dispositivi reali era fuori dal loro ambito. Altre illustrazioni dell'app usano le immagini di riferimento dell'interfaccia del progetto Android, presenti nel repository, al sorgente esaminato. Illustrano i controlli senza sostenere che quelle funzioni siano state eseguite su un dispositivo.
+- Le schermate del dispositivo usano dati di prova sintetici e mostrano come muoversi nell’app. La consegna dei messaggi tra dispositivi reali non rientrava nelle prove. Altre illustrazioni usano i rendering di riferimento dell’interfaccia salvati nel repository del progetto Android per la versione 2026.11.17. Mostrano i comandi senza attestare che le funzionalità siano state eseguite su un dispositivo.
 - Le guide sono state verificate rispetto a questi sorgenti e restano non testate da capo a fondo su ogni versione.
 - Versioni dell'app e client diversi usati insieme restano non testati nel loro complesso.
-- I dispositivi collegati sono ancora in sviluppo. Una seconda installazione non sincronizza la tua cronologia.
+- Su Android, collega i tuoi dispositivi per usarvi lo stesso account. Nei gruppi compatibili i dispositivi possono entrare nelle chat e ricevere i messaggi precedenti. Vedi [Dispositivi collegati](/docs/using/devices/android).
 - I connettori per agenti girano sul tuo Mac o computer Linux, separatamente dall'app del telefono.
 
 Per il sorgente MDK fissato, la toolchain Rust e il risultato del test mirato, vedi [Guida rapida alla compilazione](/docs/build/quickstart).

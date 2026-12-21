@@ -1,6 +1,6 @@
 # Configuración de Android
 
-Abre **Configuración** desde la pantalla principal. Sus filas están en tres grupos sin título. El primero contiene **Perfil**, el segundo **Notificaciones**, **Conversaciones**, **Apariencia**, **Voz e idioma**, **Privacidad y seguridad** y **Datos y almacenamiento**, y el tercero **Agentes de IA** y **Ayuda y soporte**. Cada ajuste indica si se aplica al perfil activo o a todos los perfiles de este dispositivo.
+Abre **Configuración** desde la pantalla principal. Las opciones se dividen en tres grupos sin título. El primero contiene **Perfil**. El segundo contiene **Notificaciones**, **Conversaciones**, **Apariencia**, **Voz e idioma**, **Privacidad y seguridad** y **Datos y almacenamiento**. El tercero contiene **Agentes de IA** y **Ayuda y soporte**. Cada ajuste indica si se aplica al perfil activo o a todos los perfiles del dispositivo. También puedes cambiar algunos ajustes de chat por perfil en **Valores predeterminados de chats** y por chat en sus **Configuración del chat**.
 
 ## Estructura de la configuración
 
@@ -30,7 +30,7 @@ Al cerrar sesión se conservan tus grupos, tu historial de mensajes y tus borrad
 
 <figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Ajustes de Perfil con Perfil, Claves del perfil y Relés de red." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Perfil contiene Perfil, Claves del perfil y Relés de red. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-**Perfil** contiene **Perfil**, **Claves del perfil** y **Relés de red**.
+**Perfil** contiene **Perfil**, **Claves del perfil**, **Relés de red**, **Dispositivos** y **Valores predeterminados de chats**.
 
 ### Perfil
 
@@ -63,13 +63,23 @@ Algunas de estas acciones son permanentes, así que lee [Identidad y claves](/do
 
 Esta pantalla controla dónde publica información tu perfil y dónde recibe invitaciones. Consulta [Relés](/docs/settings/relays).
 
+### Dispositivos
+
+**Dispositivos** muestra los dispositivos vinculados al perfil, los inicios de sesión pendientes de revisión y el estado de sincronización de cada chat. Una insignia en la fila indica que hay un inicio de sesión pendiente de revisar o una advertencia de seguridad activa. Consulta [Dispositivos vinculados](/docs/using/devices/android).
+
+### Ajustes predeterminados de chat
+
+**Valores predeterminados de chats** establece los valores iniciales del perfil para **Mensajes de grupo anchos**, **Contraer mensajes largos**, **Accesos directos en la cabecera del chat**, **Traducir mensajes automáticamente**, **Idioma de destino**, **Campo de mensaje**, **Leer mensajes en voz alta** y **Colores de las burbujas**. Debajo de cada opción, un icono de teléfono junto al valor indica que sigue el ajuste del dispositivo. Un icono de persona indica que el perfil tiene su propio valor. Toca una opción y elige **Predeterminado** para volver al ajuste del dispositivo o elige un valor para este perfil. Un recuento como **Personalizado en 2 chats** indica cuántos chats tienen un valor propio en sus **Configuración del chat**.
+
 ## Conversaciones
 
-**Conversaciones** contiene **Carpetas**, **Acciones al deslizar**, **Campo de mensaje**, **Accesos directos en la cabecera del chat**, **Comportamiento de la tecla Intro**, **Emoji personalizados** y **Cambio rápido de cuenta**.
+**Conversaciones** contiene **Carpetas**, **Acciones al deslizar**, **Campo de mensaje**, **Accesos directos en la cabecera del chat**, **Comportamiento de la tecla Intro**, **Emoji personalizados**, **Mensajes de grupo anchos**, **Contraer mensajes largos** y **Cambio rápido de cuenta**.
 
 | Control | Efecto |
 |---|---|
 | Comportamiento de la tecla Intro | **Enviar mensaje** o **Nueva línea**. En un teclado físico, Mayús+Intro siempre inserta una nueva línea. |
+| **Mensajes de grupo anchos** | Oculta las fotos de los remitentes junto a los mensajes de grupo que recibes para que las burbujas tengan más espacio. Los nombres de los remitentes siguen apareciendo dentro de los mensajes. |
+| **Contraer mensajes largos** | Muestra una vista previa de los mensajes largos. |
 | Cambio rápido de cuenta | Muestra tus otros perfiles junto a tu avatar para que puedas cambiar con un toque. |
 
 ### Campo de mensaje
@@ -92,7 +102,7 @@ Un botón aparece solo en los chats donde se aplica. **Miembros** se muestra en 
 
 Las imágenes que añadas aquí se convierten en emojis :shortcode: que puedes usar en mensajes y reacciones, y se guardan en este dispositivo.
 
-1. Abre **Configuración > Conversaciones > Emoji personalizados** y toca **Elegir de Fotos** o **Elegir de Archivos** para seleccionar la imagen que quieres añadir.
+1. Abre **Configuración > Conversaciones > Emoji personalizados** y toca **Elegir fotos** o **Elegir archivos** para seleccionar la imagen que quieres añadir.
 2. Escribe un código corto formado por letras, números y el símbolo _ y toca **Guardar**. Si el código corto ya está en uso, la app avisa de que la imagen nueva reemplazará a la actual. Los emojis integrados tienen prioridad en sus propios códigos cortos.
 
 La imagen debe ser PNG, GIF, WebP o JPEG y pesar 1 MB o menos. Cuando un mensaje, una respuesta o una reacción usa un emoji personalizado, la imagen se cifra y se sube a ese chat para que sus miembros puedan verla. Una edición envía solo el código corto. Al quitar un emoji, se elimina de este dispositivo, mientras que los mensajes que ya enviaste conservan la imagen que se subió con ellos. Un emoji marcado como **Solo visible, no se puede enviar** se puede tocar para quitarlo.
@@ -121,8 +131,9 @@ Las carpetas organizan tu lista de chats en grupos de chats, y al eliminar una c
 |---|---|
 | Nombre de la carpeta, Descripción | Etiquetas de la carpeta. |
 | Incluir todos los chats activos | Incluye todos los chats activos. |
-| Incluir chats siempre / Chats incluidos | Los chats que añadas aquí permanecen en la carpeta aunque queden fuera de las reglas. |
-| Reglas automáticas o Filtros | Los chats se asignan automáticamente. Consulta más abajo. |
+| **Incluir chats siempre** / **Chats incluidos** | Los chats que añadas aquí permanecen en la carpeta aunque no cumplan las reglas. |
+| **Chats excluidos** | Chats que quitaste de esta carpeta. Desmarca uno para volver a incluirlo. |
+| **Filtros** | Los chats que cumplen las reglas se añaden automáticamente. Consulta los detalles más abajo. |
 | Mostrar cuando esté vacía | Mantiene visible la carpeta cuando ningún chat coincide. |
 | Ordenar chats por | Actividad más reciente, Nombre A–Z o No leídos primero. Las invitaciones y los chats fijados aparecen siempre primero, y los chats fijados conservan el orden que definiste. |
 | Vista previa | Muestra qué chats coinciden antes de guardar. |
@@ -130,7 +141,7 @@ Las carpetas organizan tu lista de chats en grupos de chats, y al eliminar una c
 
 Si sales con cambios sin guardar, la app pregunta si quieres **Descartar cambios** o **Seguir editando**. Si falla el guardado, tus ediciones se quedan en pantalla para que puedas intentarlo de nuevo.
 
-Los **Filtros** pueden usar el estado de lectura, las menciones sin leer, las personas (cualquiera, todas o excluidas), el borrador, los mensajes salientes pendientes, silenciado, archivado, los chats aceptados, el tipo de conversación, si el título contiene un texto y fijado. También puedes añadir claves públicas como npub o en hexadecimal. Las condiciones se pueden agrupar con **Cumplir todos** o **Cumplir cualquiera**, y **NO** excluye los chats que coinciden con un grupo. Un conjunto de reglas puede tener hasta 4 niveles y 64 condiciones o grupos. Los ajustes predefinidos incluyen **Todo leído** y **Menciones sin leer**. Todo leído significa que se han leído todos los mensajes, lo que no indica nada sobre si un agente ha terminado su trabajo.
+**Filtros** permite filtrar por estado de lectura, menciones sin leer, personas (cualquiera, todas o excluidas), borradores, mensajes salientes pendientes, chats silenciados, archivados o aceptados, tipo de chat, texto en el título y chats fijados. También puedes añadir claves públicas como npub o en hexadecimal. Puedes agrupar condiciones con **Cumplir todos** o **Cumplir cualquiera**. **Excluir coincidencias (NO)** descarta los chats que coincidan con una condición o grupo. Un conjunto de reglas admite hasta cuatro niveles y 64 condiciones o grupos. Los filtros predefinidos incluyen **Todo leído** y **Menciones sin leer**. El primero solo indica que todos los mensajes se han leído y no indica si un agente ya terminó su trabajo.
 
 Algunas carpetas usan reglas guardadas antiguas. En ellas, los chats que coinciden con cualquier persona o palabra clave también deben cumplir todas las categorías seleccionadas, y un chat eliminado que sigue coincidiendo vuelve a aparecer. Si no se puede leer un conjunto de reglas, la asignación automática se desactiva hasta que reemplaces las reglas. **Reemplazar reglas** conserva el nombre de la carpeta y los chats incluidos.
 
@@ -142,7 +153,7 @@ Algunas carpetas usan reglas guardadas antiguas. En ellas, los chats que coincid
 |---|---|---|
 | Tema | Predeterminado del sistema, Claro, Oscuro, AMOLED | Predeterminado del sistema sigue tu dispositivo. AMOLED usa fondos de negro puro con contornos de burbuja personalizables. |
 | Color de acción | Un acento por tema | Se aplica al perfil activo y deja como están los fondos y las superficies neutras. Se oculta en AMOLED, donde los botones de acción son siempre blancos. **Restablecer valores predeterminados** deshace tu cambio. |
-| Colores de las burbujas | Tus mensajes, Otros mensajes | Se aplica al perfil activo y define los colores de burbuja predeterminados del tema actual. En AMOLED estos colores se aplican a los contornos, y el interior de las burbujas sigue siendo negro puro. Un solo chat puede reemplazar estos colores en todos los temas, y **Restablecer a los colores globales** quita esa sustitución. |
+| **Colores de las burbujas** | **Tus mensajes**, **Otros mensajes** | Cambia los colores de las burbujas para el tema actual en este dispositivo. En AMOLED, los colores se aplican al contorno y el interior de las burbujas sigue siendo negro puro. Cada perfil puede elegir sus propios colores en **Valores predeterminados de chats** y cada chat en **Configuración del chat**. Si guardas **Predeterminado**, se quitan de todos los temas los colores elegidos aquí. |
 | Fuente de la aplicación | Fuente del sistema y otras fuentes | Define la fuente de la app. |
 | Tamaño de fuente | Pequeño, Predeterminado, Grande, Muy grande | Se aplica sobre el ajuste de tamaño de fuente de tu dispositivo. |
 | Fecha y hora | Automático, Fecha, Hora; 12 horas o 24 horas | **Automático sigue el idioma de la app y tu región.** |
@@ -155,11 +166,16 @@ La vista previa de legibilidad muestra un texto de ejemplo. Sus interruptores de
 
 ## Voz e idioma
 
-**Voz e idioma** contiene **Idioma**, **Leer en voz alta**, **Dictado** y **Traducir**.
+**Voz e idioma** contiene **Idioma**, **Mensajes de voz**, **Leer en voz alta**, **Dictado** y **Traducir**.
 
 ### Idioma
 
 **Idioma** cambia el idioma de White Noise en este dispositivo, y el cambio se aplica de inmediato. **Sistema** sigue el idioma definido en los ajustes de Android.
+
+### Notas de voz
+
+- **Enviar mensajes de voz al soltar después de mantener pulsado** está desactivado inicialmente. Si lo activas, la nota de voz que grabas al mantener pulsado el botón se envía en cuanto lo sueltas.
+- **Transcribir automáticamente los mensajes de voz recibidos** muestra transcripciones de los mensajes de voz descargados mientras ves el chat. Necesita Offline Speech to Text, que transcribe en este dispositivo.
 
 ### Leer en voz alta
 
@@ -197,7 +213,8 @@ Si el permiso de notificaciones está desactivado, toca **Permitir notificacione
 
 - **Entrega y batería** permite elegir entre **Notificaciones push** y **Notificaciones** (entrega local). Las notificaciones push usan los servidores de Google (Firebase Cloud Messaging) para activar brevemente White Noise, que después comprueba de forma segura si hay mensajes. La entrega local mantiene abierta una conexión persistente mientras las notificaciones están activadas. La política de batería (Optimizada, Sin restricciones, Restringida o No disponible) puede retrasar la entrega con cualquiera de las dos opciones. Las notificaciones push no están disponibles cuando la compilación no tiene servidor de push, cuando Firebase no está configurado o no puede iniciarse, y en dispositivos sin servicios de Google Play compatibles.
 - **Sonidos y vibración** reproduce una vista previa de los tonos **White Noise Ding** y **White Noise Pulse** y tiene **Añadir a los sonidos de Android**. Elige el sonido de cada categoría en Android. **Silencio durante pódcasts** empieza desactivado en las instalaciones nuevas, y se conserva la elección que guardes. Cuando está activado, los mensajes llegan en silencio mientras suena un pódcast o un audiolibro. Las menciones siguen avisándote.
-- Las **Categorías de notificaciones** son Mensajes directos, Mensajes de grupo, Menciones, Reacciones, Invitaciones, Cambios en la membresía de grupos, Actividad del agente, Actualizaciones de la aplicación y Resumen de notificaciones. Android controla el sonido, la vibración y la importancia de cada una. **Ajustes de notificaciones de Android** las abre.
+- **Perfiles de notificación** pausa las notificaciones según un horario o durante un tiempo, con las excepciones, chats y personas que elijas. Consulta [Notificaciones](/docs/using/notifications/android#notification-profiles).
+- **Categorías de notificaciones** son mensajes directos, mensajes de grupo, menciones, reacciones, respuestas de agentes, tareas completadas por agentes, invitaciones, cambios de miembros del grupo, actualizaciones de la aplicación, inicios de sesión por revisar y seguridad de la cuenta. Android controla el sonido, la vibración y la importancia de cada categoría. **Ajustes de notificaciones de Android** abre los ajustes.
 
 Las vistas previas de mensajes y las demás opciones de notificación se explican en [Notificaciones](/docs/using/notifications/android).
 
@@ -209,17 +226,28 @@ Las vistas previas de mensajes y las demás opciones de notificación se explica
 |---|---|
 | Seguridad de pantalla | Bloquea las capturas de pantalla y las vistas previas en Recientes. Desactívala para permitir capturas de pantalla. |
 | Teclado de incógnito | Pide a tu teclado que no aprenda de lo que escribes. Algunos teclados lo ignoran, así que no se puede garantizar. |
+| **Borrar al desvincular** | Si otro de tus dispositivos desvincula este, borra los chats, los archivos multimedia y las claves de ese perfil en cuanto este dispositivo recibe el aviso de desvinculación. Si está apagado o sin conexión, conserva los datos hasta la próxima vez que se conecte. |
 | Requerir autenticación del dispositivo | Pide el bloqueo de pantalla de tu dispositivo cuando vuelves a White Noise. Configura antes un bloqueo de pantalla con **Abrir los ajustes de seguridad de Android**. |
 | Bloqueo automático | Define cuánto tiempo puede permanecer White Noise en segundo plano antes de volver a pedir el bloqueo de pantalla, desde inmediatamente hasta 15 minutos. |
 | Personas bloqueadas | Muestra las personas que bloqueaste. Allí puedes desbloquearlas. |
 | Mensajes temporales predeterminados | Se aplica a los chats y grupos nuevos que inicia este perfil. Las conversaciones existentes conservan su ajuste, y puedes cambiar cada una más adelante. |
 | Diagnóstico y mejoras | Uso compartido opcional de datos de uso y de registros técnicos. Consulta [Diagnósticos de Android](/docs/settings/android/diagnostics). |
 
-La seguridad de pantalla, el teclado de incógnito y la autenticación del dispositivo son ajustes del dispositivo. Consulta [Privacidad](/docs/using/privacy/android).
+**Seguridad de pantalla**, **Teclado de incógnito**, **Borrar al desvincular** y la autenticación del dispositivo se aplican al dispositivo. Consulta [Privacidad](/docs/using/privacy/android).
 
 ## Datos y almacenamiento
 
-**Datos y almacenamiento** controla las descargas, la calidad del contenido enviado y el espacio que usan los adjuntos en este dispositivo.
+**Datos y almacenamiento** controla las copias del historial, las descargas, la calidad de los archivos multimedia que envías y el espacio que ocupan los archivos adjuntos en este dispositivo. También contiene **Modo de ahorro de datos** y **Borrar todos los datos de la app**.
+
+### Copias de seguridad del historial
+
+**Copias del historial** guarda el historial cifrado de los chats en servidores de archivos en línea (Blossom). Tus relés guardan un registro cifrado que la aplicación usa para encontrar las copias. Solo puedes recuperar mensajes en los chats en los que participa este dispositivo.
+
+1. Abre **Configuración** > **Datos y almacenamiento** > **Copias del historial** y activa **Copias**.
+2. Asegúrate de que nadie pueda ver tu pantalla, toca **Mostrar** y anota tus palabras de recuperación. Las necesitarás para restaurar una copia. Guárdalas en un lugar seguro y toca **Ya las guardé**.
+3. Introduce las dos palabras que te pide la aplicación para confirmar.
+
+El dispositivo que activó las copias guarda una aproximadamente una vez al día mientras se carga y está conectado a Wi-Fi. Para restaurar, primero incorpora el dispositivo nuevo a tus chats. Luego introduce todas tus palabras de recuperación y toca **Restaurar historial**. **Obtener nuevas palabras de recuperación** hace que las copias futuras usen palabras nuevas. Las copias anteriores siguen necesitando las palabras antiguas. **Desactivar copias** impide que se creen nuevas copias. Las que ya guardaste siguen en línea. Si la pantalla dice **Esta versión de White Noise aún no puede crear ni restaurar copias del historial.**, las copias aún no están disponibles para tu perfil.
 
 ### Administrar almacenamiento
 
@@ -237,30 +265,41 @@ Los adjuntos eliminados siguen en sus mensajes, y puedes volver a descargarlos m
 
 Las **Descargas automáticas** te permiten definir una regla distinta para cada tipo de contenido: Fotos, Audio, Vídeos y Archivos. Cada regla abarca Wi-Fi, Datos móviles, Itinerancia y Red de uso medido, o puedes elegir Nunca. Una descarga empieza solo si todas las reglas de red que se aplican la permiten, y siempre puedes descargar el contenido tú mismo.
 
+- **Descargas automáticas de** tiene las opciones **Todos los remitentes** y **Solo personas de confianza**. Con **Solo personas de confianza**, los archivos adjuntos solo se descargan automáticamente si vienen de personas que están en **Gestionar personas de confianza**. Esa lista es privada para el perfil, se queda en el dispositivo y nunca se publica. Si está vacía, se bloquean todas las descargas automáticas. Marcar a alguien como persona de confianza permite que sus adjuntos se descarguen automáticamente y no verifica su identidad.
 - **Cola de descargas**: **Detener descargas automáticas** borra las descargas automáticas en espera de este perfil, mientras que las descargas activas y las que iniciaste tú siguen adelante. **Reanudar descargas automáticas** las vuelve a activar.
 - **Restablecer ajustes de descarga** restaura la regla predeterminada de cada tipo de contenido.
 - **Vistas previas de imágenes en el chat** está desactivado de forma predeterminada. Cuando está activado, los enlaces JPEG directos de Blossom en un chat muestran una vista previa de la imagen. Cargar una vista previa puede revelar tu dirección IP al servidor de la imagen. Cuando está desactivado, el enlace sigue siendo un enlace normal.
+- **Cargar GIFs remotos automáticamente** está desactivado inicialmente. Cargar un GIF comparte tu dirección IP y el GIF solicitado con GIPHY. Si la opción está desactivada, toca un GIF para cargarlo.
 - **Calidad del contenido** del contenido enviado: Baja (unos 150 KB por foto), Estándar (unos 500 KB), Alta (unos 1,5 MB) u Original. La calidad se aplica a las fotos y los mensajes de voz nuevos.
 
 A las fotos siempre se les quitan los datos de ubicación y del dispositivo, incluso en Original. A los vídeos se les quitan las etiquetas del archivo, y el audio importado se envía sin cambios. Consulta [Multimedia](/docs/using/media/android).
 
+**Modo de ahorro de datos** pausa la descarga automática de contenido multimedia, limita a **Baja** la calidad de las fotos, los mensajes de voz y los videos de la cámara que envías, impide que se carguen fotos de perfil en segundo plano y pospone las comprobaciones automáticas de actualizaciones. Al desactivarlo, se restablecen los ajustes de descarga y calidad que tenías guardados.
+
+### Borra todos los datos de la aplicación
+
+> **Advertencia:** esta acción elimina de forma permanente todos los perfiles de este dispositivo junto con sus chats, mensajes, archivos multimedia y claves guardadas. También elimina de los relés sus claves de invitación y borra los ajustes, borradores, notificaciones, accesos directos y contenido de los widgets de White Noise. Los archivos que guardaste en el teléfono se conservan. Haz primero una copia de seguridad de tus claves privadas si quieres volver a iniciar sesión.
+
+Toca **Borrar todos los datos de la app**, revisa la lista y escribe **ERASE** para confirmar. Si la autenticación del dispositivo está activada, la aplicación te pide primero que desbloquees la pantalla. White Noise se cierra al terminar y la próxima vez que lo abras mostrará la pantalla de bienvenida.
+
 ## Agentes de IA
 
-Usa **Agentes de IA** para conectar un asistente que se ejecuta en una computadora o un servidor que controlas. Cada agente tiene su propia cuenta, y chateas con él como en cualquier otro chat cifrado de extremo a extremo. **Conectores** enumera las opciones.
+Usa **Agentes de IA** para conectar un asistente que se ejecuta en una computadora o servidor que controlas. Cada agente tiene su propia cuenta. Puedes hablar con él como en cualquier otro chat cifrado de extremo a extremo. **Funciona con** muestra los programas de agentes compatibles con la configuración, como Claude Code, Codex, Cursor y OpenCode.
 
-1. Elige un conector y toca **Copiar indicación**. No se copia nada hasta que lo toques.
-2. Pega la indicación en ese agente. Solo comparte tu clave pública y le pide al agente que obtenga tu aprobación antes de instalar nada. Úsala solo con un agente en el que confíes.
-3. Cuando el agente te dé su npub, añádelo como contacto e inicia un chat. **Copiar clave pública** copia la tuya.
+1. Toca **Copiar instrucción de configuración**. No se copia nada hasta que lo tocas.
+2. Pega las instrucciones en el agente de tu computadora. Solo comparten tu clave pública y le piden al agente que explique su plan y espere tu aprobación antes de hacer cambios. Úsalas solo con un agente de confianza.
+3. Cuando el agente muestre su clave pública o enlace de perfil, toca **Revisar la llave del agente**, pégalo y toca **Comprobar llave**. Compara la clave con la que muestra el agente y toca **Abrir perfil** para iniciar un chat. **Copiar clave pública** copia la tuya.
 
-**Documentación del conector de agentes** abre en tu navegador los scripts de instalación, las comprobaciones de estado y la resolución de problemas. Usa un grupo distinto para cada proyecto.
+**Leer la guía de configuración** abre las instrucciones de configuración en tu navegador. Usa un grupo distinto para cada proyecto. Consulta [Chatea con agentes de IA](/docs/using/agents/android).
 
 ## Ayuda y soporte
 
 | Fila | Efecto |
 |---|---|
+| **Conoce White Noise** | Un recorrido breve por la aplicación, con temas que van de cómo encontrar personas y grupos a privacidad y agentes de IA. El chat de práctica no envía nada. |
 | Ayuda > Informar de un error | Abre una pantalla de revisión. No se adjunta nada, y las incidencias de GitHub son públicas, así que revisa lo que añades. Toca **Abrir GitHub** para abrir el formulario de la incidencia en tu navegador. Consulta [Informar de un problema](/docs/troubleshooting/report-problem#android-bug-report-screen). |
 | Ayuda > Acerca de y licencias | Muestra la versión, la compilación y la versión de MarmotKit, las licencias de código abierto y la política de privacidad. |
-| Chatear con soporte | Inicia un chat con el soporte de White Noise. Aparece solo mientras hay un perfil activo, y ese perfil necesita antes un relé de recepción publicado. Si no lo tiene, toca **Abrir relés**. |
+| **Habla con el equipo de White Noise** | Abre **Soporte de White Noise**, donde **Iniciar chat** inicia un chat con el equipo de soporte desde tu perfil activo o abre el que ya tienes. La opción solo aparece mientras hay un perfil activo, y el perfil necesita un relé de recepción publicado. Si le falta, toca **Abrir relés**. |
 | Donar | Abre la página de donaciones en tu navegador. Donar es opcional, y la app no envía ningún dato a esa página. |
 | Herramientas de desarrollo | Consulta más abajo. |
 
@@ -268,8 +307,9 @@ Usa **Agentes de IA** para conectar un asistente que se ejecuta en una computado
 
 Las **Herramientas de desarrollo** son solo para desarrollo y pruebas, porque pueden exponer información técnica y cambiar el comportamiento de la app. Abre **Configuración > Ayuda y soporte > Herramientas de desarrollo**. Para mostrar la fila **Desarrollador** en **Acerca de y licencias**, toca **Versión** siete veces. La app confirma que las herramientas están desbloqueadas.
 
-- **Modo desarrollador** es un interruptor. Al activarlo se añaden **Grupos en cuarentena**, **Streaming debug** (depuración de streaming) y **Diagnóstico**.
+- **Modo desarrollador** es un interruptor. Al activarlo aparecen **Grupos en cuarentena**, **Streaming debug**, **Diagnóstico** y **Review environment**.
 - **Gestión de paquetes de llaves** se muestra siempre. Enumera tus claves de invitación publicadas. Consulta [Identidad y claves](/docs/settings/identity).
 - **Grupos en cuarentena** enumera los grupos que no se pudieron cargar de forma segura. **Reintentar recuperación** conserva tu historial y deja sin cambios tu pertenencia al grupo.
 - **Streaming debug** muestra eventos de flujo de agentes y de señalización MLS dentro de las conversaciones.
-- **Diagnóstico** muestra el estado de los relés y los registros de rendimiento. Consulta [Diagnósticos de Android](/docs/settings/android/diagnostics).
+- **Diagnóstico** muestra el estado de los relés y detalles internos de MLS. Consulta [Diagnósticos de Android](/docs/settings/android/diagnostics).
+- **Review environment** crea un chat de prueba con un segundo perfil. Al crearlo, se añade ese perfil y se publican en tus relés eventos reales de perfil, paquete de claves, grupo y mensaje. **Clear saved demo setup** borra solo el registro guardado y conserva el perfil, el chat y los eventos publicados.

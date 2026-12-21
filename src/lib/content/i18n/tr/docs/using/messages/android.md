@@ -62,7 +62,7 @@ Yüklenmemiş bir çıkartma **Yüklemek için dokun** veya **Yeniden denemek i�
 
 ### Bir mesajı sesli okuma
 
-Bir metin mesajına basılı tutun, ardından **Yüksek Sesle Oku**'yı seçin. Önce [konuşma motoru ayarlarını](/docs/settings/android#read-aloud) gözden geçirin: ayrı bir motor, şifresi çözülmüş mesaj metnini alabilir.
+Bir metin mesajına basılı tutun, ardından **Yüksek sesle oku**'yı seçin. Önce [konuşma motoru ayarlarını](/docs/settings/android#read-aloud) gözden geçirin: ayrı bir motor, şifresi çözülmüş mesaj metnini alabilir.
 
 Duraklatmak veya sürdürmek için **Okumayı duraklat** ve **Okumaya devam et**'i kullanın. Cümle okları ve mesaj atlama düğmeleri pasajlar arasında gezinir; hız denetimi oynatma hızını değiştirir. **Okumayı durdur** oynatmayı sonlandırır. Okunan mesaj hâlâ mevcutsa ona dönmek için denetim çubuğunun gövdesine dokunun.
 
@@ -92,7 +92,7 @@ Yazdıklarınızı çevirmek için mesaj alanına **Çevir** kısayolunu ekleyin
 4. **Anket bitişi** altında **Bitiş tarihi yok**, hazır bir seçenek veya **Özel zaman**'ı seçin. Özel bir süre 1 saniyeyle 30 gün arasında herhangi bir değer olabilir.
 5. **Anketi yayınla**'ya dokunun.
 
-Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** anketinde farklı bir seçeneğe dokunmak önceki seçiminizin yerini alır. **Çoklu seçim** anketinde bir seçeneğe dokunmak onu seçer veya seçimini kaldırır, ancak kalan son seçiminizi kaldıramazsınız. Her seçeneği kimin seçtiğini görmek için **Oyları gör**'e dokunun. Kapanmış bir anket artık oy kabul etmez.
+Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** anketinde farklı bir seçeneğe dokunmak önceki seçiminizin yerine geçer. **Çoklu seçim** anketinde seçenekleri işaretlemek veya işaretlerini kaldırmak için üzerlerine dokunun. Her iki anket türünde de tüm seçimlerinizi kaldırmak için **Oyu geri çek** düğmesine dokunun. Her seçeneği kimin belirlediğini görmek için **Oyları gör** düğmesine dokunun. Kapanan anket artık oy kabul etmez.
 
 ## Bir mesajla işlem yapma
 
@@ -103,12 +103,12 @@ Oyunuzu hemen göndermek için anketteki bir seçeneğe dokunun. **Tek seçim** 
 - **Seç** çoklu seçimi başlatır, **Metin seç** ise metnin bir bölümünü vurgulamanızı sağlar.
 - **Kopyala** ve mesajı seçtiğiniz Android uygulamasına veren **Paylaş**. Bu uygulama White Noise'un dışındadır.
 - **Kaydet**, mesajın eklerini cihazınıza kaydeder.
-- **Yüksek Sesle Oku** ve hemen ardından listelenen bir kod okuma seçeneği.
+- **Yüksek sesle oku** ve hemen ardından listelenen bir kod okuma seçeneği.
 - **Çevir**: bkz. [Bir mesajı çevirme](#translate-a-message).
 - **İlet**: **Şuraya ilet** içinde **Sohbet ara** veya **Son sohbetler** ile sohbetleri bulun ya da **Klasöre göre seç**'e geçin. Bir veya daha fazla sohbet seçin, ardından **İlet**'e dokunun. İlerleme örneğin **3 sohbetin 2 tanesine iletildi** şeklinde görünür; burada **Yeniden dene** veya **İptal**'i seçebilir ya da ilerleme mesajını **Kapat**abilirsiniz. Bir ekin önce yüklemeyi bitirmesi veya indirilmesi gerekiyorsa eylem bunu size söyler.
-- **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja Git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
+- **Ekranda tut**: mesajı **Ekranda tutulanlar** kartı olarak sabitler. **Ekranda tutulan mesaj seçenekleri** arasında **Mesaja git**, **Üste taşı**, **Alta taşı**, **Diğer tarafa taşı**, **Bu mesajı ekrandan kaldır** ve **Ekranda tutulan tüm mesajları kaldır** bulunur.
 - **Daha az göster**: genişlettiğiniz uzun bir mesajı daraltır.
-- **Bilgi**: **Durum**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
+- **Bilgi**: **Mesaj ayrıntıları**, **Gönderildi**, **Alındı**, **Kaybolur** ve **Tepkiler**'i gösteren **Mesaj ayrıntıları**'nı, ayrıca **Mesaj kimliğini kopyala** ve **Gönderenin açık anahtarını kopyala**'yı açar.
 - **Bildir**: bkz. [Bir mesajı bildirme](#report-a-message).
 
 Mesaj alanı kısayolları, **Ek ekle** menü satırları, mesaj eylemleri, sohbet eylemleri ve Ayarlar satırları gibi bazı düğmelere ve satırlara basılı tutarak ne yaptıklarının kısa bir açıklamasını okuyun. Basılı tuttuğunuzda denetim çalışmaz.
@@ -128,6 +128,8 @@ Bir kart **Etkinlik bulunamadı**, **Bu etkinlik doğrulanamadı.** veya **Bu et
 ### Bir mesaja tepki verme
 
 Bir mesaja basılı tutun, ardından bir tepkiye dokunun. Diğerleri için **Emoji seçiciyi aç**'a dokunun ve **Emoji ara**'yı kullanın. **Tepkileri yapılandır**, hızlı tepkilerinizi değiştirir: değiştirmek için bir emojiye dokunun veya **Tepki ekle**'yi kullanın. Kimin tepki verdiğini görmek için **Tepkiler**'i açın, **Tümü** ile filtreleyin ve kendi tepkinizin yanındaki **Kaldırmak için dokun**'a dokunun.
+
+**Tepkileri yapılandır** ekranında **Çift dokunma tepkisi** altında hızlı tepkilerinizden birini seçin. Tepkiyi göndermek için başkasının mesajının metnine iki kez dokunun. Kısayolu devre dışı bırakmak için **Kapalı** seçeneğini belirleyin.
 
 ### Bir mesajı düzenleme
 
@@ -163,7 +165,7 @@ Uygulama, zaten yüklenmiş olanların yanı sıra daha eski mesajlarda da arar.
 
 ### Tüm sohbetlerde arama
 
-Sohbet listesinde arama alanına (**Sohbet ara**) dokunun. Sonuçları daraltmak için **Filtreler**'i, sıfırlamak için **Tümünü temizle**'yi kullanın. Filtre grupları **Sohbetler**, **Gönderenler**, **Tarih**, **İçerik**, **Klasörler** ve **Sohbet türü**'dür (**Doğrudan sohbetler** veya **Gruplar**).
+Sohbet listesinde arama alanına (**Sohbet ara**) dokunun. Aramanızı sesli söylemek için alan boşken mikrofona dokunun. Sonuçları daraltmak için **Filtreler**, filtreleri sıfırlamak için **Tümünü temizle** seçeneğini kullanın. Filtre grupları **Sohbetler**, **Gönderenler**, **Tarih**, **İçerik**, **Klasörler** ve **Sohbet türü** (**Doğrudan sohbetler** veya **Gruplar**) seçenekleridir.
 
 - **Tarih**: **Son 7 gün**, **Son 30 gün** veya **Özel aralık…**. Bitiş tarihi başlangıç tarihiyle aynı gün veya sonrası olmalıdır.
 - **İçerik**: **Metin**, **Bağlantılar**, **Görseller ve video**, **Ses ve sesli mesaj**, **Dosyalar ve belgeler** veya **Herhangi bir ek**.

@@ -4,10 +4,19 @@ Android için White Noise'ın isteğe bağlı iki paylaşım anahtarı vardır v
 
 ## Denetimleri açma
 
-1. **Ayarlar > Gizlilik ve Güvenlik** yolunu açın.
-2. **Tanılama ve İyileştirmeler**'e dokunun. Satır değeri Açık, Kullanım, Günlükler veya Kapalı gösterir. Ekranın başında **Kullanım ve telemetri verilerini paylaş** ve **Grup tanılama günlüklerini paylaş** bulunur, ardından **Denetim günlüğü gönderimi** ve **Saklanan Tanılama Günlükleri** gelir.
+1. **Ayarlar > Gizlilik ve güvenlik** yolunu açın.
+2. **Tanılama ve iyileştirmeler**'e dokunun. Satır değeri Açık, Kullanım, Günlükler veya Kapalı gösterir. Ekranın başında **Kullanım ve telemetri verilerini paylaş** ve **Grup tanılama günlüklerini paylaş** bulunur, ardından **Denetim günlüğü gönderimi** ve **Saklanan tanılama günlükleri** gelir.
 
 Ekran **Ayarlar yüklenemedi veya kaydedilemedi.** gösteriyorsa **Yeniden dene**'ye dokunun. **Kullanım paylaşımı artık özellik etkinliğini de içeriyor. İnceleyip yeniden seçin.** gösteriyorsa açıklamayı inceleyin ve yeniden seçin.
+
+## White Noise ilk kez sorduğunda
+
+Yeni kurulumda White Noise tanılama günlüklerini yalnızca bu cihazda kaydeder ve yüklemeyi kapalı tutar. Bir sohbetiniz olduğunda veya yaklaşık beş dakikalık kullanımdan sonra sohbet listesinde **Hataları daha hızlı düzeltmemize yardım edin** görünür.
+
+- **İncele ve paylaş**, **Kullanım verilerini paylaş** ve **Tanılama günlüklerini paylaş** seçeneklerinin yer aldığı **White Noise’u İyileştirmeye Yardım Et** ekranını açar. Her seçeneğin altındaki **Ayrıntılar** nelerin paylaşılacağını listeler. **Tanılama günlüklerini paylaş** seçeneğini açtığınızda cihazdaki paylaşılabilir günlükler de yüklenebilir. Her anahtar, ek bir onay penceresi açılmadan devreye girer.
+- **Hayır, teşekkürler** iki seçeneği de kapalı bırakır ve kurulumdan bu yana tutulan günlükleri siler.
+
+Paneli paylaşım yapmadan kapatırsanız veya soruyu 24 saat yanıtlamazsanız günlük kaydı yine durur ve bu günlükler silinir. Kullanım verilerinin toplanması, kullanım verileri paylaşımını açtığınızda başlar.
 
 ## Kullanım ve telemetri verilerini paylaşma
 
@@ -37,7 +46,7 @@ White Noise sunucuları grup tanılama günlüklerini 30 gün, telemetriyi 90 g�
 | Yapılandırılmadı, Bu sürümde kullanılamıyor | Paylaşım bu sürümde devre dışı. |
 | Yapılandırma reddedildi | Yapılandırma reddedildi. |
 | Yüklenmedi | Durum henüz yüklenmedi. |
-| Ayarlar yüklenemedi veya kaydedilemedi | **Yeniden dene**'ye dokunun. |
+| Ayarlar yüklenemedi veya kaydedilemedi. | **Yeniden dene**'ye dokunun. |
 
 ## Denetim günlüğü gönderimi
 
@@ -58,7 +67,7 @@ Yalnızca bazı dosyaları dışa aktarmak için **Denetim dosyalarını seç**'
 
 Her şeyi dışa aktarmak için:
 
-1. **Saklanan Tanılama Günlükleri** altında **Tanılama Günlüklerini Dışa Aktar**'a dokunun.
+1. **Saklanan tanılama günlükleri** altında **Tanılama günlüklerini dışa aktar**'a dokunun.
 2. Günlüklerin teknik tanımlayıcılar ve etkinlik ayrıntıları içerdiğini belirten uyarıyı okuyun, ardından **Devam**'a dokunun.
 3. **Cihaza kaydet** veya **Paylaş**'ı seçin.
 
@@ -66,8 +75,8 @@ Günlükler tek bir .zip dosyasında paketlenir. Dosyayı yalnızca güvendiğin
 
 ## Saklanan günlükleri temizleme
 
-1. **Tanılama Günlüklerini Temizle**'ye dokunun.
-2. **Günlükleri Temizle** ile onaylayın.
+1. **Tanılama günlüklerini temizle**'ye dokunun.
+2. **Günlükleri temizle** ile onaylayın.
 
 **Tanılama günlükleri temizlensin mi?** iletişim kutusu, bunun her profilin tanılama günlüklerini bu cihazdan kalıcı olarak sileceği konusunda uyarır. Paylaşım ayarlarınız olduğu gibi kalır ve zaten yüklenmiş kopyalar sunucularda kalır.
 
@@ -79,4 +88,4 @@ Günlükler tek bir .zip dosyasında paketlenir. Dosyayı yalnızca güvendiğin
 
 ## Sorun bildirme
 
-**Ayarlar > Yardım ve destek > Yardım > Hata bildir**, hiçbir şeyin eklenmediğini belirten bir inceleme ekranı açar, ardından boş bir herkese açık GitHub formu açar. Orada eklediğiniz her şey herkese açık olur; bu yüzden günlük eklerseniz önce dışa aktarın ve gizli tutmak istediğiniz her şeyi kaldırın. **Destek ile sohbet**'i de kullanabilirsiniz. Bkz. [Sorun bildirme](/docs/troubleshooting/report-problem).
+**Ayarlar > Yardım ve destek > Yardım > Hata bildir** seçeneği önce hiçbir dosya eklenmediğini belirten bir inceleme ekranını, ardından GitHub’da herkese açık boş bir formu açar. Oraya eklediğiniz her şey herkese açık olur. Günlük ekleyecekseniz önce dışa aktarın ve gizli kalmasını istediğiniz bilgileri kaldırın. **Yardım ve destek** altında **White Noise ekibiyle konuş** seçeneğine, ardından **White Noise Destek** ekranında **Sohbet başlat** düğmesine de dokunabilirsiniz. Satır yalnızca bir profil etkinken görünür ve o profilin önce yayımlanmış bir alıcı rölesinin olması gerekir. [Sorun bildirme](/docs/troubleshooting/report-problem) sayfasına bakın.

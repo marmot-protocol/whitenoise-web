@@ -230,5 +230,13 @@
     "using/privacy/linux": {
         "title": "Datenschutzeinstellungen",
         "description": "Nutze das Sperren des Linux-Tresors, Link- und Kartenoptionen, Benachrichtigungsvorschauen, das Blockieren von Kontakten und Proxy-Einstellungen, ohne von einer Verschlüsselung des ganzen Ordners auszugehen."
+    },
+    "using/devices/android": {
+        "title": "Verknüpfte Geräte",
+        "description": "Verknüpfe unter Android ein weiteres Gerät mit deinem White-Noise-Konto, prüfe, ob es synchronisiert wird, und entferne es."
+    },
+    "using/agents/android": {
+        "title": "Mit KI-Agenten chatten",
+        "description": "Verfolge, steuere, genehmige und stoppe die Arbeit eines KI-Agenten in einem White-Noise-Chat unter Android."
     }
 }

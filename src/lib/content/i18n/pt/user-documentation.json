@@ -175,6 +175,14 @@
         "title": "Compatibilidade",
         "description": "Consulte os requisitos de cada plataforma e as bases de verificação registradas."
     },
+    "using/devices/android": {
+        "title": "Dispositivos vinculados",
+        "description": "Vincule um dispositivo à sua conta do White Noise no Android, confira o status da sincronização e remova o dispositivo."
+    },
+    "using/agents/android": {
+        "title": "Conversar com agentes de IA",
+        "description": "Acompanhe, oriente, aprove e interrompa o trabalho de um agente de IA em uma conversa do White Noise para Android."
+    },
     "settings/android/translation": {
         "title": "Traduzir mensagens",
         "description": "Instale o Offline Translator e escolha os idiomas de tradução."

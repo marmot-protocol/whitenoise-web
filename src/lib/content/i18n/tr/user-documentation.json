@@ -91,6 +91,14 @@
         "title": "Hesabınızı yedekleyin ve kurtarın",
         "description": "Özel anahtarınızı yedekleyin, oturumu kapatın veya bu Android cihazdaki bir hesabı silin."
     },
+    "using/devices/android": {
+        "title": "Bağlı cihazlar",
+        "description": "Android’de White Noise hesabınıza başka bir cihaz bağlayın, eşitleme durumunu kontrol edin ve cihazı kaldırın."
+    },
+    "using/agents/android": {
+        "title": "Yapay zekâ ajanlarıyla sohbet edin",
+        "description": "Android’de bir White Noise sohbetinde yapay zekâ ajanının çalışmasını izleyin, yönlendirin, onaylayın ve durdurun."
+    },
     "using/recovery/ios": {
         "title": "Hesabınızı yedekleyin ve kurtarın",
         "description": "iPhone'da özel anahtarınızı dışa aktarın, onunla giriş yapın, oturumu kapatın veya bir profili silin."

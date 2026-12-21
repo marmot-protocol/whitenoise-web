@@ -19,8 +19,8 @@ iOS 18 veya daha yenisi gerekir. App Store'dan edinin; bkz. [İndir](/download).
 
 Android 11 veya daha yenisi gerekir. Zapstore (önerilir), Google Play veya GitHub'dan edinin; bkz. [İndir](/download).
 
-- Sürüm: `android-v2026.11.17`, 27 numaralı yapı, `045fd9be34aa05de3347a9337622c6a671a8a703` kaynağı.
-- Kanıt: sürümün kaynak incelemesi. Cihazda çekilen İngilizce ekran görüntüleri, [3879 numaralı pull request](https://github.com/marmot-protocol/whitenoise-android/pull/3879)'in CI önizleme yapısından, `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221` kaynağıyla, Android SDK 37 ve yapay test verileriyle alındı; bir cihazda gezinilerek hazırlandı. Bu yapı yayımlanan sürümden önceye aittir. Arada medya ve resim yüklemeyle ilgili dört değişiklik, sohbet başlığı kısayolları, PDF ve HTML okuyucusu ve Üyeler sayfası için bir düzeltme eklendi. Bunların hiçbiri gösterilen ekranları değiştirmez.
+- İncelenen kaynak: 2026.12.18 sürümü, 31 numaralı derleme, `a9e483251263dc3d31e32530527958b93eb4e98f` commit’i.
+- Kanıt: kaynak kod incelemesi. İngilizce ekran görüntüleri, [3879 numaralı pull request](https://github.com/marmot-protocol/whitenoise-android/pull/3879) için hazırlanan CI önizleme derlemesinde, `f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221` kaynağı, Android SDK 37 ve sentetik test verileriyle bir cihazda gezinilerek alındı. Bu derleme 2026.11.17 sürümünden öncedir. O zamandan beri bazı ekranlar değişti. Ekran görüntüsü uygulamadan farklıysa kılavuzun metni incelenen kaynak kodu esas alır.
 - Eksik denetimler: tam teslim testi.
 
 Diğer dillerdeki Android ekran görüntüleri, [PR 4289](https://github.com/marmot-protocol/whitenoise-android/pull/4289) için hazırlanan CI önizleme yapısında yapay test verileriyle alındı.
@@ -45,10 +45,10 @@ Web sitesindeki güncel kurulum kılavuzu Mac ve Linux'u listeler. Windows deste
 
 - iOS ve Android talimatları yukarıdaki incelenen kaynakları kullanır. iOS ekran görüntüleri, ayrı ayrı tanımlanmış iki yerel yapıya yayılır. Bir denetim farklıysa uygulama sürümünüzü kendi platform temeliyle karşılaştırın ve daha yeni bir sürüm varsa uygulamayı güncelleyin.
 - Linux talimatları, herkese açık sürümden daha yeni denetimler içerebilen yukarıdaki incelenen kaynağı kullanır. Linux uygulaması parolayla şifrelenmiş bir kasa kullanır ve kendi yedekleme yöntemi vardır; telefon kurtarma talimatları bu kasa için geçerli değildir.
-- Cihaz ekran görüntüleri yapay test verileri kullanır ve uygulamada nasıl gezineceğinizi gösterir. Gerçek cihazlar arasında mesaj teslimi kapsamlarının dışındaydı. Uygulamanın ek görselleri, Android projesinin incelenen kaynak sürümündeki arayüz referans görsellerinden alınmıştır. Denetimleri gösterir, ancak bu özelliklerin bir cihazda çalıştığını iddia etmez.
+- Cihaz ekran görüntüleri sentetik test verileri kullanır ve uygulamada nasıl gezinileceğini gösterir. Gerçek cihazlar arasında mesaj teslimi bu çalışmanın kapsamı dışındaydı. Diğer uygulama görselleri, Android projesinin kaynak deposundaki 2026.11.17 sürümüne ait arayüz çizimlerini kullanır. Bu görseller denetimleri gösterir ancak özelliklerin cihazda çalıştırıldığını belgelemez.
 - Kılavuzlar bu kaynaklara göre denetlendi ve her sürümde uçtan uca test edilmiş değildir.
 - Karışık uygulama sürümleri ve karışık istemciler bir bütün olarak birlikte test edilmemiştir.
-- Bağlı cihazlar hâlâ geliştirme aşamasındadır. İkinci bir kurulum geçmişinizi eşitlemez.
+- Android’de aynı hesabı birden fazla cihazda kullanmak için cihazlarınızı bağlayın. Cihazlar uyumlu sohbetlere katılabilir ve önceki mesajları alabilir. [Bağlı cihazlar](/docs/using/devices/android) sayfasına bakın.
 - Ajan bağlayıcıları Mac veya Linux bilgisayarınızda, telefon uygulamasından ayrı çalışır.
 
 Sabitlenmiş MDK kaynağı, Rust araç zinciri ve odaklı test sonucu için [Derleme hızlı başlangıcı](/docs/build/quickstart) sayfasına bakın.

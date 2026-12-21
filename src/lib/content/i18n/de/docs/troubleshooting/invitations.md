@@ -13,7 +13,7 @@ Deinen öffentlichen Schlüssel kannst du bedenkenlos teilen. Halte deinen priva
 3. Prüfe die Relays. Alle in einer Unterhaltung brauchen einen gemeinsamen Weg, um Nachrichten auszutauschen. Wenn einer von euch eine eigene Relay-Liste nutzt, stelle sicher, dass ihr beide mindestens ein gemeinsames Relay erreichen könnt.
 4. Prüfe die Einladungslisten beider Personen, bevor du eine weitere Unterhaltung beginnst. Nutze die Option für einen erneuten Versuch, falls White Noise eine anbietet. Unter Android zeigt eine empfangene Einladung **Annehmen** und **Ablehnen** oder **Einladung ausstehend**. Wenn dort **Einladung konnte nicht geprüft werden** steht, tippe auf **Erneut versuchen**. Wenn du neu beginnst, kann eine doppelte Unterhaltung entstehen.
 5. Füge bei einem Agenten den öffentlichen Schlüssel des Agenten unter Neue Nachricht hinzu. Sende eine kurze Testnachricht von dem Konto, das du bei der Einrichtung autorisiert hast. Wenn der Agent stumm bleibt, prüfe, ob der Connector läuft und ob dein Konto auf seiner Liste erlaubter Absender steht.
-6. In Gruppen mit 150 oder mehr Mitgliedern warnt Android, dass zusätzliche Einladungen möglicherweise nicht zuverlässig zugestellt werden. Prüfe, ob das neue Mitglied die Gruppe sieht, bevor du dich darauf verlässt.
+6. In Gruppen mit mindestens 1.000 Mitgliedern warnt Android, dass weitere Einladungen möglicherweise nicht zuverlässig zugestellt werden. Prüfe, ob das neue Mitglied die Gruppe sieht, bevor du dich darauf verlässt.
 7. Wenn du aus einer Gruppe entfernt wurdest, bitte einen Admin, dich erneut hinzuzufügen. Nachrichten, die gesendet wurden, während du nicht Mitglied warst, bleiben für dich unerreichbar.
 
 ## Erwartetes Ergebnis

@@ -7,7 +7,16 @@ O White Noise para Android tem dois botões opcionais de compartilhamento, e os 
 1. Abra **Configurações > Privacidade e segurança**.
 2. Toque em **Diagnóstico e melhorias**. O valor da linha mostra Ativado, Uso, Registros ou Desativado. A tela abre com **Compartilhar uso e telemetria** e **Compartilhar logs de diagnóstico de grupos**, depois **Envio de registos de auditoria** e **Logs de diagnóstico armazenados**.
 
-Se a tela mostrar **Não foi possível carregar ou salvar as configurações**, toque em **Tentar novamente**. Se mostrar **O compartilhamento de uso agora inclui a atividade dos recursos. Revise e escolha novamente.**, leia o aviso e escolha de novo.
+Se a tela mostrar **Não foi possível carregar ou salvar as configurações.**, toque em **Tentar novamente**. Se mostrar **O compartilhamento de uso agora inclui a atividade dos recursos. Revise e escolha novamente.**, leia o aviso e escolha novamente.
+
+## Quando o White Noise pergunta pela primeira vez
+
+Em uma instalação nova, o White Noise grava registros de diagnóstico só neste dispositivo, sem enviá-los. Quando você tem uma conversa ou após cerca de cinco minutos de uso, a lista de conversas mostra **Ajude a corrigir bugs mais rápido**.
+
+- **Revisar e compartilhar** abre **Ajude a melhorar o White Noise**, com **Compartilhar dados de uso** e **Compartilhar registros de diagnóstico**. A opção **Detalhes**, abaixo de cada chave, lista quais dados ela compartilha. Ativar **Compartilhar registros de diagnóstico** também pode enviar os registros elegíveis que já estão no dispositivo. Cada chave entra em vigor sem outro aviso de confirmação.
+- **Não, obrigado** mantém as duas opções desativadas e apaga os registros guardados desde a configuração.
+
+Fechar o painel sem compartilhar nada ou deixar a pergunta sem resposta por 24 horas também interrompe a gravação e apaga esses registros. Os dados de uso só são coletados depois que você ativa o compartilhamento.
 
 ## Compartilhar uso e telemetria
 
@@ -37,7 +46,7 @@ Os servidores do White Noise excluem os logs de diagnóstico de grupos após 30 
 | Não configurado, Indisponível nesta versão | O compartilhamento está desativado nesta versão. |
 | Configuração rejeitada | A configuração foi recusada. |
 | Não carregado | O status ainda não foi carregado. |
-| Não foi possível carregar ou salvar as configurações | Toque em **Tentar novamente**. |
+| **Não foi possível carregar ou salvar as configurações.** | Toque em **Tentar novamente**. |
 
 ## Envio de registos de auditoria
 
@@ -79,4 +88,4 @@ Os **Registos de desempenho** coletam medições de tempo que preservam a privac
 
 ## Informar um problema
 
-**Configurações > Ajuda e suporte > Ajuda > Relatar um bug** abre uma tela de revisão que diz que nada está anexado e depois abre um formulário público vazio do GitHub. Tudo o que você adicionar ali se torna público, então, se anexar logs, exporte-os primeiro e remova o que quiser manter privado. Você também pode usar **Conversar com o suporte**. Veja [Informar um problema](/docs/troubleshooting/report-problem).
+**Configurações** > **Ajuda e suporte** > **Ajuda** > **Relatar um bug** abre uma tela de revisão que informa que nada foi anexado e depois abre um formulário público vazio no GitHub. Tudo que você adicionar será público. Se for anexar registros, exporte-os primeiro e remova qualquer dado que queira manter em sigilo. Você também pode tocar em **Fale com a equipe do White Noise**, em **Ajuda e suporte**, e depois em **Iniciar conversa**, na tela **Suporte do White Noise**. A opção só aparece enquanto há um perfil ativo, e esse perfil precisa ter um relay de recebimento publicado. Veja [Relatar um problema](/docs/troubleshooting/report-problem).

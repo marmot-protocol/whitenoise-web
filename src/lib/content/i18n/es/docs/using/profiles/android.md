@@ -17,7 +17,7 @@ Resultado esperado: aparece **Guardando perfil…** mientras White Noise publica
 ## Añade una foto o un banner
 
 1. Toca **Añadir foto** o **Añadir banner**. Si ya tienes uno, toca **Cambiar foto** o **Cambiar banner**.
-2. Elige **Elegir fotos** o **Elegir archivos** para usar una imagen de tu dispositivo, o elige **Buscar imagen en la web**. Los enlaces de imagen deben ser URL HTTPS públicas.
+2. Elige **Elegir fotos** o **Elegir archivos** para usar una imagen de tu dispositivo, o elige **Buscar imagen en la web**. Los enlaces a imágenes deben ser URL HTTPS públicas.
 3. Para quitar una imagen de tu perfil, elige **Eliminar foto** o **Quitar banner**.
 
 **Subiendo…** permanece en pantalla hasta que la imagen se almacena.
@@ -34,17 +34,19 @@ White Noise muestra **Configura tu perfil** hasta que añades un nombre. Despué
 
 <figure><a href="/docs/android/share-qr.svg"><img src="/docs/android/share-qr.svg" alt="Pantalla Compartir y conectar con Compartir URL del perfil, Compartir imagen del perfil y Guardar en la galería sobre un código QR de perfil de ejemplo y Escanear código QR." loading="lazy" width="360" height="780" /></a><figcaption class="type-small">Compartir y conectar muestra el código QR de tu perfil. Su menú de compartir puede compartir un enlace o una tarjeta del perfil, o guardar la tarjeta en tu galería. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-Abre **Compartir y conectar** tocando la fila de tu perfil en la parte superior de **Configuración**:
+Toca tu perfil en la parte superior de **Configuración** para abrir **Compartir y conectar**.
 
 - Deja que alguien escanee tu **Perfil código QR**.
 - Toca tu clave pública abreviada para copiarla, o toca **Copiar clave pública**. White Noise muestra **Copiado**.
 - Toca **Compartir y conectar** y luego **Compartir URL del perfil** o **Compartir imagen del perfil**. La tarjeta dice *¿Estás en White Noise? Escríbeme aquí.*
-- Toca **Guardar en la galería** para conservar la imagen de la tarjeta. Resultado esperado: **Guardado en la galería**.
-- Toca **Escanear código QR** para escanear el código de perfil de otra persona.
+- Toca **Guardar en la galería** para guardar la imagen de la tarjeta. Resultado esperado: **Guardado en la galería**.
+- Toca **Escanear código QR** para escanear el código del perfil de otra persona.
+
+Para mostrar tu código sin salir de un chat, activa **Voltear para mostrar el código QR** en **Configuración** > **Conversaciones** > **Acciones al deslizar**. Con White Noise abierto, sostén el teléfono en vertical e inclina el borde superior hacia delante hasta que la pantalla apunte hacia la otra persona. Mantenlo en esa posición un momento. Vuelve atrás para regresar al chat.
 
 ## Cambia de perfil o añade perfiles
 
-En **Configuración**, toca **Añadir perfil** si este dispositivo tiene un solo perfil, o **Cambiar de perfil** si tiene más de uno. **Cambiar de perfil** te permite elegir otro perfil con la sesión iniciada o añadir uno. Añadir un perfil ofrece las mismas opciones que la pantalla de bienvenida: **Iniciar sesión** con una clave privada o Amber, o **Registrarse** para una identidad nueva. Consulta [Instala y configura White Noise](/docs/get-started/install/android) para ver cada paso.
+En **Configuración**, toca **Añadir perfil** si el dispositivo tiene un perfil o **Cambiar de perfil** si tiene más. **Cambiar de perfil** te permite elegir otro perfil que tenga una sesión abierta o añadir uno. Al añadir un perfil, toca **Iniciar sesión** para usar una clave privada, Amber o una aplicación de firma remota, o **Registrarse** para crear una identidad nueva. Consulta [Instala y configura White Noise](/docs/get-started/install/android) para ver los pasos.
 
 <figure><a href="/docs/android/add-profile.svg"><img src="/docs/android/add-profile.svg" alt="Opciones de Añadir perfil para iniciar sesión o crear una identidad nueva." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Añadir otro perfil ofrece las mismas opciones de Iniciar sesión y Registrarse. Selecciona la imagen para ampliarla.</figcaption></figure>
 

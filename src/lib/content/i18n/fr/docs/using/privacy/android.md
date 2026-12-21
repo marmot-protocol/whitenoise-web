@@ -7,7 +7,8 @@ Ces réglages limitent ce que les autres personnes et applications peuvent voir 
 <figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Paramètres de confidentialité et de sécurité avec la protection de l’appareil, les personnes bloquées et les messages éphémères par défaut." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">La protection de l’appareil couvre la sécurité de l’écran, le clavier incognito et l’authentification de l’appareil, qui nécessite d’abord un verrouillage d’écran. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 - **Sécurité de l'écran** bloque les captures d’écran et masque White Noise dans l’aperçu de la liste des applications récentes d’Android. Désactivez-la si vous voulez autoriser les captures d’écran. Il s’agit d’un réglage de l’appareil.
-- **Clavier incognito** demande à votre clavier de ne pas apprendre de ce que vous saisissez dans White Noise. Les claviers peuvent ignorer cette demande ; ce réglage ne garantit donc pas que le clavier cesse d’apprendre.
+- **Clavier incognito** demande à votre clavier de ne pas apprendre à partir de ce que vous saisissez dans White Noise. Le clavier peut ignorer cette demande. Ce réglage s’applique à l’appareil.
+- **Effacer en cas de dissociation** est désactivé par défaut. Si l’option est active et qu’un autre de vos appareils dissocie celui-ci, White Noise efface les discussions, les médias et les clés du compte sur cet appareil dès qu’il apprend la dissociation. Un téléphone éteint ou hors ligne les conserve jusqu’à sa prochaine connexion. Les comptes dissociés avant l’activation restent tels quels. Si l’effacement ne se termine pas, le compte reste affiché pour que vous puissiez le supprimer. Ce réglage s’applique à l’appareil.
 - **Exiger l’authentification de l’appareil** vous demande de vous authentifier avec le mécanisme de verrouillage de votre appareil si vous revenez dans White Noise après le délai de **Verrouillage automatique**.
 - **Verrouillage automatique** définit combien de temps White Noise peut rester en arrière-plan avant de demander à nouveau : **Immédiatement**, **Après 1 minute**, **Après 5 minutes** ou **Après 15 minutes** ; l’option apparaît une fois l’authentification de l’appareil activée.
 
@@ -19,14 +20,22 @@ Ces réglages limitent ce que les autres personnes et applications peuvent voir 
 
 Résultat attendu : une fois que vous êtes resté absent plus longtemps que la durée de verrouillage automatique, White Noise vous demande de vous authentifier à votre retour. Un changement rapide d’application dans cette durée peut rouvrir l’application sans invite.
 
+Pour désactiver l’authentification de l’appareil ou choisir une durée plus longue sous **Verrouillage automatique**, vous devez d’abord déverrouiller l’écran. Après le redémarrage du téléphone, White Noise demande le déverrouillage quelle que soit la durée définie sous **Verrouillage automatique**. Tant que l’authentification de l’appareil est active, l’aperçu de White Noise est masqué dans les applications récentes, même lorsque **Sécurité de l'écran** est désactivé. Si vous supprimez le verrouillage de l’écran du téléphone, White Noise s’ouvre sans le demander jusqu’à ce que vous en configuriez un nouveau.
+
 ## Personnes bloquées
 
 Bloquer empêche une personne de vous écrire directement. Les groupes partagés continuent de fonctionner, et l’historique des groupes reste sur cet appareil.
 
+Pour bloquer une personne, ouvrez son profil. La ligne **Personnes bloquées** apparaît dès que vous avez bloqué quelqu’un et indique le nombre de personnes bloquées.
+
 1. Sous **Personnes bloquées**, touchez **Personnes bloquées**.
-2. Touchez une personne, puis **Débloquer**.
+2. Touchez **Débloquer** à côté de la personne.
 
 Parfois, White Noise enregistre votre demande avant de pouvoir la confirmer ; répéter la même action la termine. Lorsque la liste de blocage est indisponible, réessayez plus tard. Une modification échouée peut être retentée.
+
+## Personnes de confiance
+
+Pour limiter les téléchargements automatiques de médias aux personnes que vous choisissez, ouvrez **Paramètres > Données et stockage**, réglez **Téléchargements automatiques depuis** sur **Personnes de confiance uniquement** et ajoutez des personnes sous **Gérer les personnes de confiance**. La liste est privée pour ce profil, reste sur cet appareil et n’est jamais publiée. Si elle est vide, aucun téléchargement automatique ne se fait. Ajouter une personne ne vérifie pas son identité. Consultez [Téléchargements et médias](/docs/settings/android#downloads-and-media).
 
 ## Messages éphémères par défaut
 
@@ -45,7 +54,7 @@ Les serveurs suppriment les journaux de groupe après 30 jours, la télémétrie
 
 Désactiver un interrupteur arrête les nouveaux enregistrements et envois, bien qu’un envoi déjà en cours puisse se terminer. Cela ne supprime pas les journaux déjà présents sur cet appareil ou sur les serveurs. Pour supprimer les copies de cet appareil, touchez **Effacer les journaux de diagnostic** sous **Journaux de diagnostic stockés**, puis confirmez avec **Effacer les journaux**. Cela supprime définitivement de l’appareil les journaux de diagnostic de tous les profils et laisse vos choix de partage inchangés.
 
-Le choix que vous faites pendant la configuration est enregistré sans fenêtre de confirmation. Consultez [Installer White Noise sur Android](/docs/get-started/install/android).
+Après une nouvelle installation, White Noise conserve les journaux de diagnostic sur cet appareil sans les envoyer jusqu’à ce que vous répondiez à **Aidez-nous à corriger les bugs plus vite** dans la liste des discussions, pendant un jour au maximum. Consultez [Quand White Noise pose la question pour la première fois](/docs/settings/android/diagnostics#when-white-noise-first-asks).
 
 ## Voir aussi
 

@@ -14,11 +14,11 @@ White Noise’a yeni birini davet etmek için **Bir arkadaşını davet et**'e d
 
 ## Bir kişinin profilini kullanın
 
-**Kullanıcı Profili** ekranı kişinin adını, resimlerini, varsa **Doğrulanmış Nostr adresi**'ni ve Lightning adresini gösterir. Sohbet etmek için **Mesaj**'a dokunun. Anahtarın tamamını kopyalamak için açık anahtarına dokunun; **Kopyalandı** görünür. **Profil işlemleri** altında:
+**Kullanıcı profili** ekranı kişinin adını, resimlerini, varsa **Doğrulanmış Nostr adresi**'ni ve Lightning adresini gösterir. Sohbet etmek için **Mesaj**'a dokunun. Anahtarın tamamını kopyalamak için açık anahtarına dokunun; **Kopyalandı** görünür. **Profil işlemleri** altında:
 
 - **Kişi ekle** kişiyi takip eder, **Kişiyi kaldır** takibi bırakır.
 - **Grubu başlat** onunla bir grup oluşturur. **Bir gruba ekle**, yönettiğiniz ve kişinin hâlâ katılabileceği grupları listeler; grupları seçin ve **Gruplara ekle**'ye dokunun.
-- **Ortak Gruplar** ortak olduğunuz grupları listeler.
+- **Ortak gruplar** ortak olduğunuz grupları listeler.
 - **Gruplarda yönetici yap**, yönettiğiniz ve kişinin zaten üye olduğu gruplarda onu yönetici yapar.
 - **Bu grupta sessize al** ve **Bu grupta sesi aç**, profili bir gruptan açtığınızda görünür ve o gruba uygulanır.
 - **Engelle** ve **Engeli kaldır**, bu kişi için engellemeyi açar veya kapatır.
@@ -42,7 +42,7 @@ Takma adlar ve notlar bu cihazda kalır ve yalnızca siz görürsünüz. Özel r
 - White Noise bir alıcıyı geçersiz diye reddederse bunun yerine bir npub, bir profil bağlantısı veya onaltılık bir açık anahtar girin.
 - Bir engelleme, ağ onaylamadan önce cihazınıza kaydedilebilir. Tamamlamak için aynı engelleme veya engeli kaldırma işlemini tekrarlayın.
 - Takip etme veya takibi bırakma güncellenmezse yeniden bağlanın ve tekrar deneyin.
-- **Ortak Gruplar** bazı üyeliklerin kullanılamadığını bildirdiğinde o ekranda **Yeniden dene**'ye dokunun.
+- **Ortak gruplar** bazı üyeliklerin kullanılamadığını bildirdiğinde o ekranda **Yeniden dene**'ye dokunun.
 
 ## İlgili
 

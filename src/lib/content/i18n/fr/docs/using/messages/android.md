@@ -92,7 +92,7 @@ Pour traduire ce que vous écrivez, ajoutez le raccourci **Traduire** à la zone
 4. Sous **Fin du sondage**, choisissez **Sans limite**, un préréglage ou **Durée personnalisée**. Une durée personnalisée peut aller de 1 seconde à 30 jours.
 5. Touchez **Publier le sondage**.
 
-Touchez une option du sondage pour envoyer votre vote immédiatement. Dans un sondage à **Choix unique**, toucher une autre option remplace votre choix précédent. Dans un sondage à **Choix multiples**, toucher une option la sélectionne ou la désélectionne, mais vous ne pouvez pas retirer votre dernier choix restant. Touchez **Voir les votes** pour voir qui a choisi chaque option. Un sondage clos n’accepte plus de votes.
+Touchez une option du sondage pour voter immédiatement. Dans un sondage à **Choix unique**, toucher une autre option remplace votre choix précédent. Dans un sondage à **Choix multiples**, touchez les options pour les sélectionner ou les désélectionner. Pour effacer tous vos choix dans l’un ou l’autre type de sondage, touchez **Retirer mon vote**. Touchez **Voir les votes** pour voir qui a choisi chaque option. Un sondage clos n’accepte plus de votes.
 
 ## Agir sur un message
 
@@ -129,6 +129,8 @@ Si une carte affiche **Événement introuvable**, **Impossible de vérifier cet 
 
 Maintenez appuyé un message, puis touchez une réaction. Pour d’autres, touchez **Ouvrir le sélecteur d’émojis** et utilisez **Rechercher des émojis**. **Configurer les réactions** modifie vos réactions rapides : touchez un emoji pour le remplacer, ou utilisez **Ajouter une réaction**. Pour voir qui a réagi, ouvrez **Réactions**, filtrez avec **Tous**, et touchez **Toucher pour retirer** à côté de votre propre réaction.
 
+Sous **Configurer les réactions**, choisissez une de vos réactions rapides dans **Réaction au double appui**. Touchez deux fois le texte du message de quelqu’un d’autre pour envoyer la réaction. Choisissez **Désactivé** pour désactiver ce raccourci.
+
 ### Modifier un message
 
 Vous pouvez modifier vos propres messages texte. Vous ne pouvez pas modifier les messages supprimés, les stickers, les messages d’autres personnes, ni les messages d’une discussion où les actions sont en lecture seule.
@@ -163,7 +165,7 @@ L’application recherche aussi dans les anciens messages, pas seulement dans ce
 
 ### Rechercher dans toutes les discussions
 
-Dans la liste des discussions, touchez le champ de recherche (**Rechercher des discussions**). Utilisez **Filtres** pour affiner les résultats, et **Tout effacer** pour les réinitialiser. Les groupes de filtres sont **Discussions**, **Expéditeurs**, **Période**, **Contenu**, **Dossiers** et **Type de discussion** (**Discussions directes** ou **Groupes**).
+Dans la liste des discussions, touchez le champ **Rechercher des chats**. Pour dicter votre recherche, touchez le microphone lorsque le champ est vide. Affinez les résultats avec **Filtres** et réinitialisez-les avec **Tout effacer**. Les groupes de filtres sont **Discussions**, **Expéditeurs**, **Période**, **Contenu**, **Dossiers** et **Type de discussion** (**Discussions directes** ou **Groupes**).
 
 - **Période** : **7 derniers jours**, **30 derniers jours** ou **Plage personnalisée…**. La date de fin doit être égale ou postérieure à la date de début.
 - **Contenu** : **Texte**, **Liens**, **Images et vidéo**, **Voix et audio**, **Fichiers et documents** ou **Toute pièce jointe**.

@@ -12,7 +12,7 @@ White Noise esporta i backup dell'identità come stringhe NIP-49 `ncryptsec1` pr
 
 ## Chiavi di invito
 
-Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui tuoi relay così gli altri possono aggiungerti ai gruppi. Per ricevere nuovi inviti ai gruppi ne serve almeno una pubblicata. Su entrambe le piattaforme puoi scegliere **Pubblica nuovo pacchetto di chiavi**. Su iOS, attiva prima **Strumenti di sviluppo** e apri **Strumenti di sviluppo > Pacchetti chiavi**. Su Android si trova in **Impostazioni** > **Aiuto e supporto** > **Strumenti per sviluppatori** > **Gestione pacchetti chiavi**; **Aggiorna Pacchetti Chiavi** pubblica di nuovo il pacchetto di chiavi attuale senza sostituirlo, ed **Elimina il pacchetto chiavi** pubblica un evento di eliminazione e rimuove quel pacchetto dalla cache locale. Vedi i gruppi per [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
+Le chiavi di invito, chiamate anche pacchetti di chiavi, vengono pubblicate sui tuoi relay per consentire agli altri di aggiungerti ai gruppi. Per ricevere nuovi inviti ne serve almeno una pubblicata. Su entrambe le piattaforme l’opzione **Pubblica nuovo pacchetto di chiavi** si trova in **Strumenti per sviluppatori > Pacchetti di chiavi**. Su iOS devi prima attivare **Strumenti per sviluppatori**. Su Android si trova in **Impostazioni** > **Aiuto e supporto** > **Strumenti per sviluppatori** > **Gestione pacchetti chiavi**, con il nome **Pubblica nuovo pacchetto di chiavi**. **Aggiorna Pacchetti Chiavi** pubblica di nuovo il pacchetto corrente senza sostituirlo. **Elimina pacchetto di chiavi** pubblica un evento di eliminazione e rimuove quel pacchetto dalla cache locale. Android elenca i pacchetti di chiavi in **Questo dispositivo** e **Altri pacchetti chiavi**, ciascuno con le indicazioni **Pubblicato** o **Non pubblicato** e **Sicurezza quantistica** o **Classico**. Quando questo dispositivo dispone di un pacchetto di chiavi post-quantistico pubblicato, la riga del profilo in alto nelle **Impostazioni** di Android mostra **Pronto per la sicurezza quantistica**. Vedi Gruppi per [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
 
 ## Android: chiavi del profilo
 
@@ -34,7 +34,6 @@ Apri **Impostazioni** > **Profilo** > **Chiavi del profilo**. L'intestazione mos
 
 **Esci** si trova in fondo a **Impostazioni** e sotto **Sessione account** in Chiavi del profilo.
 
-
 - **Resta su questo dispositivo:** i tuoi gruppi e la cronologia dei messaggi vengono mantenuti, e così le bozze. Il profilo resta disponibile su questo dispositivo, quindi puoi accedere di nuovo dal selettore degli account.
 - **Cosa cambia:** le notifiche per questo account si interrompono e i dati temporanei dell'app vengono cancellati.
 - **Rimuovi le chiavi di invito dai relay**: attiva per impostazione predefinita. Prova a rimuoverle così non ricevi nuovi inviti ai gruppi mentre sei disconnesso. Disattivala per lasciarle pubblicate.
@@ -50,6 +49,8 @@ Se l'app dice che alcune chiavi di invito potrebbero essere ancora sui relay, se
 3. L'app abbandona i tuoi gruppi e rimuove le tue chiavi di invito. Poi cancella i dati locali e indica quanti gruppi sono stati abbandonati e quante chiavi sono state rimosse.
 
 Se il risultato è **Cancellazione dei dati locali incompleta**, alcuni dati potrebbero restare sul dispositivo.
+
+Per rimuovere in una volta sola tutti i profili e tutti i dati di White Noise da un dispositivo Android, usa [Cancella tutti i dati dell’app](/docs/settings/android#erase-all-app-data).
 
 ## iOS: chiavi del profilo
 

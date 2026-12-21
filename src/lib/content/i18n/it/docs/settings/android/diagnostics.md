@@ -7,7 +7,16 @@ White Noise per Android ha due interruttori di condivisione facoltativi, ed entr
 1. Apri **Impostazioni > Privacy e sicurezza**.
 2. Tocca **Diagnostica e miglioramenti**. Il valore della riga può essere Attivo, Utilizzo, Registri o Disattivato. La schermata si apre con **Condividi utilizzo e telemetria** e **Condividi i log diagnostici dei gruppi**, poi **Invio dei log di audit** e **Log diagnostici memorizzati**.
 
-Se la schermata mostra **Impossibile caricare o salvare le impostazioni**, tocca **Riprova**. Se mostra **La condivisione dell’uso ora include l’attività delle funzioni. Controlla e scegli di nuovo.**, controlla l'informativa e scegli di nuovo.
+Se la schermata mostra **Impossibile caricare o salvare le impostazioni.**, tocca **Riprova**. Se mostra **La condivisione dell’uso ora include l’attività delle funzioni. Controlla e scegli di nuovo.**, controlla l'informativa e scegli di nuovo.
+
+## Quando White Noise te lo chiede per la prima volta
+
+Dopo una nuova installazione, White Noise registra i log diagnostici solo su questo dispositivo e lascia disattivato il caricamento. Quando hai una conversazione, o dopo circa cinque minuti di utilizzo, nell’elenco delle chat compare **Aiutaci a correggere i bug più in fretta**.
+
+- **Rivedi e condividi** apre **Aiuta a migliorare White Noise**, con **Condividi dati di utilizzo** e **Condividi log diagnostici**. Sotto ogni opzione, **Dettagli** elenca le informazioni che condivide. Se attivi **Condividi log diagnostici**, l’app può caricare anche i log idonei già presenti sul dispositivo. Ogni interruttore ha effetto senza un’ulteriore richiesta di conferma.
+- **No, grazie** lascia disattivate entrambe le opzioni ed elimina i log conservati fin dalla configurazione.
+
+Anche chiudendo il pannello senza condividere dati o lasciando la domanda senza risposta per 24 ore, la registrazione si interrompe e quei log vengono eliminati. I dati di utilizzo vengono raccolti solo quando attivi la condivisione dei dati di utilizzo.
 
 ## Condividi utilizzo e telemetria
 
@@ -37,7 +46,7 @@ I server di White Noise eliminano i log diagnostici dei gruppi dopo 30 giorni, l
 | Configurazione assente, Non disponibile in questa versione | La condivisione è disattivata in questa build. |
 | Configurazione rifiutata | La configurazione è stata rifiutata. |
 | Stato non disponibile | Lo stato non è ancora stato caricato. |
-| Impossibile caricare o salvare le impostazioni | Tocca **Riprova**. |
+| Impossibile caricare o salvare le impostazioni. | Tocca **Riprova**. |
 
 ## Invio dei log di audit
 
@@ -79,4 +88,4 @@ I **Log delle prestazioni** raccolgono su questo dispositivo misurazioni dei tem
 
 ## Segnala un problema
 
-**Impostazioni > Aiuto e supporto > Aiuto > Segnala un bug** apre una schermata di revisione che dice che non viene allegato nulla, poi apre un modulo GitHub pubblico vuoto. Tutto ciò che aggiungi lì diventa pubblico, quindi se alleghi dei log, esportali prima e rimuovi tutto ciò che vuoi mantenere privato. Puoi anche usare **Chatta con l'assistenza**. Vedi [Segnala un problema](/docs/troubleshooting/report-problem).
+**Impostazioni > Aiuto e supporto > Aiuto > Segnala un bug** apre una schermata di verifica che indica che non ci sono allegati, poi apre un modulo pubblico vuoto su GitHub. Tutto quello che aggiungi lì diventa pubblico. Se alleghi i log, esportali prima e rimuovi ciò che vuoi tenere riservato. Puoi anche toccare **Parla con il team di White Noise** in **Aiuto e supporto**, poi **Avvia chat** in **Assistenza White Noise**. La voce compare solo quando un profilo è attivo e quel profilo deve prima avere un relay di ricezione pubblicato. Vedi [Segnala un problema](/docs/troubleshooting/report-problem).

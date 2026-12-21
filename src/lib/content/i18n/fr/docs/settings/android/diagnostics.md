@@ -7,7 +7,16 @@ White Noise pour Android propose deux options de partage facultatives, et les de
 1. Ouvrez **Paramètres > Confidentialité et sécurité**.
 2. Touchez **Diagnostic et améliorations**. La valeur de la ligne affiche Activé, Utilisation, Journaux ou Désactivé. L’écran s’ouvre sur **Partager les données d’utilisation et de télémétrie** et **Partager les journaux de diagnostic des groupes**, puis **Envoi des journaux d’audit** et **Journaux de diagnostic stockés**.
 
-Si l’écran affiche **Impossible de charger ou d’enregistrer les réglages**, touchez **Réessayer**. S’il affiche **Le partage d’usage inclut désormais l’activité des fonctions. Relisez-le et choisissez à nouveau.**, relisez l’information et choisissez à nouveau.
+Si l’écran affiche **Impossible de charger ou d’enregistrer les réglages.**, touchez **Réessayer**. S’il affiche **Le partage d’usage inclut désormais l’activité des fonctions. Relisez-le et choisissez à nouveau.**, relisez les informations sur le partage et faites de nouveau votre choix.
+
+## Quand White Noise pose la question pour la première fois
+
+Après une nouvelle installation, White Noise conserve les journaux de diagnostic uniquement sur cet appareil, sans les envoyer. Dès que vous avez une discussion ou après environ cinq minutes d’utilisation, la liste des discussions affiche **Aidez-nous à corriger les bugs plus vite**.
+
+- **Vérifier et partager** ouvre **Aidez à améliorer White Noise**, qui propose **Partager les données d’utilisation** et **Partager les journaux de diagnostic**. Sous chaque option, **Détails** indique ce qu’elle partage. Activer **Partager les journaux de diagnostic** peut aussi envoyer les journaux admissibles déjà présents sur l’appareil. Chaque option prend effet sans autre confirmation.
+- **Non merci** laisse les deux options désactivées et efface les journaux conservés depuis la configuration.
+
+Si vous fermez le panneau sans rien partager ou laissez la question sans réponse pendant 24 heures, l’enregistrement s’arrête aussi et ces journaux sont effacés. Les données d’utilisation sont collectées à partir du moment où vous activez leur partage.
 
 ## Partager les données d’utilisation et de télémétrie
 
@@ -37,7 +46,7 @@ Les serveurs de White Noise suppriment les journaux de diagnostic des groupes ap
 | Non configuré, Indisponible dans cette version | Le partage est désactivé dans cette version. |
 | Configuration refusée | La configuration a été refusée. |
 | Non chargé | L’état n’a pas encore été chargé. |
-| Impossible de charger ou d’enregistrer les réglages | Touchez **Réessayer**. |
+| Impossible de charger ou d’enregistrer les réglages. | Touchez **Réessayer**. |
 
 ## Envoi des journaux d’audit
 
@@ -79,4 +88,4 @@ Les **Journaux de performances** collectent pendant une durée limitée des mesu
 
 ## Signaler un problème
 
-**Paramètres > Aide et assistance > Aide > Signaler un bug** ouvre un écran de vérification qui indique que rien n’est joint, puis ouvre un formulaire GitHub public vide. Tout ce que vous y ajoutez devient public ; si vous joignez des journaux, exportez-les d’abord et retirez tout ce que vous voulez garder privé. Vous pouvez aussi utiliser **Discuter avec l'assistance**. Voir [Signaler un problème](/docs/troubleshooting/report-problem).
+**Paramètres > Aide et assistance > Aide > Signaler un bug** ouvre un écran de vérification indiquant qu’aucun fichier n’est joint, puis un formulaire GitHub public et vide. Tout ajout y devient public. Si vous joignez des journaux, exportez-les d’abord et retirez ce que vous souhaitez garder privé. Vous pouvez aussi toucher **Discutez avec l’équipe de White Noise** dans **Aide et assistance**, puis **Démarrer la discussion** sur **Assistance White Noise**. L’option apparaît uniquement lorsqu’un profil est actif, et ce profil doit d’abord avoir publié un relais de réception. Consultez [Signaler un problème](/docs/troubleshooting/report-problem).

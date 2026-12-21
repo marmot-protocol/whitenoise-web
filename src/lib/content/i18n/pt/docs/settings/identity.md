@@ -12,7 +12,7 @@ O White Noise exporta backups de identidade como strings NIP-49 `ncryptsec1` pro
 
 ## Chaves de convite
 
-As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos seus relays para que outras pessoas possam adicionar você a grupos. Você precisa ter pelo menos uma publicada para receber novos convites de grupo. Nas duas plataformas, você pode usar **Publicar novo pacote de chaves**. No iOS, ative primeiro **Ferramentas de desenvolvedor** e abra **Ferramentas de desenvolvedor > Pacotes de chaves**. No Android, ele fica em **Configurações** > **Ajuda e suporte** > **Ferramentas de desenvolvedor** > **Gerenciamento de pacotes de chaves**; **Atualizar Pacotes de Chaves** publica de novo o pacote de chaves atual sem substituí-lo, e **Excluir pacote de chaves** publica um evento de exclusão e remove esse pacote do cache local. Veja Grupos para [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
+As chaves de convite, também chamadas de pacotes de chaves, são publicadas nos seus relays para que outras pessoas possam adicionar você a grupos. É preciso publicar pelo menos uma para receber novos convites. Nas duas plataformas, **Ferramentas de desenvolvedor > Pacotes de chaves** permite publicar um novo pacote de chaves. No iOS, ative **Ferramentas de desenvolvedor** primeiro. No Android, abra **Configurações** > **Ajuda e suporte** > **Ferramentas de desenvolvedor** > **Gerenciamento de pacotes de chaves** e toque em **Publicar novo pacote de chaves**. **Atualizar Pacotes de Chaves** republica o pacote atual sem substituí-lo, e **Excluir pacote de chaves** publica um evento de exclusão e remove o pacote do cache local. O Android lista os pacotes em **Este dispositivo** e **Outros pacotes de chaves**. Cada pacote aparece como **Publicado** ou **Não publicado**, e **Segurança quântica** ou **Clássico**. Quando há um pacote de chaves pós-quântico publicado para este dispositivo, a linha do perfil no topo de **Configurações** do Android mostra **Pronto para segurança quântica**. Veja a página de grupos para [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
 
 ## Android: chaves do perfil
 
@@ -50,6 +50,8 @@ Se o app disser que algumas chaves de convite ainda podem estar nos relays, voc�
 3. O app sai dos seus grupos e remove suas chaves de convite. Depois apaga os dados locais e informa quantos grupos foram deixados e quantas chaves foram removidas.
 
 Se o resultado for **Limpeza dos dados locais incompleta**, alguns dados ainda podem permanecer no dispositivo.
+
+Para remover todos os perfis e dados do White Noise de um dispositivo Android de uma vez, use [Apagar todos os dados do app](/docs/settings/android#erase-all-app-data).
 
 ## iOS: chaves do perfil
 

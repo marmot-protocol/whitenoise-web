@@ -29,19 +29,25 @@ Apri il relay e tocca **Rimuovere il Relay?**, poi conferma. Questo profilo smet
 
 ### Elenchi di relay
 
-Lo stato mostra Pubblicato, Mancante o Stato non disponibile. **Aggiorna stato** controlla di nuovo lo stato. **Pubblica gli elenchi mancanti** pubblica gli elenchi mancanti così le persone possono trovare dove raggiungerti. Se la pubblicazione non riesce, le tue impostazioni dei relay vengono mantenute.
+Lo stato mostra Pubblicato, Mancante o Stato non disponibile. **Aggiorna liste pubblicate** controlla di nuovo lo stato. **Pubblica gli elenchi mancanti** pubblica gli elenchi mancanti così le persone possono trovare dove raggiungerti. Se la pubblicazione non riesce, le tue impostazioni dei relay vengono mantenute.
 
 Un relay contrassegnato come **Richiede attenzione** è stato importato con un indirizzo che non è un indirizzo wss:// sicuro, oppure che non può essere usato. Le sue assegnazioni di ruolo sono state mantenute durante l'importazione. Aggiungi un sostituto sicuro oppure rimuovi il relay importato.
 
 Un relay .onion importato è contrassegnato come **Richiede Tor**. White Noise non si connette tramite Tor, quindi salta quel relay. Se modifichi gli elenchi qui, White Noise li ripubblica senza quel relay.
 
+
+### Consegna degli inviti
+
+**Consegna degli inviti** controlla i relay nell’elenco **Dove ricevo**. **Verifica i relay in arrivo** chiede a ciascun relay i tuoi inviti, come farebbe chi vuole inviartene uno, e non cambia nulla. Ogni relay mostra quindi **Posta in arrivo verificata**, **Posta in arrivo non verificata** o **Ha rifiutato la tua posta in arrivo**.
+
+Se c’è il rischio che gli inviti non ti raggiungano, compare un avviso come **Un solo relay in arrivo** o **Alcuni relay in arrivo hanno rifiutato la tua posta**. **Aggiungi un relay in arrivo di riserva**, **Aggiungi un relay in arrivo** e **Rimuovi dall’elenco in arrivo** modificano l’elenco dei relay di ricezione per risolvere il problema. La pubblicazione avviene solo dopo la tua conferma. Se rimuovi dall’elenco di ricezione un relay che compare anche in **Dove pubblico**, lì rimane.
 ### Ripristinare i predefiniti
 
 > **Attenzione:** **Ripristina i relay predefiniti** sostituisce l'elenco dei relay e le assegnazioni di ruolo di questo profilo con quelli predefiniti, e i tuoi relay personalizzati vengono rimossi.
 
 ### Chat con l'assistenza
 
-**Chatta con l'assistenza** (sotto **Impostazioni > Aiuto e supporto**) richiede un relay di ricezione pubblicato sul profilo. Se la schermata dell'assistenza dice **I relay del profilo richiedono attenzione**, tocca **Apri relay**.
+**Parla con il team di White Noise** (sotto **Impostazioni > Aiuto e supporto**) richiede un relay di ricezione pubblicato sul profilo. Se la schermata dell'assistenza dice **I relay del profilo richiedono attenzione**, tocca **Apri relay**.
 
 ## iOS
 

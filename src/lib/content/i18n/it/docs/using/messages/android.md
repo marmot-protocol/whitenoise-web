@@ -92,7 +92,7 @@ Per tradurre ciò che scrivi, aggiungi la scorciatoia **Traduci** al campo messa
 4. Sotto **Il sondaggio termina**, scegli **Nessuna scadenza**, un'opzione predefinita o **Tempo personalizzato**. Un tempo personalizzato può andare da 1 secondo a 30 giorni.
 5. Tocca **Pubblica sondaggio**.
 
-Tocca un'opzione nel sondaggio per inviare subito il tuo voto. In un sondaggio a **Scelta singola**, toccare un'altra opzione sostituisce la scelta precedente. In un sondaggio a **Scelta multipla**, toccare un'opzione la seleziona o la deseleziona, ma non puoi rimuovere la tua ultima scelta rimasta. Tocca **Vedi i voti** per vedere chi ha scelto ciascuna opzione. Un sondaggio chiuso non accetta più voti.
+Tocca un’opzione nel sondaggio per inviare subito il tuo voto. In un sondaggio a **Scelta singola**, se tocchi un’altra opzione, sostituisci la scelta precedente. In un sondaggio a **Scelta multipla**, tocca le opzioni per selezionarle o deselezionarle. In entrambi i tipi di sondaggio, tocca **Ritira il voto** per annullare tutte le tue scelte. Tocca **Vedi i voti** per vedere chi ha scelto ogni opzione. Dopo la chiusura, il sondaggio non accetta più voti.
 
 ## Agire su un messaggio
 
@@ -129,6 +129,8 @@ Se una scheda mostra **Evento non trovato**, **Impossibile verificare questo eve
 
 Tocca e tieni premuto un messaggio, poi tocca una reazione. Per altre, tocca **Apri selettore emoji** e usa **Cerca emoji**. **Configura reazioni** cambia le tue reazioni rapide: tocca un'emoji per sostituirla, oppure usa **Aggiungi una reazione**. Per vedere chi ha reagito, apri **Reazioni**, filtra con **Tutti** e tocca **Tocca per rimuovere** accanto alla tua reazione.
 
+In **Configura reazioni**, scegli una delle reazioni rapide in **Reazione al doppio tocco**. Tocca due volte il testo del messaggio di un’altra persona per inviare la reazione. Scegli **Disattivati** per disattivare la scorciatoia.
+
 ### Modificare un messaggio
 
 Puoi modificare i tuoi messaggi di testo. Non puoi modificare messaggi eliminati, sticker, messaggi di altre persone o messaggi in una chat in cui le azioni sono di sola lettura.
@@ -163,7 +165,7 @@ L'app cerca sia nei messaggi meno recenti sia in quelli già caricati. Mentre lo
 
 ### Cercare in tutte le chat
 
-Nell'elenco delle chat, tocca il campo di ricerca (**Cerca chat**). Usa **Filtri** per restringere i risultati e **Cancella tutto** per reimpostarli. I gruppi di filtri sono **Conversazioni**, **Mittenti**, **Data**, **Contenuto**, **Cartelle** e **Tipo di chat** (**Chat dirette** o **Gruppi**).
+Nell’elenco delle chat, tocca il campo di ricerca (**Cerca chat**). Per dettare la ricerca, tocca il microfono mentre il campo è vuoto. Usa **Filtri** per restringere i risultati e **Cancella tutto** per azzerare i filtri. I gruppi di filtri sono **Conversazioni**, **Mittenti**, **Data**, **Contenuto**, **Cartelle** e **Tipo di chat** (**Chat dirette** o **Gruppi**).
 
 - **Data**: **Ultimi 7 giorni**, **Ultimi 30 giorni** o **Intervallo personalizzato…**. La data di fine deve essere uguale o successiva a quella di inizio.
 - **Contenuto**: **Testo**, **Link**, **Immagini e video**, **Voce e audio**, **File e documenti** o **Qualsiasi allegato**.

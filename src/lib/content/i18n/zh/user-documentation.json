@@ -103,6 +103,14 @@
         "title": "隐私和安全设置",
         "description": "iPhone 上的应用切换器隐私、自动锁定、屏蔽、通知、链接预览和抹除应用数据。"
     },
+    "using/devices/android": {
+        "title": "已关联设备",
+        "description": "在 Android 上将另一台设备关联到 White Noise 账号、查看同步状态以及移除设备。"
+    },
+    "using/agents/android": {
+        "title": "与 AI 代理聊天",
+        "description": "在 Android 的 White Noise 聊天中跟进和引导 AI 代理的工作，以及批准或停止工作。"
+    },
     "troubleshooting/access": {
         "title": "账号访问",
         "description": "重新使用你的 White Noise 身份，并了解私钥能恢复什么。"

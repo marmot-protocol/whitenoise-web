@@ -8,13 +8,13 @@ Pour utiliser la dictée, installez d’abord un service vocal.
 2. Une fois installé, ouvrez-le et suivez ses étapes de configuration, y compris le téléchargement d’un modèle si nécessaire.
 3. Revenez ensuite dans White Noise, ouvrez **Paramètres > Voix et langue > Dictée**, et choisissez un service sous **Service vocal**.
 
-Les services qui apparaissent dépendent de ce qui est installé sur votre appareil. Si aucun n’est trouvé, l’application vous demande d’en installer et d’en activer un, puis de terminer sa configuration. Un clavier peut proposer la saisie vocale dans ses propres commandes.
+Les services affichés dépendent de ceux qui sont installés sur votre appareil. Si l’application n’en trouve aucun, elle vous demande d’en installer un, de l’activer et de terminer sa configuration. Si Offline Speech to Text est installé mais pas encore prêt, l’application affiche **Ouvrez Offline Speech to Text une fois pour terminer la configuration, puis réessayez.** Votre clavier peut aussi proposer sa propre saisie vocale.
 
 ## Dicter un message
 
 Avec Offline Speech to Text, l’audio est traité sur cet appareil. Le service vocal de votre appareil peut envoyer l’audio à son fournisseur ; vérifiez donc quel service vous utilisez avant de dicter un texte privé.
 
-Dans une conversation, touchez **Dicter du texte**. Votre voix est transformée en texte. Vous pouvez le relire, puis toucher **Coller** ou **Envoyer**. Aucun enregistrement n’est envoyé dans la discussion. Pour envoyer de l’audio, maintenez plutôt appuyée la commande vocale, comme décrit dans [Messages vocaux](/docs/using/media/android#voice-messages).
+Dans une discussion, touchez **Dicter du texte** près du champ de saisie ou dans **Ajouter une pièce jointe** si la commande n’apparaît pas dans la barre d’outils. La dictée transforme vos paroles en texte. Relisez-le, puis touchez **Coller** ou **Envoyer**. Aucun enregistrement n’est envoyé. Pendant la conversion de la dictée précédente, **Dicter la suite** reprend immédiatement l’enregistrement et place le texte précédent en premier. Pour envoyer du son, maintenez le bouton vocal enfoncé, comme indiqué dans [Messages vocaux](/docs/using/media/android#voice-messages).
 
 ## Commandes de dictée
 

@@ -12,7 +12,7 @@ White Noise exporta las copias de seguridad de identidad como cadenas NIP-49 `nc
 
 ## Claves de invitación
 
-Las claves de invitación, también llamadas paquetes de claves, se publican en tus relés para que otras personas puedan añadirte a grupos. Necesitas al menos una publicada para recibir invitaciones nuevas a grupos. En ambas plataformas, **Herramientas de desarrollo > Gestión de paquetes de llaves** (en iOS, **Paquetes de llaves**) tiene **Publicar nuevo paquete de claves** (en iOS, **Publicar nuevo paquete de llaves**). En iOS, activa primero **Herramientas de desarrollo**. En Android, está en **Configuración** > **Ayuda y soporte** > **Herramientas de desarrollo** > **Gestión de paquetes de llaves**; **Actualizar paquetes de llaves** publica de nuevo el paquete de claves actual sin reemplazarlo, y **Eliminar paquete de claves** publica un evento de eliminación y borra ese paquete de la caché local. Consulta Grupos para [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
+Las claves de invitación, también llamadas paquetes de claves, se publican en tus relés para que otros puedan añadirte a grupos. Necesitas al menos una clave publicada para recibir nuevas invitaciones. En ambas plataformas, **Herramientas de desarrollo > Paquetes de claves** permite publicar un paquete de claves nuevo. En iOS, activa primero **Herramientas de desarrollo**. En Android, abre **Configuración** > **Ayuda y soporte** > **Herramientas de desarrollo** > **Gestión de paquetes de llaves** y toca **Publicar nuevo paquete de claves**. **Actualizar paquetes de llaves** vuelve a publicar el paquete actual sin reemplazarlo, y **Eliminar paquete de claves** publica un evento de eliminación y borra el paquete de la caché local. Android agrupa los paquetes en **Este dispositivo** y **Otros paquetes de llaves**. Cada paquete aparece como **Publicado** o **Sin publicar**, y **Seguridad cuántica** o **Clásico**. Cuando este dispositivo tiene un paquete poscuántico publicado, el perfil, en la parte superior de **Configuración** de Android, muestra **Listo con seguridad cuántica**. Consulta la guía de grupos para [Android](/docs/using/groups/android) o [iOS](/docs/using/groups/ios).
 
 ## Android: claves del perfil
 
@@ -50,6 +50,8 @@ Si la app dice que algunas claves de invitación pueden seguir en los relés, tu
 3. La app abandona tus grupos y elimina tus claves de invitación. Después borra los datos locales e informa de cuántos grupos se abandonaron y cuántas claves se eliminaron.
 
 Si el resultado es **Borrado de datos locales incompleto**, puede que queden algunos datos en el dispositivo.
+
+Para quitar a la vez todos los perfiles y datos de White Noise de un dispositivo Android, usa [Borrar todos los datos de la aplicación](/docs/settings/android#erase-all-app-data).
 
 ## iOS: claves del perfil
 

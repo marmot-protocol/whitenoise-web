@@ -12,7 +12,7 @@ White Noise exporte les sauvegardes d’identité sous forme de chaînes NIP-49 
 
 ## Clés d’invitation
 
-Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour que d’autres personnes puissent vous ajouter à des groupes. Vous devez en avoir au moins une de publiée pour recevoir de nouvelles invitations à des groupes. Sur les deux plateformes, **Outils de développement > Paquets de clés** propose **Publier un nouveau paquet de clés**. Sur iOS, activez d’abord **Outils de développement**. Sur Android, il se trouve sous **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés** ; **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer, et **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Voir Groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
+Les clés d’invitation, aussi appelées paquets de clés, sont publiées sur vos relais pour permettre à d’autres personnes de vous ajouter à des groupes. Au moins une clé doit être publiée pour que vous receviez de nouvelles invitations. Sur les deux plateformes, les outils de développement permettent de publier un nouveau paquet de clés dans la section des paquets de clés. Sur iOS, activez d’abord **Outils de développement**. Sur Android, **Publier un nouveau paquet de clés** se trouve sous **Paramètres** > **Aide et assistance** > **Outils de développement** > **Gestion des paquets de clés**. **Actualiser les Paquets de Clés** publie de nouveau le paquet de clés actuel sans le remplacer. **Supprimer le paquet de clés** publie un événement de suppression et retire ce paquet du cache local. Android liste les paquets de clés sous **Cet appareil** et **Autres paquets de clés**. Chaque paquet porte la mention **Publié** ou **Non publié**, ainsi que **Sécurité quantique** ou **Classique**. Lorsque cet appareil dispose d’un paquet de clés publié et résistant aux attaques quantiques, la ligne du profil en haut des **Paramètres** Android affiche **Prêt pour la sécurité quantique**. Consultez le guide des groupes pour [Android](/docs/using/groups/android) ou [iOS](/docs/using/groups/ios).
 
 ## Android : clés du profil
 
@@ -50,6 +50,8 @@ Si l’application indique que certaines clés d’invitation peuvent encore se 
 3. L’application quitte vos groupes et retire vos clés d’invitation. Elle efface ensuite les données locales et indique combien de groupes ont été quittés et combien de clés ont été retirées.
 
 Si le résultat est **Effacement des données locales incomplet**, certaines données peuvent rester sur l’appareil.
+
+Pour supprimer en une seule fois tous les profils et toutes les données White Noise sur un appareil Android, consultez [Effacer toutes les données de l’application](/docs/settings/android#erase-all-app-data).
 
 ## iOS : clés du profil
 

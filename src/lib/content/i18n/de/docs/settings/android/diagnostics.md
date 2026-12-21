@@ -7,7 +7,16 @@ White Noise für Android hat zwei optionale Schalter zum Teilen, und beide gelte
 1. Öffne **Einstellungen > Datenschutz & Sicherheit**.
 2. Tippe auf **Diagnose & Verbesserungen**. Der Wert der Zeile zeigt An, Nutzung, Protokolle oder Aus. Der Bildschirm öffnet sich mit **Nutzungs- und Telemetriedaten teilen** und **Gruppendiagnoseprotokolle teilen**, dann **Übermittlung von Auditprotokollen** und **Gespeicherte Diagnoseprotokolle**.
 
-Wenn der Bildschirm **Einstellungen konnten nicht geladen oder gespeichert werden** zeigt, tippe auf **Erneut versuchen**. Wenn er **Die Nutzungsfreigabe umfasst jetzt Funktionsaktivität. Prüfe sie und wähle erneut.** zeigt, lies den Hinweis und wähle erneut.
+Wenn **Einstellungen konnten nicht geladen oder gespeichert werden.** erscheint, tippe auf **Erneut versuchen**. Wenn **Die Nutzungsfreigabe umfasst jetzt Funktionsaktivität. Prüfe sie und wähle erneut.** erscheint, lies die Angaben zur Freigabe und triff deine Wahl erneut.
+
+## Wann White Noise zum ersten Mal fragt
+
+Nach einer Neuinstallation zeichnet White Noise Diagnoseprotokolle nur auf diesem Gerät auf. Sie werden noch nicht hochgeladen. Sobald du einen Chat hast oder die App etwa fünf Minuten verwendet hast, zeigt die Chatliste **Hilf uns, Fehler schneller zu beheben** an.
+
+- **Ansehen & teilen** öffnet **Hilf, White Noise zu verbessern** mit **Nutzung teilen** und **Diagnoseprotokolle teilen**. Unter **Details** siehst du jeweils, welche Daten geteilt werden. Wenn du **Diagnoseprotokolle teilen** aktivierst, können auch dafür vorgesehene Protokolle hochgeladen werden, die bereits auf dem Gerät liegen. Jede Option gilt sofort und ohne weitere Abfrage.
+- **Nein danke** lässt beide Optionen ausgeschaltet und löscht die seit der Einrichtung gespeicherten Protokolle.
+
+Wenn du das Fenster ohne Freigabe schließt oder 24 Stunden nicht antwortest, endet die Aufzeichnung ebenfalls und diese Protokolle werden gelöscht. Nutzungsdaten werden erst erfasst, wenn du das Teilen aktivierst.
 
 ## Nutzungs- und Telemetriedaten teilen
 
@@ -37,7 +46,7 @@ White-Noise-Server löschen Gruppendiagnoseprotokolle nach 30 Tagen, Telemetried
 | Nicht konfiguriert, In dieser Version nicht verfügbar | Das Teilen ist in diesem Build deaktiviert. |
 | Konfiguration abgelehnt | Die Konfiguration wurde abgelehnt. |
 | Nicht geladen | Der Status wurde noch nicht geladen. |
-| Einstellungen konnten nicht geladen oder gespeichert werden | Tippe auf **Erneut versuchen**. |
+| Einstellungen konnten nicht geladen oder gespeichert werden. | Tippe auf **Erneut versuchen**. |
 
 ## Übermittlung von Auditprotokollen
 
@@ -79,4 +88,4 @@ Schalte den **Entwicklermodus** unter **Einstellungen > Hilfe & Support > Entwic
 
 ## Ein Problem melden
 
-**Einstellungen > Hilfe & Support > Hilfe > Fehler melden** öffnet einen Prüfbildschirm, der sagt, dass nichts angehängt wird, und dann ein leeres öffentliches GitHub-Formular. Alles, was du dort hinzufügst, wird öffentlich. Wenn du Protokolle anhängst, exportiere sie also zuerst und entferne alles, was privat bleiben soll. Du kannst auch **Mit dem Support chatten** nutzen. Siehe [Ein Problem melden](/docs/troubleshooting/report-problem).
+**Einstellungen > Hilfe & Support > Hilfe > Fehler melden** öffnet einen Prüfungsbildschirm mit dem Hinweis, dass nichts angehängt ist, und dann ein leeres öffentliches GitHub-Formular. Alles, was du dort hinzufügst, wird öffentlich. Wenn du Protokolle anhängen möchtest, exportiere sie zuerst und entferne Angaben, die du privat halten möchtest. Alternativ kannst du unter **Hilfe & Support** auf **Mit dem White-Noise-Team chatten** und dann unter **Hilfe von White Noise** auf **Chat starten** tippen. Der Eintrag erscheint nur bei aktivem Profil, das zuerst ein Empfangs-Relay veröffentlichen muss. Siehe [Problem melden](/docs/troubleshooting/report-problem).

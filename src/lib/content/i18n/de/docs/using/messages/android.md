@@ -92,7 +92,7 @@ Um zu übersetzen, was du schreibst, füge dem Nachrichtenfeld die Schnellaktion
 4. Wähle unter **Umfrage endet** die Option **Kein Enddatum**, eine Voreinstellung oder **Benutzerdefinierte Zeit**. Eine benutzerdefinierte Zeit kann zwischen 1 Sekunde und 30 Tagen liegen.
 5. Tippe auf **Umfrage veröffentlichen**.
 
-Tippe in der Umfrage auf eine Option, um deine Stimme sofort zu senden. In einer Umfrage mit **Einfachauswahl** ersetzt das Antippen einer anderen Option deine vorherige Wahl. In einer Umfrage mit **Mehrfachauswahl** wählt das Antippen einer Option diese aus oder ab, aber du kannst deine letzte verbleibende Wahl nicht entfernen. Tippe auf **Stimmen ansehen**, um zu sehen, wer welche Option gewählt hat. Eine geschlossene Umfrage nimmt keine Stimmen mehr an.
+Tippe auf eine Antwort in der Umfrage, um deine Stimme sofort abzugeben. Bei **Einfachauswahl** ersetzt eine andere Antwort deine bisherige Auswahl. Bei **Mehrfachauswahl** kannst du Antworten durch Antippen an- und abwählen. Mit **Stimme zurückziehen** hebst du bei beiden Umfragearten deine gesamte Auswahl auf. Tippe auf **Stimmen ansehen**, um zu sehen, wer welche Antwort gewählt hat. In einer geschlossenen Umfrage kann nicht mehr abgestimmt werden.
 
 ## Aktionen für eine Nachricht
 
@@ -129,6 +129,8 @@ Wenn eine Karte **Ereignis nicht gefunden**, **Dieses Ereignis konnte nicht veri
 
 Halte eine Nachricht gedrückt und tippe dann auf eine Reaktion. Für andere tippe auf **Emoji-Auswahl öffnen** und nutze **Emoji suchen**. **Reaktionen konfigurieren** ändert deine Schnellreaktionen: Tippe auf ein Emoji, um es zu ersetzen, oder nutze **Reaktion hinzufügen**. Um zu sehen, wer reagiert hat, öffne **Reaktionen**, filtere mit **Alle** und tippe neben deiner eigenen Reaktion auf **Zum Entfernen tippen**.
 
+Wähle unter **Reaktionen konfigurieren** bei **Reaktion bei Doppeltippen** eine deiner Schnellreaktionen. Tippe zweimal auf den Text einer Nachricht von jemand anderem, um die Reaktion zu senden. Mit **Aus** deaktivierst du die Geste.
+
 ### Eine Nachricht bearbeiten
 
 Du kannst deine eigenen Textnachrichten bearbeiten. Du kannst gelöschte Nachrichten, Sticker, Nachrichten anderer Personen oder Nachrichten in einem Chat, in dem Aktionen schreibgeschützt sind, nicht bearbeiten.
@@ -163,7 +165,7 @@ Die App durchsucht auch ältere Nachrichten und nicht nur die bereits geladenen.
 
 ### In allen Chats suchen
 
-Tippe in der Chatliste auf das Suchfeld (**Chats suchen**). Nutze **Filter**, um die Ergebnisse einzugrenzen, und **Alle löschen**, um sie zurückzusetzen. Die Filtergruppen sind **Unterhaltungen**, **Absender**, **Datum**, **Inhalt**, **Ordner** und **Chat-Typ** (**Direktchats** oder **Gruppen**).
+Tippe in der Chatliste auf das Suchfeld **Chats suchen**. Wenn du die Suche sprechen möchtest, tippe bei leerem Feld auf das Mikrofon. Schränke die Ergebnisse mit **Filter** ein und setze sie mit **Alle löschen** zurück. Die Filtergruppen heißen **Unterhaltungen**, **Absender**, **Datum**, **Inhalt**, **Ordner** und **Chat-Typ** (**Direktchats** oder **Gruppen**).
 
 - **Datum**: **Letzte 7 Tage**, **Letzte 30 Tage** oder **Benutzerdefinierter Zeitraum…**. Das Enddatum muss auf oder nach dem Startdatum liegen.
 - **Inhalt**: **Text**, **Weblinks**, **Bilder & Videos**, **Sprache & Audio**, **Dateien & Dokumente** oder **Jeder Anhang**.

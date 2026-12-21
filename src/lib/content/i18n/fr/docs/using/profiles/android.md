@@ -17,7 +17,7 @@ Résultat attendu : **Enregistrement du profil…** apparaît pendant que White
 ## Ajouter une photo ou une bannière
 
 1. Touchez **Ajouter une photo** ou **Ajouter une bannière**. Si vous en avez déjà une, touchez **Changer la photo** ou **Changer la bannière**.
-2. Choisissez **Choisir des photos** ou **Choisir des fichiers** pour utiliser une image de votre appareil, ou choisissez **Rechercher une image sur le Web**. Les liens d’images doivent être des URL HTTPS publiques.
+2. Choisissez **Choisir dans les photos** ou **Choisir dans les fichiers** pour utiliser une image de votre appareil, ou **Rechercher une image sur le Web**. Les liens vers des images doivent être des URL HTTPS publiques.
 3. Pour retirer une image de votre profil, choisissez **Supprimer la photo** ou **Supprimer la bannière**.
 
 **Envoi…** reste affiché jusqu’à ce que l’image soit enregistrée.
@@ -34,7 +34,7 @@ White Noise affiche **Configurez votre profil** tant que vous n’avez pas ajout
 
 <figure><a href="/docs/android/share-qr.svg"><img src="/docs/android/share-qr.svg" alt="Écran Partager et connecter avec Partager l’URL du profil, Partager l’image du profil et Enregistrer dans la galerie au-dessus d’un exemple de code QR de profil et de Scanner le code QR." loading="lazy" width="360" height="780" /></a><figcaption class="type-small">Partager et connecter affiche le code QR de votre profil. Son menu de partage permet de partager un lien de profil ou une image, ou d’enregistrer l’image dans votre galerie. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
-Ouvrez **Partager et connecter** en touchant la ligne de votre profil en haut de **Paramètres** :
+Touchez la ligne de votre profil en haut des **Paramètres** pour ouvrir **Partager et connecter**.
 
 - Laissez quelqu’un scanner votre **Code QR du profil**.
 - Touchez votre clé publique abrégée pour la copier, ou touchez **Copier la clé publique**. White Noise affiche **Copié**.
@@ -42,9 +42,11 @@ Ouvrez **Partager et connecter** en touchant la ligne de votre profil en haut de
 - Touchez **Enregistrer dans la galerie** pour conserver l’image. Résultat attendu : **Enregistré dans la galerie**.
 - Touchez **Scanner le code QR** pour scanner le code de profil de quelqu’un d’autre.
 
+Pour montrer votre code sans quitter la discussion, activez **Retourner pour afficher le code QR** dans **Paramètres** > **Discussions** > **Actions de balayage**. Avec White Noise ouvert, tenez votre téléphone à la verticale et inclinez le bord supérieur vers l’avant jusqu’à ce que l’écran soit face à l’autre personne. Gardez cette position un instant. Revenez en arrière pour retrouver votre discussion.
+
 ## Changer de profil ou en ajouter
 
-Dans **Paramètres**, touchez **Ajouter un profil** si cet appareil n’a qu’un profil, ou **Changer de profil** s’il en a plusieurs. **Changer de profil** vous permet de choisir un autre profil connecté ou d’en ajouter un. Ajouter un profil propose les mêmes choix que l’écran de bienvenue : **Connexion** avec une clé privée ou Amber, ou **S'inscrire** pour une nouvelle identité. Consultez [Installer et configurer White Noise](/docs/get-started/install/android) pour chaque étape.
+Dans **Paramètres**, touchez **Ajouter un profil** si cet appareil a un seul profil, ou **Changer de profil** s’il en a plusieurs. **Changer de profil** vous permet de sélectionner un autre profil connecté ou d’en ajouter un. Lorsque vous ajoutez un profil, touchez **Connexion** pour utiliser une clé privée, Amber ou une application de signature à distance, ou **S'inscrire** pour créer une identité. Consultez [Installer et configurer White Noise](/docs/get-started/install/android) pour le détail des étapes.
 
 <figure><a href="/docs/android/add-profile.svg"><img src="/docs/android/add-profile.svg" alt="Choix d’ajout de profil pour se connecter ou créer une nouvelle identité." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Ajouter un autre profil propose les mêmes choix Connexion et S'inscrire. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 

@@ -1,6 +1,6 @@
 # Android-Einstellungen
 
-Öffne **Einstellungen** auf dem Hauptbildschirm. Die Zeilen stehen in drei Gruppen ohne Beschriftung. Die erste enthält **Profil**, die zweite **Benachrichtigungen**, **Unterhaltungen**, **Darstellung**, **Sprache & Stimme**, **Datenschutz & Sicherheit** und **Daten & Speicher**, die dritte **KI-Agenten** und **Hilfe & Support**. Zu jeder Einstellung steht, ob sie für das aktive Profil oder für alle Profile auf diesem Gerät gilt.
+Öffne **Einstellungen** auf dem Hauptbildschirm. Die Einträge stehen in drei Gruppen ohne Überschrift. Die erste enthält **Profil**, die zweite **Benachrichtigungen**, **Unterhaltungen**, **Darstellung**, **Sprache & Stimme**, **Datenschutz & Sicherheit** und **Daten & Speicher** und die dritte **KI-Agenten** und **Hilfe & Support**. Bei jeder Einstellung steht, ob sie für das aktive Profil oder für alle Profile auf dem Gerät gilt. Manche Chat-Einstellungen kannst du pro Profil unter **Chat-Standards** und pro Chat unter **Chat-Einstellungen** ändern.
 
 ## Aufbau der Einstellungen
 
@@ -30,7 +30,7 @@ Beim Abmelden bleiben deine Gruppen, dein Nachrichtenverlauf und deine Entwürfe
 
 <figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Profileinstellungen mit Profil, Profilschlüsseln und Netzwerk-Relays." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Profil enthält Profil, Profilschlüssel und Netzwerk-Relays. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-**Profil** enthält **Profil**, **Profilschlüssel** und **Netzwerk-Relays**.
+**Profil** enthält **Profil**, **Profilschlüssel**, **Netzwerk-Relays**, **Geräte** und **Chat-Standards**.
 
 ### Profil
 
@@ -63,13 +63,23 @@ Manche dieser Aktionen sind dauerhaft, also lies [Identität und Schlüssel](/do
 
 Dieser Bildschirm steuert, wo dein Profil Informationen veröffentlicht und Einladungen empfängt. Siehe [Relays](/docs/settings/relays).
 
+### Geräte
+
+Unter **Geräte** stehen die mit diesem Profil verknüpften Geräte, Anmeldungen, die du prüfen kannst, und der Synchronisierungsstatus für jeden Chat. Eine Markierung am Eintrag bedeutet, dass du eine Anmeldung prüfen kannst oder eine Sicherheitswarnung offen ist. Siehe [Verknüpfte Geräte](/docs/using/devices/android).
+
+### Chat-Standards
+
+Unter **Chat-Standards** legst du die Ausgangswerte für **Breite Gruppennachrichten**, **Lange Nachrichten einklappen**, **Schnellzugriffe in der Chat-Kopfzeile**, **Nachrichten automatisch übersetzen**, **Zielsprache**, **Nachrichtenfeld**, **Nachrichten vorlesen** und **Farben der Chatblasen** fest. Ein Telefonsymbol neben dem Wert zeigt an, dass die Geräteeinstellung gilt. Ein Personensymbol steht für eine eigene Einstellung dieses Profils. Tippe auf einen Eintrag und wähle **Standard**, um wieder der Geräteeinstellung zu folgen, oder wähle einen Wert für das Profil. Eine Angabe wie **In 2 Chats angepasst** zeigt, wie viele Chats einen eigenen Wert in ihren **Chat-Einstellungen** haben.
+
 ## Unterhaltungen
 
-**Unterhaltungen** enthält **Ordner**, **Wischaktionen**, **Nachrichtenfeld**, **Schnellzugriffe in der Chat-Kopfzeile**, **Verhalten der Eingabetaste**, **Eigene Emoji** und **Schneller Kontowechsel**.
+**Unterhaltungen** enthält **Ordner**, **Wischaktionen**, **Nachrichtenfeld**, **Schnellzugriffe in der Chat-Kopfzeile**, **Verhalten der Eingabetaste**, **Eigene Emoji**, **Breite Gruppennachrichten**, **Lange Nachrichten einklappen** und **Schneller Kontowechsel**.
 
 | Bedienelement | Wirkung |
 |---|---|
 | Verhalten der Eingabetaste | **Nachricht senden** oder **Neue Zeile**. Auf einer externen Tastatur fügt Umschalt+Eingabe immer eine neue Zeile ein. |
+| Breite Gruppennachrichten | Blendet Profilbilder neben eingehenden Gruppennachrichten aus, damit die Sprechblasen breiter werden. Die Namen bleiben in den Nachrichten sichtbar. |
+| Lange Nachrichten einklappen | Zeigt eine Vorschau langer Nachrichten. |
 | Schneller Kontowechsel | Zeigt deine anderen Profile neben deinem Avatar, sodass du mit einem Tippen wechseln kannst. |
 
 ### Nachrichtenfeld
@@ -122,7 +132,8 @@ Ordner sortieren deine Chatliste in Gruppen von Chats, und wenn du einen Ordner 
 | Ordnername, Beschreibung | Beschriftungen für den Ordner. |
 | Alle aktiven Chats einschließen | Schließt jeden aktiven Chat ein. |
 | Chats immer einschließen / Enthaltene Chats | Chats, die du hier hinzufügst, bleiben im Ordner, auch wenn sie nicht zu den Regeln passen. |
-| Automatische Regeln oder Filter | Chats werden automatisch zugeordnet. Siehe unten. |
+| Ausgeschlossene Chats | Chats, die du aus diesem Ordner entfernt hast. Entferne das Häkchen, um einen Chat zurückzuholen. |
+| Filter | Passende Chats werden automatisch aufgenommen. Siehe unten. |
 | Auch leer anzeigen | Hält den Ordner sichtbar, wenn keine Chats passen. |
 | Chats sortieren nach | Neueste Aktivität, Nach Name A–Z oder Ungelesene zuerst. Einladungen und angeheftete Chats erscheinen immer zuerst, und angeheftete Chats behalten die Reihenfolge, die du festgelegt hast. |
 | Vorschau | Zeigt vor dem Speichern, welche Chats passen. |
@@ -130,7 +141,7 @@ Ordner sortieren deine Chatliste in Gruppen von Chats, und wenn du einen Ordner 
 
 Wenn du mit ungespeicherten Änderungen gehst, fragt die App, ob du **Änderungen verwerfen** oder **Weiter bearbeiten** möchtest. Wenn das Speichern fehlschlägt, bleiben deine Änderungen auf dem Bildschirm, sodass du es erneut versuchen kannst.
 
-**Filter** können Lesestatus, ungelesene Erwähnungen, Personen (beliebige, alle oder ausgeschlossene), Entwurf, ausstehende ausgehende Nachrichten, stummgeschaltet, archiviert, angenommene Chats, Unterhaltungstyp, Titel enthält und angeheftet verwenden. Du kannst auch öffentliche Schlüssel als npub oder hex hinzufügen. Bedingungen lassen sich mit **Alle erfüllen** oder **Eine erfüllen** gruppieren, und **NICHT** schließt Chats aus, die zu einer Gruppe passen. Ein Regelsatz kann bis zu 4 Ebenen und 64 Bedingungen oder Gruppen haben. Zu den Voreinstellungen gehören **Alles gelesen** und **Ungelesene Erwähnungen**. Alles gelesen bedeutet, dass jede Nachricht gelesen wurde, und sagt nichts darüber aus, ob ein Agent seine Arbeit beendet hat.
+**Filter** können den Lesestatus, ungelesene Erwähnungen, Personen (beliebige, alle oder ausgeschlossene), Entwürfe, ausstehende Nachrichten, stummgeschaltete, archivierte oder angenommene Chats, den Chat-Typ, Titelbestandteile und angeheftete Chats berücksichtigen. Du kannst auch öffentliche Schlüssel als npub oder Hexwert hinzufügen. Gruppiere Bedingungen mit **Alle erfüllen** oder **Eine erfüllen**. **Treffer ausschließen (NICHT)** lässt Chats aus, die auf die Bedingung oder Gruppe passen. Ein Regelsatz darf bis zu vier Ebenen und 64 Bedingungen oder Gruppen enthalten. Zu den Vorlagen zählen **Alles gelesen** und **Ungelesene Erwähnungen**. „Alles gelesen“ bedeutet, dass alle Nachrichten gelesen wurden. Daraus geht nicht hervor, ob ein Agent seine Arbeit abgeschlossen hat.
 
 Manche Ordner verwenden ältere gespeicherte Regeln. Bei ihnen müssen Chats, die zu einer beliebigen Person oder einem beliebigen Stichwort passen, auch jede ausgewählte Kategorie erfüllen, und ein entfernter Chat, der weiterhin passt, kommt zurück. Wenn sich ein Regelsatz nicht lesen lässt, wird die automatische Zuordnung ausgeschaltet, bis du die Regeln ersetzt. **Regeln ersetzen** behält den Ordnernamen und die enthaltenen Chats.
 
@@ -142,7 +153,7 @@ Manche Ordner verwenden ältere gespeicherte Regeln. Bei ihnen müssen Chats, di
 |---|---|---|
 | Design | Systemstandard, Hell, Dunkel, AMOLED | Systemstandard folgt deinem Gerät. AMOLED verwendet rein schwarze Hintergründe mit anpassbaren Umrissen der Blasen. |
 | Aktionsfarbe | Ein Akzent pro Design | Gilt für das aktive Profil und lässt Hintergründe und neutrale Flächen unverändert. Sie ist in AMOLED ausgeblendet, wo Aktionsschaltflächen immer weiß sind. **Auf Standard zurücksetzen** macht deine Änderung rückgängig. |
-| Farben der Chatblasen | Deine Nachrichten, Andere Nachrichten | Gilt für das aktive Profil und legt Standardfarben der Blasen für das aktuelle Design fest. In AMOLED gelten diese Farben für die Umrisse, und das Innere der Blasen bleibt rein schwarz. Ein einzelner Chat kann diese Farben in jedem Design überschreiben, und **Auf globale Farben zurücksetzen** entfernt diese Überschreibung. |
+| Farben der Chatblasen | Deine Nachrichten, Andere Nachrichten | Legt die Sprechblasenfarben für das aktuelle Design auf diesem Gerät fest. Bei AMOLED gelten die Farben für die Umrisse. Die Flächen bleiben tiefschwarz. Jedes Profil kann eigene Farben unter **Chat-Standards** wählen und jeder Chat unter **Chat-Einstellungen**. Wenn du **Standard** speicherst, werden die hier gewählten Farben aus allen Designs entfernt. |
 | App-Schriftart | Systemschrift und weitere Schriften | Legt die Schriftart der App fest. |
 | Schriftgröße | Klein, Standard, Groß, Sehr groß | Wird zusätzlich zur Schriftgrößeneinstellung deines Geräts angewendet. |
 | Datum und Uhrzeit | Automatisch, Datum, Uhrzeit; 12-Stunden- oder 24-Stunden-Format | **Automatisch folgt der App-Sprache und deiner Region.** |
@@ -155,11 +166,16 @@ Die Lesbarkeitsvorschau zeigt Beispieltext. Ihre Schalter für Rechts-nach-links
 
 ## Sprache & Stimme
 
-**Sprache & Stimme** enthält **Sprache**, **Vorlesen**, **Diktat** und **Übersetzen**.
+**Sprache & Stimme** enthält **Sprache**, **Sprachnachrichten**, **Vorlesen**, **Diktat** und **Übersetzen**.
 
 ### Sprache
 
 **Sprache** stellt White Noise auf diesem Gerät um, und die Änderung gilt sofort. **System** folgt der Sprache, die in deinen Android-Einstellungen festgelegt ist.
+
+### Sprachnachrichten
+
+- **Sprachnachrichten beim Loslassen senden** ist standardmäßig ausgeschaltet. Ist die Option an, sendet White Noise eine durch Gedrückthalten aufgenommene Sprachnachricht, sobald du loslässt.
+- **Empfangene Sprachnachrichten automatisch transkribieren** zeigt beim Lesen eines Chats Transkripte für heruntergeladene Sprachnachrichten an. Dazu brauchst du Offline Speech to Text, das die Nachrichten auf diesem Gerät transkribiert.
 
 ### Vorlesen
 
@@ -197,7 +213,8 @@ Wenn die Benachrichtigungsberechtigung aus ist, tippe auf **Benachrichtigungen e
 
 - **Zustellung & Akku** wählt zwischen **Push-Benachrichtigungen** und lokalen Benachrichtigungen, in der App **Benachrichtigungen**. Push nutzt Google-Server (Firebase Cloud Messaging), um White Noise kurz zu wecken, und White Noise prüft dann sicher auf Nachrichten. Lokale Benachrichtigungen halten eine dauerhafte Verbindung offen, solange Benachrichtigungen an sind. Die Akkuoptimierung (Optimiert, Uneingeschränkt, Eingeschränkt oder Nicht verfügbar) kann die Zustellung bei beiden Optionen verzögern. Push ist nicht verfügbar, wenn der Build keinen Push-Server hat, wenn Firebase nicht konfiguriert ist oder nicht starten kann, sowie auf Geräten ohne kompatible Google-Play-Dienste.
 - **Töne & Vibration** spielt die Töne **White Noise Ding** und **White Noise Pulse** zur Probe ab und bietet **Zu Android-Klängen hinzufügen**. Den Ton für jede Kategorie wählst du in Android. **Leise bei Podcasts** ist bei neuen Installationen zunächst aus, und deine gespeicherte Wahl bleibt erhalten. Wenn es an ist, kommen Nachrichten lautlos an, während ein Podcast oder Hörbuch läuft. Erwähnungen benachrichtigen dich weiterhin.
-- **Benachrichtigungskategorien** sind Direktnachrichten, Gruppennachrichten, Erwähnungen, Reaktionen, Einladungen, Änderungen der Gruppenmitgliedschaft, Agentenaktivität, App-Updates und Benachrichtigungsübersicht. Android steuert Ton, Vibration und Wichtigkeit jeder einzelnen. **Android-Benachrichtigungseinstellungen** öffnet sie.
+- **Benachrichtigungsprofile** halten Benachrichtigungen nach einem Zeitplan oder für eine begrenzte Zeit zurück. Die ausgewählten Chats, Personen und Ausnahmen können dich weiterhin benachrichtigen. Siehe [Benachrichtigungen](/docs/using/notifications/android#notification-profiles).
+- Zu **Benachrichtigungskategorien** gehören Direktnachrichten, Gruppennachrichten, Erwähnungen, Reaktionen, Agent-Antworten, Abgeschlossene Agentenaufträge, Einladungen, Änderungen der Gruppenmitgliedschaft, App-Updates, Anmeldung zu prüfen und Kontosicherheit. Android legt Ton, Vibration und Wichtigkeit für jede Kategorie fest. **Android-Benachrichtigungseinstellungen** öffnet die Einstellungen.
 
 Nachrichtenvorschauen und die übrigen Benachrichtigungsoptionen werden unter [Benachrichtigungen](/docs/using/notifications/android) behandelt.
 
@@ -209,17 +226,28 @@ Nachrichtenvorschauen und die übrigen Benachrichtigungsoptionen werden unter [B
 |---|---|
 | Bildschirmsicherheit | Blockiert Screenshots und Vorschauen in der App-Übersicht. Schalte sie aus, um Screenshots zu erlauben. |
 | Inkognito-Tastatur | Bittet deine Tastatur, nicht aus dem zu lernen, was du tippst. Manche Tastaturen ignorieren das, daher kann es nicht garantiert werden. |
+| Bei Trennung löschen | Wenn eines deiner anderen Geräte dieses Gerät trennt, werden die Chats, Medien und Schlüssel des Profils auf diesem Gerät gelöscht, sobald es von der Trennung erfährt. Ist dieses Gerät ausgeschaltet oder offline, bleiben sie bis zur nächsten Verbindung erhalten. |
 | Geräteauthentifizierung verlangen | Fragt nach der Bildschirmsperre deines Geräts, wenn du zu White Noise zurückkehrst. Richte zuerst eine Bildschirmsperre ein, über **Android-Sicherheitseinstellungen öffnen**. |
 | Automatisch sperren | Legt fest, wie lange White Noise im Hintergrund bleiben darf, bevor es erneut nach deiner Bildschirmsperre fragt, von sofort bis 15 Minuten. |
 | Blockierte Personen | Listet Personen auf, die du blockiert hast. Dort kannst du die Blockierung aufheben. |
 | Standard für verschwindende Nachrichten | Gilt für neue Chats und Gruppen, die dieses Profil beginnt. Bestehende Unterhaltungen behalten ihre Einstellung, und du kannst jede später einzeln ändern. |
 | Diagnose & Verbesserungen | Optionales Teilen von Nutzungsdaten und technische Protokolle. Siehe [Android-Diagnose](/docs/settings/android/diagnostics). |
 
-Bildschirmsicherheit, Inkognito-Tastatur und Geräteauthentifizierung sind Geräteeinstellungen. Siehe [Datenschutz](/docs/using/privacy/android).
+Die Einstellungen zur Bildschirmsicherheit, Inkognito-Tastatur, Löschung bei Trennung und Geräteauthentifizierung gelten für das Gerät. Siehe [Datenschutz](/docs/using/privacy/android).
 
 ## Daten & Speicher
 
-**Daten & Speicher** steuert Downloads, die Qualität gesendeter Medien und den Platz, den Anhänge auf diesem Gerät belegen.
+**Daten & Speicher** verwaltet Verlaufssicherungen, Downloads, die Qualität gesendeter Medien und den Speicherplatz von Anhängen auf diesem Gerät. Hier findest du auch **Datensparmodus** und **Alle App-Daten löschen**.
+
+### Verlaufssicherungen
+
+**Verlaufssicherungen** speichert den verschlüsselten Chatverlauf in einem Onlinespeicher auf Blossom-Servern. Auf deinen Relays liegt ein verschlüsselter Eintrag, über den die App die Sicherungen findet. Du kannst Nachrichten nur in Chats wiederherstellen, an denen dieses Gerät gerade teilnimmt.
+
+1. Öffne **Einstellungen > Daten & Speicher > Verlaufssicherungen** und schalte **Sicherungen** ein.
+2. Achte darauf, dass niemand deinen Bildschirm sieht, tippe auf **Anzeigen** und schreibe die Wiederherstellungswörter auf. Du brauchst sie für die Wiederherstellung. Bewahre sie sicher auf und tippe dann auf **Ich habe sie gespeichert**.
+3. Gib zur Bestätigung die beiden Wörter ein, nach denen die App fragt.
+
+Das Gerät, auf dem du die Sicherungen eingeschaltet hast, erstellt etwa einmal täglich eine Sicherung, wenn es lädt und mit WLAN verbunden ist. Tritt zur Wiederherstellung zuerst deinen Chats auf dem neuen Gerät bei. Gib dann alle Wiederherstellungswörter ein und tippe auf **Verlauf wiederherstellen**. Mit **Neue Wiederherstellungswörter erhalten** erhalten neue Sicherungen neue Wörter. Für ältere Sicherungen brauchst du weiterhin die alten Wörter. **Sicherungen deaktivieren** stoppt neue Sicherungen. Bereits gespeicherte Sicherungen bleiben online. Wenn **Diese Version von White Noise kann noch keine Verlaufssicherungen erstellen oder wiederherstellen.** angezeigt wird, sind Sicherungen für dein Profil noch nicht verfügbar.
 
 ### Speicher verwalten
 
@@ -237,39 +265,51 @@ Entfernte Anhänge bleiben in ihren Nachrichten, und du kannst sie erneut herunt
 
 Mit **Automatische Downloads** legst du für jede Medienart eine eigene Regel fest: Fotos, Audio, Videos und Dateien. Jede Regel deckt WLAN, Mobile Daten, Roaming und Getaktetes Netzwerk ab, oder du wählst Nie. Ein Download startet nur, wenn jede Netzwerkregel, die zutrifft, ihn erlaubt, und du kannst Medien immer selbst herunterladen.
 
+- Unter **Automatische Downloads von** kannst du **Allen Absendern** oder **Nur vertrauenswürdige Personen** wählen. Mit **Nur vertrauenswürdige Personen** werden Anhänge automatisch nur von Personen unter **Vertrauenswürdige Personen verwalten** heruntergeladen. Die Liste ist privat, gilt für dieses Profil, bleibt auf diesem Gerät und wird nie veröffentlicht. Ist sie leer, ist der automatische Download für alle blockiert. Das Hinzufügen einer Person erlaubt automatische Downloads von ihr. Ihre Identität wird dabei nicht geprüft.
 - **Download-Warteschlange**: **Automatische Downloads stoppen** leert wartende automatische Downloads für dieses Profil, während aktive Downloads und von dir selbst gestartete Downloads weiterlaufen. **Automatische Downloads fortsetzen** schaltet sie wieder ein.
 - **Download-Einstellungen zurücksetzen** stellt die Standardregel für jede Medienart wieder her.
 - **Bildvorschauen im Chat** ist standardmäßig aus. Wenn es an ist, zeigen direkte Blossom-JPEG-Links in einem Chat eine Bildvorschau. Das Laden einer Vorschau kann deine IP-Adresse gegenüber dem Bild-Host preisgeben. Wenn es aus ist, bleibt der Link ein gewöhnlicher Link.
+- **Externe GIFs automatisch laden** ist standardmäßig ausgeschaltet. Beim Laden eines GIFs erhält GIPHY deine IP-Adresse und erfährt, welches GIF du abrufst. Wenn die Option aus ist, tippe auf das GIF, um es zu laden.
 - **Medienqualität** für gesendete Medien: Niedrig (etwa 150 KB pro Foto), Normal (etwa 500 KB), Hoch (etwa 1,5 MB) oder Original. Die Qualität gilt für neue Fotos und Sprachnachrichten.
 
 Bei Fotos werden Standort- und Geräteangaben immer entfernt, auch bei Original. Videos verlieren ihre Datei-Tags, und importiertes Audio wird unverändert gesendet. Siehe [Medien](/docs/using/media/android).
 
+**Datensparmodus** pausiert automatische Medien-Downloads, begrenzt die Qualität gesendeter Fotos, Sprachnachrichten und Kameravideos auf Niedrig, stoppt das Laden von Profilbildern im Hintergrund und verschiebt automatische Update-Prüfungen. Nach dem Ausschalten gelten wieder deine gespeicherten Download- und Qualitätseinstellungen.
+
+### Alle App-Daten löschen
+
+> **Warnung:** Dadurch werden alle Profile auf diesem Gerät mit ihren Chats, Nachrichten, Medien und gespeicherten Schlüsseln dauerhaft gelöscht. Auch Einladungsschlüssel auf den Relays sowie die Einstellungen, Entwürfe, Benachrichtigungen, Verknüpfungen und Widget-Inhalte von White Noise werden entfernt. Dateien, die du auf dem Telefon gespeichert hast, bleiben erhalten. Sichere vorher deine privaten Schlüssel, wenn du dich erneut anmelden möchtest.
+
+Tippe auf **Alle App-Daten löschen**, prüfe die Liste und gib zur Bestätigung **Löschen** ein. Bei aktiver Geräteauthentifizierung fragt die App zuerst nach der Displaysperre. White Noise schließt sich am Ende und öffnet beim nächsten Start den Begrüßungsbildschirm.
+
 ## KI-Agenten
 
-Mit **KI-Agenten** verbindest du einen Assistenten, der auf einem Computer oder Server läuft, den du kontrollierst. Jeder Agent hat ein eigenes Konto, und du chattest mit ihm wie in jedem anderen Ende-zu-Ende-verschlüsselten Chat. **Konnektoren** listet die Optionen auf.
+Unter **KI-Agenten** verbindest du einen Assistenten, der auf einem Computer oder Server läuft, den du kontrollierst. Jeder Agent hat ein eigenes Konto. Du chattest mit ihm wie in jedem anderen Ende-zu-Ende-verschlüsselten Chat. **Funktioniert mit** zeigt die unterstützten Agentenprogramme, etwa Claude Code, Codex, Cursor und OpenCode.
 
-1. Wähle einen Konnektor und tippe dann auf **Eingabeaufforderung kopieren**. Es wird nichts kopiert, bevor du tippst.
-2. Füge die Eingabeaufforderung in diesen Agenten ein. Sie teilt nur deinen öffentlichen Schlüssel und bittet den Agenten, vor der Installation deine Zustimmung einzuholen. Nutze sie nur mit einem Agenten, dem du vertraust.
-3. Wenn der Agent dir seinen npub gibt, füge ihn als Kontakt hinzu und starte einen Chat. **Öffentlichen Schlüssel kopieren** kopiert deinen.
+1. Tippe auf **Einrichtungsanweisung kopieren**. Erst beim Antippen wird etwas kopiert.
+2. Füge die Anweisung für den Agenten auf deinem Computer ein. Sie enthält nur deinen öffentlichen Schlüssel und weist den Agenten an, seinen Plan zu erklären und vor Änderungen auf deine Zustimmung zu warten. Verwende sie nur mit einem Agenten, dem du vertraust.
+3. Wenn der Agent seinen öffentlichen Schlüssel oder Profillink zeigt, tippe auf **Agentenschlüssel prüfen**, füge ihn ein und tippe auf **Schlüssel prüfen**. Vergleiche den Schlüssel mit dem Schlüssel, den dein Agent anzeigt. Tippe dann auf **Profil öffnen**, um einen Chat zu starten. **Öffentlichen Schlüssel kopieren** kopiert deinen öffentlichen Schlüssel.
 
-**Dokumentation der Agent-Konnektoren** öffnet Installationsskripte, Zustandsprüfungen und Fehlerbehebung in deinem Browser. Nutze für jedes Projekt eine eigene Gruppe.
+**Einrichtungsanleitung lesen** öffnet die Einrichtungsanleitung im Browser. Verwende für jedes Projekt eine eigene Gruppe. Siehe [Mit KI-Agenten chatten](/docs/using/agents/android).
 
 ## Hilfe & Support
 
 | Zeile | Wirkung |
 |---|---|
+| White Noise kennenlernen | Ein kurzer Rundgang durch die App in mehreren Themen, von der Suche nach Personen und Gruppen bis zu Datenschutz und KI-Agenten. Im Übungschat wird nichts gesendet. |
 | Hilfe > Fehler melden | Öffnet einen Prüfbildschirm. Es wird nichts angehängt, und GitHub-Issues sind öffentlich, also prüfe, was du hinzufügst. Tippe auf **GitHub öffnen**, um das Issue-Formular in deinem Browser zu öffnen. Siehe [Ein Problem melden](/docs/troubleshooting/report-problem#android-bug-report-screen). |
 | Hilfe > Über und Lizenzen | Zeigt die Version, den Build und die MarmotKit-Version, Open-Source-Lizenzen und die Datenschutzerklärung. |
-| Mit dem Support chatten | Startet einen Chat mit dem White-Noise-Support. Die Zeile erscheint nur, solange ein Profil aktiv ist, und dieses Profil braucht zuerst ein veröffentlichtes Empfangs-Relay. Wenn es keines hat, tippe auf **Relays öffnen**. |
+| Mit dem White-Noise-Team chatten | Öffnet **Hilfe von White Noise**. Mit **Chat starten** startest du vom aktiven Profil aus einen Chat mit dem Support-Team oder öffnest einen bestehenden. Der Eintrag ist nur bei aktivem Profil sichtbar. Das Profil braucht ein veröffentlichtes Empfangs-Relay. Fehlt es, tippe auf **Relays öffnen**. |
 | Spenden | Öffnet die Spendenseite in deinem Browser. Spenden ist freiwillig, und die App sendet keine Daten an diese Seite. |
 | Entwicklertools | Siehe unten. |
 
 ## Entwicklerwerkzeuge
 
-Die **Entwicklerwerkzeuge** sind nur für Entwicklung und Tests gedacht, denn sie können technische Informationen offenlegen und das Verhalten der App ändern. Öffne **Einstellungen > Hilfe & Support > Entwicklertools**. Um die Zeile **Entwickler** in **Über und Lizenzen** anzuzeigen, tippe siebenmal auf **Version**. Die App bestätigt, dass die Werkzeuge freigeschaltet sind.
+Die **Entwicklertools** sind nur für Entwicklung und Tests gedacht, denn sie können technische Informationen offenlegen und das Verhalten der App ändern. Öffne **Einstellungen > Hilfe & Support > Entwicklertools**. Um die Zeile **Entwickler** in **Über und Lizenzen** anzuzeigen, tippe siebenmal auf **Version**. Die App bestätigt, dass die Werkzeuge freigeschaltet sind.
 
-- **Entwicklermodus** ist ein Schalter. Wenn du ihn einschaltest, kommen **Quarantänegruppen**, **Streaming debug** und **Diagnose** hinzu.
+- **Entwicklermodus** ist ein Schalter. Durch das Einschalten erscheinen **Quarantänegruppen**, **Streaming debug**, **Diagnose** und **Review environment**.
 - **Schlüsselpaket-Verwaltung** wird immer angezeigt. Sie listet deine veröffentlichten Einladungsschlüssel auf. Siehe [Identität und Schlüssel](/docs/settings/identity).
 - **Quarantänegruppen** listet Gruppen auf, die nicht sicher geladen werden konnten. **Wiederherstellung erneut versuchen** behält deinen Verlauf und lässt deine Gruppenmitgliedschaft unverändert.
 - **Streaming debug** zeigt Agent-Stream- und MLS-Signalisierungsereignisse in Unterhaltungen.
-- **Diagnose** zeigt Relay-Zustand und Leistungsprotokolle. Siehe [Android-Diagnose](/docs/settings/android/diagnostics).
+- **Diagnose** zeigt den Zustand der Relays und interne MLS-Informationen. Siehe [Android-Diagnose](/docs/settings/android/diagnostics).
+- **Review environment** erstellt zu Testzwecken einen Demo-Chat mit einem zweiten Profil. Dabei wird dieses Profil hinzugefügt und es werden echte Profil-, Schlüsselpaket-, Gruppen- und Nachrichtenereignisse auf deinen Relays veröffentlicht. **Clear saved demo setup** entfernt nur den gespeicherten Eintrag. Das Profil, der Chat und veröffentlichte Ereignisse bleiben bestehen.

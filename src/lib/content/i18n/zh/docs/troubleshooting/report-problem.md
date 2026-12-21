@@ -6,7 +6,7 @@
 
 ## 在哪里报告
 
-在 Android 上，打开 **设置 > 帮助和支持 > 与支持团队聊天**，它会在有个人资料处于使用状态时出现。在 iOS 上，打开 **设置 > 与支持人员聊天**。两者都会在 White Noise 内部打开帮助。对于可以复现的错误，请选择受影响的项目：
+在 Android 上，有个人资料处于使用状态时，请打开**设置 > 帮助和支持 > 联系 White Noise 团队**。在 iOS 上，打开**设置 > 与支持人员聊天**。两种方式都会在 White Noise 内打开帮助。如果错误可以复现，请选择受影响的项目：
 
 - [Android 问题](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS 问题](https://github.com/marmot-protocol/whitenoise-ios/issues)

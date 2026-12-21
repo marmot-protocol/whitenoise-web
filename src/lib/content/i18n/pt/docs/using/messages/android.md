@@ -92,7 +92,7 @@ Para traduzir o que você escreve, adicione o atalho **Traduzir** ao campo de me
 4. Em **A enquete termina**, escolha **Sem prazo**, uma predefinição ou **Tempo personalizado**. Um tempo personalizado pode ir de 1 segundo a 30 dias.
 5. Toque em **Publicar enquete**.
 
-Toque em uma opção da enquete para enviar seu voto imediatamente. Em uma enquete de **Escolha única**, tocar em outra opção substitui a escolha anterior. Em uma enquete de **Múltipla escolha**, tocar em uma opção a seleciona ou desmarca, mas você não pode remover sua última escolha restante. Toque em **Ver votos** para ver quem escolheu cada opção. Uma enquete encerrada não aceita mais votos.
+Toque em uma opção na enquete para enviar seu voto imediatamente. Em uma enquete de **Escolha única**, tocar em outra opção substitui a escolha anterior. Em uma enquete de **Múltipla escolha**, toque nas opções para marcar ou desmarcar. Para limpar todas as suas escolhas em qualquer tipo de enquete, toque em **Retirar voto**. Toque em **Ver votos** para ver quem escolheu cada opção. Uma enquete encerrada não aceita novos votos.
 
 ## Agir sobre uma mensagem
 
@@ -127,7 +127,9 @@ Se um cartão mostrar **Evento não encontrado**, **Não foi possível verificar
 
 ### Reagir a uma mensagem
 
-Mantenha uma mensagem pressionada e toque em uma reação. Para outras, toque em **Abrir seletor de emojis** e use **Pesquisar emojis**. **Configurar reações** altera suas reações rápidas: toque em um emoji para substituí-lo ou use **Adicionar uma reação**. Para ver quem reagiu, abra **Reações**, filtre com **Tudo** e toque em **Toque para remover** ao lado da sua própria reação.
+Toque e segure uma mensagem e toque em uma reação. Para ver outras, toque em **Abrir seletor de emojis** e use **Pesquisar emojis**. Em **Configurar reações**, você pode mudar as reações rápidas. Toque em um emoji para substituí-lo ou use **Adicionar uma reação**. Para ver quem reagiu, abra **Reações**, filtre com **Todos** e toque em **Toque para remover** ao lado da sua própria reação.
+
+Em **Configurar reações**, escolha uma das suas reações rápidas em **Reação ao toque duplo**. Toque duas vezes no texto da mensagem de outra pessoa para enviar essa reação. Selecione **Desativado** para desativar o atalho.
 
 ### Editar uma mensagem
 
@@ -163,7 +165,7 @@ O app pesquisa as mensagens mais antigas além das já carregadas. Enquanto faz 
 
 ### Pesquisar em todas as conversas
 
-Na lista de conversas, toque no campo de pesquisa (**Pesquisar conversas**). Use **Filtros** para restringir os resultados e **Limpar tudo** para redefini-los. Os grupos de filtros são **Conversas**, **Remetentes**, **Data**, **Conteúdo**, **Pastas** e **Tipo de conversa** (**Conversas diretas** ou **Grupos**).
+Na lista de conversas, toque no campo de busca (**Pesquisar chats**). Para buscar por voz, toque no microfone enquanto o campo estiver vazio. Use **Filtros** para refinar os resultados e **Limpar tudo** para limpar os filtros. Os filtros são agrupados em **Conversas**, **Remetentes**, **Data**, **Conteúdo**, **Pastas** e **Tipo de conversa** (**Conversas diretas** ou **Grupos**).
 
 - **Data**: **Últimos 7 dias**, **Últimos 30 dias** ou **Intervalo personalizado…**. A data final deve ser igual ou posterior à data inicial.
 - **Conteúdo**: **Texto**, **Links da web**, **Imagens e vídeo**, **Voz e áudio**, **Arquivos e documentos** ou **Qualquer anexo**.

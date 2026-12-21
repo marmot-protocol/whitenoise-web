@@ -7,7 +7,8 @@ Estos controles limitan lo que otras personas y aplicaciones pueden ver en tu te
 <figure><a href="/docs/android/privacy.svg"><img src="/docs/android/privacy.svg" alt="Ajustes de Privacidad y seguridad con protección del dispositivo, personas bloqueadas y mensajes temporales predeterminados." loading="lazy" width="1080" height="1870" /></a><figcaption class="type-small">La protección del dispositivo abarca la seguridad de pantalla, el teclado de incógnito y la autenticación del dispositivo, que necesita primero un bloqueo de pantalla. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 - **Seguridad de pantalla** bloquea las capturas de pantalla y oculta White Noise de la vista previa en la lista de aplicaciones recientes de Android. Desactívala si quieres permitir capturas de pantalla. Es un ajuste del dispositivo.
-- **Teclado de incógnito** le pide a tu teclado que no aprenda de lo que escribes en White Noise. Los teclados pueden ignorar esta petición, así que no lo tomes como una garantía.
+- **Teclado de incógnito** le pide al teclado que no aprenda de lo que escribes en White Noise. Algunos teclados pueden ignorar la solicitud. Este ajuste se aplica al dispositivo.
+- **Borrar al desvincular** está desactivado de forma predeterminada. Si lo activas y otro de tus dispositivos desvincula este, White Noise elimina de este dispositivo los chats, los archivos multimedia y las claves de esa cuenta en cuanto recibe el aviso de desvinculación. Si el teléfono está apagado o sin conexión, conserva los datos hasta la próxima vez que se conecte. Las cuentas desvinculadas antes de activar la opción se mantienen tal como estaban. Si el borrado queda incompleto, la cuenta sigue aquí para que puedas quitarla. Este ajuste se aplica al dispositivo.
 - **Requerir autenticación del dispositivo** pide el bloqueo de pantalla de tu dispositivo cuando vuelves a White Noise después de que haya pasado el periodo de **Bloqueo automático**.
 - **Bloqueo automático** define cuánto tiempo puede permanecer White Noise en segundo plano antes de volver a pedirlo: **Inmediatamente**, **Después de 1 minuto**, **Después de 5 minutos** o **Después de 15 minutos**; la opción aparece una vez que la autenticación del dispositivo está activada.
 
@@ -19,14 +20,22 @@ Estos controles limitan lo que otras personas y aplicaciones pueden ver en tu te
 
 Resultado esperado: cuando hayas estado fuera más tiempo que el periodo de Bloqueo automático, White Noise pide tu bloqueo de pantalla al volver. Un cambio rápido dentro de ese periodo puede abrir la aplicación sin pedirlo.
 
+Para desactivar la autenticación del dispositivo o alargar el plazo de **Bloqueo automático**, primero debes desbloquear la pantalla. Después de reiniciar el teléfono, White Noise pide que desbloquees la pantalla sea cual sea el plazo de **Bloqueo automático**. Mientras la autenticación del dispositivo esté activada, White Noise también se oculta de la vista previa de aplicaciones recientes, incluso con **Seguridad de pantalla** desactivado. Si quitas el bloqueo de pantalla del teléfono, White Noise no puede solicitarlo y se abre sin pedirlo hasta que vuelvas a configurarlo.
+
 ## Personas bloqueadas
 
 Bloquear impide que una persona te escriba directamente. Los grupos compartidos siguen funcionando y el historial del grupo se queda en este dispositivo.
 
+Puedes bloquear a alguien desde su perfil. La opción **Personas bloqueadas** aparece cuando has bloqueado a alguien e indica cuántas personas has bloqueado.
+
 1. En **Personas bloqueadas**, toca **Personas bloqueadas**.
-2. Toca a una persona y luego **Desbloquear**.
+2. Toca **Desbloquear** junto a la persona.
 
 A veces White Noise guarda tu solicitud antes de poder confirmarla; repetir la misma acción la completa. Cuando la lista de bloqueos no está disponible, inténtalo más tarde. Un cambio fallido se puede reintentar.
+
+## Personas de confianza
+
+Para limitar las descargas automáticas de archivos multimedia a las personas que elijas, abre **Configuración** > **Datos y almacenamiento**, cambia **Descargas automáticas de** a **Solo personas de confianza** y añade personas en **Gestionar personas de confianza**. La lista es privada para este perfil, se queda en el dispositivo y nunca se publica. Si la lista está vacía, se bloquean todas las descargas automáticas. Marcar a alguien como persona de confianza no verifica su identidad. Consulta [Descargas y multimedia](/docs/settings/android#downloads-and-media).
 
 ## Mensajes temporales predeterminados
 
@@ -45,7 +54,7 @@ Los servidores eliminan los registros de grupos a los 30 días, la telemetría a
 
 Desactivar un interruptor deja de registrar y subir datos nuevos, aunque una subida que ya esté en curso puede terminar. No borra los registros que ya están en este dispositivo ni en los servidores. Para quitar las copias de este dispositivo, toca **Borrar registros de diagnóstico** en **Registros de diagnóstico almacenados** y confirma con **Borrar registros**. Esto elimina de forma permanente los registros de diagnóstico de todos los perfiles del dispositivo y deja tus opciones de compartir sin cambios.
 
-La elección que haces durante la configuración se guarda sin una ventana emergente de confirmación. Consulta [Instala White Noise en Android](/docs/get-started/install/android).
+Tras una instalación nueva, White Noise conserva los registros de diagnóstico en el dispositivo sin subirlos durante un máximo de un día, hasta que respondas a **Ayúdanos a corregir errores más rápido** en la lista de chats. Consulta [Cuándo lo pregunta White Noise por primera vez](/docs/settings/android/diagnostics#when-white-noise-first-asks).
 
 ## Relacionado
 

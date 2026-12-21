@@ -29,11 +29,17 @@ Die unten beschriebenen Relay-Einstellungen für Android und iOS erfordern wss:/
 
 ### Relay-Listen
 
-Als Status steht dort Veröffentlicht, Fehlt oder Status nicht verfügbar. **Status aktualisieren** prüft den Status erneut. **Fehlende Listen veröffentlichen** veröffentlicht die fehlenden Listen, damit Leute herausfinden können, wo sie dich erreichen. Wenn das Veröffentlichen fehlschlägt, bleiben deine Relay-Einstellungen erhalten.
+Der Status lautet „Veröffentlicht“, „Fehlt“ oder „Status nicht verfügbar“. **Veröffentlichte Listen aktualisieren** prüft den Status erneut. **Fehlende Listen veröffentlichen** veröffentlicht fehlende Listen, damit andere wissen, wo sie dich erreichen können. Falls die Veröffentlichung fehlschlägt, bleiben deine Relay-Einstellungen erhalten.
 
 Ein Relay, das mit **Braucht Aufmerksamkeit** markiert ist, wurde mit einer Adresse importiert, die keine sichere wss://-Adresse ist oder die sich nicht verwenden lässt. Seine Rollenzuweisungen blieben beim Import erhalten. Füge einen sicheren Ersatz hinzu oder entferne das importierte Relay.
 
 Ein importiertes .onion-Relay wird mit **Braucht Tor** markiert. White Noise verbindet sich nicht über Tor und überspringt dieses Relay. Wenn du die Listen hier bearbeitest, werden sie ohne dieses Relay erneut veröffentlicht.
+
+### Zustellung von Einladungen
+
+**Zustellung von Einladungen** prüft die Relays in deiner Liste **Wo ich empfange**. **Posteingangs-Relays prüfen** fragt jedes Relay nach deinen Einladungen, so wie es jemand tun würde, der dir eine Einladung sendet. Dabei ändert sich nichts. Bei jedem Relay steht anschließend **Posteingang bestätigt**, **Posteingang nicht bestätigt** oder **Posteingang abgelehnt**.
+
+Wenn Einladungen dich möglicherweise nicht erreichen, erscheint eine Warnung wie **Nur ein Posteingangs-Relay** oder **Einige Posteingangs-Relays verweigern deinen Posteingang**. **Ersatz-Posteingangs-Relay hinzufügen**, **Posteingangs-Relay hinzufügen** und **Aus der Posteingangsliste entfernen** helfen dir, die Posteingangsliste zu korrigieren. Bis zur Bestätigung wird nichts veröffentlicht. Wenn ein Relay, das du aus der Posteingangsliste entfernst, auch unter **Wo ich poste** steht, bleibt es dort.
 
 ### Standardwerte wiederherstellen
 
@@ -41,7 +47,7 @@ Ein importiertes .onion-Relay wird mit **Braucht Tor** markiert. White Noise ver
 
 ### Support-Chat
 
-**Mit dem Support chatten** (unter **Einstellungen > Hilfe & Support**) braucht ein veröffentlichtes Empfangs-Relay im Profil. Zeigt der Support-Bildschirm **Profil-Relays benötigen Aufmerksamkeit** an, tippe auf **Relays öffnen**.
+Für **Mit dem White-Noise-Team chatten** unter **Einstellungen > Hilfe & Support** braucht das Profil ein veröffentlichtes Empfangs-Relay. Wenn auf dem Support-Bildschirm **Profil-Relays benötigen Aufmerksamkeit** steht, tippe auf **Relays öffnen**.
 
 ## iOS
 

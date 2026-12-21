@@ -92,7 +92,7 @@ Jos haluat kääntää kirjoittamasi tekstin, lisää **Käännä**-pikatoiminto
 4. Valitse kohdassa **Kysely sulkeutuu** **Ei määräaikaa**, esiasetus tai **Mukautettu aika**. Mukautettu aika voi olla mitä tahansa 1 sekunnin ja 30 päivän väliltä.
 5. Napauta **Julkaise kysely**.
 
-Napauta kyselyn vaihtoehtoa lähettääksesi äänesi heti. **Yksi valinta** -kyselyssä toisen vaihtoehdon napauttaminen korvaa aiemman valintasi. **Monivalinta**-kyselyssä vaihtoehdon napauttaminen valitsee tai poistaa sen valinnan, mutta et voi poistaa viimeistä jäljellä olevaa valintaasi. Napauta **Näytä äänet** nähdäksesi, kuka valitsi minkäkin vaihtoehdon. Suljettu kysely ei enää ota vastaan ääniä.
+Äänestät heti napauttamalla kyselyn vaihtoehtoa. **Yksi valinta** -kyselyssä toisen vaihtoehdon napauttaminen korvaa aiemman valintasi. **Monivalinta**-kyselyssä voit valita vaihtoehtoja ja poistaa valintoja napauttamalla niitä. Voit perua kaikki valintasi kummassakin kyselytyypissä napauttamalla **Peru ääni**. Napauta **Näytä äänet** nähdäksesi, ketkä valitsivat kunkin vaihtoehdon. Suljettu kysely ei enää vastaanota ääniä.
 
 ## Toimi viestin kanssa
 
@@ -129,6 +129,8 @@ Jos kortissa näkyy **Tapahtumaa ei löytynyt**, **Tätä tapahtumaa ei voitu va
 
 Kosketa viestiä pitkään ja napauta reaktiota. Muita varten napauta **Avaa emojivalitsin** ja käytä **Hae emojia**. **Muokkaa reaktioita** muuttaa pikareaktioitasi: napauta emojia korvataksesi sen tai käytä **Lisää reaktio**. Nähdäksesi, kuka reagoi, avaa **Reaktiot**, suodata valinnalla **Kaikki** ja napauta **Poista napauttamalla** oman reaktiosi vieressä.
 
+Valitse kohdasta **Muokkaa reaktioita** yksi pikareaktioistasi asetukseen **Kaksoisnapautuksen reaktio**. Lähetä se kaksoisnapauttamalla toisen henkilön viestin tekstiä. Voit poistaa pikatoiminnon käytöstä valitsemalla **Pois**.
+
 ### Muokkaa viestiä
 
 Voit muokata omia tekstiviestejäsi. Et voi muokata poistettuja viestejä, tarroja, muiden ihmisten viestejä tai viestejä keskustelussa, jossa toiminnot ovat vain luku -tilassa.
@@ -163,7 +165,7 @@ Sovellus hakee vanhemmista viesteistä sekä jo ladatuista. Sen aikana näet **H
 
 ### Hae kaikista keskusteluista
 
-Napauta keskustelulistassa hakukenttää (**Hae keskusteluista**). Käytä **Suodattimet** rajataksesi tuloksia ja **Tyhjennä kaikki** nollataksesi ne. Suodatinryhmät ovat **Keskustelut**, **Lähettäjät**, **Päivämäärä**, **Sisältö**, **Kansiot** ja **Keskustelun tyyppi** (**Kahdenkeskiset keskustelut** tai **Ryhmät**).
+Napauta keskusteluluettelon hakukenttää (**Hae keskusteluista**). Jos haluat sanella haun, napauta mikrofonia kentän ollessa tyhjä. Rajaa tuloksia kohdassa **Suodattimet** ja nollaa rajaukset valitsemalla **Tyhjennä kaikki**. Suodatinluokat ovat **Keskustelut**, **Lähettäjät**, **Päivämäärä**, **Sisältö**, **Kansiot** ja **Keskustelun tyyppi** (**Kahdenkeskiset keskustelut** tai **Ryhmät**).
 
 - **Päivämäärä**: **Viimeiset 7 päivää**, **Viimeiset 30 päivää** tai **Mukautettu aikaväli**. Loppupäivän on oltava alkupäivä tai sen jälkeen.
 - **Sisältö**: **Teksti**, **Linkit**, **Kuvat ja videot**, **Ääniviestit ja ääni**, **Tiedostot ja dokumentit** tai **Mikä tahansa liite**.

@@ -17,7 +17,7 @@ Erwartetes Ergebnis: **Profil wird gespeichert…** erscheint, während White No
 ## Foto oder Banner hinzufügen
 
 1. Tippe auf **Foto hinzufügen** oder **Banner hinzufügen**. Wenn du bereits eines hast, tippe auf **Foto ändern** oder **Banner ändern**.
-2. Wähle **Fotos auswählen** oder **Dateien auswählen**, um ein Bild von deinem Gerät zu verwenden, oder wähle **Bild im Web suchen**. Bild-Links müssen öffentliche HTTPS-URLs sein.
+2. Wähle **Aus Fotos wählen** oder **Aus Dateien wählen**, um ein Bild von deinem Gerät zu verwenden, oder **Bild im Web suchen** für die Websuche. Bildlinks müssen öffentliche HTTPS-URLs sein.
 3. Um ein Bild von deinem Profil zu entfernen, wähle **Foto entfernen** oder **Banner entfernen**.
 
 **Wird hochgeladen …** wird angezeigt, bis das Bild gespeichert ist.
@@ -34,7 +34,7 @@ White Noise zeigt **Richte dein Profil ein**, bis du einen Namen hinzufügst. Da
 
 <figure><a href="/docs/android/share-qr.svg"><img src="/docs/android/share-qr.svg" alt="Bildschirm „Teilen &amp; Verbinden“ mit „Profil-URL teilen“, „Profilbild teilen“ und „In Galerie speichern“ über einem Beispiel-Profil-QR-Code und „QR-Code scannen“." loading="lazy" width="360" height="780" /></a><figcaption class="type-small">„Teilen &amp; Verbinden“ zeigt deinen Profil-QR-Code. Das Teilen-Menü kann einen Profil-Link oder eine Karte teilen oder die Karte in deiner Galerie speichern. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-Öffne **Teilen & Verbinden**, indem du oben in den **Einstellungen** auf deine Profilzeile tippst:
+Tippe oben in **Einstellungen** auf deine Profilzeile, um **Teilen & Verbinden** zu öffnen.
 
 - Lass jemanden deinen **Profil-QR-Code** scannen.
 - Tippe auf deinen gekürzten öffentlichen Schlüssel, um ihn zu kopieren, oder auf **Öffentlichen Schlüssel kopieren**. White Noise zeigt **Kopiert**.
@@ -42,9 +42,11 @@ White Noise zeigt **Richte dein Profil ein**, bis du einen Namen hinzufügst. Da
 - Tippe auf **In Galerie speichern**, um das Kartenbild zu behalten. Erwartetes Ergebnis: **In Galerie gespeichert**.
 - Tippe auf **QR-Code scannen**, um den Profilcode einer anderen Person zu scannen.
 
+Um deinen Code zu zeigen, ohne den Chat zu verlassen, aktiviere **Zum Anzeigen des QR-Codes kippen** unter **Einstellungen** > **Unterhaltungen** > **Wischaktionen**. Halte das Telefon bei geöffneter App aufrecht und kippe die Oberkante von dir weg, bis der Bildschirm zur anderen Person zeigt. Halte es kurz so. Gehe zurück, um wieder zum Chat zu gelangen.
+
 ## Profile wechseln oder hinzufügen
 
-Tippe in den **Einstellungen** auf **Profil hinzufügen**, wenn dieses Gerät ein Profil hat, oder auf **Profil wechseln**, wenn es mehr als eines hat. Mit **Profil wechseln** wählst du ein anderes angemeldetes Profil aus oder fügst eines hinzu. Beim Hinzufügen eines Profils hast du dieselben Möglichkeiten wie auf dem Begrüßungsbildschirm: **Anmelden** mit einem privaten Schlüssel oder Amber oder **Registrieren** für eine neue Identität. Alle Schritte findest du unter [White Noise installieren und einrichten](/docs/get-started/install/android).
+Tippe in **Einstellungen** auf **Profil hinzufügen**, wenn auf diesem Gerät ein Profil vorhanden ist, oder auf **Profil wechseln**, wenn es mehrere gibt. Mit **Profil wechseln** kannst du ein anderes angemeldetes Profil wählen oder eines hinzufügen. Wenn du ein Profil hinzufügst, tippe auf **Anmelden**, um einen privaten Schlüssel, Amber oder eine externe Signier-App zu verwenden, oder auf **Registrieren**, um eine neue Identität zu erstellen. Siehe [White Noise installieren und einrichten](/docs/get-started/install/android) für die einzelnen Schritte.
 
 <figure><a href="/docs/android/add-profile.svg"><img src="/docs/android/add-profile.svg" alt="Auswahlmöglichkeiten unter „Profil hinzufügen“ zum Anmelden oder Erstellen einer neuen Identität." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Beim Hinzufügen eines weiteren Profils gibt es dieselben Möglichkeiten „Anmelden“ und „Registrieren“. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 

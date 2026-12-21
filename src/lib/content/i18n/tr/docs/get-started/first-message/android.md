@@ -25,7 +25,7 @@ White Noise bir adresi doğrulanmamış olarak işaretlerse, kişiye mesaj yazma
 
 Bir mesaj en fazla 8.000 karakter içerebilir. Daha uzun bir mesaj gönderilmez ve White Noise **Mesaj çok uzun. Mesajınızı kısaltıp yeniden gönderin.** uyarısını gösterir.
 
-**Beklenen sonuç:** metniniz sohbette görünür. Kontrol etmek için mesajı seçin ve **Mesaj ayrıntıları**'nı açmak üzere **Bilgi**'ye dokunun; burada **Durum** alanında **Gönderiliyor…**, **Gönderildi** veya **Başarısız** yazar. Altındaki kişi listesinde her üye için aynı durum gösterilir. Listede üye başına ayrı teslim bilgisi yoktur. **Gönderildi**, mesajın kimseye ulaştığını ya da okunduğunu göstermez; karşı taraf çevrimdışı olabilir. **Alındı** yalnızca size gönderilen mesajlarda görünür.
+**Beklenen sonuç:** metniniz sohbette görünür. Kontrol etmek için mesajı seçin ve **Mesaj ayrıntıları**'nı açmak üzere **Mesaj ayrıntıları**'ye dokunun; burada **Durum** alanında **Gönderiliyor…**, **Gönderildi** veya **Başarısız** yazar. Altındaki kişi listesinde her üye için aynı durum gösterilir. Listede üye başına ayrı teslim bilgisi yoktur. **Gönderildi**, mesajın kimseye ulaştığını ya da okunduğunu göstermez; karşı taraf çevrimdışı olabilir. **Alındı** yalnızca size gönderilen mesajlarda görünür.
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Taslak içeren mesaj yazma alanı: Sincaplar toplantı gündemini yedi." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">“Mesaj” alanına yazın, ardından “Mesaj gönder” düğmesine dokunun. Taslak kurgusal test verisidir. Büyütmek için görsele dokunun.</figcaption></figure>
 
@@ -33,7 +33,7 @@ Sohbeti başlatma başarısız olursa bağlantınızı kontrol edin ve **Yeniden
 
 ## Başkalarının size mesaj atmasını sağlayın
 
-**Ayarlar**'da, QR kodunuzu göstermek veya npub'unuzu başkaları için kopyalamak üzere profil kartınıza (**Paylaş ve Bağlan**) dokunun.
+**Ayarlar**'da, QR kodunuzu göstermek veya npub'unuzu başkaları için kopyalamak üzere profil kartınıza (**Paylaş ve bağlan**) dokunun.
 
 ## Yeni birini davet edin
 

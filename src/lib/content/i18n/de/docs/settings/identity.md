@@ -12,7 +12,7 @@ White Noise exportiert Identitäts-Backups als NIP-49-Zeichenketten `ncryptsec1`
 
 ## Einladungsschlüssel
 
-Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf deinen Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Du brauchst mindestens einen veröffentlichten Einladungsschlüssel, um neue Gruppeneinladungen zu erhalten. Auf beiden Plattformen findest du in den Entwicklerwerkzeugen unter **Schlüsselpaket-Verwaltung** (Android) bzw. **Schlüsselpakete** (iOS) die Option **Neues Schlüsselpaket veröffentlichen**. Schalte unter iOS zuerst **Entwicklerwerkzeuge** ein. Unter Android findest du es unter **Einstellungen** > **Hilfe & Support** > **Entwicklertools** > **Schlüsselpaket-Verwaltung**; **Schlüsselpakete aktualisieren** veröffentlicht das aktuelle Schlüsselpaket erneut, ohne es zu ersetzen, und **Schlüsselpaket löschen** veröffentlicht ein Löschereignis und entfernt dieses Paket aus dem lokalen Cache. Siehe Gruppen für [Android](/docs/using/groups/android) oder [iOS](/docs/using/groups/ios).
+Einladungsschlüssel, auch Schlüsselpakete genannt, werden auf deinen Relays veröffentlicht, damit andere dich zu Gruppen hinzufügen können. Du brauchst mindestens einen veröffentlichten Einladungsschlüssel, um neue Gruppeneinladungen zu erhalten. Auf beiden Plattformen kannst du in den Entwicklerwerkzeugen unter den Schlüsselpaketen ein neues Paket veröffentlichen. Schalte unter iOS zuerst **Entwicklerwerkzeuge** ein. Unter Android findest du **Neues Schlüsselpaket veröffentlichen** unter **Einstellungen** > **Hilfe & Support** > **Entwicklertools** > **Schlüsselpaket-Verwaltung**. **Schlüsselpakete aktualisieren** veröffentlicht das aktuelle Schlüsselpaket erneut, ohne es zu ersetzen. **Schlüsselpaket löschen** veröffentlicht ein Löschereignis und entfernt dieses Paket aus dem lokalen Cache. Android führt Schlüsselpakete unter **Dieses Gerät** und **Weitere Schlüsselpakete** auf. Jedes Paket ist als **Veröffentlicht** oder **Nicht veröffentlicht** und als **Quantensicher** oder **Klassisch** gekennzeichnet. Wenn auf diesem Gerät ein quantensicheres Schlüsselpaket veröffentlicht ist, zeigt die Profilzeile oben in den Android-**Einstellungen** den Hinweis **Bereit für Quantensicherheit**. Siehe Gruppen für [Android](/docs/using/groups/android) oder [iOS](/docs/using/groups/ios).
 
 ## Android: Profilschlüssel
 
@@ -45,11 +45,13 @@ Wenn die App sagt, dass einige Einladungsschlüssel möglicherweise noch auf Rel
 
 > **Warnung:** Dadurch werden die Nachrichten und Gruppenverschlüsselungsdaten dieses Kontos dauerhaft gelöscht und sein Anmeldeschlüssel wird von diesem Gerät entfernt. Seine veröffentlichten Einladungsschlüssel werden ebenfalls von Relays entfernt. Du kannst dich mit demselben Schlüssel wieder anmelden, aber frühere Gruppen, Nachrichten und Medien sind von diesem Gerät weg. Sichere zuerst deinen privaten Schlüssel.
 
-1. Tippe unter **Kontositzung** in den **Profilschlüsseln** auf **Abmelden & löschen**, sobald du deinen privaten Schlüssel zuverlässig gesichert hast.
+1. Tippe unter **Kontositzung** unter **Profilschlüssel** auf **Abmelden & löschen**, sobald du deinen privaten Schlüssel zuverlässig gesichert hast.
 2. Gib WIPE in das Bestätigungsfeld ein und tippe dann auf **Löschen**.
 3. Die App verlässt deine Gruppen und entfernt deine Einladungsschlüssel. Danach löscht sie die lokalen Daten und meldet, wie viele Gruppen verlassen und wie viele Schlüssel entfernt wurden.
 
 Wenn das Ergebnis **Lokale Daten nur unvollständig gelöscht** lautet, können noch Daten auf dem Gerät verbleiben.
+
+Um alle Profile und alle White-Noise-Daten auf einem Android-Gerät auf einmal zu entfernen, siehe [Alle App-Daten löschen](/docs/settings/android#erase-all-app-data).
 
 ## iOS: Profilschlüssel
 

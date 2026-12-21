@@ -1,6 +1,6 @@
 # Androidin asetukset
 
-Avaa **Asetukset** päänäkymästä. Sen rivit ovat kolmessa nimeämättömässä ryhmässä. Ensimmäisessä on **Tili**, toisessa **Ilmoitukset**, **Keskustelut**, **Ulkoasu**, **Ääni ja kieli**, **Yksityisyys ja suojaus** sekä **Data ja tallennustila**, ja kolmannessa **Tekoälyagentit** ja **Ohjeet ja tuki**. Jokaisen asetuksen kohdalla kerrotaan, koskeeko se aktiivista profiilia vai kaikkia tämän laitteen profiileja.
+Avaa päänäkymästä **Asetukset**. Rivit on jaettu kolmeen nimettömään ryhmään. Ensimmäisessä on **Tili**, toisessa **Ilmoitukset**, **Keskustelut**, **Ulkoasu**, **Ääni ja kieli**, **Yksityisyys ja suojaus** ja **Data ja tallennustila**, ja kolmannessa **Tekoälyagentit** ja **Ohjeet ja tuki**. Asetuksesta näet, koskeeko se aktiivista profiilia vai kaikkia laitteen profiileja. Joitakin keskusteluasetuksia voi määrittää myös profiilikohtaisesti kohdassa **Keskustelujen oletukset** ja keskustelukohtaisesti kohdassa **Keskustelun asetukset**.
 
 ## Asetusten asettelu
 
@@ -30,7 +30,7 @@ Uloskirjautuminen säilyttää ryhmäsi, viestihistoriasi ja luonnoksesi tällä
 
 <figure><a href="/docs/android/settings-account.svg"><img src="/docs/android/settings-account.svg" alt="Tilin asetukset: Profiili, Profiilin avaimet ja Releet." loading="lazy" width="1080" height="700" /></a><figcaption class="type-small">Tili sisältää kohdat Profiili, Profiilin avaimet ja Releet. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-**Tili** sisältää kohdat **Profiili**, **Profiilin avaimet** ja **Releet**.
+Kohdassa **Tili** on **Profiili**, **Profiilin avaimet**, **Releet**, **Laitteet** ja **Keskustelujen oletukset**.
 
 ### Profiili
 
@@ -63,13 +63,23 @@ Jotkin näistä toiminnoista ovat pysyviä, joten lue [Henkilöllisyys ja avaime
 
 Tässä näkymässä hallitaan, minne profiilisi julkaisee tietoja ja missä se vastaanottaa kutsuja. Katso [Releet](/docs/settings/relays).
 
+### Laitteet
+
+**Laitteet** näyttää profiiliin linkitetyt laitteet, tarkistusta odottavat kirjautumiset ja kunkin keskustelun synkronoinnin tilan. Rivillä näkyvä merkki kertoo, että kirjautuminen on tarkistettava tai että suojausvaroitus on avoinna. Katso [Linkitetyt laitteet](/docs/using/devices/android).
+
+### Keskustelujen oletukset
+
+**Keskustelujen oletukset** määrittää tämän profiilin oletukset kohdille **Leveät ryhmäviestit**, **Tiivistä pitkät viestit**, **Keskustelun yläpalkin pikatoiminnot**, **Käännä viestit automaattisesti**, **Kohdekieli**, **Kirjoituskenttä**, **Lue viestit ääneen** ja **Keskustelukuplien värit**. Arvon vieressä näkyvä puhelimen kuvake kertoo, että siinä käytetään laitteen asetusta. Henkilön kuvake tarkoittaa, että profiililla on oma arvo. Napauta riviä ja valitse **Oletus**, jos haluat palata laitteen asetukseen, tai valitse profiilille oma arvo. Ilmoitus, kuten **Mukautettu 2 keskustelussa**, kertoo, kuinka monessa keskustelussa on valittu oma arvo kohdasta **Keskustelun asetukset**.
+
 ## Keskustelut
 
-**Keskustelut** sisältää kohdat **Kansiot**, **Pyyhkäisytoiminnot**, **Kirjoituskenttä**, **Keskustelun yläpalkin pikatoiminnot**, **Enter-näppäimen toiminta**, **Mukautettu emoji** ja **Nopea tilinvaihto**.
+Kohdassa **Keskustelut** on **Kansiot**, **Pyyhkäisytoiminnot**, **Kirjoituskenttä**, **Keskustelun yläpalkin pikatoiminnot**, **Enter-näppäimen toiminta**, **Mukautettu emoji**, **Leveät ryhmäviestit**, **Tiivistä pitkät viestit** ja **Nopea tilinvaihto**.
 
 | Hallintalaite | Vaikutus |
 |---|---|
 | Enter-näppäimen toiminta | **Lähetä viesti** tai **Uusi rivi**. Fyysisellä näppäimistöllä Shift+Enter lisää aina uuden rivin. |
+| Leveät ryhmäviestit | Piilottaa lähettäjien kuvat saapuvien ryhmäviestien vierestä, jolloin viestikuplat ovat leveämpiä. Lähettäjien nimet näkyvät edelleen viesteissä. |
+| Tiivistä pitkät viestit | Näyttää pitkistä viesteistä esikatselun. |
 | Nopea tilinvaihto | Näyttää muut profiilisi avatarisi vieressä, jotta voit vaihtaa yhdellä napautuksella. |
 
 ### Kirjoituskenttä
@@ -92,7 +102,7 @@ Painike näkyy vain keskusteluissa, joissa se on käytettävissä. **Jäsenet** 
 
 Tässä lisäämistäsi kuvista tulee :shortcode:-emojeita, joita voit käyttää viesteissä ja reaktioissa, ja ne tallennetaan tälle laitteelle.
 
-1. Avaa **Asetukset > Keskustelut > Mukautettu emoji** ja napauta **Valitse Kuvista** tai **Valitse Tiedostoista**, niin voit valita lisättävän kuvan.
+1. Avaa **Asetukset > Keskustelut > Mukautettu emoji** ja napauta **Valitse kuvista** tai **Valitse tiedostoista**, niin voit valita lisättävän kuvan.
 2. Anna lyhytkoodi, jossa on kirjaimia, numeroita ja _-merkki, ja napauta **Tallenna**. Jos lyhytkoodi on jo käytössä, sovellus varoittaa, että uusi kuva korvaa nykyisen. Sisäänrakennetut emojit ovat etusijalla omien lyhytkoodiensa kohdalla.
 
 Kuvan on oltava PNG-, GIF-, WebP- tai JPEG-muotoinen ja enintään 1 Mt. Kun viesti, vastaus tai reaktio käyttää mukautettua emojia, kuva salataan ja ladataan kyseiseen keskusteluun, jotta sen jäsenet näkevät sen. Muokkaus lähettää vain lyhytkoodin. Emojin poistaminen poistaa sen tältä laitteelta, kun taas jo lähettämäsi viestit säilyttävät niiden mukana ladatun kuvan. Kun emojin kohdalla lukee **Vain näytettävä, ei voi lähettää. Poista napauttamalla.**, voit poistaa emojin napauttamalla sitä.
@@ -122,7 +132,8 @@ Kansiot lajittelevat keskustelulistasi keskusteluryhmiin, ja kansion poistaminen
 | Kansion nimi, Kuvaus | Nimeä kansio ja kuvaile sitä. |
 | Sisällytä kaikki aktiiviset keskustelut | Sisällyttää jokaisen aktiivisen keskustelun. |
 | Sisällytä keskustelut aina / Mukana olevat keskustelut | Tähän lisäämäsi keskustelut pysyvät kansiossa, vaikka ne jäisivät sääntöjen ulkopuolelle. |
-| Automaattiset säännöt tai Suodattimet | Keskustelut kohdistetaan automaattisesti. Katso alla. |
+| Pois jätetyt keskustelut | Keskustelut, jotka olet poistanut tästä kansiosta. Palauta keskustelu poistamalla sen valinta. |
+| Suodattimet | Keskustelut valitaan automaattisesti ehtojen perusteella. Katso alta. |
 | Näytä tyhjänä | Pitää kansion näkyvissä, kun mikään keskustelu ei vastaa. |
 | Keskustelujen järjestys | Viimeisin toiminta, Nimi A–Z tai Lukemattomat ensin. Kutsut ja kiinnitetyt keskustelut näkyvät aina ensin, ja kiinnitetyt keskustelut säilyttävät asettamasi järjestyksen. |
 | Esikatselu | Näyttää, mitkä keskustelut vastaavat, ennen kuin tallennat. |
@@ -130,7 +141,7 @@ Kansiot lajittelevat keskustelulistasi keskusteluryhmiin, ja kansion poistaminen
 
 Jos poistut tallentamattomien muutosten kanssa, sovellus kysyy, valitaanko **Hylkää muutokset** vai **Jatka muokkaamista**. Jos tallennus epäonnistuu, muokkauksesi pysyvät näytöllä, jotta voit yrittää uudelleen.
 
-**Suodattimet** voivat käyttää lukutilaa, lukemattomia mainintoja, henkilöitä (mikä tahansa, kaikki tai poissuljetut), luonnosta, odottavia lähteviä viestejä, mykistystä, arkistointia, hyväksyttyjä keskusteluja, keskustelun tyyppiä, otsikon sisältöä ja kiinnitystä. Voit myös lisätä julkisia avaimia npub- tai hex-muodossa. Ehdot voi ryhmitellä valinnoilla **Kaikki ehdot** tai **Mikä tahansa ehto**, ja **EI** sulkee pois keskustelut, jotka vastaavat ryhmää. Sääntöjoukossa voi olla enintään 4 tasoa ja 64 ehtoa tai ryhmää. Esiasetuksiin kuuluvat **Kaikki luettu** ja **Lukemattomat maininnat**. Kaikki luettu tarkoittaa, että jokainen viesti on luettu, mikä ei kerro mitään siitä, onko agentti saanut työnsä valmiiksi.
+Kohdassa **Suodattimet** voit käyttää lukutilaa, lukemattomia mainintoja, henkilöitä (joku, kaikki tai poissuljetut), luonnoksia, lähettämistä odottavia viestejä, mykistystä, arkistointia, hyväksyttyjä keskusteluja, keskustelutyyppiä, otsikon sisältöä ja kiinnitystä. Voit myös lisätä julkisia avaimia npub- tai heksamuodossa. Ehdot voi ryhmitellä valitsemalla **Kaikki ehdot** tai **Mikä tahansa ehto**. **Jätä osumat pois (EI)** jättää pois ehtoa tai ehtoryhmää vastaavat keskustelut. Säännöstössä voi olla enintään neljä tasoa ja 64 ehtoa tai ryhmää. Esiasetuksia ovat esimerkiksi **Kaikki luettu** ja **Lukemattomat maininnat**. **Kaikki luettu** tarkoittaa, että kaikki viestit on luettu. Se ei kerro, onko agentin työ valmis.
 
 Jotkin kansiot käyttävät vanhempia tallennettuja sääntöjä. Näissä keskustelun, joka vastaa mitä tahansa henkilöä tai avainsanaa, on täytettävä myös jokainen valittu luokka, ja poistettu keskustelu, joka yhä vastaa, palaa. Jos sääntöjoukkoa ei voi lukea, automaattinen kohdistus poistetaan käytöstä, kunnes korvaat säännöt. **Korvaa säännöt** säilyttää kansion nimen ja mukana olevat keskustelut.
 
@@ -142,7 +153,7 @@ Jotkin kansiot käyttävät vanhempia tallennettuja sääntöjä. Näissä kesku
 |---|---|---|
 | Teema | Järjestelmän oletus, Vaalea, Tumma, AMOLED | Järjestelmän oletus seuraa laitettasi. AMOLED käyttää täysin mustia taustoja ja muokattavia kuplien reunoja. |
 | Toimintoväri | Yksi korostusväri teemaa kohti | Koskee aktiivista profiilia ja jättää taustat ja neutraalit pinnat ennalleen. Se on piilotettu AMOLED-teemassa, jossa toimintopainikkeet ovat aina valkoisia. **Palauta oletus** kumoaa muutoksesi. |
-| Keskustelukuplien värit | Omat viestisi, Muiden viestit | Koskee aktiivista profiilia ja asettaa kuplien oletusvärit nykyiselle teemalle. AMOLED-teemassa nämä värit koskevat reunoja, ja kuplien sisus pysyy täysin mustana. Yksittäinen keskustelu voi ohittaa nämä värit jokaisessa teemassa, ja **Palauta yleiset värit** poistaa ohituksen. |
+| Keskustelukuplien värit | Omat viestisi, Muiden viestit | Määrittää viestikuplien värit laitteen nykyiselle teemalle. AMOLED-teemassa värit koskevat reunaviivoja ja kuplien sisäosat ovat täysin mustat. Profiilit voivat valita omat värinsä kohdassa **Keskustelujen oletukset** ja keskustelut kohdassa **Keskustelun asetukset**. Valinnan **Oletus** tallentaminen poistaa täällä valitut värit kaikista teemoista. |
 | Sovelluksen fontti | Järjestelmä ja muut fontit | Asettaa sovelluksen fontin. |
 | Fonttikoko | Pieni, Oletus, Suuri, Erittäin suuri | Otetaan käyttöön laitteesi fonttikokoasetuksen lisäksi. |
 | Päivämäärä ja aika | Automaattinen, Päivämäärä, Aika; 12 tunnin tai 24 tunnin | **Automaattinen seuraa sovelluksen kieltä ja aluettasi.** |
@@ -155,11 +166,16 @@ Luettavuuden esikatselu näyttää esimerkkitekstiä. Sen oikealta vasemmalle -a
 
 ## Ääni ja kieli
 
-**Ääni ja kieli** sisältää kohdat **Kieli**, **Lue ääneen**, **Sanelu** ja **Käännä**.
+Kohdassa **Ääni ja kieli** on **Kieli**, **Ääniviestit**, **Ääneen lukeminen**, **Sanelu** ja **Käännä**.
 
 ### Kieli
 
 **Kieli** vaihtaa White Noisen kielen tällä laitteella, ja muutos tulee voimaan heti. **Järjestelmä** seuraa Androidin asetuksissa määritettyä kieltä.
+
+### Ääniviestit
+
+- **Lähetä ääniviesti, kun päästät irti** on oletusarvoisesti pois käytöstä. Kun asetus on käytössä, painiketta painamalla tallentamasi ääniviesti lähtee heti, kun päästät painikkeesta irti.
+- **Litteroi vastaanotetut ääniviestit automaattisesti** näyttää ladattujen ääniviestien litteroinnit, kun keskustelu on auki. Toiminto käyttää Offline Speech to Textiä, joka litteroi tällä laitteella.
 
 ### Lue ääneen
 
@@ -197,7 +213,8 @@ Jos ilmoitusten lupa on pois päältä, napauta **Salli ilmoitukset**. Voit myö
 
 - **Toimitus ja akku** valitsee **Push-ilmoitukset** tai **Paikalliset ilmoitukset**. Push käyttää Googlen palvelimia (Firebase Cloud Messaging) herättämään White Noisen hetkeksi, ja se tarkistaa sitten turvallisesti viestit. Paikallinen pitää pysyvän yhteyden auki, kun ilmoitukset ovat päällä. Akkukäytäntö (Optimoitu, Rajoittamaton, Rajoitettu tai Ei saatavilla) voi viivästyttää toimitusta kummassakin vaihtoehdossa. Push ei ole käytettävissä, kun koontiversiossa ei ole push-palvelinta, kun Firebasea ei ole määritetty tai se ei käynnisty, ja laitteilla, joissa ei ole yhteensopivia Google Play -palveluita.
 - **Äänet ja värinä** esikuuntelee **White Noise Ding**- ja **White Noise Pulse** -äänet ja sisältää kohdan **Lisää Androidin ääniin**. Valitse kunkin luokan ääni Androidissa. **Hiljaa podcastien aikana** on uusissa asennuksissa aluksi pois päältä, ja tallentamasi valinta säilyy. Kun se on päällä, viestit saapuvat äänettöminä podcastin tai äänikirjan soidessa. Maininnat hälyttävät silti.
-- **Ilmoitusluokat** ovat Yksityisviestit, Ryhmäviestit, Maininnat, Reaktiot, Kutsut, Ryhmän jäsenyyden muutokset, Agentin toiminta, Sovelluspäivitykset ja Ilmoitusten yhteenveto. Android hallitsee kunkin äänen, värinän ja tärkeyden. **Androidin ilmoitusasetukset** avaa ne.
+- **Ilmoitusprofiilit** keskeyttää ilmoitukset ajastetusti tai tilapäisesti. Valitsemasi keskustelut, henkilöt ja muut poikkeukset voivat edelleen lähettää ilmoituksia. Katso [Ilmoitukset](/docs/using/notifications/android#notification-profiles).
+- **Ilmoitusluokat** ovat Yksityisviestit, Ryhmäviestit, Maininnat, Reaktiot, Agenttien vastaukset, Agenttien valmistuneet tehtävät, Kutsut, Ryhmän jäsenyyden muutokset, Sovelluspäivitykset, Tarkistettava kirjautuminen ja Tilin turvallisuus. Android ohjaa kunkin luokan ääntä, värinää ja tärkeyttä. Avaa ne valitsemalla **Androidin ilmoitusasetukset**.
 
 Viestien esikatselut ja muut ilmoitusasetukset käsitellään oppaassa [Ilmoitukset](/docs/using/notifications/android).
 
@@ -209,17 +226,28 @@ Viestien esikatselut ja muut ilmoitusasetukset käsitellään oppaassa [Ilmoituk
 |---|---|
 | Näytön suojaus | Estää kuvakaappaukset ja Viimeisimmät-näkymän esikatselut. Poista käytöstä, jos haluat sallia kuvakaappaukset. |
 | Incognito-näppäimistö | Pyytää näppäimistöäsi olemaan oppimatta kirjoittamastasi. Jotkin näppäimistöt ohittavat tämän, joten sitä ei voi taata. |
+| Tyhjennä, kun linkitys poistetaan | Jos toinen laitteesi poistaa tämän laitteen linkityksen, poistaa kyseisen profiilin keskustelut, median ja avaimet tältä laitteelta heti, kun laite saa siitä tiedon. Sammunut tai offline-tilassa oleva laite säilyttää tiedot, kunnes se muodostaa uudelleen yhteyden. |
 | Vaadi laitteen tunnistautuminen | Pyytää tunnistautumaan laitteen näytön lukituksen avausmenetelmällä, kun palaat White Noiseen. Määritä ensin näytön lukitus kohdalla **Avaa Androidin suojausasetukset**. |
 | Automaattinen lukitus | Määrittää, kuinka kauan White Noise voi olla taustalla, ennen kuin se pyytää tunnistautumaan uudelleen. Voit valita välittömän lukituksen tai enintään 15 minuutin viiveen. |
 | Estetyt käyttäjät | Luettelee estämäsi henkilöt. Voit poistaa eston siellä. |
 | Katoavien viestien oletus | Koskee uusia keskusteluja ja ryhmiä, jotka tämä profiili aloittaa. Olemassa olevat keskustelut säilyttävät asetuksensa, ja voit muuttaa jokaista myöhemmin. |
 | Diagnostiikka ja parannukset | Valinnainen käyttötietojen jakaminen ja tekniset lokit. Katso [Androidin diagnostiikka](/docs/settings/android/diagnostics). |
 
-Näytön suojaus, Incognito-näppäimistö ja laitteen tunnistautuminen ovat laitteen asetuksia. Katso [Yksityisyys](/docs/using/privacy/android).
+Näytön suojaus, Incognito-näppäimistö, Tyhjennä, kun linkitys poistetaan ja laitetunnistautuminen ovat laitekohtaisia asetuksia. Katso [Yksityisyys](/docs/using/privacy/android).
 
 ## Data ja tallennustila
 
-**Data ja tallennustila** hallitsee latauksia, lähetetyn median laatua ja liitteiden tällä laitteella käyttämää tilaa.
+**Data ja tallennustila** ohjaa historian varmuuskopiointia, latauksia, lähetetyn median laatua ja liitteiden käyttämää tilaa tällä laitteella. Siellä on myös **Vähäisen datan tila** ja **Tyhjennä kaikki sovelluksen tiedot**.
+
+### Historian varmuuskopiot
+
+**Historian varmuuskopiot** tallentaa salatun keskusteluhistorian verkkotallennustilaan (Blossom-palvelimille). Releesi säilyttävät salatun merkinnän, jonka avulla sovellus löytää varmuuskopiot. Voit palauttaa viestejä vain keskusteluista, joissa tämä laite on tällä hetkellä mukana.
+
+1. Avaa **Asetukset > Data ja tallennustila > Historian varmuuskopiot** ja ota **Varmuuskopiot** käyttöön.
+2. Varmista, ettei kukaan näe näyttöäsi. Napauta **Näytä** ja kirjoita palautussanat muistiin. Tarvitset sanoja varmuuskopion palauttamiseen, joten säilytä ne turvallisessa paikassa. Napauta sitten **Tallensin ne**.
+3. Vahvista kirjoittamalla kaksi sanaa, jotka sovellus pyytää.
+
+Laite, jolla varmuuskopiointi otettiin käyttöön, tallentaa varmuuskopion noin kerran päivässä, kun se on latauksessa ja yhteydessä Wi-Fiin. Jos haluat palauttaa historian, liity ensin keskusteluihin uudella laitteella. Anna sitten kaikki palautussanat ja napauta **Palauta historia**. **Luo uudet palautussanat** ottaa uudet sanat käyttöön uusille varmuuskopioille. Vanhoihin varmuuskopioihin tarvitaan edelleen vanhat sanat. **Poista varmuuskopiointi käytöstä** lopettaa uusien kopioiden tallentamisen, mutta jo tallennetut jäävät verkkoon. Jos näytössä lukee **Tämä White Noisen versio ei vielä osaa tehdä tai palauttaa historian varmuuskopioita.**, varmuuskopiot eivät vielä ole käytettävissä profiilillasi.
 
 ### Hallitse tallennustilaa
 
@@ -237,30 +265,41 @@ Liitteet näkyvät yhä viesteissä, vaikka ladatut tiedostot poistetaan laittee
 
 **Automaattiset lataukset** antavat asettaa erillisen säännön jokaiselle mediatyypille: Kuvat, Ääni, Videot ja Tiedostot. Jokainen sääntö kattaa Wi-Fin, Mobiilidatan, Verkkovierailun ja Käytön mukaan laskutettavan verkon, tai voit valita Ei koskaan. Automaattinen lataus alkaa vain, jos jokainen sovellettava verkkosääntö sallii sen. Voit aina ladata median itse.
 
+- **Automaattiset lataukset lähettäjiltä** voi olla **Kaikki lähettäjät** tai **Vain luotetut henkilöt**. Valinnalla **Vain luotetut henkilöt** liitteet latautuvat automaattisesti vain henkilöiltä, jotka ovat kohdassa **Hallitse luotettuja henkilöitä**. Luettelo on profiilikohtainen ja yksityinen, pysyy tällä laitteella eikä sitä julkaista. Tyhjä luettelo estää automaattiset lataukset kaikilta lähettäjiltä. Henkilön merkitseminen luotetuksi sallii automaattiset lataukset häneltä. Se ei vahvista hänen henkilöllisyyttään.
 - **Latausjono**: **Pysäytä automaattiset lataukset** tyhjentää tämän profiilin odottavat automaattiset lataukset, kun taas aktiiviset lataukset ja itse aloittamasi lataukset jatkuvat. **Käynnistä automaattiset lataukset uudelleen** ottaa ne takaisin käyttöön.
 - **Nollaa latausasetukset** palauttaa jokaisen mediatyypin oletussäännön.
 - **Kuvien esikatselu keskustelussa** on oletuksena pois päältä. Kun se on päällä, suorat Blossom-JPEG-linkit keskustelussa näyttävät kuvan esikatselun. Esikatselun lataaminen voi paljastaa IP-osoitteesi kuvan isännälle. Kun se on pois päältä, linkki pysyy tavallisena linkkinä.
+- **Lataa ulkoiset GIFit automaattisesti** on oletusarvoisesti pois käytöstä. GIFin lataaminen jakaa IP-osoitteesi ja pyydetyn GIFin GIPHYlle. Kun asetus on pois käytöstä, napauta GIFiä ladataksesi sen.
 - **Median laatu** lähetetylle medialle: Heikko (noin 150 kt kuvaa kohti), Normaali (noin 500 kt), Korkea (noin 1,5 Mt) tai Alkuperäinen. Laatu koskee uusia kuvia ja ääniviestejä.
 
 Kuvista poistetaan aina sijainti- ja laitetiedot, myös Alkuperäinen-laadulla. Videoista poistetaan tiedostotunnisteet, ja tuotu ääni lähetetään muuttumattomana. Katso [Media](/docs/using/media/android).
 
+**Vähäisen datan tila** keskeyttää median automaattiset lataukset, rajoittaa lähetettävien kuvien, ääniviestien ja kameralla kuvattujen videoiden laadun matalalle tasolle, lopettaa profiilikuvien lataamisen taustalla ja lykkää automaattisia päivitystarkistuksia. Tallennetut lataus- ja laatuasetuksesi palaavat käyttöön, kun poistat tilan käytöstä.
+
+### Tyhjennä kaikki sovelluksen tiedot
+
+> **Varoitus:** toiminto poistaa tältä laitteelta pysyvästi kaikki profiilit ja niiden keskustelut, viestit, median ja tallennetut avaimet. Se poistaa myös profiilien kutsuavaimet releistä ja tyhjentää White Noisen asetukset, luonnokset, ilmoitukset, pikakuvakkeet ja pienoissovellusten sisällön. Puhelimeen tallentamasi tiedostot säilyvät. Varmuuskopioi yksityiset avaimesi ensin, jos haluat kirjautua uudelleen.
+
+Napauta **Tyhjennä kaikki sovelluksen tiedot**, tarkista luettelo ja vahvista kirjoittamalla **ERASE**. Jos laitetunnistautuminen on käytössä, sovellus pyytää ensin avaamaan näytön lukituksen. White Noise sulkeutuu, kun toiminto päättyy, ja avaa seuraavalla käynnistyskerralla tervetulonäkymän.
+
 ## Tekoälyagentit
 
-Käytä **Tekoälyagentit**-kohtaa yhdistääksesi avustajan, joka toimii hallitsemallasi tietokoneella tai palvelimella. Jokaisella agentilla on oma tilinsä, ja keskustelet sen kanssa kuten missä tahansa muussa päästä päähän salatussa keskustelussa. **Connectorit** luettelee vaihtoehdot.
+Kohdassa **Tekoälyagentit** voit yhdistää avustajan, joka toimii hallitsemallasi tietokoneella tai palvelimella. Jokaisella agentilla on oma tili, ja voit jutella sen kanssa kuten muissakin päästä päähän salatuissa keskusteluissa. **Toimii näiden kanssa** kertoo tuetut agenttiohjelmat, kuten Claude Code, Codex, Cursor ja OpenCode.
 
-1. Valitse liitin ja napauta **Kopioi kehote**. Mitään ei kopioida, ennen kuin napautat sitä.
-2. Liitä kehote agentille. Se jakaa vain julkisen avaimesi ja pyytää agenttia hankkimaan hyväksyntäsi ennen asentamista. Käytä sitä vain agentin kanssa, johon luotat.
-3. Kun agentti antaa sinulle npubinsa, lisää se yhteystiedoksi ja aloita keskustelu. **Kopioi julkinen avain** kopioi sinun avaimesi.
+1. Napauta **Kopioi käyttöönottokehote**. Mitään ei kopioida ennen napautusta.
+2. Liitä kehote agenttiin tietokoneellasi. Se jakaa vain julkisen avaimesi ja ohjeistaa agenttia selittämään suunnitelmansa ja odottamaan hyväksyntääsi ennen muutoksia. Käytä kehotetta vain agentin kanssa, johon luotat.
+3. Kun agentti näyttää julkisen avaimensa tai profiililinkkinsä, napauta **Tarkista agentin avain**, liitä se ja napauta **Tarkista avain**. Vertaa avainta agentin näyttämään avaimeen. Aloita sitten keskustelu napauttamalla **Avaa profiili**. Voit kopioida oman avaimesi napauttamalla **Kopioi julkinen avain**.
 
-**Agentin connector-ohjeet** avaa asennuskomentosarjat, kuntotarkistukset ja vianmääritysohjeet selaimessasi. Käytä erillistä ryhmää jokaiselle projektille.
+Valitsemalla **Lue käyttöönotto-opas** avaat käyttöönotto-ohjeet selaimessa. Käytä jokaiselle projektille omaa ryhmää. Katso [Keskustele tekoälyagenttien kanssa](/docs/using/agents/android).
 
 ## Ohjeet ja tuki
 
 | Rivi | Vaikutus |
 |---|---|
+| Opi käyttämään White Noisea | Lyhyt aiheittain jaettu sovelluskierros, jossa käsitellään ihmisten ja ryhmien etsimistä, yksityisyyttä ja tekoälyagentteja. Harjoituskeskustelu ei lähetä mitään. |
 | Ohje > Ilmoita virheestä | Avaa tarkistusnäkymän. Mitään ei liitetä mukaan, ja GitHub-tiketit ovat julkisia, joten tarkista, mitä lisäät. Napauta **Avaa GitHub** avataksesi tikettilomakkeen selaimessasi. Katso [Ilmoita ongelmasta](/docs/troubleshooting/report-problem#android-bug-report-screen). |
 | Ohje > Tietoja ja lisenssit | Näyttää version, koontiversion ja MarmotKitin version, avoimen lähdekoodin lisenssit ja tietosuojakäytännön. |
-| Keskustele tuen kanssa | Aloittaa keskustelun White Noise Supportin kanssa. Se näkyy vain, kun profiili on aktiivinen, ja kyseisellä profiililla on oltava ensin julkaistu vastaanottorele. Jos sillä ei ole, napauta **Avaa releet**. |
+| Keskustele White Noisen tiimin kanssa | Avaa näkymän **White Noisen tuki**. Siellä **Aloita keskustelu** aloittaa aktiiviselta profiililta uuden keskustelun tukitiimin kanssa tai avaa aiemman keskustelun. Rivi näkyy vain, kun profiili on aktiivinen. Profiili tarvitsee julkaistun saapuvien viestien releen. Jos relettä ei ole, napauta **Avaa releet**. |
 | Lahjoita | Avaa lahjoitussivun selaimessasi. Lahjoittaminen on vapaaehtoista, eikä sovellus lähetä sille sivulle mitään tietoja. |
 | Kehittäjätyökalut | Katso alla. |
 
@@ -268,8 +307,9 @@ Käytä **Tekoälyagentit**-kohtaa yhdistääksesi avustajan, joka toimii hallit
 
 **Kehittäjätyökalut** on tarkoitettu vain kehitykseen ja testaukseen, koska ne voivat paljastaa teknisiä tietoja ja muuttaa sovelluksen toimintaa. Avaa **Asetukset > Ohjeet ja tuki > Kehittäjätyökalut**. Saadaksesi **Kehittäjä**-rivin näkyviin kohtaan **Tietoja ja lisenssit** napauta **Versio**-riviä seitsemän kertaa. Sovellus vahvistaa, että työkalut on avattu.
 
-- **Kehittäjätila** on kytkin. Sen päälle kytkeminen lisää kohdat **Karanteenissa olevat ryhmät**, **Streaming debug** ja **Diagnostiikka**.
+- **Kehittäjätila** on kytkin. Kun otat sen käyttöön, näkyviin tulevat **Karanteenissa olevat ryhmät**, **Streaming debug**, **Diagnostiikka** ja **Review environment**.
 - **Avainpaketit** näkyy aina. Se luettelee julkaisemasi kutsuavaimet. Katso [Henkilöllisyys ja avaimet](/docs/settings/identity).
 - **Karanteenissa olevat ryhmät** luettelee ryhmät, joita ei voitu ladata turvallisesti. **Yritä palautusta uudelleen** säilyttää historiasi ja jättää ryhmäsi jäsenyyden ennalleen.
 - **Streaming debug** näyttää agentin suoratoisto- ja MLS-signalointitapahtumia keskusteluissa.
-- **Diagnostiikka** näyttää releiden tilan ja suorituskykylokit. Katso [Androidin diagnostiikka](/docs/settings/android/diagnostics).
+- **Diagnostiikka** näyttää releiden tilan ja MLS:n sisäisiä tietoja. Katso [Androidin diagnostiikka](/docs/settings/android/diagnostics).
+- **Review environment** luo testikäyttöön esimerkkikeskustelun toisen profiilin kanssa. Luonti lisää profiilin ja julkaisee releihisi todelliset profiili-, avainpaketti-, ryhmä- ja viestitapahtumat. **Clear saved demo setup** poistaa vain tallennetun merkinnän. Profiili, keskustelu ja julkaistut tapahtumat säilyvät.

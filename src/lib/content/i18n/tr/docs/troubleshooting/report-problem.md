@@ -6,7 +6,7 @@
 
 ## Nereye bildirilir
 
-Android'de **Ayarlar > Yardım ve destek > Destek ile sohbet** yolunu açın; bu, bir profil etkinken görünür. iOS'ta **Ayarlar > Destekle sohbet et** yolunu açın. İkisi de White Noise içinde yardımı açar. Yeniden üretilebilir bir hata için etkilenen projeyi seçin:
+Android'de **Ayarlar > Yardım ve destek > White Noise ekibiyle konuş** yolunu açın; bu, bir profil etkinken görünür. iOS'ta **Ayarlar > Destekle sohbet et** yolunu açın. İkisi de White Noise içinde yardımı açar. Yeniden üretilebilir bir hata için etkilenen projeyi seçin:
 
 - [Android sorunları](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS sorunları](https://github.com/marmot-protocol/whitenoise-ios/issues)
