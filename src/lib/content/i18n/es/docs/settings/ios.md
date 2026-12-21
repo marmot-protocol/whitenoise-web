@@ -44,7 +44,7 @@ Ambos dispositivos necesitan una versión actualizada de White Noise y deben est
 6. Comprueba que ambos dispositivos muestran los mismos emojis, en el mismo orden. En el dispositivo nuevo, toca **Coinciden**.
 7. En el dispositivo que tiene tus chats, puedes cambiar el nombre del dispositivo nuevo y los interruptores **Añadir a todos mis chats** y **Traer historial de chats**. Ambos están activados de forma predeterminada. Después toca **Coinciden — Vincular dispositivo**.
 
-El dispositivo nuevo muestra entonces **Dispositivo vinculado**, y puedes ponerle nombre allí con **Guardar nombre**. Los chats aparecen en él a medida que tu otro dispositivo lo añade. Los chats anteriores se activan cuando todos sus participantes actualizan White Noise. Consulta [Dispositivos vinculados en un chat](/docs/using/groups/ios#linked-devices-in-a-chat).
+El dispositivo nuevo muestra entonces **Dispositivo vinculado**, y puedes ponerle nombre allí con **Guardar nombre**. Los chats aparecen en él a medida que tu otro dispositivo lo añade. Los chats que requieren una actualización se activan cuando todos sus participantes actualizan White Noise. Consulta [Dispositivos vinculados en un chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 En el dispositivo que ya tiene tus chats, toca **Añadir un dispositivo nuevo** en **Configuración > Dispositivos** para ver estos pasos y esperar la solicitud. Si ese dispositivo ya está vinculado a otros, al vincularlo a otro dispositivo pasa a la lista de este último.
 

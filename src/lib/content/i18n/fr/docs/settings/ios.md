@@ -44,7 +44,7 @@ Les deux appareils doivent disposer d’une version à jour de White Noise et ê
 6. Vérifiez que les deux appareils affichent les mêmes emojis, dans le même ordre. Sur le nouvel appareil, touchez **Ils correspondent**.
 7. Sur l’appareil qui contient vos discussions, vous pouvez modifier le nom du nouvel appareil ainsi que les commutateurs **Ajouter à toutes mes discussions** et **Transférer l’historique des discussions**. Les deux sont activés par défaut. Touchez ensuite **Ils correspondent — Associer l’appareil**.
 
-Le nouvel appareil affiche alors **Appareil associé**, et vous pouvez l’y nommer avec **Enregistrer le nom**. Les discussions y apparaissent à mesure que votre autre appareil l’y ajoute. Les discussions plus anciennes s’activent dès que tous leurs participants ont mis à jour White Noise. Voir [Appareils associés dans une discussion](/docs/using/groups/ios#linked-devices-in-a-chat).
+Le nouvel appareil affiche alors **Appareil associé**, et vous pouvez l’y nommer avec **Enregistrer le nom**. Les discussions y apparaissent à mesure que votre autre appareil l’y ajoute. Les discussions qui nécessitent une mise à jour s’activent dès que tous leurs participants ont mis à jour White Noise. Voir [Appareils associés dans une discussion](/docs/using/groups/ios#linked-devices-in-a-chat).
 
 **Ajouter un nouvel appareil** dans **Paramètres > Appareils** affiche ces étapes sur l’appareil qui contient vos discussions et attend la demande. Si cet appareil est déjà associé à d’autres, l’associer à un autre appareil le fait passer dans la liste de cet appareil.
 
