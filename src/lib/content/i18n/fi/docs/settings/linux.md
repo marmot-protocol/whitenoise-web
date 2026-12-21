@@ -1,88 +1,101 @@
-# Linuxin asetukset
+# Linuxin ja Windowsin asetukset
 
-Avaa **Asetukset** siirtymäpalkista. Aloitussivulla on tehtäviä ja luokkia; luokassa voi olla useita sivuja. Alla olevat polut käyttävät sovelluksen suomenkielisiä nimiä.
+Avaa **Settings** sivupalkista. Asetussivut on ryhmitelty luokkiin. **Search settings** etsii asetuksia nimellä. Alla olevissa poluissa käytetään englanninkielisiä nimikkeitä.
 
-Teksti noudattaa [tarkistettua Linux-lähdettä](/docs/compatibility#linux). Kuvakaappaukset ovat versiosta `v2026.10.6-build.1`, ja niissä on synteettistä offline-dataa. Painikkeet ja valikot voivat poiketa kuvatuista. Viestien lähettämistä eri sovellusten välillä ja täyttä palautusta ei ole varmistettu.
+Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia, ellei kohdassa toisin mainita. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Linuxin asetusluokat, mukaan lukien Ulkoasu, Yleiset, Ilmoitukset, Avaimet ja identiteetti, Tallennustila ja Lisäasetukset." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Valitse asetusluokka ja sen jälkeen tehtävä tai sivu. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Aiemman julkaisun asetusluokkia, kuten ulkoasu, yleiset, ilmoitukset, avaimet ja identiteetti, tallennustila ja lisäasetukset." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Aiemman julkaisun asetukset. Nykyisen julkaisun luokat ovat Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced ja Help &amp; about. Suurenna valitsemalla kuva.</figcaption></figure>
 
-## Yleiset ja ulkoasu
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### Yleiset > Käynnistys
+## Tili ja laitteet
 
-Valitse **Käynnistä kirjautuessa**, **Käynnistä pienennettynä ilmoitusalueelle**, **Sulje ilmoitusalueelle** ja **Palauta viimeksi valittu keskustelu käynnistettäessä**. Pienennettynä käynnistäminen tulee voimaan seuraavalla käynnistyskerralla. Ilmoitusalueelle sulkeminen piilottaa ikkunan sen sijaan, että sovellus sulkeutuisi.
+- **Profile & devices** sisältää **Edit profile**- ja **Linked devices** -toiminnot. Katso [Profiilisi](/docs/using/profiles/linux).
+- **Keys & identity** -kohdassa voit kopioida tai näyttää julkisen avaimesi kohdasta **Public key (npub)**.
+- **Device vault** sisältää toiminnon **Change vault password** ja paikallista avainta käyttäville tileille toiminnon **Export encrypted key (ncryptsec)**.
+- **Key packages** sisältää toiminnot **Publish** ja **Refresh** kutsuavaimille, joiden avulla muut voivat lisätä sinut keskusteluihin.
+- **Security actions** sisältää **Rotate key package now** -toiminnon, joka mitätöi nykyisen paketin ja lähettää uuden. Toiminto ei varmuuskopioi tiliä. **Reveal secret key (nsec)** näyttää paikallisen tilin salaisen avaimen.
 
-### Yleiset > Kieli
+Etäallekirjoittajan salaisia avaimia ei voi näyttää tai viedä täällä. Lue [Tilin varmuuskopiointi ja palautus](/docs/using/recovery/linux) ennen salasanojen vaihtamista, laitteiden linkittämistä tai tilien poistamista. Voit vaihtaa tiliä tai valita **Sign out** tai **Sign out and wipe** profiilissasi.
 
-Aseta **Käyttöliittymän kieli**, **Ajan muoto** ja **Päivämäärän muoto**. Saatavilla ovat englanti, italia, saksa ja japani.
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### Yleiset > Viestintä
+## Ulkoasu
 
-Määritä **Reaktiot yhdellä napautuksella** ja **Mukautettu emoji**, mukaan lukien Nostr-emojisarjojen tuonti. Sarjojen esikatselu ja tuonti ottavat yhteyden niiden kuvapalvelimiin.
-
-### Ulkoasu > Teema
-
-Selaa **Tumma**- ja **Vaalea**-teemoja. Osoittimen vieminen teeman päälle näyttää sen esikatselun; kun poistut sen päältä tai painat Escapea, tallennettu valintasi palautuu. Ota teema käyttöön napsauttamalla sitä.
-
-### Ulkoasu > Käyttöliittymä
-
-Säädä luku- ja keskusteluasetuksia:
-
-- **Käyttöliittymän zoomaus** ja **Viestien tekstikoko**.
-- **Emojityyli** ja **Vieritysnopeus**.
-- **Vähennä liikettä** ja **Keskitä keskustelu**.
-- **Viestin rivirajoitus**. Rivirajoitus 0 pitää viestit laajennettuina.
-
-### Ulkoasu > Profiilikuvat
-
-Muuta profiilikuvien ulkoasua.
-
-**Kansiot** järjestää keskustelut ja niiden automaattiset lajittelusäännöt. Arkipäiväisistä keskustelun hallintalaitteista kerrotaan oppaassa [Viestit](/docs/using/messages/linux). Enter lähettää viestit ja Shift+Enter lisää uuden rivin; nämä oppaat eivät oleta, että mobiilin Enter-näppäimen asetus on olemassa Linuxissa.
+- Valitse **Theme**-kohdassa **System**, **Light**, **Dark** tai **Browse themes**. Kun osoitin on teeman päällä, näet sen esikatselun. Siirrä osoitin pois tai paina Escape, niin tallennettu valinta palautuu.
+- **Text & size** sisältää asetukset **Message text size** ja **Interface zoom**.
+- **Accent color**.
+- **Interface** sisältää asetukset **Hand-drawn filter**, **Theme font**, **Emoji style** ja **Scroll speed**.
+- **Layout** sisältää **Center the conversation**- ja **Message line limit** -asetukset sekä profiilikuvien muodot. **Never** säilyttää viestit laajennettuina.
+- **Sharing**-kohdan **Share this theme** lähettää mukautetun teeman keskusteluun.
+- **Accessibility** sisältää asetukset **Reduce motion** ja **Increase contrast**.
 
 ## Ilmoitukset
 
-Avaa **Asetukset > Ilmoitukset**:
+**Desktop alerts** sisältää **Desktop notifications**-, **Desktop alert sound**- ja **Message previews** -asetukset sekä **Send a test notification** -toiminnon. Ääni-, esikatselu- ja testitoimintojen käyttö edellyttää, että **Desktop notifications** on päällä. **In-app sounds** sisältää **Message tones** -asetuksen. Katso [Ilmoitukset](/docs/using/notifications/linux).
 
-- **Työpöytäilmoitukset** ilmoittavat uusista viesteistä muissa kuin sillä hetkellä avoinna olevassa keskustelussa.
-- **Toista ääni** määrittää ilmoitusäänen.
-- **Sovelluksen äänet** toistaa lyhyitä ääniä, kun viesti lähtee, saapuu tai sen lähetys epäonnistuu.
-- **Näytä viestin esikatselu** määrittää ilmoituksen tekstin. Pois päältä korvaa sen tekstillä **Uusi viesti**; se ei poista ilmoituksen otsikkoa.
-- **Lähetä testi** lähettää testin nykyisillä ääni- ja esikatseluvalinnoilla, vaikka Työpöytäilmoitukset olisi pois päältä.
+<a id="general--messaging"></a>
 
-Sovelluksen on pysyttävä käynnissä ja lukitsemattomana, jotta se vastaanottaa viestejä. **Sulje ilmoitusalueelle** pitää sen käynnissä; lukitseminen sulkee yhteydet, kunnes avaat lukituksen. Työpöytäilmoitusten näyttäminen riippuu myös Linuxin ilmoituspalvelusta. Katso [Ilmoitukset](/docs/using/notifications/linux).
+## Keskustelut
 
-## Puhe
+- **Customize composer** määrittää, mitkä pikatoiminnot näkyvät luonnoksen vieressä.
+- **Quick reactions** -kohdassa voi määrittää enintään 16 pikareaktiota kohtaan **One-tap reactions**.
+- **Custom emoji** -kohdassa voi hallita lähetettyjä emojeja ja selata emojisarjoja valitsemalla **Browse emoji sets**. Sarjojen esikatselu ja tuonti muodostavat yhteyden kuvapalvelimiin.
+- **GM button** määrittää, mitä GM-painike lähettää.
+- **Folders** järjestää keskustelut ja määrittää niiden automaattisen kansioinnin säännöt. Katso [Viestit](/docs/using/messages/linux).
 
-**Puhe > Sanelu** sisältää puheesta tekstiksi -hallintalaitteet, ja **Puhe > Lue ääneen** sisältää lukemisen hallintalaitteet. Puheesta tekstiksi käsittelee äänen paikallisesti, kun olet ottanut sen käyttöön; tarvittavat puhemallit on ehkä ladattava. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
+Enter lähettää viestin ja Shift+Enter lisää rivinvaihdon.
 
-## Verkko ja identiteetti
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Verkko ja releet > Releet** näyttää yhteyden tilan ja julkaistut lähtevien ja saapuvien viestien releluettelosi. **Linkitetyt tapahtumat** määrittää tapahtumien noutoon käytettävät releet ja verkkoasiakkaan, jolla Nostr-tapahtumat avataan. Nämä ovat eri luetteloita: tapahtumien noutoon käytettävät releet eivät ole keskusteluidesi releasetuksia. Katso [Releet](/docs/settings/relays).
+## Kieli ja puhe
 
-**SOCKS5-välityspalvelin**-asetukset vaativat **Tallenna**-toiminnon ja sovelluksen uudelleenkäynnistyksen. Käytä numeerista IP-osoitetta ja porttia, älä URL-osoitetta tai isäntänimeä. Tunnistetiedot tallennetaan holviin, kun ne on otettu käyttöön. Välityspalvelin selvittää releiden nimet, mutta median isäntien tarkistuksissa käytetään yhä paikallista DNS:ää, eivätkä ulkoiset selaimet ja muut sovellukset käytä tätä asetusta.
+- **Language and formats** sisältää asetukset **Interface language**, **Time format** ja **Date format**. Sovelluksen käyttöliittymä on saatavilla englanniksi, italiaksi, saksaksi, japaniksi ja koreaksi.
+- **Message translation** kääntää saapuvat viestit laitteellasi noin 2,5 Gt:n latauksen jälkeen. Kun otat **Enable local translation** -asetuksen käyttöön, hyväksyt Gemman käyttöehdot ja kiellettyä käyttöä koskevan käytännön. Toiminto on saatavilla vain natiiveissa Linux-koontiversioissa, kuten AppImagessa ja Flatpakissa. Windowsissa ja siirrettävissä tar-paketeissa sivulla lukee **Message translation is available in native Linux builds.**
+- **Speech** sisältää toiminnot **Speech to text** ja **Read aloud**. Molemmat toimivat laitteellasi, kun olet ladannut niiden mallit. Katso [Kuvat, tiedostot ja ääniviestit](/docs/using/media/linux).
 
-**Avaimet ja identiteetti** sisältää kolme sivua:
+<a id="storage"></a>
 
-- **Identiteetti**: tarkastele ja kopioi **Julkinen avain (npub)**.
-- **Avainpaketit**: **Julkaise**, **Päivitä** ja **Vaihda** kutsuavaimia. Vaihtaminen mitätöi nykyisen paketin; se ei ole tilin varmuuskopio.
-- **Tietoturva**: **Vaihda holvin salasana** sekä **Vie salattu avain (ncryptsec)** ja **Näytä yksityinen avain (nsec)** paikallisen avaimen tileille. Etäallekirjoittajan yksityisiä avaimia ei voi paljastaa tai viedä tässä.
+## Tietosuoja ja tallennustila
 
-Lue [Varmuuskopioi ja palauta tilisi](/docs/using/recovery/linux) ennen salasanojen vaihtamista tai tilien poistamista. Tilin vaihto ja **Kirjaudu ulos** ovat tili- ja profiilinäkymissä, ei mobiilin Profiilin avaimet -sivulla.
+- **Disappearing messages** -kohdan **Default disappearing messages** asettaa ajastimen nykyisellä tilillä luomillesi uusille keskusteluille. Olemassa olevien keskustelujen ajastimet säilyvät.
+- **Usage reporting** -kohdan **Share usage and diagnostics** on oletuksena pois päältä. Katso [diagnostiikka](/docs/settings/linux/diagnostics).
+- **Media cache** sisältää näkymän **Cached attachments** ja toiminnon **Clear cache**.
+- **Data folder** sisältää kohdan **Location** sekä toiminnot **Copy** ja **Open folder**. Windowsissa kansio on `%LOCALAPPDATA%\whitenoise`.
+- **Encrypted backups** sisältää kohdat **Back up local data**, **Import a backup** ja **Last backup**.
 
-## Tallennustila
+> **Ennen tyhjentämistä tai tuontia.** Välimuistin tyhjentäminen poistaa paikallisesti välimuistiin tallennetut liitteet. Varmuuskopion tuonti korvaa laitteen asetukset, luonnokset, mukautetut emojit ja teemat. Varmuuskopio ei sisällä tiliavaimia, ryhmien salaustilaa eikä viestihistoriaa. Säilytä erillinen identiteetin varmuuskopio ja lue ensin [palautusopas](/docs/using/recovery/linux).
 
-**Asetukset > Tallennustila** näyttää **Välimuistissa olevat liitteet** ja **Tyhjennä välimuisti** -toiminnon sekä **Sijainti**, **Luo varmuuskopio...**, **Tuo...** ja **Viimeisin varmuuskopio**.
+Linuxissa tietokansio ei sisällä kaikkia sovellustiedostoja. Asetukset voivat olla erillisessä asetuskansiossa.
 
-> **Ennen tyhjentämistä tai tuontia:** Välimuistin tyhjentäminen poistaa paikallisesti välimuistissa olevat liitteet. Varmuuskopion tuonti korvaa tallennetut asetukset ja muut mukana olevat tiedostot. Tallennustilan varmuuskopio ei sisällä tilin avaimia, ryhmien salaustilaa tai viestihistoriaa, vaikka rivin nimi on **Varmuuskopioi kaikki**. Säilytä erillinen varmuuskopio identiteetistäsi ja lue ensin [palautusopas](/docs/using/recovery/linux).
+## Yhteys
 
-Käytä kohtaa **Sijainti > Kopioi** tai **Avaa kansio** löytääksesi sovelluksen datakansion. Asetuskansio on erillinen, joten tämä sijainti ei ole täydellinen luettelo sovelluksen tiedostoista.
+**Relay status** näyttää yhteyden tilan. **Published outbox relays** ja **Published inbox relays** näyttävät julkaisemasi releluettelot, ja **Republish relay lists** julkaisee ne uudelleen. **Event fetch relays** -releillä avataan linkitettyjä Nostr-tapahtumia. Ne eivät ole keskustelureleitä. Katso [Releet](/docs/settings/relays).
 
-## Lisäasetukset, tekoälyagentit ja Tietoja
+Sivulla ovat myös **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** ja **Open git patches in**. Katso [Yksityisyyden hallinta](/docs/using/privacy/linux).
 
-**Lisäasetukset > Privacy** (yksityisyys) sisältää **Linkkien esikatselut**, **Sijaintikartat**, **Avaa sijainnit sovelluksella**, **Jaa käyttö- ja diagnostiikkatiedot** ja **Luotetut linkkisivustot**. **Lisäasetukset > Audit-lokit** hallitsee tallennettuja lokitiedostoja. Sekä diagnostiikan jakaminen että audit-lokitus ovat aluksi pois päältä. Katso [Yksityisyyden hallinta](/docs/using/privacy/linux) ja [Linuxin diagnostiikka ja paikalliset lokit](/docs/settings/linux/diagnostics).
+Kohdassa **SOCKS5 proxy** ota **Use a SOCKS5 proxy** käyttöön, kirjoita numeerinen IP-osoite ja portti, valitse **Save** ja käynnistä White Noise uudelleen. **Use username and password** tallentaa tunnistetiedot holviin. Välityspalvelin selvittää releiden nimet, mutta mediapalvelinten tarkistukset käyttävät edelleen paikallista DNS:ää. Ulkoiset selaimet ja muut sovellukset eivät käytä asetusta, eivätkä Windowsin päivitystarkistuksetkaan käytä sitä. Linuxissa AppImagen päivitystarkistukset ovat pois käytöstä, kun välityspalvelin on määritetty.
 
-**Lisäasetukset > Kehittäjä > Kehittäjätila** tuo näkyviin **Virheenjäljitys**-näkymän ja tekniset avainpakettityökalut. Sitä ei tarvita tavalliseen viestintään.
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**Tekoälyagentit** tarjoaa liittimien käyttöönottokehotteita. Tarkista kehote ennen sen kopioimista agentille, jota ylläpidät ja johon luotat. Se sisältää aktiivisen tilin julkisen npubin, ei sen yksityistä avainta; White Noise ei asenna liitintä puolestasi.
+## Lisäasetukset
 
-**Tietoja** näyttää sovelluksen version ja istunnon tiedot. Älä oleta, että Windowsin automaattisen päivityksen hallintalaitteet ovat käytettävissä Linuxissa; käytä asennustapaasi vastaavia Linuxin julkaisu- ja pakettiohjeita.
+- **Audit logs** tallentaa ryhmien tarkastuslokitiedostot tälle laitteelle. Asetus on oletuksena pois päältä. Katso [diagnostiikka](/docs/settings/linux/diagnostics).
+- **Graphics** sisältää **Renderer**-asetuksen. Jos ikkuna ei piirry oikein, kokeile OpenGL- tai CPU-asetusta ja käynnistä White Noise uudelleen.
+- **Startup** sisältää asetukset **Launch at login**, **Start minimized to tray**, **Close to tray** ja **Restore last selected chat on launch**. Ilmoitusalueelle pienennettynä käynnistäminen tulee voimaan seuraavalla käynnistyskerralla. Kun **Close to tray** on päällä, ikkunan sulkeminen jättää White Noisen käyntiin ilmoitusalueelle.
+- **AI agents** tarjoaa asennuskehotteita agenttiliittimille. Tarkista kehote ennen sen liittämistä käyttämääsi ja luottamaasi agenttiin. Kehote sisältää aktiivisen tilin julkisen npub-avaimen. Se ei sisällä salaista avainta, eikä White Noise asenna liitintä puolestasi.
+- **Developer**-kohdan **Developer mode** lisää **Debug**-näkymän ja **KP inspector** -työkalun. Kehittäjätilaa ei tarvita tavalliseen viestintään.
+
+Windowsissa **Launch at login** lisää `WhiteNoise`-merkinnän käyttäjätilisi käynnistysohjelmiin. Jos siirrät siirrettävän paketin kansiota, poista asetus käytöstä ja ota se uudelleen käyttöön, jotta se osoittaa uuteen sijaintiin.
+
+## Ohje ja sovelluksen tiedot
+
+- **Support**-kohdan **Reach out to support** avaa yksityisen keskustelun White Noisen tuen kanssa. **Keyboard shortcuts** luettelee pikanäppäimet.
+- **Troubleshooting** sisältää linkkejä yleisten ongelmien ratkaisuohjeisiin.
+- Sovelluksen versio ja **Updates**. Windowsissa ja AppImagessa **Updates** näyttää päivitysten tilan ja toiminnon **Check now**. AppImagessa on myös **Automatically download updates**. Muissa Linux-paketeissa ei ole päivitystoimintoja. Katso [White Noisen päivittäminen](/docs/get-started/install/linux#keep-white-noise-up-to-date).

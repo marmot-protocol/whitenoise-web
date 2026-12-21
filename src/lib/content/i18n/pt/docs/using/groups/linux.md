@@ -1,18 +1,19 @@
 # Grupos
 
-Crie um grupo, revise convites e gerencie membros no White Noise para Linux.
+Como criar e gerenciar conversas em grupo no White Noise para Windows e Linux.
 
-O texto segue o [código-fonte Linux revisado](/docs/compatibility#linux). As capturas de tela mostram `v2026.10.6-build.1` com dados sintéticos offline. Os controles podem variar; a troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
+As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
 ## Criar um grupo
 
 1. Em Chats, abra **New chat** (Nova conversa) e escolha **New group** (Novo grupo).
 2. Digite um **Group name** (nome do grupo).
-3. Se quiser, clique em **Choose image** (Escolher imagem) ou **Create from emoji** (Criar a partir de emoji) para a foto do grupo. **Remove** (Remover) apaga uma foto selecionada durante a configuração.
-4. Em **First member** (Primeiro membro), pesquise seus contatos e selecione alguém, ou cole um endereço Nostr.
-5. Se **Look up** (Buscar) aparecer para um endereço, conclua a busca e clique em **Create group** (Criar grupo).
+3. Se quiser, escolha **Choose image** ou **Create from emoji** para a foto do grupo. **Remove** retira uma foto escolhida durante a configuração.
+4. Em **Members**, procure seus contatos ou cole uma ou mais chaves públicas e escolha **Add**. Para um endereço Nostr, escolha **Look up** e confira se a pessoa encontrada é a certa.
+5. Se quiser, adicione uma **Description** e defina a duração de **Disappearing messages**.
+6. Escolha **Create group**.
 
-O Linux exige um primeiro membro; você não pode usar este fluxo para criar um grupo vazio. Depois da criação, use Members para convidar mais pessoas.
+**Create group** fica indisponível até que o grupo tenha um nome e pelo menos mais um participante. Depois de criar o grupo, use **Members** para convidar mais pessoas.
 
 ## Aceitar um convite
 
@@ -20,11 +21,11 @@ Abra a conversa pendente e veja quem convidou você antes de clicar em **Accept*
 
 ## Abrir as configurações ou a lista de membros do grupo
 
-Clique no nome ou no avatar da conversa, ou no controle **Settings** (Configurações) do cabeçalho, para abrir **Group settings** (Configurações do grupo). O botão **Members** (Membros) abre a lista de membros.
+Clique no nome da conversa, na foto do grupo ou no controle de configurações do cabeçalho para abrir **Group settings**. O controle separado **Members** abre a lista de participantes. **Group relays**, nas configurações do grupo, mostra os relays em uso.
 
-Os membros podem ver o nome, a descrição, a foto e o temporizador de mensagens temporárias do grupo. Somente os administradores veem os controles para alterar os detalhes do grupo, convidar pessoas e gerenciar direitos de administrador.
+Os participantes podem ver o nome, a descrição, a foto do grupo e a duração das mensagens temporárias. Só os administradores veem os controles para alterar os detalhes do grupo e gerenciar participantes e permissões de administração.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Configurações do grupo fictício Acorn expedition, mostrando a foto, a descrição e o controle Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Abra Group settings para editar um grupo que você administra. A captura usa um grupo fictício de um membro; a entrega de convites não foi testada. Selecione a imagem para ampliá-la.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Configurações do grupo fictício Acorn expedition, com a foto, a descrição e o controle Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Configurações de um grupo fictício com um único participante em uma versão anterior. A entrega dos convites não foi testada. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Editar os detalhes do grupo
 
@@ -58,7 +59,7 @@ Os membros podem usar **Nickname** (Apelido) na linha de outra pessoa sem ser ad
 
 Como administrador, abra Group settings e escolha **Off** (Desativado), **1h**, **1d**, **1w** ou **4w** em **Disappearing messages** (Mensagens temporárias). Revise o aviso e clique em **Change timer** (Alterar temporizador) para aplicar. Quem não é administrador vê o temporizador atual, sem controles para alterá-lo.
 
-## Silenciar, arquivar ou sair
+## Silencie, arquive ou saia do grupo
 
 Para silenciar uma conversa, clique com o botão direito na linha dela na lista de conversas e escolha **Mute** (Silenciar). **Unmute** (Ativar som) reativa os alertas. Isso é separado das [configurações de notificação](/docs/using/notifications/linux) globais.
 
@@ -66,11 +67,15 @@ Para silenciar uma conversa, clique com o botão direito na linha dela na lista 
 
 > Depois de sair, você não recebe mais as novas mensagens do grupo. Você precisa de um novo convite para voltar. Se outra pessoa precisar gerenciar o grupo, promova-a antes de sair ou deixar o cargo.
 
-Abra Group settings, clique em **Leave group** (Sair do grupo) e confirme com **Leave** (Sair).
+Abra as configurações do grupo, clique em **Leave group**, leia **Leave this group?** e confirme em **Leave**.
+
+> **Antes de excluir um grupo:** se você for a última pessoa do grupo, as configurações exibem **Delete group** no lugar de **Leave group**. Excluir remove a conversa e as mensagens deste dispositivo. Não é possível desfazer. Exporte primeiro tudo o que quiser manter.
+
+Para excluir, escolha **Delete group**, leia **Delete this group?** e escolha **Delete**.
 
 ## Salvar uma transcrição
 
-Group settings inclui **Export chat** (Exportar conversa) com as opções **HTML** e **Markdown**. Essas opções geram arquivos legíveis com as mensagens carregadas na janela da conversa. Os arquivos não permitem restaurar a conta. Leia o aviso e as etapas de exportação em [Mensagens](/docs/using/messages/linux#export-a-conversation).
+Nas configurações do grupo, **Export chat** oferece **HTML** e **Markdown**. As duas opções geram arquivos legíveis a partir do histórico carregado. Esses arquivos não permitem restaurar a conta. Leia o aviso e as etapas de exportação em [Mensagens](/docs/using/messages/linux#export-a-conversation).
 
 ## Relacionados
 

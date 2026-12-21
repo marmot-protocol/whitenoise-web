@@ -1,6 +1,6 @@
 # Compatibilité
 
-Cette page liste les versions publiées et les sources de référence avec lesquelles ces guides ont été vérifiés. Les autres guides renvoient ici pour regrouper les détails de version en un seul endroit. Pour les applications mobiles, rendez-vous sur [Télécharger](/download). Pour les paquets Linux, voir [Installer et configurer White Noise](/docs/get-started/install/linux).
+Cette page indique les versions et les révisions du code source sur lesquelles reposent les vérifications de ces guides. Les autres guides renvoient ici pour regrouper les détails de version. Pour les applications mobiles, consultez [Téléchargement](/download). Pour les paquets Windows et Linux, consultez [Installer et configurer White Noise](/docs/get-started/install/linux).
 
 ## Versions de référence par plateforme
 
@@ -27,17 +27,15 @@ Les captures Android dans les autres langues proviennent de la version d’aper�
 
 <a id="linux"></a>
 
-### Linux
+### Linux et Windows
 
-Des paquets sont disponibles pour x86-64, avec une archive portable pour ARM64. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) propose AppImage, Flatpak et des archives portables. Les archives portables nécessitent glibc 2.39 ou une version plus récente.
+L’application de bureau fonctionne sous Windows 10 ou version ultérieure et sous Linux. Les [versions GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) proposent un programme d’installation et une archive ZIP portable pour Windows x86-64, un AppImage et un Flatpak pour x86-64, ainsi que des archives tar portables pour x86-64 et ARM64. Les archives tar portables nécessitent glibc 2.39 ou une version ultérieure. Voir [Installer et configurer White Noise](/docs/get-started/install/linux).
 
-- Dernière version publique : `v2026.10.6-build.1`.
-- Source examinée : `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Source des captures d’écran : version publiée `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Éléments de vérification : l’archive portable x86-64 a fait l’objet d’une vérification de somme de contrôle, a été lancée et parcourue avec le pilote vidéo factice de SDL, des comptes synthétiques et le réseau désactivé. Les captures d’écran conservent les pixels rendus par l’application ; les légendes distinguent les brouillons des messages envoyés.
-- Vérifications manquantes : installation d’AppImage et de Flatpak, signataires distants, récupération complète, intégration des notifications du bureau et distribution entre clients. Les captures d’écran n’établissent pas quelles commandes plus récentes de la source figurent dans la version publiée.
-
-Les commandes de nouvelle discussion diffèrent entre ces versions de référence. La version publiée ouvre un formulaire avec une adresse et un nom de groupe, et autorise un groupe sans autre membre. La source examinée utilise un sélecteur de contacts, suivi de **New group** (Nouveau groupe), et exige un premier membre. Les guides décrivent la source examinée ; les captures d’écran sont placées à côté des commandes présentes dans la version publiée capturée.
+- Dernière version stable : `v2026.11.27-build.2`, publiée le 27 novembre 2026.
+- Code source examiné : le commit de la version, `084ac37092f613167f255546fb26e331540aeb98`.
+- Source des captures d’écran : version antérieure `v2026.10.6-build.1`, build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Nous avons vérifié la somme de contrôle de l’archive tar portable x86-64, puis lancé et parcouru l’application avec le pilote vidéo factice de SDL, des comptes fictifs et le réseau désactivé. Les légendes signalent les différences avec la version actuelle.
+- Vérifications Windows : la liste des fichiers de la version et `SHA256SUMS.txt`, l’en-tête du fichier d’installation, qui ne comporte aucune signature de code, et la liste des fichiers de l’archive ZIP portable. L’emplacement d’installation, le dossier de données, les mises à jour et la désinstallation ont été vérifiés dans le code source de l’application et de son outil de mise à jour Velopack 1.2.158.
+- Vérifications restantes : exécution des deux paquets Windows, installation de l’AppImage et du Flatpak, connexion avec des signeurs distants, appareils associés, récupération complète, intégration des notifications de bureau et livraison de messages entre clients.
 
 ### Ordinateur du connecteur d’agent
 
@@ -46,11 +44,11 @@ Le guide de configuration actuel du site liste Mac et Linux. La prise en charge 
 ## Ce que cela signifie
 
 - Les instructions iOS et Android reposent sur les sources examinées ci-dessus. Les captures d’écran iOS couvrent deux versions locales identifiées séparément. Si une commande diffère, comparez la version de votre application avec la version de référence de sa plateforme et mettez l’application à jour lorsqu’une version plus récente est disponible.
-- Les instructions Linux reposent sur la source examinée ci-dessus, qui peut inclure des commandes plus récentes que la version publique. L’application Linux utilise un coffre chiffré par mot de passe et possède sa propre procédure de sauvegarde ; les instructions de récupération sur téléphone ne s’appliquent pas à ce coffre.
+- Les instructions Linux et Windows suivent la dernière version stable. L’application de bureau utilise un coffre chiffré par mot de passe et suit sa propre procédure de sauvegarde. Les instructions de récupération sur téléphone ne s’appliquent pas à ce coffre.
 - Les captures d’écran d’appareil utilisent des données de test synthétiques et montrent comment naviguer dans l’application. La distribution des messages entre de vrais appareils sortait de leur périmètre. Les illustrations supplémentaires de l’application utilisent les rendus de référence de l’interface enregistrés dans le projet Android, à la source examinée. Elles illustrent les commandes sans prétendre que ces fonctionnalités ont été exécutées sur un appareil.
 - Les guides ont été vérifiés par rapport à ces sources et n’ont pas été testés de bout en bout sur chaque version.
 - Les essais n’ont pas couvert l’ensemble des combinaisons de versions et de clients.
-- Les appareils associés sont encore en développement. Une deuxième installation ne synchronise pas votre historique.
+- L’association d’appareils est une nouveauté de l’application Linux et Windows qui n’a pas été testée pour ces guides. Une deuxième installation ne synchronise votre historique que si vous associez les appareils.
 - Les connecteurs d’agent s’exécutent sur votre ordinateur Mac ou Linux, séparément de l’application du téléphone.
 
 Pour la source MDK épinglée, la chaîne d’outils Rust et le résultat du test ciblé, voir [Démarrage rapide de la compilation](/docs/build/quickstart).
@@ -59,7 +57,7 @@ Pour la source MDK épinglée, la chaîne d’outils Rust et le résultat du tes
 
 Sur iPhone, ouvrez Réglages, puis Général, puis Stockage de l’iPhone, et sélectionnez White Noise pour voir la version installée. Sur Android, ouvrez **Paramètres > Aide et assistance > Aide > À propos et licences**. **Version** et **Numéro de build** indiquent ce qui est installé. Comparez-les avec les noms de versions sur GitHub Releases, par exemple `android-v2026.11.17`. Les détails système de l’application White Noise dans Android affichent aussi la version.
 
-Sur Linux, ouvrez **Settings > About** (Paramètres > À propos) et comparez la version avec le tag de version Linux sur GitHub.
+Sous Windows et Linux, ouvrez **Settings > Help & about** et comparez la version au tag de l’application de bureau sur GitHub.
 
 ## Signaler un problème
 

@@ -185,50 +185,50 @@
     },
     "using/profiles/linux": {
         "title": "Profiliniz",
-        "description": "Herkese açık profilinizi düzenleyin ve paylaşın, Linux hesaplarını değiştirin veya ekleyin; oturumu kapatmayı hesabı kaldırmaktan ayırt edin."
+        "description": "Windows veya Linux'ta herkese açık profilinizi düzenleyin ve paylaşın, hesaplar arasında geçiş yapın veya hesap ekleyin. Oturumu kapatma ve hesabı cihazdan silme seçeneklerini öğrenin."
     },
     "using/contacts/linux": {
         "title": "Kişiler",
-        "description": "Linux'ta kişilere göz atın ve paylaşın, yerel takma adlar kaydedin, CSV ve JSON içe veya dışa aktarın, insanları kaldırın veya engelleyin."
+        "description": "Windows veya Linux'ta kişilere göz atın ve onları paylaşın, özel takma ad, not ve fotoğraf kaydedin, CSV ve JSON dosyalarını içe veya dışa aktarın, kişileri kaldırın veya engelleyin."
     },
     "using/groups/linux": {
         "title": "Gruplar",
-        "description": "Linux gruplarını oluşturun ve gruplara katılın, grup ayrıntılarını düzenleyin, üyeleri davet edin, yöneticileri yönetin, kaybolan mesajları ayarlayın ve güvenle ayrılın."
+        "description": "Windows veya Linux'ta grup oluşturun ve gruplara katılın, grup bilgilerini düzenleyin, üye davet edin, yöneticileri ve kaybolan mesajları ayarlayın, gruptan güvenle ayrılın veya grubu silin."
     },
     "using/messages/linux": {
         "title": "Mesajlar",
-        "description": "Linux'ta mesaj gönderin, yanıtlayın, düzenleyin, iletin, yerel geçmişte arayın, okunabilir dökümleri dışa aktarın ve mesajları silin."
+        "description": "Windows veya Linux'ta mesaj gönderin, yanıtlayın, düzenleyin, iletin ve silin. Yerel geçmişte arayın ve sohbetleri okunabilir dosyalar olarak dışa aktarın."
     },
     "using/media/linux": {
         "title": "Fotoğraflar, dosyalar ve sesli mesajlar",
-        "description": "Linux'ta dosya ve sesli kayıt gönderin, ekleri önizleyin ve kaydedin, sesi yerel olarak metne dönüştürün ve bağlantı önizlemelerini denetleyin."
+        "description": "Windows veya Linux'ta dosya, ses kaydı ve konum gönderin, ekleri önizleyin ve kaydedin, sesi cihazınızda metne dönüştürün ve bağlantı önizlemelerini yönetin."
     },
     "using/notifications/linux": {
         "title": "Bildirimler",
-        "description": "Linux masaüstü uyarılarını, önizleme gizliliğini ve sesleri ayarlayın, sohbetleri sessize alın ve eksik bildirimleri teşhis edin."
+        "description": "Windows veya Linux'ta masaüstü uyarılarını, önizleme gizliliğini ve sesleri ayarlayın. Sohbetleri sessize alın ve eksik bildirimlerin nedenini bulun."
     },
     "settings/linux": {
-        "title": "Linux ayarları",
-        "description": "Linux başlangıç, görünüm, bildirim, ağ, kimlik, depolama ve gizlilik ayarlarını, her yedekleme denetiminin sınırlarıyla birlikte bulun."
+        "title": "Linux ve Windows ayarları",
+        "description": "Windows ve Linux'ta White Noise masaüstü uygulamasının hesap ve cihazlardan bağlantı ve başlangıca kadar her ayar sayfasını bulun."
     },
     "settings/linux/diagnostics": {
-        "title": "Linux tanılama ve yerel günlükler",
-        "description": "Linux tanılama paylaşımını, ayrı denetim günlüğü kaydedicisini, dosya silmeyi ve mevcut saklama bilgilerinin sınırlarını anlayın."
+        "title": "Linux ve Windows'ta tanılama ve yerel günlükler",
+        "description": "Windows ve Linux'ta tanılama paylaşımını, ayrı denetim günlüğü kaydını, dosya silmeyi ve saklama konusunda nelerin bilindiğini öğrenin."
     },
     "get-started/install/linux": {
         "title": "White Noise'u kurun ve ayarlayın",
-        "description": "Bir Linux AppImage, Flatpak veya taşınabilir tarball seçin, cihaz kasanızı oluşturun ve yerel anahtarlı ya da uzak imzalayıcılı bir hesap ekleyin."
+        "description": "Windows veya Linux'ta White Noise'u kurup güncel tutun, cihaz kasanızı oluşturun ve yeni ya da mevcut bir hesap ekleyin."
     },
     "get-started/first-message/linux": {
         "title": "Mesaj gönderin",
-        "description": "Röle ve davet anahtarı hazırlığını kontrol edin, kişilerden bir Linux sohbeti başlatın veya grup oluşturun, mesaj gönderin ve davetlere yanıt verin."
+        "description": "Röle bağlantısını ve davet anahtarını kontrol edin. Windows veya Linux'ta sohbet ya da grup başlatın, mesaj gönderin ve davetlere yanıt verin."
     },
     "using/recovery/linux": {
         "title": "Hesabınızı yedekleyin ve kurtarın",
-        "description": "Yerel kimlikleri veya uzak imzalayıcıları Linux ayarlarından ayrı yedekleyin; parola kaybının, oturumu kapatmanın ve kaldırmanın nelere mal olabileceğini anlayın."
+        "description": "Windows veya Linux'ta yerel kimlikleri ya da uzak imzalayıcıları yedekleyin, başka bir cihaz bağlayın. Uygulamayı kaldırırken, parolayı unuttuğunuzda, oturumu kapatırken veya hesabı silerken hangi verilerin kaybolabileceğini öğrenin."
     },
     "using/privacy/linux": {
         "title": "Gizlilik denetimleri",
-        "description": "Linux kasa kilidini, bağlantı ve harita denetimlerini, bildirim önizlemelerini, kişi engellemeyi ve proxy ayarlarını tam klasör şifrelemesi varsaymadan kullanın."
+        "description": "Windows veya Linux'ta kasayı kilitleyin, bağlantı ve konum isteklerini, bildirim önizlemelerini, kişi engellemeyi ve proxy'yi yönetin. Hangi yerel dosyaların şifreli kaldığını öğrenin."
     }
 }

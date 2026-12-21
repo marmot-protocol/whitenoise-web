@@ -1,18 +1,35 @@
 # White Noise'u kurun ve ayarlayın
 
-Linux için White Noise'un x86-64 AppImage ve Flatpak paketi ile x86-64 ve ARM64 için taşınabilir tarball paketleri vardır. İşlemcinize uygun paketi seçin, ardından parola korumalı bir cihaz kasası oluşturun ve bir Nostr hesabı ekleyin.
+White Noise aynı masaüstü uygulamasıyla Windows ve Linux'ta çalışır. Windows için yükleyici ve taşınabilir ZIP paketi vardır. Linux için x86-64 AppImage ve Flatpak paketleri, ayrıca x86-64 ve ARM64 için taşınabilir tar arşivleri vardır. Sisteminize uygun paketi seçin, ardından parola korumalı bir cihaz kasası oluşturup bir Nostr hesabı ekleyin.
 
-Metin, [incelenmiş Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, sentetik çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)). Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. Bu yüzden bazı ekranlar artık farklı görünüyor. Bu kılavuz için Windows paketleri çalıştırılmadı. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmadı.
 
 ## Uygulamayı edinin
 
-Projenin [GitHub sürümlerini](https://github.com/marmot-protocol/whitenoise-linux/releases) açın. Üç biçimin hepsini değil, yalnızca bir paketi indirin.
+Projenin [GitHub'daki son sürümünü](https://github.com/marmot-protocol/whitenoise-linux/releases/latest) açın. Yalnızca sisteminize uygun paketi indirin.
 
-ARM64 kullanıcıları, x86-64 AppImage veya Flatpak değil, ARM64 tarball paketini kullanmalıdır. İncelenen sürüm yönergeleri 32 bit bir Linux paketi sunmaz ve musl/Alpine uyumluluğu garantisi vermez.
+Sürümde `SHA256SUMS.txt` dosyası da bulunur. İndirdiğiniz dosyayı doğrulamak için SHA-256 özetini bu dosyadaki ilgili satırla karşılaştırın.
+
+### Windows
+
+White Noise, 64 bit x86-64 bir bilgisayarda Windows 10 veya üstünü gerektirir. ARM işlemciler için Windows paketi yoktur.
+
+> **Kaldırmadan veya yükleyiciyi yeniden çalıştırmadan önce:** White Noise'u kaldırmak bu bilgisayardaki cihaz kasasını, yerel hesap anahtarlarını, sohbetleri ve ayarları siler. Daha önce taşınabilir ZIP paketini kullanmış olsanız bile yükleyici mevcut kurulumun üzerine yazmayı önerirse onaylamak aynı verileri siler. Windows, kurulum klasörünü (`%LOCALAPPDATA%\WhiteNoise`) ve veri klasörünü (`%LOCALAPPDATA%\whitenoise`) aynı klasör olarak görür. Önce [her yerel hesabın şifreli kimliğini dışa aktarın](/docs/using/recovery/linux#export-a-local-identity). İsterseniz [ayarları da yedekleyin](/docs/using/recovery/linux#create-a-settings-backup). Yedekleri başka bir konumda saklayın. Güncellemek için White Noise'un kendi güncelleyicisini kullanın.
+
+Bir paket seçin:
+
+- [`WhiteNoise-win-Setup.exe`](https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe), White Noise'u Windows kullanıcı hesabınız için kurar. Yönetici yetkisi gerekmez. Masaüstüne ve Başlat menüsüne kısayol ekler, uygulamayı Windows'un yüklü uygulamalar listesine kaydeder ve White Noise'u açar.
+- [`WhiteNoise-win-Portable.zip`](https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Portable.zip) kurulum gerektirmez. Arşivin tamamını yazma izniniz olan bir klasöre çıkarın ve dosyaları bir arada tutun. Ardından çıkardığınız klasörün en üstündeki `White Noise.exe` dosyasını çalıştırın.
+
+Windows paketlerinde kod imzası yoktur. Birini açtığınızda Microsoft Defender SmartScreen **Windows protected your PC** (Windows bilgisayarınızı korudu) uyarısı verebilir ve yayımcıyı bilinmiyor olarak gösterebilir. Paketi yalnızca projenin GitHub sürüm sayfasından indirin. Dosyayı PowerShell'de doğrulamak için `Get-FileHash .\WhiteNoise-win-Setup.exe` komutunu çalıştırın (ZIP indirdiyseniz onun adını kullanın) ve sonucu `SHA256SUMS.txt` dosyasıyla karşılaştırın. Ardından **More info** (Ek bilgi) ve **Run anyway** (Yine de çalıştır) seçeneklerini seçin.
+
+İki paket de cihaz kasasını, yerel hesap anahtarlarını, mesajları, medyayı ve ayarları `%LOCALAPPDATA%\whitenoise` altında saklar. Taşınabilir ZIP verileri uygulamanın yanında tutmaz. Kullanılan klasörü **Settings > Privacy & storage > Data folder** altında bulabilirsiniz.
+
+Yedekleri aldıktan sonra White Noise'u Windows'un yüklü uygulamalar listesinden kaldırabilirsiniz. Taşınabilir ZIP kullandıysanız arşivden çıkardığınız klasörü silin. Siz silene kadar verileriniz `%LOCALAPPDATA%\whitenoise` altında kalır.
 
 ### AppImage
 
-AppImage yalnızca x86-64 içindir ve kitaplıklarını, yazı tiplerini ve emojilerini içinde barındırır. Japonca metin için sistemde bir Noto Sans CJK yazı tipi gerekir: Arch'ta `noto-fonts-cjk`, Debian ve Ubuntu'da `fonts-noto-cjk` kurun.
+AppImage yalnızca x86-64 içindir ve kendi kitaplıklarını, yazı tiplerini ve emojilerini içerir. Japonca ve Korece metin için sistemde Noto Sans CJK bulunmalıdır. Arch'ta `noto-fonts-cjk`, Debian ve Ubuntu'da `fonts-noto-cjk` paketini kurun.
 
 İndirdiğiniz dosyanın bulunduğu klasörde AppImage'ı çalıştırılabilir yapın ve çalıştırın. Aşağıdaki joker karakterli komutlar, o klasörde yalnızca bir eşleşen indirme olduğunu varsayar:
 
@@ -21,11 +38,14 @@ chmod +x WhiteNoise-*-x86_64.AppImage
 ./WhiteNoise-*-x86_64.AppImage
 ```
 
+AppImage'in kendini güncelleyebilmesi için onu yalnızca kullanıcı hesabınızın yazabildiği bir klasörde tutun.
+
 ### Flatpak
 
-Flatpak paketi yalnızca x86-64 içindir. Flatpak'in yanı sıra paketin kullandığı GNOME 50 çalışma zamanı gerekir.
+Flatpak yalnızca x86-64 içindir ve GNOME 50 çalışma ortamını kullanır. İki şekilde kurabilirsiniz:
 
-İndirilen paketi kullanıcı hesabınız için kurun, ardından başlatın:
+- [Orchard](https://github.com/Letdown2491/orchard) 0.3 veya üstüyle. Orchard, White Noise'u kataloğundan kurar ve güncel tutar. Kurulumdan önce imzalı sürümü doğrular. Karşılaştırmak için White Noise deposundaki `orchard.txt` dosyasında yer alan yayımcı anahtarını kullanın.
+- Sürümün bağımsız paketinden. Bu paket kendini güncellemez. Kendi kullanıcı hesabınız için kurun, ardından çalıştırın:
 
 ```sh
 flatpak install --user WhiteNoise-*-x86_64.flatpak
@@ -36,43 +56,57 @@ Flatpak, uygulama verilerini `~/.var/app/dev.ipf.whitenoise/` altında tutar. **
 
 ### Taşınabilir tarball
 
-Taşınabilir tarball, glibc 2.39 veya daha yenisini gerektirir. x86-64 için `WhiteNoise-<version>-linux-amd64.tar.gz`, ARM64 için `WhiteNoise-<version>-linux-arm64.tar.gz` dosyasını indirin.
+Taşınabilir tar arşivi glibc 2.39 veya üstünü gerektirir. x86-64 için adı `-linux-amd64.tar.gz`, ARM64 için `-linux-arm64.tar.gz` ile biten dosyayı indirin. ARM64 kullanıyorsanız ARM64 tar arşivini seçin. Bu sürüm 32 bit Linux paketi içermez ve musl/Alpine uyumluluğu garanti edilmez.
 
 Arşivin tamamını arşiv yöneticinizle çıkarın ve dosyalarını bir arada tutun. Çıkarılan klasörü açın ve en üst düzeydeki `whitenoise` betiğini çalıştırın. Bir iç ikili dosyayı, birlikte gelen kaynaklardan ayırdıktan sonra başlatmayın.
 
-“Taşınabilir” paketi tanımlar; hesap verilerinin çalıştırılabilir dosyanın yanında kalacağına dair bir söz değildir. **Settings > Storage > Location** (Ayarlar > Depolama > Konum) uygulamanın veri dizinini gösterir.
+“Taşınabilir” ifadesi paketin dağıtım biçimini belirtir. Hesap verileri çalıştırılabilir dosyanın yanında kalmayabilir. Veri klasörünü **Settings > Privacy & storage > Data folder** altında bulabilirsiniz.
+
+## White Noise'u güncel tutun
+
+Güncelleme adımları pakete göre değişir:
+
+- **Windows yükleyicisi ve taşınabilir ZIP:** White Noise açılışta ve altı saatte bir projenin GitHub sürümlerini kontrol eder. Daha yeni bir kararlı sürüm varsa arka planda indirir. Ardından bir çubukta **White Noise *version* is ready to install.** yazar. Güncellemeyi hemen uygulamak için **Restart now**, bir sonraki açılışta uygulamak için **Later** düğmesini seçin. **Settings > Help & about > Updates** altında güncelleme durumunu ve **Check now** düğmesini bulabilirsiniz. Güncelleme denetimleri, uygulamanın SOCKS5 proxy'sini kullanmadan doğrudan GitHub'a bağlanır.
+- **AppImage:** **Settings > Help & about > Updates** yolunu açıp **Check now** düğmesini seçin. Açılışta ve altı saatte bir güncelleme denetimi için varsayılan olarak kapalı olan **Automatically download updates** ayarını açın. Güncellemeler, çalıştırdığınız AppImage ile aynı anahtarla imzalanmış olmalıdır. Güncelleme hazır olduğunda **Restart now** düğmesini seçin. SOCKS5 proxy'si yapılandırılmışsa güncelleme denetimleri kapalıdır. Yeni sürümü kendiniz indirin.
+- **Flatpak:** Orchard güncellemeleri kurar. Bağımsız paket kendini güncellemez. Bir sonraki sürümün paketini kendiniz kurun.
+- **Taşınabilir tar arşivi:** Her yeni sürümü kendiniz indirip arşivden çıkarın.
+
+Windows'ta yükleyiciyi yeniden çalıştırarak güncelleme yapmak verilerinizi siler. [Windows](#windows) bölümündeki uyarıya bakın.
 
 ## Cihaz kasasını oluşturun
 
-> **Devam etmeden önce:** Gizli bilgilerinizi koruyan bir kasa parolası sıfırlama yöntemi yoktur. Parolayı güvenli bir yerde saklayın. Kaybetmek, bir ayar yedeğiniz olsa bile bu cihazın anahtarlarını ve şifreli verilerini kullanamamanıza yol açabilir.
+> **Devam etmeden önce:** White Noise mevcut kasanızın kilidini açmak için parolanızı sıfırlayamaz. Parolayı güvenli bir yerde saklayın. Unutursanız bu cihazda devam etmenin tek yolu kasayı silmektir. Bu işlem anahtarları, sohbetleri ve gönderilmeyi bekleyen mesajları da siler. Ayar yedeği bunları geri getirmez.
 
-1. White Noise'u açın. Yeni bir kurulum sizden bir parola seçmenizi ister.
-2. **Password** (Parola) alanına benzersiz bir parola girin, ardından **Confirm password** (Parolayı onayla) alanına tekrarlayın.
-3. **Continue** (Devam et) seçeneğini seçin. Güç denetimi parolayı reddederse birbiriyle ilgisiz sözcükler veya bir parola yöneticisinin ürettiği parola kullanın.
+1. White Noise'u açın. Yeni kurulumda **First, protect your saved keys.** yazar. **Continue** (Devam et) düğmesini seçin.
+2. **Choose a vault password** ekranında benzersiz bir parola yazın ve **Continue** düğmesini seçin.
+3. **Confirm your password** ekranında parolayı yeniden girin ve **Create vault** (Kasa oluştur) düğmesini seçin.
 
-Parola gücü denetimi çevrimdışı çalışır. Belirli bir karakter türü karışımı gerektirmez. Sonraki açılışlarda bu cihazın kasa parolasını isteyen **Unlock** (Kilidi aç) görünür. Parola, Nostr özel anahtarınızdan ve dışa aktarılan bir yedek için seçtiğiniz her paroladan ayrıdır.
+Parola gücü denetimi çevrimdışı çalışır. Belirli karakter türlerini birlikte kullanmanız gerekmez. Uygulama parolayı zayıf bulursa birbiriyle ilgisiz kelimelerden oluşan daha uzun bir parola veya parola yöneticinizin ürettiği bir parola seçin. **Use this password anyway** seçeneği zayıf parolayı kullanır.
 
-<figure><a href="/docs/linux/vault-setup.svg"><img src="/docs/linux/vault-setup.svg" alt="İki parola alanı da boş olan kasa parolası kurulumu." loading="lazy" width="990" height="625" /></a><figcaption class="type-small">Kasa kurulum ekranı. İfadesine rağmen her ayar dosyası şifrelenmez; <a href="/docs/using/privacy/linux#understand-what-is-stored-locally">gizlilik rehberine</a> bakın. Büyütmek için görsele dokunun.</figcaption></figure>
+Sonraki her açılışta White Noise kasayı açmadan önce bu parolayı ister. Kasa parolası, Nostr gizli anahtarınızdan ve dışa aktardığınız yedek için seçtiğiniz paroladan ayrıdır.
+
+<figure><a href="/docs/linux/vault-setup.svg"><img src="/docs/linux/vault-setup.svg" alt="Önceki bir sürümde iki parola alanı da boş olan kasa kurulum ekranı." loading="lazy" width="990" height="625" /></a><figcaption class="type-small">Önceki sürüm iki parola alanını bir arada gösteriyordu. Güncel sürüm önce parolayı, ardından onayını ister. Bazı ayar dosyaları şifrelenmez. Ayrıntılar için <a href="/docs/using/privacy/linux#understand-what-is-stored-locally">gizlilik kılavuzuna</a> bakın. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Hesap ekleyin
 
-Giriş ekranı dört seçenek sunar:
+Kasayı oluşturduktan sonra White Noise bir hesap seçmenizi ister:
 
-- **Generate a new key** (Yeni anahtar oluştur) bir Nostr kimliği oluşturur ve bir başlangıç profili yayımlar. Yayımlanan profil ayrıntıları ve profil resimleri herkese açıktır. Bunları daha sonra [Profiliniz](/docs/using/profiles/linux) bölümünden düzenleyin.
-- **I have an nsec** (Bir nsec'im var) var olan bir özel anahtarı içe aktarır. `nsec1...` değerini yapıştırın ve **Continue** seçeneğini seçin. Bir `npub` herkese açıktır ve giriş yapmanızı sağlayamaz.
-- **Connect with a bunker link** (Bunker bağlantısıyla bağlan) NIP-46 uzak imzalayıcınızın verdiği bir `bunker://` bağlantısını kabul eder. **Continue** seçeneğini seçin, imzalayıcıyı açık tutun ve isteklerini orada onaylayın.
-- **Pair with a remote signer** (Uzak imzalayıcıyla eşleştir) `wss://...` gibi bir imzalayıcı rölesi ister. **Create pairing link** (Eşleştirme bağlantısı oluştur) seçeneğini seçin, ardından görüntülenen kodu imzalayıcınızda tarayın veya onun `nostrconnect://` bağlantısı için **Copy pairing link** (Eşleştirme bağlantısını kopyala) seçeneğini kullanın. Bağlantıyı ve istenen imzaları imzalayıcıda onaylayın.
+- **Create an account** (Hesap oluştur), mevcut hesaplarınızdan ayrı bir Nostr kimliği oluşturur. White Noise, önerilen bir ad ve görselle **Review your public profile** ekranını açar. İsterseniz **DISPLAY NAME** alanındaki görünen adı değiştirin. Ardından **Create and publish** düğmesini seçin. Adınız ve görselin bağlantısı herkese açık Nostr rölelerine gönderilir. Görsel, ekranda belirtilen herkese açık görsel sunucusuna yüklenir. Sohbetleriniz yayımlanmaz. Profilinizi daha sonra [Profiliniz](/docs/using/profiles/linux) bölümünden düzenleyebilirsiniz.
+- **Use an existing account** (Mevcut hesabı kullan) oturum açma yöntemlerini gösterir:
+  - **Import a secret key (nsec)**, mevcut gizli anahtarı bu cihazın kasasında saklar. `nsec1...` değerini yapıştırın ve **Continue** düğmesini seçin. Herkese açık `npub` ile oturum açamazsınız.
+  - **Connect with a bunker link**, NIP-46 uzak imzalayıcınızdan gelen `bunker://` bağlantısını kabul eder. **Continue** düğmesini seçin, imzalayıcıyı açık tutun ve istekleri orada onaylayın.
+  - **Pair with a remote signer**, `wss://...` gibi bir imzalayıcı rölesi ister. **Create pairing link** düğmesini seçin. Gösterilen kodu imzalayıcınızda tarayın veya `nostrconnect://` bağlantısını almak için **Copy pairing link** düğmesini kullanın. İmzalayıcıda bağlantıyı ve istenen imzaları onaylayın.
 
-Yerel bir hesap özel anahtarını bu cihazın şifreli kasasında tutar. Uzak imzalayıcı kullanıyorsanız hesabın özel anahtarı imzalayıcıda kalır. White Noise, istemci oturumunun anahtarlarını ve cihaza özgü anahtarları kasada saklar. White Noise bu hesabın özel anahtarını gösteremez veya dışa aktaramaz. İmzalayıcıda ayrı bir yedek tutun.
+Yerel hesabın gizli anahtarı bu cihazın şifreli kasasında tutulur. Uzak imzalayıcı kullanan bir hesabın gizli anahtarı imzalayıcıda kalır. White Noise, istemci oturumu anahtarlarını ve bu cihaza ait anahtarları kasada tutar. Bu cihaz, uzak imzalayıcının anahtarını gösteremez veya dışa aktaramaz. İmzalayıcınızda ayrı bir yedek bulundurun.
 
-Giriş ekranındaki **Import backup** (Yedeği içe aktar), hesap veya mesaj geçmişi yedeğini değil, Linux ayar yedeğini içe aktarır. Şifreli bir `ncryptsec` kimlik yedeği için eski kurulumunuzu kaldırmadan önce [Hesabınızı yedekleyin ve kurtarın](/docs/using/recovery/linux) sayfasını okuyun.
+Hesap ekranındaki **Import settings backup** yalnızca ayarları geri yükler. Hesapları, gizli anahtarları ve sohbetleri geri yüklemez. Şifreli `ncryptsec` kimlik yedeği almak için eski kurulumunuzu kaldırmadan önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun.
 
-Giriş başarısız olursa hatayı okuyun ve yardıma ihtiyacınız varsa **Copy error** (Hatayı kopyala) seçeneğini kullanın. Uzak bağlantılarda **Review signer approval link** (İmzalayıcı onay bağlantısını incele) veya **Cancel connection** (Bağlantıyı iptal et) sunulabilir. Zaten kullandığınız kimliği kurtarmak için başka bir anahtar oluşturmayın.
+Oturum açamazsanız hatayı okuyun ve yardım almanız gerekirse **Copy error** düğmesini kullanın. Uzak bağlantılarda **Review signer approval link** veya **Cancel connection** seçenekleri görünebilir. Kullandığınız kimliği kurtarmak için yeni bir hesap oluşturmayın.
 
-<figure><a href="/docs/linux/sign-in.svg"><img src="/docs/linux/sign-in.svg" alt="Yerel anahtarlar ve uzak imzalayıcılar için Linux giriş seçenekleri." loading="lazy" width="990" height="548" /></a><figcaption class="type-small">Cihaz kasasının kilidini açtıktan sonra yerel bir anahtar veya uzak bir imzalayıcı seçin. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/linux/sign-in.svg"><img src="/docs/linux/sign-in.svg" alt="Önceki bir sürümde yerel anahtarlar ve uzak imzalayıcılar için oturum açma yöntemleri." loading="lazy" width="990" height="548" /></a><figcaption class="type-small">Önceki sürüm, tüm oturum açma yöntemlerini tek ekranda listeliyordu. Güncel sürüm önce Create an account veya Use an existing account seçeneğini seçmenizi ister. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Bağlantıyı tamamlayın
 
-Boş bir Chats sayfasında **Get started** (Başlayın), röle bağlantısını, yayımlanmış anahtar paketinizi ve ilk sohbetinizi kontrol eder. Bekleyen bir kontrol için **Check now** (Şimdi kontrol et), yayımlanmış anahtar paketi yoksa **Publish** (Yayımla) seçeneğini kullanın. Anahtar paketleri, insanların sizi davet etmesini sağlar.
+İlk sohbetinizi başlatana kadar Chats sayfasında üç kontrol görünür. Bunlar röle bağlantısı, anahtar paketiniz ve ilk sohbetinizdir. Röleler henüz bağlı değilse **Check now**, mevcut bir paket aramak için **Check for a key package**, paket yayımlanmamışsa **Publish** düğmesini kullanın. Anahtar paketleri, başkalarının sizi şifreli sohbetlere davet etmesini sağlar.
 
 Cihaz değiştirmeden veya bir hesabı kaldırmadan önce [hesabın kimliğini yedekleyin](/docs/using/recovery/linux). Ardından [Mesaj gönderin](/docs/get-started/first-message/linux) sayfasını izleyin.

@@ -2,49 +2,51 @@
 
 İki kişinin de White Noise'a ya da uyumlu başka bir Marmot istemcisine, bağlı bir hesaba ve yayımlanmış davet anahtarlarına sahip olması gerekir. Kişiyi `npub` ile başlayan bir Nostr açık anahtarı tanımlar; yalnızca bir Nostr profilinin olması, kişinin şifreli sohbet davetlerini almaya hazır olduğu anlamına gelmez.
 
-Metin, [incelenmiş Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, sentetik çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
 ## Kurulumunuzu kontrol edin
 
-Chats ekranında **Get started** (Başlayın) görünüyorsa önce **Connect to relays** (Rölelere bağlan) ve **Publish your key package** (Anahtar paketinizi yayımlayın) adımlarını kontrol edin. Bekleyen bir kontrolü yenilemek için **Check now** (Şimdi kontrol et) seçeneğini, gerekirse ardından **Publish** (Yayımla) seçeneğini kullanın. Tamamlanan anahtar paketi satırında **Key package published** (Anahtar paketi yayımlandı) yazar.
+İlk sohbetinizi başlatana kadar **Chats** ekranı kısa bir kontrol listesi gösterir. Önce **Connect to relays** (Rölelere bağlan) ve **Publish your key package** (Anahtar paketinizi yayımlayın) adımlarını tamamlayın. Rölelere yeniden bağlanmayı denemek için **Check now**, mevcut bir paket aramak için **Check for a key package** seçeneğini kullanın. Yayımlanmış paket yoksa **Publish** düğmesini seçin. Tamamlanan satırda **Key package published** yazar.
 
 Hesabınız uzak bir imzalayıcı kullanıyorsa onu açık tutun ve istekleri orada onaylayın. Bağlantısı kopmuş bir imzalayıcı, röleler bağlı olsa bile işlemleri geciktirebilir.
 
+<a id="start-with-a-nostr-address-instead"></a>
+
 ## Doğrudan sohbet başlatın
 
-1. Chats ekranından veya **Get started** kontrol listesinden **New chat** (Yeni sohbet) seçeneğini seçin.
-2. Kayıtlı bir kişiyi bulmak için **Search contacts...** (Kişilerde ara...) alanını kullanın.
-3. Kişiyi seçin. White Noise görüşmeyi oluşturur ve açar.
+1. **Chats** ekranından veya kontrol listesinden **New chat** (Yeni sohbet) seçeneğini seçin.
+2. **Search by name or Nostr address, or paste a public key...** alanına kişinin adını ya da `name@example.com` gibi bir Nostr adresini yazın veya kişinin `npub` anahtarını yapıştırın.
+3. Kişiyi seçin. Bir anahtar yapıştırdığınızda veya adres bulunduğunda **Start chat** (Sohbet başlat), o kişiyle zaten bir sohbetiniz varsa **Open chat** (Sohbeti aç) görünür. White Noise görüşmeyi oluşturur ve açar.
 
-Ayrıca bir kişinin iletişim sayfasını açıp **Start chat** (Sohbet başlat) seçeneğini seçebilirsiniz. Kişi, kişi listenizde yoksa [Kişiler](/docs/using/contacts/linux) sayfasına bakın.
+Arama sonucunda **This key has a typo.** yazarsa anahtardaki her karakteri aslıyla karşılaştırın. Kişinin sayfasını açıp **Start chat** seçeneğini de kullanabilirsiniz. Kişi kaydetme adımları için [Kişiler](/docs/using/contacts/linux) bölümüne bakın.
 
-## Bunun yerine Nostr adresiyle başlayın
+Sohbet başlatmadan önce açık anahtarı güvendiğiniz bir kanaldan doğrulayın. Herkes tanıdık bir ad ve fotoğrafla profil yayımlayabilir.
 
-Yeni sohbet ekranındaki kişi araması bir kişi seçicidir; mobildeki adres girme ekranı değildir. Kişi olarak kayıtlı olmayan biriyle grup oluşturmak için:
+## Grup sohbeti başlatın
 
 1. **New chat** ekranında **New group** (Yeni grup) seçeneğini seçin.
-2. Bir **Group name** (Grup adı) girin. Fotoğraf isteğe bağlıdır.
-3. **First member** (İlk üye) alanına kişinin npub'unu yapıştırın veya bir kişi arayıp seçin.
-4. **Create group** (Grubu oluştur) seçeneğini seçin. Girdiğiniz adresten önce profilin bulunması gerekiyorsa düğmede **Look up** (Ara) yazabilir. Grubu oluşturmadan önce bulunan profilin doğru kişiye ait olduğunu kontrol edin.
+2. **Group name** alanına bir grup adı girin. Fotoğraf, **Description** (Açıklama) ve **Disappearing messages** (Kaybolan mesajlar) isteğe bağlıdır.
+3. **Members** (Üyeler) bölümünde kişi arayın veya bir ya da daha fazla açık anahtar yapıştırıp **Add** düğmesini seçin. Nostr adresi kullanıyorsanız **Look up** seçeneğini kullanıp bulunan kişiyi doğrulayın.
+4. **Create group** (Grubu oluştur) düğmesini seçin.
 
-Bir grubun sizden başka bir ilk üyeye ihtiyacı vardır. Bu işlem bir grup oluşturur, özel bir doğrudan sohbet araması değildir. Yönetimi için [Gruplar](/docs/using/groups/linux) sayfasına bakın.
+Bir grupta sizden başka en az bir üye olmalıdır. Grubu yönetmek için [Gruplar](/docs/using/groups/linux) bölümüne bakın.
 
-Kişinin davet anahtarı olmadığı için oluşturma başarısız olursa ondan uyumlu istemcisini açmasını, rölelere bağlanmasını ve bir anahtar paketi yayımlamasını isteyin. Yeniden denemeden önce açık anahtarını güvendiğiniz bir kanaldan doğrulayın.
+Kişinin davet anahtarı olmadığı için grubu oluşturamazsanız ondan uyumlu istemcisini açmasını, rölelere bağlanmasını ve bir anahtar paketi yayımlamasını isteyin.
 
 ## İlk mesajınızı gönderin
 
-1. Görüşmeyi açın. Boş bir sohbette **No messages yet** (Henüz mesaj yok) yazar ve ilk mesajı göndermeye davet eder.
+1. Görüşmeyi açın. Boş bir sohbette **No messages yet** (Henüz mesaj yok) yazar.
 2. **Send a message...** (Mesaj gönderin...) alanına yazın.
 3. Göndermek için **Enter** tuşuna basın. Yeni satır için **Shift+Enter** kullanın.
 
-Beklenen sonuç: metniniz görüşmede görünür. Yerel bir gönderim sonucu, diğer kişinin mesajı aldığını ya da okuduğunu kanıtlamaz. Çevrimdışıyken yazılan mesajlar, yeniden bağlanmak üzere cihazın gönderim kuyruğuna girer; bağlantı sorununu gidermek için kasayı silmeyin veya hesabı kaldırmayın.
+Mesajınız görüşmede görünür. Bu, karşı tarafın mesajı aldığını veya okuduğunu göstermez. Çevrimdışı yazılan mesajlar, cihaz tekrar bağlanana kadar gönderim kuyruğunda bekler. Kasayı silmek veya hesabı kaldırmak bağlantı sorununu çözmez ve bekleyen mesajları siler.
 
-**You can't send messages to someone you blocked** (Engellediğiniz birine mesaj gönderemezsiniz) görürseniz kişinin kimliğini kontrol edin ve yalnızca doğrudan mesajlaşmaya yeniden başlamak istiyorsanız **Unblock** (Engeli kaldır) seçeneğini seçin. Diğer hatalarda hata ayrıntılarını saklayın ve [Teslim sorunları](/docs/troubleshooting/delivery) ile [Linux tanılama](/docs/settings/linux/diagnostics) sayfalarına bakın.
+**You can't send messages to someone you blocked.** uyarısını görürseniz kişinin kimliğini kontrol edin. Doğrudan mesajlaşmaya devam etmek istiyorsanız **Unblock** (Engeli kaldır) seçeneğini seçin. Diğer hatalarda hata ayrıntılarını saklayın ve [Teslim sorunları](/docs/troubleshooting/delivery) ile [tanılama](/docs/settings/linux/diagnostics) bölümlerine bakın.
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Toplantı gündemini sincaplar ödünç aldı kurgusal taslağını, ek ve mikrofon denetimlerini içeren mesaj yazma alanı." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Gerçek yazma alanında kurgusal bir taslak. Ataş ek ekler; mikrofon kayıt başlatır. Hiçbir şey gönderilmedi. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="Toplantı gündemini sincaplar ödünç aldı adlı kurgusal taslağı, ek ve mikrofon düğmelerini gösteren mesaj alanı." loading="lazy" width="692" height="107" /></a><figcaption class="type-small">Önceki bir sürümün mesaj alanındaki kurgusal taslak. Ataş ek ekler, mikrofon düğmesi kayıt başlatır. Mesaj gönderilmedi. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Bir davete yanıt verin
 
-Bekleyen bir görüşmede **You were invited to this group.** (Bu gruba davet edildiniz.) yazar. Katılmak için **Accept** (Kabul et), geri çevirmek için **Decline** (Reddet) seçeneğini seçin. Kabul etmeden önce daveti okuyun; reddetmenin bir yolu olarak hesabı kaldırmayı kullanmayın.
+Bekleyen bir görüşmede **You were invited to this chat.** veya **You were invited to this group.** yazar. Katılmak için **Accept** (Kabul et), geri çevirmek için **Decline** (Reddet) seçeneğini seçin. Reddettiğiniz sohbet listenizden kalkar. Daha sonra katılmak için yeni davet gerekir. Kabul etmeden önce daveti okuyun. Bir daveti reddetmek için hesabınızı kaldırmayın.
 
-Kendi adresinizi paylaşmak için **Settings > Keys & identity > Identity** (Ayarlar > Anahtarlar ve kimlik > Kimlik) yolunu açın, ardından **Public key (npub)** (Açık anahtar (npub)) yanındaki **Copy** (Kopyala) düğmesini kullanın. npub'u paylaşın; özel `nsec` anahtarınızı veya bir yedek parolasını asla paylaşmayın.
+Kendi adresinizi paylaşmak için **Settings > Account & devices** yolunu açın ve **Public key (npub)** yanındaki **Copy** düğmesini kullanın. Paylaşabileceğiniz anahtar npub'dur. Gizli `nsec` anahtarınızı veya yedek parolanızı paylaşmayın.

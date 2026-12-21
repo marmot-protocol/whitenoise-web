@@ -1,88 +1,101 @@
-# Linux 设置
+# Linux 和 Windows 设置
 
-从导航栏打开 **Settings**（设置）。主页提供任务和类别；一个类别可以有多个页面。下面的路径使用英文标签。
+从导航栏打开 **Settings**。设置界面按类别分组，也可以用 **Search settings** 按名称查找控件。以下路径使用英文标签。
 
-文字依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1`，使用合成的离线数据。控件可能有所不同；跨客户端消息和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)）。除非另有说明，否则适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Linux 设置类别，包括 Appearance、General、Notifications、Keys and identity、Storage 和 Advanced。" loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">选择一个设置类别，然后选择任务或页面。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="较早版本的设置类别，包括外观、常规、通知、密钥和身份、存储以及高级设置。" loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">较早版本的设置界面。当前版本的类别为 Account &amp; devices、Appearance、Notifications、Chats、Language &amp; speech、Privacy &amp; storage、Connection、Advanced 和 Help &amp; about。选择图片可放大。</figcaption></figure>
 
-## 常规和外观
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### General > Startup
+## 账号与设备
 
-选择 **Launch at login**（登录时启动）、**Start minimized to tray**（启动时最小化到托盘）、**Close to tray**（关闭到托盘）和 **Restore last selected chat on launch**（启动时恢复上次选择的聊天）。最小化启动在下次启动时生效。关闭到托盘会隐藏窗口，而不是退出。
+- **Profile & devices** 提供 **Edit profile** 和 **Linked devices**。参阅[你的个人资料](/docs/using/profiles/linux)。
+- **Keys & identity** 可复制或显示 **Public key (npub)**。
+- **Device vault** 提供 **Change vault password**，也可为使用本地私钥的账号选择 **Export encrypted key (ncryptsec)**。
+- **Key packages** 中的 **Publish** 和 **Refresh** 可发布或刷新邀请密钥，让别人能够邀请你加入聊天。
+- 在 **Security actions** 中，**Rotate key package now** 会停用当前密钥包并上传新的密钥包。这项操作无法备份账号。**Reveal secret key (nsec)** 会显示本地账号的私钥。
 
-### General > Language
+这里无法显示或导出远程签名器的私钥。更改密码、关联设备或移除账号前，请阅读[备份并恢复你的账号](/docs/using/recovery/linux)。可在个人资料中切换账号，或选择 **Sign out** 和 **Sign out and wipe**。
 
-设置 **Interface language**（界面语言）、**Time format**（时间格式）和 **Date format**（日期格式）。可用语言有英语、意大利语、德语和日语。
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### General > Messaging
+## 外观
 
-配置 **One-tap reactions**（一键回应）和 **Custom emoji**（自定义表情），包括导入 Nostr 表情包。预览和导入表情包会联系其图片主机。
-
-### Appearance > Theme
-
-浏览 **Dark**（深色）和 **Light**（浅色）主题。悬停会预览主题；移开或按 Esc 会恢复你已保存的选择。点击即可保留某个主题。
-
-### Appearance > Interface
-
-调整阅读和对话控件：
-
-- **Interface zoom**（界面缩放）和 **Message text size**（消息文字大小）。
-- **Emoji style**（表情样式）和 **Scroll speed**（滚动速度）。
-- **Reduce motion**（减少动态效果）和 **Centred conversation**（居中对话）。
-- **Message line limit**（消息行数上限）。行数上限为 0 时，消息保持展开。
-
-### Appearance > Avatars
-
-更改头像外观。
-
-**Folders**（文件夹）用于整理聊天及其自动归档规则。日常聊天控件请参阅[消息](/docs/using/messages/linux)。按 Enter 发送消息，按 Shift+Enter 插入换行；这些指南不假定 Linux 上存在移动端的回车键偏好设置。
+- 在 **Theme** 中选择 **System**、**Light** 或 **Dark**，也可以选择 **Browse themes**。将指针悬停在主题上可预览，移开指针或按 Escape 会恢复已保存的主题。
+- **Text & size** 提供 **Message text size** 和 **Interface zoom**。
+- **Accent color** 可调整强调色。
+- **Interface** 提供 **Hand-drawn filter**、**Theme font**、**Emoji style** 和 **Scroll speed**。
+- **Layout** 提供 **Center the conversation**、**Message line limit** 和头像形状选项。选择 **Never** 可让消息始终展开。
+- 在 **Sharing** 下选择 **Share this theme** 可向聊天发送自定义主题。
+- **Accessibility** 提供 **Reduce motion** 和 **Increase contrast**。
 
 ## 通知
 
-打开 **Settings > Notifications**：
+**Desktop alerts** 提供 **Desktop notifications**、**Desktop alert sound**、**Message previews** 和 **Send a test notification**。声音、预览和测试控件都需要先开启 **Desktop notifications**。**In-app sounds** 提供 **Message tones**。参阅[通知](/docs/using/notifications/linux)。
 
-- **Desktop notifications**（桌面通知）会在你当前没有查看的对话有新消息时提醒你。
-- **Play a sound**（播放声音）控制通知声音。
-- **Interface sounds**（界面声音）会在消息发出、收到或发送失败时播放短促的提示音。
-- **Show message preview**（显示消息预览）控制通知正文。关闭时会用 **New message** 替代它；不会移除通知标题。
-- **Send test**（发送测试）会使用当前的声音和预览选择发送一条测试通知，即使 Desktop notifications 已关闭。
+<a id="general--messaging"></a>
 
-应用需要保持运行且处于未锁定状态才能接收消息。**Close to tray** 会让它保持运行；锁定会关闭连接，直到你解锁。桌面通知的显示还取决于你的 Linux 通知服务。参见[通知](/docs/using/notifications/linux)。
+## 聊天
 
-## 语音
+- **Customize composer** 可选择草稿旁边显示哪些快捷操作。
+- 在 **Quick reactions** 中可设置最多 16 个 **One-tap reactions**。
+- **Custom emoji** 可管理已上传的表情符号，并提供 **Browse emoji sets**。预览和导入表情包时，应用会联系图片服务器。
+- **GM button** 可设置 GM 按钮发送的内容。
+- **Folders** 可整理聊天并设置自动归档规则。请参阅[消息](/docs/using/messages/linux)。
 
-**Speech > Dictation**（听写）包含语音转文字控件，**Speech > Read aloud**（朗读）包含朗读控件。语音转文字在你启用后于本地处理音频；所需的语音模型可能需要下载。参见[照片、文件和语音消息](/docs/using/media/linux)。
+按 Enter 发送消息，按 Shift+Enter 换行。
 
-## 网络和身份
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Network & relays > Relays**（网络和中继 > 中继）显示连接状态以及你已发布的发件箱和收件箱列表。**Linked events**（关联事件）设置获取事件所用的中继，以及用来打开 Nostr 事件的网页客户端。这些是不同的列表：获取事件的中继并不是你的聊天中继设置。参见[中继](/docs/settings/relays)。
+## 语言和语音
 
-**SOCKS5 proxy**（SOCKS5 代理）的控件需要 **Save**（保存）并重启应用。请使用数字 IP 地址和端口，而不是 URL 或主机名。启用凭据时，它们会存储在保险库中。中继名称由代理解析，但媒体主机检查仍使用本地 DNS，而外部浏览器和其他应用不使用此设置。
+- **Language and formats** 提供 **Interface language**、**Time format** 和 **Date format**。应用界面支持英语、意大利语、德语、日语和韩语。
+- **Message translation** 下载约 2.5 GB 的内容后，可在此设备上翻译收到的消息。开启 **Enable local translation** 即表示你接受 Gemma 条款及禁止使用政策。此功能只在 AppImage 和 Flatpak 等原生 Linux 构建中提供。在 Windows 和便携版 tar 包中，页面会显示 **Message translation is available in native Linux builds.**。
+- **Speech** 提供 **Speech to text** 和 **Read aloud**。下载各自的模型后，两项功能都在设备上运行。参阅[照片、文件和语音消息](/docs/using/media/linux)。
 
-**Keys & identity**（密钥和身份）有三个页面：
+<a id="storage"></a>
 
-- **Identity**（身份）：查看并复制你的 **Public key (npub)**（公钥）。
-- **Key packages**（密钥包）：**Publish**（发布）、**Refresh**（刷新）和 **Rotate**（轮换）邀请密钥。轮换会使当前的密钥包失效；它不是账号备份。
-- **Security**（安全）：**Change vault password**（更改保险库密码），以及针对本地密钥账号的 **Export encrypted key (ncryptsec)**（导出加密密钥）和 **Reveal private key (nsec)**（显示私钥）。远程签名器的私钥无法在此显示或导出。
+## 隐私与存储
 
-在更改密码或移除账号之前，请阅读[备份和恢复你的账号](/docs/using/recovery/linux)。账号切换和 **Sign out**（退出登录）位于账号或个人资料界面，而不是移动端的“个人资料密钥”页面。
+- 在 **Disappearing messages** 下，**Default disappearing messages** 会为当前账号创建的新聊天设置计时器。已有聊天会保留原来的计时器。
+- 在 **Usage reporting** 下，**Share usage and diagnostics** 默认关闭。参阅[诊断](/docs/settings/linux/diagnostics)。
+- **Media cache** 下有 **Cached attachments** 和 **Clear cache**。
+- **Data folder** 中的 **Location** 提供 **Copy** 和 **Open folder**。Windows 上的位置为 `%LOCALAPPDATA%\whitenoise`。
+- **Encrypted backups** 提供 **Back up local data**、**Import a backup** 和 **Last backup**。
 
-## 存储
+> **清除或导入前：** 清除缓存会移除保存在本地缓存中的附件。导入备份会替换此设备上的设置、草稿、自定义表情符号和主题。备份不包含账号密钥、群组加密状态或消息历史记录。请单独备份身份，并先阅读[恢复指南](/docs/using/recovery/linux)。
 
-**Settings > Storage**（存储）显示 **Cached attachments**（已缓存的附件）和 **Clear cache**（清除缓存）操作，以及 **Location**（位置）、**Create backup...**（创建备份）、**Import...**（导入）和 **Last backup**（上次备份）。
+在 Linux 上，并非应用的所有文件都在数据文件夹中。设置可能保存在单独的配置文件夹中。
 
-> **清除或导入之前：** 清除缓存会移除本地缓存的附件。导入备份会替换已保存的设置和其他包含的文件。尽管该行的标签是 **Back up everything**，存储备份并不包含账号密钥、群组加密状态或消息历史。请另外保留一份身份备份，并先阅读[恢复指南](/docs/using/recovery/linux)。
+## 连接
 
-使用 **Location > Copy** 或 **Open folder**（打开文件夹）来找到应用的数据目录。设置目录是分开的，所以此位置并不是应用文件的完整清单。
+**Relay status** 会显示连接状态。**Published outbox relays** 和 **Published inbox relays** 是你已发布的中继器列表，可用 **Republish relay lists** 重新发布。**Event fetch relays** 用来打开链接指向的 Nostr 事件，与聊天使用的中继器分开。参阅[中继器](/docs/settings/relays)。
 
-## 高级、AI 代理和关于
+此页面还提供 **Link previews**、**Trusted link sites**、**Location maps**、**Open locations in**、**Open events in** 和 **Open git patches in**。参阅[隐私控件](/docs/using/privacy/linux)。
 
-**Advanced > Privacy**（高级 > 隐私）包含 **Link previews**（链接预览）、**Location maps**（位置地图）、**Open locations in**（用以下方式打开位置）、**Share usage and diagnostics**（分享使用情况和诊断）和 **Trusted link sites**（受信任的链接站点）。**Advanced > Audit logs**（审计日志）管理已记录的日志文件。诊断分享和审计日志记录默认都是关闭的。参见[隐私控制](/docs/using/privacy/linux)和 [Linux 诊断和本地日志](/docs/settings/linux/diagnostics)。
+在 **SOCKS5 proxy** 下开启 **Use a SOCKS5 proxy**，输入数字格式的 IP 地址和端口，选择 **Save**，再重启 White Noise。**Use username and password** 会将凭据保存在密钥库中。中继器名称由代理解析，检查媒体托管服务器时仍使用本地 DNS。外部浏览器和其他应用不会使用此设置。在 Windows 上，应用检查更新时也不使用代理。在 Linux 上，配置代理后，AppImage 会关闭更新检查。
 
-**Advanced > Developer > Developer mode**（开发者模式）会显示 **Debug** 和技术性的密钥包工具。普通消息收发不需要它。
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**AI agents**（AI 代理）提供连接器的设置提示。在把提示复制给你自己运行并信任的代理之前，请先检查它。它包含当前账号的公开 npub，而不包含私钥；White Noise 不会替你安装连接器。
+## 高级设置
 
-**About**（关于）显示应用版本和会话信息。不要假定 Windows 的自动更新控件在 Linux 上可用；请使用适用于你安装方式的 Linux 发布版或软件包说明。
+- **Audit logs** 会在此设备上记录群组审计日志文件，默认关闭。参阅[诊断](/docs/settings/linux/diagnostics)。
+- **Graphics** 提供 **Renderer**。如果窗口显示异常，请尝试 OpenGL 或 CPU，然后重启 White Noise。
+- **Startup** 提供 **Launch at login**、**Start minimized to tray**、**Close to tray** 和 **Restore last selected chat on launch**。启动时最小化的设置在下次启动时生效。开启 **Close to tray** 后，关闭窗口时 White Noise 会继续在系统托盘中运行。
+- **AI agents** 提供代理连接器的设置提示词。在将提示词粘贴到你自行运行并信任的代理前，请先检查内容。提示词包含当前账号的公钥 npub，不含私钥。White Noise 不会替你安装连接器。
+- 在 **Developer** 下，**Developer mode** 可启用 **Debug** 和 **KP inspector**。日常聊天无需开启此模式。
+
+在 Windows 上，**Launch at login** 会在你当前用户账号的启动程序中添加 `WhiteNoise`。如果移动了便携版的文件夹，请关闭此设置后重新开启，使它指向新位置。
+
+## 帮助与关于
+
+- 在 **Support** 下，**Reach out to support** 会打开与 White Noise 支持团队的私聊。**Keyboard shortcuts** 列出了快捷键。
+- **Troubleshooting** 提供常见问题的帮助链接。
+- 查看应用版本和 **Updates**。在 Windows 版和 AppImage 中，**Updates** 会显示更新状态，并提供 **Check now**。AppImage 还提供 **Automatically download updates**。其他 Linux 软件包不显示更新控件。参阅[更新 White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date)。

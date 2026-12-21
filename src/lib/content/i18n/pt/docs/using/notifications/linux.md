@@ -1,24 +1,26 @@
 # Notificações
 
-Controle os alertas da área de trabalho, os sons e as prévias de mensagens no White Noise para Linux.
+Gerencie as notificações do computador, os sons e as prévias de mensagens no White Noise para Windows e Linux.
 
-O texto segue a [fonte revisada do Linux](/docs/compatibility#linux). As capturas de tela mostram `v2026.10.6-build.1` com dados sintéticos offline. Os controles podem variar; a troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
+As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux, salvo quando indicado. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
 ## Escolher o que aparece na sua área de trabalho
 
 > As notificações da área de trabalho são mostradas fora da conversa criptografada. A central de notificações ou a tela de bloqueio do seu desktop pode expô-las. Desativar as prévias das mensagens oculta o texto da mensagem, não o título da notificação.
 
 1. Abra **Settings > Notifications** (Configurações > Notificações).
-2. Em **Incoming messages** (Mensagens recebidas), ajuste **Desktop notifications** (Notificações da área de trabalho) para ativar ou desativar os alertas de mensagens.
-3. Ajuste **Play a sound** (Tocar um som) para o áudio das notificações.
-4. Desative **Show message preview** (Mostrar prévia da mensagem) se quiser que o corpo diga **New message** (Nova mensagem) em vez de exibir o texto da mensagem.
-5. Use **Send test** (Enviar teste) em **Send a test notification** (Enviar uma notificação de teste) para verificar as opções atuais de som e prévia.
+2. Em **Desktop alerts**, use **Desktop notifications** para ativar ou desativar os alertas de mensagens.
+3. Use **Desktop alert sound** para configurar o som das notificações.
+4. Desative **Message previews** para mostrar **New message** no lugar do texto da mensagem.
+5. Escolha **Send test** ao lado de **Send a test notification** para conferir as opções de som e prévia escolhidas.
 
-O botão de teste envia um alerta mesmo quando Desktop notifications está desativado, para que você possa conferir um alerta antes de ativar as notificações. As prévias das mensagens e os sons das notificações começam ativados em uma configuração nova; revise-os antes de usar o White Noise em uma tela compartilhada.
+Os controles de som, prévia e teste só funcionam com **Desktop notifications** ativado. Em uma instalação nova, notificações, sons e prévias começam ativados. Confira essas opções antes de usar o White Noise em uma tela compartilhada.
 
-**Interface sounds** (Sons da interface) é uma chave separada para tons curtos quando uma mensagem sai, chega ou falha ao ser enviada. Desative-a também se quiser silenciar esses sons do app.
+**Message tones**, em **In-app sounds**, controla separadamente os sons curtos para mensagens enviadas, recebidas ou com falha de envio. Desative essa opção se quiser silenciar esses sons também.
 
-<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Chaves de notificação da área de trabalho, som e prévia de mensagem com o botão Send test." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Os alertas da área de trabalho, os sons das notificações, os sons da interface e as prévias das mensagens têm chaves separadas. Selecione a imagem para ampliar.</figcaption></figure>
+No Windows, o alerta aparece como uma notificação de um ícone temporário do White Noise na área de notificação. O som do alerta é o som de sistema Asterisco. No Linux, o serviço de notificações do ambiente de trabalho recebe os alertas.
+
+<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Controles de notificações do computador, sons e prévia de mensagens, com o botão Send test em uma versão anterior." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Configurações de notificações em uma versão anterior. A versão atual as agrupa em Desktop alerts e In-app sounds. Selecione a imagem para ampliar.</figcaption></figure>
 
 ## Silenciar uma conversa
 
@@ -28,28 +30,28 @@ O botão de teste envia um alerta mesmo quando Desktop notifications está desat
 
 Silenciar altera sua preferência local, não a participação no grupo nem as configurações das outras pessoas. É diferente de desativar as notificações da área de trabalho para o app inteiro.
 
-O sino no cabeçalho de uma conversa abre a caixa de menções dela; ele não é a chave de silenciar. Use o menu da lista de chats para Mute e Unmute.
+O sino no cabeçalho da conversa abre a caixa de **Mentions**. Para silenciar a conversa ou reativar as notificações, use Mute ou Unmute no menu da lista de conversas.
 
 ## Entender quando um alerta é enviado
 
-Uma mensagem recebida pode notificar quando você está vendo outro chat ou o app está em segundo plano. O White Noise suprime o alerta quando a janela dele está em foco e você já está vendo aquela conversa.
+Uma mensagem que chega pode gerar uma notificação enquanto você vê outra conversa ou quando o aplicativo está em segundo plano. O White Noise não exibe uma notificação quando a janela está em foco e a conversa já está aberta.
 
-Chats silenciados, suas próprias mensagens e mensagens de pessoas que você bloqueou não geram alertas de área de trabalho para mensagens recebidas. Edições, reações, exclusões e avisos do sistema não geram alertas de nova mensagem. As contas conectadas podem receber mensagens em segundo plano mesmo quando você está usando outra conta.
+Conversas silenciadas, suas próprias mensagens e mensagens de pessoas bloqueadas não geram alertas. Edições, reações, exclusões e avisos do sistema não geram alertas de novas mensagens. Contas conectadas podem receber mensagens em segundo plano enquanto você usa outra conta.
 
-Os alertas da área de trabalho exigem que o app e a conexão da conta estejam em execução. Bloquear o White Noise fecha o ambiente de mensagens dele até você desbloquear; este não é um serviço de notificações push como o dos celulares, que funciona independentemente do app.
+As notificações exigem que o White Noise esteja em execução e que a conta esteja conectada. **Lock now** interrompe o envio e o recebimento de mensagens até você digitar a senha do cofre novamente. Não há um serviço push que emita alertas enquanto o aplicativo estiver fechado.
 
 ## Se alertas ou sons estiverem faltando
 
-1. Clique em **Send test**. Ele verifica a exibição na área de trabalho e as opções atuais de prévia e som sem exigir uma nova mensagem.
-2. Verifique as configurações de notificação do seu desktop, o modo Não perturbe e a saída de áudio. A política do desktop pode ocultar ou silenciar um alerta mesmo quando o White Noise solicita um.
-3. Verifique se a conversa não está silenciada e se Desktop notifications está ativado.
+1. Confira se **Desktop notifications** está ativado e escolha **Send test**. No Linux, o aplicativo informa se o serviço de notificações aceitou o teste. No Windows, ele pede que você confira se o alerta de teste apareceu.
+2. Confira as configurações de notificações, o modo Não Perturbe ou Foco e a saída de áudio do sistema. Essas opções podem ocultar ou silenciar alertas mesmo quando o White Noise os solicita.
+3. Confira se a conversa não está silenciada.
 4. Para testar com uma mensagem real, saia da conversa ou mude o foco para outra janela. Uma mensagem que chega na conversa aberta e em foco é silenciosa de propósito.
-5. Se a própria mensagem não chegou, verifique o estado da conexão e do assinador, e não apenas as chaves de notificação.
+5. Se a mensagem ainda não chegou, confira o estado da conexão e do assinador, além das opções de notificação.
 
-Se o problema continuar, use [Diagnósticos e logs locais do Linux](/docs/settings/linux/diagnostics). Remova o conteúdo das mensagens e os dados da conta que você não quer divulgar antes de compartilhar os logs.
+Se o problema continuar, consulte [Diagnóstico e logs locais](/docs/settings/linux/diagnostics). Antes de compartilhar logs, remova o conteúdo de mensagens e os detalhes da conta que você quer manter em sigilo.
 
 ## Relacionados
 
-- [Configurações do Linux](/docs/settings/linux)
+- [Configurações para Linux e Windows](/docs/settings/linux)
 - [Grupos](/docs/using/groups/linux)
 - [Controles de privacidade](/docs/using/privacy/linux)

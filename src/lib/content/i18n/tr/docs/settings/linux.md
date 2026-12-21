@@ -1,88 +1,101 @@
-# Linux ayarları
+# Linux ve Windows ayarları
 
-Gezinme çubuğundan **Settings** (Ayarlar) bölümünü açın. Ana sayfa görevler ve kategoriler sunar; bir kategorinin birkaç sayfası olabilir. Aşağıdaki yollar İngilizce etiketleri kullanır.
+Gezinme çubuğundan **Settings** (Ayarlar) ekranını açın. Ayar sayfaları kategorilere ayrılır. **Search settings** ile bir ayarı adına göre bulabilirsiniz. Aşağıdaki yollar uygulamanın İngilizce etiketlerini kullanır.
 
-Metin, [incelenen Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, yapay çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklı olabilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve aksi belirtilmedikçe Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Appearance, General, Notifications, Keys and identity, Storage ve Advanced dahil Linux ayar kategorileri." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Bir ayar kategorisi, ardından bir görev veya sayfa seçin. Büyütmek için görsele tıklayın.</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Önceki bir sürümde Appearance, General, Notifications, Keys and identity, Storage ve Advanced gibi ayar kategorileri." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Önceki bir sürümün ayarları. Güncel sürümde Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced ve Help &amp; about kategorileri bulunur. Büyütmek için görseli seçin.</figcaption></figure>
 
-## Genel ve görünüm
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### General > Startup
+## Hesap ve cihazlar
 
-**Launch at login** (Oturum açıldığında başlat), **Start minimized to tray** (Tepsiye küçültülmüş başlat), **Close to tray** (Tepsiye kapat) ve **Restore last selected chat on launch** (Açılışta son seçilen sohbeti geri yükle) seçeneklerini belirleyin. Küçültülmüş başlatma bir sonraki açılışta etkili olur. Tepsiye kapatma, uygulamadan çıkmak yerine pencereyi gizler.
+- **Profile & devices**: **Edit profile** ve **Linked devices** seçenekleri. Bkz. [Profiliniz](/docs/using/profiles/linux).
+- **Keys & identity**: Açık anahtarınızı (**Public key (npub)**) gösterin veya kopyalayın.
+- **Device vault**: **Change vault password** ile kasa parolasını değiştirin. Yerel anahtarlı hesaplar için **Export encrypted key (ncryptsec)** ile şifreli anahtarı dışa aktarın.
+- **Key packages**: Başkalarının sizi sohbetlere eklemesini sağlayan davet anahtarlarını **Publish** ile yayımlayın ve **Refresh** ile yenileyin.
+- **Security actions**: **Rotate key package now**, mevcut paketi geçersiz kılıp yeni bir paket yükler. Hesabı yedeklemez. **Reveal secret key (nsec)**, yerel hesabın gizli anahtarını gösterir.
 
-### General > Language
+Uzak imzalayıcıların gizli anahtarları bu ekrandan gösterilemez veya dışa aktarılamaz. Parolanızı değiştirmeden, cihazları bağlamadan veya hesapları kaldırmadan önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun. Hesap değiştirme, **Sign out** ve **Sign out and wipe** işlemleri profilinizdedir.
 
-**Interface language** (Arayüz dili), **Time format** (Saat biçimi) ve **Date format** (Tarih biçimi) ayarlarını yapın. İngilizce, İtalyanca, Almanca ve Japonca kullanılabilir.
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### General > Messaging
+## Görünüm
 
-**One-tap reactions** (Tek dokunuşla tepkiler) ve **Custom emoji** (Özel emoji) ayarlarını, Nostr emoji setlerini içe aktarma dahil yapılandırın. Uygulama, setleri önizlerken ve içe aktarırken görsellerin barındırıldığı sunuculara bağlanır.
-
-### Appearance > Theme
-
-**Dark** (Koyu) ve **Light** (Açık) temalara göz atın. İmleci bir temanın üzerine getirerek önizleyin. İmleci uzaklaştırınca veya Escape tuşuna basınca kayıtlı temanız geri gelir. Bir temayı korumak için tıklayın.
-
-### Appearance > Interface
-
-Okuma ve sohbet denetimlerini ayarlayın:
-
-- **Interface zoom** (Arayüz yakınlaştırması) ve **Message text size** (Mesaj metni boyutu).
-- **Emoji style** (Emoji stili) ve **Scroll speed** (Kaydırma hızı).
-- **Reduce motion** (Hareketi azalt) ve **Centred conversation** (Ortalanmış sohbet).
-- **Message line limit** (Mesaj satır sınırı). 0 satır sınırı, mesajları genişletilmiş tutar.
-
-### Appearance > Avatars
-
-Avatar görünümünü değiştirin.
-
-**Folders** (Klasörler), sohbetleri ve bunların otomatik dosyalama kurallarını düzenler. Günlük sohbet denetimleri için bkz. [Mesajlar](/docs/using/messages/linux). Enter mesajları gönderir ve Shift+Enter yeni bir satır ekler; bu kılavuzlar, mobil Enter tuşu tercihinin Linux'ta bulunduğunu varsaymaz.
+- **Theme**: **System**, **Light**, **Dark** veya **Browse themes** seçeneğini kullanın. Önizlemek için imleci temanın üzerine getirin. İmleci çekmek veya Escape tuşuna basmak kayıtlı seçiminizi geri getirir.
+- **Text & size**: **Message text size** ve **Interface zoom** ile mesaj metninin boyutunu ve arayüz yakınlaştırmasını ayarlayın.
+- **Accent color**: Vurgu rengini seçin.
+- **Interface**: **Hand-drawn filter**, **Theme font**, **Emoji style** ve **Scroll speed** seçeneklerini ayarlayın.
+- **Layout**: **Center the conversation**, **Message line limit** ve profil resmi biçimleri. **Never** seçeneği mesajları kısaltmadan gösterir.
+- **Sharing**: **Share this theme** seçeneğiyle özel temayı sohbete gönderin.
+- **Accessibility**: **Reduce motion** ve **Increase contrast** ile hareketi azaltın ve kontrastı artırın.
 
 ## Bildirimler
 
-**Settings > Notifications** (Ayarlar > Bildirimler) yolunu açın:
+**Desktop alerts** altında **Desktop notifications**, **Desktop alert sound**, **Message previews** ve **Send a test notification** bulunur. Ses, önizleme ve test seçenekleri için **Desktop notifications** açık olmalıdır. **In-app sounds** altında **Message tones** bulunur. Bkz. [Bildirimler](/docs/using/notifications/linux).
 
-- **Desktop notifications** (Masaüstü bildirimleri), o anda görüntülediğiniz sohbet dışındaki yeni mesajlar için sizi uyarır.
-- **Play a sound** (Ses çal), bildirim sesini denetler.
-- **Interface sounds** (Arayüz sesleri), bir mesaj gittiğinde, geldiğinde veya gönderilemediğinde kısa tonlar çalar.
-- **Show message preview** (Mesaj önizlemesini göster), bildirim gövdesini denetler. Kapalıyken yerine **New message** (Yeni mesaj) gelir; bildirim başlığını kaldırmaz.
-- **Send test** (Test gönder), Desktop notifications kapalı olsa bile geçerli ses ve önizleme seçimlerini kullanarak bir test gönderir.
+<a id="general--messaging"></a>
 
-Mesaj alabilmek için uygulamanın çalışır durumda ve kilitsiz kalması gerekir. **Close to tray** onu çalışır tutar; kilitlemek, siz kilidi açana kadar bağlantıları kapatır. Masaüstü bildirimlerinin görüntülenmesi ayrıca Linux bildirim hizmetinize bağlıdır. Bkz. [Bildirimler](/docs/using/notifications/linux).
+## Sohbetler
 
-## Konuşma
+- **Customize composer** ile mesaj taslağının yanında görünecek kısayolları seçin.
+- **Quick reactions** ile en fazla 16 **One-tap reactions** tepkisi ayarlayın.
+- **Custom emoji** ile yüklediğiniz emojileri yönetin veya **Browse emoji sets** ile emoji setlerine göz atın. Setleri önizleme ve içe aktarma sırasında görsel sunucularına bağlanılır.
+- **GM button**, GM düğmesinin ne göndereceğini ayarlar.
+- **Folders**, sohbetleri ve klasörlere otomatik ayırma kurallarını düzenler. Bkz. [Mesajlar](/docs/using/messages/linux).
 
-**Speech > Dictation** (Konuşma > Dikte) konuşmadan metne denetimlerini, **Speech > Read aloud** (Konuşma > Sesli okuma) ise okuma denetimlerini içerir. Dikteyi açtığınızda uygulama sesi cihazınızda işler; gerekli konuşma modellerinin indirilmesi gerekebilir. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
+Enter mesajı gönderir, Shift+Enter yeni satır ekler.
 
-## Ağ ve kimlik
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Network & relays > Relays** (Ağ ve röleler > Röleler), bağlantı durumunu ve yayımladığınız giden ve gelen röle listelerinizi gösterir. **Linked events** (Bağlı olaylar), olay getirme rölelerini ve Nostr olaylarını açmak için kullanılan web istemcisini ayarlar. Bunlar farklı listelerdir: olay getirme röleleri sizin sohbet röle ayarlarınız değildir. Bkz. [Röleler](/docs/settings/relays).
+## Dil ve konuşma
 
-**SOCKS5 proxy** denetimleri **Save** (Kaydet) ve uygulamanın yeniden başlatılmasını gerektirir. Bir URL veya ana bilgisayar adı değil, sayısal bir IP adresi ve bağlantı noktası kullanın. Kimlik bilgileri, etkinleştirildiğinde kasada saklanır. Röle adlarını proxy çözümler, ancak medya barındırıcısı denetimleri yine yerel DNS kullanır; harici tarayıcılar ve diğer uygulamalar bu ayarı kullanmaz.
+- **Language and formats**: **Interface language**, **Time format** ve **Date format**. Uygulama arayüzü İngilizce, İtalyanca, Almanca, Japonca ve Korece kullanılabilir.
+- **Message translation**, yaklaşık 2,5 GB'lık indirmeden sonra gelen mesajları cihazınızda çevirir. **Enable local translation** ayarını açmak, Gemma şartlarını ve yasak kullanım politikasını kabul eder. Bu özellik AppImage ve Flatpak gibi yerel Linux yapılarında bulunur. Windows'ta ve taşınabilir tar arşivlerinde sayfa **Message translation is available in native Linux builds.** mesajını gösterir.
+- **Speech**: **Speech to text** ve **Read aloud**. İlgili modelleri indirdikten sonra iki özellik de cihazınızda çalışır. Bkz. [Fotoğraflar, dosyalar ve sesli mesajlar](/docs/using/media/linux).
 
-**Keys & identity** (Anahtarlar ve kimlik) üç sayfaya sahiptir:
+<a id="storage"></a>
 
-- **Identity** (Kimlik): **Public key (npub)** (Açık anahtar (npub)) anahtarınızı görüntüleyin ve kopyalayın.
-- **Key packages** (Anahtar paketleri): davet anahtarlarını **Publish** (Yayımla), **Refresh** (Yenile) ve **Rotate** (Döndür). Döndürme, geçerli paketi geçersiz kılar; bir hesap yedeği değildir.
-- **Security** (Güvenlik): **Change vault password** (Kasa parolasını değiştir) ile yerel anahtarlı hesaplar için **Export encrypted key (ncryptsec)** (Şifreli anahtarı dışa aktar) ve **Reveal private key (nsec)** (Özel anahtarı göster). Uzak imzalayıcı özel anahtarları burada gösterilemez veya dışa aktarılamaz.
+## Gizlilik ve depolama
 
-Parolaları değiştirmeden veya hesapları kaldırmadan önce [Hesabınızı yedekleme ve kurtarma](/docs/using/recovery/linux) kılavuzunu okuyun. Hesap değiştirme ve **Sign out** (Oturumu kapat), mobil Profil Anahtarları sayfasında değil, hesap/profil ekranlarındadır.
+- **Disappearing messages**: **Default disappearing messages**, geçerli hesapla oluşturduğunuz yeni sohbetler için kaybolma süresini ayarlar. Mevcut sohbetlerin süreleri değişmez.
+- **Usage reporting**: **Share usage and diagnostics** başlangıçta kapalıdır. Bkz. [tanılama](/docs/settings/linux/diagnostics).
+- **Media cache**: **Cached attachments** bölümünde **Clear cache** ile ek önbelleğini temizleyin.
+- **Data folder**: **Location** satırında **Copy** ve **Open folder** bulunur. Windows'ta konum `%LOCALAPPDATA%\whitenoise` klasörüdür.
+- **Encrypted backups**: **Back up local data**, **Import a backup** ve **Last backup**.
 
-## Depolama
+> **Temizlemeden veya içe aktarmadan önce:** Önbelleği temizlemek bu cihazda önbelleğe alınmış ekleri siler. Bir yedeği içe aktarmak cihazın ayarlarının, taslaklarının, özel emojilerinin ve temalarının üzerine yazar. Yedekler hesap anahtarlarını, grup şifreleme durumunu veya mesaj geçmişini içermez. Ayrı bir kimlik yedeği tutun ve önce [kurtarma kılavuzunu](/docs/using/recovery/linux) okuyun.
 
-**Settings > Storage** (Ayarlar > Depolama), **Cached attachments** (Önbelleğe alınmış ekler) ile bir **Clear cache** (Önbelleği temizle) eylemini ve ayrıca **Location** (Konum), **Create backup...** (Yedek oluştur...), **Import...** (İçe aktar...) ve **Last backup** (Son yedek) öğelerini gösterir.
+Linux'taki veri klasörü tüm uygulama dosyalarını içermeyebilir. Ayarlar ayrı bir yapılandırma klasöründe bulunabilir.
 
-> **Temizlemeden veya içe aktarmadan önce:** Önbelleği temizlemek, yerel olarak önbelleğe alınmış ekleri kaldırır. Bir yedeği içe aktarmak, kayıtlı ayarları ve yedeğe dahil diğer dosyaları değiştirir. Depolama yedeği, satırın **Back up everything** (Her şeyi yedekle) etiketine rağmen hesap anahtarlarını, grup şifreleme durumunu veya mesaj geçmişini içermez. Ayrı bir kimlik yedeği tutun ve önce [kurtarma kılavuzunu](/docs/using/recovery/linux) okuyun.
+## Bağlantı
 
-Uygulamanın veri dizinini bulmak için **Location > Copy** (Kopyala) veya **Open folder** (Klasörü aç) seçeneğini kullanın. Ayarlar dizini ayrıdır; bu yüzden bu konum uygulama dosyalarının tam bir dökümü değildir.
+**Relay status**, rölelerin bağlantı durumunu gösterir. **Published outbox relays** ve **Published inbox relays** yayımladığınız röle listeleridir. **Republish relay lists** ile bu listeleri yeniden yayımlayabilirsiniz. **Event fetch relays**, bağlantısı verilen Nostr olaylarını açmak için kullanılan rölelerdir. Sohbetleriniz ayrı röleler kullanır. Bkz. [Röleler](/docs/settings/relays).
 
-## Gelişmiş, yapay zeka ajanları ve Hakkında
+Bu sayfada **Link previews**, **Trusted link sites**, **Location maps**, **Open locations in**, **Open events in** ve **Open git patches in** de bulunur. Bkz. [Gizlilik denetimleri](/docs/using/privacy/linux).
 
-**Advanced > Privacy** (Gelişmiş > Gizlilik); **Link previews** (Bağlantı önizlemeleri), **Location maps** (Konum haritaları), **Open locations in** (Konumları şurada aç), **Share usage and diagnostics** (Kullanım ve tanılama verilerini paylaş) ve **Trusted link sites** (Güvenilen bağlantı siteleri) içerir. **Advanced > Audit logs** (Denetim günlükleri), kaydedilen günlük dosyalarını yönetir. Hem tanılama paylaşımı hem de denetim günlüğü kaydı kapalı başlar. Bkz. [Gizlilik denetimleri](/docs/using/privacy/linux) ve [Linux tanılama ve yerel günlükler](/docs/settings/linux/diagnostics).
+**SOCKS5 proxy**: **Use a SOCKS5 proxy** ayarını açın, sayısal bir IP adresi ile bağlantı noktası girip **Save** düğmesini seçin. Ardından White Noise'u yeniden başlatın. **Use username and password** seçeneği kimlik bilgilerinizi kasada saklar. Röle adları proxy üzerinden çözümlenir ancak medya sunucusu kontrolleri yerel DNS kullanır. Harici tarayıcılar, diğer uygulamalar ve Windows'taki güncelleme denetimleri bu ayarı kullanmaz. Linux'ta bir proxy yapılandırıldığında AppImage güncelleme denetimleri kapatılır.
 
-**Advanced > Developer > Developer mode** (Gelişmiş > Geliştirici > Geliştirici modu), **Debug** ve teknik anahtar paketi araçlarını açığa çıkarır. Sıradan mesajlaşma için gerekli değildir.
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**AI agents** (Yapay zeka ajanları), bağlayıcılar için kurulum istemleri sunar. Bir istemi, çalıştırdığınız ve güvendiğiniz bir ajana kopyalamadan önce gözden geçirin. İstem, etkin hesabın açık npub'unu içerir, özel anahtarını içermez; White Noise bağlayıcıyı sizin için yüklemez.
+## Gelişmiş
 
-**About** (Hakkında), uygulama sürümünü ve oturum bilgilerini gösterir. Windows otomatik güncelleme denetimlerinin Linux'ta bulunduğunu varsaymayın; kurulumunuz için Linux sürüm/paket talimatlarını kullanın.
+- **Audit logs**, grup denetim günlüklerini bu cihazda dosyalara kaydeder. Başlangıçta kapalıdır. Bkz. [tanılama](/docs/settings/linux/diagnostics).
+- **Graphics**: **Renderer** ayarı. Pencere doğru çizilmiyorsa OpenGL veya CPU'yu seçip White Noise'u yeniden başlatın.
+- **Startup**: **Launch at login**, **Start minimized to tray**, **Close to tray** ve **Restore last selected chat on launch**. Küçültülmüş başlatma ayarı bir sonraki açılışta uygulanır. **Close to tray** açıkken pencereyi kapatırsanız White Noise sistem tepsisinde çalışmaya devam eder.
+- **AI agents**, ajan bağlayıcıları için kurulum istemleri sunar. İstemi çalıştırdığınız ve güvendiğiniz ajana yapıştırmadan önce okuyun. İstem, etkin hesabın herkese açık npub anahtarını içerir. Gizli anahtarı içermez. White Noise bağlayıcıyı sizin yerinize kurmaz.
+- **Developer**: **Developer mode**, **Debug** ve **KP inspector** ekranlarını açar. Günlük mesajlaşma için gerekmez.
+
+Windows'ta **Launch at login**, kullanıcı hesabınızın başlangıç programlarına bir `WhiteNoise` girdisi ekler. Taşınabilir uygulamanın klasörünü taşırsanız ayarı kapatıp yeniden açın. Böylece girdi yeni konumu kullanır.
+
+## Yardım ve hakkında
+
+- **Support**: **Reach out to support**, White Noise desteğiyle özel sohbet açar. **Keyboard shortcuts** klavye kısayollarını listeler.
+- **Troubleshooting**, yaygın sorunların çözümüne yönelik bağlantılar içerir.
+- Uygulama sürümü ve **Updates**. Windows'ta ve AppImage'de **Updates**, güncelleme durumunu ve **Check now** düğmesini gösterir. AppImage'de **Automatically download updates** ayarı da bulunur. Diğer Linux paketlerinde güncelleme denetimleri görünmez. Bkz. [White Noise'u güncel tutun](/docs/get-started/install/linux#keep-white-noise-up-to-date).

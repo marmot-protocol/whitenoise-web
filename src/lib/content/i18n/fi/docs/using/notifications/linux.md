@@ -1,55 +1,57 @@
 # Ilmoitukset
 
-Hallitse työpöytäilmoituksia, ääniä ja viestien esikatseluja White Noisen Linux-versiossa.
+Hallitse työpöytäilmoituksia, ääniä ja viestien esikatselua White Noisessa Windowsissa ja Linuxissa.
 
-Teksti noudattaa [tarkistettua Linux-lähdettä](/docs/compatibility#linux). Englanninkielinen kuva on versiosta `v2026.10.6-build.1` ja suomenkielinen kuva versiosta v2026.11.28-build.1. Molemmissa on synteettistä offline-dataa. Käyttöliittymä voi vaihdella versiosta toiseen; viestien lähettämistä eri sovellusten välillä ja täyttä palautusta ei ole varmistettu.
+Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia, ellei kohdassa toisin mainita. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
 ## Valitse, mitä työpöydällä näkyy
 
 > Työpöytäilmoitukset näytetään salatun keskustelun ulkopuolella. Työpöytäsi ilmoituskeskus tai lukitusnäyttö voi paljastaa ne. Viestien esikatselun poistaminen käytöstä piilottaa viestin tekstin, ei ilmoituksen otsikkoa.
 
-1. Avaa **Asetukset > Ilmoitukset**.
-2. Kytke viesti-ilmoitukset päälle tai pois asetuksella **Työpöytäilmoitukset**.
-3. Valitse ilmoitusten ääni asetuksella **Työpöytäilmoitusten ääni**.
-4. Kytke **Viestien esikatselut** pois päältä, jos haluat, että ilmoituksen tekstinä lukee **Uusi viesti** viestin sisällön sijaan.
-5. Tarkista nykyiset ääni- ja esikatseluvalinnat painikkeella **Lähetä testi** kohdassa **Lähetä testi-ilmoitus**.
+1. Avaa **Settings > Notifications**.
+2. Kytke viesti-ilmoitukset päälle tai pois kohdassa **Desktop alerts** asetuksella **Desktop notifications**.
+3. Valitse ilmoitusäänten asetus kohdasta **Desktop alert sound**.
+4. Poista **Message previews** käytöstä, jos haluat näyttää viestin tekstin sijaan ilmoituksen **New message**.
+5. Tarkista ääni- ja esikatseluasetukset valitsemalla **Send test** kohdan **Send a test notification** vierestä.
 
-Testipainike lähettää ilmoituksen, vaikka Työpöytäilmoitukset olisi pois päältä, jotta voit tarkastella ilmoitusta ennen sen käyttöönottoa. Uudessa asennuksessa viestien esikatselut ja ilmoitusäänet ovat oletuksena päällä; tarkista ne, ennen kuin käytät White Noisea jaetulla näytöllä.
+Ääni-, esikatselu- ja testitoiminnot ovat käytettävissä, kun **Desktop notifications** on päällä. Uudessa asennuksessa työpöytäilmoitukset, äänet ja esikatselut ovat kaikki käytössä. Tarkista asetukset ennen White Noisen käyttöä jaetulla näytöllä.
 
-**Viestiäänet** on erillinen asetus lyhyille äänille, jotka kuuluvat viestin lähtiessä, saapuessa tai lähetyksen epäonnistuessa. Kytke se myös pois päältä, jos haluat hiljentää nämä sovelluksen äänet.
+**In-app sounds** -kohdan **Message tones** on erillinen kytkin lyhyille äänille, jotka kuuluvat viestin lähtiessä, saapuessa tai lähetyksen epäonnistuessa. Poista sekin käytöstä, jos haluat hiljentää sovelluksen äänet.
 
-<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Työpöytäilmoituksen, äänen ja viestin esikatselun kytkimet sekä Lähetä testi -painike." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Työpöytäilmoituksilla, ilmoitusäänillä, käyttöliittymän äänillä ja viestien esikatselulla on omat kytkimensä. Suurenna kuva valitsemalla se.</figcaption></figure>
+Windowsissa ilmoitus tulee tilapäiseltä White Noise -kuvakkeelta ilmoitusalueella. Ilmoitusääni on Windowsin Asterisk-järjestelmä-ääni. Linuxissa ilmoitukset toimitetaan työpöytäympäristön ilmoituspalveluun.
+
+<figure><a href="/docs/linux/notifications.svg"><img src="/docs/linux/notifications.svg" alt="Aiemman julkaisun työpöytäilmoitusten, äänten ja viestien esikatselun kytkimet sekä Send test -painike." loading="lazy" width="1110" height="442" /></a><figcaption class="type-small">Aiemman julkaisun ilmoitusasetukset. Nykyisessä julkaisussa ne ovat ryhmissä Desktop alerts ja In-app sounds. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ## Mykistä yksi keskustelu
 
 1. Napsauta keskustelun riviä keskustelulistassa hiiren kakkospainikkeella.
-2. Valitse **Mykistä**.
-3. Palauta ilmoitukset myöhemmin napsauttamalla riviä hiiren kakkospainikkeella ja valitsemalla **Poista mykistys**.
+2. Valitse **Mute**.
+3. Palauta ilmoitukset myöhemmin napsauttamalla riviä hiiren kakkospainikkeella ja valitsemalla **Unmute**.
 
 Mykistys muuttaa paikallista asetustasi, ei ryhmän jäsenyyttä eikä muiden asetuksia. Se on eri asia kuin työpöytäilmoitusten poistaminen käytöstä koko sovelluksessa.
 
-Keskustelun otsikkopalkin kello avaa sen mainintojen luettelon; se ei ole mykistyskytkin. Käytä Mykistä- ja Poista mykistys -toimintoihin keskustelulistan valikkoa.
+Keskustelun otsikon kello avaa keskustelun **Mentions**-saapuneet-kansion. Mykistys ja sen poisto ovat keskusteluluettelon valikossa toimintoina Mute ja Unmute.
 
 ## Ymmärrä, milloin ilmoitus lähetetään
 
-Saapuva viesti voi lähettää ilmoituksen, kun katselet toista keskustelua tai sovellus on taustalla. White Noise estää ilmoituksen, kun sen ikkuna on aktiivinen ja katselet jo kyseistä keskustelua.
+Saapuvasta viestistä voi tulla ilmoitus, kun katsot toista keskustelua tai sovellus on taustalla. White Noise ei ilmoita, kun sen ikkuna on aktiivinen ja katsot jo kyseistä keskustelua.
 
-Mykistetyt keskustelut, omat viestisi ja estämiesi henkilöiden viestit eivät tuota työpöytäilmoituksia saapuvista viesteistä. Muokkaukset, reaktiot, poistot ja järjestelmärivit eivät ole uusien viestien ilmoituksia. Yhdistetyt tilit voivat vastaanottaa viestejä taustalla, vaikka ne eivät olisi tili, jota parhaillaan katselet.
+Mykistetyt keskustelut eivät ilmoita, eivätkä omat viestisi tai estämiesi henkilöiden viestit aiheuta ilmoituksia. Muokkaukset, reaktiot, poistot ja järjestelmärivit eivät aiheuta uuden viestin ilmoituksia. Yhdistetyt tilit voivat vastaanottaa viestejä taustalla, kun katsot toista tiliä.
 
-Työpöytäilmoitukset vaativat, että sovellus ja sen tiliyhteys ovat käynnissä. White Noisen lukitseminen sulkee sen viestinnän ajoympäristön, kunnes avaat lukituksen; kyse ei ole mobiililaitteiden tapaisesta push-ilmoituspalvelusta, joka toimisi sovelluksesta riippumatta.
+Työpöytäilmoitukset edellyttävät, että White Noise on käynnissä ja tilillä on yhteys. **Lock now** sulkee viestintätoiminnot, kunnes syötät holvin salasanan uudelleen. Push-palvelua, joka ilmoittaisi sovelluksen ollessa suljettuna, ei ole.
 
 ## Jos ilmoitukset tai äänet puuttuvat
 
-1. Napsauta **Lähetä testi**. Se tarkistaa ilmoitusten näkymisen työpöydällä sekä nykyiset esikatselu- ja äänivalinnat ilman uutta viestiä.
-2. Tarkista työpöytäsi ilmoitusasetukset, Älä häiritse -tila ja äänilähtö. Työpöytäympäristön käytännöt voivat piilottaa tai hiljentää ilmoituksen, vaikka White Noise pyytäisi sitä.
-3. Tarkista, ettei keskustelua ole mykistetty ja että Työpöytäilmoitukset on käytössä.
+1. Varmista, että **Desktop notifications** on käytössä, ja valitse sitten **Send test**. Linuxissa sovellus ilmoittaa, hyväksyikö ilmoituspalvelu testin. Windowsissa sovellus pyytää sinua tarkistamaan itse, näkyykö testi-ilmoitus.
+2. Tarkista järjestelmän ilmoitusasetukset, Älä häiritse- tai Keskittyminen-tila ja äänilähtö. Nämä voivat piilottaa tai hiljentää ilmoituksen, vaikka White Noise pyytäisi sen näyttämistä.
+3. Tarkista, ettei keskustelu ole mykistetty.
 4. Tarkista toimivuus oikealla viestillä poistumalla keskustelusta tai siirtämällä kohdistus toiseen ikkunaan. Aktiiviseen avoimeen keskusteluun saapuva viesti on tarkoituksella hiljainen.
-5. Jos viesti ei ole saapunut, tarkista myös yhteys ja allekirjoittajan tila.
+5. Jos viesti itsessään ei ole saapunut, tarkista ilmoitusasetusten lisäksi yhteyden ja allekirjoittajan tila.
 
-Jos ongelma jatkuu, käytä sivua [Linuxin diagnostiikka ja paikalliset lokit](/docs/settings/linux/diagnostics). Poista lokeista viestien sisältö ja tilitiedot, joita et halua paljastaa, ennen kuin jaat ne.
+Jos ongelma jatkuu, käytä [diagnostiikkaa ja paikallisia lokeja](/docs/settings/linux/diagnostics). Poista ennen lokien jakamista viestien sisältö ja tilitiedot, joita et halua paljastaa.
 
 ## Aiheeseen liittyvää
 
-- [Linuxin asetukset](/docs/settings/linux)
+- [Linuxin ja Windowsin asetukset](/docs/settings/linux)
 - [Ryhmät](/docs/using/groups/linux)
 - [Yksityisyyden hallinta](/docs/using/privacy/linux)

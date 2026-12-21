@@ -1,18 +1,18 @@
 # 訊息
 
-在 White Noise for Linux 中撰寫訊息、尋找本機歷史記錄並儲存對話記錄。
+在 Windows 和 Linux 上的 White Noise 中編寫、搜尋和匯出訊息。
 
-文字內容依據[已審閱的 Linux 原始碼](/docs/compatibility#linux)。螢幕截圖顯示 `v2026.10.6-build.1` 及離線的合成資料。實際控制項可能有所不同；尚未驗證跨用戶端訊息傳遞與完整復原。
+文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
 ## 撰寫並傳送
 
-開啟對話，在輸入框中輸入文字，然後按 Enter 傳送。Shift+Enter 會插入換行。支援 Markdown 格式，包括連結和 `$$` 數學區塊。使用 **Read more**（閱讀更多）可展開已摺疊的長訊息。
+在對話的訊息輸入欄中輸入內容，按 Enter 傳送，按 Shift+Enter 換行。支援 Markdown 格式，包括鏈接和 `$$` 數學公式塊。選擇 **Read more** 可展開已折疊的長訊息。
 
 若要開始新的對話，請參閱[傳送訊息](/docs/get-started/first-message/linux)。關於附件和錄音，請參閱[照片、檔案和語音訊息](/docs/using/media/linux)。
 
-傳輸失敗而進入佇列的訊息，可以在連線恢復後重新傳送。排隊中或傳送中的列並不代表已確認送達。如果某一列顯示 **failed · tap to retry**（失敗．點選以重試），請點選它來重試。待處理列上的刪除控制項（若有提供）可讓你捨棄該訊息。
+如果連線問題導致訊息進入佇列，該訊息會顯示 **Will retry automatically**。連線還原後，White Noise 會傳送訊息。訊息排隊或正在傳送的狀態並不表示已送達。如果訊息顯示 **Failed**，請選擇 **Retry**。如果待傳送的訊息提供 **Delete for me**，可用它捨棄該訊息。
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入框，內含虛構的草稿 The squirrels borrowed the meeting agenda，以及附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">真實輸入框中的虛構草稿。迴紋針用於新增附件；麥克風用於開始錄音。未傳送任何內容。點選圖片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入欄內有虛構的草稿「松鼠借走了會議議程」，還顯示了附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">較早版本中的一條虛構草稿。迴紋針用於新增附件，麥克風用於開始錄音。沒有傳送任何內容。選擇圖片可放大。</figcaption></figure>
 
 ## 回覆與回應
 
@@ -23,12 +23,12 @@
 - 從回應列中挑選表情符號，或開啟表情符號選擇器選擇其他回應。
 - 選擇 **Copy text**（複製文字）可將訊息內文放入剪貼簿。
 
-選單內容取決於訊息。自訂表情符號、附件和你自己的訊息可能提供不同的操作。
+選單會根據訊息而變化。你自己的訊息、包含附件或自訂表情符號的訊息可用的操作各不相同。
 
 ## 編輯訊息
 
 1. 在你傳送的訊息上按滑鼠右鍵，並選擇 **Edit message**（編輯訊息）。
-2. 在輸入框中修改文字。**Editing message**（正在編輯訊息）橫幅會確認你是在編輯，而不是撰寫新訊息。
+2. 在訊息輸入欄中修改文字。**Editing message** 提示欄會顯示你正在修改已有的訊息。
 3. 按 Enter 提交，或使用 **Cancel** 讓訊息維持不變。
 
 點選訊息的已編輯標記即可開啟 **Edit history**（編輯歷史）。它會顯示 **Original**（原始）、可用時的中間編輯，以及 **Current**（目前）文字。編輯並不是清除他人已閱讀或已儲存資訊的方法。
@@ -52,7 +52,7 @@
 1. 按 Ctrl+K 開啟 **Search all chats**（搜尋所有聊天）。
 2. 輸入訊息的字面文字。搜尋會比對輸入的文字，不會將它視為正規表示式。
 3. 你也可以依聊天、附件類型或傳送者篩選。你可以輸入傳送者名稱或十六進位公開金鑰，或使用 **Known senders**（已知傳送者）。
-4. 日期請在 **Start day (UTC)**（開始日，UTC）和 **End day (UTC, inclusive)**（結束日，UTC，含當日）中輸入 `YYYY-MM-DD`。這些日期使用 UTC，而不是你桌面的本機時區。
+4. 按 **Date format** 中設定的格式或 `YYYY-MM-DD` 填寫 **Start day** 和 **End day (inclusive)**。日期以電腦的時區為準。
 5. 點選結果即可在該訊息處開啟對話。使用 **More results**（更多結果）可查看另一頁符合項目。
 
 搜尋所有聊天包含已封存的聊天，但只會搜尋儲存在本機的歷史記錄。它無法找到尚未同步到這台裝置的訊息。開啟較舊的結果時會視需要載入歷史記錄；開啟已封存的結果不會取消封存。
@@ -64,11 +64,11 @@
 > White Noise 不會加密匯出的 HTML 和 Markdown 檔案。它們會暴露對話文字和識別碼，而且 HTML 可以內嵌圖片。任何能開啟該檔案的人都可以閱讀它。請謹慎選擇目的地和收件人。
 
 1. 開啟對話，並載入你需要的歷史記錄部分。
-2. 從對話名稱或標題列的 Settings 控制項開啟其 **Group settings**（群組設定）。
+2. 點一下對話名稱或標題欄的設定控制項，開啟 **Group settings**。如果是私聊，則開啟 **Chat details**。
 3. 在 **Export chat**（匯出聊天）下，選擇 **HTML** 或 **Markdown**。你也可以在聊天列表的列上按滑鼠右鍵，並選擇 **Export as HTML** 或 **Export as Markdown**。
 4. 等待準備完成，然後在儲存對話方塊中選擇目的地。
 
-匯出內容涵蓋已載入的聊天視窗，不一定是完整歷史記錄。HTML 會在背景準備內嵌圖片並顯示圖片進度。無法取得的圖片會記錄為圖片無法使用的備註。離開聊天或切換帳號會捨棄尚未完成的匯出。
+從已開啟的對話匯出時，檔案會包含該對話中已經加載的歷史記錄。從聊天清單匯出時，檔案會包含最近一頁訊息。兩種方式都不一定包含全部歷史記錄，且均會排除隱藏的訊息和已封鎖聯絡人發來的訊息。HTML 格式會在背景準備嵌入圖片，並顯示準備進度。無法取得的圖片會以不可用的說明替代。離開聊天或切換帳號會捨棄尚未完成的匯出。
 
 對話記錄用於閱讀，而不是用來還原帳號金鑰或群組加密狀態。關於獨立的復原控制項及其限制，請參閱[備份並復原你的帳號](/docs/using/recovery/linux)。
 

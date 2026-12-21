@@ -1,18 +1,19 @@
 # Groupes
 
-Créez un groupe, examinez les invitations et gérez les membres dans White Noise pour Linux.
+Créez et gérez des discussions de groupe dans White Noise sous Windows et Linux.
 
-Le texte suit la [source Linux examinée](/docs/compatibility#linux). Les captures d’écran montrent `v2026.10.6-build.1` avec des données synthétiques hors ligne. Les commandes peuvent différer ; la messagerie entre clients différents et la récupération complète n’ont pas été vérifiées.
+Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)) et s’appliquent à Windows et à Linux. Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
 ## Créer un groupe
 
 1. Dans Chats, ouvrez **New chat** (Nouvelle discussion), puis choisissez **New group** (Nouveau groupe).
 2. Saisissez un **Group name** (nom du groupe).
-3. Si vous le souhaitez, cliquez sur **Choose image** (Choisir une image) ou **Create from emoji** (Créer à partir d’un emoji) pour la photo du groupe. **Remove** (Supprimer) efface une photo que vous avez sélectionnée pendant la configuration.
-4. Sous **First member** (Premier membre), choisissez une personne dans vos contacts ou collez une adresse Nostr.
-5. Si **Look up** apparaît pour une adresse, terminez la recherche, puis cliquez sur **Create group**.
+3. Pour ajouter une photo de groupe, vous pouvez choisir **Choose image** ou **Create from emoji**. **Remove** retire une photo sélectionnée pendant la configuration.
+4. Sous **Members**, recherchez vos contacts ou collez une ou plusieurs clés publiques, puis choisissez **Add**. Pour une adresse Nostr, choisissez **Look up** et vérifiez l’identité de la personne trouvée.
+5. Vous pouvez ajouter une description dans **Description** et fixer un délai dans **Disappearing messages**.
+6. Choisissez **Create group**.
 
-Linux exige un premier membre ; vous ne pouvez pas utiliser ce parcours pour créer un groupe vide. Après la création, utilisez Members pour inviter d’autres personnes.
+**Create group** reste indisponible tant que le groupe n’a pas un nom et au moins un autre membre. Après la création, utilisez **Members** pour inviter d’autres personnes.
 
 ## Accepter une invitation
 
@@ -20,11 +21,11 @@ Ouvrez la conversation en attente et vérifiez qui vous a invité avant de cliqu
 
 ## Ouvrir les paramètres ou les membres du groupe
 
-Cliquez sur le nom ou l’avatar de la conversation, ou sur la commande **Settings** de l’en-tête, pour ouvrir **Group settings**. La commande distincte **Members** ouvre la liste des membres.
+Cliquez sur le nom de la conversation, sur son avatar ou sur la commande de réglages de l’en-tête pour ouvrir **Group settings**. Le bouton distinct **Members** ouvre la liste des membres. **Group relays**, dans Group settings, affiche les relais du groupe.
 
-Les membres peuvent voir le nom, la description, la photo et la minuterie des messages éphémères du groupe. Seuls les admins voient les commandes permettant de modifier les détails du groupe, d’inviter des personnes et de gérer les droits d’administration.
+Les membres peuvent voir le nom du groupe, sa description, sa photo et le délai des messages éphémères. Seuls les administrateurs voient les commandes pour modifier le groupe et gérer les membres et les droits d’administration.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Paramètres du groupe fictif d’expédition Acorn, avec sa photo, sa description et la commande Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Ouvrez Group settings pour modifier un groupe que vous administrez. La capture montre un groupe fictif d’un seul membre. L’acheminement des invitations n’a pas été testé. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Paramètres du groupe fictif Expédition des glands, avec la photo du groupe, sa description et la commande Rename." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Paramètres de groupe dans une version antérieure, pour un groupe fictif à un seul membre. La livraison des invitations n’a pas été testée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 ## Modifier les détails du groupe
 
@@ -58,7 +59,7 @@ Les membres peuvent utiliser **Nickname** (Surnom) sur la ligne d’une autre pe
 
 En tant qu’admin, ouvrez Group settings et choisissez **Off**, **1h**, **1d**, **1w** ou **4w** sous **Disappearing messages** (Messages éphémères). Lisez l’invite et cliquez sur **Change timer** pour l’appliquer. Les non-admins voient la minuterie actuelle sans commandes pour la modifier.
 
-## Mettre en sourdine, archiver ou quitter
+## Couper les notifications, archiver ou quitter
 
 Pour mettre une conversation en sourdine, faites un clic droit sur sa ligne dans la liste des discussions et choisissez **Mute** (Mettre en sourdine). **Unmute** (Réactiver le son) réactive les alertes. Cela est distinct des [paramètres de notification](/docs/using/notifications/linux) globaux.
 
@@ -66,11 +67,15 @@ Pour mettre une conversation en sourdine, faites un clic droit sur sa ligne dans
 
 > Après avoir quitté le groupe, vous ne recevrez plus de nouveaux messages. Il vous faut une nouvelle invitation pour rejoindre le groupe. Si une autre personne doit gérer le groupe, nommez-la admin avant de quitter le groupe ou de renoncer à votre rôle.
 
-Ouvrez Group settings, cliquez sur **Leave group** (Quitter le groupe) et confirmez avec **Leave**.
+Ouvrez Group settings, cliquez sur **Leave group**, lisez **Leave this group?**, puis confirmez avec **Leave**.
+
+> **Avant de supprimer un groupe :** s’il ne reste que vous, Group settings affiche **Delete group** à la place de **Leave group**. La suppression efface la conversation et ses messages de cet appareil de façon irréversible. Exportez d’abord ce que vous souhaitez conserver.
+
+Pour supprimer le groupe, choisissez **Delete group**, lisez **Delete this group?**, puis choisissez **Delete**.
 
 ## Enregistrer une transcription
 
-Group settings inclut **Export chat** (Exporter la discussion) avec les options **HTML** et **Markdown**. Elles produisent des fichiers lisibles à partir de la fenêtre de discussion chargée, et non une sauvegarde de compte restaurable. Lisez l’avertissement et les étapes d’export dans [Messages](/docs/using/messages/linux#export-a-conversation).
+Group settings propose **Export chat** avec les options **HTML** et **Markdown**. Ces options produisent des fichiers lisibles à partir de l’historique chargé. Elles ne permettent pas de restaurer un compte. Lisez l’avertissement et la procédure d’export dans [Messages](/docs/using/messages/linux#export-a-conversation).
 
 ## Voir aussi
 

@@ -1,18 +1,19 @@
 # Gruppi
 
-Crea un gruppo, controlla gli inviti e gestisci i membri in White Noise per Linux.
+Come creare e gestire le chat di gruppo in White Noise per Windows e Linux.
 
-Il testo segue la [fonte Linux esaminata](/docs/compatibility#linux). Le schermate mostrano `v2026.10.6-build.1` con dati sintetici offline. I controlli possono differire; la messaggistica tra client diversi e il recupero completo non sono stati verificati.
+Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatibilità](/docs/compatibility#linux-and-windows)) e valgono per Windows e Linux. Le schermate mostrano l'app per Linux alla versione `v2026.10.6-build.1` con dati fittizi e senza connessione. L'invio di messaggi tra client diversi e il recupero completo non sono stati verificati.
 
 ## Creare un gruppo
 
 1. In Chat, apri **Nuova chat**, poi scegli **Nuovo gruppo**.
 2. Inserisci un **Nome del gruppo**.
-3. Facoltativamente, fai clic su **Scegli immagine** o **Crea da emoji** per la foto del gruppo. **Rimuovi** elimina una foto che hai selezionato durante la configurazione.
-4. Sotto **First member** (Primo membro), cerca tra i tuoi contatti e seleziona qualcuno, oppure incolla un indirizzo Nostr.
-5. Se per un indirizzo compare **Cerca**, completa la ricerca, poi fai clic su **Create group** (Crea gruppo).
+3. Se vuoi, usa **Scegli immagine** o **Crea da emoji** per la foto del gruppo. **Rimuovi** toglie una foto scelta durante la configurazione.
+4. In **Membri**, cerca tra i contatti o incolla una o più chiavi pubbliche, poi scegli **Aggiungi**. Per un indirizzo Nostr, scegli **Cerca** e verifica che la persona trovata sia quella giusta.
+5. Se vuoi, aggiungi una **Descrizione** e imposta la durata dei **Messaggi effimeri**.
+6. Scegli **Crea gruppo**.
 
-Linux richiede un primo membro; con questa procedura non puoi creare un gruppo vuoto. Dopo la creazione, usa Membri per invitare altre persone.
+**Crea gruppo** si attiva quando il gruppo ha un nome e almeno un membro oltre a te. Una volta creato il gruppo, usa **Membri** per invitare altre persone.
 
 ## Accettare un invito
 
@@ -20,11 +21,11 @@ Apri la conversazione in sospeso e controlla chi ti ha invitato prima di fare cl
 
 ## Aprire le impostazioni o l'elenco dei membri del gruppo
 
-Fai clic sul nome o sull'avatar della conversazione, oppure sul pulsante **Impostazioni** nell'intestazione, per aprire **Impostazioni del gruppo**. Il pulsante **Membri** apre l'elenco dei membri.
+Fai clic sul nome o sull'immagine della conversazione, oppure sul comando delle impostazioni nell'intestazione, per aprire **Impostazioni del gruppo**. Il comando separato **Membri** apre l'elenco dei membri. Nelle impostazioni del gruppo, **Group relays** mostra i relay in uso.
 
-I membri possono vedere il nome, la descrizione, la foto e il timer dei messaggi effimeri del gruppo. Solo gli amministratori vedono i comandi per modificare il gruppo, invitare persone e gestire i permessi di amministrazione.
+I membri possono vedere il nome, la descrizione e la foto del gruppo, oltre alla durata dei messaggi effimeri. Solo gli amministratori vedono i comandi per modificare i dettagli del gruppo e gestire i membri e i permessi di amministrazione.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Impostazioni del gruppo per il gruppo fittizio della spedizione Acorn, con la sua foto, la descrizione e il controllo Rinomina." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Apri Impostazioni del gruppo per modificare un gruppo che amministri. L'acquisizione usa un gruppo fittizio con un solo membro; la consegna degli inviti non è stata testata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Impostazioni del gruppo fittizio Spedizione delle ghiande, con foto, descrizione e comando per rinominarlo." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Le impostazioni di un gruppo fittizio con un solo membro in una versione precedente. La consegna degli inviti non è stata verificata. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 ## Modificare i dettagli del gruppo
 
@@ -58,7 +59,7 @@ I membri possono usare **Soprannome** sulla riga di un'altra persona senza dirit
 
 Come admin, apri Impostazioni del gruppo e scegli **Off**, **1h**, **1d**, **1w** o **4w** sotto **Messaggi effimeri**. Controlla l'avviso e fai clic su **Change timer** (Cambia timer) per applicarlo. Chi non è admin vede il timer attuale senza controlli per cambiarlo.
 
-## Silenziare, archiviare o lasciare
+## Silenzia, archivia o abbandona il gruppo
 
 Per silenziare una conversazione, fai clic con il tasto destro sulla sua riga nell'elenco delle chat e scegli **Silenzia**. **Riattiva** riattiva gli avvisi. Questo è separato dalle [impostazioni di notifica](/docs/using/notifications/linux) globali.
 
@@ -66,11 +67,15 @@ Per silenziare una conversazione, fai clic con il tasto destro sulla sua riga ne
 
 > Dopo l'uscita dal gruppo non ricevi più i nuovi messaggi. Per rientrare serve un nuovo invito. Se un'altra persona deve gestire il gruppo, promuovila prima di lasciarlo o di rinunciare al ruolo.
 
-Apri Impostazioni del gruppo, fai clic su **Lascia il gruppo** e conferma con **Lascia**.
+Apri le impostazioni del gruppo, fai clic su **Lascia il gruppo**, leggi **Lasciare questo gruppo?** e conferma con **Lascia**.
+
+> **Prima di eliminare un gruppo:** se sei l'ultima persona rimasta nel gruppo, nelle impostazioni del gruppo compare **Elimina gruppo** al posto di **Lascia il gruppo**. L'eliminazione cancella la conversazione e i suoi messaggi da questo dispositivo e non può essere annullata. Esporta prima ciò che vuoi conservare.
+
+Per eliminare il gruppo, scegli **Elimina gruppo**, leggi **Eliminare questo gruppo?** e scegli **Elimina**.
 
 ## Salvare una trascrizione
 
-Impostazioni del gruppo include **Esporta chat** con le opzioni **HTML** e **Markdown**. I file contengono i messaggi caricati nella finestra della chat. Non consentono di ripristinare l'account. Leggi l'avviso e i passaggi dell'esportazione in [Messaggi](/docs/using/messages/linux#export-a-conversation).
+Nelle impostazioni del gruppo, **Esporta chat** propone **HTML** e **Markdown**. Entrambe le opzioni producono file leggibili a partire dalla cronologia caricata. Questi file non possono ripristinare l'account. Leggi l'avviso e le istruzioni per l'esportazione in [Messaggi](/docs/using/messages/linux#export-a-conversation).
 
 ## Correlati
 

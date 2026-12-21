@@ -1,36 +1,38 @@
-# Diagnósticos y registros locales de Linux
+# Registros locales y diagnósticos en Linux y Windows
 
-Linux tiene un interruptor para compartir diagnósticos y un registrador de auditoría independiente. Ambos están desactivados hasta que los actives. Activar uno no equivale a activar el otro.
+<a id="linux-diagnostics-and-local-logs"></a>
 
-El texto sigue el [código fuente de Linux revisado](/docs/compatibility#linux). Las capturas de pantalla muestran `v2026.10.6-build.1` con datos sintéticos sin conexión. Los controles pueden ser distintos; no se han verificado la mensajería entre clientes ni la recuperación completa. Los controles de Linux y la información de conservación de datos difieren de las guías de Android e iOS.
+White Noise para Linux y Windows tiene un control para compartir diagnósticos y otro independiente para registrar auditorías. Los dos están desactivados de forma predeterminada y se activan por separado.
+
+El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa. Estos controles y la información sobre la conservación de datos difieren de los de las guías de Android e iOS.
 
 ## Compartir uso y diagnósticos
 
-Abre **Settings > Advanced > Privacy** (Configuración > Avanzado > Privacidad) y busca **Share usage and diagnostics** (Compartir uso y diagnósticos).
+Abre **Settings > Privacy & storage** y busca **Share usage and diagnostics** en **Usage reporting**.
 
-Cuando está activado, comparte tiempos de rendimiento agregados y diagnósticos de relays. La información que se muestra enumera:
+Cuando está activado, comparte tiempos de rendimiento agregados y diagnósticos de relés. La información que se muestra enumera:
 
 - Un identificador de instalación aleatorio que se usa hasta que desactives el uso compartido.
 - Detalles de la app y del dispositivo, incluidas la versión de la app y la información del sistema operativo.
-- Etiquetas de relays.
+- Etiquetas de relés.
 
-El recolector también recibe tu dirección IP. El contenido de los mensajes y los identificadores de cuenta o de grupo quedan excluidos de este flujo de diagnósticos. La exportación de eventos de uso no está configurada en el código fuente revisado; el nombre del interruptor no debe interpretarse como una promesa de que se recopile todo tipo de analítica de producto.
+El colector también recibe tu dirección IP. Estos diagnósticos excluyen el contenido de los mensajes y los identificadores de cuentas o grupos. Esta versión no tiene configurada la exportación de eventos de uso. El nombre del control no significa que se recopile todo tipo de datos de uso.
 
-El recolector de métricas predeterminado es `https://otlp.ipf.dev/v1/metrics`. Una configuración `observability.toml` personalizada puede cambiar el destino. El código fuente de Linux revisado no verifica su política de conservación, así que los periodos de conservación de las guías móviles no garantizan nada sobre la conservación en Linux.
+El colector de métricas predeterminado es `https://otlp.ipf.dev/v1/metrics`. Puedes cambiar el destino en el archivo de configuración `observability.toml`. Según la aplicación, la política de conservación de los datos de escritorio no se ha verificado. Los plazos de las guías para móviles no se aplican aquí.
 
 Desactiva el interruptor para detener los futuros envíos de diagnósticos. Los datos ya enviados no se pueden recuperar. Si falla el cambio del ajuste, la app muestra **Couldn't change diagnostics sharing. Please try again.** Un cambio fallido no confirma que el uso compartido esté activado.
 
 ## Registrar e inspeccionar los registros de auditoría
 
-Abre **Settings > Advanced > Audit logs**. Activa **Audit logs** solo si necesitas registrar la actividad de diagnóstico de los grupos. La página describe los identificadores como cifrados con hash; el hash por sí solo no hace que un registro sea seguro para publicarlo.
+Abre **Settings > Advanced** y busca **Audit logs**. Actívalo solo si necesitas registrar actividad de diagnóstico de los grupos. La página indica que los identificadores se someten a una función hash. Revisa los registros antes de publicarlos, aunque los identificadores aparezcan como hashes.
 
 Elige **Refresh** para recargar **Audit log files**. Cada fila muestra un nombre de archivo, un tamaño y, cuando está disponible, la hora de modificación. Una lista vacía dice **No audit log files.**
 
 La página ofrece un interruptor de registro y la eliminación de archivos, no los controles **Export Latest Audit Log** ni **Share group diagnostic logs** de los móviles. Desactivar el uso compartido de métricas no desactiva este registrador.
 
-El cliente también configura un servicio de seguimiento de auditoría en `https://goggles.ipf.dev/api/v1/audit-logs/`, salvo que se configure otro. La interfaz revisada no confirma el comportamiento de envío ni la política de conservación de ese servicio. No des por hecho que la presencia de una lista de registros locales significa que los registros nunca se pueden transmitir, ni apliques a los registros de auditoría las exclusiones de identificadores del flujo de métricas.
+El cliente también tiene configurado un colector de registros de auditoría en `https://otlp.whitenoise.chat/v1/logs`, salvo que cambies el destino. Las pantallas de la aplicación no indican cuándo sube archivos el servicio ni cuánto tiempo los guarda. La lista de registros locales no garantiza que los archivos se queden en el equipo. Las exclusiones de identificadores descritas para las métricas no se aplican a los registros de auditoría.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Pestaña Audit logs con el registro desactivado, Refresh y una lista vacía de archivos de registro." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">El registro de auditoría es independiente del uso compartido de diagnósticos. Esta cuenta aislada no tiene archivos de auditoría registrados. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Configuración de Audit logs en una versión anterior, con la grabación desactivada, Refresh y una lista de archivos vacía." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">El registro de auditoría se activa por separado de los diagnósticos compartidos. Esta cuenta aislada no tiene archivos de auditoría. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 ## Eliminar un registro
 
@@ -44,8 +46,8 @@ Desactiva también **Audit logs** si quieres que el registro se detenga. Despué
 
 ## Reunir un informe de problema útil
 
-Empieza por la versión de la app en **Settings > About**, tu formato de paquete (AppImage, Flatpak o tarball), la distribución de Linux y una breve descripción de lo que hiciste. Incluye el texto del error y si la cuenta usa una clave local o un firmante remoto. Para los problemas de conexión, anota el número de relays conectados en **Network & relays**.
+Empieza por la versión de la aplicación en **Settings > Help & about**, el paquete que usas (instalador o ZIP portátil de Windows, AppImage, Flatpak o archivo tar), tu versión de Windows o distribución de Linux y una breve descripción de lo que hiciste. Incluye el texto del error e indica si tu cuenta usa una clave local o un firmante remoto. Si tienes problemas de conexión, anota cuántos relés están conectados en **Settings > Connection > Relay status**.
 
-**Advanced > Developer > Developer mode** añade **Debug** y herramientas de inspección de paquetes de claves. Las pantallas técnicas pueden exponer información de cuentas y de grupos. Revisa las capturas de pantalla y los registros antes de enviarlos; nunca incluyas un nsec, la contraseña de la bóveda, el secreto de emparejamiento del firmante ni la contraseña de una copia de seguridad.
+**Settings > Advanced > Developer mode** añade **Debug** y **KP inspector**. Estas pantallas técnicas pueden exponer información sobre cuentas y grupos. Revisa las capturas y los registros antes de enviarlos y excluye cualquier nsec, contraseña de la bóveda, secreto de vinculación del firmante o contraseña de copia de seguridad.
 
-En estas guías no hay un procedimiento verificado de exportación de registros de Linux de extremo a extremo. Pregunta al soporte qué archivo necesita y cómo enviarlo antes de copiar archivos de las carpetas de la app. Consulta [Informar de un problema](/docs/troubleshooting/report-problem) y la [política de privacidad](/privacy).
+Estas guías no incluyen un procedimiento verificado para exportar registros. Antes de copiar archivos de las carpetas de la aplicación, pregunta a soporte qué archivo necesita y cómo enviarlo. Consulta [Informar de un problema](/docs/troubleshooting/report-problem) y la [política de privacidad](/privacy).

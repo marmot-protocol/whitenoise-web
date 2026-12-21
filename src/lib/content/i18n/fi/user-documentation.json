@@ -185,50 +185,50 @@
     },
     "using/profiles/linux": {
         "title": "Profiilisi",
-        "description": "Muokkaa ja jaa julkista profiiliasi, vaihda Linux-tilejä tai lisää niitä ja erota uloskirjautuminen tilin poistamisesta."
+        "description": "Muokkaa ja jaa julkinen profiilisi, vaihda tai lisää tilejä Windowsissa tai Linuxissa ja selvitä, miten uloskirjautuminen ja tilin tyhjentäminen eroavat toisistaan."
     },
     "using/contacts/linux": {
         "title": "Yhteystiedot",
-        "description": "Selaa ja jaa yhteystietoja, tallenna paikallisia lempinimiä, tuo tai vie CSV- ja JSON-tiedostoja sekä poista tai estä ihmisiä Linuxilla."
+        "description": "Selaa ja jaa kontakteja, säilytä yksityisiä lempinimiä, muistiinpanoja ja kuvia, tuo tai vie CSV- ja JSON-tiedostoja sekä poista tai estä henkilöitä Windowsissa tai Linuxissa."
     },
     "using/groups/linux": {
         "title": "Ryhmät",
-        "description": "Luo ryhmiä ja liity niihin Linuxissa, muokkaa ryhmän tietoja, kutsu jäseniä, hallitse ylläpitäjiä, aseta katoavat viestit ja poistu turvallisesti."
+        "description": "Luo ryhmiä ja liity niihin Windowsissa tai Linuxissa, muokkaa ryhmän tietoja, kutsu jäseniä, hallitse ylläpitäjiä, määritä katoavat viestit ja poistu ryhmästä tai poista se turvallisesti."
     },
     "using/messages/linux": {
         "title": "Viestit",
-        "description": "Lähetä, vastaa, muokkaa, välitä, hae paikallisesta historiasta, vie luettavia keskusteluhistorioita ja poista viestejä Linuxissa."
+        "description": "Lähetä, muokkaa, välitä ja poista viestejä Windowsissa tai Linuxissa, vastaa niihin, hae paikallisesta historiasta ja vie keskusteluteksti luettavaan tiedostoon."
     },
     "using/media/linux": {
         "title": "Kuvat, tiedostot ja ääniviestit",
-        "description": "Lähetä tiedostoja ja ääninauhoituksia, esikatsele ja tallenna liitteitä, litteroi ääntä paikallisesti ja hallitse linkkien esikatseluja Linuxissa."
+        "description": "Lähetä tiedostoja, äänitallenteita ja sijainteja, esikatsele ja tallenna liitteitä, litteroi ääntä paikallisesti ja hallitse linkkien esikatselua Windowsissa tai Linuxissa."
     },
     "using/notifications/linux": {
         "title": "Ilmoitukset",
-        "description": "Aseta Linuxin työpöytäilmoitukset, esikatselun yksityisyys ja äänet, mykistä keskusteluja ja selvitä puuttuvia ilmoituksia."
+        "description": "Määritä työpöytäilmoitukset, esikatselujen tietosuoja ja äänet Windowsissa tai Linuxissa, mykistä keskusteluja ja selvitä puuttuvien ilmoitusten syy."
     },
     "settings/linux": {
-        "title": "Linuxin asetukset",
-        "description": "Löydä Linuxin käynnistys-, ulkoasu-, ilmoitus-, verkko-, identiteetti-, tallennustila- ja yksityisyysasetukset sekä kunkin varmuuskopioinnin hallintalaitteen rajoitukset."
+        "title": "Linuxin ja Windowsin asetukset",
+        "description": "Löydä White Noisen työpöytäsovelluksen asetukset Windowsissa ja Linuxissa tilistä ja laitteista yhteyteen ja käynnistykseen."
     },
     "settings/linux/diagnostics": {
-        "title": "Linuxin diagnostiikka ja paikalliset lokit",
-        "description": "Ymmärrä Linuxin diagnostiikan jakaminen, erillinen audit-lokien tallennin, tiedostojen poisto ja saatavilla olevien säilytystietojen rajat."
+        "title": "Linuxin ja Windowsin diagnostiikka ja paikalliset lokit",
+        "description": "Lue työpöytäsovelluksen diagnostiikan jakamisesta Windowsissa ja Linuxissa, erillisestä tarkastuslokien tallennuksesta, tiedostojen poistamisesta ja saatavilla olevien säilytystietojen rajoista."
     },
     "get-started/install/linux": {
         "title": "Asenna White Noise ja ota se käyttöön",
-        "description": "Valitse Linuxille AppImage, Flatpak tai siirrettävä tarball, luo laitteen holvi ja lisää paikallisen avaimen tai etäallekirjoittajan tili."
+        "description": "Asenna White Noise Windowsiin tai Linuxiin, pidä se ajan tasalla, luo laiteholvi ja lisää uusi tai olemassa oleva tili."
     },
     "get-started/first-message/linux": {
         "title": "Lähetä viesti",
-        "description": "Tarkista releiden ja kutsuavainten valmius, aloita Linux-keskustelu yhteystiedoista tai luo ryhmä, lähetä viesti ja vastaa kutsuihin."
+        "description": "Tarkista releet ja kutsuavaimen valmius, aloita keskustelu tai luo ryhmä Windowsissa tai Linuxissa, lähetä viesti ja vastaa kutsuihin."
     },
     "using/recovery/linux": {
         "title": "Tilin varmuuskopiointi ja palautus",
-        "description": "Varmuuskopioi paikalliset identiteetit tai etäallekirjoittajat erillään Linuxin asetuksista ja ymmärrä, mitä salasanan menetys, uloskirjautuminen ja poistaminen voivat hävittää."
+        "description": "Varmuuskopioi paikalliset identiteetit tai etäallekirjoittajat Windowsissa tai Linuxissa, linkitä toinen laite ja selvitä, mitä asennuksen poisto, salasanan unohtaminen, uloskirjautuminen ja tilin tyhjentäminen voivat poistaa."
     },
     "using/privacy/linux": {
         "title": "Yksityisyyden hallinta",
-        "description": "Käytä Linuxin holvin lukitusta, linkki- ja karttavalintoja, ilmoitusten esikatseluja, yhteystietojen estoa ja välityspalvelinasetuksia olettamatta koko kansion salausta."
+        "description": "Käytä holvin lukitusta, linkki- ja sijaintiasetuksia, ilmoitusten esikatselua, kontaktien estoa ja välityspalvelinta Windowsissa tai Linuxissa. Kaikkia kansion tietoja ei salata."
     }
 }

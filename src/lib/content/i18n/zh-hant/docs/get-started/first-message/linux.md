@@ -2,49 +2,51 @@
 
 雙方都需要 White Noise 或其他相容的 Marmot 用戶端，且帳號已連線並已發布邀請金鑰。以 `npub` 開頭的 Nostr 公鑰用來識別一個人；僅有 Nostr 個人檔案，並不表示對方已準備好接收加密聊天邀請。
 
-文字內容依據[已審閱的 Linux 原始碼](/docs/compatibility#linux)。截圖顯示的是 `v2026.10.6-build.1` 搭配模擬的離線資料。控制項可能有所不同；跨用戶端傳訊和完整還原尚未經過驗證。
+文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
 ## 檢查你的設定
 
-如果 Chats（聊天）顯示 **Get started**（開始使用），請先檢查 **Connect to relays**（連線至中繼）和 **Publish your key package**（發布你的金鑰套件）。使用 **Check now**（立即檢查）重新整理等待中的檢查，必要時再使用 **Publish**（發布）。完成的金鑰套件列會顯示 **Key package published**（金鑰套件已發布）。
+開始第一次聊天前，Chats 會顯示簡短的核對清單。先檢查 **Connect to relays** 和 **Publish your key package**。用 **Check now** 重試連線到中繼站，用 **Check for a key package** 查找已有的金鑰套件。如果還沒有發布，請點一下 **Publish**。完成後，該行會顯示 **Key package published**。
 
 如果你的帳號使用遠端簽署工具，請保持它開啟，並在那裡核准請求。即使中繼已連線，簽署工具中斷連線仍可能延誤操作。
 
+<a id="start-with-a-nostr-address-instead"></a>
+
 ## 開始一對一聊天
 
-1. 從 Chats 或 **Get started** 檢查清單中選擇 **New chat**（新聊天）。
-2. 使用 **Search contacts...**（搜尋聯絡人）尋找已儲存的聯絡人。
-3. 選取該聯絡人。White Noise 會建立並開啟對話。
+1. 在 Chats 或核對清單中選擇 **New chat**。
+2. 在 **Search by name or Nostr address, or paste a public key...** 中，輸入聯絡人的姓名或 `name@example.com` 這類 Nostr 位址，也可貼上對方的 `npub`。
+3. 選擇此人。貼上公開金鑰或找到位址後，會顯示 **Start chat**。如果你們已有聊天，則會顯示 **Open chat**。White Noise 會建立並開啟對話。
 
-你也可以開啟某人的聯絡人頁面並選擇 **Start chat**（開始聊天）。如果對方不在你的聯絡人清單中，請參閱[聯絡人](/docs/using/contacts/linux)。
+如果搜尋顯示 **This key has a typo.**，請逐一對照原公開金鑰的字元。也可以開啟對方的聯絡人頁面，選擇 **Start chat**。有關儲存聯絡人的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
 
-## 改用 Nostr 位址開始
+在使用公開金鑰開始聊天前，請通過可信渠道覈實公開金鑰。任何人都可以用你熟悉的姓名和照片發布個人檔案。
 
-新聊天的聯絡人搜尋只是聯絡人挑選器，不是行動版的位址輸入畫面。若要與尚未儲存為聯絡人的人建立群組：
+## 建立群組
 
 1. 在 **New chat** 中，選擇 **New group**（新增群組）。
-2. 輸入 **Group name**（群組名稱）。相片為選填。
-3. 在 **First member**（第一位成員）中貼上對方的 npub，或搜尋並選取一位聯絡人。
-4. 選擇 **Create group**（建立群組）。如果你輸入的位址需要解析，該動作可能會先顯示 **Look up**（查詢）；建立群組前，請先檢視解析出的對象。
+2. 輸入 **Group name**。照片、**Description** 和 **Disappearing messages** 都是可選項。
+3. 在 **Members** 中搜尋聯絡人，或貼上一個或多個公開金鑰，再選擇 **Add**。如果輸入的是 Nostr 位址，請選擇 **Look up**，並核對找到的人。
+4. 選擇 **Create group**。
 
-群組除了你之外，至少還需要一位成員。這個步驟會建立群組，並不提供一對一聊天專用的查詢功能。管理方式請參閱[群組](/docs/using/groups/linux)。
+群組里至少還要有一位其他成員。有關管理方式，請參閱[群組](/docs/using/groups/linux)。
 
-如果因為對方沒有邀請金鑰而建立失敗，請對方開啟相容的用戶端、連線到中繼，並發布金鑰套件。再次嘗試之前，請透過你信任的管道確認對方的公鑰。
+如果建立失敗是因為對方沒有邀請金鑰，請讓對方開啟相容的用戶端，連線到中繼站並發布金鑰套件。
 
 ## 傳送你的第一則訊息
 
-1. 開啟對話。空白的聊天會顯示 **No messages yet**（尚無訊息），並邀請你傳送第一則訊息。
+1. 開啟對話。空白聊天會顯示 **No messages yet**。
 2. 在 **Send a message...**（傳送訊息）中輸入內容。
 3. 按 **Enter** 傳送。按 **Shift+Enter** 換行。
 
-預期結果：你的文字會出現在對話中。本機的傳送結果並不能證明對方已收到或讀過訊息。離線撰寫的訊息會進入裝置的傳送佇列，等待重新連線；請不要為了解決連線問題而刪除保管庫或移除帳號。
+預期結果：你的文字出現在對話中。本機顯示傳送成功，並不能證明對方已收到或讀過訊息。離線時編寫的訊息會留在此裝置的傳送佇列中，等待重新連線。刪除保管庫或移除帳號無法解決連線問題，只會捨棄仍在等待傳送的訊息。
 
-如果你看到 **You can't send messages to someone you blocked**（你無法傳送訊息給已封鎖的人），請確認對方的身分，只有在想恢復直接傳訊時才選擇 **Unblock**（解除封鎖）。其他失敗的情況，請保留錯誤詳細資料，並參閱[傳送問題](/docs/troubleshooting/delivery)和 [Linux 診斷](/docs/settings/linux/diagnostics)。
+如果看到 **You can't send messages to someone you blocked.**，請覈實此人的身分。只有在你想還原私聊時才選擇 **Unblock**。遇到其他故障，請保留錯誤詳細資訊，參閱[訊息送達問題](/docs/troubleshooting/delivery)和[診斷](/docs/settings/linux/diagnostics)。
 
-<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入框中有虛構草稿 The squirrels borrowed the meeting agenda，並附有附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">真實輸入框中的虛構草稿。迴紋針可新增附件；麥克風可開始錄音。未傳送任何內容。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/linux/composer.svg"><img src="/docs/linux/composer.svg" alt="訊息輸入欄內有虛構的草稿「松鼠借走了會議議程」，還顯示了附件和麥克風控制項。" loading="lazy" width="692" height="107" /></a><figcaption class="type-small">較早版本中的一條虛構草稿。迴紋針用於新增附件，麥克風用於開始錄音。沒有傳送任何內容。選擇圖片可放大。</figcaption></figure>
 
 ## 回應邀請
 
-待處理的對話會顯示 **You were invited to this group.**（你已受邀加入此群組。）選擇 **Accept**（接受）即可加入，或選擇 **Decline**（拒絕）予以回絕。接受前請先閱讀邀請內容；不要用移除帳號的方式來拒絕邀請。
+待處理的對話會顯示 **You were invited to this chat.** 或 **You were invited to this group.**。選擇 **Accept** 加入，或選擇 **Decline** 拒絕。拒絕後，聊天會從清單中移除，日後要加入需要重新獲得邀請。接受前請查看邀請內容。請使用拒絕操作，移除帳號無法代替這一步。
 
-若要分享你自己的位址，請開啟 **Settings > Keys & identity > Identity**（設定 > 金鑰與身分 > 身分），然後使用 **Public key (npub)**（公鑰 (npub)）旁的 **Copy**（複製）。請分享 npub，絕對不要分享你的 `nsec` 私鑰或備份密碼。
+要分享自己的位址，請開啟 **Settings > Account & devices**，選擇 **Public key (npub)** 旁的 **Copy**。只分享 npub，切勿分享私鑰 `nsec` 或備份密碼。

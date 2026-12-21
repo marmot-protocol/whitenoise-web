@@ -1,18 +1,19 @@
 # Gruplar
 
-Linux için White Noise'ta bir grup oluşturun, davetleri inceleyin ve üyeleri yönetin.
+Windows ve Linux'ta White Noise ile grup sohbeti oluşturun ve yönetin.
 
-Metin, [gözden geçirilmiş Linux kaynağını](/docs/compatibility#linux) izler. Ekran görüntüleri, yapay çevrimdışı verilerle `v2026.10.6-build.1` sürümünü gösterir. Denetimler farklılık gösterebilir; istemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
+Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/docs/compatibility#linux-and-windows)) ve Windows ile Linux için geçerlidir. Ekran görüntüleri, yapay çevrimdışı verilerle Linux uygulamasının `v2026.10.6-build.1` sürümünü gösterir. İstemciler arası mesajlaşma ve tam kurtarma doğrulanmamıştır.
 
 ## Grup oluşturma
 
 1. Chats (Sohbetler) bölümünde **New chat** (Yeni sohbet) öğesini açın, ardından **New group** (Yeni grup) öğesini seçin.
 2. Bir **Group name** (Grup adı) girin.
-3. İsteğe bağlı olarak grup fotoğrafı için **Choose image** (Görsel seç) veya **Create from emoji** (Emojiden oluştur) öğesine tıklayın. **Remove** (Kaldır), kurulum sırasında seçtiğiniz fotoğrafı temizler.
-4. **First member** (İlk üye) altında kişilerinizi arayıp birini seçin veya bir Nostr adresi yapıştırın.
-5. Bir adres için **Look up** (Ara) görünürse aramayı tamamlayın, ardından **Create group** (Grup oluştur) öğesine tıklayın.
+3. Grup fotoğrafı için isterseniz **Choose image** veya **Create from emoji** seçeneğini kullanın. Kurulum sırasında seçtiğiniz fotoğrafı **Remove** ile kaldırabilirsiniz.
+4. **Members** (Üyeler) bölümünde kişilerinizi arayın veya bir ya da daha fazla açık anahtar yapıştırıp **Add** düğmesini seçin. Nostr adresi kullanıyorsanız **Look up** seçeneğini kullanıp bulunan kişiyi doğrulayın.
+5. İsterseniz **Description** alanına açıklama ekleyin ve **Disappearing messages** bölümünde kaybolan mesajlar için süre seçin.
+6. **Create group** (Grubu oluştur) düğmesini seçin.
 
-Linux bir ilk üye gerektirir; bu akışla boş bir grup oluşturamazsınız. Oluşturduktan sonra daha fazla kişiyi davet etmek için Members (Üyeler) öğesini kullanın.
+Grubun adı ve sizden başka en az bir üyesi olana kadar **Create group** düğmesi kullanılamaz. Grup oluşturulduktan sonra başkalarını davet etmek için **Members** bölümünü kullanın.
 
 ## Bir daveti kabul etme
 
@@ -20,11 +21,11 @@ Bekleyen sohbeti açın ve **Accept** (Kabul et) öğesine tıklamadan önce siz
 
 ## Grup ayarlarını veya üyeleri açma
 
-**Group settings** (Grup ayarları) öğesini açmak için sohbet adına veya avatarına ya da üst başlıktaki **Settings** (Ayarlar) denetimine tıklayın. Ayrı **Members** (Üyeler) denetimi üye listesini açar.
+**Group settings** (Grup ayarları) ekranını açmak için görüşmenin adına, profil resmine veya başlıktaki ayarlar düğmesine tıklayın. Ayrı **Members** düğmesi üye listesini açar. Grup ayarlarındaki **Group relays** bölümünde grubun kullandığı röleleri görebilirsiniz.
 
-Üyeler grubun adını, açıklamasını, fotoğrafını ve kaybolan mesaj zamanlayıcısını görebilir. Grup ayrıntılarını değiştirme, kişileri davet etme ve yönetici haklarını yönetme denetimlerini yalnızca yöneticiler görür.
+Üyeler grubun adını, açıklamasını, fotoğrafını ve kaybolan mesajların süresini görebilir. Grup bilgilerini, üyeleri ve yönetici yetkilerini değiştiren denetimler yalnızca yöneticilere görünür.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Kurgusal Acorn keşif grubunun fotoğrafını, açıklamasını ve Rename denetimini gösteren grup ayarları." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Yönettiğiniz bir grubu düzenlemek için Group settings öğesini açın. Ekran görüntüsü kurgusal, tek üyeli bir grup kullanır; davet iletimi test edilmedi. Büyütmek için görsele tıklayın.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Kurgusal Acorn expedition grubunun fotoğrafını, açıklamasını ve Rename düğmesini gösteren grup ayarları." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Önceki bir sürümde tek üyeli kurgusal bir grubun ayarları. Davetlerin ulaşıp ulaşmadığı test edilmedi. Büyütmek için görseli seçin.</figcaption></figure>
 
 ## Grup ayrıntılarını düzenleme
 
@@ -58,7 +59,7 @@ Kendi yönetici satırınızda **Step down** (Çekil), sizi grupta tutarken yön
 
 Yönetici olarak Group settings (Grup ayarları) öğesini açın ve **Disappearing messages** (Kaybolan mesajlar) altında **Off** (Kapalı), **1h**, **1d**, **1w** veya **4w** öğesini seçin. Uygulamak için istemi inceleyin ve **Change timer** (Zamanlayıcıyı değiştir) öğesine tıklayın. Yönetici olmayanlar mevcut zamanlayıcıyı, değiştirme denetimleri olmadan görür.
 
-## Sessize alma, arşivleme veya ayrılma
+## Grubu sessize alın, arşivleyin veya gruptan ayrılın
 
 Bir sohbeti sessize almak için sohbet listesindeki satırına sağ tıklayın ve **Mute** (Sessize al) öğesini seçin. **Unmute** (Sesi aç) uyarıları yeniden açar. Bu, genel [bildirim ayarlarından](/docs/using/notifications/linux) ayrıdır.
 
@@ -66,11 +67,15 @@ Aynı menüdeki **Archive** (Arşivle), sohbetten ayrılmadan sohbeti ana sohbet
 
 > Ayrılmak, sizin için yeni mesajları durdurur. Yeniden katılmak için yeni bir davete ihtiyacınız olur. Grubu başka birinin yönetmesi gerekiyorsa ayrılmadan veya yöneticilikten çekilmeden önce onu yönetici yapın.
 
-Group settings (Grup ayarları) öğesini açın, **Leave group** (Gruptan ayrıl) öğesine tıklayın ve **Leave** (Ayrıl) ile onaylayın.
+Grup ayarlarını açın, **Leave group** seçeneğine tıklayın, **Leave this group?** mesajını okuyun ve **Leave** ile onaylayın.
+
+> **Grubu silmeden önce:** Son üye sizseniz grup ayarlarında **Leave group** yerine **Delete group** görünür. Silme işlemi görüşmeyi ve mesajlarını bu cihazdan kaldırır ve geri alınamaz. Saklamak istediğiniz içeriği önce dışa aktarın.
+
+Grubu silmek için **Delete group** seçeneğini seçin, **Delete this group?** mesajını okuyun ve **Delete** ile onaylayın.
 
 ## Bir dökümü kaydetme
 
-Group settings, **HTML** ve **Markdown** seçenekleriyle **Export chat** (Sohbeti dışa aktar) öğesini içerir. Bunlar, yüklenmiş sohbet penceresinden okunabilir dosyalar üretir; geri yüklenebilir bir hesap yedeği değildir. Dışa aktarma uyarısını ve adımlarını [Mesajlar](/docs/using/messages/linux#export-a-conversation) sayfasında okuyun.
+Grup ayarlarındaki **Export chat** seçeneği **HTML** ve **Markdown** biçimlerini sunar. Bu işlem yüklenmiş geçmişten okunabilir dosyalar oluşturur. Dosyalar hesabınızı geri yüklemek için kullanılamaz. Dışa aktarma uyarısı ve adımları için [Mesajlar](/docs/using/messages/linux#export-a-conversation) bölümüne bakın.
 
 ## İlgili
 

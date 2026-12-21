@@ -1,26 +1,30 @@
 # 你的个人资料
 
-编辑你公开的 Nostr 个人资料，并选择你在 White Noise for Linux 中使用哪个账号。
+在 Windows 和 Linux 上的 White Noise 中编辑公开的 Nostr 个人资料，并选择要使用的账号。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1`，使用合成的离线数据。控件可能有所不同；跨客户端消息传递和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
-> 你的个人资料详情和头像是公开的。头像会公开上传到 Blossom，而不是作为加密聊天附件发送。请只发布你愿意让别人看到的信息。
+> 你的个人资料详情和照片都是公开的。个人资料照片会上传到公开的 Blossom 图片服务器，与聊天中的加密附件分开。请只发布你愿意让别人看到的信息。
 
 ## 编辑你的详细信息
 
 1. 在导航栏中打开 **Your profile**（你的个人资料）。
 2. 在账号列表中查看标有 **ACTIVE** 的账号。
 3. 点击 **Edit profile**（编辑个人资料）。
-4. 填写 **DISPLAY NAME**（显示名称），也可以选填 **ABOUT**（简介）、**NIP-05**（`name@example.com`）和 **LIGHTNING**（`you@wallet.com`）。发布时必须有显示名称。
-5. 点击 **Publish changes**（发布更改）或按 Enter。
+4. 填写 **DISPLAY NAME**。也可以填写 **ABOUT**、**VERIFIED ADDRESS**（例如 `name@example.com` 这样的 NIP-05 Nostr 地址）和 **LIGHTNING**（`you@wallet.com`）。发布时必须填写显示名称。
+5. 查看按钮上方的提示，再选择 **Publish text changes**。
 
-使用 Tab 键在各字段之间移动。**Cancel**（取消）或 Escape 会退出文本编辑，且不发布草稿。
+> **发布前请注意：** 发布后，你的显示名称、个人简介、已验证的地址和闪电网络地址会在 Nostr 中继器上公开。
 
-<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="虚构的 Tame Badger 个人资料，包含“Edit profile”和公钥二维码。" loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">在一个虚构的离线账号上编辑个人资料并分享公钥。这并不演示个人资料的发布。点选图片可放大。</figcaption></figure>
+可以按 Tab 在字段间移动。选择 **Cancel text edit** 会丢弃文字草稿，不会发布。
+
+<figure><a href="/docs/linux/profile.svg"><img src="/docs/linux/profile.svg" alt="较早版本的虚构个人资料 Tame Badger，显示 Edit profile 和公钥二维码。" loading="lazy" width="1050" height="758" /></a><figcaption class="type-small">较早版本的虚构离线账号，展示如何编辑个人资料和分享公钥。图中没有演示资料发布。选择图片可放大。</figcaption></figure>
 
 ## 更换头像
 
-编辑个人资料时，点击 **Change picture**（更换头像）或个人资料头像，然后从你的电脑中选择一张图片。应用会把头像与文本表单分开上传和发布；取消文本编辑并不会撤销该上传。请等待 **Uploading picture** 完成。
+> **更改照片前：** 一旦选中新的照片，应用会立即上传并发布，无需提交文字表单。**Cancel text edit** 无法撤销上传。
+
+编辑个人资料时，点按 **Change picture** 或个人资料头像，然后从电脑中选择图片。等待 **Uploading and publishing your picture…** 完成。
 
 如果文件无法读取或解码，请选择另一张图片。已发布头像的副本即使在你更换之后，也可能仍留在其他服务器上。
 
@@ -28,7 +32,7 @@
 
 在个人资料的 **IDENTITY** 卡片中，点击 `npub` 旁边的 **Copy**（复制），或让别人扫描显示的二维码。即使你更改了名称或头像，公钥仍然标识此账号。
 
-请分享公开的 `npub`，而不是私有的 `nsec`。私钥相关的控制项请参阅 [Linux 设置](/docs/settings/linux)。
+只分享公钥 `npub`，切勿分享私钥 `nsec`。有关私钥控件，请参阅 [Linux 和 Windows 设置](/docs/settings/linux#account--devices)。
 
 ## 切换账号
 
@@ -41,21 +45,25 @@
 ## 添加另一个账号
 
 1. 在个人资料的账号列表或 Accounts 切换器中点击 **Add account**（添加账号）。
-2. 选择 **I have an nsec**、**Generate a new key**、**Connect with a bunker link** 或 **Pair with a remote signer**。
+2. 要创建新身份，请选择 **Create an account**。要使用已有的账号，请选择 **Use an existing account**，然后用 **Import a secret key (nsec)**、**Connect with a bunker link** 或 **Pair with a remote signer** 登录。
 3. 完成登录流程。如果使用远程签名器，请保持其处于打开状态，并在其中批准连接和所请求的签名。
 
-[Linux 设置指南](/docs/get-started/install/linux)介绍了账号创建和登录。远程签名器的私钥保存在该签名器中，无法从 White Noise 显示或导出。
+请参阅[安装并设置 White Noise](/docs/get-started/install/linux#add-an-account)中的账号创建和登录步骤。远程签名器的私钥保存在签名器内，White Noise 无法显示或导出。
 
-## 退出登录或移除账号
+<a id="sign-out-or-remove-an-account"></a>
 
-个人资料页面上的 **Sign out**（退出登录）会把本地账号的密钥保留在此设备的保险库中。对于远程签名器，它会移除已保存的签名器会话并尝试远程登出；请让签名器保持可用，以便再次连接。继续之前请阅读确认提示。
+## 退出登录或清除账号
 
-> **Remove account**（移除账号）则不同：垃圾桶按钮会从此设备上删除该账号的密钥和聊天。此操作无法撤销。其他群组成员仍会把该账号视为成员；移除账号并不会让它退出其群组。在移除任何你需要保留的内容之前，请阅读[备份并恢复你的账号](/docs/using/recovery/linux)。
+> **退出登录前：** **Sign out** 会从此设备删除该账号的私有联系人备注和照片。
 
-要移除账号，请点击账号列表或 Accounts 切换器中它的垃圾桶按钮，然后确认 **Remove**（移除）。
+在个人资料页面选择 **Sign out** 后，界面会询问 **Sign out of this account?**。本地账号会把密钥和聊天保留在此设备的密钥库中，你无需输入私钥即可重新登录。如果账号使用远程签名器，聊天会保留，重新登录时需要再次连接签名器。
+
+> **清除前：** **Sign out and wipe** 会删除该账号在此设备上的密钥和聊天，且无法撤销。如果没有已关联的设备，此设备会先尝试退出聊天。其他已关联的设备会保留各自的聊天。请先阅读[备份并恢复你的账号](/docs/using/recovery/linux)，并备份身份。
+
+要清除账号，请在其个人资料页面选择 **Sign out and wipe**，查看 **Sign out and wipe your profile?** 提示，再选择 **Sign out and wipe** 确认。
 
 ## 相关内容
 
 - [联系人](/docs/using/contacts/linux)
-- [Linux 设置](/docs/settings/linux)
+- [Linux 和 Windows 设置](/docs/settings/linux)
 - [备份并恢复你的账号](/docs/using/recovery/linux)

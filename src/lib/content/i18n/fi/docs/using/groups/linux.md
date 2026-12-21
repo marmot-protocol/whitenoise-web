@@ -1,76 +1,81 @@
 # Ryhmät
 
-Luo ryhmä, tarkista kutsut ja hallitse jäseniä White Noisen Linux-sovelluksessa.
+Näin luot ja hallitset ryhmäkeskusteluja White Noisessa Windowsissa ja Linuxissa.
 
-Teksti perustuu [tarkistettuun Linux-lähdekoodiin](/docs/compatibility#linux). Kuvakaappaukset esittävät version `v2026.10.6-build.1` synteettisellä offline-datalla. Painikkeet ja valikot voivat poiketa kuvatuista. Sovellusten välistä viestintää ja täyttä palautusta ei ole varmennettu.
+Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
 ## Luo ryhmä
 
-1. Avaa Keskustelut-näkymässä **Uusi keskustelu** ja valitse sitten **Uusi ryhmä**.
-2. Anna **Ryhmän nimi**.
-3. Voit halutessasi lisätä ryhmälle kuvan napsauttamalla **Valitse kuva** tai **Luo emojista**. **Poista** tyhjentää määrityksen aikana valitsemasi kuvan.
-4. Valitse kohdassa **First member** (ensimmäinen jäsen) henkilö yhteystiedoistasi tai liitä Nostr-osoite.
-5. Jos osoitteen kohdalle ilmestyy **Hae**, suorita haku loppuun ja napsauta sitten **Luo ryhmä**.
+1. Avaa Chats-näkymässä **New chat** ja valitse sitten **New group**.
+2. Anna ryhmän nimi kenttään **Group name**.
+3. Voit lisätä ryhmän kuvan valitsemalla **Choose image** tai **Create from emoji**. **Remove** poistaa määrityksen aikana valitsemasi kuvan.
+4. Etsi kohdassa **Members** kontakteja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
+5. Voit lisätä kuvauksen kenttään **Description** ja valita ajastimen kohdassa **Disappearing messages**.
+6. Valitse **Create group**.
 
-Linux-sovelluksessa ryhmään tarvitaan ensimmäinen jäsen. Tällä toiminnolla ei voi luoda tyhjää ryhmää. Luomisen jälkeen voit kutsua lisää ihmisiä Jäsenet-näkymässä.
+**Create group** on käytettävissä, kun ryhmällä on nimi ja vähintään yksi jäsen sinun lisäksesi. Kutsu lisää ihmisiä ryhmän luomisen jälkeen kohdassa **Members**.
 
 ## Hyväksy kutsu
 
-Avaa odottava keskustelu ja tarkista, kuka sinut kutsui, ennen kuin napsautat **Hyväksy**. Jos haluat hylätä kutsun, napsauta **Hylkää** ja vahvista. Hylkääminen poistaa keskustelun listaltasi. Myöhempi liittyminen vaatii uuden kutsun.
+Avaa odottava keskustelu ja tarkista, kuka sinut kutsui, ennen kuin valitset **Accept**. Hylkää kutsu valitsemalla **Decline** ja vahvistamalla. Hylkääminen poistaa keskustelun luettelostasi. Myöhemmin liittymiseen tarvitaan uusi kutsu.
 
 ## Avaa ryhmän asetukset tai jäsenet
 
-Napsauta keskustelun nimeä tai avataria tai otsikon **Asetukset**-painiketta avataksesi **Ryhmän asetukset**. Erillinen **Jäsenet**-painike avaa jäsenluettelon.
+Avaa **Group settings** napsauttamalla keskustelun nimeä tai kuvaa tai otsikon asetuspainiketta. Erillinen **Members**-toiminto avaa jäsenluettelon. Ryhmän asetusten **Group relays** näyttää ryhmän käyttämät releet.
 
-Jäsenet voivat nähdä ryhmän nimen, kuvauksen, kuvan ja katoavien viestien ajastimen. Vain ylläpitäjät näkevät painikkeet, joilla voi muuttaa ryhmän tietoja, kutsua ihmisiä ja hallita ylläpito-oikeuksia.
+Jäsenet näkevät ryhmän nimen, kuvauksen, kuvan ja katoavien viestien ajastimen. Vain ylläpitäjät näkevät toiminnot, joilla muutetaan ryhmän tietoja sekä hallitaan jäseniä ja ylläpito-oikeuksia.
 
-<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Kuvitteellisen Acorn expedition -ryhmän ryhmäasetukset, joissa näkyvät sen kuva, kuvaus ja Nimeä uudelleen -painike." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Avaa Ryhmän asetukset muokataksesi ylläpitämääsi ryhmää. Kuvakaappauksessa on kuvitteellinen yhden jäsenen ryhmä. Kutsujen toimitusta ei testattu. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/linux/group-settings.svg"><img src="/docs/linux/group-settings.svg" alt="Kuvitteellisen Acorn expedition -ryhmän asetuksissa näkyvät ryhmän kuva, kuvaus ja Rename-toiminto." loading="lazy" width="700" height="610" /></a><figcaption class="type-small">Kuvitteellisen yhden jäsenen ryhmän asetukset aiemmassa julkaisussa. Kutsun toimitusta ei testattu. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ## Muokkaa ryhmän tietoja
 
 Avaa ylläpitäjänä Ryhmän asetukset:
 
-- Anna uusi **Ryhmän nimi** ja napsauta **Nimeä uudelleen**.
-- Napsauta kuvauksen vieressä **Muokkaa**, muuta kuvausta ja napsauta **Tallenna**. **Peruuta** säilyttää nykyisen kuvauksen.
-- Napsauta **Vaihda kuva** ja sitten **Tiedostosta** tai **Emojista**.
+- Kirjoita uusi nimi kenttään **Group name** ja valitse **Rename**.
+- Valitse kuvauksen vierestä **Edit**, muuta kuvausta ja valitse **Save**. **Cancel** säilyttää nykyisen kuvauksen.
+- Valitse **Change photo** ja sitten **From file** tai **From emoji**.
 
 Nämä muutokset jaetaan ryhmän kanssa. Jos kuvan purku epäonnistuu, kokeile PNG- tai JPEG-muotoa.
 
-**Hae kuvia** on toinen kuvavaihtoehto. Verkkokuvahaku ottaa yhteyden ulkopuoliseen hakupalveluun ja kuvapalvelimiin. Käytä paikallista tiedostoa, jos et halua näitä pyyntöjä.
+**Search images** tarjoaa toisen kuvalähteen. Verkkokuvahaku ottaa yhteyden ulkopuoliseen hakupalveluun ja kuvapalvelimiin. Käytä paikallista tiedostoa, jos et halua näitä pyyntöjä.
 
 ## Kutsu ja hallitse jäseniä
 
-1. Avaa **Jäsenet**.
-2. Anna ylläpitäjänä kohtaan **Lisää jäsen** `npub`, heksadesimaalinen julkinen avain, `name@domain` tai `.bit`-osoite.
-3. Käytä pyydettäessä **Hae**-toimintoa ja napsauta sitten **Kutsu**.
+1. Avaa **Members**.
+2. Anna ylläpitäjänä kohtaan **Add member** `npub`, heksadesimaalinen julkinen avain, `name@domain` tai `.bit`-osoite.
+3. Valitse pyydettäessä **Look up** ja sitten **Invite**.
 
-Avaa nykyisen jäsenen **...**-valikko. Ylläpitäjät voivat valita **Ylennä**, **Alenna** tai **Poista** ja tarkistaa sitten vahvistuksen. Ylentäminen antaa henkilölle oikeuden lisätä ja poistaa jäseniä sekä muuttaa ryhmän tietoja. Alentaminen jättää hänet ryhmään tavallisena jäsenenä.
+Avaa nykyisen jäsenen **...**-valikko. Ylläpitäjä voi valita **Promote**, **Demote** tai **Remove** ja tarkistaa sitten vahvistuksen. Ylläpitäjäksi korottaminen antaa henkilölle oikeuden lisätä ja poistaa jäseniä sekä muuttaa ryhmän tietoja. Ylläpito-oikeuksien poistamisen jälkeen hän jää ryhmään tavallisena jäsenenä.
 
 > Jäsenen poistaminen katkaisee hänen pääsynsä uusiin ryhmäviesteihin. Se ei voi pyyhkiä viestejä, tiedostoja, vientejä tai kuvakaappauksia, jotka hän on jo säilyttänyt.
 
-Omalla ylläpitäjärivilläsi **Luovu roolista** poistaa ylläpito-oikeutesi ja pitää sinut ryhmässä. Vain toinen ylläpitäjä voi palauttaa oikeutesi.
+Oman ylläpitäjärivisi **Step down** poistaa ylläpito-oikeutesi ja jättää sinut ryhmään. Toinen ylläpitäjä voi palauttaa oikeudet.
 
-Jäsenet voivat käyttää **Lempinimi**-toimintoa toisen henkilön rivillä ilman ylläpito-oikeuksia. Kirjoita lempinimi ja paina Enteriä. Tämä muuttaa paikallista nimitystä, ei henkilön julkista nimeä eikä ryhmän jäsenyyttä.
+Jäsenet voivat käyttää **Nickname**-toimintoa toisen henkilön rivillä ilman ylläpito-oikeuksia. Kirjoita lempinimi ja paina Enter. Toiminto muuttaa paikallisen nimityksen. Henkilön julkinen nimi ja ryhmäjäsenyys säilyvät.
 
 ## Aseta katoavat viestit
 
 > Ajastimen muuttaminen vaikuttaa keskustelussa jo oleviin viesteihin sekä uusiin viesteihin. Se koskee kaikkia. Ajastin ei voi poistaa kopioita, jotka joku on tallentanut, vienyt, välittänyt eteenpäin tai kaapannut näytöltä.
 
-Avaa ylläpitäjänä Ryhmän asetukset ja valitse kohdassa **Katoavat viestit** vaihtoehto **Pois**, **1h**, **1d**, **1w** tai **4w**. Tarkista kehote ja ota muutos käyttöön napsauttamalla **Muuta ajastinta**. Muut kuin ylläpitäjät näkevät nykyisen ajastimen ilman muutospainikkeita.
+Avaa ylläpitäjänä ryhmän asetukset ja valitse kohdassa **Disappearing messages** **Off**, **1h**, **1d**, **1w** tai **4w**. Tarkista kehote ja ota muutos käyttöön valitsemalla **Change timer**. Muut jäsenet näkevät nykyisen ajastimen ilman muutostoimintoja.
 
-## Mykistä, arkistoi tai poistu
+## Mykistäminen, arkistointi tai poistuminen
 
-Mykistä keskustelu napsauttamalla sen riviä keskustelulistassa hiiren kakkospainikkeella ja valitsemalla **Mykistä**. **Poista mykistys** palauttaa ilmoitukset. Tämä asetus on erillään yleisistä [ilmoitusasetuksista](/docs/using/notifications/linux).
+Mykistä keskustelu napsauttamalla sen riviä keskusteluluettelossa hiiren kakkospainikkeella ja valitsemalla **Mute**. **Unmute** palauttaa ilmoitukset. Asetus on erillään yleisistä [ilmoitusasetuksista](/docs/using/notifications/linux).
 
-**Arkistoi** samassa valikossa piilottaa keskustelun pääkeskustelulistalta, mutta et poistu keskustelusta. Kaikkien keskustelujen haku voi silti löytää arkistoitujen keskustelujen paikallisesti tallennetut viestit.
+Saman valikon **Archive** piilottaa keskustelun pääluettelosta. Jäät silti keskusteluun. Kaikkien keskustelujen haku voi yhä löytää arkistoitujen keskustelujen paikallisesti tallennetut viestit.
 
 > Poistumisen jälkeen et saa enää uusia viestejä. Tarvitset uuden kutsun liittyäksesi uudelleen. Jos jonkun toisen on hallittava ryhmää, tee hänestä ylläpitäjä ennen poistumista tai roolista luopumista.
 
-Avaa Ryhmän asetukset, napsauta **Poistu ryhmästä** ja vahvista valitsemalla **Poistu**.
+Avaa ryhmän asetukset ja valitse **Leave group**. Lue **Leave this group?** ja vahvista valitsemalla **Leave**.
+
+> **Ennen ryhmän poistamista.** Jos olet ainoa jäljellä oleva jäsen, ryhmän asetuksissa näkyy **Delete group** toiminnon **Leave group** tilalla. Poistaminen hävittää keskustelun ja sen viestit tältä laitteelta. Toimintoa ei voi perua. Vie ensin kaikki, minkä haluat säilyttää.
+
+Poista ryhmä valitsemalla **Delete group**. Lue **Delete this group?** ja valitse **Delete**.
 
 ## Tallenna keskusteluhistoria
 
-Ryhmän asetuksissa on **Vie keskustelu** sekä vaihtoehdot **HTML** ja **Markdown**. Ne tuottavat luettavia tiedostoja ladatusta keskusteluikkunasta, eivät palautettavaa tilin varmuuskopiota. Lue viennin varoitus ja vaiheet kohdasta [Viestit](/docs/using/messages/linux#export-a-conversation).
+Ryhmän asetusten **Export chat** tarjoaa muodot **HTML** ja **Markdown**. Ne tuottavat ladatusta historiasta luettavat tiedostot. Niistä ei voi palauttaa tiliä. Lue vientivaroitus ja ohjeet oppaasta [Viestit](/docs/using/messages/linux#export-a-conversation).
 
 ## Aiheeseen liittyvää
 

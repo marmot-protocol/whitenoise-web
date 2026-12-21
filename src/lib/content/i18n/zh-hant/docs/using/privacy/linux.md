@@ -1,60 +1,66 @@
 # 隱私控制
 
-Linux 的隱私控制涵蓋裝置保管庫、通知、網路請求和本機聯絡人封鎖。加密聊天並不會讓公開的個人檔案資訊、下載的檔案或每一項應用程式設定都變成私密。
+Windows 和 Linux 版 White Noise 的隱私控制項涵蓋裝置保管庫、通知、網路請求和本機封鎖聯絡人。聊天加密可以保護訊息內容的隱私。公開的個人檔案、已下載的檔案和部分應用程式設定不受此加密保護。
 
-文字內容依據[已審閱的 Linux 原始碼](/docs/compatibility#linux)。截圖顯示的是 `v2026.10.6-build.1` 搭配模擬的離線資料。控制項可能有所不同；跨用戶端傳訊和完整還原尚未經過驗證。
+文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)）。除非另有說明，否則適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
 ## 鎖定裝置保管庫
 
-在狀態列中選擇 **Lock now**（立即鎖定），或按 **Ctrl+P** 並從命令面板中選擇它。鎖定會關閉執行環境的連線、清除保管庫金鑰和工作階段狀態，並在不關閉視窗的情況下回到密碼輸入畫面。輸入你的保管庫密碼並選擇 **Unlock**（解鎖）即可重新連線。
+在狀態欄或聊天清單選單中選擇 **Lock now**，也可以按 **Ctrl+P** 後從命令清單中選擇它。鎖定後，應用程式會斷開連線並清除保管庫金鑰和工作階段狀態。視窗會停留在密碼介面。輸入保管庫密碼即可重新連線。
 
-遠端簽署工具的帳號在鎖定或未登出就重新啟動時會中斷連線。它的身分私鑰會留在簽署工具中；裝置保管庫則保存已儲存的用戶端工作階段金鑰和本機金鑰。
+鎖定或重新啟動 White Noise 時，遠端簽署工具帳號會斷開連線。身分私鑰仍儲存在簽署工具中，裝置保管庫則儲存用戶端工作階段金鑰和本機金鑰。
 
-**Close to tray**（關閉至系統匣）只會隱藏視窗，並不是保管庫鎖定。這些指南並未說明 Linux 上有自動閒置鎖定、生物辨識解鎖或阻止螢幕截圖的控制項。離開電腦時，也請使用你桌面的螢幕鎖定。
+**Close to tray** 只會隱藏視窗，保管庫仍保持開啟。本文的指南不包含空閒時自動鎖定、生物辨識登入或阻止擷圖的設定。離開電腦時，也請鎖定電腦螢幕。
 
-請妥善保管保管庫密碼。目前沒有能保留加密機密資料的密碼復原方式。在更換裝置或使用破壞性重設之前，請先閱讀[備份與復原你的帳號](/docs/using/recovery/linux)。
+請妥善保管保管庫密碼。忘記密碼後，只能刪除保管庫及其加密的私密資料。更換裝置或進行會刪除資料的重設前，請先閱讀[備份與復原你的帳號](/docs/using/recovery/linux)。
 
 ## 了解本機儲存了什麼
 
-保管庫保護帳號機密，以及用於加密本機儲存（例如傳送佇列和媒體快取）的金鑰。它不是整個資料夾的加密。已審閱的用戶端會將設定（包括草稿、私人暱稱和封鎖狀態）寫入另一個設定 JSON 檔案；隱藏訊息的 ID 也是另外儲存的。請不要假設這些檔案受保管庫密碼保護。
+保管庫會保護帳號的私密資料，以及用於加密傳送佇列、媒體快取等本機儲存空間的金鑰。加密範圍包括這些儲存空間，不包括整個資料夾。White Noise 會將草稿、私人暱稱和封鎖狀態等設定寫入單獨的設定檔案，也會單獨儲存隱藏訊息的 ID。這些檔案不受保管庫密碼保護。
 
-你刻意儲存或匯出的檔案同樣不在該保護範圍內。請保護你的 Linux 帳號和儲存空間，並在分享備份之前先檢查。**Settings > Storage > Location**（設定 > 儲存空間 > 位置）會顯示存放應用程式資料的資料夾，而不是每一個獨立的設定檔案。
+你主動儲存或匯出的檔案也不受此保護。請保護你的電腦帳號和儲存空間裝置，並在分享前檢查備份內容。**Settings > Privacy & storage > Data folder** 會顯示應用程式的資料夾。Linux 上，部分獨立設定檔案可能不在這個資料夾中。
+
+在 Windows 上，安裝程式和可攜式 ZIP 都使用 `%LOCALAPPDATA%\whitenoise` 作為資料夾。解除安裝 White Noise 或重新執行安裝程式會刪除其中的內容。請先閱讀[安裝並設定 White Noise](/docs/get-started/install/linux#windows)中的警告。
 
 ## 限制自動連結請求
 
-如果你不希望自動擷取訊息中的連結，請開啟 **Settings > Advanced > Privacy**（設定 > 進階 > 隱私）並關閉 **Link previews**（連結預覽）。它預設為開啟。預覽主機可以看到你的 IP 位址，而這個開關只會停止新的自動預覽，並不會收回先前的請求。它不會阻止附件下載。
+如果希望應用程式不自動獲取訊息中的鏈接，請開啟 **Settings > Connection**，關閉 **Link previews**。此設定預設開啟。提供預覽的網站可看到你的 IP 位址。關閉開關只會阻止新的自動預覽請求，先前的請求和附件下載不受影響。
 
 開啟訊息連結時，可能會在將它交給你的瀏覽器之前，顯示 **Open this link?**（開啟此連結？）以及其網站和完整 URL。請在選擇 **Open**（開啟）之前檢查這兩者。選擇 **Always open links to this site**（一律開啟此網站的連結）會略過之後對該確切網站的確認。在 **Trusted link sites**（信任的連結網站）下移除某個網站，或使用 **Forget all**（全部忘記），再按 **Confirm forget all**（確認全部忘記），即可為該清單恢復確認。
 
-開啟連結的確認並不會阻止自動預覽請求。如果那是你的目標，請另外關閉預覽。
+開啟鏈接時的確認提示不會停止自動預覽請求。要停止這些請求，請單獨關閉預覽。
 
-<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="「Privacy」分頁，顯示 Link previews 已啟用，而 Share usage and diagnostics 已停用。" loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">連結預覽和診斷分享是各自獨立的控制項。預覽主機可能會收到你的 IP 位址。選取圖片可放大檢視。</figcaption></figure>
+<figure><a href="/docs/linux/privacy.svg"><img src="/docs/linux/privacy.svg" alt="較早版本的隱私選項卡，Link previews 已開啟，Share usage and diagnostics 已關閉。" loading="lazy" width="1036" height="356" /></a><figcaption class="type-small">較早版本的鏈接預覽和診斷共享設定。當前版本將 Link previews 放在 Settings &gt; Connection 中，將診斷共享放在 Settings &gt; Privacy &amp; storage 中。選擇圖片可放大。</figcaption></figure>
 
-## 位置卡片
+<a id="location-cards"></a>
 
-第一張位置卡片在載入地圖資料之前會先詢問。之後可由 **Advanced > Privacy > Location maps**（進階 > 隱私 > 位置地圖）變更這項選擇。地圖圖磚來自 OpenStreetMap，而 Nominatim 會收到四捨五入到小數點後三位的座標，以取得地名。關閉 Link previews 也會隱藏這些卡片。
+## 位置
 
-**Open locations in**（開啟位置的應用程式）可為卡片的外部連結選擇 OpenStreetMap、Apple Maps、Kagi Maps 或 Google Maps。開啟該連結會將位置傳送給所選的網站；卡片本身仍使用 OpenStreetMap。已審閱的 Linux 應用程式會顯示收到的位置，但不會分享你目前的位置。
+第一張位置卡片會在加載地圖資料前詢問你。之後可在 **Settings > Connection > Location maps** 中變更設定。地圖圖片來自 OpenStreetMap，它可以看到你的 IP 位址和所查看的區域。應用程式會將位置按約 100 米的精度四捨五入，並傳送給 Nominatim 獲取地名。關閉 **Link previews** 也會隱藏這些卡片。
+
+**Open locations in** 可將位置卡片的外部鏈接設為 OpenStreetMap、Apple Maps、Kagi Maps 或 Google Maps。開啟鏈接時，位置會傳送給你選擇的網站，卡片本身仍使用 OpenStreetMap。
+
+在訊息輸入欄的 **More tools** 下，選擇 **Send location** 可將你在地圖上標記的點傳送到聊天。點一下 **Send location** 確認前不會傳送。在 Linux 上，**Use current location** 會向系統請求你的位置。在 Windows 上，此選項會報告無法獲取位置，請自行在地圖上放置圖釘。
 
 ## 通知預覽
 
-開啟 **Settings > Notifications**（設定 > 通知）並關閉 **Show message preview**（顯示訊息預覽），即可將內文替換為 **New message**（新訊息）。通知標題仍會傳給桌面，因此這不是匿名通知模式。如果這種洩露不適合你，請關閉 **Desktop notifications**（桌面通知），並檢查你桌面的通知和鎖定畫面設定。
+開啟 **Settings > Notifications**，關閉 **Message previews**，即可用 **New message** 替換訊息內文。通知標題仍會傳送到桌面。如果不希望桌面接收這些資訊，請關閉 **Desktop notifications**，並檢查系統的通知和鎖定畫面設定。
 
-被封鎖的傳送者和靜音的對話不會觸發一般的新訊息通知。其他條件請參閱[通知](/docs/using/notifications/linux)。
+已封鎖的傳送者和已靜音的對話不會觸發通知。其他條件參閱[通知](/docs/using/notifications/linux)。
 
 ## 封鎖聯絡人
 
-1. 開啟該人的聯絡人或個人檔案頁面。
+1. 開啟對方的聯絡人頁面。
 2. 選擇 **Block**（封鎖），閱讀 **Block this contact?**（封鎖此聯絡人？），然後以 **Block** 確認。
 
-封鎖只在本機生效：不會發布任何內容。對方的訊息會收合，按一下 Show 即可查看，記錄會保留，而與對方的一對一聊天將不再有輸入框。你可以在對方的頁面或一對一聊天中選擇 **Unblock**（解除封鎖）來恢復傳訊。這不會將對方從共同的群組中移除，也不會刪除其他裝置上的訊息副本。
+封鎖只在本機生效，不會發布任何內容。除非手動顯示，否則對方的訊息會一直隱藏，而且與對方的私聊將不再提供訊息輸入欄。聊天記錄仍會保留。要還原聊天，請在對方的聯絡人頁面或私聊中選擇 **Unblock**。對方仍會留在共同加入的群組中，其他裝置上的訊息副本也會保留。
 
-Linux 在這些控制項中並未提供行動版的 **Block and Report**（封鎖並檢舉）流程。尋找某個人以及管理你本機標籤的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
+桌面應用程式沒有手機應用程式的 **Block and Report** 功能。有關查找聯絡人和管理本機名稱的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
 
 ## Proxy 與診斷的限制
 
-**Network & relays**（網路與中繼）中有 **Use a SOCKS5 proxy**（使用 SOCKS5 代理）。儲存變更並重新啟動即可套用。中繼名稱會透過代理解析，但媒體主機檢查仍使用本機 DNS。外部瀏覽器和其他應用程式不會使用此設定。請不要把這個開關當成涵蓋整個裝置的匿名保證。
+**Settings > Connection > SOCKS5 proxy** 下提供 **Use a SOCKS5 proxy**。儲存變更並重新啟動應用程式後生效。中繼站名稱通過代理解析，檢查媒體託管伺服器時仍使用本機 DNS。外部瀏覽器、其他應用程式和 Windows 版的更新檢查不經過此代理，所以這項設定只影響 White Noise 自己的連線。
 
-**Share usage and diagnostics**（分享使用情況與診斷資料）和 **Audit logs**（稽核日誌）是各自獨立的選擇加入控制項，兩者一開始都是關閉的。指標可能包含安裝識別碼、應用程式與裝置詳細資料和中繼標籤，而其收集器會收到你的 IP 位址。稽核日誌包含診斷活動和雜湊後的識別碼。Linux 伺服器的保留期限，以及稽核追蹤器的傳輸行為，這些指南並未說明；在啟用或分享日誌之前，請參閱 [Linux 診斷與本機記錄](/docs/settings/linux/diagnostics)。
+**Share usage and diagnostics** 和 **Audit logs** 是兩個需單獨開啟的控制項，預設都關閉。指標可能包含安裝識別碼、應用程式和裝置詳情以及中繼站標籤。資料收集服務會收到你的 IP 位址。稽核記錄包含診斷活動和雜湊處理後的識別碼。伺服器的資料保留期限及稽核記錄收集服務的傳輸行為尚未驗證。開啟前或分享記錄前，請先閱讀[診斷和本機記錄](/docs/settings/linux/diagnostics)。
 
 你的 Nostr 個人檔案和個人檔案圖片是公開的。請使用你願意公開發布的名稱和照片；加密聊天附件則走不同的路徑。請參閱[你的個人檔案](/docs/using/profiles/linux)和[隱私權政策](/privacy)。

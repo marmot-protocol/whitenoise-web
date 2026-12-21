@@ -1,88 +1,101 @@
-# Linux 設定
+# Linux 和 Windows 設定
 
-從導覽列開啟 **Settings**（設定）。首頁提供各項工作和類別；一個類別可以有多個頁面。以下路徑使用英文標籤，與應用程式中顯示的相同。
+從導航欄開啟 **Settings**。設定介面按類別分組，也可以用 **Search settings** 按名稱查找控制項。以下路徑使用英文標籤。
 
-文字依據[已審查的 Linux 原始碼](/docs/compatibility#linux)。擷圖顯示的是 `v2026.10.6-build.1`，使用合成的離線資料。控制項可能有所不同；跨用戶端訊息傳遞和完整復原尚未經過驗證。
+文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)）。除非另有說明，否則適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
-<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Linux 設定類別，包含 Appearance、General、Notifications、Keys and identity、Storage 和 Advanced。" loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">選擇一個設定類別，然後選擇工作或頁面。選取圖片即可放大。</figcaption></figure>
+<figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="較早版本的設定類別，包括外觀、常規、通知、金鑰和身分、儲存空間以及高級設定。" loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">較早版本的設定介面。當前版本的類別為 Account &amp; devices、Appearance、Notifications、Chats、Language &amp; speech、Privacy &amp; storage、Connection、Advanced 和 Help &amp; about。選擇圖片可放大。</figcaption></figure>
 
-## 一般和外觀
+<a id="linux-settings"></a>
+<a id="network-and-identity"></a>
 
-### General > Startup
+## 帳號與裝置
 
-選擇 **Launch at login**（登入時啟動）、**Start minimized to tray**（啟動時最小化到系統匣）、**Close to tray**（關閉時縮到系統匣）和 **Restore last selected chat on launch**（啟動時還原上次選取的聊天）。啟動時最小化會在下次啟動時生效。關閉到系統匣會隱藏視窗，而不是結束程式。
+- **Profile & devices** 提供 **Edit profile** 和 **Linked devices**。參閱[你的個人檔案](/docs/using/profiles/linux)。
+- **Keys & identity** 可複製或顯示 **Public key (npub)**。
+- **Device vault** 提供 **Change vault password**，也可為使用本機私鑰的帳號選擇 **Export encrypted key (ncryptsec)**。
+- **Key packages** 中的 **Publish** 和 **Refresh** 可發布或刷新邀請金鑰，讓別人能夠邀請你加入聊天。
+- 在 **Security actions** 中，**Rotate key package now** 會停用當前金鑰套件並上傳新的金鑰套件。這項操作無法備份帳號。**Reveal secret key (nsec)** 會顯示本機帳號的私鑰。
 
-### General > Language
+這裡無法顯示或匯出遠端簽署工具的私鑰。變更密碼、連結裝置或移除帳號前，請閱讀[備份與復原你的帳號](/docs/using/recovery/linux)。可在個人檔案中切換帳號，或選擇 **Sign out** 和 **Sign out and wipe**。
 
-設定 **Interface language**、**Time format** 和 **Date format**。可使用英文、義大利文、德文和日文。
+<a id="general-and-appearance"></a>
+<a id="appearance--theme"></a>
+<a id="appearance--interface"></a>
+<a id="appearance--avatars"></a>
 
-### General > Messaging
+## 外觀
 
-設定 **One-tap reactions** 和 **Custom emoji**，包括匯入 Nostr 表情符號集。預覽和匯入表情符號集會連線到它們的圖片主機。
-
-### Appearance > Theme
-
-瀏覽 **Dark** 和 **Light** 主題。將游標移到主題上會預覽該主題；移開或按下 Escape 會還原你儲存的選擇。按一下即可保留主題。
-
-### Appearance > Interface
-
-調整閱讀和對話的控制項：
-
-- **Interface zoom** 和 **Message text size**。
-- **Emoji style** 和 **Scroll speed**。
-- **Reduce motion** 和 **Centred conversation**。
-- **Message line limit**。將行數限制設為 0 會讓訊息保持展開。
-
-### Appearance > Avatars
-
-變更頭像的外觀。
-
-**Folders** 用來整理聊天及其自動歸檔規則。日常聊天控制項請參閱[訊息](/docs/using/messages/linux)。Enter 會傳送訊息，Shift+Enter 會插入換行；這些指南不假設 Linux 上有行動版的 Enter 鍵偏好設定。
+- 在 **Theme** 中選擇 **System**、**Light** 或 **Dark**，也可以選擇 **Browse themes**。將指標懸停在主題上可預覽，移開指標或按 Escape 會還原已儲存的主題。
+- **Text & size** 提供 **Message text size** 和 **Interface zoom**。
+- **Accent color** 可調整強調色。
+- **Interface** 提供 **Hand-drawn filter**、**Theme font**、**Emoji style** 和 **Scroll speed**。
+- **Layout** 提供 **Center the conversation**、**Message line limit** 和頭像形狀選項。選擇 **Never** 可讓訊息始終展開。
+- 在 **Sharing** 下選擇 **Share this theme** 可向聊天傳送自訂主題。
+- **Accessibility** 提供 **Reduce motion** 和 **Increase contrast**。
 
 ## 通知
 
-開啟 **Settings > Notifications**：
+**Desktop alerts** 提供 **Desktop notifications**、**Desktop alert sound**、**Message previews** 和 **Send a test notification**。聲音、預覽和測試控制項都需要先開啟 **Desktop notifications**。**In-app sounds** 提供 **Message tones**。參閱[通知](/docs/using/notifications/linux)。
 
-- **Desktop notifications** 會在其他對話有新訊息時提醒你。
-- **Play a sound** 控制通知音效。
-- **Interface sounds** 會在訊息送出、收到或傳送失敗時播放簡短的音調。
-- **Show message preview** 控制通知的內文。關閉時會改為 **New message**；它不會移除通知標題。
-- **Send test** 會使用目前的音效和預覽選擇傳送測試，即使 Desktop notifications 是關閉的。
+<a id="general--messaging"></a>
 
-應用程式需要保持執行且未鎖定，才能接收訊息。**Close to tray** 會讓它保持執行；鎖定會關閉連線，直到你解鎖。桌面通知的顯示也取決於你的 Linux 通知服務。請參閱[通知](/docs/using/notifications/linux)。
+## 聊天
 
-## 語音
+- **Customize composer** 可選擇草稿旁邊顯示哪些捷徑。
+- 在 **Quick reactions** 中可設定最多 16 個 **One-tap reactions**。
+- **Custom emoji** 可管理已上傳的表情符號，並提供 **Browse emoji sets**。預覽和匯入表情包時，應用程式會聯繫圖片伺服器。
+- **GM button** 可設定 GM 按鈕傳送的內容。
+- **Folders** 可整理聊天並設定自動封存規則。請參閱[訊息](/docs/using/messages/linux)。
 
-**Speech > Dictation** 包含語音轉文字控制項，而 **Speech > Read aloud** 包含朗讀控制項。語音轉文字在你啟用之後會在本機處理音訊；所需的語音模型可能需要下載。請參閱[照片、檔案和語音訊息](/docs/using/media/linux)。
+按 Enter 傳送訊息，按 Shift+Enter 換行。
 
-## 網路和身分
+<a id="general--language"></a>
+<a id="speech"></a>
 
-**Network & relays > Relays** 會顯示連線狀態，以及你已發布的寄件匣和收件匣清單。**Linked events** 設定用來取得事件的中繼站，以及用來開啟 Nostr 事件的網頁用戶端。這是不同的清單：取得事件用的中繼站並不是你的聊天中繼站設定。請參閱[中繼站](/docs/settings/relays)。
+## 語言和語音
 
-**SOCKS5 proxy** 控制項需要 **Save**，並重新啟動應用程式。請使用數字 IP 位址和連接埠，而不是 URL 或主機名稱。啟用時，憑證會儲存在保管庫中。中繼站名稱由代理伺服器解析，但媒體主機檢查仍使用本機 DNS，而外部瀏覽器和其他應用程式不會使用這項設定。
+- **Language and formats** 提供 **Interface language**、**Time format** 和 **Date format**。應用程式介面支援英語、意大利語、德語、日語和韓語。
+- **Message translation** 下載約 2.5 GB 的內容後，可在此裝置上翻譯收到的訊息。開啟 **Enable local translation** 即表示你接受 Gemma 條款及禁止使用政策。此功能只在 AppImage 和 Flatpak 等原生 Linux 組建中提供。在 Windows 和可攜式 tarball中，頁面會顯示 **Message translation is available in native Linux builds.**。
+- **Speech** 提供 **Speech to text** 和 **Read aloud**。下載各自的模型後，兩項功能都在裝置上執行。參閱[照片、檔案和語音訊息](/docs/using/media/linux)。
 
-**Keys & identity** 有三個頁面：
+<a id="storage"></a>
 
-- **Identity**：檢視並複製你的 **Public key (npub)**。
-- **Key packages**：**Publish**、**Refresh** 和 **Rotate** 邀請金鑰。輪替會使目前的套件失效；它不是帳號備份。
-- **Security**：**Change vault password**，以及針對本機金鑰帳號的 **Export encrypted key (ncryptsec)** 和 **Reveal private key (nsec)**。遠端簽署器的私鑰無法在這裡顯示或匯出。
+## 隱私與儲存空間
 
-在變更密碼或移除帳號之前，請先閱讀[備份並復原你的帳號](/docs/using/recovery/linux)。帳號切換和 **Sign out** 位於帳號／個人檔案畫面，而不是行動版的個人資料金鑰頁面。
+- 在 **Disappearing messages** 下，**Default disappearing messages** 會為當前帳號建立的新聊天設定計時器。已有聊天會保留原來的計時器。
+- 在 **Usage reporting** 下，**Share usage and diagnostics** 預設關閉。參閱[診斷](/docs/settings/linux/diagnostics)。
+- **Media cache** 下有 **Cached attachments** 和 **Clear cache**。
+- **Data folder** 中的 **Location** 提供 **Copy** 和 **Open folder**。Windows 上的位置為 `%LOCALAPPDATA%\whitenoise`。
+- **Encrypted backups** 提供 **Back up local data**、**Import a backup** 和 **Last backup**。
 
-## 儲存空間
+> **清除或匯入前：** 清除快取會移除儲存在本機快取中的附件。匯入備份會替換此裝置上的設定、草稿、自訂表情符號和主題。備份不包含帳號金鑰、群組加密狀態或訊息記錄。請單獨備份身分，並先閱讀[還原指南](/docs/using/recovery/linux)。
 
-**Settings > Storage** 會顯示 **Cached attachments** 和 **Clear cache** 動作，以及 **Location**、**Create backup...**、**Import...** 和 **Last backup**。
+在 Linux 上，並非應用程式的所有檔案都在資料夾中。設定可能儲存在單獨的設定資料夾中。
 
-> **清除或匯入之前：** 清除快取會移除本機快取的附件。備份匯入會取代已儲存的設定和其他包含的檔案。儲存空間備份不包含帳號金鑰、群組加密狀態或訊息紀錄，儘管該列的標籤是 **Back up everything**。請另外保留一份身分備份，並先閱讀[復原指南](/docs/using/recovery/linux)。
+## 連線
 
-使用 **Location > Copy** 或 **Open folder** 來找到應用程式的資料目錄。設定目錄是分開的，所以這個位置並不是應用程式檔案的完整清單。
+**Relay status** 會顯示連線狀態。**Published outbox relays** 和 **Published inbox relays** 是你已發布的中繼站清單，可用 **Republish relay lists** 重新發布。**Event fetch relays** 用來開啟鏈接指向的 Nostr 事件，與聊天使用的中繼站分開。參閱[中繼站](/docs/settings/relays)。
 
-## 進階、AI 代理程式和關於
+此頁面還提供 **Link previews**、**Trusted link sites**、**Location maps**、**Open locations in**、**Open events in** 和 **Open git patches in**。參閱[隱私控制項](/docs/using/privacy/linux)。
 
-**Advanced > Privacy** 包含 **Link previews**、**Location maps**、**Open locations in**、**Share usage and diagnostics** 和 **Trusted link sites**。**Advanced > Audit logs** 管理已記錄的日誌檔案。診斷分享和稽核記錄一開始都是關閉的。請參閱[隱私控制項](/docs/using/privacy/linux)和 [Linux 診斷和本機記錄](/docs/settings/linux/diagnostics)。
+在 **SOCKS5 proxy** 下開啟 **Use a SOCKS5 proxy**，輸入數字格式的 IP 位址和連接埠，選擇 **Save**，再重新啟動 White Noise。**Use username and password** 會將憑證儲存在保管庫中。中繼站名稱由代理解析，檢查媒體託管伺服器時仍使用本機 DNS。外部瀏覽器和其他應用程式不會使用此設定。在 Windows 上，應用程式檢查更新時也不使用代理。在 Linux 上，設定代理後，AppImage 會關閉更新檢查。
 
-**Advanced > Developer > Developer mode** 會顯示 **Debug** 和技術性的金鑰套件工具。一般訊息傳遞不需要它。
+<a id="general--startup"></a>
+<a id="advanced-ai-agents-and-about"></a>
 
-**AI agents** 提供連接器的設定提示。請先檢查提示，再將它複製到你自行執行且信任的代理程式中。它包含目前帳號的公開 npub，而不包含其私鑰；White Noise 不會替你安裝連接器。
+## 高級設定
 
-**About** 會顯示應用程式版本和工作階段資訊。請不要假設 Windows 的自動更新控制項在 Linux 上可用；請依照你安裝方式對應的 Linux 發布版本／套件說明操作。
+- **Audit logs** 會在此裝置上記錄群組稽核記錄檔案，預設關閉。參閱[診斷](/docs/settings/linux/diagnostics)。
+- **Graphics** 提供 **Renderer**。如果視窗顯示異常，請嘗試 OpenGL 或 CPU，然後重新啟動 White Noise。
+- **Startup** 提供 **Launch at login**、**Start minimized to tray**、**Close to tray** 和 **Restore last selected chat on launch**。啟動時最小化的設定在下次啟動時生效。開啟 **Close to tray** 後，關閉視窗時 White Noise 會繼續在系統匣中執行。
+- **AI agents** 提供代理連線器的設定提示詞。在將提示詞貼上到你自行執行並信任的代理前，請先檢查內容。提示詞包含當前帳號的公開金鑰 npub，不含私鑰。White Noise 不會替你安裝連線器。
+- 在 **Developer** 下，**Developer mode** 可啟用 **Debug** 和 **KP inspector**。日常聊天無需開啟此模式。
+
+在 Windows 上，**Launch at login** 會在你當前使用者帳號的啟動程序中新增 `WhiteNoise`。如果移動了可攜式的資料夾，請關閉此設定後重新開啟，使它指向新位置。
+
+## 幫助與關於
+
+- 在 **Support** 下，**Reach out to support** 會開啟與 White Noise 支援團隊的私聊。**Keyboard shortcuts** 列出了快速鍵。
+- **Troubleshooting** 提供常見問題的幫助鏈接。
+- 查看應用程式版本和 **Updates**。在 Windows 版和 AppImage 中，**Updates** 會顯示更新狀態，並提供 **Check now**。AppImage 還提供 **Automatically download updates**。其他 Linux 套件不顯示更新控制項。參閱[更新 White Noise](/docs/get-started/install/linux#keep-white-noise-up-to-date)。

@@ -1,64 +1,75 @@
 # Yhteystiedot
 
-Avaa **Yhteystiedot**, jos haluat selata **Henkilöt**-listaa, aloittaa keskustelun tai siirtää yhteystietolistan sovelluksesta toiseen.
+Sivupalkin **People** näyttää kontaktisi. Siellä voit avata keskustelun kontaktin kanssa tai siirtää kontaktiluettelosi toiseen asiakasohjelmaan.
 
-Teksti noudattaa [tarkistettua Linux-lähdettä](/docs/compatibility#linux). Englanninkielinen kuva on versiosta `v2026.10.6-build.1` ja suomenkielinen kuva versiosta v2026.11.28-build.1. Molemmissa on synteettistä offline-dataa. Käyttöliittymä voi vaihdella versiosta toiseen; viestien lähettämistä eri sovellusten välillä ja täyttä palautusta ei ole varmistettu.
+Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
 ## Avaa yhteystieto ja aloita keskustelu
 
 1. Valitse henkilö Henkilöt-listasta.
 2. Tarkista hänen nimensä ja julkinen avaimensa. Sivulla näkyvät myös avainpaketin tila, yhteiset releet ja yhteiset ryhmät, kun ne ovat saatavilla.
-3. Napsauta **Aloita keskustelu**.
+3. Valitse **Start chat**.
 
-Voit myös käyttää Keskustelut-näkymän **Uusi keskustelu** -toimintoa ja hakea yhteystietovalitsimesta. Katso [Lähetä viesti](/docs/get-started/first-message/linux).
+Voit myös valita Chats-näkymässä **New chat** ja hakea kontaktia valitsimesta. Katso [Lähetä viesti](/docs/get-started/first-message/linux).
 
 Näyttönimi ei ole yksilöllinen tunniste. Vertaa henkilön julkista avainta luotettavaksi tietämääsi kanavaa pitkin, ennen kuin luotat tuttuun nimeen tai kuvaan.
 
 ## Anna jollekulle yksityinen lempinimi
 
 1. Avaa yhteystieto.
-2. Kirjoita nimi kenttään **Lempinimi**.
+2. Kirjoita lempinimi kenttään **Nickname**.
 3. Tallenna painamalla Enter.
 
-Lempinimi muuttaa nimen omassa sovelluksessasi, ei henkilön julkaistua Nostr-profiilia. Poista lempinimi tyhjentämällä kenttä ja painamalla Enter. Lempinimet ovat vain paikallisia, mutta yhteystietojen viennit sisältävät ne, joten älä jaa vientiä ikään kuin se sisältäisi vain julkisia tietoja.
+Lempinimi muuttaa vain paikallista nimitystäsi. Se ei muuta henkilön julkaistua Nostr-profiilia. Poista lempinimi tyhjentämällä kenttä ja painamalla Enter. Lempinimet säilyvät tällä laitteella, mutta ne sisältyvät kontaktien vientiin. Käsittele vietyä tiedostoa yksityisenä.
+
+## Yksityisen muistiinpanon ja kuvan lisääminen
+
+> **Ennen uloskirjautumista.** Yksityiset muistiinpanot ja kuvat poistetaan tältä laitteelta, kun kirjaudut ulos tililtä. Asetusten varmuuskopiot eivät sisällä niitä.
+
+1. Avaa kontakti ja etsi **PRIVATE NOTE AND PHOTO**.
+2. Valitse **Edit private note and photo**.
+3. Kirjoita muistiinpano kenttään **Private note** ja valitse vain itsellesi näkyvä kuva toiminnolla **Choose photo** tai **Change photo**. **Remove private photo** poistaa kuvan.
+4. Valitse **Save**.
+
+Muistiinpano ja kuva ovat salattuina laiteholvissa. Niitä ei julkaista eikä sisällytetä kontaktien vientiin.
 
 ## Kopioi tai näytä yhteystiedon julkinen avain
 
-Napsauta **Kopioi** `npub`-kohdan vieressä tai napsauta **Show as QR** (näytä QR-koodina), jos haluat näyttää henkilön koodin. Jos haluat jakaa oman tilisi, avaa [Profiilisi](/docs/using/profiles/linux#share-your-public-key).
+Valitse kohdassa **IDENTITY** **Copy** avaimen `npub` vierestä tai anna toisen henkilön skannata näkyvä QR-koodi. Jos haluat jakaa oman tilisi, avaa [Profiilisi](/docs/using/profiles/linux#share-your-public-key).
 
 ## Vie yhteystiedot
 
 > Viety yhteystietotiedosto on luettavissa White Noisen ulkopuolella. Se sisältää nimet, julkiset avaimet, yksityiset lempinimesi ja estotilan. Tallenna se sopivaan paikkaan ja tarkista se, ennen kuin jaat sen.
 
-1. Avaa Yhteystiedot.
-2. Napsauta yhteystietopalkin alareunassa **Vie CSV** tai **Vie JSON**.
+1. Avaa **People**.
+2. Valitse kontaktipalkin alaosasta **Export CSV** tai **Export JSON**.
 3. Valitse tiedoston kohde tallennusikkunassa.
 
-Nämä painikkeet näkyvät, kun sinulla on yhteystietoja. Tämä on yhteystietolistan vienti, ei tilisi, viestiesi tai ryhmän salaustilan varmuuskopio.
+Painikkeet näkyvät, kun sinulla on kontakteja. Vienti koskee vain kontaktiluetteloa. Se ei varmuuskopioi tiliä, viestejä, yksityisiä muistiinpanoja eikä ryhmien salaustilaa.
 
-<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Tyhjä Henkilöt-palkki, jossa näkyvät Hae yhteystietoja -kenttä ja Tuo yhteystietoja -painike." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">Henkilöt-palkki sisältää yhteystietohaun ja Tuo yhteystietoja -painikkeen. Vientipainikkeet tulevat näkyviin, kun yhteystietoja on. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="Aiemman julkaisun tyhjä People-palkki, jossa on kontaktihaku ja Import contacts -toiminto." loading="lazy" width="365" height="250" /></a><figcaption class="type-small">Aiemman julkaisun People-palkki, jossa on kontaktihaku ja Import contacts -toiminto. Vientitoiminnot näkyvät, kun luettelossa on kontakteja. Suurenna valitsemalla kuva.</figcaption></figure>
 
 ## Tuo yhteystiedot
 
 > Tuonti lisää ihmisiä Nostr-yhteystietolistaasi seurantatoimintojen kautta. Julkaistu yhteystietolistasi ei ole yksityinen osoitekirja. Lempinimet ja estotila palautetaan paikallisesti vasta lisätyille tietueille.
 
-1. Avaa Yhteystiedot ja napsauta palkin alareunassa **Tuo yhteystietoja**.
+1. Avaa **People** ja valitse palkin alaosasta **Import contacts**.
 2. Valitse yhteystietojen `.csv`- tai `.json`-vienti.
-3. Odota tulosta, joka kertoo, kuinka monta yhteystietoa lisättiin tai ohitettiin ja monenko tuonti epäonnistui.
+3. Odota ilmoitusta **Contacts imported:**, jossa näkyvät lisättyjen, ohitettujen ja epäonnistuneiden kontaktien määrät.
 
-Olemassa olevat yhteystiedot ja kaksoiskappaleina olevat julkiset avaimet ohitetaan eikä niitä ylikirjoiteta. Tuodut nimet eivät korvaa henkilön julkaistua profiilinimeä, joka haetaan Nostrista.
+Olemassa olevat kontaktit ja julkisten avainten kaksoiskappaleet ohitetaan ja jätetään ennalleen. Tuodut nimet eivät korvaa henkilön julkaistua profiilinimeä, joka haetaan Nostr-verkosta.
 
-Käytä White Noise Linuxin vientiä mallina. CSV-tiedostoissa on oltava täsmälleen otsikkorivi `name,npub,nickname,blocked`, ja blocked-sarakkeessa `true` tai `false`. JSON-tiedostoissa on oltava taulukko tietueita, jotka sisältävät täsmälleen `name`, `npub`, `nickname` (merkkijonoja) ja `blocked` (totuusarvo). Jokaisen julkisen avaimen on oltava kelvollinen `npub`.
+Käytä White Noisen työpöytäsovelluksesta vietyä tiedostoa esimerkkinä muodosta. CSV-tiedoston otsikkorivin on oltava täsmälleen `name,npub,nickname,blocked`, ja blocked-sarakkeen arvojen on oltava `true` tai `false`. JSON-tiedostossa on oltava taulukko tietueista, joiden ainoat kentät ovat `name`, `npub` ja `nickname` (merkkijonoja) sekä `blocked` (totuusarvo). Jokaisen julkisen avaimen on oltava kelvollinen `npub`.
 
-Jos tuonti epäonnistuu, korjaa mainittu tietue ja tuo uudelleen. Relevirheen yhteydessä tarkista [Linuxin asetukset](/docs/settings/linux), ennen kuin yrität uudelleen; jo lisätyt yhteystiedot ohitetaan.
+Jos tuonti epäonnistuu, korjaa ilmoituksessa mainittu tietue ja yritä tuontia uudelleen. Jos kyse on relevirheestä, tarkista **Settings > Connection** oppaasta [Linuxin ja Windowsin asetukset](/docs/settings/linux#connection) ennen uutta yritystä. Jo lisätyt kontaktit ohitetaan.
 
 ## Poista tai estä joku
 
 > Yhteystiedon poistaminen muuttaa julkaistua yhteystietolistaasi. Se ei poista kumpaakaan teistä ryhmistä, joissa jo olette yhdessä.
 
-Valitse yhteystietosivulla **Poista yhteystieto** ja vahvista **Poista**.
+Valitse kontaktisivulla **Remove contact**, lue **Remove this contact?** ja vahvista valitsemalla **Remove**.
 
-Estäminen on erillinen paikallinen toiminto. Valitse **Estä** ja vahvista, jos haluat piilottaa henkilön viestit ja estää kahdenkeskiset viestit hänen kanssaan. Esto ei julkaise mitään. **Poista esto** kumoaa sen. Esto ei poista henkilöä yhteisestä ryhmästä eikä poista viestejä, jotka hän on jo vastaanottanut; katso [Yksityisyyden hallinta](/docs/using/privacy/linux).
+Esto on erillinen paikallinen toiminto. Piilota henkilön viestit ja estä suora viestintä hänen kanssaan valitsemalla **Block** ja vahvistamalla. Esto ei julkaise mitään. **Unblock** poistaa eston. Esto ei poista henkilöä yhteisestä ryhmästä eikä hävitä hänen jo saamiaan viestejä. Katso [Yksityisyyden hallinta](/docs/using/privacy/linux).
 
 ## Aiheeseen liittyvää
 

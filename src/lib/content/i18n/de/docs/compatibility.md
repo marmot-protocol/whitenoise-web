@@ -1,6 +1,6 @@
 # Kompatibilität
 
-Diese Seite listet die Release- und Quellstände auf, gegen die diese Anleitungen geprüft wurden. Andere Anleitungen verweisen hierher, damit die Versionsangaben an einer Stelle stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Linux-Paketen siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
+Hier stehen die Versionen und Quellcode-Stände, anhand derer wir diese Anleitungen geprüft haben. Die anderen Anleitungen verweisen auf diese Seite, damit die Versionsangaben an einem Ort stehen. Die mobilen Apps findest du unter [Download](/download). Zu den Paketen für Windows und Linux siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
 
 ## Prüfstände der Plattformen
 
@@ -27,17 +27,15 @@ Die übersetzten Android-Geräteansichten stammen aus dem CI-Vorschaubuild von [
 
 <a id="linux"></a>
 
-### Linux
+### Linux und Windows
 
-Pakete sind für x86-64 verfügbar, für ARM64 gibt es einen portablen Tarball. [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) bietet AppImage, Flatpak und portable Tarballs an. Portable Tarballs erfordern glibc 2.39 oder neuer.
+Die Desktop-App läuft unter Windows 10 oder neuer und unter Linux. Auf [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) findest du ein Windows-Installationsprogramm und eine portable ZIP-Datei für x86-64, ein AppImage und ein Flatpak für x86-64 sowie portable Tarballs für x86-64 und ARM64. Die portablen Tarballs brauchen glibc 2.39 oder neuer. Siehe [White Noise installieren und einrichten](/docs/get-started/install/linux).
 
-- Neuestes öffentliches Release: `v2026.10.6-build.1`.
-- Geprüfter Quellstand: `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Quelle der Screenshots: veröffentlichter Build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Belege: Der portable x86-64-Tarball wurde per Prüfsumme kontrolliert, gestartet und mit dem Dummy-Videotreiber von SDL durchgeklickt, mit synthetischen Konten und deaktiviertem Netzwerk. Die Screenshots geben die gerenderten Pixel der App unverändert wieder; die Bildunterschriften unterscheiden Entwürfe von gesendeten Nachrichten.
-- Fehlende Prüfungen: Installation von AppImage und Flatpak, Remote-Signer, vollständige Wiederherstellung, Integration der Desktop-Benachrichtigungen und clientübergreifende Zustellung. Die Screenshots belegen nicht, welche neueren Bedienelemente aus dem Quellstand im Release enthalten sind.
-
-Die Steuerung für neue Chats unterscheidet sich zwischen diesen Ständen. Der veröffentlichte Build öffnet ein Formular für Adresse und Gruppenname und erlaubt eine Gruppe ohne weiteres Mitglied. Der geprüfte Quellstand verwendet eine Kontaktauswahl, gefolgt von **Neue Gruppe**, und verlangt ein erstes Mitglied. Die Anleitungen beschreiben den geprüften Quellstand; Screenshots stehen neben Bedienelementen, die im aufgenommenen Release vorhanden sind.
+- Neueste stabile Version: `v2026.11.27-build.2`, veröffentlicht am 27. November 2026.
+- Geprüfter Quellcode: Release-Commit `084ac37092f613167f255546fb26e331540aeb98`.
+- Quelle der Screenshots: frühere Version `v2026.10.6-build.1`, Build `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Wir haben die Prüfsumme des portablen x86-64-Tarballs geprüft, die App mit dem Dummy-Videotreiber von SDL gestartet und mit Testkonten ohne Netzwerkverbindung bedient. Die Bildunterschriften beschreiben, was in der aktuellen Version anders aussieht.
+- Grundlage für Windows: die Paketliste der Version und `SHA256SUMS.txt`, der Dateikopf des nicht codesignierten Installationsprogramms und die Dateiliste der portablen ZIP-Datei. Die Angaben zum Installationsort, Datenordner, zu Updates und zur Deinstallation stammen aus dem Quellcode der App und ihres Updateprogramms Velopack 1.2.158.
+- Ausstehende Prüfungen: Ausführung beider Windows-Pakete, AppImage- und Flatpak-Installation, Remote-Signer, verknüpfte Geräte, vollständige Wiederherstellung, Desktop-Benachrichtigungen und Nachrichtenzustellung zwischen verschiedenen Clients.
 
 ### Computer für den Agent-Connector
 
@@ -46,11 +44,11 @@ Die aktuelle Einrichtungsanleitung auf der Website nennt Mac und Linux. Ob Windo
 ## Was das bedeutet
 
 - Die Anleitungen für iOS und Android beruhen auf den oben genannten geprüften Quellständen. Die iOS-Screenshots stammen aus zwei getrennt gekennzeichneten lokalen Builds. Wenn ein Bedienelement abweicht, vergleiche deine App-Version mit dem Stand ihrer Plattform und aktualisiere die App, sobald ein neueres Release verfügbar ist.
-- Die Linux-Anleitungen beruhen auf dem oben genannten geprüften Quellstand, der neuere Bedienelemente enthalten kann als das öffentliche Release. Die Linux-App verwendet einen passwortverschlüsselten Tresor und hat ein eigenes Backup-Verfahren; die Anleitungen zur Wiederherstellung auf dem Handy gelten nicht für diesen Tresor.
+- Die Anleitungen für Linux und Windows folgen der neuesten stabilen Version. Die Desktop-App verwendet einen passwortgeschützten, verschlüsselten Tresor und hat ein eigenes Backup-Verfahren. Die Wiederherstellungsanleitungen für Mobilgeräte gelten für diesen Tresor nicht.
 - Die Screenshots von Geräten verwenden synthetische Testdaten und zeigen, wie du dich durch die App bewegst. Die Nachrichtenzustellung zwischen echten Geräten lag außerhalb ihres Umfangs. Zusätzliche App-Illustrationen verwenden die im Android-Projekt eingecheckten UI-Referenzbilder im geprüften Quellstand. Sie veranschaulichen Bedienelemente, ohne zu behaupten, dass diese Funktionen auf einem Gerät gelaufen sind.
 - Die Anleitungen wurden gegen diese Quellen geprüft und wurden bei keinem Release durchgängig von Anfang bis Ende getestet.
 - Gemischte App-Versionen und gemischte Clients wurden weiterhin nicht als Ganzes zusammen getestet.
-- Verknüpfte Geräte sind noch in Entwicklung. Eine zweite Installation synchronisiert deinen Verlauf nicht.
+- Verknüpfte Geräte sind neu in der App für Linux und Windows und wurden für diese Anleitungen noch nicht getestet. Ohne Verknüpfung synchronisiert eine zweite Installation deinen Verlauf nicht.
 - Agent-Connectors laufen auf deinem Mac oder Linux-Computer, getrennt von der Handy-App.
 
 Den festgelegten MDK-Quellstand, die Rust-Toolchain und das Ergebnis des gezielten Tests findest du unter [Build-Schnellstart](/docs/build/quickstart).
@@ -59,7 +57,7 @@ Den festgelegten MDK-Quellstand, die Rust-Toolchain und das Ergebnis des gezielt
 
 Öffne auf dem iPhone Einstellungen, dann Allgemein, dann iPhone-Speicher, und wähle White Noise aus, um die installierte Version zu sehen. Öffne auf Android **Einstellungen > Hilfe & Support > Hilfe > Über und Lizenzen**. **Version** und **Build-Nummer** zeigen, was installiert ist. Vergleiche sie mit den Release-Namen auf GitHub Releases, zum Beispiel `android-v2026.11.17`. Auch die System-App-Details von Android zu White Noise zeigen die Version an.
 
-Öffne unter Linux **Einstellungen > Über** und vergleiche die Version mit dem Linux-GitHub-Release-Tag.
+Öffne unter Windows und Linux **Einstellungen > Hilfe & Info** und vergleiche die Versionsnummer mit dem GitHub-Release-Tag der Desktop-App.
 
 ## Ein Problem melden
 

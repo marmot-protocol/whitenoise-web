@@ -1,8 +1,8 @@
 # 联系人
 
-打开 **Contacts**（联系人），可以浏览 **People**（人员）列表、开始对话，或在不同客户端之间迁移联系人列表。
+导航栏中的 **People** 会列出你的联系人。你可以从这里打开与某人的聊天，也可以在客户端之间迁移联系人列表。
 
-文字内容依据[已审阅的 Linux 源码](/docs/compatibility#linux)。截图显示的是 `v2026.10.6-build.1`，使用合成的离线数据。控件可能有所不同；跨客户端消息传递和完整恢复尚未验证。
+文字说明依据 `v2026.11.27-build.2` 版本（参见[兼容性](/docs/compatibility#linux-and-windows)），适用于 Windows 和 Linux。截图取自 Linux 应用的 `v2026.10.6-build.1` 版本，使用模拟的离线数据。跨客户端消息传递及完整恢复尚未验证。
 
 ## 打开联系人并开始聊天
 
@@ -20,45 +20,56 @@
 2. 在 **Nickname**（昵称）中输入标签。
 3. 按 Enter 保存。
 
-昵称只改变你本地的标签，不会改变对方已发布的 Nostr 个人资料。清空该栏并按 Enter 即可移除昵称。昵称只保存在本地，但联系人导出文件会包含昵称，因此请不要把导出文件当作只含公开信息的文件来分享。
+昵称只会更改你在本地看到的名称，不会修改对方已发布的 Nostr 个人资料。要移除昵称，请清空字段并按 Enter。昵称保留在此设备上，但会包含在联系人导出文件中，请妥善保管该文件。
+
+## 添加私有备注和照片
+
+> **退出登录前：** 退出账号时，私有备注和照片会从此设备删除。设置备份不包含这些内容。
+
+1. 打开此联系人，找到 **PRIVATE NOTE AND PHOTO**。
+2. 选择 **Edit private note and photo**。
+3. 在 **Private note** 中输入备注，再用 **Choose photo** 或 **Change photo** 设置只有你能看到的图片。**Remove private photo** 可清除图片。
+4. 选择 **Save**。
+
+备注和照片会在设备密钥库中加密，不会发布。联系人导出文件也不包含它们。
 
 ## 复制或显示联系人的公钥
 
-点击 `npub` 旁边的 **Copy**（复制），或点击 **Show as QR**（显示为二维码）来显示对方的二维码。如果想分享你自己的账号，请打开[你的个人资料](/docs/using/profiles/linux#share-your-public-key)。
+在 **IDENTITY** 下点按 `npub` 旁的 **Copy**，或让对方扫描显示的二维码。若要分享你自己的账号，请打开[你的个人资料](/docs/using/profiles/linux#share-your-public-key)。
 
 ## 导出联系人
 
 > 导出的联系人文件可在 White Noise 之外读取。其中包含名称、公钥、你的私人昵称和屏蔽状态。请把它保存在合适的位置，并在分享之前检查。
 
-1. 打开 Contacts。
+1. 打开 **People**。
 2. 在联系人栏底部，点击 **Export CSV**（导出 CSV）或 **Export JSON**（导出 JSON）。
 3. 在保存对话框中选择文件保存位置。
 
-只有在你已有联系人时才会出现这些按钮。这是联系人列表的导出，不是对你的账号、消息或群组加密状态的备份。
+有联系人后，这些按钮才会出现。导出的文件只包含联系人列表，无法备份你的账号、消息、私有备注或群组加密状态。
 
-<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="空白的 People 栏，包含 Search contacts 和 Import contacts 控件。" loading="lazy" width="365" height="250" /></a><figcaption class="type-small">People 栏包含联系人搜索和 Import contacts。导出控件在有联系人之后才会出现。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/linux/contacts.svg"><img src="/docs/linux/contacts.svg" alt="较早版本中没有联系人的 People 栏，显示联系人搜索和 Import contacts 控件。" loading="lazy" width="365" height="250" /></a><figcaption class="type-small">较早版本的 People 栏，提供联系人搜索和 Import contacts。有联系人后才会出现导出控件。选择图片可放大。</figcaption></figure>
 
 ## 导入联系人
 
 > 导入会通过关注操作把人员添加到你的 Nostr 联系人列表。你发布的联系人列表并不是私人通讯录。新添加的记录会在本地恢复昵称和屏蔽状态。
 
-1. 打开 Contacts，点击栏底部的 **Import contacts**（导入联系人）。
+1. 打开 **People**，然后点按栏底部的 **Import contacts**。
 2. 选择联系人的 `.csv` 或 `.json` 导出文件。
-3. 等待结果，其中会报告有多少联系人已添加、已跳过或失败。
+3. 等待界面显示 **Contacts imported:**，以及添加、跳过和失败的数量。
 
-已有联系人和重复的公钥会被跳过，而不是被覆盖。导入的名称不会取代对方已发布的个人资料名称，后者是从 Nostr 获取的。
+现有联系人和重复的公钥会被跳过，并保持原样。应用会从 Nostr 获取联系人的公开名称，导入的名称不会替换它。
 
-请以 White Noise Linux 导出的文件为格式参照。CSV 文件需要完全一致的表头 `name,npub,nickname,blocked`，其中 blocked 列填 `true` 或 `false`。JSON 文件需要一个记录数组，每条记录恰好包含 `name`、`npub`、`nickname`（字符串）和 `blocked`（布尔值）。每个公钥都必须是有效的 `npub`。
+请以 White Noise 桌面应用导出的文件为格式示例。CSV 文件的表头必须为 `name,npub,nickname,blocked`，其中 blocked 列填入 `true` 或 `false`。JSON 文件必须是由记录组成的数组，每条记录必须正好包含 `name`、`npub`、`nickname`（字符串）和 `blocked`（布尔值）。每个公钥都必须是有效的 `npub`。
 
-如果导入失败，请修正所指出的记录，然后重新导入。如果是中继器错误，请先查看 [Linux 设置](/docs/settings/linux)再重试；已添加的联系人会被跳过。
+如果导入失败，请修正提示所指的记录后重试。遇到中继器错误时，请先参阅 [Linux 和 Windows 设置](/docs/settings/linux#connection)中的 **Settings > Connection**，再重试。已添加的联系人会自动跳过。
 
 ## 移除或屏蔽某人
 
 > 移除联系人会改变你已发布的联系人列表。它不会让你们任何一方退出你们已共同所在的群组。
 
-在联系人页面上，选择 **Remove contact**（移除联系人）并确认 **Remove**（移除）。
+在联系人页面选择 **Remove contact**，查看 **Remove this contact?** 提示，然后选择 **Remove** 确认。
 
-屏蔽是另一个独立的本地操作。选择 **Block**（屏蔽）并确认，即可隐藏对方的消息，并阻止与对方私聊。该屏蔽不会发布任何内容。**Unblock**（取消屏蔽）可撤销。屏蔽不会把对方从共同群组中移除，也不会清除对方已经收到的消息；参阅[隐私控制](/docs/using/privacy/linux)。
+屏蔽是单独的本地操作。选择 **Block** 并确认后，对方的消息会隐藏，你也无法与对方私聊。屏蔽不会发布任何内容。选择 **Unblock** 可解除屏蔽。屏蔽不会将对方从你们共同加入的群组中移除，也不会删除对方已收到的消息。参阅[隐私控件](/docs/using/privacy/linux)。
 
 ## 相关内容
 

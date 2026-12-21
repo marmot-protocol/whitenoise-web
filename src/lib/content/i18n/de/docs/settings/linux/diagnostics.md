@@ -1,12 +1,14 @@
-# Linux-Diagnose und lokale Protokolle
+# Diagnose und lokale Protokolle unter Linux und Windows
 
-Linux hat einen Schalter zum Teilen von Diagnosedaten und eine separate Aufzeichnung von Audit-Protokollen. Beide sind aus, bis du sie aktivierst. Das Einschalten des einen ist nicht dasselbe wie das Einschalten des anderen.
+<a id="linux-diagnostics-and-local-logs"></a>
 
-Der Text folgt dem [geprüften Linux-Quellstand](/docs/compatibility#linux). Die Screenshots zeigen `v2026.10.6-build.1` mit synthetischen Offline-Daten. Bedienelemente können abweichen; clientübergreifende Nachrichten und die vollständige Wiederherstellung wurden nicht verifiziert. Die Steuerung und die Angaben zur Aufbewahrung unter Linux unterscheiden sich von den Anleitungen für Android und iOS.
+White Noise hat unter Linux und Windows getrennte Einstellungen für das Teilen von Diagnosedaten und die Aufzeichnung von Audit-Protokollen. Beide sind zunächst deaktiviert und lassen sich unabhängig voneinander einschalten.
+
+Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/docs/compatibility#linux-and-windows)) und gilt für Windows und Linux. Die Screenshots zeigen die Linux-App in Version `v2026.10.6-build.1` mit Testdaten im Offlinebetrieb. Der Nachrichtenaustausch zwischen verschiedenen Clients und die vollständige Wiederherstellung wurden nicht geprüft. Die Einstellungen und Angaben zur Aufbewahrung unterscheiden sich von den Anleitungen für Android und iOS.
 
 ## Nutzung und Diagnose teilen
 
-Öffne **Einstellungen > Erweitert > Datenschutz** und suche dann **Nutzung und Diagnose teilen**.
+Öffne **Einstellungen > Datenschutz & Speicher** und suche unter **Nutzungsberichte** nach **Nutzung und Diagnose teilen**.
 
 Wenn es aktiviert ist, teilt es aggregierte Leistungsmessungen und Relay-Diagnosedaten. Der Hinweis listet auf:
 
@@ -14,23 +16,23 @@ Wenn es aktiviert ist, teilt es aggregierte Leistungsmessungen und Relay-Diagnos
 - App- und Gerätedetails, einschließlich App-Version und Informationen zum Betriebssystem.
 - Relay-Bezeichnungen.
 
-Der Collector erhält außerdem deine IP-Adresse. Nachrichteninhalte sowie Konto- und Gruppenkennungen sind aus diesem Diagnosestrom ausgeschlossen. Der Export von Nutzungsereignissen ist im geprüften Quellstand nicht konfiguriert; der Name des Schalters sollte nicht als Versprechen gelesen werden, dass jede Art von Produktanalyse erhoben wird.
+Der Empfänger der Metriken erhält außerdem deine IP-Adresse. Nachrichteninhalte sowie Konto- und Gruppenkennungen sind von diesem Diagnosedatenstrom ausgeschlossen. In dieser Version ist der Export von Nutzungsereignissen nicht eingerichtet. Der Name der Einstellung besagt nicht, dass die App jede Art von Nutzungsanalyse erfasst.
 
-Der standardmäßige Metrik-Collector ist `https://otlp.ipf.dev/v1/metrics`. Eine eigene Konfiguration `observability.toml` kann das Ziel ändern. Seine Aufbewahrungsrichtlinie wird vom geprüften Linux-Quellstand nicht verifiziert, daher begründen die Aufbewahrungsfristen aus den Handy-Anleitungen keine Aufbewahrungsgarantie für Linux.
+Der voreingestellte Empfänger für Metriken ist `https://otlp.ipf.dev/v1/metrics`. Eine angepasste `observability.toml` kann das Ziel ändern. Laut App ist die Aufbewahrungsrichtlinie nicht überprüft. Die in den Mobilanleitungen angegebenen Aufbewahrungsfristen gelten daher nicht als Zusage für die Desktop-App.
 
 Schalte die Option aus, um künftige Diagnose-Uploads zu stoppen. Bereits gesendete Daten lassen sich nicht zurückrufen. Wenn die Änderung der Einstellung fehlschlägt, zeigt die App **Die Diagnosefreigabe konnte nicht geändert werden. Bitte versuche es erneut.** Betrachte eine fehlgeschlagene Änderung nicht als Bestätigung, dass das Teilen aktiviert ist.
 
 ## Audit-Protokolle aufzeichnen und ansehen
 
-Öffne **Einstellungen > Erweitert > Audit-Protokolle**. Schalte **Audit-Protokolle** nur ein, wenn du Gruppendiagnoseaktivität aufzeichnen musst. Die Seite beschreibt Kennungen als gehasht; Hashing allein macht ein Protokoll nicht sicher genug, um es zu veröffentlichen.
+Öffne **Einstellungen > Erweitert** und suche nach **Audit-Protokolle**. Aktiviere **Audit-Protokolle** nur, wenn du Diagnoseaktivitäten von Gruppen aufzeichnen musst. Laut App werden Kennungen gehasht. Hashes allein machen ein Protokoll nicht sicher genug für eine Veröffentlichung.
 
 Wähle **Aktualisieren**, um **Audit-Protokolldateien** neu zu laden. Jede Zeile zeigt einen Dateinamen, die Größe und, wenn verfügbar, die Änderungszeit. Ist die Liste leer, steht dort **Keine Audit-Protokolldateien.**
 
 Die Seite bietet einen Schalter zum Aufzeichnen und das Löschen von Dateien, nicht die Steuerung **Neueste Audit-Protokolle exportieren** oder **Gruppendiagnoseprotokolle teilen** vom Handy. Das Ausschalten des Teilens von Metriken schaltet diese Aufzeichnung nicht aus.
 
-Der Client konfiguriert außerdem einen Audit-Tracker-Dienst unter `https://goggles.ipf.dev/api/v1/audit-logs/`, sofern nichts überschrieben wird. Die geprüfte Oberfläche belegt weder das Upload-Verhalten noch die Aufbewahrungsrichtlinie dieses Dienstes. Gehe nicht davon aus, dass eine lokale Protokollliste bedeutet, dass Protokolle nie übertragen werden können, und wende die Ausschlüsse von Kennungen des Metrikstroms nicht auf Audit-Protokolle an.
+Sofern die Konfiguration kein anderes Ziel vorgibt, verwendet der Client `https://otlp.whitenoise.chat/v1/logs` als Empfänger für Audit-Protokolle. Aus der App-Oberfläche geht weder hervor, wie dieser Dienst Daten erhält, noch wie lange er sie aufbewahrt. Auch wenn Protokolle in einer lokalen Liste stehen, können sie übertragen werden. Die Regeln zu Kennungen im Metrik-Datenstrom gelten nicht automatisch für Audit-Protokolle.
 
-<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Reiter Audit-Protokolle mit ausgeschalteter Aufzeichnung, Aktualisieren und einer leeren Liste von Protokolldateien." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Die Audit-Aufzeichnung ist vom Teilen von Diagnosedaten getrennt. Dieses isolierte Konto hat keine aufgezeichneten Audit-Dateien. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/linux/audit-logs.svg"><img src="/docs/linux/audit-logs.svg" alt="Einstellungen für Audit-Protokolle in einer früheren Version mit ausgeschalteter Aufzeichnung, Aktualisieren und leerer Protokollliste." loading="lazy" width="1036" height="340" /></a><figcaption class="type-small">Das Aufzeichnen von Audit-Protokollen ist vom Teilen der Diagnosedaten getrennt. Für dieses isolierte Konto wurden keine Audit-Dateien aufgezeichnet. Wähle das Bild zum Vergrößern aus.</figcaption></figure>
 
 ## Ein Protokoll löschen
 
@@ -44,8 +46,8 @@ Schalte auch **Audit-Protokolle** aus, wenn die Aufzeichnung enden soll. Die Dat
 
 ## Einen hilfreichen Problembericht zusammenstellen
 
-Beginne mit der App-Version unter **Einstellungen > Über**, deinem Paketformat (AppImage, Flatpak oder Tarball), der Linux-Distribution und einer kurzen Beschreibung dessen, was du getan hast. Gib den Fehlertext an und ob das Konto einen lokalen Schlüssel oder einen Remote-Signer verwendet. Notiere bei Verbindungsproblemen die Zahl der verbundenen Relays unter **Netzwerk & Relays**.
+Nenne zuerst die App-Version unter **Einstellungen > Hilfe & Info**, dein Paket (Windows-Installationsprogramm oder portable ZIP-Datei, AppImage, Flatpak oder Tarball), deine Windows-Version oder Linux-Distribution und deine letzten Arbeitsschritte. Füge den Fehlertext hinzu und sag, ob das Konto einen lokalen Schlüssel oder einen Remote-Signer verwendet. Notiere bei Verbindungsproblemen die Anzahl verbundener Relays unter **Einstellungen > Verbindung > Relay-Status**.
 
-**Erweitert > Entwickler > Entwicklermodus** fügt **Debug** und Werkzeuge zur Prüfung von Schlüsselpaketen hinzu. Technische Bildschirme können Konto- und Gruppeninformationen offenlegen. Prüfe Screenshots und Protokolle vor dem Senden; nimm niemals einen nsec, ein Tresor-Passwort, ein Kopplungsgeheimnis des Signers oder ein Backup-Passwort auf.
+**Einstellungen > Erweitert > Entwicklermodus** blendet **Debug** und den **KP-Inspektor** ein. Technische Anzeigen können Konto- und Gruppeninformationen preisgeben. Prüfe Screenshots und Protokolle vor dem Weitergeben und lasse nsec, Tresor-Passwort, Kopplungsgeheimnis eines Signers und Backup-Passwort weg.
 
-In diesen Anleitungen gibt es kein durchgängig geprüftes Verfahren zum Export von Protokollen unter Linux. Frage den Support, welche Datei er braucht und wie du sie sendest, bevor du Dateien aus den Ordnern der App kopierst. Siehe [Ein Problem melden](/docs/troubleshooting/report-problem) und die [Datenschutzerklärung](/privacy).
+Diese Anleitungen beschreiben keinen überprüften Protokollexport. Frag den Support, welche Datei er braucht und wie du sie senden sollst, bevor du Dateien aus den App-Ordnern kopierst. Siehe [Ein Problem melden](/docs/troubleshooting/report-problem) und die [Datenschutzerklärung](/privacy).

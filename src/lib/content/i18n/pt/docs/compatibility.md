@@ -1,6 +1,6 @@
 # Compatibilidade
 
-Esta página lista as versões publicadas e as bases de código-fonte com as quais estes guias foram verificados. Os outros guias apontam para cá para concentrar os detalhes de versão em um só lugar. Para os apps de celular, vá para [Download](/download). Para os pacotes do Linux, veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
+Esta página lista as versões e o código-fonte usados para verificar os guias. Os outros guias apontam para cá para reunir as informações de versão em um só lugar. Para aplicativos móveis, veja [Baixar](/download). Para pacotes para Windows e Linux, veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
 
 ## Versões de referência por plataforma
 
@@ -27,17 +27,15 @@ As capturas de tela do Android em outros idiomas foram feitas com a compilação
 
 <a id="linux"></a>
 
-### Linux
+### Linux e Windows
 
-Há pacotes disponíveis para x86-64, com um tarball portátil para ARM64. O [GitHub Releases](https://github.com/marmot-protocol/whitenoise-linux/releases) oferece AppImage, Flatpak e tarballs portáteis. Os tarballs portáteis exigem glibc 2.39 ou mais recente.
+O aplicativo para computador funciona no Windows 10 ou mais recente e no Linux. As [versões no GitHub](https://github.com/marmot-protocol/whitenoise-linux/releases) incluem um instalador e um ZIP portátil para Windows x86-64, um AppImage e um Flatpak para x86-64 e arquivos compactados portáteis para x86-64 e ARM64. Os arquivos compactados portáteis exigem glibc 2.39 ou mais recente. Veja [Instalar e configurar o White Noise](/docs/get-started/install/linux).
 
-- Última versão pública: `v2026.10.6-build.1`.
-- Código-fonte revisado: `7d961e3526b534bd7283e5d409677806c5c64f2c`.
-- Origem das capturas de tela: compilação publicada `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`.
-- Evidências: o tarball portátil para x86-64 teve o checksum verificado, foi iniciado e navegado com o driver de vídeo fictício do SDL, contas sintéticas e a rede desativada. As capturas de tela preservam os pixels renderizados pelo app; as legendas distinguem rascunhos de mensagens enviadas.
-- Verificações pendentes: instalação do AppImage e do Flatpak, assinantes remotos, recuperação completa, integração com as notificações da área de trabalho e entrega entre clientes diferentes. As capturas de tela não estabelecem quais controles mais novos do código-fonte estão na versão publicada.
-
-Os controles de novo chat variam entre essas versões de referência. A compilação publicada abre um formulário de endereço e nome do grupo e permite um grupo sem outro membro. O código-fonte revisado usa um seletor de contatos, seguido de **New group** (Novo grupo), e exige um primeiro membro. Os guias descrevem o código-fonte revisado; as capturas de tela ficam ao lado de controles presentes na versão publicada capturada.
+- Versão estável mais recente: `v2026.11.27-build.2`, publicada em 27 de novembro de 2026.
+- Código-fonte revisado: o commit da versão, `084ac37092f613167f255546fb26e331540aeb98`.
+- Origem das capturas: a versão anterior `v2026.10.6-build.1`, compilação `acbc3bb812c4676b550b0b42451c8ec2fcc64ec8`. Foi verificado o hash do arquivo compactado portátil para x86-64. A navegação no aplicativo foi testada com o driver de vídeo simulado do SDL, contas fictícias e conexão de rede desligada. As legendas indicam onde a versão atual tem outra aparência.
+- Verificações no Windows: a lista de arquivos da versão, o arquivo `SHA256SUMS.txt`, o cabeçalho do instalador, que não tem assinatura de código, e a lista de arquivos do ZIP portátil. O local de instalação, a pasta de dados, as atualizações e o funcionamento da desinstalação foram conferidos no código do aplicativo e no atualizador Velopack 1.2.158.
+- Verificações pendentes: execução dos dois pacotes para Windows, instalação do AppImage e do Flatpak, assinadores remotos, dispositivos vinculados, recuperação completa, integração com as notificações do sistema e entrega de mensagens entre clientes diferentes.
 
 ### Computador do conector de agentes
 
@@ -46,11 +44,11 @@ O guia de configuração atual no site lista Mac e Linux. O suporte ao Windows �
 ## O que isso significa
 
 - As instruções de iOS e Android usam os códigos-fonte revisados acima. As capturas de tela do iOS abrangem duas compilações locais identificadas separadamente. Se um controle for diferente, compare a versão do seu app com a versão de referência dessa plataforma e atualize o app quando houver uma versão mais nova.
-- As instruções do Linux usam o código-fonte revisado acima, que pode incluir controles mais novos que a versão pública. O app do Linux usa um cofre criptografado por senha e tem seu próprio procedimento de backup; as instruções de recuperação do celular não se aplicam a esse cofre.
+- As instruções para Linux e Windows seguem a versão estável mais recente. O aplicativo para computador usa um cofre criptografado com senha e tem seu próprio procedimento de backup. As instruções de recuperação para o celular não se aplicam a esse cofre.
 - As capturas de tela de dispositivos usam dados de teste sintéticos e mostram como navegar pelo app. A entrega de mensagens entre dispositivos reais ficou fora do escopo delas. As ilustrações adicionais do app usam as renderizações de referência da interface registradas no projeto Android, no código-fonte revisado. Elas ilustram os controles sem afirmar que esses recursos foram executados em um dispositivo.
 - Os guias foram verificados com essas fontes e continuam sem teste de ponta a ponta em cada versão.
 - Versões diferentes do app e clientes diferentes continuam sem teste em conjunto como um todo.
-- Os dispositivos vinculados ainda estão em desenvolvimento. Uma segunda instalação não sincroniza seu histórico.
+- Os dispositivos vinculados são um recurso novo no aplicativo para Linux e Windows que não foi testado para estes guias. Sem vincular os dispositivos, uma segunda instalação não sincroniza seu histórico.
 - Os conectores de agentes rodam no seu computador Mac ou Linux, separados do app de celular.
 
 Para o código-fonte do MDK fixado, a toolchain do Rust e o resultado do teste focado, veja [Início rápido da compilação](/docs/build/quickstart).
@@ -59,7 +57,7 @@ Para o código-fonte do MDK fixado, a toolchain do Rust e o resultado do teste f
 
 No iPhone, abra Ajustes, depois Geral, depois Armazenamento do iPhone, e selecione White Noise para ver a versão instalada. No Android, abra **Configurações > Ajuda e suporte > Ajuda > Sobre e licenças**. **Versão** e **Compilação** mostram o que está instalado. Compare com os nomes das versões no GitHub Releases, como `android-v2026.11.17`. Os detalhes do app White Noise nas configurações do sistema do Android também mostram a versão.
 
-No Linux, abra **Settings > About** (Configurações > Sobre) e compare a versão com a tag da versão do Linux no GitHub.
+No Windows e no Linux, abra **Settings > Help & about** e compare o número da versão com a tag da versão do aplicativo no GitHub.
 
 ## Informar um problema
 
