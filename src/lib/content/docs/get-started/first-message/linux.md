@@ -2,7 +2,7 @@
 
 Both people need White Noise or another compatible Marmot client, with a connected account and published invitation keys. A Nostr public key, beginning with `npub`, identifies the person; a Nostr profile alone does not mean they are ready to receive encrypted chat invitations.
 
-Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
+Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
 ## Check your setup
 

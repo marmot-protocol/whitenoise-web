@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "Download",
-        "description": "Get White Noise free for iPhone from the App Store, or for Android from Zapstore, Google Play or GitHub. No phone number or email required."
+        "description": "Get White Noise free for iPhone from the App Store, for Android from Zapstore, Google Play or GitHub, and for Windows and Linux from GitHub. No phone number or email required."
     },
     "schema": {
-        "description": "Download the White Noise private messenger for iPhone and Android."
+        "description": "Download the White Noise private messenger for iPhone, Android, Windows and Linux."
     },
     "intro": {
         "title": "Download White Noise",
-        "description": "It takes two taps to create a profile."
+        "description": "White Noise runs on iPhone, Android, Windows and Linux. On a phone, it takes two taps to create a profile."
     },
     "options": {
         "iphone": {
@@ -18,10 +18,20 @@
         "android": {
             "name": "Android",
             "requires": "Requires Android 11 or newer."
+        },
+        "windows": {
+            "name": "Windows",
+            "requires": "Requires Windows 10 or newer on a 64-bit Intel or AMD PC. The installer needs no administrator rights, and the portable zip runs without installing."
+        },
+        "linux": {
+            "name": "Linux",
+            "requires": "AppImage and Flatpak for x86-64, plus portable tarballs for x86-64 and ARM64 that need glibc 2.39 or newer."
         }
     },
     "stores": {
-        "githubRelease": "GitHub Release"
+        "githubRelease": "GitHub Release",
+        "windowsInstaller": "Installer (.exe)",
+        "windowsPortable": "Portable (.zip)"
     },
     "setUp": "Set up on {platform}",
     "firstMessage": {
@@ -38,6 +48,7 @@
         },
         "iphone": "First chat on iPhone",
         "android": "First chat on Android",
+        "desktop": "First chat on Windows or Linux",
         "faq": "See all questions"
     }
 }

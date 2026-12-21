@@ -27,7 +27,7 @@ export const repositoryGroups = [
             },
             {
                 key: "linux",
-                name: "Linux",
+                name: "Linux & Windows",
                 href: "https://github.com/marmot-protocol/whitenoise-linux",
             },
         ],

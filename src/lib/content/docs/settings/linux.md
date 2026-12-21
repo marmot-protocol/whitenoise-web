@@ -2,7 +2,7 @@
 
 Open **Settings** from the navigation rail. Settings groups its pages into categories, and **Search settings** finds a control by name. The paths below use the English labels.
 
-Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux)) and applies on Windows and Linux unless a section says otherwise. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
+Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux unless a section says otherwise. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
 <figure><a href="/docs/linux/settings-overview.svg"><img src="/docs/linux/settings-overview.svg" alt="Settings categories in an earlier release, including Appearance, General, Notifications, Keys and identity, Storage and Advanced." loading="lazy" width="1036" height="580" /></a><figcaption class="type-small">Settings in an earlier release. The current release names its categories Account &amp; devices, Appearance, Notifications, Chats, Language &amp; speech, Privacy &amp; storage, Connection, Advanced and Help &amp; about. Select the image to enlarge.</figcaption></figure>
 

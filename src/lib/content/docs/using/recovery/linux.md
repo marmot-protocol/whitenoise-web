@@ -2,7 +2,7 @@
 
 Back up each identity before removing an account, deleting a vault, uninstalling White Noise or moving to another computer. Your vault password, an identity export and the settings backup protect different things.
 
-Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
+Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
 ## Know what each backup covers
 

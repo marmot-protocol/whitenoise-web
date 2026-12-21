@@ -10,9 +10,10 @@ import TextLink from "#lib/components/system/TextLink.svelte";
 import { href, t, tp } from "#lib/i18n/page.js";
 import { canonicalUrl } from "#lib/seo.js";
 
-// Store names are product names and stay as written; GitHub Release is a message.
+// Store names are product names and stay as written; GitHub Release and package names are messages.
+// Desktop entries share the linux guide slugs; each desktop system gets its own card.
 const options: {
-    key: "iphone" | "android";
+    key: "iphone" | "android" | "windows" | "linux";
     setup: string;
     downloads: {
         label?: string;
@@ -46,13 +47,38 @@ const options: {
             },
         ],
     },
+    {
+        key: "windows",
+        setup: "/docs/get-started/install/linux#windows",
+        downloads: [
+            {
+                message: "stores.windowsInstaller",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Setup.exe",
+            },
+            {
+                message: "stores.windowsPortable",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest/download/WhiteNoise-win-Portable.zip",
+                variant: "secondary",
+            },
+        ],
+    },
+    {
+        key: "linux",
+        setup: "/docs/get-started/install/linux",
+        downloads: [
+            {
+                message: "stores.githubRelease",
+                href: "https://github.com/marmot-protocol/whitenoise-linux/releases/latest",
+            },
+        ],
+    },
 ];
 const schema = $derived({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
-    operatingSystem: ["iOS", "Android"],
+    operatingSystem: ["iOS", "Android", "Windows", "Linux"],
     description: t("schema.description"),
     url: canonicalUrl(href("/download")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -102,6 +128,7 @@ const schema = $derived({
             <div class="download-help-links">
                 <TextLink href={href("/docs/get-started/first-message/ios")}>{t("firstMessage.iphone")}</TextLink>
                 <TextLink href={href("/docs/get-started/first-message/android")}>{t("firstMessage.android")}</TextLink>
+                <TextLink href={href("/docs/get-started/first-message/linux")}>{t("firstMessage.desktop")}</TextLink>
                 <TextLink href={href("/faq")}>{t("firstMessage.faq")}</TextLink>
             </div>
         </div>
