@@ -40,9 +40,9 @@ Both devices need an up-to-date version of White Noise and must be online. The d
 2. On the new device, open **Settings > Devices**, tap **Link to Another Device**, then tap **Start Linking**. The request expires after 10 minutes.
 3. On the device that has your chats, tap the A device wants to link banner on the chat list, or the request under **Link Requests** in **Settings > Devices**.
 4. **Did You Start This?** asks you to confirm that you started the link and that the new device is in front of you. If both are true, tap **The New Device Is With Me**. This button becomes available after a few seconds, or after a longer wait while you're on a phone call.
-5. Tap **Unlock to Show Emoji** and use Face ID, Touch ID or your passcode.
+5. Tap the button to show the emoji and authenticate with Face ID, Touch ID or your passcode.
 6. Check that both devices show the same emoji, in the same order. On the new device, tap **They Match**.
-7. On the device that has your chats, you can change the new device's name and the **Add to All My Chats** and **Bring Chat History** switches. Both are on by default. Then tap **They Match — Link Device**.
+7. On the device that has your chats, you can change the new device's name and the **Add to All My Chats** and **Bring Chat History** switches. Both are on by default. Then confirm that the emoji match to link the device.
 
 The new device then shows **Device Linked**, and you can name it there with **Save Name**. Chats appear on it as your other device adds it. Chats that need an app update turn on once everyone in them updates White Noise. See [Linked devices in a chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 
@@ -79,7 +79,7 @@ If another of your devices removes this one, **Device Unlinked** appears, and th
 
 **Sign-Ins to Review** lists sign-ins to this profile that this device doesn't recognize. Tap **Check Now** to look again.
 
-- If a sign-in is yours, tap it, or open its actions menu and choose **This Was Me — Link Device…**. Then follow the steps on that device.
+- If a sign-in is yours, tap it or choose the option in its actions menu to confirm and link the device. Then follow the steps on that device.
 - **Not Now** leaves it for later.
 - **This Wasn’t Me** asks **Mark Sign-In as Not You?**. Your devices will then refuse to link that sign-in and warn you about it. This is hard to undo, so use it only if you didn't sign in there.
 - **No, Start Fresh** stops asking about earlier sign-ins. After that, only chats you're invited to from then on appear on this device. You can still link it to one of your other devices later.
