@@ -24,6 +24,15 @@ On the **New Chat** screen, tap **Invite to White Noise**. Then tap **Share Invi
 
 A group that starts with just you needs a name. Unnamed groups display their members' names instead, and you can add members after creating the group.
 
+## Share someone's profile in a chat
+
+**Choosing a person sends their profile right away.** The message holds their public name and npub, never a private nickname you gave them.
+
+1. In a chat, tap **+** in the composer, then tap **User**.
+2. Under **People**, pick someone, or search by name, npub or NIP-05 address.
+
+Expected result: White Noise shows the message as a profile card that opens the profile when tapped. Other apps may show it as the name and npub in plain text.
+
 ## Help others find you
 
 Tap the profile card at the top of **Settings** to open **Share & Connect**, where you can share your profile URL or picture, or show your QR code. See [Your profile on iOS](/docs/using/profiles/ios).

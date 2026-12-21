@@ -12,7 +12,7 @@ For an Android or iOS encrypted identity backup, first follow [Encrypted backup 
 
 1. Start on the device that already has the account. If the app opens but misbehaves, restart it and work through [Connection](/docs/troubleshooting/connection) before you change anything else.
 2. Keep the existing installation. Conversation data lives on the device, so treat reinstalling or clearing storage as a last resort.
-3. Moving to a new device? Import your private key there to keep the same identity, and expect to start fresh. Earlier conversations and their encryption state stay on the old device. Use the profile on one device; White Noise does not synchronize conversation history between installations.
+3. Moving to a new device? Import your private key there to keep the same identity, and expect to start fresh. Earlier conversations and their encryption state stay on the old device. Use the profile on one device; White Noise does not synchronize conversation history between installations. On iOS, you can instead link the new device to one that already has the profile. Only chats with linked devices turned on appear on it; see [Devices](/docs/settings/ios#devices) and [Linked devices in a chat](/docs/using/groups/ios#linked-devices-in-a-chat).
 4. If your device or key may have been stolen, treat the identity as compromised and warn your contacts through another trusted channel. Messages already stored on the stolen device remain there, because encryption cannot erase them.
 5. Share only your public key (`npub`). Keep your private key out of chats and support requests, and keep it out of agent prompts as well.
 

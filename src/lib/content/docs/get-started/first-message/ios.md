@@ -16,6 +16,8 @@ If you already have a chat with that person, White Noise asks you to pick an exi
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="New Chat screen with New Group, Scan QR Code and a name or npub search field." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Search by name or npub at the bottom, or choose Scan QR Code. This example has no existing contacts. Select the image to enlarge.</figcaption></figure>
 
+On iPad, the chat list and the open chat can sit side by side. Until you choose a chat, the right side shows **Select a Chat**.
+
 ## Send your first message
 
 1. Open the new chat and look for the prompt inviting you to send the first message.

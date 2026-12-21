@@ -4,7 +4,7 @@ Your private key (nsec) is how you get back into this profile. Back it up before
 
 ## What a key backup restores
 
-A private key backup restores your identity: your profile and the ability to sign in as yourself. Message history and group encryption (MLS) state live on the device where they were created and stay out of the backup. If you move to a new iPhone with only your key, your identity moves with you and your conversations remain on the old device. To rejoin groups from a new device, ask members to invite you again.
+A private key backup restores your identity: your profile and the ability to sign in as yourself. Message history and group encryption (MLS) state live on the device where they were created and stay out of the backup. If you move to a new iPhone with only your key, your identity moves with you and your conversations remain on the old device. While the old device still has White Noise signed in to this profile, you can [link the new iPhone](/docs/get-started/install/ios#link-this-iphone) to it to bring chats over. Older chats turn on once everyone updates White Noise. Without a linked device, ask members to invite you again to rejoin groups.
 
 ## Encrypted backup import
 
@@ -20,7 +20,7 @@ Open **Settings > Profile Keys**. Under **Back Up Your Private Key**, choose how
 2. In the **Encrypted Private Key** sheet, enter a **Password** and **Confirm Password**, then tap **Export**.
 3. The share sheet opens with your encrypted backup as ncryptsec1 text. Pick a safe destination, such as a password manager, and finish saving it there.
 
-Expected result: the ncryptsec1 text is stored in the place you picked. Tapping **Export** only hands the text to the share sheet, so open the destination and check the backup arrived. White Noise never stores the password. Use a long, unique one, and keep it safe and separate from the backup, because you need both to restore.
+Expected result: the ncryptsec1 text is stored in the place you picked. Tapping **Export** only hands the text to the share sheet, so open the destination and check the backup arrived. White Noise never stores the password. It must be at least 12 characters, and **Export** stays off until both fields match. A **Weak**, **Fair** or **Strong** meter appears as you type; it's a rough guide only. Keep the password safe and separate from the backup, because you need both to restore.
 
 **Without a password**
 
@@ -48,7 +48,7 @@ The **Sign-In Recovery** screen also has **Remove Profile from This Device**. It
 
 ## Sign out
 
-In Settings, tap **Sign Out**. Leave **Wipe Local Data** off and tap **Sign Out** to keep this profile and its chats on this device. Afterward, the profile appears under **Ready to sign in**, and its **Sign In** button still asks for the private key. Tap **Sign In with Another Account** to use a different key. Turning on **Wipe Local Data** erases this profile’s chats and media, plus its secret key, from this device instead, so back up your key first. Wiping can take up to a minute; keep White Noise open. If **Cleanup Details** appears, some cleanup failed and it shows what may remain.
+In Settings, tap **Sign Out**. Leave **Wipe Local Data** off and tap **Sign Out** to keep this profile and its chats on this device. Afterward, the profile appears under **Ready to sign in**, and its **Sign In** button still asks for the private key. Tap **Sign In with Another Account** to use a different key. Turning on **Wipe Local Data** erases this profile’s chats and media, plus its secret key, from this device instead, so back up your key first. If this profile has other linked devices, they keep the chats they’re in and finish removing this device from them, and you leave any other chats. Wiping can take up to a minute, or about 30 seconds with linked devices; keep White Noise open. If **Cleanup Details** appears, some cleanup failed and it shows what may remain. Its **Your Other Devices** section says if your other devices couldn’t be reached. They may still list this device until you remove it from one of them.
 
 ## Delete a profile
 
@@ -60,6 +60,14 @@ In Settings, tap **Sign Out**. Leave **Wipe Local Data** off and tap **Sign Out*
 4. Under **Profile name**, type the profile name exactly, then tap **Delete Profile**. This can take up to a minute, so keep White Noise open.
 
 Expected result: the profile is signed out and its local data is removed from this iPhone. If **Cleanup Details** appears, some cleanup failed and it shows what may remain.
+
+If this profile has other linked devices, the warning says so: those devices keep the chats they’re in and finish removing this one from them.
+
+## When another device unlinks this one
+
+If another of your devices removes this iPhone, White Noise shows **Device Unlinked**. This iPhone is signed out of that profile and no longer gets its messages. **Remove from This Device** deletes the profile and its chats from this iPhone. Tap it to remove them, or **Later** to keep the local copy for now.
+
+If you later sign in again with the same key, White Noise asks **Remove Unlinked Profile?** Removing it deletes this device’s copy of the profile’s chats. Tap **Remove and Sign In** to continue, then [link this iPhone](/docs/get-started/install/ios#link-this-iphone) again if you want your chats here. Tap **Cancel** to stop.
 
 To remove every profile and all White Noise data at once, use **Erase App Data**, described in Privacy and security settings.
 

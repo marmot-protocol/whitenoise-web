@@ -44,7 +44,7 @@ Exports keep the complete original JSONL, including event details, and logs can 
 
 ## Other tools
 
-With **Developer Tools** on, **Chat Debug Mode** adds technical conversation details, and **Key Packages** and **Startup Diagnostics** show technical information for testing. **Audit Delivery** shows the state of this profile's log uploads. If delivery pauses, **Resume Delivery** tries again. **Usage and diagnostics** has a **Refresh** action that reloads your sharing choice.
+With **Developer Tools** on, **Chat Debug Mode** adds technical conversation details, and **Key Packages** and **Startup Diagnostics** show technical information for testing. **Simulate Lockdown Mode** applies the [Lockdown Mode](/docs/using/privacy/ios#lockdown-mode) media, avatar, link preview and GIF defaults on this device for testing. **Audit Delivery** shows the state of this profile's log uploads. If delivery pauses, **Resume Delivery** tries again. **Usage and diagnostics** has a **Refresh** action that reloads your sharing choice.
 
 ## Report a problem
 

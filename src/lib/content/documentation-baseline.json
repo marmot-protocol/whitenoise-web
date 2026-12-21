@@ -1,5 +1,5 @@
 {
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-20",
     "android": {
         "minimumOS": "Android 11",
         "channel": "GitHub Releases; screenshots use the separate CI preview channel",
@@ -11,12 +11,12 @@
         "captureSource": "045fd9be34aa05de3347a9337622c6a671a8a703"
     },
     "ios": {
-        "source": "c2ee45e980f71f175abba1948022163a9bc11cf1",
-        "version": "2026.11.16 (52)",
+        "source": "0d165f0a4243c55a2b9b3594cb31cea6380441cc",
+        "version": "2026.12.18 (61)",
         "minimumOS": "iOS 18",
-        "channel": "App Store version 2026.11.16, released 2026-11-18; store build number not published, reviewed source includes build 52",
-        "evidence": "source-reviewed; selected controls navigated in a local simulator build",
-        "screenshots": "Selected local simulator captures, including custom emoji, stickers and dictation controls; live speech, delivery and recovery unverified",
+        "channel": "App Store version 2026.11.16 on 2026-12-20; reviewed source is the 2026.12.18 (61) Production TestFlight build on master, not yet on the App Store",
+        "evidence": "source-reviewed; images from earlier local simulator builds",
+        "screenshots": "Selected local simulator captures from 2026.11.16 (52) and 2026.11.10 (48); screens added since then have no images; live speech, delivery, linking and recovery unverified",
         "behaviorQualification": "Physical-device and release validation pending",
         "captureBuilds": [
             {
