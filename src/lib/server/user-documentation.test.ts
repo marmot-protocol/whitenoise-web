@@ -41,7 +41,7 @@ describe("user documentation registry", () => {
             expect(page.slug).toMatch(/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/);
             expect(page.title.length).toBeGreaterThan(3);
             expect(page.markdown).toContain(`# ${page.title}`);
-            expect(["android", "ios", "linux", "shared"]).toContain(page.platform);
+            expect(["android", "ios", "macos", "linux", "shared"]).toContain(page.platform);
             expect(page.sources.length).toBeGreaterThan(0);
             for (const source of page.sources)
                 expect(source).toMatch(/^https:\/\/github.com\/marmot-protocol\//);
@@ -151,7 +151,7 @@ describe("user documentation registry", () => {
     });
 
     it("continues onboarding on the same platform through message and backup guides", async () => {
-        for (const platform of ["android", "ios", "linux"]) {
+        for (const platform of ["android", "ios", "macos", "linux"]) {
             expect((await documentationPage(`get-started/install/${platform}`)).next?.url).toBe(
                 `/docs/get-started/first-message/${platform}`
             );
@@ -191,7 +191,7 @@ describe("user documentation registry", () => {
     });
 
     it("switches the same task rather than sending readers to a platform homepage", async () => {
-        for (const platform of ["android", "ios", "linux"]) {
+        for (const platform of ["android", "ios", "macos", "linux"]) {
             expect(
                 (await documentationPage(`get-started/first-message/${platform}`)).platforms.map(
                     (variant) => variant.url
@@ -199,6 +199,7 @@ describe("user documentation registry", () => {
             ).toEqual([
                 "/docs/get-started/first-message/android",
                 "/docs/get-started/first-message/ios",
+                "/docs/get-started/first-message/macos",
                 "/docs/get-started/first-message/linux",
             ]);
         }

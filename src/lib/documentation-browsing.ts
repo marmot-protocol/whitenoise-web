@@ -4,7 +4,12 @@ export function guideFilters(url: { readonly searchParams: Pick<URLSearchParams,
     const selected = url.searchParams.get("platform");
     return {
         platform:
-            selected === "ios" || selected === "linux" || selected === "all" ? selected : "android",
+            selected === "ios" ||
+            selected === "macos" ||
+            selected === "linux" ||
+            selected === "all"
+                ? selected
+                : "android",
         query: url.searchParams.get("q") ?? "",
     };
 }
@@ -45,7 +50,7 @@ export function guideReturnUrl(
         }
     }
     return guideIndexUrl(
-        platform === "ios" || platform === "linux" ? platform : "android",
+        platform === "ios" || platform === "macos" || platform === "linux" ? platform : "android",
         "",
         undefined,
         locale

@@ -1,6 +1,6 @@
 # Compatibility
 
-This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. For mobile apps, go to [Download](/download). For Linux packages, see [Install and set up White Noise](/docs/get-started/install/linux).
+This page lists the release and source baselines these guides were checked against. Other guides link here to keep version details in one place. For mobile apps, go to [Download](/download). Linux packages and the Mac app each have a setup guide: [Linux](/docs/get-started/install/linux) and [macOS](/docs/get-started/install/macos).
 
 ## Platform baselines
 
@@ -37,6 +37,14 @@ Packages are available for x86-64, with a portable tarball for ARM64. [GitHub Re
 
 New-chat controls differ between these baselines. The released build opens an address-and-group-name form and permits a group without another member. The reviewed source uses a contact picker, followed by **New group**, and requires a first member. The guides describe the reviewed source; screenshots are placed beside controls present in the captured release.
 
+### macOS
+
+Requires macOS 15.6 or newer on a Mac with Apple silicon. There is no public download yet. To use the app now, build it from the [source repository](https://github.com/marmot-protocol/whitenoise-mac); see [Install and set up White Noise](/docs/get-started/install/macos).
+
+- Reviewed source: version 2026.12.18, build 33, commit `7add87eeaed2ef90578428bcef78194185271e70`, checked on December 20, 2026.
+- Evidence: source review only. The app was not built or run for these guides, and the macOS guides have no screenshots.
+- Missing checks: running the app, message delivery, notifications, device linking and recovery.
+
 ### Agent connector computer
 
 The current website setup guide lists Mac and Linux. Windows support is unknown.
@@ -44,11 +52,12 @@ The current website setup guide lists Mac and Linux. Windows support is unknown.
 ## What this means
 
 - iOS and Android instructions use the reviewed sources above. iOS screenshots span two separately identified local builds. If a control differs, compare your app version with its platform baseline and update the app when a newer release is available.
+- macOS instructions use the reviewed source above. No public Mac build was available to compare them with.
 - Linux instructions use the reviewed source above, which may include controls newer than the public release. The Linux app uses a password-encrypted vault and has its own backup procedure; phone recovery instructions do not apply to that vault.
 - Device screenshots use synthetic test data and show how to move through the app. Message delivery between real devices was outside their scope. Additional app illustrations use the Android project’s checked-in UI reference renders at the reviewed source. They illustrate controls without claiming that those features ran on a device.
 - The guides were checked against these sources and remain untested end to end on each release.
 - Mixed app versions and mixed clients remain untested together as a whole.
-- Linked devices are still in development. A second installation does not sync your history.
+- On iPhone, Android and Linux, linked devices are still in development, and a second installation does not sync your history. The reviewed Mac source can link devices when **Devices** appears in its settings; see [Link this Mac to another device](/docs/using/recovery/macos#link-this-mac-to-another-device).
 - Agent connectors run on your Mac or Linux computer, separately from the phone app.
 
 For the pinned MDK source, Rust toolchain and focused test result, see [Build quickstart](/docs/build/quickstart).
@@ -58,6 +67,8 @@ For the pinned MDK source, Rust toolchain and focused test result, see [Build qu
 On iPhone, open Settings, then General, then iPhone Storage, and select White Noise to see the version you have installed. On Android, open **Settings > Help & support > Help > About & licenses**. **Version** and **Build** show what is installed. Compare them with the release names on GitHub Releases, such as `android-v2026.11.17`. Android's system app details for White Noise also show the version.
 
 On Linux, open **Settings > About** and compare the version with the Linux GitHub release tag.
+
+On macOS, open Settings. The version and build are at the bottom of the sidebar, after **White Noise ·**.
 
 ## Report a problem
 

@@ -22,7 +22,7 @@ const schema = $derived({
     "@type": "SoftwareApplication",
     name: "White Noise",
     applicationCategory: "CommunicationApplication",
-    operatingSystem: ["iOS", "Android"],
+    operatingSystem: ["iOS", "Android", "macOS"],
     description: t("schema.description"),
     url: canonicalUrl(href("/")),
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },

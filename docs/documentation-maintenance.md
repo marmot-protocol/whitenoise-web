@@ -4,7 +4,7 @@
 
 The website maintainer owns the documentation registry and publishing checks. Platform contributors verify procedures against the source/build they use. Every guide has immutable public source references. Public baseline details live in `src/lib/content/documentation-baseline.json`; runtime verification remains separate from source review.
 
-Edit guide Markdown under `src/lib/content/docs/`. Its registry entry in `user-documentation.json` supplies the title, description, category, platform and source references. Keep the Markdown H1 and registry title identical. Platform variants use matching paths with `android`, `ios` or `linux`; the guide selector offers only registered variants of the same task. Use a shared guide for a shared concept and separate procedures for consequential differences.
+Edit guide Markdown under `src/lib/content/docs/`. Its registry entry in `user-documentation.json` supplies the title, description, category, platform and source references. Keep the Markdown H1 and registry title identical. Platform variants use matching paths with a platform segment such as `ios` or `macos`; the guide selector offers only registered variants of the same task. Use a shared guide for a shared concept and separate procedures for consequential differences.
 
 Keep essential guide content in the article. Navigation and asides are omitted from negotiated Markdown.
 
@@ -15,6 +15,7 @@ The approved Simple rows design uses native input/select controls with underline
 ## Review each application release
 
 1. Record the released platform, channel, source revision, version and minimum OS. Confirm artifact/source mapping before changing the supported baseline.
+   The macOS guides follow a reviewed `whitenoise-mac` source revision, and its baseline records that evidence as source review only. When a public Mac build ships, record its channel and confirm it matches the reviewed source.
 2. Compare changed screens, labels, actions and permissions with the guide source references and screen inventory. Give onboarding, recovery and destructive actions an explicit review, because mistakes there cost users the most.
 3. Update the affected prose from verified evidence, keeping important consequences before the relevant action. Obtain the required substantive prose review and exact-revision prose checks.
 4. Review associated screenshots. Replace images when labels, navigation or appearance change; retain an accurate capture baseline for unchanged images.

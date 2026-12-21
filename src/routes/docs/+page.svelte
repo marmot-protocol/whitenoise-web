@@ -115,7 +115,7 @@ function destination(item: { url: string; slug: string }) {
 
 <PageMeta title={t("meta.title")} description={t("meta.description")} path="/docs" />
 <div class="site-width">
-    <header class="docs-hub-header"><Text as="h1" role="display">{t("hub.heading")}</Text><select aria-label={t("hub.platform")} class="docs-platform-select type-ui" id="docs-platform" value={platform} onchange={(event) => setFilters(event.currentTarget.value, query)}><option value="all">{t("hub.allPlatforms")}</option><option value="android">Android</option><option value="ios">iOS</option><option value="linux">Linux</option></select></header>
+    <header class="docs-hub-header"><Text as="h1" role="display">{t("hub.heading")}</Text><select aria-label={t("hub.platform")} class="docs-platform-select type-ui" id="docs-platform" value={platform} onchange={(event) => setFilters(event.currentTarget.value, query)}><option value="all">{t("hub.allPlatforms")}</option><option value="android">Android</option><option value="ios">iOS</option><option value="macos">macOS</option><option value="linux">Linux</option></select></header>
     <div class="technical-content">
         <form class="docs-hub-search" role="search" onsubmit={(event) => event.preventDefault()}>
             <input aria-label={t("hub.search")} id="docs-search" class="docs-search-input type-small" type="search" value={query} oninput={(event) => setFilters(platform, event.currentTarget.value)} placeholder={t("hub.search")} />

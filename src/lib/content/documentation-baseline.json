@@ -31,6 +31,15 @@
         "captureEvidence": "Debug-Production on iPhone 17, iOS 27.2 Simulator; not App Store or physical-device qualification",
         "capturedAt": "2026-11-17"
     },
+    "macos": {
+        "source": "7add87eeaed2ef90578428bcef78194185271e70",
+        "version": "2026.12.18 (33)",
+        "minimumOS": "macOS 15.6",
+        "architectures": ["Apple silicon (arm64)"],
+        "channel": "No public download; build from source",
+        "evidence": "source-reviewed; not built or run",
+        "behaviorQualification": "No app execution, delivery, device-linking or recovery qualification"
+    },
     "linux": {
         "source": "7d961e3526b534bd7283e5d409677806c5c64f2c",
         "releaseSource": "acbc3bb812c4676b550b0b42451c8ec2fcc64ec8",

@@ -2,14 +2,15 @@
 
 A good report describes what happened and where, then compares it with what you expected. It shares as little conversation data as possible.
 
-**Privacy first.** Screenshots and logs can expose your contacts' names and keys. Copied messages expose their words as well. Crop or redact other people's details, and ask them before sharing anything they wrote. Group diagnostic logs are a separate opt-in choice and include group and message identifiers. On iOS and Android, turning on log sharing uploads eligible logs to IPF automatically.
+**Privacy first.** Screenshots and logs can expose your contacts' names and keys. Copied messages expose their words as well. Crop or redact other people's details, and ask them before sharing anything they wrote. Group diagnostic logs are a separate opt-in choice and include group and message identifiers. On iOS and Android, turning on log sharing uploads eligible logs to IPF automatically. On macOS, turning it on can also upload logs already stored on your Mac.
 
 ## Where to report
 
-On Android, open **Settings > Help & support > Chat with support**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. Either opens help inside White Noise. For a reproducible bug, choose the affected project:
+On Android, open **Settings > Help & support > Chat with support**, which appears while a profile is active. On iOS, open **Settings > Chat with support**. On macOS, open Settings, then **Support**, and click **Start Chat** or **Open Chat**. Each opens help inside White Noise. For a reproducible bug, choose the affected project:
 
 - [Android issues](https://github.com/marmot-protocol/whitenoise-android/issues)
 - [iOS issues](https://github.com/marmot-protocol/whitenoise-ios/issues)
+- [macOS issues](https://github.com/marmot-protocol/whitenoise-mac/issues)
 - [Linux issues](https://github.com/marmot-protocol/whitenoise-linux/issues)
 - [Agent connector issues](https://github.com/marmot-protocol/mdk/issues)
 - [Website issues](https://github.com/marmot-protocol/whitenoise-web/issues)
@@ -20,7 +21,7 @@ Open **Settings > Help & support > Help > Report a bug**. First, White Noise sho
 
 ## Before you report
 
-For Linux log controls and their privacy limits, see [Linux diagnostics and local logs](/docs/settings/linux/diagnostics).
+For Linux log controls and their privacy limits, see [Linux diagnostics and local logs](/docs/settings/linux/diagnostics). For macOS, see [macOS diagnostics and local logs](/docs/settings/macos/diagnostics).
 
 1. Note your platform and device. Add your White Noise version too; [Compatibility](/docs/compatibility#find-your-version) explains where it appears.
 2. Write down the steps that led to the problem and when it happened. Copy the exact error label as well, if one appeared.

@@ -1003,5 +1003,218 @@
             "https://github.com/marmot-protocol/whitenoise-linux/blob/7d961e3526b534bd7283e5d409677806c5c64f2c/app/network.odin",
             "https://github.com/marmot-protocol/whitenoise-linux/blob/7d961e3526b534bd7283e5d409677806c5c64f2c/README.md"
         ]
+    },
+    {
+        "slug": "settings/macos",
+        "title": "macOS settings",
+        "description": "Find a White Noise setting on your Mac and see what it changes.",
+        "category": "settings",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Models/SettingsModels.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/SettingsSidebarView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SettingsGroupedForm.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AppearanceSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PreferencesSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Translation/MessageTranslationSettingsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DictationSettingsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/RelaySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/RelayDetailSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AddRelaySheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Models/RelayConfiguration.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/AIAgentsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SupportSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DonateSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "settings/macos/diagnostics",
+        "title": "macOS diagnostics and local logs",
+        "description": "Choose what diagnostic data White Noise for macOS shares, and upload, clear or export the logs on your Mac.",
+        "category": "settings",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DataSharingToggleRows.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DiagnosticsSharingDetailsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/DiagnosticsSettingsViewModel.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Settings/AuditLogRetentionViewModel.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeveloperModeSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/QuarantinedGroupsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "get-started/install/macos",
+        "title": "Install and set up White Noise",
+        "description": "Get White Noise on a Mac with Apple silicon, then create a profile or sign in.",
+        "category": "get-started",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/README.md",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingWelcomeView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignUpView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingRemoteSignerView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/AccountSetupView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Onboarding/AccountSetupGuide.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "get-started/first-message/macos",
+        "title": "Send a message",
+        "description": "Find someone, start a chat and answer invitations in White Noise on your Mac.",
+        "category": "get-started",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/NewChat/DirectChatChooserSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/NewChat/DirectChatChoices.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposeFlowViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageSendFailureActions.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PendingInviteActionButtons.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/MessengerCommands.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/profiles/macos",
+        "title": "Your profile",
+        "description": "Edit and share your profile, switch between profiles, sign out, and delete a profile on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/ChatList/SidebarProfileSwitcherView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/SignOutSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DeleteProfileSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ProfilePrivacyNote.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/contacts/macos",
+        "title": "Contacts",
+        "description": "See who you follow, save nicknames, add people to groups, and block or report someone on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactDetailsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactIdentitySection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactDetails/ContactGroupActionsSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactNicknameViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ContactBlockingSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PeerPqKeyAlertViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/groups/macos",
+        "title": "Groups",
+        "description": "Create a group, manage members and admins, leave or end it, and handle reports on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsQuickActionsRow.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupAddMembersSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupModerationSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/GroupDetailsLeaveSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ChatAdminHandoffSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupLifecycleViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GroupDetails/DeleteLocalGroupSection.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/messages/macos",
+        "title": "Messages",
+        "description": "Reply, react, edit, forward, translate, search and delete messages, and report one, on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageActionMenuViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageInlineActionViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageEditHistorySheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageDeletionConfirmation.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/ConversationSelectionBar.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/PollMessageViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Conversation/ConversationSearchBar.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ChatRowMenuActions.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ReportMessageSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/media/macos",
+        "title": "Media and downloads",
+        "description": "Send files, voice messages, GIFs and stickers, open and save media, and manage downloads and storage on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ComposerAttachmentMenu.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageImageGalleryViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/MessageAudioAttachmentViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/GiphyViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/StickerViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/EmojiSetViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/RetainedSharedMediaViews.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/StorageSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ManageStorageSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/notifications/macos",
+        "title": "Notifications",
+        "description": "Allow notifications, turn them on for each profile, and choose what they show on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/NotificationsSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/NotificationPermissionPrompt.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/LocalNotificationContent.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/Notifications/DockBadgeController.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Core/WorkspaceState+Notifications.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/recovery/macos",
+        "title": "Back up and recover your account",
+        "description": "Back up your private key, sign in with it, and link your Mac to your other devices.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/ProfileKeysSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/EncryptedPrivateKeyExportSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/DevicesSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Devices/DeviceLinkSheets.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Features/Devices/DeviceLinkPresentation.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Onboarding/OnboardingSignInView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
+    },
+    {
+        "slug": "using/privacy/macos",
+        "title": "Privacy and security settings",
+        "description": "Control remote content, blocked users, diagnostics and erasing app data on your Mac.",
+        "category": "using",
+        "platform": "macos",
+        "sources": [
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/PrivacySecuritySettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/Settings/BlockedUsersSettingsView.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/ProfilePrivacyNote.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Views/HelpImproveWhiteNoiseSheet.swift",
+            "https://github.com/marmot-protocol/whitenoise-mac/blob/7add87eeaed2ef90578428bcef78194185271e70/whitenoise-mac/Localizable.xcstrings"
+        ]
     }
 ]

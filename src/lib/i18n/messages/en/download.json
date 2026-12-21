@@ -18,10 +18,15 @@
         "android": {
             "name": "Android",
             "requires": "Requires Android 11 or newer."
+        },
+        "mac": {
+            "name": "Mac",
+            "requires": "Requires macOS 15.6 or newer on a Mac with Apple silicon. There is no download yet; build the app from its source code."
         }
     },
     "stores": {
-        "githubRelease": "GitHub Release"
+        "githubRelease": "GitHub Release",
+        "macSource": "Source code on GitHub"
     },
     "setUp": "Set up on {platform}",
     "firstMessage": {
@@ -38,6 +43,7 @@
         },
         "iphone": "First chat on iPhone",
         "android": "First chat on Android",
+        "mac": "First chat on Mac",
         "faq": "See all questions"
     }
 }
