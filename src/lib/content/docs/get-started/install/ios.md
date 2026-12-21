@@ -70,7 +70,7 @@ If the emoji don't match, tap **They Don’t Match**. The devices aren't linked.
 
 If linking stops, the screen explains why, for example when it took too long or the other device needs an update. Tap **Try Again** with both devices open, or **Close**.
 
-Chats that are ready appear as your other device adds this one. Older chats stay on your other device until everyone updates White Noise, then turn on automatically. Tap **Why Aren’t My Chats Here?** on an empty chat list, or **More info** on the **Missing older chats?** banner, to learn more.
+Chats that are ready appear as your other device adds this one. Older chats that need an app update stay on your other device until everyone updates White Noise, then turn on automatically. Tap **Why Aren’t My Chats Here?** on an empty chat list, or **More info** on the **Missing older chats?** banner, to learn more.
 
 If you'd rather not link, you can start fresh. White Noise then stops asking about your earlier sign-ins, and only chats you're invited to from now on appear here. You can still link this device later. Open **Settings** → **Devices**, tap **No, Start Fresh** under **Sign-Ins to Review**, then confirm.
 

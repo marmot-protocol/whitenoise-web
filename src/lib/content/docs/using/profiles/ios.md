@@ -38,7 +38,7 @@ Open **Settings**. The profile management row under the profile card depends on 
 
 Expected result: you are signed out, and this profile and its chats stay on this device. If other profiles are signed in, choose one to continue or tap **Add Profile**. When you later open **Sign In** on the welcome screen, this profile appears under **Ready to sign in**. Its **Sign In** button still requires the profile's private key. Tap **Sign In with Another Account** to use a different key.
 
-To also erase this profile's chats, media and secret key from this device, turn on **Wipe Local Data**, type the profile name under **Profile name**, and tap **Sign Out and Delete Data**. Without other linked devices, you leave your groups and need new invitations to rejoin. If this profile has other linked devices, they keep the chats they're in and finish removing this device from them, and you leave only the other chats. Leaving your chats can take up to a minute, or about 30 seconds with linked devices, so keep White Noise open until it finishes. If some cleanup fails, **Cleanup Details** lists what was removed and what may remain.
+To also erase this profile's chats, media and secret key from this device, turn on **Wipe Local Data**, type the profile name under **Profile name**, and tap **Sign Out and Delete Data**. Without other linked devices, you leave your groups and need new invitations to rejoin. If this profile has other linked devices, they keep the chats they're in and finish removing this device from them, and you leave only the other chats. Leaving chats can take up to a minute. Your other linked devices take about 30 seconds to remove this device from their chats. Keep White Noise open until cleanup finishes. If some cleanup fails, **Cleanup Details** lists what was removed and what may remain.
 
 ## Delete a profile
 
@@ -48,7 +48,7 @@ To also erase this profile's chats, media and secret key from this device, turn 
 2. Open **Settings** and tap **Delete Profile**.
 3. Read the summary of what is deleted.
 4. Under **Profile name**, type the profile name exactly as shown.
-5. Tap **Delete Profile** and keep White Noise open. Leaving your chats can take up to a minute, or about 30 seconds when your other linked devices finish removing this one.
+5. Tap **Delete Profile** and keep White Noise open. Leaving chats can take up to a minute. Your other linked devices take about 30 seconds to remove this device from their chats.
 
 Expected result: the profile is gone from this device. If cleanup is incomplete, **Cleanup Details** shows what may remain.
 

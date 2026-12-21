@@ -4,7 +4,7 @@ Your private key (nsec) is how you get back into this profile. Back it up before
 
 ## What a key backup restores
 
-A private key backup restores your identity: your profile and the ability to sign in as yourself. Message history and group encryption (MLS) state live on the device where they were created and stay out of the backup. If you move to a new iPhone with only your key, your identity moves with you and your conversations remain on the old device. While the old device still has White Noise signed in to this profile, you can [link the new iPhone](/docs/get-started/install/ios#link-this-iphone) to it to bring chats over. Older chats turn on once everyone updates White Noise. Without a linked device, ask members to invite you again to rejoin groups.
+A private key backup restores your identity: your profile and the ability to sign in as yourself. Message history and group encryption (MLS) state live on the device where they were created and stay out of the backup. If you move to a new iPhone with only your key, your identity moves with you and your conversations remain on the old device. While the old device still has White Noise signed in to this profile, you can [link the new iPhone](/docs/get-started/install/ios#link-this-iphone) to it to bring chats over. Chats that need an app update turn on once everyone updates White Noise. Without a linked device, ask members to invite you again to rejoin groups.
 
 ## Encrypted backup import
 
@@ -48,7 +48,7 @@ The **Sign-In Recovery** screen also has **Remove Profile from This Device**. It
 
 ## Sign out
 
-In Settings, tap **Sign Out**. Leave **Wipe Local Data** off and tap **Sign Out** to keep this profile and its chats on this device. Afterward, the profile appears under **Ready to sign in**, and its **Sign In** button still asks for the private key. Tap **Sign In with Another Account** to use a different key. Turning on **Wipe Local Data** erases this profile’s chats and media, plus its secret key, from this device instead, so back up your key first. If this profile has other linked devices, they keep the chats they’re in and finish removing this device from them, and you leave any other chats. Wiping can take up to a minute, or about 30 seconds with linked devices; keep White Noise open. If **Cleanup Details** appears, some cleanup failed and it shows what may remain. Its **Your Other Devices** section says if your other devices couldn’t be reached. They may still list this device until you remove it from one of them.
+In Settings, tap **Sign Out**. Leave **Wipe Local Data** off and tap **Sign Out** to keep this profile and its chats on this device. Afterward, the profile appears under **Ready to sign in**, and its **Sign In** button still asks for the private key. Tap **Sign In with Another Account** to use a different key. Turning on **Wipe Local Data** erases this profile’s chats and media, plus its secret key, from this device instead, so back up your key first. If this profile has other linked devices, they keep the chats they’re in and finish removing this device from them, and you leave any other chats. Leaving chats can take up to a minute. Your other linked devices take about 30 seconds to remove this device from their chats. Keep White Noise open until cleanup finishes. If **Cleanup Details** appears, some cleanup failed and it shows what may remain. Its **Your Other Devices** section says if your other devices couldn’t be reached. They may still list this device until you remove it from one of them.
 
 ## Delete a profile
 
