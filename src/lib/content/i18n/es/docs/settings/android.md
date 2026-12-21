@@ -1,6 +1,6 @@
 # Configuración de Android
 
-Abre **Configuración** desde la pantalla principal. Las opciones se dividen en tres grupos sin título. El primero contiene **Perfil**. El segundo contiene **Notificaciones**, **Conversaciones**, **Apariencia**, **Voz e idioma**, **Privacidad y seguridad** y **Datos y almacenamiento**. El tercero contiene **Agentes de IA** y **Ayuda y soporte**. Cada ajuste indica si se aplica al perfil activo o a todos los perfiles del dispositivo. También puedes cambiar algunos ajustes de chat por perfil en **Valores predeterminados de chats** y por chat en sus **Configuración del chat**.
+Abre **Configuración** desde la pantalla principal. Las opciones se dividen en tres grupos sin título. El primero contiene **Perfil**. El segundo contiene **Notificaciones**, **Conversaciones**, **Apariencia**, **Voz e idioma**, **Privacidad y seguridad** y **Datos y almacenamiento**. El tercero contiene **Agentes de IA** y **Ayuda y soporte**. Cada ajuste indica si se aplica al perfil activo o a todos los perfiles del dispositivo. También puedes cambiar algunos ajustes de chat por perfil en **Valores predeterminados de chats** y por chat en **Configuración del chat**.
 
 ## Estructura de la configuración
 
@@ -69,7 +69,7 @@ Esta pantalla controla dónde publica información tu perfil y dónde recibe inv
 
 ### Ajustes predeterminados de chat
 
-**Valores predeterminados de chats** establece los valores iniciales del perfil para **Mensajes de grupo anchos**, **Contraer mensajes largos**, **Accesos directos en la cabecera del chat**, **Traducir mensajes automáticamente**, **Idioma de destino**, **Campo de mensaje**, **Leer mensajes en voz alta** y **Colores de las burbujas**. Debajo de cada opción, un icono de teléfono junto al valor indica que sigue el ajuste del dispositivo. Un icono de persona indica que el perfil tiene su propio valor. Toca una opción y elige **Predeterminado** para volver al ajuste del dispositivo o elige un valor para este perfil. Un recuento como **Personalizado en 2 chats** indica cuántos chats tienen un valor propio en sus **Configuración del chat**.
+**Valores predeterminados de chats** establece los valores iniciales del perfil para **Mensajes de grupo anchos**, **Contraer mensajes largos**, **Accesos directos en la cabecera del chat**, **Traducir mensajes automáticamente**, **Idioma de destino**, **Campo de mensaje**, **Leer mensajes en voz alta** y **Colores de las burbujas**. Debajo de cada opción, un icono de teléfono junto al valor indica que sigue el ajuste del dispositivo. Un icono de persona indica que el perfil tiene su propio valor. Toca una opción y elige **Predeterminado** para volver al ajuste del dispositivo o elige un valor para este perfil. Un recuento como **Personalizado en 2 chats** indica cuántos chats tienen un valor propio en **Configuración del chat**.
 
 ## Conversaciones
 
@@ -270,9 +270,9 @@ Las **Descargas automáticas** te permiten definir una regla distinta para cada 
 - **Restablecer ajustes de descarga** restaura la regla predeterminada de cada tipo de contenido.
 - **Vistas previas de imágenes en el chat** está desactivado de forma predeterminada. Cuando está activado, los enlaces JPEG directos de Blossom en un chat muestran una vista previa de la imagen. Cargar una vista previa puede revelar tu dirección IP al servidor de la imagen. Cuando está desactivado, el enlace sigue siendo un enlace normal.
 - **Cargar GIFs remotos automáticamente** está desactivado inicialmente. Cargar un GIF comparte tu dirección IP y el GIF solicitado con GIPHY. Si la opción está desactivada, toca un GIF para cargarlo.
-- **Calidad del contenido** del contenido enviado: Baja (unos 150 KB por foto), Estándar (unos 500 KB), Alta (unos 1,5 MB) u Original. La calidad se aplica a las fotos y los mensajes de voz nuevos.
+- **Calidad del contenido** del contenido enviado: Baja (unos 150 KB por foto), Estándar (unos 500 KB), Alta (unos 1,5 MB) o **Sin modificar**. La calidad se aplica a las fotos y los mensajes de voz nuevos.
 
-A las fotos siempre se les quitan los datos de ubicación y del dispositivo, incluso en Original. A los vídeos se les quitan las etiquetas del archivo, y el audio importado se envía sin cambios. Consulta [Multimedia](/docs/using/media/android).
+A las fotos siempre se les quitan los datos de ubicación y del dispositivo, incluso con **Sin modificar**. A los vídeos se les quitan las etiquetas del archivo, y el audio importado se envía sin cambios. Consulta [Multimedia](/docs/using/media/android).
 
 **Modo de ahorro de datos** pausa la descarga automática de contenido multimedia, limita a **Baja** la calidad de las fotos, los mensajes de voz y los videos de la cámara que envías, impide que se carguen fotos de perfil en segundo plano y pospone las comprobaciones automáticas de actualizaciones. Al desactivarlo, se restablecen los ajustes de descarga y calidad que tenías guardados.
 

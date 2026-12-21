@@ -4,7 +4,7 @@ Envie fotos, vídeos, arquivos e mensagens de voz, veja o que você recebe e esc
 
 ## Antes de compartilhar
 
-- As fotos sempre têm os dados de localização e do dispositivo removidos, mesmo na qualidade **Original**.
+- As fotos sempre têm os dados de localização e do dispositivo removidos, mesmo na qualidade **Sem alterações**.
 - Antes de anexar um vídeo, o White Noise remove detalhes privados, como a localização. Se não conseguir, ele não anexa o vídeo e mostra "Não foi possível remover os detalhes privados, como a localização, deste vídeo, por isso ele não foi anexado." O mesmo vale para arquivos de vídeo.
 - Fotos e vídeos da sua galeria são enviados com nomes de arquivo aleatórios. Arquivos escolhidos em **Arquivos** mantêm seus nomes.
 - Antes de enviar um PDF, o White Noise remove metadados como o autor, as datas e os apps que criaram o arquivo. PDFs assinados, protegidos por senha ou que o White Noise não consegue limpar com segurança mantêm os metadados, e o app pergunta antes do envio. Veja [Metadados de PDF](#pdf-metadata).
@@ -64,7 +64,7 @@ Toque em **Salvar** quando terminar. Ao fechar o editor com alterações não sa
 As mensagens de voz enviam áudio, enquanto **Ditar texto** envia texto (veja [Mensagens](/docs/using/messages/android)). Uma gravação para aos cinco minutos, e o White Noise avisa 30 segundos antes.
 
 1. Toque e segure **Segure para gravar** para iniciar a gravação. Se a gravação for curta demais para ser mantida, o White Noise mostra **Segure por mais tempo**.
-2. Solte para revisar, deslize para fora do botão para cancelar ou deslize para cima para travar a gravação e continuar sem segurar o botão. Um toque rápido ou **Nota de voz**, no menu **Adicionar anexo**, também inicia uma gravação travada. Enquanto a gravação estiver **Bloqueado**, você pode tocar em **Pausar gravação** e **Retomar**. Quando terminar, toque em **Parar gravação**.
+2. Solte para revisar, deslize para fora do botão para cancelar ou deslize para cima para travar a gravação e continuar sem segurar o botão. Um toque rápido ou **Nota de voz**, no menu **Adicionar anexo**, também inicia uma gravação travada. Quando aparecer **Bloqueado**, você pode tocar em **Pausar gravação** e **Retomar**. Quando terminar, toque em **Parar gravação**.
 3. Em **Rever mensagem de voz**, toque em **Reproduzir mensagem de voz** para ouvir de novo, depois toque em **Enviar** ou **Gravar novamente**, ou em **Descartar** a gravação.
 
 **Descartar** exclui a gravação, por isso o White Noise pergunta **Descartar mensagem de voz?** primeiro. Para enviar uma gravação assim que soltar o botão, veja [Notas de voz](/docs/settings/android#voice-notes).

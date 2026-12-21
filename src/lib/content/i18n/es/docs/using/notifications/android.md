@@ -55,7 +55,7 @@ En **Acceso rápido** tienes estas opciones.
 - **Mostrar en la lista de chats** añade un botón a la lista de chats que abre el mismo menú.
 - **Añadir a Ajustes rápidos** añade el botón **Perfil de notificaciones** al panel de ajustes rápidos de Android. El botón activa un perfil hasta que lo desactives. Si la opción no aparece, añade el botón desde la pantalla de edición de los ajustes rápidos.
 
-Mientras un perfil esté activo, la lista de chats muestra un aviso como «Solo los chats permitidos te envían notificaciones». Tócalo para cambiar o desactivar el perfil. Un perfil activado manualmente tiene prioridad sobre los horarios. Si desactivas un perfil durante su horario, se mantiene desactivado hasta que ese horario termine.
+Mientras un perfil esté activo, la lista de chats muestra el aviso «Solo te notifican los chats permitidos.». Tócalo para cambiar o desactivar el perfil. Un perfil activado manualmente tiene prioridad sobre los horarios. Si desactivas un perfil durante su horario, se mantiene desactivado hasta que ese horario termine.
 
 ## Responde desde una notificación
 

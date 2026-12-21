@@ -20,7 +20,7 @@ Estos controles limitan lo que otras personas y aplicaciones pueden ver en tu te
 
 Resultado esperado: cuando hayas estado fuera más tiempo que el periodo de Bloqueo automático, White Noise pide tu bloqueo de pantalla al volver. Un cambio rápido dentro de ese periodo puede abrir la aplicación sin pedirlo.
 
-Para desactivar la autenticación del dispositivo o alargar el plazo de **Bloqueo automático**, primero debes desbloquear la pantalla. Después de reiniciar el teléfono, White Noise pide que desbloquees la pantalla sea cual sea el plazo de **Bloqueo automático**. Mientras la autenticación del dispositivo esté activada, White Noise también se oculta de la vista previa de aplicaciones recientes, incluso con **Seguridad de pantalla** desactivado. Si quitas el bloqueo de pantalla del teléfono, White Noise no puede solicitarlo y se abre sin pedirlo hasta que vuelvas a configurarlo.
+Para desactivar la autenticación del dispositivo o alargar el plazo de **Bloqueo automático**, primero debes desbloquear la pantalla. Después de reiniciar el teléfono, White Noise pide que desbloquees la pantalla sea cual sea el plazo de **Bloqueo automático**. Mientras la autenticación del dispositivo esté activada, White Noise también se oculta de la vista previa de aplicaciones recientes, incluso con **Seguridad de pantalla** desactivada. Si quitas el bloqueo de pantalla del teléfono, White Noise no puede solicitarlo y se abre sin pedirlo hasta que vuelvas a configurarlo.
 
 ## Personas bloqueadas
 

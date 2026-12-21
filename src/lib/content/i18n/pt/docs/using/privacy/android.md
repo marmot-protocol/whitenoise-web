@@ -20,7 +20,7 @@ Estes controles limitam o que outras pessoas e outros apps podem ver no seu celu
 
 Resultado esperado: ao voltar ao White Noise após o intervalo de Bloqueio automático, o próprio app pede que você se autentique pelo método de desbloqueio do dispositivo. Se voltar antes desse intervalo, o app pode abrir sem pedir autenticação.
 
-Para desativar a autenticação do dispositivo ou aumentar o prazo de **Bloqueio automático**, você precisa desbloquear a tela primeiro. Depois que o celular reinicia, o White Noise pede que você desbloqueie a tela, qualquer que seja o prazo de **Bloqueio automático**. Enquanto a autenticação do dispositivo estiver ativa, o White Noise também fica oculto da prévia de apps recentes, mesmo com **Segurança da tela** desativado. Se você remover o bloqueio de tela do celular, o White Noise abre sem pedi-lo até que você volte a configurar um bloqueio.
+Para desativar a autenticação do dispositivo ou aumentar o prazo de **Bloqueio automático**, você precisa desbloquear a tela primeiro. Depois que o celular reinicia, o White Noise pede que você desbloqueie a tela, qualquer que seja o prazo de **Bloqueio automático**. Enquanto a autenticação do dispositivo estiver ativa, o White Noise também fica oculto da prévia de apps recentes, mesmo com **Segurança da tela** desativada. Se você remover o bloqueio de tela do celular, o White Noise abre sem pedi-lo até que você volte a configurar um bloqueio.
 
 ## Pessoas bloqueadas
 

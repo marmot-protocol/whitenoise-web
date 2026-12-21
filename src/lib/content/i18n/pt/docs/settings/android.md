@@ -270,9 +270,9 @@ Os **Downloads automáticos** permitem definir uma regra separada para cada tipo
 - **Redefinir configurações de download** restaura a regra padrão de cada tipo de mídia.
 - **Prévias de imagens na conversa** vem desativado. Quando ativado, links diretos JPEG do Blossom em um chat mostram uma prévia da imagem. Carregar uma prévia pode revelar seu endereço IP ao host da imagem. Quando desativado, o link continua sendo um link comum.
 - **Carregar GIFs remotos automaticamente** vem desativado. Carregar um GIF compartilha seu endereço IP e o GIF solicitado com o GIPHY. Com a opção desativada, toque em um GIF para carregá-lo.
-- **Qualidade da mídia** da mídia enviada: Baixa (cerca de 150 KB por foto), Padrão (cerca de 500 KB), Alta (cerca de 1,5 MB) ou Original. A qualidade vale para novas fotos e mensagens de voz.
+- **Qualidade da mídia** da mídia enviada: Baixa (cerca de 150 KB por foto), Padrão (cerca de 500 KB), Alta (cerca de 1,5 MB) ou **Sem alterações**. A qualidade vale para novas fotos e mensagens de voz.
 
-As fotos sempre têm a localização e os detalhes do dispositivo removidos, mesmo em Original. Os vídeos perdem as etiquetas do arquivo, e o áudio importado é enviado sem alterações. Veja [Mídia](/docs/using/media/android).
+As fotos sempre têm a localização e os detalhes do dispositivo removidos, mesmo com **Sem alterações**. Os vídeos perdem as etiquetas do arquivo, e o áudio importado é enviado sem alterações. Veja [Mídia](/docs/using/media/android).
 
 **Modo de economia de dados** pausa downloads automáticos de mídia, limita a qualidade de fotos, mensagens de voz e vídeos da câmera enviados a **Baixa**, interrompe o carregamento de fotos de perfil em segundo plano e adia verificações automáticas de atualizações. Ao desativá-lo, o app volta a usar suas configurações salvas de download e qualidade.
 

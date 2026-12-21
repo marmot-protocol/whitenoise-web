@@ -55,7 +55,7 @@ Em **Acesso rápido** estão as opções a seguir.
 - **Mostrar na lista de conversas** adiciona um botão à lista de conversas que abre as mesmas opções.
 - **Adicionar às Configurações rápidas** adiciona o bloco **Perfil de notificação** ao painel de configurações rápidas do Android. O bloco ativa um perfil até você desativá-lo. Se a opção não aparecer, adicione o bloco na tela de edição das configurações rápidas.
 
-Enquanto um perfil estiver ativo, a lista de conversas mostra um aviso como “Apenas as conversas permitidas geram notificações”. Toque nele para mudar ou desativar o perfil. A ativação manual tem prioridade sobre o horário programado. Se você desativar um perfil durante seu horário, ele fica desativado até o fim desse horário.
+Enquanto um perfil estiver ativo, a lista de conversas mostra o aviso “Só as conversas permitidas notificam você.”. Toque nele para mudar ou desativar o perfil. A ativação manual tem prioridade sobre o horário programado. Se você desativar um perfil durante seu horário, ele fica desativado até o fim desse horário.
 
 ## Responder pela notificação
 

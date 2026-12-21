@@ -16,7 +16,7 @@ White Noise exporte les sauvegardes d’identité sous forme de chaînes NIP-49 
 
 <figure><a href="/docs/android/backup-dialog.svg"><img src="/docs/android/backup-dialog.svg" alt="Boîte de dialogue Clé privée chiffrée avec les champs de mot de passe et de confirmation vides." loading="lazy" width="360" height="416" /></a><figcaption class="type-small">Utilisez un mot de passe long et unique et confirmez-le avant d’exporter votre clé privée chiffrée. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
-Sous **Clés du profil**, chaque action concernant la clé privée, y compris l’affichage, la copie et les deux types d’export, demande d’abord de déverrouiller l’écran ou de vous authentifier par biométrie sous **Authentifiez-vous pour accéder à votre clé privée**. Si aucun verrouillage d’écran n’est configuré, l’application affiche **Configurez d’abord un verrouillage d’écran dans les paramètres Android.**
+Sous **Clés du profil**, chaque action concernant la clé privée, y compris l’affichage, la copie et les deux types d’export, vous demande d’abord de vous authentifier avec le verrouillage de l’écran ou par biométrie sous **Authentifiez-vous pour accéder à votre clé privée**. Si aucun verrouillage d’écran n’est configuré, l’application affiche **Configurez d’abord un verrouillage d’écran dans les paramètres Android.**
 
 Si vous avez créé ce profil avec **S'inscrire** sur ce téléphone, la liste des discussions affiche **Enregistrez votre clé privée** dès que vous avez une discussion. **Enregistrer la clé** ouvre **Clés du profil**. **Pas maintenant** masque définitivement le rappel. Il disparaît aussi lorsque vous copiez ou exportez la clé.
 
@@ -67,7 +67,7 @@ Un avis indiquant que certaines clés d’invitation peuvent encore se trouver s
 
 Résultat attendu : la progression passe de la sortie des groupes et du retrait des clés d’invitation à l’effacement des données locales. Elle se termine par **Compte effacé de cet appareil**. Cela peut prendre une minute. Laissez White Noise ouvert jusqu’à la fin.
 
-Si une opération n’a pas abouti, l’application affiche **Effacement terminé avec … problèmes** avec le nombre de problèmes. La liste peut aussi indiquer que la sortie de certaines discussions est laissée à vos autres appareils ou qu’il n’a pas été possible de leur demander de terminer la déconnexion de cet appareil. Dans ce cas, ils peuvent toujours l’afficher jusqu’à ce que vous le supprimiez depuis l’un d’entre eux.
+Si une opération n’a pas abouti, l’application affiche **Effacement terminé avec** avec le nombre de problèmes. La liste peut aussi indiquer que la sortie de certaines discussions est laissée à vos autres appareils ou qu’il n’a pas été possible de leur demander de terminer la déconnexion de cet appareil. Dans ce cas, ils peuvent toujours l’afficher jusqu’à ce que vous le supprimiez depuis l’un d’entre eux.
 
 Si le résultat affiche **Effacement des données locales incomplet** ou **Impossible d'effacer le compte**, lisez la liste du résultat et notez ce qu’elle indique avant de toucher **Fermer**. N’utilisez une action de récupération que si l’application en propose explicitement une. Contactez ensuite l’assistance avec ces détails. Ne réinstallez pas, n’effacez pas le stockage de l’application et ne relancez pas l’effacement tant que l’assistance ne le conseille pas, car répéter des étapes destructrices peut rendre l’état restant plus difficile à démêler.
 

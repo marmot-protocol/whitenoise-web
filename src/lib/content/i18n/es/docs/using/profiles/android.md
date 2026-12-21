@@ -18,7 +18,7 @@ Resultado esperado: aparece **Guardando perfil…** mientras White Noise publica
 
 1. Toca **Añadir foto** o **Añadir banner**. Si ya tienes uno, toca **Cambiar foto** o **Cambiar banner**.
 2. Elige **Elegir fotos** o **Elegir archivos** para usar una imagen de tu dispositivo, o elige **Buscar imagen en la web**. Los enlaces a imágenes deben ser URL HTTPS públicas.
-3. Para quitar una imagen de tu perfil, elige **Eliminar foto** o **Quitar banner**.
+3. Para quitar una imagen de tu perfil, elige **Eliminar foto** o **Eliminar banner**.
 
 **Subiendo…** permanece en pantalla hasta que la imagen se almacena.
 

@@ -36,7 +36,7 @@ Lorsque vous arrêtez une intervention, le programme de l’agent continue de to
 
 Un agent peut vous demander votre accord avant d’agir, ou vous poser une question. Sa carte a un contour plus marqué. Le bouton **Examiner** dans la barre au-dessus du champ de saisie mène à la plus ancienne demande à laquelle vous pouvez répondre.
 
-Une approbation autorise l’agent à poursuivre son travail sur son ordinateur. Lisez d’abord ce qu’il veut faire. Les choix affichés sur la carte viennent de l’agent. Une option valable pour le reste de la session apparaît seulement si l’agent la propose. Sur la carte, **En attente de** précise de qui la réponse est attendue. Si personne ne peut répondre, la carte affiche **Personne ici ne peut approuver**. Elle indique ensuite **Réponse envoyée**, **Refusé** ou **Plus nécessaire**.
+Une approbation autorise l’agent à poursuivre son travail sur son ordinateur. Lisez d’abord ce qu’il veut faire. Les choix affichés sur la carte viennent de l’agent. Une option valable pour le reste de la session apparaît seulement si l’agent la propose. Sur la carte, **En attente de** précise de qui la réponse est attendue. Si personne ne peut approuver, la carte affiche **Personne ici ne peut approuver**. Elle indique ensuite **Réponse envoyée**, **Refusé** ou **Plus nécessaire**.
 
 Pour répondre à une question, sélectionnez des options sous **Choisissez-en une** ou **Choisissez-en autant que vous voulez**, ou saisissez votre texte dans **Votre réponse**. **Envoyer la réponse** reste désactivé tant que toutes les questions n’ont pas de réponse. Certaines questions indiquent **Répondez dans la discussion.** Dans un groupe, mentionnez l’agent ou répondez à son message pour qu’il voie votre réponse.
 
