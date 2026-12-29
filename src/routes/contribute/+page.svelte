@@ -45,7 +45,7 @@ const schema = $derived({
             <p>{t("ways.community.description")}</p>
             <TextLink href={`marmot://profile/${supportKey}`}>{t("ways.community.link")}</TextLink>
             <div class="contribution-detail">
-                <code translate="no" title={supportKey}>{supportKey.slice(0, 10)}…{supportKey.slice(-7)}</code>
+                <code class="support-key" translate="no" title={supportKey}>{supportKey}</code>
                 <CopyButton
                     value={supportKey}
                     label={t("ways.community.key")}
