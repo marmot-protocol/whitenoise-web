@@ -42,7 +42,7 @@ White Noise, siz bir ad ekleyene kadar **Profilinizi oluşturun** gösterir. Son
 - Kart görselini saklamak için **Galeriye kaydet**'e dokunun. Beklenen sonuç: **Galeriye kaydedildi**.
 - Başkasının profil kodunu taramak için **QR kodu tara**'ya dokunun.
 
-Sohbetten ayrılmadan kodunuzu göstermek için **Ayarlar** > **Sohbetler** > **Kaydırma işlemleri** bölümünde **QR kodu göstermek için çevir** seçeneğini açın. White Noise açıkken telefonu dik tutun ve üst kenarını sizden uzağa, ekran karşınızdaki kişiye bakana kadar eğin. Telefonu kısa bir süre bu konumda tutun. Sohbete dönmek için geri gidin.
+Sohbetten ayrılmadan kodunuzu göstermek için **Ayarlar** > **Sohbetler** > **Kaydırma işlemleri** bölümünde **QR kodu göstermek için çevir** seçeneğini açın. White Noise açıkken telefonu dik tutun. Ekran arkadaşınıza dönük olana kadar telefonun üst kenarını kendinizden uzağa doğru eğin. Telefonu kısa bir süre bu konumda tutun. Sohbete dönmek için geri gidin.
 
 ## Profil değiştirin veya ekleyin
 
@@ -59,7 +59,7 @@ Kimlik oluşturma veya Amber ile giriş başarısız olursa adımı yeniden baş
 - Profiliniz kaydedilemezse her alanı gözden geçirin ve **Kaydet**'e yeniden dokunun. NIP-05 ve Lightning adresleri name@example.com biçimini kullanır.
 - Bir Lightning adresi çözümlenemezse yazımını düzeltin. White Noise bir ağ sorunu bildirirse yeniden bağlanın ve tekrar kaydedin.
 - Bir görsel yükleme veya hazırlama başarısız olursa yeniden deneyin veya başka bir görsel seçin.
-- Taranan bir kod White Noise profili olmayan bir şey olarak reddedilirse kişiden kodu kendi **Paylaş ve bağlan** ekranından göstermesini isteyin.
+- Uygulama taradığınız kodu White Noise profil kodu olarak tanımazsa arkadaşınızdan **Paylaş ve bağlan** ekranındaki kodu göstermesini isteyin.
 
 ## İlgili
 

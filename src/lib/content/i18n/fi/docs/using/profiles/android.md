@@ -42,7 +42,7 @@ Avaa **Jaa ja yhdistä** napauttamalla omaa profiiliriviäsi näkymän **Asetuks
 - Napauta **Tallenna galleriaan** tallentaaksesi kortin kuvan. Odotettu tulos: **Tallennettu galleriaan**.
 - Napauta **Skannaa QR-koodi** skannataksesi toisen henkilön profiilikoodin.
 
-Voit näyttää koodin poistumatta keskustelusta ottamalla **Näytä QR-koodi kääntämällä** käyttöön kohdassa **Asetukset** > **Keskustelut** > **Pyyhkäisytoiminnot**. Pidä puhelinta pystyasennossa White Noisen ollessa auki ja kallista sen yläreunaa poispäin itsestäsi, kunnes näyttö osoittaa toista henkilöä kohti. Pidä puhelinta hetki siinä asennossa. Palaa sitten keskusteluun paluutoiminnolla.
+Voit näyttää koodin poistumatta keskustelusta ottamalla **Näytä QR-koodi kääntämällä** käyttöön kohdassa **Asetukset** > **Keskustelut** > **Pyyhkäisytoiminnot**. Pidä puhelinta pystyasennossa White Noisen ollessa auki ja kallista sen yläreunaa poispäin itsestäsi, kunnes näyttö osoittaa ystävääsi kohti. Pidä puhelinta hetki siinä asennossa. Palaa sitten keskusteluun paluutoiminnolla.
 
 ## Vaihda profiilia tai lisää profiileja
 
@@ -59,7 +59,7 @@ Jos identiteetin luominen tai Amber-kirjautuminen epäonnistuu, aloita vaihe alu
 - Jos profiilin tallennus epäonnistuu, tarkista jokainen kenttä ja napauta **Tallenna** uudelleen. NIP-05- ja Lightning-osoitteet käyttävät muotoa name@example.com.
 - Jos Lightning-osoitetta ei saada selvitettyä, korjaa kirjoitusasu. Kun White Noise ilmoittaa verkko-ongelmasta, muodosta yhteys uudelleen ja tallenna uudelleen.
 - Jos kuvan lähetys tai valmistelu epäonnistuu, yritä uudelleen tai valitse toinen kuva.
-- Jos skannattu koodi hylätään, koska se ei ole White Noise -profiili, pyydä henkilöä näyttämään koodi **Jaa ja yhdistä** -näkymästään.
+- Jos sovellus hylkää skannatun koodin, koska se ei tunnista sitä White Noise -profiilin koodiksi, pyydä ystävääsi näyttämään koodi **Jaa ja yhdistä** -näkymästään.
 
 ## Aiheeseen liittyvää
 

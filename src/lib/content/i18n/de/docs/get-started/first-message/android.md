@@ -1,22 +1,22 @@
 # Nachricht senden
 
-Ihr müsst beide White Noise oder einen anderen kompatiblen Marmot-Client eingerichtet und verbunden haben. Ein öffentlicher Nostr-Schlüssel (eine Adresse, die mit `npub` beginnt) identifiziert die Person. Außerdem muss ihre App Einladungsschlüssel veröffentlichen, damit du einen Chat starten kannst. Wenn das fehlschlägt, siehe [Probleme mit Einladungen](/docs/troubleshooting/invitations).
+Wenn du mit jemandem aus deinem Freundeskreis chatten willst, müsst ihr beide White Noise oder einen anderen kompatiblen Marmot-Client eingerichtet und verbunden haben. Ein öffentlicher Nostr-Schlüssel (eine Adresse, die mit `npub` beginnt) identifiziert diese Person. Außerdem muss ihre App Einladungsschlüssel veröffentlichen, damit du einen Chat starten kannst. Wenn das fehlschlägt, siehe [Probleme mit Einladungen](/docs/troubleshooting/invitations).
 
-Suche die Person über ihren öffentlichen Nostr-Schlüssel oder ihren Profil-QR-Code und starte dann einen direkten Chat.
+Finde jemanden aus deinem Freundeskreis über den öffentlichen Nostr-Schlüssel oder Profil-QR-Code und starte dann einen direkten Chat.
 
-<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="Der Stift-Button „Neue Nachricht“ ist auf dem Bildschirm „Unterhaltungen“ umrandet." loading="lazy" width="270" height="250" /></a><figcaption class="type-small">Tippe in „Unterhaltungen“ auf den Stift-Button unten rechts, um eine Nachricht zu beginnen. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
+<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="Der Bildschirm „Unterhaltungen“ zeigt Gespräche mit Familie, Freunden und einem KI-Agenten, und ein gezeichneter Pfeil zeigt auf den Stift-Button mit abgerundeten Ecken unten rechts." loading="lazy" width="1080" height="2340" /></a><figcaption class="type-small">Tippe auf den Stift-Button unten rechts in „Unterhaltungen“, um eine Nachricht zu beginnen. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-## Person finden
+## Freunde finden
 
 1. Tippe in **Unterhaltungen** auf das Stift-Symbol mit der Beschriftung **Neue Nachricht**, um die Empfängersuche zu öffnen.
 2. Gib in **Name oder npub** einen Namen oder eine Nostr-Adresse ein oder tippe auf **Einfügen**, um eine kopierte npub oder einen Profil-Link einzufügen. Um stattdessen einen Profilcode zu scannen, tippe auf **Mit QR verbinden**.
-3. Wähle die Person aus den Ergebnissen aus. Die Ergebnisse sind in **Personen in Chats**, **Gefolgt**, **Netzwerkergebnisse** und **Auf diesem Gerät** gruppiert; Personen, denen du folgst, sind mit **Du folgst** markiert.
+3. Wähle in den Ergebnissen aus, wem du schreiben möchtest. Die Ergebnisse sind in **Personen in Chats**, **Gefolgt**, **Netzwerkergebnisse** und **Auf diesem Gerät** gruppiert; Personen, denen du folgst, sind mit **Du folgst** markiert.
 
 Auf demselben Bildschirm findest du außerdem die Zeilen **Freund einladen** und **Mit deinem Agenten sprechen** sowie eine Zeile **Neue Gruppe** für Gruppenchats.
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Der Bildschirm „Neue Nachricht“ mit umrandetem Feld „Name oder npub“ über „Neue Gruppe“, „Mit QR verbinden“, „Freund einladen“ und „Mit deinem Agenten sprechen“." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Suche in „Name oder npub“ oder starte eine Gruppe, verbinde dich per QR, lade einen Freund ein oder sprich mit deinem Agenten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
-Wenn White Noise eine Adresse als nicht verifiziert markiert, tippe auf **Erneut versuchen** oder lass dir die Adresse von der Person bestätigen, bevor du ihr schreibst. Wenn die Netzwerksuche fehlschlägt oder unvollständig wirkt, prüfe deine Verbindung und tippe auf **Erneut versuchen**; du kannst auch direkt ihre npub einfügen.
+Wenn White Noise eine Adresse als nicht verifiziert markiert, tippe auf **Erneut versuchen** oder lass dir die Adresse von der anderen Person bestätigen, bevor du ihr schreibst. Wenn die Netzwerksuche fehlschlägt oder unvollständig wirkt, prüfe deine Verbindung und tippe auf **Erneut versuchen**; du kannst den npub auch direkt einfügen.
 
 ## Erste Nachricht senden
 
@@ -25,7 +25,7 @@ Wenn White Noise eine Adresse als nicht verifiziert markiert, tippe auf **Erneut
 
 Eine Nachricht kann bis zu 8.000 Zeichen enthalten. Eine längere wird nicht gesendet, und White Noise zeigt **Nachricht zu lang. Kürze deine Nachricht und sende sie erneut.**
 
-**Erwartetes Ergebnis:** Dein Text erscheint im Chat. Um das zu prüfen, wähle die Nachricht aus und tippe auf **Infos**, um **Nachrichtendetails** zu öffnen. Dort zeigt **Status** **Wird gesendet …**, **Gesendet** oder **Fehlgeschlagen**. Die Liste der Personen darunter wiederholt diesen einen Status für jedes Mitglied und ist keine eigene Bestätigung pro Person. **Gesendet** sagt dir nicht, dass jemand die Nachricht erhalten oder gelesen hat; die Person kann offline sein. **Empfangen** erscheint nur bei Nachrichten, die an dich gesendet wurden.
+**Erwartetes Ergebnis:** Dein Text erscheint im Chat. Um das zu prüfen, wähle die Nachricht aus und tippe auf **Infos**, um **Nachrichtendetails** zu öffnen. Dort zeigt **Status** **Wird gesendet …**, **Gesendet** oder **Fehlgeschlagen**. Die Liste der Personen darunter wiederholt diesen einen Status für jedes Mitglied und zeigt keine einzelnen Bestätigungen. **Gesendet** sagt dir nicht, dass jemand die Nachricht erhalten oder gelesen hat; die Person kann offline sein. **Empfangen** erscheint nur bei Nachrichten, die an dich gesendet wurden.
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Das Eingabefeld enthält den Entwurf: Die Eichhörnchen haben die Tagesordnung der Besprechung gefressen." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Schreibe in „Nachricht“ und tippe dann auf „Nachricht senden“. Der Entwurf besteht aus erfundenen Testdaten. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 

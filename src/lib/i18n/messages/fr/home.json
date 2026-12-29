@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Discussions privées sans numéro de téléphone",
-        "description": "Messages, photos et messages vocaux chiffrés de bout en bout, à deux ou en groupe. White Noise est gratuit et open source. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
+        "description": "Messages, photos et messages vocaux chiffrés de bout en bout, avec vos amis, votre famille ou tout un groupe. White Noise est gratuit et open source. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
     },
     "schema": {
         "description": "Une messagerie privée et open source pour les discussions à deux, les groupes et les agents connectés. Discussions chiffrées de bout en bout. Aucun numéro de téléphone ni aucune adresse e-mail ne sont requis."
     },
     "hero": {
         "tagline": "Discutez en privé, sans numéro de téléphone.",
-        "lead": "Envoyez un message à une personne ou lancez une discussion de groupe. Aucune adresse e-mail n’est requise.",
+        "lead": "Écrivez à vos amis, lancez une discussion de groupe ou parlez à votre agent IA. Pas besoin d’adresse e-mail.",
         "download": "Télécharger",
         "firstChat": "Voir comment démarrer une discussion",
         "note": "Gratuit, open source et sans publicité. Pour iPhone, Android, Mac, Windows et Linux."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Messages privés.\nGroupes privés.",
-            "description": "Partagez des messages, des photos, des messages vocaux et des fichiers avec une personne ou un groupe entier. Tout est chiffré de bout en bout avant de quitter votre appareil, pour que seuls les participants à la discussion puissent en prendre connaissance.",
+            "description": "Partagez des messages, des photos, des messages vocaux et des fichiers avec un ami ou un groupe entier. Tout est chiffré de bout en bout avant de quitter votre appareil, pour que seuls les participants à la discussion puissent en prendre connaissance.",
             "link": "Pourquoi la vie privée compte"
         },
         "profiles": {

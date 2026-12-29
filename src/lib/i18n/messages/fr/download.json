@@ -39,7 +39,7 @@
     "setUp": "Installation sur {platform}",
     "firstMessage": {
         "heading": "Démarrer ou rejoindre une discussion",
-        "start": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de l’autre personne. Si elle doit installer White Noise, envoyez-lui le {link}.",
+        "start": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de votre ami. S’il doit installer White Noise, envoyez-lui le {link}.",
         "downloadLink": "lien de téléchargement",
         "join": "Si un proche vous a envoyé un lien de téléchargement, créez un profil et envoyez-lui le lien public de votre profil. Dans {settings}, touchez votre profil, puis {shareProfile} et {shareProfileUrl}. Lorsque son invitation apparaît dans {chats}, ouvrez-la et touchez {accept}.",
         "app": {

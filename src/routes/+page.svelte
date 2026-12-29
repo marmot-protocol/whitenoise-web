@@ -30,6 +30,8 @@ const schema = $derived({
 </script>
 
 {#snippet lines(text: string)}{#each text.split("\n") as line, index}{#if index > 0}<br />{/if}{line}{/each}{/snippet}
+<!-- Keeps each clause on one line where it fits, so wrapping happens after punctuation. -->
+{#snippet phrases(text: string)}{#each text.match(/[^,.，、。]+[,.，、。]*/g) ?? [] as phrase}{phrase.startsWith(" ") ? " " : ""}<span class="hero-phrase">{phrase.trim()}</span>{/each}{/snippet}
 
 <PageMeta title={t("meta.title")} site="" description={t("meta.description")} path="/" />
 <JsonLd {schema} /><JsonLd schema={faqSchema(data.faqs, currentLocale() === DEFAULT_LOCALE ? undefined : currentLang())} />
@@ -37,10 +39,10 @@ const schema = $derived({
     <section class="home-hero">
         <div class="hero-title">
             <h1>White Noise</h1>
-            <p class="hero-tagline">{t("hero.tagline")}</p>
+            <p class="hero-tagline">{@render phrases(t("hero.tagline"))}</p>
         </div>
         <div class="hero-action" id="hero-download">
-            <Text role="lead">{t("hero.lead")}</Text>
+            <Text role="lead">{@render phrases(t("hero.lead"))}</Text>
             <Action href={href("/download")} label={t("hero.download")} icon="down" />
             <TextLink href={href("/download#first-message")}>{t("hero.firstChat")}</TextLink>
             <Text role="small" tone="muted">{t("hero.note")}</Text>

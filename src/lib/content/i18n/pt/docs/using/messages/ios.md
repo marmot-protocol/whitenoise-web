@@ -5,8 +5,8 @@ Inicie conversas e envie texto, emojis personalizados, figurinhas, mensagens de 
 ## Iniciar uma conversa
 
 1. Na lista de conversas, toque em **Nova mensagem** para abrir a tela de nova conversa.
-2. Pesquise uma pessoa ou toque em **Escanear código QR**; um endereço que foi confirmado mostra **Verificado**.
-3. Escolha a pessoa e, se você já tiver conversas com ela, escolha uma para continuar ou toque em **Iniciar nova conversa**.
+2. Pesquise um amigo ou toque em **Escanear código QR**; um endereço que foi confirmado mostra **Verificado**.
+3. Escolha seu amigo e, se você já tiver conversas com ele, escolha uma para continuar ou toque em **Iniciar nova conversa**.
 
 Uma nova conversa mostra **Envie a primeira mensagem para começar.** Em um grupo que mostra **Só você está aqui**, toque em **Adicionar membros**. Se alguém ainda não estiver no White Noise, toque em **Convidar para o White Noise** e depois em **Compartilhar convite**.
 
@@ -70,7 +70,7 @@ As figurinhas recebidas podem mostrar **Toque para carregar a figurinha** ou **T
 
 ## Compartilhar um perfil
 
-**O cartão de perfil é enviado assim que você seleciona uma pessoa.** Toque em **+** e depois em **User** (usuário). Escolha alguém em **Pessoas** ou use o campo **Name, npub, or NIP-05** para pesquisar por nome, npub ou NIP-05. O cartão contém o nome público e o `npub` dela, sem os apelidos que você definiu em privado. Toque no cartão de perfil em uma conversa para abrir o perfil correspondente.
+**O cartão de perfil é enviado assim que você seleciona alguém.** Toque em **+** e depois em **User** (usuário). Escolha um amigo em **Pessoas** ou use o campo **Name, npub, or NIP-05** para pesquisar por nome, npub ou NIP-05. O cartão contém o nome público e o `npub` dele, sem os apelidos que você definiu em privado. Toque no cartão de perfil em uma conversa para abrir o perfil correspondente.
 
 Quando alguém envia um cartão de contato (vCard), o nome e os dados do contato aparecem na mensagem. Toque no cartão para ver os números de telefone e endereços de e-mail. Para compartilhar um contato do seu celular, toque em **+**, depois em **Contato** e selecione o contato. O cartão fica no rascunho até você enviar a mensagem.
 

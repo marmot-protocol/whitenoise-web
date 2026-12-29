@@ -1,18 +1,18 @@
 # Enviar un mensaje
 
-Las dos personas necesitan White Noise, u otro cliente compatible con Marmot, configurado y conectado. Una llave pública de Nostr (una dirección que empieza por `npub`) identifica a la persona. Además, su aplicación debe publicar llaves de invitación para que puedas iniciar un chat. Si eso falla, consulta [Problemas con las invitaciones](/docs/troubleshooting/invitations).
+Tanto tú como tu amigo necesitan White Noise, u otro cliente compatible con Marmot, configurado y conectado. Una clave pública de Nostr (una dirección que empieza por `npub`) lo identifica. Además, su aplicación debe publicar claves de invitación para que puedas iniciar un chat. Si eso falla, consulta [Problemas con las invitaciones](/docs/troubleshooting/invitations).
 
-Puedes iniciar un chat directo desde **Nuevo mensaje** con la dirección de Nostr o el npub de la persona. También puedes escanear el código QR de su perfil.
+Puedes iniciar un chat directo desde **Nuevo mensaje** con la dirección de Nostr o el npub de tu amigo. También puedes escanear el código QR de su perfil.
 
 ## Inicia un chat
 
 <figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Pantalla Chats con el botón de perfil, filtro, búsqueda, el botón Nuevo mensaje y el grupo ficticio Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">En Chats, usa el botón Nuevo mensaje de la parte superior derecha. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 1. En **Chats**, toca **Nuevo mensaje** para abrir la pantalla **Nuevo chat**.
-2. Introduce la dirección de Nostr o el npub de la persona, o toca **Escanear código QR** para escanear el código de su perfil.
-3. Elige a la persona en los resultados; una insignia **Verificado** significa que su dirección ha sido verificada.
+2. Introduce la dirección de Nostr o el npub de tu amigo, o toca **Escanear código QR** para escanear el código de su perfil.
+3. Elígelo en los resultados; una insignia **Verificado** significa que su dirección ha sido verificada.
 
-Si ya tienes un chat con esa persona, White Noise te pide que elijas una conversación existente o que toques **Iniciar nueva conversación**. Si la búsqueda no encuentra ningún perfil, confirma la dirección con la persona. Si falla la búsqueda o la creación del chat, revisa tu conexión y toca **Reintentar**.
+Si ya tienes un chat con tu amigo, White Noise te pide que elijas una conversación existente o que toques **Iniciar nueva conversación**. Si la búsqueda no encuentra ningún perfil, confirma la dirección con él. Si falla la búsqueda o la creación del chat, revisa tu conexión y toca **Reintentar**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Pantalla Nuevo chat con Nuevo grupo, Escanear código QR y un campo de búsqueda de nombre o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Busca por nombre o npub en la parte inferior, o elige Escanear código QR. Este ejemplo no tiene contactos existentes. Selecciona la imagen para ampliarla.</figcaption></figure>
 

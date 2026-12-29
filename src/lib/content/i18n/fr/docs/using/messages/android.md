@@ -8,9 +8,9 @@ Utilisez cette page pour démarrer des discussions et envoyer des messages, puis
 
 1. Touchez **Nouveau message** pour ouvrir l’écran où vous choisissez avec qui discuter.
 2. Cherchez dans **Nom ou npub**, qui accepte un npub, un lien de profil ou une clé publique hexadécimale, ou touchez **Se connecter avec un QR** pour scanner le code de quelqu’un.
-3. Choisissez une personne dans les résultats, et la discussion s’ouvre avec une confirmation **Discussion créée**.
+3. Choisissez votre ami dans les résultats, et la discussion s’ouvre avec une confirmation **Discussion créée**.
 
-Si la personne n’utilise pas encore White Noise, touchez **Inviter un ami** et partagez l’invitation, qui comprend le lien de téléchargement de White Noise.
+S’il n’utilise pas encore White Noise, touchez **Inviter un ami** et partagez l’invitation, qui comprend le lien de téléchargement de White Noise.
 
 ## Écrire et envoyer
 
@@ -184,7 +184,7 @@ Supprimer une discussion ici la retire de cet appareil. Cela ne la supprime pas 
 
 - **Supprimer de cet appareil** : retire la discussion et ses messages de cet appareil. **Cela ne quitte pas la conversation.** Rien ne change pour les autres personnes.
 - **Quitter et supprimer** : quitte le groupe et supprime son historique de cet appareil. Les autres membres restent, et il vous faut une nouvelle invitation pour rejoindre le groupe.
-- **Supprimer le groupe** ou **Supprimer la conversation** : apparaît là où cela s’applique à cette discussion. Pour une discussion directe, l’autre personne n’est pas prévenue.
+- **Supprimer le groupe** ou **Supprimer la conversation** : l’option s’affiche si elle s’applique à la discussion. Pour une discussion directe, personne d’autre n’est prévenu.
 
 Pour agir sur plusieurs discussions, choisissez **Sélectionner**. La barre **Sélectionner des discussions** propose **Tout sélectionner** ou **Tout désélectionner**, indique combien sont sélectionnées, et offre les mêmes actions plus **Fermer**. Supprimer plusieurs discussions demande « Supprimer N conversations ? Vous ne les quitterez pas. » Ensuite, une boîte de dialogue de résultats indique « N discussions traitées sur M » et les classe en **Modifiées**, **État demandé déjà atteint**, **Ignorées (indisponibles)**, **En échec**, **Non démarrées** ou **Non confirmées**. Touchez **Vérifier les résultats** pour examiner les discussions dont le résultat n’est pas clair.
 
@@ -198,7 +198,7 @@ Pendant que votre téléphone est verrouillé ou que White Noise attend l’auth
 
 ## Partager un lien de discussion
 
-Dans les détails de la discussion d’un groupe, touchez **Copier le lien du chat**. Le lien ressemble à `marmot://chat/` suivi de l’identifiant du groupe, et **Copié** le confirme. Il ouvre la discussion pour les personnes qui en font déjà partie. Il n’ajoute personne. Une discussion directe partage à la place le lien de profil de la personne.
+Dans les détails d’une discussion de groupe, touchez **Copier le lien du chat**. Le lien commence par `marmot://chat/` suivi de l’identifiant du groupe, et **Copié** confirme qu’il a bien été copié. Il ouvre la discussion pour les personnes qui en font déjà partie. Il n’ajoute personne. Dans une discussion directe, c’est le lien du profil de votre ami qui est partagé.
 
 Si un lien que vous ouvrez affiche « Ce lien de discussion n’est pas valide » ou « Discussion introuvable », demandez-en un nouveau à son expéditeur. Avec plusieurs profils, **Ouvrir la discussion dans** demande lequel utiliser.
 

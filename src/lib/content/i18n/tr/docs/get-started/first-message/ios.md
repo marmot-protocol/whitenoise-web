@@ -1,18 +1,18 @@
 # Mesaj gönderin
 
-İki kişinin de White Noise'a ya da uyumlu başka bir Marmot istemcisine sahip olması, uygulamayı kurmuş ve bağlanmış olması gerekir. Kişiyi bir Nostr genel anahtarı (`npub` ile başlayan bir adres) tanımlar. Sohbet başlatabilmeniz için karşı tarafın uygulamasının da davet anahtarları yayımlaması gerekir. Bu başarısız olursa [Davet sorunları](/docs/troubleshooting/invitations) sayfasına bakın.
+Hem sizin hem de arkadaşınızın White Noise'u ya da uyumlu başka bir Marmot istemcisini kurmuş ve ağa bağlamış olması gerekir. Arkadaşınızın Nostr'daki adresi, `npub` ile başlayan açık anahtarıdır. Sohbet başlatabilmeniz için arkadaşınızın uygulaması da davet anahtarları yayımlamalı. Anahtarlar yayımlanamazsa [Davet sorunları](/docs/troubleshooting/invitations) sayfasına bakın.
 
-Kişinin Nostr adresini veya npub'unu kullanarak **Yeni mesaj** üzerinden doğrudan bir sohbet başlatabilirsiniz. Profil QR kodunu taramak da işe yarar.
+Arkadaşınızın Nostr adresini veya npub'unu kullanarak **Yeni mesaj** üzerinden doğrudan bir sohbet başlatabilirsiniz. Profil QR kodunu taramak da işe yarar.
 
 ## Sohbet başlatın
 
 <figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Profil düğmesi, filtre, arama, Yeni mesaj düğmesi ve kurgusal Acorn Council grubunu gösteren Sohbetler ekranı." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Sohbetler ekranında sağ üstteki Yeni mesaj düğmesini kullanın. Büyütmek için görsele dokunun.</figcaption></figure>
 
 1. **Sohbetler** ekranında **Yeni sohbet** ekranını açmak için **Yeni mesaj**'a dokunun.
-2. Kişinin Nostr adresini veya npub'unu girin ya da profil kodunu taramak için **QR kodu tara**'ya dokunun.
-3. Sonuçlardan kişiyi seçin; **Doğrulandı** rozeti, adresinin doğrulandığı anlamına gelir.
+2. Arkadaşınızın Nostr adresini veya npub'unu girin ya da profil kodunu taramak için **QR kodu tara**'ya dokunun.
+3. Sonuçlardan arkadaşınızı seçin; **Doğrulandı** rozeti, adresinin doğrulandığı anlamına gelir.
 
-O kişiyle zaten bir sohbetiniz varsa White Noise sizden var olan bir görüşmeyi seçmenizi veya **Yeni görüşme başlat**'a dokunmanızı ister. Arama hiçbir profil bulamazsa adresi kişiyle birlikte doğrulayın. Arama veya sohbet oluşturma başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
+Arkadaşınızla zaten bir sohbetiniz varsa White Noise sizden var olan bir görüşmeyi seçmenizi veya **Yeni görüşme başlat**'a dokunmanızı ister. Arama hiçbir profil bulamazsa adresi onunla birlikte doğrulayın. Arama veya sohbet oluşturma başarısız olursa bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Yeni grup, QR kodu tara ve ad veya npub arama alanı bulunan Yeni sohbet ekranı." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Altta ad veya npub ile arayın ya da QR kodu tara'yı seçin. Bu örnekte kayıtlı kişi yoktur. Büyütmek için görsele dokunun.</figcaption></figure>
 

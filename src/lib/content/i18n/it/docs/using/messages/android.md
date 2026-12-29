@@ -8,9 +8,9 @@ Usa questa pagina per avviare chat e inviare messaggi, e per scoprire le azioni 
 
 1. Tocca **Nuovo messaggio** per aprire la schermata in cui scegli con chi parlare.
 2. Cerca in **Nome o npub**, che accetta un npub, un link al profilo o una chiave pubblica esadecimale, oppure tocca **Connetti con QR** per scansionare il codice di qualcuno.
-3. Scegli una persona dai risultati e la chat si apre con la conferma **Chat creata**.
+3. Scegli il tuo amico dai risultati e la chat si apre con la conferma **Chat creata**.
 
-Se la persona non conosce ancora White Noise, tocca **Invita un amico** e condividi l'invito, che include il link per scaricare White Noise.
+Se non usa ancora White Noise, tocca **Invita un amico** e condividi l'invito, che include il link per scaricare White Noise.
 
 ## Scrivere e inviare
 
@@ -184,7 +184,7 @@ Eliminare una chat da qui la rimuove da questo dispositivo. Non la rimuove per n
 
 - **Elimina da questo dispositivo**: rimuove la chat e i suoi messaggi da questo dispositivo. **Questa azione non ti fa uscire dalla chat.** Per tutti gli altri membri non cambia nulla.
 - **Esci ed elimina**: lascia il gruppo ed elimina la sua cronologia da questo dispositivo. Gli altri membri restano, e per rientrare ti serve un nuovo invito.
-- **Elimina gruppo** o **Elimina chat**: compare dove si applica a quella chat. Per una chat diretta, l'altra persona non viene avvisata.
+- **Elimina gruppo** o **Elimina chat**: compare l'opzione prevista per quella chat. Nelle chat dirette non viene avvisato nessun altro.
 
 Per agire su più chat, scegli **Seleziona**. La barra **Seleziona chat** offre **Seleziona tutto** o **Deseleziona tutto**, mostra quante ne sono selezionate e ha le stesse azioni più **Chiudi**. Eliminare più chat chiede "Eliminare N chat? Non uscirai dalle chat." Poi una finestra dei risultati dice "Elaborate N conversazioni su M" e le suddivide in **Modificate**, **Stato richiesto già raggiunto**, **Ignorate (non disponibili)**, **Non riuscite**, **Non avviate** o **Non confermate**. Tocca **Controlla i risultati** per rivedere le chat il cui esito non è chiaro.
 
@@ -198,7 +198,7 @@ Mentre il telefono è bloccato o White Noise è in attesa dell'autenticazione de
 
 ## Condividere il link di una chat
 
-Nei dettagli della chat di un gruppo, tocca **Copia link della chat**. Il link è fatto di `marmot://chat/` seguito dall'ID del gruppo, e **Copiato** lo conferma. Apre la chat per le persone che ne fanno già parte. Non aggiunge nessuno. Una chat diretta condivide invece il link al profilo della persona.
+Nei dettagli della chat di un gruppo, tocca **Copia link della chat**. Il link è formato da `marmot://chat/` seguito dall'ID del gruppo. La scritta **Copiato** conferma che il link è stato copiato. Il link apre la chat per le persone che ne fanno già parte. Non aggiunge nessuno. Nelle chat dirette viene invece condiviso il link al profilo del tuo amico.
 
 Se un link che apri mostra "Questo link alla chat non è valido" o "Chat non trovata", chiedi a chi lo ha inviato un nuovo link. Con più profili, **Apri la chat in** chiede quale usare.
 

@@ -42,7 +42,7 @@ Touchez la ligne de votre profil en haut des **Paramètres** pour ouvrir **Parta
 - Touchez **Enregistrer dans la galerie** pour conserver l’image. Résultat attendu : **Enregistré dans la galerie**.
 - Touchez **Scanner le code QR** pour scanner le code de profil de quelqu’un d’autre.
 
-Pour montrer votre code sans quitter la discussion, activez **Retourner pour afficher le code QR** dans **Paramètres** > **Discussions** > **Actions de balayage**. Avec White Noise ouvert, tenez votre téléphone à la verticale et inclinez le bord supérieur vers l’avant jusqu’à ce que l’écran soit face à l’autre personne. Gardez cette position un instant. Revenez en arrière pour retrouver votre discussion.
+Pour montrer votre code sans quitter la discussion, activez **Retourner pour afficher le code QR** dans **Paramètres** > **Discussions** > **Actions de balayage**. En laissant White Noise ouvert, tenez votre téléphone à la verticale, puis inclinez-le en éloignant de vous son bord supérieur jusqu’à ce que l’écran soit face à votre ami. Gardez cette position un instant. Revenez en arrière pour retrouver votre discussion.
 
 ## Changer de profil ou en ajouter
 
@@ -59,7 +59,7 @@ Si la création de l’identité ou la connexion avec Amber échoue, recommencez
 - Si votre profil ne s’enregistre pas, vérifiez chaque champ et touchez de nouveau **Enregistrer**. Les adresses NIP-05 et Lightning ont la forme name@example.com.
 - Si une adresse Lightning ne se résout pas, corrigez l’orthographe. Lorsque White Noise signale un problème réseau, reconnectez-vous et enregistrez de nouveau.
 - Si l’envoi ou la préparation d’une image échoue, réessayez ou choisissez une autre image.
-- Si un code scanné est rejeté parce qu’il ne s’agit pas d’un profil White Noise, demandez à la personne de montrer le code depuis son écran **Partager et connecter**.
+- Si un code scanné est rejeté parce qu’il ne correspond pas à un profil White Noise, demandez à votre ami de vous montrer le code affiché sur son écran **Partager et connecter**.
 
 ## Voir aussi
 

@@ -5,8 +5,8 @@ Contacts help you find people and start conversations with them. You can also ke
 ## Find someone
 
 1. Open **New message** and, in **Name or npub**, enter a name or an identifier such as an npub or a Nostr address. Tap **Paste** to drop in a key or link you copied.
-2. To use a code instead, tap **Connect with QR** and scan the person's profile QR code.
-3. Pick the person from the results.
+2. To use a code instead, tap **Connect with QR** and scan your friend's profile QR code.
+3. Pick your friend from the results.
 
 Results appear in four groups: **People in chats**, **Following**, **Network results**, and **On this device**. A **You follow** tag marks people you already follow. An address tagged **Address not verified** is still waiting for White Noise to confirm it, and if that check fails, tap **Retry** to run it again.
 
@@ -16,7 +16,7 @@ To bring in someone new, tap **Invite a friend** and share the invitation. It in
 
 The **User profile** screen shows the person's name, pictures, any **Verified Nostr address**, and Lightning address. Tap **Message** to chat. Tap their public key to copy the full key; it shows **Copied**. Under **Profile actions**:
 
-- **Add contact** follows the person, and **Remove contact** unfollows them.
+- **Add contact** follows your friend, and **Remove contact** unfollows them.
 - **Start group** creates a group with them. **Add to a group** lists the groups you administer that they can still join; select groups and tap **Add to groups**.
 - **Groups in common** lists the groups you share.
 - **Make admin in groups** promotes them in groups you administer where they are already a member.

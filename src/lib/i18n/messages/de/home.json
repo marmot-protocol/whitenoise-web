@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Private Chats ohne Telefonnummer",
-        "description": "Ende-zu-Ende-verschlüsselte Nachrichten, Fotos und Sprachnachrichten mit einer Person oder einer ganzen Gruppe teilen. White Noise ist kostenlos und quelloffen. Keine Telefonnummer oder E-Mail-Adresse nötig."
+        "description": "Ende-zu-Ende-verschlüsselte Nachrichten, Fotos und Sprachnachrichten mit Freunden, Familie oder einer ganzen Gruppe teilen. White Noise ist kostenlos und quelloffen. Keine Telefonnummer oder E-Mail-Adresse nötig."
     },
     "schema": {
         "description": "Ein privater, quelloffener Messenger für Direktnachrichten, Gruppen und verbundene Agenten. Ende-zu-Ende-verschlüsselte Unterhaltungen. Keine Telefonnummer oder E-Mail-Adresse nötig."
     },
     "hero": {
         "tagline": "Privat chatten. Ohne Telefonnummer.",
-        "lead": "Schreib einer Person oder starte einen Gruppenchat. Du brauchst keine E-Mail-Adresse.",
+        "lead": "Schreib deinen Freunden, starte einen Gruppenchat oder sprich mit deinem KI-Agenten. Du brauchst keine E-Mail-Adresse.",
         "download": "Download",
         "firstChat": "So startest du einen Chat",
         "note": "Kostenlos, quelloffen und werbefrei. Für iPhone, Android, Mac, Windows und Linux."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Private Nachrichten.\nPrivate Gruppen.",
-            "description": "Teile Nachrichten, Fotos, Sprachnachrichten und Dateien mit einer Person oder einer ganzen Gruppe. Dein Gerät verschlüsselt alles Ende zu Ende, bevor es die Inhalte versendet. So können nur die Personen im Chat sie lesen.",
+            "description": "Teile Nachrichten, Fotos, Sprachnachrichten und Dateien mit jemandem aus deinem Freundeskreis oder mit einer ganzen Gruppe. Dein Gerät verschlüsselt alles Ende zu Ende, bevor es die Inhalte versendet. So können nur die Personen im Chat sie lesen.",
             "link": "Warum Privatsphäre zählt"
         },
         "profiles": {

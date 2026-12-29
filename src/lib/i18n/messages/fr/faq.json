@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Comment démarrer ou rejoindre une discussion ?",
-                    "answer": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de l’autre personne. Si un proche vous a envoyé un lien de téléchargement, configurez White Noise et envoyez-lui le lien public de votre profil. Ouvrez son invitation dans Discussions et touchez Accepter.",
+                    "answer": "Pour démarrer une discussion, utilisez le lien ou le code QR du profil de votre ami. Si un ami vous a envoyé un lien de téléchargement, configurez White Noise et envoyez-lui le lien public de votre profil. Ouvrez son invitation dans Discussions et touchez Accepter.",
                     "link": "Voir comment démarrer une discussion"
                 },
                 "missingInvitation": {

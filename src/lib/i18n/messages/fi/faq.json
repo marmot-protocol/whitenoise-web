@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Miten aloitan keskustelun tai liityn siihen?",
-                    "answer": "Aloita keskustelu toisen henkilön profiililinkin tai QR-koodin avulla. Jos ystäväsi lähetti sinulle latauslinkin, ota White Noise käyttöön ja lähetä hänelle julkinen profiililinkkisi. Avaa kutsu Keskustelut-näkymässä ja napauta Hyväksy.",
+                    "answer": "Aloita keskustelu ystäväsi profiililinkin tai QR-koodin avulla. Jos ystäväsi lähetti sinulle latauslinkin, ota White Noise käyttöön ja lähetä hänelle julkinen profiililinkkisi. Avaa kutsu Keskustelut-näkymässä ja napauta Hyväksy.",
                     "link": "Katso, miten keskustelu aloitetaan"
                 },
                 "missingInvitation": {

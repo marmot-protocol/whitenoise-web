@@ -4,18 +4,18 @@ White Noise for Android toimii Android 11:ssä tai uudemmassa. Asennuksen jälke
 
 ## Hanki sovellus
 
-1. Androidilla suosittelemme asentamaan White Noisen [Zapstoresta](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
-2. Valitse White Noisen sivulla **Lataa** ja noudata Zapstoren asennusohjeita. Jos Zapstoressa ei ole puhelimellesi sopivaa versiota, käytä jotakin muuta latausvaihtoehtoa.
-3. Jos haluat käyttää Google Playta tai ladata sovelluksen GitHubista, katso nämä vaihtoehdot sivulta [Lataa](/download).
+1. Hanki White Noise [Zapstoresta](https://zapstore.dev/apps/dev.ipf.whitenoise.android), jota suosittelemme, tai vaihtoehtoisesti [Google Playsta](https://play.google.com/store/apps/details?id=dev.ipf.whitenoise.android) tai [GitHubista](https://github.com/marmot-protocol/whitenoise-android/releases/latest).
+2. Zapstore ja Google Play: asenna sovellus White Noisen sivulta. Jos kaupassa ei ole puhelimellesi sopivaa versiota, käytä jotakin muuta vaihtoehtoa.
+3. GitHub: lataa `.apk`-päätteinen tiedosto ja avaa se. Android saattaa pyytää sinua sallimaan asennukset selaimestasi.
 4. Avaa White Noise.
 
-**Odotettu tulos:** kun avaat sovelluksen ensimmäistä kertaa asennuksen jälkeen, näet tervehdyksen ja nimiehdotuksen. Katso [Aloita uudella asennuksella](#start-on-a-new-install). Muussa tapauksessa tervetulonäkymässä näkyvät **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fi- tai mobiiliverkkoon ja napauta **Yritä uudelleen**.
+**Odotettu tulos:** sovellus avautuu kutsuvaan näkymään, jossa sinulle on jo valmiina satunnainen nimi, kuten ”Scarlet Penguin”. Katso [White Noisen avaaminen ensimmäistä kertaa](#first-time-opening-white-noise). Jos olet käyttänyt sovellusta aiemmin tai puhelimessasi on jo sen tietoja, näet sen sijaan tervetulonäkymän, jossa näkyvät **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fi- tai mobiiliverkkoon ja napauta **Yritä uudelleen**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Tervetulonäkymä, jossa on vaihtoehdot Kirjaudu sisään ja Rekisteröidy." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Valitse Rekisteröidy uutta profiilia varten tai Kirjaudu sisään, jos sinulla on jo identiteetti. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-## Aloita uudella asennuksella
+## White Noisen avaaminen ensimmäistä kertaa
 
-Ensimmäisellä käynnistyskerralla White Noise ehdottaa nimeä ja näyttää viestin **Voit alkaa jutella. Kyllä, näin nopeasti.** Tässä vaiheessa mitään ei luoda eikä julkaista.
+Kun avaat White Noisen ensimmäistä kertaa, sinulle on jo valmiina satunnainen nimi, kuten ”Scarlet Penguin”. Näytöllä lukee **Voit alkaa jutella. Kyllä, näin nopeasti.** Mitään ei vielä luoda eikä julkaista.
 
 **Nimi tulee osaksi julkista profiiliasi heti, kun White Noise luo tilisi.** Jos haluat vaihtaa nimen ennen tilin luomista, avaa **Vaihda nimi** napauttamalla tervehdystä. Muokkaa kenttää **Nimi** tai pyydä uutta ehdotusta ja napauta **Tallenna**. Nimi tallennetaan vain tälle laitteelle siihen asti, kunnes tili luodaan.
 
@@ -42,7 +42,7 @@ Jos sinulla on jo tili, napauta **Käytä nykyistä tiliä**. Katso [Kirjaudu si
 3. Voit halutessasi kirjoittaa kuvauksen kenttään **Tietoja** tai napauttaa **Lisää kuva** ja valita **Valitse kuvista** tai **Valitse tiedostoista**. **Etsi kuva verkosta** lähettää hakusi ja IP-osoitteesi DuckDuckGolle ja kuvia tarjoaville palvelimille. Voit välttää tämän valitsemalla kuvan laitteeltasi. Voit muuttaa kuvaa valinnoilla **Vaihda kuva** tai **Poista kuva**.
 4. Napauta **Rekisteröidy** ja odota, kun White Noise näyttää tekstit **Luodaan identiteettiä**, **Lähetetään…** ja **Julkaistaan profiilia…**.
 
-<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Rekisteröidy-lomake, jossa on Lisää kuva ja tyhjä Nimi-kenttä." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Lisää profiilikuva, jos haluat, ja kirjoita sitten nimi, jonka muut näkevät. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Rekisteröidy-lomakkeessa näkyy Lisää kuva, nimellä ”Scarlet Penguin” täytetty Nimi-kenttä ja Ehdota nimeä -painike." loading="lazy" width="1080" height="1400" /></a><figcaption class="type-small">White Noise ehdottaa satunnaista nimeä. Voit pitää sen tai kirjoittaa minkä tahansa haluamasi nimen. Kumman tahansa valitsetkin, se on nimi, jonka muut näkevät. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 Jos identiteetin luominen keskeytyy, tarkista yhteytesi ja napauta **Rekisteröidy** uudelleen. Jos identiteettisi luotiin mutta kuvan lähetys tai profiilin julkaisu keskeytyi kesken, napauta **Yritä uudelleen**, jolloin sama identiteetti säilyy. Voit myös valita **Jatka ilman näitä muutoksia**, jolloin identiteetti säilyy; muokkaa profiiliasi myöhemmin sivun [Profiilit](/docs/using/profiles/android) ohjeilla.
 

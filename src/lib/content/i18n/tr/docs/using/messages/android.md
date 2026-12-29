@@ -8,9 +8,9 @@ Bu sayfayı sohbet başlatmak ve mesaj göndermek, ardından bir konuşmadaki he
 
 1. Kiminle konuşacağınızı seçeceğiniz ekranı açmak için **Yeni mesaj**'a dokunun.
 2. Bir npub'u, profil bağlantısını veya onaltılık açık anahtarı kabul eden **Ad veya npub** alanında arama yapın ya da birinin kodunu taramak için **QR koduyla bağlan**'a dokunun.
-3. Sonuçlardan bir kişi seçin; sohbet, **Sohbet oluşturuldu** onayıyla açılır.
+3. Sonuçlardan arkadaşınızı seçin; sohbet, **Sohbet oluşturuldu** onayıyla açılır.
 
-Kişi White Noise'a yeniyse **Bir arkadaşını davet et**'e dokunun ve White Noise indirme bağlantısını içeren daveti paylaşın.
+Mesajlaşmak istediğiniz kişi henüz White Noise kullanmıyorsa **Bir arkadaşını davet et** seçeneğine dokunun ve White Noise'un indirme bağlantısını içeren daveti paylaşın.
 
 ## Yazma ve gönderme
 
@@ -184,7 +184,7 @@ Burada bir sohbeti silmek onu bu cihazdan kaldırır. Başkaları için kaldırm
 
 - **Bu cihazdan sil**: sohbeti ve mesajlarını bu cihazdan kaldırır. **Bu işlem sohbetten ayrılmanıza neden olmaz.** Sohbetteki diğer herkes bir değişiklik görmez.
 - **Ayrıl ve sil**: gruptan ayrılır ve geçmişini bu cihazdan siler. Diğer üyeler kalır ve yeniden katılmak için yeni bir davete ihtiyacınız olur.
-- **Grubu sil** veya **Sohbeti sil**: o sohbet için geçerli olduğu yerde görünür. Doğrudan sohbette karşı taraf bilgilendirilmez.
+- **Grubu sil** veya **Sohbeti sil**: o sohbet için geçerli olduğunda görünür. Doğrudan sohbette başka kimse bilgilendirilmez.
 
 Birkaç sohbetle işlem yapmak için **Seç**'i seçin. **Sohbetleri seç** çubuğu **Tümünü seç** veya **Seçimi kaldır** sunar, kaç tanesinin seçildiğini gösterir ve aynı eylemlerin yanı sıra **Kapat**'ı içerir. Birkaç sohbeti silmek "N sohbet silinsin mi? Bu işlem sohbetlerden ayrılmanıza neden olmaz." sorusunu getirir. Ardından bir sonuç iletişim kutusunda "M sohbetten N tanesi işlendi" yazar ve sohbetleri **Değiştirilen**, **İstenen durumda olan**, **Atlanan (kullanılamıyor)**, **Başarısız**, **Başlatılmayan** veya **Doğrulanamayan** olarak sıralar. Sonucu belirsiz olan sohbetleri gözden geçirmek için **Sonuçları kontrol et**'e dokunun.
 
@@ -198,7 +198,7 @@ Telefonunuz kilitliyken veya White Noise cihaz kimlik doğrulamasını beklerken
 
 ## Bir sohbet bağlantısı paylaşma
 
-Bir grubun sohbet ayrıntılarında **Sohbet bağlantısını kopyala**'ya dokunun. Bağlantı `marmot://chat/` ve ardından grup kimliği şeklindedir ve **Kopyalandı** bunu onaylar. Sohbeti, zaten içinde olan kişiler için açar. Kimseyi eklemez. Doğrudan sohbet bunun yerine kişinin profil bağlantısını paylaşır.
+Bir grubun sohbet ayrıntılarında **Sohbet bağlantısını kopyala**'ya dokunun. Bağlantı `marmot://chat/` ile başlar ve ardından grup kimliği gelir. Kopyalandığında **Kopyalandı** onayı görünür. Bu bağlantıyla sohbeti zaten grupta olanlar açabilir. Bağlantı gruba kimseyi eklemez. Doğrudan sohbetlerde bunun yerine arkadaşınızın profil bağlantısı paylaşılır.
 
 Açtığınız bir bağlantı "Bu sohbet bağlantısı geçersiz" veya "Sohbet bulunamadı" gösteriyorsa göndericiden yeni bir bağlantı isteyin. Birden fazla profilde **Sohbeti şurada aç** hangisinin kullanılacağını sorar.
 

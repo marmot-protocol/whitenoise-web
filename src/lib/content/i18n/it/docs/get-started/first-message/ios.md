@@ -1,18 +1,18 @@
 # Invia un messaggio
 
-Entrambe le persone devono avere White Noise, o un altro client Marmot compatibile, configurato e connesso. Una chiave pubblica Nostr (un indirizzo che inizia con `npub`) identifica la persona. Anche la sua app deve pubblicare le chiavi di invito, così puoi avviare una chat. Se non funziona, consulta [Problemi con gli inviti](/docs/troubleshooting/invitations).
+Sia tu che il tuo amico dovete avere White Noise, o un altro client Marmot compatibile, configurato e connesso. Una chiave pubblica Nostr (un indirizzo che inizia con `npub`) lo identifica. Anche la sua app deve pubblicare le chiavi di invito, così puoi avviare una chat. Se non funziona, consulta [Problemi con gli inviti](/docs/troubleshooting/invitations).
 
-Puoi avviare una chat diretta da **Nuovo messaggio** usando l'indirizzo Nostr o l'npub della persona. Funziona anche scansionando il codice QR del suo profilo.
+Puoi avviare una chat diretta da **Nuovo messaggio** usando l'indirizzo Nostr o l'npub del tuo amico. Funziona anche scansionando il codice QR del suo profilo.
 
 ## Avvia una chat
 
 <figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Schermata Chat con il pulsante del profilo, il filtro, la ricerca, il pulsante Nuovo messaggio e il gruppo fittizio Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">In Chat, usa il pulsante Nuovo messaggio in alto a destra. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 1. In **Chat**, tocca **Nuovo messaggio** per aprire la schermata **Nuova chat**.
-2. Inserisci l'indirizzo Nostr o l'npub della persona, oppure tocca **Scansiona codice QR** per scansionare il suo codice del profilo.
-3. Scegli la persona dai risultati: un badge **Verificato** indica che il suo indirizzo è stato verificato.
+2. Inserisci l'indirizzo Nostr o l'npub del tuo amico, oppure tocca **Scansiona codice QR** per scansionare il codice QR del suo profilo.
+3. Scegli il tuo amico tra i risultati. Un badge **Verificato** indica che il suo indirizzo è stato verificato.
 
-Se hai già una chat con quella persona, White Noise ti chiede di scegliere una conversazione esistente o di toccare **Inizia una nuova conversazione**. Se la ricerca non trova alcun profilo, conferma l'indirizzo con la persona. Se non riesci a completare la ricerca o a creare la chat, controlla la connessione e tocca **Riprova**.
+Se hai già una chat con il tuo amico, White Noise ti chiede di scegliere una conversazione esistente o di toccare **Inizia una nuova conversazione**. Se la ricerca non trova alcun profilo, conferma l'indirizzo con lui. Se non riesci a completare la ricerca o a creare la chat, controlla la connessione e tocca **Riprova**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Schermata Nuova chat con Nuovo gruppo, Scansiona codice QR e un campo di ricerca per nome o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Cerca per nome o npub in basso, oppure scegli Scansiona codice QR. Questo esempio non ha contatti esistenti. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 

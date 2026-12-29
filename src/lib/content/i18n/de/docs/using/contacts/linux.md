@@ -6,7 +6,7 @@ Die Anleitung folgt der Version `v2026.11.27-build.2` (siehe [Kompatibilität](/
 
 ## Kontakt öffnen und Chat starten
 
-1. Wähle eine Person in der Liste „Kontakte“ aus.
+1. Wähle in der Personenliste jemanden aus deinem Freundeskreis aus.
 2. Sieh dir ihren Namen und öffentlichen Schlüssel an. Die Seite zeigt außerdem, sofern verfügbar, den Status des Schlüsselpakets, gemeinsame Relays und gemeinsame Gruppen.
 3. Klicke auf **Chat starten**.
 
@@ -20,7 +20,7 @@ Ein Anzeigename ist keine eindeutige Kennung. Vergleiche den öffentlichen Schl�
 2. Gib unter **Spitzname** eine Bezeichnung ein.
 3. Drücke Enter, um sie zu speichern.
 
-Der Spitzname ändert die Anzeige auf deinem Gerät. Das veröffentlichte Nostr-Profil der Person bleibt unverändert. Leere das Feld und drücke die Eingabetaste, um den Spitznamen zu entfernen. Spitznamen bleiben auf diesem Gerät, sind aber in Kontaktexporten enthalten. Behandle solche Exporte vertraulich.
+Der Spitzname ändert den angezeigten Namen auf deinem Gerät. Das veröffentlichte Nostr-Profil der anderen Person bleibt unverändert. Leere das Feld und drücke die Eingabetaste, um den Spitznamen zu entfernen. Spitznamen bleiben auf diesem Gerät, sind aber in Kontaktexporten enthalten. Behandle solche Exporte vertraulich.
 
 ## Private Notiz und Foto hinzufügen
 
@@ -57,7 +57,7 @@ Diese Schaltflächen erscheinen, sobald du Kontakte hast. Der Export enthält nu
 2. Wähle einen Kontaktexport als `.csv` oder `.json`.
 3. Warte auf **Kontakte importiert:** und die Anzahl der hinzugefügten, übersprungenen und fehlgeschlagenen Einträge.
 
-Bestehende Kontakte und doppelte öffentliche Schlüssel werden übersprungen und bleiben unverändert. Die importierten Namen ändern den veröffentlichten Profilnamen nicht. Die App ruft ihn über Nostr ab.
+Bestehende Kontakte und doppelte öffentliche Schlüssel werden übersprungen und bleiben unverändert. Importierte Namen ersetzen den veröffentlichten Profilnamen nicht. Die App ruft ihn über Nostr ab.
 
 Verwende einen Export aus der White-Noise-Desktop-App als Vorlage. CSV-Dateien benötigen genau die Kopfzeile `name,npub,nickname,blocked`, mit `true` oder `false` in der Spalte blocked. JSON-Dateien benötigen eine Liste mit Datensätzen, die genau `name`, `npub`, `nickname` (Zeichenfolgen) und `blocked` (einen Wahrheitswert) enthalten. Jeder öffentliche Schlüssel muss ein gültiger `npub` sein.
 

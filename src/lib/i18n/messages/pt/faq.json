@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Como inicio ou entro em uma conversa?",
-                    "answer": "Para iniciar uma conversa, use o link do perfil ou o código QR da outra pessoa. Se um amigo enviou a você um link de download, configure o White Noise e envie a ele o link do seu perfil público. Abra o convite em Bate-papos (Conversas no Android) e toque em Aceitar.",
+                    "answer": "Para iniciar uma conversa, use o link do perfil ou o código QR do seu amigo. Se um amigo enviou a você um link de download, configure o White Noise e envie a ele o link do seu perfil público. Abra o convite em Bate-papos (Conversas no Android) e toque em Aceitar.",
                     "link": "Veja como iniciar uma conversa"
                 },
                 "missingInvitation": {

@@ -4,18 +4,18 @@ White Noise para Android funciona en Android 11 o posterior. Después de instala
 
 ## Consigue la aplicación
 
-1. En Android, recomendamos instalar White Noise desde [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
-2. En la ficha de White Noise, elige **Descargar** y sigue las instrucciones de instalación de Zapstore. Si Zapstore no tiene una versión para tu teléfono, usa otra opción de descarga.
-3. Si prefieres usar Google Play o descargar desde GitHub, consulta [Descarga](/download) para ver esas opciones.
+1. Descarga White Noise desde [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android), la opción que recomendamos, o desde [Google Play](https://play.google.com/store/apps/details?id=dev.ipf.whitenoise.android) o [GitHub](https://github.com/marmot-protocol/whitenoise-android/releases/latest).
+2. Zapstore y Google Play: instala la app desde la ficha de White Noise. Si la tienda no tiene una versión para tu teléfono, usa otra opción.
+3. GitHub: descarga el archivo que termina en `.apk` y ábrelo. Es posible que Android te pida que permitas instalaciones desde tu navegador.
 4. Abre White Noise.
 
-**Resultado esperado:** la primera vez que abres White Noise después de instalarlo, verás un saludo con un nombre sugerido. Consulta [Primeros pasos tras instalar la aplicación](#start-on-a-new-install). En los demás casos, la pantalla de bienvenida muestra **Registrarse** e **Iniciar sesión**. Si la aplicación informa de un problema de conexión, conéctate a Wi-Fi o a datos móviles y toca **Reintentar**.
+**Resultado esperado:** la app se abre en una pantalla acogedora con un nombre aleatorio listo para ti, como «Scarlet Penguin». Consulta [Primera vez que abres White Noise](#first-time-opening-white-noise). Si ya usaste la app antes o tu teléfono ya tiene datos de la app, verás en su lugar una pantalla de bienvenida con **Registrarse** e **Iniciar sesión**. Si la app muestra un problema de conexión, conéctate a Wi-Fi o a datos móviles y toca **Reintentar**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Pantalla de bienvenida con las opciones Iniciar sesión y Registrarse." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Elige Registrarse para un perfil nuevo o Iniciar sesión para una identidad existente. Selecciona la imagen para ampliarla.</figcaption></figure>
 
-## Primeros pasos tras instalar la aplicación
+## Primera vez que abres White Noise
 
-Cuando abres White Noise por primera vez después de instalarlo, te saluda con un nombre sugerido y dice **Ya puedes chatear. Sí, así de rápido.** Aún no se crea ni se publica nada.
+Cuando abres White Noise por primera vez, ya tiene un nombre aleatorio listo para ti, como «Scarlet Penguin». La pantalla dice **Ya puedes chatear. Sí, así de rápido.** Aún no se crea ni se publica nada.
 
 **El nombre pasa a formar parte de tu perfil público en cuanto White Noise crea tu cuenta.** Para cambiarlo antes, toca el saludo para abrir **Cambiar nombre**, edita **Nombre** o pide otra sugerencia, y toca **Guardar**. Hasta que se cree la cuenta, el nombre se guarda solo en este dispositivo.
 
@@ -42,7 +42,7 @@ Para usar una cuenta que ya tienes, toca **Usar una cuenta existente**. Consulta
 3. Si quieres, añade texto en **Acerca de**, o toca **Añadir foto** y elige **Elegir fotos** o **Elegir archivos**. **Buscar imagen en la web** envía tu búsqueda y tu dirección IP a DuckDuckGo y a los servidores de imágenes, así que elige una imagen de tu dispositivo para evitarlo. Usa **Cambiar foto** o **Eliminar foto** para ajustarla.
 4. Toca **Registrarse** y espera mientras White Noise muestra **Creando identidad**, **Subiendo…** y **Publicando perfil…**.
 
-<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Formulario de registro con Añadir foto y un campo Nombre vacío." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Añade una foto de perfil si quieres y escribe el nombre que verán los demás. Selecciona la imagen para ampliarla.</figcaption></figure>
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="El formulario de registro muestra Añadir foto, un campo Nombre completado con «Scarlet Penguin» y un botón Sugerir nombre." loading="lazy" width="1080" height="1400" /></a><figcaption class="type-small">White Noise sugiere un nombre al azar. Puedes conservarlo o escribir el nombre que quieras. El que elijas es el nombre que verán los demás. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 Si la creación de la identidad se detiene, revisa tu conexión y toca **Registrarse** de nuevo. Si tu identidad se creó pero la subida de la foto o la publicación del perfil se detuvo a medias, toca **Reintentar**, que conserva la misma identidad. También puedes elegir **Continuar sin estos cambios**, que conserva la identidad; edita tu perfil más tarde desde [Perfiles](/docs/using/profiles/android).
 

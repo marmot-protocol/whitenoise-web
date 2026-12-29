@@ -42,7 +42,7 @@ Toque no seu perfil no topo de **Configurações** para abrir **Compartilhar e c
 - Toque em **Salvar na galeria** para guardar a imagem do cartão. Resultado esperado: **Salvo na galeria**.
 - Toque em **Escanear código QR** para escanear o código do perfil de outra pessoa.
 
-Para mostrar seu código sem sair de uma conversa, ative **Virar para mostrar o código QR** em **Configurações** > **Conversas** > **Ações de deslizar**. Com o White Noise aberto, mantenha o celular na vertical e incline a borda superior para longe de você até a tela apontar para a outra pessoa. Segure nessa posição por um instante. Volte para retomar a conversa.
+Para mostrar seu código sem sair de uma conversa, ative **Virar para mostrar o código QR** em **Configurações** > **Conversas** > **Ações de deslizar**. Com o White Noise aberto, mantenha o celular na vertical e incline a borda superior para longe de você até a tela apontar para seu amigo. Segure nessa posição por um instante. Volte para retomar a conversa.
 
 ## Trocar de perfil ou adicionar perfis
 
@@ -59,7 +59,7 @@ Se a criação da identidade ou a entrada com o Amber falhar, comece a etapa de 
 - Se não for possível salvar o perfil, revise cada campo e toque em **Salvar alterações** de novo. Os endereços NIP-05 e Lightning usam o formato nome@exemplo.com.
 - Se um endereço Lightning não for resolvido, corrija a grafia. Quando o White Noise informar um problema de rede, reconecte e salve de novo.
 - Se o envio ou o preparo de uma imagem falhar, tente de novo ou escolha outra imagem.
-- Se um código escaneado for rejeitado por não ser um perfil do White Noise, peça que a pessoa mostre o código da tela **Compartilhar e conectar** dela.
+- Se um código escaneado for rejeitado por não ser um perfil do White Noise, peça que seu amigo mostre o código da tela **Compartilhar e conectar** dele.
 
 ## Relacionados
 

@@ -4,18 +4,18 @@ White Noise for Android 需要 Android 11 或更高版本。安装之后，你�
 
 ## 获取应用
 
-1. 在 Android 上，我们建议从 [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android) 安装 White Noise。
-2. 在 White Noise 的应用页面上，选择**下载**，并按照 Zapstore 的安装说明操作。如果 Zapstore 没有适用于你手机的版本，请使用其他下载方式。
-3. 如果你更想使用 Google Play 或从 GitHub 下载，请参阅[下载](/download)了解这些方式。
+1. 从 [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android)（我们推荐）、[Google Play](https://play.google.com/store/apps/details?id=dev.ipf.whitenoise.android) 或 [GitHub](https://github.com/marmot-protocol/whitenoise-android/releases/latest) 获取 White Noise。
+2. Zapstore 和 Google Play：在 White Noise 的应用页面上安装。如果应用商店没有适用于你手机的版本，请使用其他方式。
+3. GitHub：下载以 `.apk` 结尾的文件并打开。Android 可能会要求你允许从浏览器安装应用。
 4. 打开 White Noise。
 
-**预期结果：** 新安装的 White Noise 会显示问候语和建议名称。参阅[首次使用](#start-on-a-new-install)。其他情况下，欢迎界面会显示**注册**和**登录**。如果应用提示连接问题，请连接 Wi-Fi 或移动数据，然后点按**重试**。
+**预期结果：** 应用打开后会显示一个友好的界面，并为你准备好一个随机名称，例如“Scarlet Penguin”。参阅[首次打开 White Noise](#first-time-opening-white-noise)。如果你之前用过这个应用，或者手机里已有它的数据，则会看到带有**注册**和**登录**的欢迎界面。如果应用提示连接问题，请连接到 Wi-Fi 或移动数据网络，然后点按**重试**。
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="欢迎界面，提供“登录”和“注册”两个选项。" loading="lazy" width="360" height="160" /></a><figcaption class="type-small">创建新的个人资料请选择“注册”，使用已有身份请选择“登录”。点选图片可放大。</figcaption></figure>
 
-## 首次使用
+## 首次打开 White Noise
 
-首次打开时，White Noise 会用建议名称向你打招呼，并显示**可以聊天了。没错，就是这么快。** 此时还没有创建账号，也没有发布任何信息。
+首次打开 White Noise 时，应用就已经为你准备好了一个随机名称，例如“Scarlet Penguin”。界面上会显示**可以聊天了。没错，就是这么快。** 此时应用还没有创建或发布任何东西。
 
 **White Noise 创建账号时，这个名称就会成为你的公开个人资料的一部分。** 如果你想先改名，请点按问候语打开**修改名字**，编辑**名称**或获取另一个建议名称，然后点按**保存**。账号创建之前，名称只保存在此设备上。
 
@@ -42,7 +42,7 @@ White Noise for Android 需要 Android 11 或更高版本。安装之后，你�
 3. 如果愿意，可以添加**简介**文字，或点按**添加图片**，然后选择**从照片中选择**或**从文件中选择**。**在网络上查找图像**会把你的搜索内容和 IP 地址发送给 DuckDuckGo 和图片托管网站，因此为避免这一点，请从你的设备中选择图片。使用**更改照片**或**删除照片**进行调整。
 4. 点按**注册**，然后等待 White Noise 显示**正在创建身份**、**上传中…** 和**正在发布个人资料…**。
 
-<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="注册表单，包含“添加图片”和空的“名称”栏。" loading="lazy" width="360" height="365" /></a><figcaption class="type-small">如果想要个人资料照片，请先添加，然后输入别人会看到的名称。点选图片可放大。</figcaption></figure>
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="注册表单显示“添加图片”、填有“Scarlet Penguin”的“名称”栏和“建议名称”按钮。" loading="lazy" width="1080" height="1400" /></a><figcaption class="type-small">White Noise 会为你推荐一个随机生成的名称。你可以保留这个名称，也可以输入自己喜欢的名称。别人会看到你最终选定的名称。点选图片可放大。</figcaption></figure>
 
 如果创建身份中途停止，请检查网络连接并再次点按**注册**。如果身份已创建，但照片上传或个人资料发布中途停止，请点按**重试**，这会沿用同一个身份。你也可以选择**不应用这些更改并继续**，这会保留身份；之后可以在[个人资料](/docs/using/profiles/android)中编辑你的个人资料。
 

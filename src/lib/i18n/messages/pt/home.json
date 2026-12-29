@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Conversas privadas sem número de telefone",
-        "description": "Mensagens, fotos e mensagens de voz com criptografia de ponta a ponta, entre duas pessoas ou em grupo. O White Noise é gratuito e tem código aberto. Você não precisa de número de telefone nem de e-mail."
+        "description": "Mensagens, fotos e mensagens de voz com criptografia de ponta a ponta, com amigos, família ou um grupo inteiro. O White Noise é gratuito e tem código aberto. Você não precisa de número de telefone nem de e-mail."
     },
     "schema": {
         "description": "Um app de mensagens privado e de código aberto para conversas diretas, grupos e agentes conectados. Conversas com criptografia de ponta a ponta. Você não precisa de número de telefone nem de e-mail."
     },
     "hero": {
         "tagline": "Converse em particular. Sem número de telefone.",
-        "lead": "Envie mensagem para uma pessoa ou inicie uma conversa em grupo. Você não precisa de e-mail.",
+        "lead": "Mande mensagem para seus amigos, comece uma conversa em grupo ou fale com seu agente de IA. Você não precisa de e-mail.",
         "download": "Baixar",
         "firstChat": "Veja como iniciar uma conversa",
         "note": "Gratuito, de código aberto e sem anúncios. Para iPhone, Android, Mac, Windows e Linux."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Mensagens privadas.\nGrupos privados.",
-            "description": "Compartilhe mensagens, fotos, mensagens de voz e arquivos com uma pessoa ou com o grupo inteiro. O conteúdo é criptografado de ponta a ponta antes de sair do seu dispositivo. Assim, só quem participa da conversa pode ler o que você compartilha.",
+            "description": "Compartilhe mensagens, fotos, mensagens de voz e arquivos com um amigo ou com um grupo inteiro. Cada item é criptografado de ponta a ponta antes de sair do seu dispositivo. Assim, só quem participa da conversa tem acesso ao conteúdo.",
             "link": "Por que a privacidade importa"
         },
         "profiles": {

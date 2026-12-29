@@ -7,8 +7,8 @@ iOS:llä löydät ihmisiä ja aloitat keskusteluja keskustelulistasta. White Noi
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Uusi keskustelu -näkymä, jossa on Uusi ryhmä, Skannaa QR-koodi ja nimen tai npub-avaimen hakukenttä." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Hae nimellä tai npub-avaimella alareunassa tai valitse Skannaa QR-koodi. Tässä esimerkissä ei ole vielä yhteystietoja. Suurenna kuva valitsemalla se.</figcaption></figure>
 
 1. Napauta keskustelulistassa **Uusi viesti**, niin **Uusi keskustelu** -näkymä aukeaa.
-2. Hae henkilöä tai napauta **Skannaa QR-koodi** ja skannaa hänen profiilikoodinsa. Valitse sitten henkilö.
-3. Jos sinulla on jo keskustelu tämän henkilön kanssa, White Noise kysyy, mitä keskustelua haluat jatkaa. Napauta sitä tai napauta **Aloita uusi keskustelu**.
+2. Hae ystävääsi tai napauta **Skannaa QR-koodi** ja skannaa hänen profiilikoodinsa. Valitse sitten hänet.
+3. Jos sinulla on jo keskustelu hänen kanssaan, White Noise kysyy, mitä keskustelua haluat jatkaa. Napauta sitä tai napauta **Aloita uusi keskustelu**.
 
 Odotettu tulos: keskustelu aukeaa. Kun haet Nostr-osoitteella, **Vahvistettu**-merkki osoittaa osoitteen, jonka White Noise on vahvistanut.
 
@@ -26,7 +26,7 @@ Ryhmä, jossa aluksi olet vain sinä, tarvitsee nimen. Nimettömissä ryhmissä 
 
 ## Jaa jonkun profiili keskustelussa
 
-**Henkilön valitseminen lähettää hänen profiilinsa heti.** Viestissä on hänen julkinen nimensä ja npub-avaimensa, ei koskaan hänelle antamaasi yksityistä lempinimeä.
+**Kun valitset jonkun, hänen profiilinsa lähetetään heti.** Viestissä on hänen julkinen nimensä ja npub-avaimensa, ei koskaan hänelle antamaasi yksityistä lempinimeä.
 
 1. Napauta keskustelussa viestikentän **+**-painiketta ja napauta sitten **User** (Käyttäjä).
 2. Valitse kohdassa **Henkilöt** joku tai hae nimellä, npub-avaimella tai NIP-05-osoitteella.
@@ -39,7 +39,7 @@ Napauta **Asetukset**-näkymän yläreunassa olevaa profiilikorttia, niin **Jaa 
 
 ## Korjaa yleisiä ongelmia
 
-- Jos osoitehaku ei tuota tuloksia, tarkista kirjoitusasu tai pyydä henkilöä jakamaan profiilinsa URL-osoite tai QR-koodi.
+- Jos osoitehaku ei tuota tuloksia, tarkista kirjoitusasu tai pyydä ystävääsi jakamaan profiilinsa URL-osoite tai QR-koodi.
 - Jos White Noise ilmoittaa, ettei se voinut tarkistaa osoitetta, tarkista yhteytesi ja napauta **Yritä uudelleen**.
 - Jos keskustelun aloittaminen epäonnistuu, napauta **Yritä uudelleen**.
 - Jos sovellus ilmoittaa, ettei keskustelu ole käytettävissä, sen synkronointi voi olla vielä kesken. Odota hetki ja napauta sitten **Yritä uudelleen**.

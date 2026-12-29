@@ -1,6 +1,6 @@
 # Enviar uma mensagem
 
-As duas pessoas precisam ter o White Noise ou outro cliente Marmot compatível, com uma conta conectada e chaves de convite publicadas. Uma chave pública Nostr, que começa com `npub`, identifica a pessoa; um perfil Nostr por si só não significa que ela esteja pronta para receber convites de chat criptografado.
+Você e seu amigo precisam ter o White Noise ou outro cliente Marmot compatível, com uma conta conectada e chaves de convite publicadas. Uma chave pública Nostr, que começa com `npub`, identifica seu amigo; um perfil Nostr por si só não significa que ele esteja pronto para receber convites de chat criptografado.
 
 As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/docs/compatibility#linux-and-windows)) e se aplicam ao Windows e ao Linux. As capturas mostram o aplicativo para Linux na versão `v2026.10.6-build.1`, com dados fictícios e sem conexão. A troca de mensagens entre clientes diferentes e a recuperação completa não foram verificadas.
 
@@ -16,9 +16,9 @@ Mantenha um assinador remoto aberto e aprove as solicitações nele se sua conta
 
 1. Escolha **New chat** na tela Chats ou na lista de etapas.
 2. Em **Search by name or Nostr address, or paste a public key...**, digite o nome de um contato ou um endereço Nostr, como `name@example.com`, ou cole a chave `npub` da pessoa.
-3. Selecione a pessoa. Ao colar uma chave ou localizar um endereço, aparece **Start chat** ou, caso você já tenha uma conversa com a pessoa, **Open chat**. O White Noise cria e abre a conversa.
+3. Selecione seu amigo. Ao colar uma chave ou localizar um endereço, aparece **Start chat** ou, caso você já tenha uma conversa com ele, **Open chat**. O White Noise cria e abre a conversa.
 
-Se a busca mostrar **This key has a typo.**, compare cada caractere com a chave original. Você também pode abrir a página de contato da pessoa e escolher **Start chat**. Para salvar contatos, veja [Contatos](/docs/using/contacts/linux).
+Se a busca mostrar **This key has a typo.**, compare cada caractere com a chave original. Você também pode abrir a página de contato de um amigo e escolher **Start chat**. Para salvar contatos, veja [Contatos](/docs/using/contacts/linux).
 
 Confirme a chave pública por um canal de sua confiança antes de usá-la para começar uma conversa. Qualquer pessoa pode publicar um perfil com um nome e uma foto que você reconhece.
 
@@ -26,12 +26,12 @@ Confirme a chave pública por um canal de sua confiança antes de usá-la para c
 
 1. Em **New chat**, escolha **New group** (Novo grupo).
 2. Digite um nome em **Group name**. A foto, **Description** e **Disappearing messages** são opcionais.
-3. Em **Members**, procure contatos ou cole uma ou mais chaves públicas e escolha **Add**. Para um endereço Nostr, escolha **Look up** e confira se a pessoa encontrada é a certa.
+3. Em **Members**, procure contatos ou cole uma ou mais chaves públicas e escolha **Add**. Para um endereço Nostr, escolha **Look up** e confira quem a busca encontrou.
 4. Escolha **Create group**.
 
 Um grupo precisa ter pelo menos mais um participante além de você. Veja [Grupos](/docs/using/groups/linux) para gerenciá-lo.
 
-Se não conseguir criar o grupo porque a pessoa não tem uma chave de convite, peça que ela abra o cliente compatível que usa, conecte-se aos relays e publique um pacote de chaves.
+Se não conseguir criar o grupo porque alguém não tem uma chave de convite, peça a essa pessoa que abra o cliente compatível que usa, se conecte aos relays e publique um pacote de chaves.
 
 ## Enviar sua primeira mensagem
 
@@ -39,7 +39,7 @@ Se não conseguir criar o grupo porque a pessoa não tem uma chave de convite, p
 2. Digite em **Send a message...** (Enviar uma mensagem...).
 3. Pressione **Enter** para enviar. Use **Shift+Enter** para uma nova linha.
 
-O texto aparece na conversa. O estado de envio no seu dispositivo não confirma que a outra pessoa recebeu ou leu a mensagem. As mensagens escritas sem conexão ficam na fila de envios deste dispositivo até ele se reconectar. Apagar o cofre ou remover a conta não resolve um problema de conexão e elimina as mensagens que ainda aguardam envio.
+Resultado esperado: seu texto aparece na conversa. O estado de envio no seu dispositivo não confirma que alguém recebeu ou leu a mensagem. As mensagens escritas sem conexão ficam na fila de envios deste dispositivo até ele se reconectar. Apagar o cofre ou remover a conta não resolve um problema de conexão e elimina as mensagens que ainda aguardam envio.
 
 Se aparecer **You can't send messages to someone you blocked.**, confira a identidade da pessoa e escolha **Unblock** somente se quiser voltar a trocar mensagens diretas. Para outras falhas, guarde os detalhes do erro e veja [Problemas de entrega](/docs/troubleshooting/delivery) e [diagnóstico](/docs/settings/linux/diagnostics).
 

@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Telefon numarası olmadan gizli sohbet",
-        "description": "Bir kişiyle veya tüm grupla uçtan uca şifreli mesaj, fotoğraf ve sesli mesaj paylaşın. White Noise ücretsiz ve açık kaynaklıdır. Telefon numarası veya e-posta gerekmez."
+        "description": "Arkadaşlarınızla, ailenizle veya tüm grupla uçtan uca şifreli mesaj, fotoğraf ve sesli mesaj paylaşın. White Noise ücretsiz ve açık kaynaklıdır. Telefon numarası veya e-posta gerekmez."
     },
     "schema": {
         "description": "Bire bir sohbetler, gruplar ve bağlı ajanlar için gizliliğe odaklanan açık kaynaklı mesajlaşma uygulaması. Sohbetler uçtan uca şifrelidir. Telefon numarası veya e-posta gerekmez."
     },
     "hero": {
         "tagline": "Gizli sohbet. Telefon numarası gerekmez.",
-        "lead": "Bir kişiye mesaj gönderin veya grup sohbeti başlatın. E-posta gerekmez.",
+        "lead": "Arkadaşlarınızla mesajlaşın, grup sohbeti başlatın veya yapay zekâ ajanınızla konuşun. E-posta gerekmez.",
         "download": "İndir",
         "firstChat": "Sohbet başlatmayı öğrenin",
         "note": "Ücretsiz, açık kaynaklı ve reklamsız. iPhone, Android, Mac, Windows ve Linux için."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Gizli mesajlar.\nGizli gruplar.",
-            "description": "Bir kişiyle veya tüm grupla mesaj, fotoğraf, sesli mesaj ve dosya paylaşın. Her biri cihazınızdan çıkmadan uçtan uca şifrelenir, böylece içeriğine yalnızca sohbetteki kişiler erişebilir.",
+            "description": "Bir arkadaşınızla veya tüm grupla mesaj, fotoğraf, sesli mesaj ve dosya paylaşın. Her biri cihazınızdan çıkmadan uçtan uca şifrelenir, böylece içeriğine yalnızca sohbetteki kişiler erişebilir.",
             "link": "Gizlilik neden önemli?"
         },
         "profiles": {

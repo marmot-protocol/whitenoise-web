@@ -5,8 +5,8 @@ Démarrez des discussions et envoyez du texte, des emojis personnalisés, des au
 ## Démarrer une discussion
 
 1. Dans la liste des discussions, touchez **Nouveau message** pour ouvrir l’écran de nouvelle discussion.
-2. Cherchez une personne ou touchez **Scanner le code QR** ; notez qu’une adresse confirmée affiche **Vérifié**.
-3. Choisissez la personne et, si vous avez déjà des discussions avec elle, choisissez-en une pour continuer ou touchez **Démarrer une nouvelle conversation**.
+2. Cherchez un ami ou touchez **Scanner le code QR** ; notez qu’une adresse confirmée affiche **Vérifié**.
+3. Choisissez votre ami et, si vous avez déjà des discussions avec lui, choisissez-en une pour continuer ou touchez **Démarrer une nouvelle conversation**.
 
 Une nouvelle discussion affiche **Envoyez le premier message pour commencer.** Dans un groupe qui affiche **Vous êtes seul ici**, touchez **Ajouter des membres**. Si quelqu’un n’est pas encore sur White Noise, touchez **Inviter sur White Noise**, puis **Partager l'invitation**.
 
@@ -70,7 +70,7 @@ Les autocollants reçus peuvent afficher **Touchez pour charger l’autocollant*
 
 ## Partager un profil
 
-**Sélectionner une personne envoie immédiatement sa carte de profil.** Touchez **+**, puis **User** (Utilisateur). Choisissez quelqu’un sous **Personnes**, ou cherchez avec **Name, npub, or NIP-05** (Nom, npub ou NIP-05). La carte contient son nom de profil public et son `npub` ; les surnoms que vous définissez en privé ne sont pas inclus. Touchez une carte de profil dans une discussion pour ouvrir ce profil.
+**Sélectionner quelqu’un envoie immédiatement sa carte de profil.** Touchez **+**, puis **User** (Utilisateur). Choisissez un ami sous **Personnes**, ou cherchez avec **Name, npub, or NIP-05** (Nom, npub ou NIP-05). La carte contient son nom de profil public et son `npub` ; les surnoms que vous définissez en privé ne sont pas inclus. Touchez une carte de profil dans une discussion pour ouvrir ce profil.
 
 Une fiche de contact (vCard) envoyée par quelqu’un affiche le nom et les coordonnées du contact dans le message. Touchez-la pour voir les numéros de téléphone et les adresses e-mail qu’elle contient. Pour partager un contact de votre téléphone, touchez **+**, puis **Contact**, et choisissez le contact. Sa fiche est ajoutée à votre brouillon jusqu’à l’envoi.
 

@@ -4,7 +4,7 @@ iOS için White Noise, iOS 18 ve üzerinde çalışır. Kurduktan sonra yeni bir
 
 ## Uygulamayı edinin
 
-1. [İndir](/download) sayfasına gidin ve o sayfada listelenen iOS seçeneğini izleyin.
+1. [App Store](https://apps.apple.com/app/id6773000993)'a gidin ve White Noise'u kurun.
 2. White Noise’u açın. İlk açılışta karşılama ekranındaki düğmelerin üzerinde Hizmet Şartları ve Kabul Edilebilir Kullanım Politikası bağlantıları görünür. Önce koşulları inceleyin. **Oturum Aç** veya **Kaydol** düğmesine dokunmak koşulları kabul ettiğiniz anlamına gelir.
 
 **Beklenen sonuç:** karşılama ekranında **Kaydol** ve **Oturum Aç** görünür.

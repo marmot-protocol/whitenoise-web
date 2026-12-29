@@ -4,7 +4,7 @@ White Noise for iOS toimii iOS 18:ssa tai uudemmassa. Asennuksen jälkeen voit l
 
 ## Hanki sovellus
 
-1. Siirry sivulle [Lataa](/download) ja noudata kyseisellä sivulla listattua iOS-vaihtoehtoa.
+1. Siirry [App Storeen](https://apps.apple.com/app/id6773000993) ja asenna White Noise.
 2. Avaa White Noise. Ensimmäisellä kerralla tervetulonäkymässä on painikkeiden yläpuolella linkit käyttöehtoihin ja hyväksyttävän käytön käytäntöön. Lue ne ensin, koska painikkeen **Kirjaudu sisään** tai **Rekisteröidy** napauttaminen hyväksyy ne.
 
 **Odotettu tulos:** tervetulonäkymässä on **Rekisteröidy** ja **Kirjaudu sisään**.

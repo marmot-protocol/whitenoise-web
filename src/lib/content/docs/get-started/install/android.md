@@ -4,18 +4,18 @@ White Noise for Android runs on Android 11 or later. After you install it, you c
 
 ## Get the app
 
-1. On Android, we recommend installing White Noise from [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android).
-2. On the White Noise listing, choose **Download** and follow Zapstore’s installation instructions. If Zapstore has no build for your phone, use another download option.
-3. If you'd rather use Google Play or download from GitHub, see [Download](/download) for those options.
+1. Get White Noise from [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android), which we recommend, or from [Google Play](https://play.google.com/store/apps/details?id=dev.ipf.whitenoise.android) or [GitHub](https://github.com/marmot-protocol/whitenoise-android/releases/latest).
+2. Zapstore and Google Play: install from the White Noise listing. If the store has no version for your phone, use another option.
+3. GitHub: download the file that ends in `.apk` and open it. Android may ask you to allow installs from your browser.
 4. Open White Noise.
 
-**Expected result:** a new install opens on a greeting with a suggested name; see [Start on a new install](#start-on-a-new-install). Otherwise, the welcome screen shows **Sign up** and **Sign in**. If the app reports a connection problem, connect to Wi-Fi or mobile data and tap **Retry**.
+**Expected result:** The app opens to a friendly screen with a random name ready for you, like "Scarlet Penguin." See [First time opening White Noise](#first-time-opening-white-noise). If you used the app before, or your phone already has data from it, you see a welcome screen with **Sign up** and **Sign in** instead. If the app shows a connection problem, connect to Wi-Fi or mobile data and tap **Retry**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Welcome screen with Sign In and Sign Up choices." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Choose Sign Up for a new profile or Sign In for an existing identity. Select the image to enlarge.</figcaption></figure>
 
-## Start on a new install
+## First time opening White Noise
 
-On a new install, White Noise greets you with a suggested name and says **You’re ready to chat. Yes, already.** Nothing is created or published yet.
+When you first open White Noise, it already has a random name for you, like "Scarlet Penguin." The screen says **You’re ready to chat. Yes, already.** Nothing is created or published yet.
 
 **The name becomes part of your public profile as soon as White Noise creates your account.** To change it first, tap the greeting to open **Change name**, edit **Name** or get another suggestion, then tap **Save**. Until the account exists, the name is saved only on this device.
 
@@ -42,7 +42,7 @@ To use an account you already have, tap **Use an existing account**. See [Sign i
 3. If you like, add **About** text, or tap **Add photo** and choose **Choose from photos** or **Choose from files**. **Find image on web** sends your search and IP address to DuckDuckGo and to the image hosts, so choose an image from your device to avoid that. Use **Change photo** or **Remove photo** to adjust it.
 4. Tap **Sign up**, then wait while White Noise shows **Creating identity**, **Uploading…** and **Publishing profile…**.
 
-<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Sign Up form with Add Photo and an empty Name field." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">Add a profile photo if you want one, then enter the name people will see. Select the image to enlarge.</figcaption></figure>
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="The Sign Up form shows Add photo, a Name field filled with “Scarlet Penguin” and a Suggest name button." loading="lazy" width="1080" height="1400" /></a><figcaption class="type-small">White Noise suggests a random name. You can keep it or type any name you like. Whichever you choose is the name people will see. Select the image to enlarge.</figcaption></figure>
 
 If identity creation stops, check your connection and tap **Sign up** again. If your identity was created but the photo upload or profile publishing stopped partway, tap **Retry**, which keeps the same identity. You can also choose **Continue without these changes**, which keeps the identity; edit your profile later from [Profiles](/docs/using/profiles/android).
 

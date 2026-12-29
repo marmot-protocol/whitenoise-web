@@ -39,7 +39,7 @@
     "setUp": "{platform} kurulumu",
     "firstMessage": {
         "heading": "Sohbet başlatın veya sohbete katılın",
-        "start": "Sohbet başlatmak için karşı tarafın profil bağlantısını veya QR kodunu kullanın. Henüz White Noise kullanmıyorsa {link} gönderin.",
+        "start": "Sohbet başlatmak için arkadaşınızın profil bağlantısını veya QR kodunu kullanın. Henüz White Noise kullanmıyorsa {link} gönderin.",
         "downloadLink": "indirme bağlantısını",
         "join": "Bir arkadaşınız size indirme bağlantısı gönderdiyse bir profil oluşturun ve herkese açık profil bağlantınızı ona gönderin. {settings} bölümünde önce profilinize, sonra {shareProfile} ve {shareProfileUrl} seçeneklerine dokunun. Davet {chats} bölümünde göründüğünde açın ve {accept} düğmesine dokunun.",
         "app": {

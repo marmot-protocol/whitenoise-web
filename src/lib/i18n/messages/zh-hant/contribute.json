@@ -14,13 +14,14 @@
     "ways": {
         "build": {
             "title": "和我們一起開發。",
-            "description": "修正應用程式的錯誤、改進 Marmot 程式庫，或開發你自己的應用程式，讓它能與 White Noise 互通。",
+            "description": "修正應用程式的錯誤、改進 Marmot 程式庫，或開發你自己的應用程式，讓它能與 White Noise 互通。閱讀下方指南，或在 GitHub 上瀏覽所有開源程式碼。",
             "link": "開發者指南"
         },
         "community": {
             "title": "加入社群。",
-            "description": "測試新版本、提供意見回饋、翻譯應用程式，或參與設計與寫作。無需會寫程式。",
-            "link": "在 Signal 上加入"
+            "description": "你可以透過測試、提供意見回饋、翻譯、設計或撰寫文字來幫忙，不需要會寫程式。傳訊息給 White Noise Support，我們就會把你加入社群群組。",
+            "link": "與 White Noise Support 聊天",
+            "key": "White Noise Support 公鑰"
         }
     },
     "donate": {

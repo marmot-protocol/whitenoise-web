@@ -1,6 +1,6 @@
 # Contactos
 
-En el Mac, tus contactos son las personas a las que sigues. Aparecen en **Contactos** cuando inicias un chat nuevo. Cada persona tiene un panel de información desde el que puedes enviarle mensajes, seguirla, ponerle un apodo o bloquearla.
+En el Mac, tus contactos son las personas a las que sigues. Aparecen en **Contactos** cuando inicias un chat nuevo. Cada uno tiene un panel de información desde el que puedes enviarle mensajes, seguirlo, ponerle un apodo o bloquearlo.
 
 Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#
 
 1. Elige **Archivo > Nuevo chat…** o pulsa Comando + N.
 2. En **Nombre o npub**, escribe un nombre o pega una dirección de Nostr, un npub o un enlace al perfil.
-3. Elige a la persona en **Contactos** o **Personas**. La indicación **Verificada** significa que White Noise confirmó su dirección de Nostr.
+3. Elige a tu amigo en **Contactos** o **Personas**. La indicación **Verificada** significa que White Noise confirmó su dirección de Nostr.
 
 Si la persona aún no usa White Noise, haz clic en **Invitar** para compartir una invitación para descargar la app.
 
@@ -23,7 +23,7 @@ El panel muestra su nombre y su clave pública. **Copiar npub** copia esa clave.
 
 ## Ponle un apodo
 
-El apodo sustituye el nombre de perfil de la persona en tus chats. Solo tú lo ves en este Mac.
+El apodo sustituye el nombre de perfil de tu amigo en tus chats. Solo tú lo ves en este Mac.
 
 1. En el panel de información, haz clic en la fila **Apodo**.
 2. Escribe un apodo y haz clic en **Guardar**.
@@ -32,7 +32,7 @@ Para volver a ver el nombre del perfil, abre la fila otra vez y haz clic en **El
 
 ## Grupos en común
 
-**Grupos en común** enumera los grupos que compartes con esta persona. Para añadirla a otro grupo, haz clic en **Añadir a un grupo…** y elige uno. Solo puedes añadir personas a los grupos que administras.
+**Grupos en común** enumera los grupos que compartes con tu amigo. Para añadirlo a otro grupo, haz clic en **Añadir a un grupo…** y elige uno. Solo puedes añadir personas a los grupos que administras.
 
 ## Bloquea a alguien
 

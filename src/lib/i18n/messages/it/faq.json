@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Come avvio una chat o vi partecipo?",
-                    "answer": "Per avviare una chat, usa il link al profilo o il codice QR dell’altra persona. Se un amico ti ha inviato un link per il download, configura White Noise e inviagli il link al tuo profilo pubblico. Apri il suo invito in Chat (Conversazioni su Android) e tocca Accetta.",
+                    "answer": "Per avviare una chat, usa il link al profilo o il codice QR del tuo amico. Se un amico ti ha inviato un link per il download, configura White Noise e inviagli il link al tuo profilo pubblico. Apri il suo invito in Chat (Conversazioni su Android) e tocca Accetta.",
                     "link": "Scopri come avviare una chat"
                 },
                 "missingInvitation": {

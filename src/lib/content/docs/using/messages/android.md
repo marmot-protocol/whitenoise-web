@@ -8,9 +8,9 @@ Use this page to start chats and send messages, then work with any message in a 
 
 1. Tap **New message** to open the screen where you pick who to talk to.
 2. Search in **Name or npub**, which accepts an npub, a profile link or a hex public key, or tap **Connect with QR** to scan someone's code.
-3. Choose a person from the results, and the chat opens with a **Chat created** confirmation.
+3. Choose your friend from the results, and the chat opens with a **Chat created** confirmation.
 
-If the person is new to White Noise, tap **Invite a friend** and share the invite, which includes the White Noise download link.
+If they are new to White Noise, tap **Invite a friend** and share the invite, which includes the White Noise download link.
 
 ## Type and send
 
@@ -184,7 +184,7 @@ Deleting a chat here removes it from this device. It does not remove it for anyo
 
 - **Delete from this device**: removes the chat and its messages from this device. **This does not leave the chat.** Everyone else in it sees no change.
 - **Leave and delete**: leaves the group and deletes its history from this device. Other members stay, and you need a new invitation to rejoin.
-- **Delete group** or **Delete chat**: appears where it applies to that chat. For a direct chat, the other person is not notified.
+- **Delete group** or **Delete chat**: appears where it applies to that chat. For a direct chat, nobody else is notified.
 
 To act on several chats, choose **Select**. The **Select chats** bar offers **Select all** or **Deselect all**, shows how many are selected, and has the same actions plus **Close**. Deleting several chats asks "Delete N chats? This does not leave them." Afterwards a results dialog reads "Processed N of M chats" and sorts them as **Changed**, **Already satisfied**, **Skipped (unavailable)**, **Failed**, **Not started** or **Unconfirmed**. Tap **Check results** to review the chats whose outcome is unclear.
 
@@ -198,7 +198,7 @@ While your phone is locked or White Noise is waiting for device authentication, 
 
 ## Share a chat link
 
-In a group's chat details, tap **Copy chat link**. The link looks like `marmot://chat/` followed by the group ID, and **Copied** confirms it. It opens the chat for people who are already in it. It adds nobody. A direct chat shares the person's profile link instead.
+In a group's chat details, tap **Copy chat link**. The link looks like `marmot://chat/` followed by the group ID, and **Copied** confirms it. It opens the chat for people who are already in it. It adds nobody. A direct chat shares your friend's profile link instead.
 
 If a link you open shows "That chat link isn't valid" or "Chat not found", ask the sender for a new one. With several profiles, **Open chat in** asks which one to use.
 

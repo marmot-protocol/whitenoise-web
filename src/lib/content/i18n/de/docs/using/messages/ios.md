@@ -5,8 +5,8 @@ Starte Chats und sende Text, eigene Emojis, Sticker, Sprachnachrichten, Profile 
 ## Einen Chat starten
 
 1. Tippe in der Chatliste auf **Neue Nachricht**, um den Bildschirm für neue Chats zu öffnen.
-2. Suche nach einer Person oder tippe auf **QR-Code scannen**; beachte, dass eine bestätigte Adresse **Verifiziert** anzeigt.
-3. Wähle die Person aus. Wenn du bereits Chats mit ihr hast, wähle entweder einen davon zum Fortsetzen oder tippe auf **Beginnen Sie ein neues Gespräch**.
+2. Suche nach jemandem aus deinem Freundeskreis oder tippe auf **QR-Code scannen**. Bestätigte Adressen sind mit **Verifiziert** gekennzeichnet.
+3. Wähle aus, wem du schreiben möchtest. Wenn ihr bereits gemeinsame Chats habt, wähle einen davon aus, um ihn fortzusetzen, oder tippe auf **Beginnen Sie ein neues Gespräch**.
 
 Ein neuer Chat zeigt **Senden Sie die erste Nachricht, um loszulegen.** Tippe in einer Gruppe, die **Nur du bist hier** anzeigt, auf **Mitglieder hinzufügen**. Wenn jemand noch nicht bei White Noise ist, tippe auf **Zu White Noise einladen** und dann auf **Einladung teilen**.
 
@@ -70,7 +70,7 @@ Empfangene Sticker zeigen möglicherweise **Zum Laden des Stickers tippen** oder
 
 ## Ein Profil teilen
 
-**Wenn du eine Person auswählst, wird ihre Profilkarte sofort gesendet.** Tippe auf **+** und dann auf **User** (Person). Wähle unter **Personen** jemanden aus, oder suche mit **Name, npub, or NIP-05** (Name, npub oder NIP-05). Die Karte enthält ihren öffentlichen Profilnamen und ihren `npub`; Spitznamen, die du privat vergeben hast, sind nicht enthalten. Tippe in einem Chat auf eine Profilkarte, um dieses Profil zu öffnen.
+**Wenn du jemanden auswählst, wird die Profilkarte sofort gesendet.** Tippe auf **+** und dann auf **User** (Person). Wähle unter **Personen** jemanden aus deinem Freundeskreis oder suche mit **Name, npub, or NIP-05** (Name, npub oder NIP-05). Die Karte enthält den öffentlichen Profilnamen und den `npub`; Spitznamen, die du privat vergeben hast, sind nicht enthalten. Tippe in einem Chat auf eine Profilkarte, um dieses Profil zu öffnen.
 
 Eine Kontaktkarte (vCard), die dir jemand sendet, zeigt den Namen und die Angaben des Kontakts in der Nachricht. Tippe darauf, um die enthaltenen Telefonnummern und E-Mail-Adressen zu sehen. Um einen Kontakt aus deinem Telefon zu teilen, tippe auf **+**, dann auf **Kontakt**, und wähle den Kontakt aus. Seine Karte wird deinem Entwurf hinzugefügt, bis du sendest.
 

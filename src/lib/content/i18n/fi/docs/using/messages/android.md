@@ -8,9 +8,9 @@ Tällä sivulla aloitat keskusteluja ja lähetät viestejä sekä käsittelet mi
 
 1. Napauta **Uusi viesti** avataksesi näkymän, jossa valitset, kenelle haluat puhua.
 2. Hae kentässä **Nimi tai npub**, joka hyväksyy npubin, profiililinkin tai heksadesimaalisen julkisen avaimen, tai napauta **Yhdistä QR-koodilla** skannataksesi jonkun koodin.
-3. Valitse henkilö hakutuloksista, niin keskustelu avautuu ja näkyviin tulee vahvistus **Keskustelu luotu**.
+3. Valitse ystäväsi hakutuloksista, niin keskustelu avautuu ja näkyviin tulee vahvistus **Keskustelu luotu**.
 
-Jos henkilö on uusi White Noisessa, napauta **Kutsu ystävä** ja jaa kutsu, joka sisältää White Noisen latauslinkin.
+Jos White Noise on hänelle uusi sovellus, napauta **Kutsu ystävä** ja jaa kutsu, joka sisältää White Noisen latauslinkin.
 
 ## Kirjoita ja lähetä
 
@@ -184,7 +184,7 @@ Keskustelun poistaminen täällä poistaa sen tältä laitteelta. Se ei poista s
 
 - **Poista tältä laitteelta**: poistaa keskustelun ja sen viestit tältä laitteelta. **Tämä ei poista sinua keskustelusta.** Kaikille muille siinä ei näy muutosta.
 - **Poistu ja poista**: poistuu ryhmästä ja poistaa sen historian tältä laitteelta. Muut jäsenet pysyvät, ja tarvitset uuden kutsun liittyäksesi uudelleen.
-- **Poista ryhmä** tai **Poista keskustelu**: näkyy, kun se soveltuu kyseiseen keskusteluun. Kahdenkeskisessä keskustelussa toiselle henkilölle ei ilmoiteta.
+- **Poista ryhmä** tai **Poista keskustelu**: näkyy, kun se soveltuu kyseiseen keskusteluun. Kahdenkeskisessä keskustelussa kenellekään muulle ei ilmoiteta.
 
 Jos haluat toimia usealle keskustelulle, valitse **Valitse**. **Valitse keskustelut** -palkissa on **Valitse kaikki** tai **Poista kaikki valinnat**, se näyttää valittujen määrän ja sisältää samat toiminnot sekä **Sulje**. Useiden keskustelujen poistaminen kysyy ”Poistetaanko N keskustelua? Et poistu niistä.” Sen jälkeen tulosikkuna kertoo ”N/M keskustelua käsitelty” ja lajittelee ne tiloihin **Muutettu**, **Jo kunnossa**, **Ohitettu (ei saatavilla)**, **Epäonnistui**, **Ei aloitettu** tai **Vahvistamatta**. Napauta **Tarkista tulokset** tarkistaaksesi keskustelut, joiden lopputulos on epäselvä.
 
@@ -198,7 +198,7 @@ Kun puhelimesi on lukittu tai White Noise odottaa laitteen todennusta, widget n�
 
 ## Jaa keskustelulinkki
 
-Napauta ryhmän keskustelun tiedoissa **Kopioi keskustelulinkki**. Linkki on muotoa `marmot://chat/`, jonka perässä on ryhmän tunnus, ja **Kopioitu** vahvistaa sen. Se avaa keskustelun ihmisille, jotka ovat jo siinä. Se ei lisää ketään. Kahdenkeskinen keskustelu jakaa sen sijaan henkilön profiililinkin.
+Napauta ryhmäkeskustelun tiedoissa **Kopioi keskustelulinkki**. Linkki alkaa merkeillä `marmot://chat/`, joita seuraa ryhmän tunnus. Ilmoitus **Kopioitu** vahvistaa, että linkki on kopioitu. Linkki avaa keskustelun niille, jotka ovat jo mukana. Se ei lisää ketään. Kahdenkeskisessä keskustelussa jaetaan sen sijaan ystäväsi profiililinkki.
 
 Jos avaamasi linkki näyttää ”Keskustelulinkki ei ole kelvollinen” tai ”Keskustelua ei löytynyt”, pyydä lähettäjältä uusi. Jos sinulla on useita profiileja, **Avaa keskustelu tilillä** kysyy, mitä niistä käytetään.
 

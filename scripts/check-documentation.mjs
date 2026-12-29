@@ -28,6 +28,7 @@ for (const revision of [
     ...Object.values(sourceRevisions),
     baseline.development.tutorial.mdkSource,
     baseline.android.releaseSource,
+    ...baseline.android.guideRenderSources,
     baseline.linux.releaseSource,
     baseline.linux.captureSource,
     ...baseline.ios.captureBuilds.map((build) => build.source),
@@ -165,6 +166,28 @@ const siteLocales = (await readJson("src/lib/i18n/locales.json")).locales
     .map(({ code }) => code)
     .filter((code) => code !== "en");
 let localizedCount = 0;
+const androidRenderSources = new Set([
+    baseline.android.captureSource,
+    ...baseline.android.guideRenderSources,
+]);
+const guideRenderTest = await readFile(
+    new URL("docs/android-guide-renders/DocsGuideScreenshotTest.kt", root),
+    "utf8"
+);
+
+function assertArrowInside({ x, y, tipX, tipY }, crop, label) {
+    for (const [pointX, pointY] of [
+        [x, y],
+        [tipX, tipY],
+    ])
+        assert(
+            pointX >= crop.x &&
+                pointY >= crop.y &&
+                pointX <= crop.x + crop.width &&
+                pointY <= crop.y + crop.height,
+            `Arrow outside crop: ${label}`
+        );
+}
 
 /**
  * A localized capture shows the same screen in another app language, with its own
@@ -185,7 +208,7 @@ async function checkLocalizedCapture(image, baselineCapture, kind) {
         assert.match(image.apkSha256, /^[a-f0-9]{64}$/);
         assert.equal(image.cleanupVerified, true, `Device cleanup evidence: ${label}`);
     } else if (kind === "source-render") {
-        assert.equal(image.source, baseline.android.captureSource, `Render source: ${label}`);
+        assert(androidRenderSources.has(image.source), `Render source: ${label}`);
         assert(image.test?.includes("#"), `Rendering test: ${label}`);
         assert(image.qualifiers, `Rendering qualifiers: ${label}`);
     } else if (kind === "desktop") {
@@ -213,7 +236,7 @@ async function checkLocalizedCapture(image, baselineCapture, kind) {
     assert.equal(bytes.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
     assert.equal(bytes.readUInt32BE(16), image.dimensions.width, `Capture width: ${label}`);
     assert.equal(bytes.readUInt32BE(20), image.dimensions.height, `Capture height: ${label}`);
-    const { crop, highlights } = image.presentation;
+    const { crop, highlights, arrow } = image.presentation;
     if (kind === "device")
         assert(crop.y >= 132 && crop.y + crop.height <= 2330, `System bars in crop: ${label}`);
     assert(
@@ -235,6 +258,7 @@ async function checkLocalizedCapture(image, baselineCapture, kind) {
                 rectangle.y + rectangle.height <= crop.y + crop.height,
             `Highlight outside crop: ${label}`
         );
+    if (arrow) assertArrowInside(arrow, crop, label);
     assert.equal(
         await readFile(new URL(`static${image.presentation.url}`, root), "utf8"),
         documentationImage(image, bytes),
@@ -268,14 +292,23 @@ for (const capture of captures) {
         assert.match(capture.apkSha256, /^[a-f0-9]{64}$/);
     } else if (kind === "source-render") {
         assert.equal(capture.platform, "android");
-        assert.equal(capture.source, baseline.android.captureSource);
         assert(
-            capture.sourceImage.startsWith(
-                `https://github.com/marmot-protocol/whitenoise-android/blob/${capture.source}/app/src/test/snapshots/`
-            ),
-            "Reference image must have pinned app provenance"
+            androidRenderSources.has(capture.source),
+            "Render source must match a reviewed app revision"
         );
-        assert(capture.sourceImage.endsWith(".png"));
+        if (capture.sourceImage) {
+            assert(
+                capture.sourceImage.startsWith(
+                    `https://github.com/marmot-protocol/whitenoise-android/blob/${capture.source}/app/src/test/snapshots/`
+                ),
+                "Reference image must have pinned app provenance"
+            );
+            assert(capture.sourceImage.endsWith(".png"));
+        } else {
+            // Guide renders come from the test kept in docs/android-guide-renders.
+            assert(guideRenderTest.includes(`fun ${capture.test?.split("#")[1]}()`));
+            assert(capture.qualifiers, "A guide render must record its device configuration");
+        }
         assert(
             !capture.apkSha256 && !capture.cleanupVerified,
             "Reference renders must not claim device qualification"
@@ -394,7 +427,7 @@ for (const capture of captures) {
         assert.equal(bytes.readUInt32BE(16), capture.dimensions.width);
         assert.equal(bytes.readUInt32BE(20), capture.dimensions.height);
     }
-    const { crop, highlights, url } = capture.presentation;
+    const { crop, highlights, arrow, url } = capture.presentation;
     assert.equal(url, capture.url.replace(/\.png$/, ".svg"));
     if (kind === "device")
         assert(
@@ -417,6 +450,7 @@ for (const capture of captures) {
         assert(rectangle.x + rectangle.width <= crop.x + crop.width);
         assert(rectangle.y + rectangle.height <= crop.y + crop.height);
     }
+    if (arrow) assertArrowInside(arrow, crop, capture.id);
     assert.equal(
         await readFile(new URL(`static${url}`, root), "utf8"),
         documentationImage(capture, bytes),

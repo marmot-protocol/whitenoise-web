@@ -1,6 +1,6 @@
 # Envoyer un message
 
-Les deux personnes ont besoin de White Noise, ou d’un autre client Marmot compatible, configuré et connecté. Une clé publique Nostr (une adresse qui commence par `npub`) identifie la personne. Son application doit aussi publier des clés d’invitation pour que vous puissiez démarrer une discussion. En cas d’échec, voir [Problèmes d’invitation](/docs/troubleshooting/invitations).
+Vous et votre ami avez tous les deux besoin de White Noise, ou d’un autre client Marmot compatible, configuré et connecté. Une clé publique Nostr (une adresse qui commence par `npub`) l’identifie. Son application doit aussi publier des clés d’invitation pour que vous puissiez démarrer une discussion. En cas d’échec, voir [Problèmes d’invitation](/docs/troubleshooting/invitations).
 
 Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#macos).
 
@@ -8,11 +8,11 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 1. Choisissez **Fichier > Nouvelle discussion…** ou appuyez sur Commande + N. Vous pouvez aussi cliquer sur le bouton **Nouvelle discussion** au-dessus de la liste des discussions.
 2. Dans **Nom ou npub**, saisissez un nom, ou collez une adresse Nostr (comme name@example.com), un npub ou un lien de profil.
-3. Choisissez la personne. Les personnes que vous suivez apparaissent sous **Contacts** ; les autres personnes que White Noise trouve apparaissent sous **Personnes**.
+3. Choisissez votre ami. Les personnes que vous suivez apparaissent sous **Contacts** ; les autres personnes que White Noise trouve apparaissent sous **Personnes**.
 
-Pendant que White Noise recherche la personne, le volet affiche **Recherche dans votre réseau...**. S’il affiche **Aucun résultat**, vérifiez l’adresse avec la personne. S’il affiche **La recherche n'a pas pu être effectuée.**, vérifiez votre connexion et cliquez sur **Réessayer**.
+Pendant que White Noise recherche votre ami, le volet affiche **Recherche dans votre réseau...**. S’il affiche **Aucun résultat**, vérifiez l’adresse avec lui. S’il affiche **La recherche n'a pas pu être effectuée.**, vérifiez votre connexion et cliquez sur **Réessayer**.
 
-Si vous avez déjà une discussion avec cette personne, White Noise affiche **Conversations avec** suivi de son nom. Choisissez une conversation pour la poursuivre, ou cliquez sur **Démarrer une nouvelle conversation**.
+Si vous avez déjà une discussion avec lui, White Noise affiche **Conversations avec** suivi de son nom. Choisissez une conversation pour la poursuivre, ou cliquez sur **Démarrer une nouvelle conversation**.
 
 <figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Volet de recherche Nouvelle discussion dans White Noise pour macOS affichant un résultat de recherche de contact pour un profil synthétique." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Collez un npub ou saisissez un nom dans Nouvelle discussion pour trouver quelqu’un. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
@@ -31,7 +31,7 @@ Si la conversation affiche **Vous avez bloqué cet utilisateur**, vous ne pouvez
 
 ## Inviter une nouvelle personne
 
-Si la personne choisie n’est pas encore sur White Noise, un avis l’indique et propose **Inviter**. Cliquez dessus et choisissez comment partager une invitation à télécharger l’application.
+Si vous sélectionnez quelqu’un qui n’est pas encore sur White Noise, un message vous le signale et propose **Inviter**. Cliquez dessus et choisissez comment partager une invitation à télécharger l’application.
 
 ## Accepter ou refuser une invitation
 

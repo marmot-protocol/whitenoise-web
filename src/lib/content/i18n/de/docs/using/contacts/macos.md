@@ -1,6 +1,6 @@
 # Kontakte
 
-Auf einem Mac sind deine Kontakte die Personen, denen du folgst. Sie erscheinen unter **Kontakte**, wenn du einen neuen Chat startest, und jede Person hat einen Infobereich, in dem du ihr schreiben, ihr folgen, sie umbenennen oder sie blockieren kannst.
+Auf einem Mac sind deine Kontakte die Personen, denen du folgst. Sie erscheinen unter **Kontakte**, wenn du einen neuen Chat startest, und alle haben einen eigenen Infobereich, in dem du ihnen schreiben, ihnen folgen, sie umbenennen oder blockieren kannst.
 
 Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ Der Text folgt dem [geprüften macOS-Quellcode](/docs/compatibility#macos).
 
 1. Wähle **Datei > Neuer Chat…** oder drücke Befehlstaste-N.
 2. Gib in **Name oder npub** einen Namen ein oder füge eine Nostr-Adresse, einen npub oder einen Profil-Link ein.
-3. Wähle die Person unter **Kontakte** oder **Personen** aus. Ein Abzeichen **Verifiziert** bedeutet, dass White Noise ihre Nostr-Adresse bestätigt hat.
+3. Wähle unter **Kontakte** oder **Personen** das gesuchte Profil aus. Das Abzeichen **Verifiziert** bedeutet, dass White Noise die Nostr-Adresse bestätigt hat.
 
 Wenn die Person White Noise noch nicht nutzt, klicke auf **Einladen**, um eine Einladung zum Herunterladen der App zu teilen.
 
@@ -23,7 +23,7 @@ Der Bereich zeigt ihren Namen und ihren öffentlichen Schlüssel. **npub kopiere
 
 ## Spitznamen festlegen
 
-Ein Spitzname ersetzt in deinen Chats den Profilnamen der Person. Nur du siehst ihn, auf diesem Mac.
+Spitznamen ersetzen in deinen Chats die Profilnamen deiner Freunde. Diese Spitznamen siehst nur du, auf diesem Mac.
 
 1. Klicke in ihrem Infobereich auf die Zeile **Spitzname**.
 2. Gib einen Spitznamen ein und klicke auf **Speichern**.
@@ -32,7 +32,7 @@ Um zum Profilnamen zurückzukehren, öffne die Zeile erneut und klicke auf **Ent
 
 ## Gemeinsame Gruppen
 
-**Gemeinsame Gruppen** listet die Gruppen auf, die du mit dieser Person teilst. Um sie zu einer weiteren Gruppe hinzuzufügen, klicke auf **Zu Gruppe hinzufügen …** und wähle eine Gruppe. Du kannst Personen nur zu Gruppen hinzufügen, in denen du Admin bist.
+**Gemeinsame Gruppen** listet die Gruppen auf, in denen ihr beide Mitglied seid. Um die andere Person zu einer weiteren Gruppe hinzuzufügen, klicke auf **Zu Gruppe hinzufügen …** und wähle eine Gruppe. Du kannst Personen nur zu Gruppen hinzufügen, in denen du Admin bist.
 
 ## Jemanden blockieren
 

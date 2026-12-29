@@ -6,7 +6,7 @@ Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compat
 
 ## Avaa yhteystieto ja aloita keskustelu
 
-1. Valitse henkilö People-listasta.
+1. Valitse ystävä People-listasta.
 2. Tarkista hänen nimensä ja julkinen avaimensa. Sivulla näkyvät myös avainpaketin tila, yhteiset releet ja yhteiset ryhmät, kun ne ovat saatavilla.
 3. Valitse **Start chat**.
 
@@ -20,7 +20,7 @@ Näyttönimi ei ole yksilöllinen tunniste. Vertaa henkilön julkista avainta lu
 2. Kirjoita lempinimi kenttään **Nickname**.
 3. Tallenna painamalla Enter.
 
-Lempinimi muuttaa vain paikallista nimitystäsi. Se ei muuta henkilön julkaistua Nostr-profiilia. Poista lempinimi tyhjentämällä kenttä ja painamalla Enter. Lempinimet säilyvät tällä laitteella, mutta ne sisältyvät yhteystietojen vientiin. Käsittele vietyä tiedostoa yksityisenä.
+Lempinimi muuttaa vain sitä, millä nimellä ystäväsi näkyy sinulle tällä laitteella. Se ei muuta hänen julkaistua Nostr-profiiliaan. Poista lempinimi tyhjentämällä kenttä ja painamalla Enter. Lempinimet säilyvät tällä laitteella, mutta ne sisältyvät yhteystietojen vientiin. Käsittele vietyä tiedostoa yksityisenä.
 
 ## Lisää yksityinen muistiinpano ja kuva
 
@@ -57,7 +57,7 @@ Painikkeet näkyvät, kun sinulla on yhteystietoja. Vienti koskee vain yhteystie
 2. Valitse yhteystietojen `.csv`- tai `.json`-vienti.
 3. Odota ilmoitusta **Contacts imported:**, jossa näkyvät lisättyjen, ohitettujen ja epäonnistuneiden yhteystietojen määrät.
 
-Olemassa olevat yhteystiedot ja julkisten avainten kaksoiskappaleet ohitetaan ja jätetään ennalleen. Tuodut nimet eivät korvaa henkilön julkaistua profiilinimeä, joka haetaan Nostr-verkosta.
+Olemassa olevat yhteystiedot ja julkisten avainten kaksoiskappaleet ohitetaan ja jätetään ennalleen. Tuodut nimet eivät korvaa kenenkään julkaistua profiilinimeä, joka haetaan Nostr-verkosta.
 
 Käytä White Noisen työpöytäsovelluksesta vietyä tiedostoa esimerkkinä muodosta. CSV-tiedoston otsikkorivin on oltava täsmälleen `name,npub,nickname,blocked`, ja blocked-sarakkeen arvojen on oltava `true` tai `false`. JSON-tiedostossa on oltava taulukko tietueista, joiden ainoat kentät ovat `name`, `npub` ja `nickname` (merkkijonoja) sekä `blocked` (totuusarvo). Jokaisen julkisen avaimen on oltava kelvollinen `npub`.
 

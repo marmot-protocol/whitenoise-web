@@ -6,7 +6,7 @@ Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibil
 
 ## Open a contact and start a chat
 
-1. Select a person in the People list.
+1. Select a friend in the People list.
 2. Review their name and public key. The page also shows key-package status, relays in common, and groups in common when available.
 3. Click **Start chat**.
 
@@ -20,7 +20,7 @@ A display name is not a unique identifier. Compare the person's public key throu
 2. Enter a label in **Nickname**.
 3. Press Enter to save it.
 
-The nickname changes your local labels, not the person's published Nostr profile. Clear the field and press Enter to remove it. Nicknames stay on this device, but contact exports include them, so treat an export as private.
+The nickname changes your local labels, not your friend's published Nostr profile. Clear the field and press Enter to remove it. Nicknames stay on this device, but contact exports include them, so treat an export as private.
 
 ## Add a private note and photo
 
@@ -57,7 +57,7 @@ These buttons appear when you have contacts. This is a contact-list export, not 
 2. Choose a contacts `.csv` or `.json` export.
 3. Wait for **Contacts imported:** with the number added, skipped and failed.
 
-Existing contacts and duplicate public keys are skipped and left unchanged. Imported names do not replace the person's published profile name, which is fetched from Nostr.
+Existing contacts and duplicate public keys are skipped and left unchanged. Imported names do not replace someone's published profile name, which is fetched from Nostr.
 
 Use an export from the White Noise desktop app as the format to follow. CSV files need the exact header `name,npub,nickname,blocked`, with `true` or `false` in the blocked column. JSON files need an array of records containing exactly `name`, `npub`, `nickname` (strings), and `blocked` (a boolean). Each public key must be a valid `npub`.
 

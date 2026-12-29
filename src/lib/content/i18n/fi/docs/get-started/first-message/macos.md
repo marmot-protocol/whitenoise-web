@@ -1,6 +1,6 @@
 # Lähetä viesti
 
-Molemmilla pitää olla White Noise tai muu yhteensopiva Marmot-asiakasohjelma, jonka käyttöönotto on valmis ja verkkoyhteys toimii. Henkilön tunnistaa Nostr-verkon julkisesta avaimesta (osoitteesta, joka alkaa merkeillä `npub`). Hänen sovelluksensa on myös julkaistava kutsuavaimet, jotta voit aloittaa keskustelun. Jos tämä ei onnistu, katso [Kutsuongelmat](/docs/troubleshooting/invitations).
+Sekä sinulla että ystävälläsi on oltava käytössä White Noise tai jokin toinen yhteensopiva Marmot-sovellus, ja sovelluksen on oltava yhteydessä verkkoon. Hänet tunnistaa julkisesta Nostr-avaimesta (osoitteesta, joka alkaa merkeillä `npub`). Hänen sovelluksensa on myös julkaistava kutsuavaimet, jotta voit aloittaa keskustelun. Jos se ei onnistu, katso [Kutsuongelmat](/docs/troubleshooting/invitations).
 
 Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos).
 
@@ -8,11 +8,11 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 1. Valitse **Tiedosto > Uusi keskustelu…** tai paina komento-N. Voit myös napsauttaa **Uusi keskustelu** -painiketta keskusteluluettelon yläpuolella.
 2. Kirjoita kenttään **Nimi tai npub** nimi tai liitä Nostr-osoite (esimerkiksi name@example.com), npub-avain tai profiililinkki.
-3. Valitse henkilö. Seuraamasi henkilöt näkyvät kohdassa **Yhteystiedot**. Muut White Noisen löytämät henkilöt näkyvät kohdassa **Henkilöt**.
+3. Valitse ystäväsi. Seuraamasi henkilöt näkyvät kohdassa **Yhteystiedot**. Muut White Noisen löytämät henkilöt näkyvät kohdassa **Henkilöt**.
 
-Kun White Noise etsii henkilöä, näkymässä lukee **Haetaan verkostostasi...**. Jos näet ilmoituksen **Ei osumia**, varmista osoite henkilöltä. Jos näkyviin tulee **Hakua ei voitu suorittaa.**, tarkista yhteys ja valitse **Yritä uudelleen**.
+Kun White Noise etsii ystävääsi, näkymässä lukee **Haetaan verkostostasi...**. Jos näet ilmoituksen **Ei osumia**, varmista osoite häneltä. Jos näkyviin tulee **Hakua ei voitu suorittaa.**, tarkista yhteys ja valitse **Yritä uudelleen**.
 
-Jos sinulla on jo keskustelu henkilön kanssa, White Noise näyttää otsikon **Keskustelut käyttäjän [nimi] kanssa**, jossa näkyy henkilön nimi. Valitse keskustelu, jota haluat jatkaa, tai valitse **Aloita uusi keskustelu**.
+Jos sinulla on jo keskustelu hänen kanssaan, White Noise näyttää otsikon **Keskustelut käyttäjän [nimi] kanssa**, jossa näkyy hänen nimensä. Valitse keskustelu, jota haluat jatkaa, tai valitse **Aloita uusi keskustelu**.
 
 <figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Macin White Noisen Uusi keskustelu -hakupaneeli, jossa näkyy yhteystietohaun tulos synteettiselle profiilille." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Etsi henkilö liittämällä npub tai kirjoittamalla nimi Uusi keskustelu -näkymässä. Suurenna kuva valitsemalla se.</figcaption></figure>
 
@@ -31,7 +31,7 @@ Jos keskustelussa lukee **Olet estänyt tämän käyttäjän**, voit lähettää
 
 ## Uuden henkilön kutsuminen
 
-Jos valitsemasi henkilö ei vielä käytä White Noisea, näet asiasta ilmoituksen ja toiminnon **Kutsu**. Valitse se ja päätä, miten haluat jakaa kutsun sovelluksen lataamiseen.
+Jos joku valitsemistasi ei vielä käytä White Noisea, näet asiasta ilmoituksen ja toiminnon **Kutsu**. Valitse se ja päätä, miten haluat jakaa kutsun sovelluksen lataamiseen.
 
 ## Kutsun hyväksyminen tai hylkääminen
 

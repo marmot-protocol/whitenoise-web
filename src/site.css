@@ -163,6 +163,9 @@ body {
     letter-spacing: inherit;
     text-wrap: balance;
 }
+.hero-phrase {
+    display: inline-block;
+}
 .hero-action {
     display: flex;
     flex-direction: column;
@@ -462,9 +465,32 @@ body {
     margin-bottom: var(--gap-section);
     gap: var(--gap-columns);
 }
+.contribution-list section {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    justify-items: start;
+    row-gap: 0;
+}
 .contribution-list p {
     color: var(--color-muted);
     margin-top: var(--gap-heading-body);
+}
+.contribution-detail {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    min-height: var(--icon-target);
+    gap: var(--space-8);
+    margin-top: var(--space-8);
+    color: var(--color-muted);
+    font-size: var(--type-size-14);
+}
+a.contribution-detail:hover {
+    color: var(--color-ink);
+}
+.contribution-detail code {
+    font-family: var(--font-mono);
 }
 .donation-section {
     margin-bottom: var(--gap-section);

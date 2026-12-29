@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "¿Cómo inicio un chat o me uno a uno?",
-                    "answer": "Para iniciar un chat, usa el enlace o el código QR del perfil de la otra persona. Si alguien te envió un enlace de descarga, configura White Noise y envíale el enlace de tu perfil público. Abre su invitación en la lista de chats y toca «Aceptar».",
+                    "answer": "Para iniciar un chat, usa el enlace o el código QR del perfil de tu amigo. Si un amigo te envió un enlace de descarga, configura White Noise y envíale el enlace de tu perfil público. Abre su invitación en Conversaciones y toca «Aceptar».",
                     "link": "Cómo iniciar un chat"
                 },
                 "missingInvitation": {

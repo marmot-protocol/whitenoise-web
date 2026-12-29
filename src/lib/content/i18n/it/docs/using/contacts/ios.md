@@ -7,8 +7,8 @@ Su iOS trovi le persone e avvii le conversazioni dall'elenco delle chat. Cerca o
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Schermata Nuova chat con Nuovo gruppo, Scansiona codice QR e un campo di ricerca per nome o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Cerca per nome o npub in basso, oppure scegli Scansiona codice QR. Questo esempio non ha contatti esistenti. Seleziona l'immagine per ingrandirla.</figcaption></figure>
 
 1. Nell'elenco delle chat, tocca **Nuovo messaggio** per aprire la schermata **Nuova chat**.
-2. Cerca la persona, oppure tocca **Scansiona codice QR** e scansiona il suo codice del profilo, poi selezionala.
-3. Se hai già una conversazione con questa persona, White Noise ti chiede quale continuare. Toccala, oppure tocca **Inizia una nuova conversazione**.
+2. Cerca il tuo amico oppure tocca **Scansiona codice QR** e scansiona il codice QR del suo profilo. Poi seleziona il profilo corrispondente.
+3. Se hai già una conversazione con lui, White Noise ti chiede quale continuare. Toccala, oppure tocca **Inizia una nuova conversazione**.
 
 Risultato atteso: si apre la conversazione. Quando cerchi per indirizzo Nostr, un badge **Verificato** indica un indirizzo che White Noise ha confermato.
 
@@ -26,7 +26,7 @@ Un gruppo che inizia solo con te ha bisogno di un nome. I gruppi senza nome most
 
 ## Condividi il profilo di qualcuno in una chat
 
-**Quando scegli una persona, il suo profilo viene inviato subito.** Il messaggio contiene il suo nome pubblico e il suo npub, mai un soprannome privato che le hai dato.
+**Quando scegli qualcuno, il suo profilo viene inviato subito.** Il messaggio contiene il suo nome pubblico e il suo npub, mai un soprannome privato che gli hai dato.
 
 1. In una chat, tocca **+** nel campo del messaggio, poi tocca **User** (utente).
 2. In **Persone**, scegli qualcuno oppure cerca per nome, npub o indirizzo NIP-05.
@@ -39,7 +39,7 @@ Tocca la scheda del profilo in cima a **Impostazioni** per aprire **Condividi e 
 
 ## Risolvi i problemi comuni
 
-- Se una ricerca per indirizzo non dà risultati, controlla l'ortografia o chiedi alla persona di condividere l'URL del suo profilo o il suo codice QR.
+- Se una ricerca per indirizzo non dà risultati, controlla l'ortografia o chiedi al tuo amico di condividere l'URL del suo profilo o il suo codice QR.
 - Se White Noise segnala di non aver potuto controllare un indirizzo, controlla la connessione e tocca **Riprova**.
 - Se l'avvio di una chat non riesce, tocca **Riprova**.
 - Quando una chat risulta non disponibile, potrebbe essere ancora in sincronizzazione. Attendi un momento, poi tocca **Riprova**.

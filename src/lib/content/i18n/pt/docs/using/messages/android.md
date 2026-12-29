@@ -8,9 +8,9 @@ Use esta página para iniciar conversas e enviar mensagens e para descobrir as a
 
 1. Toque em **Nova mensagem** para abrir a tela em que você escolhe com quem conversar.
 2. Pesquise em **Nome ou npub**, que aceita um npub, um link de perfil ou uma chave pública hexadecimal, ou toque em **Conectar com QR** para escanear o código de alguém.
-3. Escolha uma pessoa nos resultados, e a conversa abre com a confirmação **Chat criado**.
+3. Escolha seu amigo nos resultados, e a conversa abre com a confirmação **Chat criado**.
 
-Se a pessoa for nova no White Noise, toque em **Convidar um amigo** e compartilhe o convite, que inclui o link de download do White Noise.
+Se ele for novo no White Noise, toque em **Convidar um amigo** e compartilhe o convite, que inclui o link de download do White Noise.
 
 ## Digitar e enviar
 
@@ -184,7 +184,7 @@ Excluir uma conversa aqui a remove deste dispositivo. Isso não a remove para ma
 
 - **Excluir deste dispositivo**: remove a conversa e as mensagens dela deste dispositivo. **Isso não faz você sair da conversa.** Todos os outros nela não veem nenhuma mudança.
 - **Sair e excluir**: sai do grupo e exclui o histórico dele deste dispositivo. Os outros membros permanecem, e você precisa de um novo convite para voltar.
-- **Excluir grupo** ou **Excluir conversa**: aparece onde se aplica a essa conversa. Em uma conversa direta, a outra pessoa não é notificada.
+- **Excluir grupo** ou **Excluir conversa**: a opção aparece quando se aplica à conversa. Em uma conversa direta, ninguém mais é notificado.
 
 Para agir sobre várias conversas, escolha **Selecionar**. A barra **Selecionar conversas** oferece **Selecionar tudo** ou **Desmarcar tudo**, mostra quantas estão selecionadas e tem as mesmas ações, além de **Fechar**. Excluir várias conversas pergunta “Excluir N conversas? Isso não faz você sair.” Depois, uma caixa de diálogo de resultados diz “N de M conversas processadas” e as classifica como **Alteradas**, **Estado solicitado já atendido**, **Ignoradas (indisponíveis)**, **Com falha**, **Não iniciadas** ou **Não confirmadas**. Toque em **Verificar resultados** para revisar as conversas cujo resultado não está claro.
 
@@ -198,7 +198,7 @@ Enquanto o telefone estiver bloqueado ou o White Noise estiver aguardando a aute
 
 ## Compartilhar um link de conversa
 
-Nos detalhes da conversa de um grupo, toque em **Copiar link do chat**. O link tem a forma `marmot://chat/` seguida do ID do grupo, e **Copiado** confirma a cópia. Ele abre a conversa para quem já está nela. Não adiciona ninguém. Uma conversa direta compartilha o link de perfil da pessoa.
+Nos detalhes da conversa de um grupo, toque em **Copiar link do chat**. O link tem a forma `marmot://chat/` seguida do ID do grupo, e **Copiado** confirma a cópia. Ele abre a conversa para quem já está nela. Não adiciona ninguém. Uma conversa direta compartilha o link de perfil do seu amigo.
 
 Se um link que você abrir mostrar "Este link de conversa não é válido" ou "Conversa não encontrada", peça um novo ao remetente. Com vários perfis, **Abrir conversa em** pergunta qual deles usar.
 

@@ -1,6 +1,6 @@
 # Enviar un mensaje
 
-Las dos personas necesitan White Noise u otro cliente compatible con Marmot, con una cuenta conectada y claves de invitación publicadas. Una clave pública de Nostr, que empieza por `npub`, identifica a la persona; tener un perfil de Nostr no significa por sí solo que esté lista para recibir invitaciones de chat cifradas.
+Tanto tú como tu amigo necesitan White Noise u otro cliente compatible con Marmot, con una cuenta conectada y claves de invitación publicadas. Una clave pública de Nostr, que empieza por `npub`, lo identifica; tener un perfil de Nostr no significa por sí solo que esté listo para recibir invitaciones de chat cifradas.
 
 El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/docs/compatibility#linux-and-windows)) y se aplica a Windows y Linux. Las capturas muestran la aplicación de Linux en la versión `v2026.10.6-build.1` con datos ficticios y sin conexión. No se han verificado el intercambio de mensajes entre clientes ni la recuperación completa.
 
@@ -16,9 +16,9 @@ Mantén abierto un firmante remoto y aprueba allí las solicitudes si tu cuenta 
 
 1. Elige **New chat** en **Chats** o en la lista de comprobaciones.
 2. En **Search by name or Nostr address, or paste a public key...**, escribe el nombre de un contacto, una dirección de Nostr como `name@example.com`, o pega su `npub`.
-3. Selecciona a la persona. Tras pegar una clave o encontrar una dirección, aparece **Start chat** o **Open chat** si ya tienes un chat con esa persona. White Noise crea y abre la conversación.
+3. Selecciona a tu amigo. Tras pegar una clave o encontrar una dirección, aparece **Start chat** o **Open chat** si ya tienes un chat con él. White Noise crea y abre la conversación.
 
-Si la búsqueda muestra **This key has a typo.**, compara cada carácter con la clave original. También puedes abrir la ficha de la persona y elegir **Start chat**. En [Contactos](/docs/using/contacts/linux) se explica cómo guardar a alguien.
+Si la búsqueda muestra **This key has a typo.**, compara cada carácter con la clave original. También puedes abrir la ficha de un amigo y elegir **Start chat**. En [Contactos](/docs/using/contacts/linux) se explica cómo guardar a alguien.
 
 Confirma una clave pública por un canal de confianza antes de usarla para iniciar un chat. Cualquiera puede publicar un perfil con un nombre y una foto que te resulten familiares.
 
@@ -31,7 +31,7 @@ Confirma una clave pública por un canal de confianza antes de usarla para inici
 
 Para crear un grupo hace falta al menos otra persona. Consulta [Grupos](/docs/using/groups/linux) para gestionarlo.
 
-Si no puedes crearlo porque la persona no tiene una clave de invitación, pídele que abra su cliente compatible, se conecte a los relés y publique un paquete de claves.
+Si no puedes crearlo porque alguien no tiene una clave de invitación, pídele que abra su cliente compatible, se conecte a los relés y publique un paquete de claves.
 
 ## Envía tu primer mensaje
 
@@ -39,7 +39,7 @@ Si no puedes crearlo porque la persona no tiene una clave de invitación, pídel
 2. Escribe en **Send a message...**.
 3. Pulsa **Enter** para enviar. Usa **Shift+Enter** para una línea nueva.
 
-Tu texto aparece en la conversación al enviarlo. Que aparezca en tu aplicación no confirma que la otra persona lo haya recibido o leído. Los mensajes que escribas sin conexión esperan en la cola de envío de este dispositivo hasta que se reconecte. Borrar la bóveda o quitar la cuenta no soluciona un problema de conexión y descarta los mensajes que siguen pendientes.
+Resultado esperado: tu texto aparece en la conversación. Que el envío se complete en tu dispositivo no demuestra que alguien haya recibido o leído el mensaje. Los mensajes que escribas sin conexión esperan en la cola de envío de este dispositivo hasta que se reconecte. Borrar la bóveda o quitar la cuenta no soluciona un problema de conexión y descarta los mensajes que siguen pendientes.
 
 Si aparece **You can't send messages to someone you blocked.**, verifica la identidad de la persona y elige **Unblock** solo si quieres volver a intercambiar mensajes directos. Si se produce otro fallo, guarda los detalles del error y consulta [Problemas de entrega](/docs/troubleshooting/delivery) y [Diagnóstico](/docs/settings/linux/diagnostics).
 

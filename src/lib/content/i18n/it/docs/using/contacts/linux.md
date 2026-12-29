@@ -6,7 +6,7 @@ Le istruzioni si riferiscono alla versione `v2026.11.27-build.2` (vedi [compatib
 
 ## Apri un contatto e avvia una chat
 
-1. Seleziona una persona nell'elenco Contatti.
+1. Seleziona un amico nell'elenco Contatti.
 2. Controlla il suo nome e la sua chiave pubblica. La pagina mostra anche lo stato del pacchetto chiavi, i relay in comune e i gruppi in comune, quando disponibili.
 3. Fai clic su **Avvia chat**.
 
@@ -20,7 +20,7 @@ Un nome visualizzato non è un identificatore univoco. Confronta la chiave pubbl
 2. Inserisci un'etichetta in **Soprannome**.
 3. Premi Invio per salvarla.
 
-Il soprannome cambia il nome del contatto su questo dispositivo. Il profilo Nostr pubblico della persona resta uguale. Per togliere il soprannome, svuota il campo e premi Invio. I soprannomi restano su questo dispositivo ma vengono inclusi nelle esportazioni dei contatti, quindi tieni privati i file esportati.
+Il soprannome cambia il nome del contatto su questo dispositivo. Il profilo Nostr pubblico del tuo amico resta uguale. Per togliere il soprannome, svuota il campo e premi Invio. I soprannomi restano su questo dispositivo ma vengono inclusi nelle esportazioni dei contatti, quindi tieni privati i file esportati.
 
 ## Aggiungi una nota e una foto private
 

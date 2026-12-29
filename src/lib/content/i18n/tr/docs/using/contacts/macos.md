@@ -1,6 +1,6 @@
 # Kişiler
 
-Mac’te takip ettiğiniz kişiler, kişi listenizi oluşturur. Yeni bir sohbet başlattığınızda **Kişiler** altında görünürler. Her kişinin bilgi panelinden kendisine mesaj gönderebilir, onu takip edebilir, ona bir takma ad verebilir veya onu engelleyebilirsiniz.
+Mac’te takip ettiğiniz kişiler, kişi listenizi oluşturur. Yeni bir sohbet başlattığınızda **Kişiler** altında görünürler. Her birinin bilgi panelinden kendisine mesaj gönderebilir, onu takip edebilir, ona bir takma ad verebilir veya onu engelleyebilirsiniz.
 
 Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
@@ -8,7 +8,7 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 1. **Dosya > Yeni Sohbet…** komutunu seçin veya Komut-N tuşlarına basın.
 2. **Ad veya npub** alanına bir ad yazın ya da bir Nostr adresi, npub veya profil bağlantısı yapıştırın.
-3. Kişiyi **Kişiler** başlıklı iki listeden birinde seçin. **Doğrulandı** işareti, White Noise’un kişinin Nostr adresini doğruladığını belirtir.
+3. Arkadaşınızı **Kişiler** başlıklı iki listeden birinden seçin. **Doğrulandı** işareti, White Noise’un arkadaşınızın Nostr adresini doğruladığını belirtir.
 
 Kişi henüz White Noise kullanmıyorsa onu uygulamayı indirmeye davet etmek için **Davet etmek** seçeneğini tıklayın.
 
@@ -23,7 +23,7 @@ Panel kişinin adını ve açık anahtarını gösterir. **npub’u kopyala** an
 
 ## Takma ad belirleyin
 
-Takma ad, sohbetlerinizde kişinin profil adı yerine görünür. Bu takma adı yalnızca siz görebilirsiniz ve yalnızca bu Mac’te görünür.
+Takma ad, sohbetlerinizde arkadaşınızın profil adı yerine görünür. Bu takma adı yalnızca siz görebilirsiniz ve yalnızca bu Mac’te görünür.
 
 1. Kişinin bilgi panelinde **Takma ad** satırını tıklayın.
 2. Bir takma ad yazın ve **Kaydet** düğmesini tıklayın.
@@ -32,7 +32,7 @@ Profil adını yeniden kullanmak için satırı tekrar açın ve **Kaldır** dü
 
 ## Ortak gruplar
 
-**Ortak gruplar** bölümü, bu kişiyle ortak gruplarınızı listeler. Kişiyi başka bir gruba eklemek için **Gruba ekle…** düğmesini tıklayın ve bir grup seçin. Yalnızca yöneticisi olduğunuz gruplara kişi ekleyebilirsiniz.
+**Ortak gruplar** bölümü, arkadaşınızla ortak gruplarınızı listeler. Onu başka bir gruba eklemek için **Gruba ekle…** düğmesini tıklayın ve bir grup seçin. Yalnızca yöneticisi olduğunuz gruplara kişi ekleyebilirsiniz.
 
 ## Birini engelleyin
 

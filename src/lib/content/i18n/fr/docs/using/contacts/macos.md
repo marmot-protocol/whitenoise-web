@@ -1,6 +1,6 @@
 # Contacts
 
-Sur un Mac, vos contacts sont les personnes que vous suivez. Elles apparaissent sous **Contacts** lorsque vous démarrez une nouvelle discussion, et chaque personne a un volet d’informations d’où vous pouvez lui écrire, la suivre, lui donner un surnom ou la bloquer.
+Sur un Mac, vos contacts sont les personnes que vous suivez. Elles apparaissent sous **Contacts** lorsque vous démarrez une nouvelle discussion, et chacune a un volet d’informations d’où vous pouvez lui écrire, la suivre, lui donner un surnom ou la bloquer.
 
 Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ Ce guide s’appuie sur le [code source macOS examiné](/docs/compatibility#maco
 
 1. Choisissez **Fichier > Nouvelle discussion…** ou appuyez sur Commande + N.
 2. Dans **Nom ou npub**, saisissez un nom, ou collez une adresse Nostr, un npub ou un lien de profil.
-3. Choisissez la personne dans **Contacts** ou **Personnes**. Un badge **Vérifiée** signifie que White Noise a confirmé son adresse Nostr.
+3. Choisissez votre ami dans **Contacts** ou **Personnes**. Un badge **Vérifiée** signifie que White Noise a confirmé son adresse Nostr.
 
 Si la personne n’est pas encore sur White Noise, cliquez sur **Inviter** pour partager une invitation à télécharger l’application.
 
@@ -23,7 +23,7 @@ Le volet affiche son nom et sa clé publique. **Copier le npub** copie la clé, 
 
 ## Définir un surnom
 
-Un surnom remplace le nom de profil de la personne dans vos discussions. Vous seul le voyez, sur ce Mac.
+Un surnom remplace le nom de profil de votre ami dans vos discussions. Vous seul le voyez, sur ce Mac.
 
 1. Dans son volet d’informations, cliquez sur la ligne **Surnom**.
 2. Saisissez un surnom et cliquez sur **Enregistrer**.
@@ -32,7 +32,7 @@ Pour revenir à son nom de profil, rouvrez la ligne et cliquez sur **Supprimer**
 
 ## Groupes en commun
 
-**Groupes en commun** liste les groupes que vous partagez avec cette personne. Pour l’ajouter à un autre groupe, cliquez sur **Ajouter à un groupe…** et choisissez un groupe. Vous ne pouvez ajouter des personnes qu’aux groupes dont vous êtes admin.
+**Groupes en commun** liste les groupes que vous partagez avec votre ami. Pour l’ajouter à un autre groupe, cliquez sur **Ajouter à un groupe…** et choisissez un groupe. Vous ne pouvez ajouter des personnes qu’aux groupes dont vous êtes admin.
 
 ## Bloquer quelqu’un
 

@@ -1,6 +1,6 @@
 # Send a message
 
-Both people need White Noise or another compatible Marmot client, with a connected account and published invitation keys. A Nostr public key, beginning with `npub`, identifies the person; a Nostr profile alone does not mean they are ready to receive encrypted chat invitations.
+You and your friend both need White Noise or another compatible Marmot client, with a connected account and published invitation keys. A Nostr public key, beginning with `npub`, identifies them; a Nostr profile alone does not mean they are ready to receive encrypted chat invitations.
 
 Text follows release `v2026.11.27-build.2` (see [compatibility](/docs/compatibility#linux-and-windows)) and applies on Windows and Linux. Screenshots show the Linux app at `v2026.10.6-build.1` with synthetic offline data. Cross-client messaging and full recovery have not been verified.
 
@@ -16,9 +16,9 @@ Keep a remote signer open and approve requests there if your account uses one. A
 
 1. Choose **New chat** from Chats or the checklist.
 2. In **Search by name or Nostr address, or paste a public key...**, type a contact's name, a Nostr address such as `name@example.com`, or paste their `npub`.
-3. Select the person. A pasted key or found address shows **Start chat**, or **Open chat** if you already have a chat with them. White Noise creates and opens the conversation.
+3. Select your friend. A pasted key or found address shows **Start chat**, or **Open chat** if you already have a chat with them. White Noise creates and opens the conversation.
 
-If the search says **This key has a typo.**, compare each character with the original key. You can also open a person's contact page and choose **Start chat**. See [Contacts](/docs/using/contacts/linux) for saving people.
+If the search says **This key has a typo.**, compare each character with the original key. You can also open a friend's contact page and choose **Start chat**. See [Contacts](/docs/using/contacts/linux) for saving people.
 
 Confirm a public key through a channel you trust before you start a chat with it. Anyone can publish a profile with a familiar name and picture.
 
@@ -26,12 +26,12 @@ Confirm a public key through a channel you trust before you start a chat with it
 
 1. In **New chat**, choose **New group**.
 2. Enter a **Group name**. A photo, **Description** and **Disappearing messages** are optional.
-3. Under **Members**, search for contacts or paste one or more public keys and choose **Add**. For a Nostr address, choose **Look up** and check the person it finds.
+3. Under **Members**, search for contacts or paste one or more public keys and choose **Add**. For a Nostr address, choose **Look up** and check who it finds.
 4. Choose **Create group**.
 
 A group needs at least one member besides you. See [Groups](/docs/using/groups/linux) for managing it.
 
-If creation fails because the person has no invitation key, ask them to open their compatible client, connect to relays, and publish a key package.
+If creation fails because someone has no invitation key, ask them to open their compatible client, connect to relays, and publish a key package.
 
 ## Send your first message
 
@@ -39,7 +39,7 @@ If creation fails because the person has no invitation key, ask them to open the
 2. Type in **Send a message...**.
 3. Press **Enter** to send. Use **Shift+Enter** for a new line.
 
-Expected result: your text appears in the conversation. A local send result does not prove the other person has received or read it. Messages written offline wait in this device's send queue until it reconnects. Deleting the vault or removing the account does not fix a connection problem and discards messages that are still waiting.
+Expected result: your text appears in the conversation. A local send result does not prove anyone has received or read it. Messages written offline wait in this device's send queue until it reconnects. Deleting the vault or removing the account does not fix a connection problem and discards messages that are still waiting.
 
 If you see **You can't send messages to someone you blocked.**, check the person's identity and choose **Unblock** only if you want to resume direct messaging. For other failures, keep the error details and see [Delivery problems](/docs/troubleshooting/delivery) and [diagnostics](/docs/settings/linux/diagnostics).
 

@@ -5,8 +5,8 @@ Aloita keskusteluja ja lähetä tekstiä, mukautettuja emojeja, tarroja, ääniv
 ## Aloita keskustelu
 
 1. Napauta keskustelulistassa **Uusi viesti** avataksesi uuden keskustelun näkymän.
-2. Hae henkilöä tai napauta **Skannaa QR-koodi**. Vahvistetun osoitteen kohdalla näkyy **Vahvistettu**.
-3. Valitse henkilö. Jos sinulla on jo keskusteluja hänen kanssaan, valitse jokin jatkaaksesi sitä tai napauta **Aloita uusi keskustelu**.
+2. Hae ystävää tai napauta **Skannaa QR-koodi**. Vahvistetun osoitteen kohdalla näkyy **Vahvistettu**.
+3. Valitse ystäväsi. Jos sinulla on jo keskusteluja hänen kanssaan, valitse jokin jatkaaksesi sitä tai napauta **Aloita uusi keskustelu**.
 
 Uudessa keskustelussa näkyy **Aloita lähettämällä ensimmäinen viesti.** Ryhmässä, jossa näkyy **Vain sinä olet täällä**, napauta **Lisää jäseniä**. Jos joku ei ole vielä White Noisessa, napauta **Kutsu White Noiseen** ja sitten **Jaa kutsu**.
 
@@ -70,7 +70,7 @@ Vastaanotetuissa tarroissa voi näkyä **Lataa tarra napauttamalla** tai **Yrit�
 
 ## Jaa profiili
 
-**Henkilön valitseminen lähettää hänen profiilikorttinsa heti.** Napauta **+** ja sitten **User** (Käyttäjä). Valitse joku kohdassa **Henkilöt** tai hae kentällä **Name, npub, or NIP-05** (nimi, npub tai NIP-05). Kortissa on hänen julkinen profiilinimensä ja `npub`-avaimensa; yksityisesti asettamiasi lempinimiä ei sisällytetä. Avaa profiili napauttamalla profiilikorttia keskustelussa.
+**Kun valitset jonkun, hänen profiilikorttinsa lähetetään heti.** Napauta **+** ja sitten **User** (Käyttäjä). Valitse ystävä kohdassa **Henkilöt** tai hae kentällä **Name, npub, or NIP-05** (nimi, npub tai NIP-05). Kortissa on hänen julkinen profiilinimensä ja `npub`-avaimensa; yksityisesti asettamiasi lempinimiä ei sisällytetä. Avaa profiili napauttamalla profiilikorttia keskustelussa.
 
 Jonkun lähettämä yhteystietokortti (vCard) näyttää yhteystiedon nimen ja tiedot viestissä. Napauttamalla sitä näet sen sisältämät puhelinnumerot ja sähköpostiosoitteet. Jos haluat jakaa yhteystiedon puhelimestasi, napauta **+**, sitten **Yhteystieto**, ja valitse yhteystieto. Sen kortti lisätään luonnokseesi, kunnes lähetät sen.
 

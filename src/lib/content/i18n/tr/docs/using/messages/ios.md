@@ -5,8 +5,8 @@ Sohbet başlatın. Metin, özel emoji, çıkartma, sesli mesaj, profil ve anket 
 ## Sohbet başlatma
 
 1. Sohbet listesinde yeni sohbet ekranını açmak için **Yeni mesaj**'a dokunun.
-2. Bir kişi arayın veya **QR kodu tara**'ya dokunun; onaylanmış bir adres **Doğrulandı** gösterir.
-3. Kişiyi seçin; onunla zaten sohbetleriniz varsa birini seçip devam edin ya da **Yeni görüşme başlat**'a dokunun.
+2. Bir arkadaşınızı arayın veya **QR kodu tara**'ya dokunun. Doğrulanmış adresler **Doğrulandı** olarak işaretlenir.
+3. Arkadaşınızı seçin; onunla zaten sohbetleriniz varsa birini seçip devam edin ya da **Yeni görüşme başlat**'a dokunun.
 
 Yeni bir sohbet **Başlamak için ilk mesajı gönderin.** gösterir. **Sadece sen buradasın** gösteren bir grupta **Üye ekle**'ye dokunun. Biri henüz White Noise'ta değilse **White Noise'a davet et**'e, ardından **Daveti paylaş**'a dokunun.
 
@@ -70,7 +70,7 @@ Gelen çıkartmalarda **Çıkartmayı yüklemek için dokunun** veya **Yeniden d
 
 ## Profil paylaşma
 
-**Birini seçtiğinizde profil kartı hemen gönderilir.** **+**, ardından **User** seçeneğine dokunun. **Kişiler** listesinden birini seçin veya **Name, npub, or NIP-05** alanında arayın. Kart kişinin herkese açık profil adını ve `npub` anahtarını içerir. Kendiniz için belirlediğiniz takma adlar paylaşılmaz. Profili açmak için sohbetteki karta dokunun.
+**Birini seçtiğinizde profil kartı hemen gönderilir.** **+** simgesine, ardından **User** seçeneğine dokunun. **Kişiler** listesinden bir arkadaşınızı seçin veya **Name, npub, or NIP-05** alanında arayın. Kart kişinin herkese açık profil adını ve `npub` anahtarını içerir. Bu kişi için belirlediğiniz özel takma adlar karta eklenmez. Profili açmak için sohbetteki karta dokunun.
 
 Birinin gönderdiği kişi kartı (vCard) kişinin adını ve ayrıntılarını mesajda gösterir. Telefon numaralarını ve e-posta adreslerini görmek için karta dokunun. Telefonunuzdaki bir kişiyi paylaşmak için **+**, ardından **Kişi** seçeneğine dokunun ve kişiyi seçin. Kişi kartı siz gönderene kadar taslakta kalır.
 

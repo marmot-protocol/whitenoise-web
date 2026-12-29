@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Nasıl sohbet başlatırım veya bir sohbete katılırım?",
-                    "answer": "Sohbet başlatmak için karşı tarafın profil bağlantısını veya QR kodunu kullanın. Bir arkadaşınız size indirme bağlantısı gönderdiyse White Noise’u kurun ve herkese açık profil bağlantınızı ona gönderin. “Sohbetler” bölümünde daveti açın ve “Kabul et” düğmesine dokunun.",
+                    "answer": "Sohbet başlatmak için arkadaşınızın profil bağlantısını veya QR kodunu kullanın. Bir arkadaşınız size indirme bağlantısı gönderdiyse White Noise’u kurun ve herkese açık profil bağlantınızı ona gönderin. “Sohbetler” bölümünde daveti açın ve “Kabul et” düğmesine dokunun.",
                     "link": "Sohbet başlatmayı öğrenin"
                 },
                 "missingInvitation": {

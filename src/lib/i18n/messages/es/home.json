@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Chat privado sin número de teléfono",
-        "description": "Mensajes, fotos y notas de voz con cifrado de extremo a extremo, entre dos personas o en grupo. White Noise es gratis y de código abierto. No necesitas número de teléfono ni correo electrónico."
+        "description": "Mensajes, fotos y notas de voz con cifrado de extremo a extremo, con amigos, familia o todo un grupo. White Noise es gratis y de código abierto. No necesitas número de teléfono ni correo electrónico."
     },
     "schema": {
         "description": "Una app de mensajería privada y de código abierto para mensajes directos, grupos y agentes conectados. Conversaciones con cifrado de extremo a extremo. No necesitas número de teléfono ni correo electrónico."
     },
     "hero": {
         "tagline": "Chatea en privado. Sin número de teléfono.",
-        "lead": "Escribe a una persona o inicia un chat de grupo. No necesitas correo electrónico.",
+        "lead": "Escribe a tus amigos, inicia un chat de grupo o habla con tu agente de IA. No necesitas correo electrónico.",
         "download": "Descargar",
         "firstChat": "Cómo iniciar un chat",
         "note": "Gratis, de código abierto y sin anuncios. Para iPhone, Android, Mac, Windows y Linux."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Mensajes privados.\nGrupos privados.",
-            "description": "Comparte mensajes, fotos, notas de voz y archivos con una persona o con todo el grupo. Todo se cifra de extremo a extremo antes de salir de tu dispositivo para que solo las personas del chat puedan leerlo.",
+            "description": "Comparte mensajes, fotos, notas de voz y archivos con un amigo o con todo el grupo. Todo se cifra de extremo a extremo antes de salir de tu dispositivo para que solo las personas del chat puedan leerlo.",
             "link": "Por qué importa la privacidad"
         },
         "profiles": {
