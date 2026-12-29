@@ -492,6 +492,13 @@ a.contribution-detail:hover {
 .contribution-detail code {
     font-family: var(--font-mono);
 }
+/* Shows the start of the key. Selecting the text still copies all of it. */
+.support-key {
+    max-width: 20ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    user-select: all;
+}
 .donation-section {
     margin-bottom: var(--gap-section);
 }

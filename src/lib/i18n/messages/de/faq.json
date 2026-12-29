@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "Wie starte ich einen Chat oder trete einem bei?",
-                    "answer": "Um einen Chat zu starten, nutze den Profil-Link oder QR-Code der Person, der du schreiben möchtest. Wenn dir jemand aus deinem Freundeskreis einen Download-Link geschickt hat, richte White Noise ein und schick deinen öffentlichen Profil-Link zurück. Öffne dann die Einladung dieser Person in der Ansicht „Unterhaltungen“ und tippe auf „Annehmen“.",
+                    "answer": "Um einen Chat zu starten, nutze den Profil-Link oder QR-Code der Person, der du schreiben möchtest. Wenn dir jemand aus deinem Freundeskreis einen Download-Link geschickt hat, richte White Noise ein und schick deinen öffentlichen Profil-Link zurück. Öffne dann die Einladung dieser Person in der Chatliste und tippe auf „Annehmen“.",
                     "link": "So startest du einen Chat"
                 },
                 "missingInvitation": {
