@@ -51,14 +51,21 @@ describe("self-contained guide content", () => {
         expect(sourcePrompts).toHaveLength(agentRuntimes.length);
         for (const section of sections.slice(1)) {
             expect(section.prompt).toContain(`Connect this ${section.name}`);
+            expect(section.prompt).toContain(
+                "https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md"
+            );
             expect(section.prompt).toContain("Ask me for my White Noise public key (npub)");
             expect(section.prompt).toContain("Ask for my approval before making changes.");
             expect(section.prompt).not.toMatch(/%1\$s|npub1|nsec1/);
             expect(section.html).not.toContain("language-agent-setup");
             expect(section.html).not.toContain(`Full ${section.name} documentation`);
             expect(section.afterHtml).toContain(`Full ${section.name} documentation on GitHub`);
+            const anchor =
+                section.name === "Hermes" || section.name === "OpenClaw"
+                    ? "hermes-and-openclaw"
+                    : "supported-harnesses";
             expect(section.afterHtml).toContain(
-                `https://github.com/marmot-protocol/mdk/blob/master/integrations/${section.name.toLowerCase()}/marmot/README.md`
+                `https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#${anchor}`
             );
         }
         const displayedIds = sections.flatMap((section) =>
