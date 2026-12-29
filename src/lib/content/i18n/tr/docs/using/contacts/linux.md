@@ -6,7 +6,7 @@ Bu kılavuz `v2026.11.27-build.2` sürümünü temel alır (bkz. [uyumluluk](/do
 
 ## Bir kişiyi açın ve sohbet başlatın
 
-1. People listesinden bir kişi seçin.
+1. People listesinden bir arkadaşınızı seçin.
 2. Adını ve açık anahtarını inceleyin. Sayfa, mümkün olduğunda anahtar paketi durumunu, ortak röleleri ve ortak grupları da gösterir.
 3. **Start chat** (Sohbet başlat) düğmesine tıklayın.
 
@@ -20,7 +20,7 @@ Görünen ad benzersiz bir tanımlayıcı değildir. Tanıdık bir ada veya resm
 2. **Nickname** (Takma ad) alanına bir etiket girin.
 3. Kaydetmek için Enter tuşuna basın.
 
-Takma ad, kişinin yayımlanmış Nostr profilini değiştirmeden yalnızca sizin cihazınızda görünen adı değiştirir. Takma adı kaldırmak için alanı temizleyip Enter tuşuna basın. Takma adlar cihazda kalır, ancak dışa aktarılan kişi listesine dahil edilir. Bu dosyayı özel tutun.
+Takma ad, arkadaşınızın yayımlanmış Nostr profilini değiştirmeden yalnızca sizin cihazınızda görünen adı değiştirir. Takma adı kaldırmak için alanı temizleyip Enter tuşuna basın. Takma adlar cihazda kalır, ancak dışa aktarılan kişi listesine dahil edilir. Bu dosyayı özel tutun.
 
 ## Özel not ve fotoğraf ekleyin
 
@@ -57,7 +57,7 @@ Bu düğmeler listenizde kişi varsa görünür. Dışa aktarılan dosya yalnız
 2. Dışa aktarılmış bir `.csv` veya `.json` kişi dosyası seçin.
 3. **Contacts imported:** mesajını bekleyin. Mesaj eklenen, atlanan ve eklenemeyen kişi sayısını gösterir.
 
-Mevcut kişiler ve yinelenen açık anahtarlar atlanır ve olduğu gibi kalır. İçe aktarılan adlar kişinin Nostr'dan getirilen yayımlanmış profil adını değiştirmez.
+Mevcut kişiler ve yinelenen açık anahtarlar atlanır ve olduğu gibi kalır. İçe aktarılan adlar kimsenin Nostr'dan getirilen yayımlanmış profil adını değiştirmez.
 
 White Noise masaüstü uygulamasından aldığınız bir dışa aktarma dosyasını örnek alın. CSV dosyalarında başlık tam olarak `name,npub,nickname,blocked` olmalı ve blocked sütununda `true` veya `false` yazmalıdır. JSON dosyasında bir kayıt dizisi bulunmalıdır. Her kayıtta tam olarak `name`, `npub`, `nickname` (metin) ve `blocked` (mantıksal değer) alanları olmalıdır. Her açık anahtarın geçerli bir `npub` olması gerekir.
 

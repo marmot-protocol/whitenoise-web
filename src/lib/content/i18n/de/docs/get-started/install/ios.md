@@ -4,7 +4,7 @@ White Noise für iOS läuft ab iOS 18. Nach der Installation kannst du ein neues
 
 ## App herunterladen
 
-1. Gehe zu [Download](/download) und folge der dort aufgeführten iOS-Option.
+1. Öffne den [App Store](https://apps.apple.com/app/id6773000993) und installiere White Noise.
 2. Öffne White Noise. Beim ersten Start enthält der Begrüßungsbildschirm über seinen Buttons Links zu den Nutzungsbedingungen und zur Richtlinie zur akzeptablen Nutzung. Lies sie zuerst, denn mit einem Tippen auf **Anmelden** oder **Registrieren** akzeptierst du sie.
 
 **Erwartetes Ergebnis:** Der Begrüßungsbildschirm zeigt **Registrieren** und **Anmelden**.

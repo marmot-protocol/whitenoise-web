@@ -1,6 +1,6 @@
 # 傳送訊息
 
-雙方都需要 White Noise 或其他相容的 Marmot 用戶端，且帳號已連線並已發布邀請金鑰。以 `npub` 開頭的 Nostr 公鑰用來識別一個人；僅有 Nostr 個人檔案，並不表示對方已準備好接收加密聊天邀請。
+你和朋友都需要 White Noise 或其他相容的 Marmot 用戶端，且帳號已連線並已發布邀請金鑰。以 `npub` 開頭的 Nostr 公鑰用來識別對方；僅有 Nostr 個人檔案，並不表示對方已準備好接收加密聊天邀請。
 
 文字說明依據 `v2026.11.27-build.2` 版本（參見[相容性](/docs/compatibility#linux-and-windows)），適用於 Windows 和 Linux。擷圖取自 Linux 應用程式的 `v2026.10.6-build.1` 版本，使用模擬的離線資料。跨用戶端傳訊及完整還原尚未驗證。
 
@@ -16,9 +16,9 @@
 
 1. 在 Chats 或核對清單中選擇 **New chat**。
 2. 在 **Search by name or Nostr address, or paste a public key...** 中，輸入聯絡人的姓名或 `name@example.com` 這類 Nostr 位址，也可貼上對方的 `npub`。
-3. 選擇此人。貼上公開金鑰或找到位址後，會顯示 **Start chat**。如果你們已有聊天，則會顯示 **Open chat**。White Noise 會建立並開啟對話。
+3. 選擇對方。貼上公開金鑰或找到位址後，會顯示 **Start chat**。如果你們已有對話，則會顯示 **Open chat**。White Noise 會建立並開啟對話。
 
-如果搜尋顯示 **This key has a typo.**，請逐一對照原公開金鑰的字元。也可以開啟對方的聯絡人頁面，選擇 **Start chat**。有關儲存聯絡人的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
+如果搜尋顯示 **This key has a typo.**，請逐一對照原公開金鑰的字元。也可以開啟朋友的聯絡人頁面，選擇 **Start chat**。有關儲存聯絡人的方式，請參閱[聯絡人](/docs/using/contacts/linux)。
 
 在使用公開金鑰開始聊天前，請透過可信管道核實公開金鑰。任何人都可以用你熟悉的姓名和照片發布個人檔案。
 
@@ -31,7 +31,7 @@
 
 群組裡至少還要有一位其他成員。有關管理方式，請參閱[群組](/docs/using/groups/linux)。
 
-如果建立失敗是因為對方沒有邀請金鑰，請讓對方開啟相容的用戶端，連線到中繼站並發布金鑰套件。
+如果因為有人沒有邀請金鑰而建立失敗，請缺少金鑰的人開啟相容的用戶端，連線到中繼站並發布金鑰套件。
 
 ## 傳送你的第一則訊息
 
@@ -39,7 +39,7 @@
 2. 在 **Send a message...**（傳送訊息）中輸入內容。
 3. 按 **Enter** 傳送。按 **Shift+Enter** 換行。
 
-預期結果：你的文字出現在對話中。本機顯示傳送成功，並不能證明對方已收到或讀過訊息。離線時編寫的訊息會留在此裝置的傳送佇列中，等待重新連線。刪除保管庫或移除帳號無法解決連線問題，只會捨棄仍在等待傳送的訊息。
+預期結果：你的文字出現在對話中。本機的傳送結果並不能證明有人已收到或讀過訊息。離線時編寫的訊息會留在此裝置的傳送佇列中，等待重新連線。刪除保管庫或移除帳號無法解決連線問題，還會捨棄仍在等待傳送的訊息。
 
 如果看到 **You can't send messages to someone you blocked.**，請核實此人的身分。只有在你想恢復私訊時才選擇 **Unblock**。遇到其他故障，請保留錯誤詳細資訊，參閱[訊息送達問題](/docs/troubleshooting/delivery)和[診斷](/docs/settings/linux/diagnostics)。
 

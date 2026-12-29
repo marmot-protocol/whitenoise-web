@@ -14,13 +14,14 @@
     "ways": {
         "build": {
             "title": "Bizimle geliştirin.",
-            "description": "Uygulamadaki bir hatayı düzeltin, Marmot kitaplıklarını iyileştirin veya White Noise ile uyumlu kendi uygulamanızı geliştirin.",
+            "description": "Uygulamadaki bir hatayı düzeltin, Marmot kitaplıklarını iyileştirin veya White Noise ile uyumlu kendi uygulamanızı geliştirin. Aşağıdaki rehberlerimizi okuyun veya GitHub’daki tüm açık kaynak koduna göz atın.",
             "link": "Geliştiriciler için"
         },
         "community": {
             "title": "Topluluğa katılın.",
-            "description": "Bir sürümü test edin, geri bildirim verin, uygulamayı çevirin veya tasarım ve metinlere katkı sağlayın. Kod bilmeniz gerekmez.",
-            "link": "Signal’da topluluğa katıl"
+            "description": "Test ederek, geri bildirim vererek, çeviri veya tasarım yaparak ya da metin yazarak yardımcı olabilirsiniz. Bunun için kodlama gerekmez. White Noise Support’a yazın, sizi topluluk grubuna ekleyeceğiz.",
+            "link": "White Noise Support ile sohbet edin",
+            "key": "White Noise Support’un açık anahtarı"
         }
     },
     "donate": {

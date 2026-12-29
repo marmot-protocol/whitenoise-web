@@ -1,22 +1,22 @@
 # Lähetä viesti
 
-Molemmilla on oltava White Noise tai jokin toinen yhteensopiva Marmot-sovellus, joka on otettu käyttöön ja yhdistetty. Henkilön tunnistaa Nostr-julkisesta avaimesta (osoite, joka alkaa merkeillä `npub`). Hänen sovelluksensa on myös julkaistava kutsuavaimet, jotta voit aloittaa keskustelun. Jos se ei onnistu, katso [Kutsuongelmat](/docs/troubleshooting/invitations).
+Sekä sinulla että ystävälläsi on oltava käytössä White Noise tai jokin toinen yhteensopiva Marmot-sovellus, ja sovelluksen on oltava yhteydessä verkkoon. Hänet tunnistaa julkisesta Nostr-avaimesta (osoitteesta, joka alkaa merkeillä `npub`). Hänen sovelluksensa on myös julkaistava kutsuavaimet, jotta voit aloittaa keskustelun. Jos se ei onnistu, katso [Kutsuongelmat](/docs/troubleshooting/invitations).
 
-Etsi henkilö Nostr-julkisen avaimen tai profiilin QR-koodin avulla ja aloita sitten kahdenkeskinen keskustelu.
+Etsi ystäväsi julkisen Nostr-avaimen tai profiilin QR-koodin avulla ja aloita sitten kahdenkeskinen keskustelu.
 
-<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="Uusi viesti -kynäpainike korostettuna Keskustelut-näkymässä." loading="lazy" width="270" height="250" /></a><figcaption class="type-small">Aloita viesti napauttamalla Keskustelut-näkymässä kynäpainiketta oikeassa alakulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
+<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="Keskustelut-näkymä listaa keskusteluja perheen, ystävien ja tekoälyagentin kanssa, ja piirretty nuoli osoittaa oikeassa alakulmassa olevaa pyöreäkulmaista kynäpainiketta." loading="lazy" width="1080" height="2340" /></a><figcaption class="type-small">Aloita viesti napauttamalla kynäpainiketta Keskustelut-näkymän oikeassa alakulmassa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-## Etsi henkilö
+## Etsi ystäväsi
 
 1. Napauta **Keskustelut**-näkymässä kynäpainiketta **Uusi viesti**, niin vastaanottajan haku aukeaa.
 2. Kirjoita kenttään **Nimi tai npub** nimi tai Nostr-osoite tai napauta **Liitä**, jos haluat liittää kopioidun npub-avaimen tai profiililinkin. Jos haluat skannata profiilikoodin, napauta **Yhdistä QR-koodilla**.
-3. Valitse henkilö tuloksista. Tulokset on ryhmitelty otsikoiden **Henkilöt keskusteluissa**, **Seuratut**, **Verkon tulokset** ja **Tällä laitteella** alle, ja seuraamasi henkilöt on merkitty tekstillä **Seuraat**.
+3. Valitse ystäväsi tuloksista. Tulokset on ryhmitelty otsikoiden **Henkilöt keskusteluissa**, **Seuratut**, **Verkon tulokset** ja **Tällä laitteella** alle, ja seuraamasi henkilöt on merkitty tekstillä **Seuraat**.
 
 Samassa näkymässä on myös rivit **Kutsu ystävä** ja **Keskustele agenttisi kanssa** sekä rivi **Uusi ryhmä** ryhmäkeskusteluja varten.
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Uusi viesti -näkymä, jossa Nimi tai npub on korostettu rivien Uusi ryhmä, Yhdistä QR-koodilla, Kutsu ystävä ja Keskustele agenttisi kanssa yläpuolella." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Hae kentällä Nimi tai npub tai aloita ryhmä, yhdistä QR-koodilla, kutsu ystävä tai keskustele agenttisi kanssa. Suurenna kuva valitsemalla se.</figcaption></figure>
 
-Jos White Noise merkitsee osoitteen vahvistamattomaksi, napauta **Yritä uudelleen** tai varmista osoite henkilöltä itseltään ennen kuin lähetät hänelle viestin. Jos verkkohaku epäonnistuu tai näyttää puutteelliselta, tarkista yhteytesi ja napauta **Yritä uudelleen**. Myös npub-avaimen liittäminen suoraan toimii.
+Jos White Noise merkitsee osoitteen vahvistamattomaksi, napauta **Yritä uudelleen** tai varmista osoite ystävältäsi ennen kuin lähetät hänelle viestin. Jos verkkohaku epäonnistuu tai näyttää puutteelliselta, tarkista yhteytesi ja napauta **Yritä uudelleen**. Myös npub-avaimen liittäminen suoraan toimii.
 
 ## Lähetä ensimmäinen viesti
 
@@ -25,7 +25,7 @@ Jos White Noise merkitsee osoitteen vahvistamattomaksi, napauta **Yritä uudelle
 
 Viestissä voi olla enintään 8 000 merkkiä. Pidempää viestiä ei lähetetä, ja White Noise näyttää tekstin **Viesti on liian pitkä. Lyhennä viestiä ja lähetä se uudelleen.**
 
-**Odotettu tulos:** tekstisi näkyy keskustelussa. Voit tarkistaa tilan valitsemalla viestin ja napauttamalla **Tiedot**, jolloin **Viestin tiedot** aukeaa. Kohdassa **Tila** lukee **Lähetetään…**, **Lähetetty** tai **Epäonnistui**. Sen alla oleva henkilölista toistaa saman tilan jokaiselle jäsenelle, eikä se ole erillinen kuittaus kustakin henkilöstä. **Lähetetty** ei kerro, että kukaan olisi vastaanottanut tai lukenut viestin, ja vastaanottaja voi olla offline-tilassa. **Vastaanotettu** näkyy vain sinulle lähetetyissä viesteissä.
+**Odotettu tulos:** tekstisi näkyy keskustelussa. Voit tarkistaa tilan valitsemalla viestin ja napauttamalla **Tiedot**, jolloin **Viestin tiedot** -näkymä aukeaa. Kohdassa **Tila** lukee **Lähetetään…**, **Lähetetty** tai **Epäonnistui**. Sen alla olevassa henkilölistassa näkyy jokaisen jäsenen kohdalla sama tila. Kyse ei ole yksittäisistä kuittauksista. **Lähetetty** ei kerro, että kukaan olisi vastaanottanut tai lukenut viestin, ja vastaanottaja voi olla offline-tilassa. **Vastaanotettu** näkyy vain sinulle lähetetyissä viesteissä.
 
 <figure><a href="/docs/android/conversation.svg"><img src="/docs/android/conversation.svg" alt="Viestikenttä, jossa on luonnos: Oravat söivät kokouksen esityslistan." loading="lazy" width="1080" height="260" /></a><figcaption class="type-small">Kirjoita Viesti-kenttään ja napauta Lähetä. Luonnos on keksittyä testidataa. Suurenna kuva valitsemalla se.</figcaption></figure>
 

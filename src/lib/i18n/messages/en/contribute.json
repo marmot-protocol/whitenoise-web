@@ -14,13 +14,14 @@
     "ways": {
         "build": {
             "title": "Build with us.",
-            "description": "Fix an app bug, improve the Marmot libraries, or build your own app that works with White Noise.",
+            "description": "Fix an app bug, improve the Marmot libraries, or build your own app that works with White Noise. Read our guides below, or browse all the open-source code on GitHub.",
             "link": "For developers"
         },
         "community": {
             "title": "Join the community.",
-            "description": "Test a release, share feedback, translate the app, or help with design and writing. No coding needed.",
-            "link": "Join on Signal"
+            "description": "Help by testing, sharing feedback, translating, designing or writing, with no coding needed. Write to White Noise Support and we'll add you to the community group.",
+            "link": "Chat with White Noise Support",
+            "key": "White Noise Support public key"
         }
     },
     "donate": {

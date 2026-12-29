@@ -1,6 +1,6 @@
 # Envoyer un message
 
-Les deux personnes ont besoin de White Noise ou d’un autre client Marmot compatible, avec un compte connecté et des clés d’invitation publiées. Une clé publique Nostr, commençant par `npub`, identifie la personne ; un profil Nostr seul ne signifie pas qu’elle est prête à recevoir des invitations à des discussions chiffrées.
+Vous et votre ami avez tous les deux besoin de White Noise ou d’un autre client Marmot compatible, chacun avec un compte connecté et des clés d’invitation publiées. Une clé publique Nostr, qui commence par `npub`, identifie votre ami. Un profil Nostr à lui seul ne signifie pas qu’il est prêt à recevoir des invitations à des discussions chiffrées.
 
 Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compatibilité](/docs/compatibility#linux-and-windows)) et s’appliquent à Windows et à Linux. Les captures montrent la version Linux `v2026.10.6-build.1` avec des données fictives hors ligne. La messagerie entre clients et la récupération complète n’ont pas été vérifiées.
 
@@ -16,9 +16,9 @@ Gardez un signataire distant ouvert et approuvez-y les demandes si votre compte 
 
 1. Choisissez **New chat** dans Chats ou dans la liste de vérifications.
 2. Dans **Search by name or Nostr address, or paste a public key...**, saisissez le nom d’un contact ou une adresse Nostr comme `name@example.com`, ou collez son `npub`.
-3. Sélectionnez la personne. Si vous avez collé une clé ou trouvé une adresse, l’application affiche **Start chat**, ou **Open chat** si vous discutez déjà avec cette personne. White Noise crée et ouvre la conversation.
+3. Sélectionnez votre ami. Si vous avez collé une clé ou trouvé une adresse, l’application affiche **Start chat**, ou **Open chat** si vous avez déjà une discussion avec lui. White Noise crée et ouvre la conversation.
 
-Si la recherche affiche **This key has a typo.**, comparez chaque caractère à la clé d’origine. Vous pouvez aussi ouvrir la fiche de la personne et choisir **Start chat**. Pour enregistrer des contacts, consultez [Contacts](/docs/using/contacts/linux).
+Si la recherche affiche **This key has a typo.**, comparez chaque caractère à la clé d’origine. Vous pouvez aussi ouvrir la fiche d’un ami et choisir **Start chat**. Pour enregistrer des contacts, consultez [Contacts](/docs/using/contacts/linux).
 
 Confirmez la clé publique par un canal de confiance avant de l’utiliser pour lancer une discussion. Tout le monde peut publier un profil avec un nom et une photo qui vous sont familiers.
 
@@ -26,12 +26,12 @@ Confirmez la clé publique par un canal de confiance avant de l’utiliser pour 
 
 1. Dans **New chat**, choisissez **New group**.
 2. Saisissez un nom dans **Group name**. La photo, le champ **Description** et le réglage **Disappearing messages** sont facultatifs.
-3. Sous **Members**, recherchez des contacts ou collez une ou plusieurs clés publiques, puis choisissez **Add**. Pour une adresse Nostr, choisissez **Look up** et vérifiez l’identité de la personne trouvée.
+3. Sous **Members**, recherchez des contacts ou collez une ou plusieurs clés publiques, puis choisissez **Add**. Pour une adresse Nostr, choisissez **Look up** et vérifiez qui apparaît.
 4. Choisissez **Create group**.
 
 Un groupe doit avoir au moins un autre membre que vous. Consultez [Groupes](/docs/using/groups/linux) pour le gérer.
 
-Si la création échoue parce que la personne n’a pas de clé d’invitation, demandez-lui d’ouvrir son client compatible, de se connecter aux relais et de publier un paquet de clés.
+Si la création échoue parce que quelqu’un n’a pas de clé d’invitation, demandez-lui d’ouvrir son client compatible, de se connecter aux relais et de publier un paquet de clés.
 
 ## Envoyer votre premier message
 
@@ -39,7 +39,7 @@ Si la création échoue parce que la personne n’a pas de clé d’invitation, 
 2. Saisissez votre texte dans **Send a message...**.
 3. Appuyez sur **Enter** pour envoyer. Utilisez **Shift+Enter** pour un retour à la ligne.
 
-Votre texte doit apparaître dans la conversation. Le résultat de l’envoi sur votre appareil ne prouve pas que le destinataire a reçu ou lu le message. Les messages rédigés hors ligne restent dans la file d’envoi de cet appareil jusqu’à sa reconnexion. Effacer le coffre ou retirer le compte ne résout pas un problème de connexion et supprime les messages encore en attente.
+Votre texte doit apparaître dans la conversation. Le résultat de l’envoi sur votre appareil ne prouve pas que quelqu’un ait reçu ou lu le message. Les messages rédigés hors ligne restent dans la file d’envoi de cet appareil jusqu’à sa reconnexion. Effacer le coffre ou retirer le compte ne résout pas un problème de connexion et supprime les messages encore en attente.
 
 Si vous voyez **You can't send messages to someone you blocked.**, vérifiez l’identité de la personne et choisissez **Unblock** uniquement si vous souhaitez reprendre la discussion directe. Pour les autres erreurs, conservez les détails et consultez [Problèmes de livraison](/docs/troubleshooting/delivery) et [Diagnostic](/docs/settings/linux/diagnostics).
 

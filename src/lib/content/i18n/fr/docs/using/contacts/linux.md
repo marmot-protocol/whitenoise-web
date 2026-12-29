@@ -6,7 +6,7 @@ Les instructions correspondent à la version `v2026.11.27-build.2` (voir [Compat
 
 ## Ouvrir un contact et démarrer une discussion
 
-1. Sélectionnez une personne dans la liste People.
+1. Sélectionnez un ami dans la liste People.
 2. Consultez son nom et sa clé publique. La page affiche aussi l’état du paquet de clés, les relais en commun et les groupes en commun lorsqu’ils sont disponibles.
 3. Cliquez sur **Start chat**.
 
@@ -20,7 +20,7 @@ Un nom d’affichage n’est pas un identifiant unique. Comparez la clé publiqu
 2. Saisissez un surnom dans **Nickname**.
 3. Appuyez sur Entrée pour l’enregistrer.
 
-Le surnom change uniquement le libellé sur votre appareil, sans modifier le profil Nostr publié de la personne. Pour le retirer, videz le champ et appuyez sur Entrée. Les surnoms restent sur cet appareil, mais ils figurent dans les exports de contacts. Gardez donc ces exports privés.
+Le surnom change uniquement le libellé sur votre appareil, sans modifier le profil Nostr publié de votre ami. Pour le retirer, videz le champ et appuyez sur Entrée. Les surnoms restent sur cet appareil, mais ils figurent dans les exports de contacts. Gardez donc ces exports privés.
 
 ## Ajouter une note et une photo privées
 
@@ -57,7 +57,7 @@ Ces boutons apparaissent une fois que vous avez des contacts. L’export contien
 2. Choisissez un export de contacts `.csv` ou `.json`.
 3. Attendez l’affichage de **Contacts imported:**, suivi des nombres de contacts ajoutés, ignorés et en échec.
 
-L’importation ignore les contacts existants et les clés publiques en double, sans les modifier. Les noms importés ne remplacent pas le nom de profil publié de la personne, récupéré sur Nostr.
+L’importation ignore les contacts existants et les clés publiques en double, sans les modifier. Les noms importés ne remplacent pas les noms de profil publiés, que White Noise récupère sur Nostr.
 
 Prenez pour modèle un export réalisé dans l’application de bureau White Noise. Les fichiers CSV doivent avoir l’en-tête exact `name,npub,nickname,blocked` et comporter `true` ou `false` dans la colonne blocked. Les fichiers JSON doivent contenir un tableau d’entrées comportant exactement `name`, `npub`, `nickname` (des chaînes de caractères) et `blocked` (un booléen). Chaque clé publique doit être un `npub` valide.
 

@@ -39,7 +39,7 @@
     "setUp": "Configurar en {platform}",
     "firstMessage": {
         "heading": "Inicia un chat o únete a uno",
-        "start": "Para iniciar un chat, usa el enlace o el código QR del perfil de la otra persona. Si aún no tiene White Noise, envíale el {link}.",
+        "start": "Para iniciar un chat, usa el enlace o el código QR del perfil de tu amigo. Si aún no tiene White Noise, envíale el {link}.",
         "downloadLink": "enlace de descarga",
         "join": "Si alguien te envió un enlace de descarga, crea un perfil y envíale el enlace de tu perfil público. En {settings}, toca tu perfil, luego {shareProfile} y {shareProfileUrl}. Cuando aparezca su invitación en {chats}, ábrela y toca {accept}.",
         "app": {

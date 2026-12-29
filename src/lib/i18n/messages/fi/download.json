@@ -39,7 +39,7 @@
     "setUp": "Käyttöönotto ({platform})",
     "firstMessage": {
         "heading": "Aloita keskustelu tai liity siihen",
-        "start": "Aloita keskustelu toisen henkilön profiililinkin tai QR-koodin avulla. Jos hän tarvitsee White Noisen, lähetä hänelle {link}.",
+        "start": "Aloita keskustelu ystäväsi profiililinkin tai QR-koodin avulla. Jos hän tarvitsee White Noisen, lähetä hänelle {link}.",
         "downloadLink": "latauslinkki",
         "join": "Jos ystäväsi lähetti sinulle latauslinkin, luo profiili ja lähetä hänelle julkinen profiililinkkisi. Avaa {settings}, napauta profiiliasi ja valitse sitten {shareProfile} ja {shareProfileUrl}. Kun kutsu tulee näkyviin kohdassa {chats}, avaa se ja napauta {accept}.",
         "app": {

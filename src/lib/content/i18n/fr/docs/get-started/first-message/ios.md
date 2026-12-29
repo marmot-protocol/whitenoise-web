@@ -1,18 +1,18 @@
 # Envoyer un message
 
-Les deux personnes ont besoin de White Noise, ou d’un autre client Marmot compatible, configuré et connecté. Une clé publique Nostr (une adresse commençant par `npub`) identifie la personne. Son application doit aussi publier des clés d’invitation pour que vous puissiez démarrer une discussion. Si cela échoue, consultez [Problèmes d’invitation](/docs/troubleshooting/invitations).
+Vous et votre ami avez tous les deux besoin de White Noise, ou d’un autre client Marmot compatible, configuré et connecté. Une clé publique Nostr (une adresse commençant par `npub`) l’identifie. Son application doit aussi publier des clés d’invitation pour que vous puissiez démarrer une discussion. Si cela échoue, consultez [Problèmes d’invitation](/docs/troubleshooting/invitations).
 
-Vous pouvez démarrer une discussion directe depuis **Nouveau message** avec l’adresse Nostr ou le npub de la personne. Scanner le QR code de son profil fonctionne aussi.
+Vous pouvez démarrer une discussion directe depuis **Nouveau message** avec l’adresse Nostr ou le npub de votre ami. Scanner le QR code de son profil fonctionne aussi.
 
 ## Démarrer une discussion
 
 <figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="Écran Discussions montrant le bouton de profil, le filtre, la recherche, le bouton Nouveau message et le groupe fictif Acorn Council." loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">Dans Discussions, utilisez le bouton Nouveau message en haut à droite. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 
 1. Dans **Discussions**, touchez **Nouveau message** pour ouvrir l’écran **Nouvelle discussion**.
-2. Saisissez l’adresse Nostr ou le npub de la personne, ou touchez **Scanner le code QR** pour scanner son code de profil.
-3. Choisissez la personne dans les résultats, où un badge **Vérifié** signifie que son adresse a été vérifiée.
+2. Saisissez l’adresse Nostr ou le npub de votre ami, ou touchez **Scanner le code QR** pour scanner son code de profil.
+3. Choisissez votre ami dans les résultats. Un badge **Vérifié** signifie que son adresse a été vérifiée.
 
-Si vous avez déjà une discussion avec cette personne, White Noise vous demande de choisir une conversation existante ou de toucher **Démarrer une nouvelle conversation**. Si la recherche ne trouve aucun profil, confirmez l’adresse auprès de la personne. Si la recherche ou la création de la discussion échoue, vérifiez votre connexion et touchez **Réessayer**.
+Si vous avez déjà une discussion avec votre ami, White Noise vous demande de choisir une conversation existante ou de toucher **Démarrer une nouvelle conversation**. Si la recherche ne trouve aucun profil, vérifiez l’adresse avec lui. Si la recherche ou la création de la discussion échoue, vérifiez votre connexion et touchez **Réessayer**.
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Écran Nouvelle discussion avec Nouveau groupe, Scanner le code QR et un champ de recherche de nom ou de npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Cherchez par nom ou npub en bas, ou choisissez Scanner le code QR. Cet exemple n’a aucun contact existant. Sélectionnez l’image pour l’agrandir.</figcaption></figure>
 

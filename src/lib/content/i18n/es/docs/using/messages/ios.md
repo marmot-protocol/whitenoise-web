@@ -5,8 +5,8 @@ Inicia chats y envía texto, emoji personalizados, stickers, mensajes de voz, pe
 ## Iniciar un chat
 
 1. En la lista de chats, toca **Nuevo mensaje** para abrir la pantalla de nuevo chat.
-2. Busca a una persona o toca **Escanear código QR**, y ten en cuenta que una dirección confirmada muestra **Verificado**.
-3. Elige a la persona y, si ya tienes chats con ella, elige uno para continuar o toca **Iniciar nueva conversación**.
+2. Busca a un amigo o toca **Escanear código QR**, y ten en cuenta que una dirección confirmada muestra **Verificado**.
+3. Elige a tu amigo y, si ya tienes chats con él, elige uno para continuar o toca **Iniciar nueva conversación**.
 
 Un chat nuevo muestra **Envía el primer mensaje para comenzar.** En un grupo que muestra **Solo tú estás aquí**, toca **Agregar miembros**. Si alguien aún no está en White Noise, toca **Invitar a White Noise** y luego **Compartir invitación**.
 
@@ -70,7 +70,7 @@ Los stickers recibidos pueden mostrar **Toca para cargar el sticker** o **Toca p
 
 ## Compartir un perfil
 
-**Al seleccionar a una persona, su tarjeta de perfil se envía de inmediato.** Toca **+** y luego **User** (usuario). Elige a alguien en **Personas**, o busca con **Name, npub, or NIP-05** (nombre, npub o NIP-05). La tarjeta contiene el nombre de su perfil público y su `npub`; los apodos que hayas puesto en privado no se incluyen. Toca una tarjeta de perfil en un chat para abrir ese perfil.
+**Al seleccionar a alguien, su tarjeta de perfil se envía de inmediato.** Toca **+** y luego **User** (usuario). Elige a un amigo en **Personas**, o busca con **Name, npub, or NIP-05** (nombre, npub o NIP-05). La tarjeta contiene el nombre de su perfil público y su `npub`; los apodos que hayas puesto en privado no se incluyen. Toca una tarjeta de perfil en un chat para abrir ese perfil.
 
 Una tarjeta de contacto (vCard) que alguien envía muestra el nombre y los datos del contacto en el mensaje. Tócala para ver los números de teléfono y las direcciones de correo que contiene. Para compartir un contacto de tu teléfono, toca **+**, luego **Contacto**, y elige el contacto. Su tarjeta se añade a tu borrador hasta que la envíes.
 

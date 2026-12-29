@@ -42,7 +42,7 @@ Tap your profile row at the top of **Settings** to open **Share & connect**.
 - Tap **Save to gallery** to keep the card image. Expected result: **Saved to gallery**.
 - Tap **Scan QR code** to scan someone else's profile code.
 
-To show your code without leaving a chat, enable **Flip to show QR code** in **Settings** > **Chats** > **Swipe actions**. With White Noise open, hold your phone upright and tip the top edge away from you until the screen faces the other person. Hold it there for a moment. Go back to return to your chat.
+To show your code without leaving a chat, enable **Flip to show QR code** in **Settings** > **Chats** > **Swipe actions**. With White Noise open, hold your phone upright and tip the top edge away from you until the screen faces your friend. Hold it there for a moment. Go back to return to your chat.
 
 ## Switch or add profiles
 
@@ -59,7 +59,7 @@ If creating the identity or the Amber sign-in fails, start the step again. When 
 - If your profile fails to save, review each field and tap **Save** again. NIP-05 and Lightning addresses use the form name@example.com.
 - If a Lightning address fails to resolve, correct the spelling. When White Noise reports a network problem, reconnect and save again.
 - If an image upload or preparation fails, try again or choose another image.
-- If a scanned code is rejected as something other than a White Noise profile, ask the person to show the code from their **Share & connect** screen.
+- If a scanned code is rejected as something other than a White Noise profile, ask your friend to show the code from their **Share & connect** screen.
 
 ## Related
 

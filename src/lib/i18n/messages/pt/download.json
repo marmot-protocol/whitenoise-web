@@ -39,7 +39,7 @@
     "setUp": "Configurar no {platform}",
     "firstMessage": {
         "heading": "Inicie ou entre em uma conversa",
-        "start": "Para iniciar uma conversa, use o link do perfil ou o código QR da outra pessoa. Se ela ainda precisar instalar o White Noise, envie o {link}.",
+        "start": "Para iniciar uma conversa, use o link do perfil ou o código QR do seu amigo. Se ele ainda precisar instalar o White Noise, envie o {link}.",
         "downloadLink": "link de download",
         "join": "Se um amigo enviou a você um link de download, crie um perfil e envie a ele o link do seu perfil público. Em {settings}, toque no seu perfil, depois em {shareProfile} e em {shareProfileUrl}. Quando o convite aparecer em {chats}, abra-o e toque em {accept}.",
         "app": {

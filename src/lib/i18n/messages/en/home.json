@@ -1,14 +1,14 @@
 {
     "meta": {
         "title": "White Noise | Private chat without a phone number",
-        "description": "End-to-end encrypted messages, photos and voice messages with one person or a whole group. White Noise is free and open source. No phone number or email required."
+        "description": "End-to-end encrypted messages, photos and voice messages with friends, family or a whole group. White Noise is free and open source. No phone number or email required."
     },
     "schema": {
         "description": "A private, open-source messenger for direct messages, groups, and connected agents. End-to-end encrypted conversations. No phone number or email required."
     },
     "hero": {
         "tagline": "Chat privately. No phone number required.",
-        "lead": "Message one person or start a group chat. No email needed.",
+        "lead": "Message your friends, start a group chat, or talk to your AI agent. No email needed.",
         "download": "Download",
         "firstChat": "See how to start a chat",
         "note": "Free, open source and ad-free. For iPhone, Android, Mac, Windows and Linux."
@@ -16,7 +16,7 @@
     "features": {
         "privateMessages": {
             "title": "Private messages.\nPrivate groups.",
-            "description": "Share messages, photos, voice messages and files with one person or a whole group. Each one is end-to-end encrypted before it leaves your device, so only the people in the chat can read it.",
+            "description": "Share messages, photos, voice messages and files with a friend or a whole group. Each one is end-to-end encrypted before it leaves your device, so only the people in the chat can read it.",
             "link": "Why privacy matters"
         },
         "profiles": {

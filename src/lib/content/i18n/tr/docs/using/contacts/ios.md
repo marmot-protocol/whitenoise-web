@@ -7,8 +7,8 @@ iOS'ta insanları bulur ve görüşmeleri sohbet listesinden başlatırsınız. 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Yeni grup, QR kodu tara ve ad veya npub arama alanı bulunan Yeni sohbet ekranı." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Altta ad veya npub ile arayın ya da QR kodu tara'yı seçin. Bu örnekte kayıtlı kişi yoktur. Büyütmek için görsele dokunun.</figcaption></figure>
 
 1. Sohbet listesinde **Yeni sohbet** ekranını açmak için **Yeni mesaj**'a dokunun.
-2. Kişiyi arayın veya **QR kodu tara**'ya dokunup profil kodunu tarayın, ardından kişiyi seçin.
-3. Bu kişiyle mevcut sohbetleriniz varsa White Noise hangisini sürdürmek istediğinizi sorar. Sohbeti seçin veya **Yeni görüşme başlat**'a dokunun.
+2. Arkadaşınızı arayın veya **QR kodu tara**'ya dokunup profil kodunu tarayın, ardından onu seçin.
+3. Onunla mevcut sohbetleriniz varsa White Noise hangisini sürdürmek istediğinizi sorar. Sohbeti seçin veya **Yeni görüşme başlat**'a dokunun.
 
 Beklenen sonuç: görüşme açılır. Nostr adresiyle arama yaptığınızda **Doğrulandı** rozeti, White Noise'un doğruladığı bir adresi işaretler.
 
@@ -26,7 +26,7 @@ Yalnızca sizinle başlayan bir grubun adı olması gerekir. Adsız gruplar bunu
 
 ## Bir kişinin profilini sohbette paylaşın
 
-**Bir kişiyi seçtiğinizde profili hemen gönderilir.** Mesajda kişinin herkese açık adı ve npub değeri bulunur. Sizin verdiğiniz özel takma ad paylaşılmaz.
+**Birini seçtiğinizde profili hemen gönderilir.** Mesajda kişinin herkese açık adı ve npub değeri bulunur. Sizin verdiğiniz özel takma ad paylaşılmaz.
 
 1. Sohbette mesaj alanındaki **+** düğmesine, ardından **User** (kullanıcı) seçeneğine dokunun.
 2. **Kişiler** bölümünde birini seçin veya ada, npub değerine ya da NIP-05 adresine göre arayın.
@@ -39,7 +39,7 @@ Profil URL'nizi veya resminizi paylaşabileceğiniz ya da QR kodunuzu gösterebi
 
 ## Sık karşılaşılan sorunları giderin
 
-- Bir adres araması sonuç vermezse yazımı kontrol edin veya kişiden profil URL'sini ya da QR kodunu paylaşmasını isteyin.
+- Bir adres araması sonuç vermezse yazımı kontrol edin veya arkadaşınızdan profil URL'sini ya da QR kodunu paylaşmasını isteyin.
 - White Noise bir adresi kontrol edemediğini bildirirse bağlantınızı kontrol edin ve **Yeniden dene**'ye dokunun.
 - Bir sohbet başlatılamazsa **Yeniden dene**'ye dokunun.
 - Bir sohbet kullanılamıyor görünüyorsa hâlâ eşitleniyor olabilir. Biraz bekleyin, ardından **Yeniden dene**'ye dokunun.

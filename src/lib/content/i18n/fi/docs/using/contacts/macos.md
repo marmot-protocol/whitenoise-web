@@ -1,6 +1,6 @@
 # Yhteystiedot
 
-Macilla yhteystietosi ovat seuraamasi henkilöt. He näkyvät kohdassa **Yhteystiedot**, kun aloitat uuden keskustelun. Jokaisella henkilöllä on tietonäkymä, jossa voit aloittaa viestinnän, seurata häntä, antaa hänelle lempinimen tai estää hänet.
+Macilla yhteystietosi ovat seuraamasi henkilöt. He näkyvät kohdassa **Yhteystiedot**, kun aloitat uuden keskustelun. Jokaisella heistä on tietonäkymä, jossa voit lähettää hänelle viestin, seurata häntä, antaa hänelle lempinimen tai estää hänet.
 
 Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ Ohjeet perustuvat [tarkistettuun macOS-lähdekoodiin](/docs/compatibility#macos)
 
 1. Valitse **Tiedosto > Uusi keskustelu…** tai paina komento-N.
 2. Kirjoita kenttään **Nimi tai npub** nimi tai liitä Nostr-osoite, npub-avain tai profiililinkki.
-3. Valitse henkilö kohdasta **Yhteystiedot** tai **Henkilöt**. Merkintä **Vahvistettu** tarkoittaa, että White Noise on vahvistanut hänen Nostr-osoitteensa.
+3. Valitse ystäväsi kohdasta **Yhteystiedot** tai **Henkilöt**. Merkintä **Vahvistettu** tarkoittaa, että White Noise on vahvistanut hänen Nostr-osoitteensa.
 
 Jos henkilö ei vielä käytä White Noisea, valitse **Kutsu**, niin voit jakaa kutsun sovelluksen lataamiseen.
 
@@ -23,7 +23,7 @@ Näkymässä näkyvät henkilön nimi ja julkinen avain. **Kopioi npub** kopioi 
 
 ## Lempinimen asettaminen
 
-Lempinimi korvaa henkilön profiilinimen keskusteluissasi. Lempinimi näkyy vain sinulle tällä Macilla.
+Lempinimi korvaa ystäväsi profiilinimen keskusteluissasi. Lempinimi näkyy vain sinulle tällä Macilla.
 
 1. Napsauta henkilön tietonäkymässä riviä **Lempinimi**.
 2. Anna lempinimi ja valitse **Tallenna**.
@@ -32,7 +32,7 @@ Jos haluat palata profiilinimeen, avaa rivi uudelleen ja valitse **Poista**.
 
 ## Yhteiset ryhmät
 
-**Yhteiset ryhmät** luettelee ryhmät, joissa olette molemmat. Lisää henkilö toiseen ryhmään valitsemalla **Lisää ryhmään…** ja sitten ryhmä. Voit lisätä henkilöitä vain ryhmiin, joissa olet ylläpitäjä.
+**Yhteiset ryhmät** luettelee ryhmät, joissa olet ystäväsi kanssa. Lisää hänet toiseen ryhmään valitsemalla **Lisää ryhmään…** ja sitten ryhmä. Voit lisätä henkilöitä vain ryhmiin, joissa olet ylläpitäjä.
 
 ## Henkilön estäminen
 

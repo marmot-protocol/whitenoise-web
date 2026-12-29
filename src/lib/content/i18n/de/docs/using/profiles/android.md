@@ -42,7 +42,7 @@ Tippe oben in **Einstellungen** auf deine Profilzeile, um **Teilen & Verbinden**
 - Tippe auf **In Galerie speichern**, um das Kartenbild zu behalten. Erwartetes Ergebnis: **In Galerie gespeichert**.
 - Tippe auf **QR-Code scannen**, um den Profilcode einer anderen Person zu scannen.
 
-Um deinen Code zu zeigen, ohne den Chat zu verlassen, aktiviere **Zum Anzeigen des QR-Codes kippen** unter **Einstellungen** > **Unterhaltungen** > **Wischaktionen**. Halte das Telefon bei geöffneter App aufrecht und kippe die Oberkante von dir weg, bis der Bildschirm zur anderen Person zeigt. Halte es kurz so. Gehe zurück, um wieder zum Chat zu gelangen.
+Um deinen Code zu zeigen, ohne den Chat zu verlassen, aktiviere **Zum Anzeigen des QR-Codes kippen** unter **Einstellungen** > **Unterhaltungen** > **Wischaktionen**. Halte dein Telefon bei geöffnetem White Noise aufrecht und kippe die Oberkante von dir weg, bis der Bildschirm zu deinem Gegenüber zeigt. Halte es kurz so. Gehe zurück, um wieder zum Chat zu gelangen.
 
 ## Profile wechseln oder hinzufügen
 
@@ -59,7 +59,7 @@ Wenn das Erstellen der Identität oder die Anmeldung mit Amber fehlschlägt, beg
 - Wenn dein Profil nicht gespeichert wird, prüfe jedes Feld und tippe erneut auf **Speichern**. NIP-05- und Lightning-Adressen haben die Form name@example.com.
 - Wenn eine Lightning-Adresse nicht aufgelöst werden kann, korrigiere die Schreibweise. Wenn White Noise ein Netzwerkproblem meldet, stelle die Verbindung wieder her und speichere erneut.
 - Wenn das Hochladen oder Vorbereiten eines Bildes fehlschlägt, versuche es erneut oder wähle ein anderes Bild.
-- Wenn ein gescannter Code als etwas anderes als ein White-Noise-Profil abgelehnt wird, bitte die Person, den Code auf ihrem Bildschirm **Teilen & Verbinden** zu zeigen.
+- Wenn die App den gescannten Code ablehnt, weil er nicht zu einem White-Noise-Profil gehört, lass dir den Code aus der Ansicht **Teilen & Verbinden** zeigen.
 
 ## Siehe auch
 

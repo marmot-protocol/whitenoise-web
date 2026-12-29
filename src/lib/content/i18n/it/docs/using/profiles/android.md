@@ -42,7 +42,7 @@ Apri **Condividi e connetti** toccando la riga del tuo profilo in cima a **Impos
 - Tocca **Salva nella galleria** per conservare l'immagine. Risultato atteso: **Salvato nella galleria**.
 - Tocca **Scansiona codice QR** per scansionare il codice del profilo di qualcun altro.
 
-Per mostrare il codice senza uscire dalla chat, attiva **Capovolgi per mostrare il codice QR** in **Impostazioni** > **Conversazioni** > **Azioni di scorrimento**. Con White Noise aperto, tieni il telefono in verticale e inclina il bordo superiore in avanti finché lo schermo non è rivolto verso l’altra persona. Tienilo in quella posizione per un momento. Torna indietro per rientrare nella chat.
+Per mostrare il codice senza uscire dalla chat, attiva **Capovolgi per mostrare il codice QR** in **Impostazioni** > **Conversazioni** > **Azioni di scorrimento**. Con White Noise aperto, tieni il telefono in verticale e inclina il bordo superiore in avanti finché lo schermo non è rivolto verso il tuo amico. Tienilo in quella posizione per un momento. Torna indietro per rientrare nella chat.
 
 ## Cambia o aggiungi profili
 
@@ -59,7 +59,7 @@ Se la creazione dell'identità o l'accesso con Amber non riesce, ricomincia il p
 - Se il salvataggio del profilo non riesce, controlla ogni campo e tocca di nuovo **Salva**. Gli indirizzi NIP-05 e Lightning usano la forma nome@example.com.
 - Se un indirizzo Lightning non viene risolto, correggi l'ortografia. Quando White Noise segnala un problema di rete, riconnettiti e salva di nuovo.
 - Se il caricamento o la preparazione di un'immagine non riesce, riprova o scegli un'altra immagine.
-- Se un codice scansionato viene rifiutato perché non è un profilo White Noise, chiedi alla persona di mostrare il codice dalla sua schermata **Condividi e connetti**.
+- Se un codice scansionato viene rifiutato perché non è quello di un profilo White Noise, chiedi al tuo amico di mostrarti il codice visualizzato nella sua schermata **Condividi e connetti**.
 
 ## Correlati
 

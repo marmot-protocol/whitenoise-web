@@ -1,18 +1,18 @@
 # 傳送訊息
 
-雙方都需要已設定並連線 White Noise，或其他相容的 Marmot 用戶端。Nostr 公鑰（以 `npub` 開頭的位址）用來識別一個人。對方的應用程式也需要發布邀請金鑰，你才能開始聊天。如果失敗，請參閱[邀請問題](/docs/troubleshooting/invitations)。
+你和朋友都需要設定好 White Noise 或其他相容的 Marmot 用戶端，並確認已連線。Nostr 公鑰（以 `npub` 開頭的位址）用來識別對方。對方的應用程式也需要發布邀請金鑰，你才能開始聊天。如果失敗，請參閱[邀請問題](/docs/troubleshooting/invitations)。
 
-你可以在**新訊息**中使用對方的 Nostr 位址或 npub 開始一對一聊天。掃描對方的個人檔案 QR 碼也可以。
+你可以在**新訊息**中使用朋友的 Nostr 位址或 npub 開始一對一聊天。掃描對方的個人檔案 QR 碼也可以。
 
 ## 開始聊天
 
 <figure><a href="/docs/ios/chats.svg"><img src="/docs/ios/chats.svg" alt="「聊天」畫面，顯示個人檔案按鈕、篩選、搜尋、「新訊息」按鈕和虛構的 Acorn Council 群組。" loading="lazy" width="1206" height="420" /></a><figcaption class="type-small">在「聊天」中，使用右上角的「新訊息」按鈕。選取圖片可放大檢視。</figcaption></figure>
 
 1. 在**聊天**中，點一下**新訊息**以開啟**新聊天**畫面。
-2. 輸入對方的 Nostr 位址或 npub，或點一下**掃描 QR 碼**來掃描對方的個人檔案 QR 碼。
-3. 從搜尋結果中選擇對方，其中出現**已驗證**徽章，表示對方的位址已通過驗證。
+2. 輸入朋友的 Nostr 位址或 npub，或點一下**掃描 QR 碼**來掃描對方的個人檔案 QR 碼。
+3. 從搜尋結果中選擇對方；如果看到**已驗證**徽章，表示對方的位址已通過驗證。
 
-如果你已經與該人有聊天，White Noise 會請你選擇現有的對話，或點一下**開始新的對話**。如果查詢找不到任何個人檔案，請向對方確認位址。如果查詢或建立聊天失敗，請檢查你的連線並點一下**重試**。
+如果你與朋友已有對話，White Noise 會請你選擇現有的對話，或點一下**開始新的對話**。如果查詢找不到任何個人檔案，請向對方確認位址。如果查詢或建立聊天失敗，請檢查你的連線並點一下**重試**。
 
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="「新聊天」畫面，有「新增群組」、「掃描 QR 碼」和名稱或 npub 搜尋欄位。" loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">在底部以名稱或 npub 搜尋，或選擇「掃描 QR 碼」。此範例中沒有現有聯絡人。選取圖片可放大檢視。</figcaption></figure>
 

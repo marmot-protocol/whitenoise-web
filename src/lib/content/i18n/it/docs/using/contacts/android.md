@@ -5,8 +5,8 @@ I contatti ti aiutano a trovare le persone e ad avviare conversazioni con loro. 
 ## Trova qualcuno
 
 1. Apri **Nuovo messaggio** e, in **Nome o npub**, inserisci un nome o un identificatore come un npub o un indirizzo Nostr. Tocca **Incolla** per inserire una chiave o un link che hai copiato.
-2. Per usare invece un codice, tocca **Connetti con QR** e scansiona il codice QR del profilo della persona.
-3. Scegli la persona dai risultati.
+2. Per usare invece un codice, tocca **Connetti con QR** e scansiona il codice QR del profilo del tuo amico.
+3. Scegli il tuo amico dai risultati.
 
 I risultati compaiono in quattro gruppi: **Persone nelle chat**, **Seguiti**, **Risultati della rete** e **Su questo dispositivo**. Un'etichetta **Segui già** indica le persone che segui già. Un indirizzo con l'etichetta **Indirizzo non verificato** è ancora in attesa che White Noise lo confermi; se il controllo non riesce, tocca **Riprova** per eseguirlo di nuovo.
 
@@ -16,7 +16,7 @@ Per coinvolgere qualcuno di nuovo, tocca **Invita un amico** e condividi l'invit
 
 La schermata **Profilo utente** mostra il nome della persona, le immagini, l'eventuale **Indirizzo Nostr verificato** e l'indirizzo Lightning. Tocca **Messaggio** per chattare. Tocca la sua chiave pubblica per copiarla per intero; compare **Copiato**. In **Azioni profilo**:
 
-- Con **Aggiungi contatto** inizi a seguire la persona e con **Rimuovi contatto** smetti di seguirla.
+- Con **Aggiungi contatto** inizi a seguire il tuo amico e con **Rimuovi contatto** smetti di seguirlo.
 - **Crea gruppo** crea un gruppo con lei. **Aggiungi a un gruppo** elenca i gruppi che amministri a cui può ancora unirsi; seleziona i gruppi e tocca **Aggiungi ai gruppi**.
 - **Gruppi in comune** elenca i gruppi che condividete.
 - **Rendi amministratore nei gruppi** la promuove nei gruppi che amministri in cui è già membro.

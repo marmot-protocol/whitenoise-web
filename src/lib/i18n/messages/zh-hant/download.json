@@ -39,7 +39,7 @@
     "setUp": "在 {platform} 上設定",
     "firstMessage": {
         "heading": "開始或加入聊天",
-        "start": "要開始聊天，請使用對方的個人檔案連結或 QR 碼。如果對方還沒有 White Noise，請把{link}傳給對方。",
+        "start": "要開始聊天，請使用朋友的個人檔案連結或 QR 碼。如果對方還沒有 White Noise，請把{link}傳給對方。",
         "downloadLink": "下載連結",
         "join": "如果朋友傳給你下載連結，請建立個人檔案，並將你的公開個人檔案連結傳給對方。在{settings}中點選你的個人檔案，再依序點選{shareProfile}及{shareProfileUrl}。對方的邀請出現在{chats}後，開啟邀請並點選{accept}。",
         "app": {

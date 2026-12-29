@@ -1,22 +1,22 @@
 # Enviar uma mensagem
 
-As duas pessoas precisam ter o White Noise, ou outro cliente Marmot compatível, configurado e conectado. Uma chave pública Nostr (um endereço que começa com `npub`) identifica a pessoa. O app dela também precisa publicar chaves de convite para que você possa iniciar uma conversa. Se isso falhar, veja [Problemas com convites](/docs/troubleshooting/invitations).
+Você e seu amigo precisam ter o White Noise, ou outro cliente Marmot compatível, configurado e conectado. Uma chave pública Nostr (um endereço que começa com `npub`) identifica seu amigo. O app dele também precisa publicar chaves de convite para que você possa iniciar uma conversa. Se isso falhar, veja [Problemas com convites](/docs/troubleshooting/invitations).
 
-Encontre a pessoa pela chave pública Nostr ou pelo código QR do perfil e, em seguida, inicie uma conversa direta.
+Encontre seu amigo pela chave pública Nostr ou pelo código QR do perfil e, em seguida, inicie uma conversa direta.
 
-<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="Botão de lápis Nova mensagem destacado na tela Conversas." loading="lazy" width="270" height="250" /></a><figcaption class="type-small">Em Conversas, toque no botão de lápis no canto inferior direito para começar uma mensagem. Selecione a imagem para ampliar.</figcaption></figure>
+<figure><a href="/docs/android/chats.svg"><img src="/docs/android/chats.svg" alt="A tela Conversas lista conversas com familiares, amigos e um agente de IA. Uma seta desenhada aponta para o botão de cantos arredondados com ícone de lápis no canto inferior direito." loading="lazy" width="1080" height="2340" /></a><figcaption class="type-small">Na tela Conversas, toque no botão com ícone de lápis no canto inferior direito para começar uma mensagem. Selecione a imagem para ampliar.</figcaption></figure>
 
-## Encontrar a pessoa
+## Encontrar seu amigo
 
 1. Em **Conversas**, toque no controle de lápis chamado **Nova mensagem** para abrir a busca de destinatário.
 2. Em **Nome ou npub**, digite um nome ou endereço Nostr, ou toque em **Colar** para inserir um npub ou link de perfil copiado. Para escanear um código de perfil, toque em **Conectar com QR**.
-3. Escolha a pessoa nos resultados. Os resultados são agrupados em **Pessoas nas conversas**, **Seguindo**, **Resultados da rede** e **Neste dispositivo**, e as pessoas que você segue são marcadas com **Você segue**.
+3. Escolha seu amigo nos resultados. Os resultados são agrupados em **Pessoas nas conversas**, **Seguindo**, **Resultados da rede** e **Neste dispositivo**, e as pessoas que você segue são marcadas com **Você segue**.
 
 A mesma tela também tem as linhas **Convidar um amigo** e **Fale com seu agente**, além de uma linha **Novo grupo** para conversas em grupo.
 
 <figure><a href="/docs/android/new-message.svg"><img src="/docs/android/new-message.svg" alt="Tela Nova mensagem com Nome ou npub destacado acima de Novo grupo, Conectar com QR, Convidar um amigo e Fale com seu agente." loading="lazy" width="1080" height="980" /></a><figcaption class="type-small">Pesquise em Nome ou npub, ou inicie um grupo, conecte com QR, convide um amigo ou fale com seu agente. Selecione a imagem para ampliar.</figcaption></figure>
 
-Se o White Noise marcar um endereço como não verificado, toque em **Tentar novamente** ou confirme o endereço com a pessoa antes de enviar uma mensagem. Se a busca na rede falhar ou parecer incompleta, verifique sua conexão e toque em **Tentar novamente**; colar o npub diretamente também funciona.
+Se o White Noise marcar um endereço como não verificado, toque em **Tentar novamente** ou confirme o endereço com seu amigo antes de enviar uma mensagem. Se a busca na rede falhar ou parecer incompleta, verifique sua conexão e toque em **Tentar novamente**; colar o npub diretamente também funciona.
 
 ## Enviar sua primeira mensagem
 

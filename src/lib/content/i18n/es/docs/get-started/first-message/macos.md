@@ -1,6 +1,6 @@
 # Enviar un mensaje
 
-Ambas personas necesitan tener White Noise u otro cliente compatible con Marmot configurado y conectado. La clave pública de Nostr (una dirección que empieza por `npub`) identifica a la persona. Su app también tiene que publicar las claves de invitación para que puedas iniciar un chat. Si esto falla, consulta [Problemas con las invitaciones](/docs/troubleshooting/invitations).
+Tanto tú como tu amigo necesitan tener White Noise u otro cliente compatible con Marmot configurado y conectado. La clave pública de Nostr (una dirección que empieza por `npub`) lo identifica. Su app también tiene que publicar las claves de invitación para que puedas iniciar un chat. Si esto falla, consulta [Problemas con las invitaciones](/docs/troubleshooting/invitations).
 
 Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#macos).
 
@@ -8,11 +8,11 @@ Esta guía se basa en el [código fuente de macOS revisado](/docs/compatibility#
 
 1. Elige **Archivo > Nuevo chat…** o pulsa Comando + N. También puedes hacer clic en el botón **Nuevo chat** encima de la lista de chats.
 2. En **Nombre o npub**, escribe un nombre o pega una dirección de Nostr (como name@example.com), un npub o un enlace al perfil.
-3. Elige a la persona. Las personas que sigues aparecen en **Contactos**. Las demás que encuentre White Noise aparecen en **Personas**.
+3. Elige a tu amigo. Las personas que sigues aparecen en **Contactos**. Las demás que encuentre White Noise aparecen en **Personas**.
 
-Mientras White Noise busca a la persona, el panel muestra **Buscando en tu red...**. Si aparece **Sin coincidencias**, confirma la dirección con la persona. Si aparece **No se pudo completar la búsqueda.**, comprueba tu conexión y haz clic en **Reintentar**.
+Mientras White Noise busca a tu amigo, el panel muestra **Buscando en tu red...**. Si aparece **Sin coincidencias**, confirma la dirección con él. Si aparece **No se pudo completar la búsqueda.**, comprueba tu conexión y haz clic en **Reintentar**.
 
-Si ya tienes un chat con esa persona, White Noise muestra **Conversaciones con** seguido de su nombre. Elige una conversación para continuar o haz clic en **Iniciar nueva conversación**.
+Si ya tienes un chat con él, White Noise muestra **Conversaciones con** seguido de su nombre. Elige una conversación para continuar o haz clic en **Iniciar nueva conversación**.
 
 <figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Panel de búsqueda Nuevo chat en White Noise para macOS con el resultado de búsqueda de un contacto de un perfil sintético." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Pega un npub o escribe un nombre en Nuevo chat para encontrar a alguien. Selecciona la imagen para ampliarla.</figcaption></figure>
 
@@ -31,7 +31,7 @@ Si la conversación muestra **Has bloqueado a este usuario**, no puedes enviar m
 
 ## Invita a alguien nuevo
 
-Si la persona que eliges aún no usa White Noise, aparece un aviso con la opción **Invitar**. Haz clic en ella y elige cómo compartir la invitación para descargar la app.
+Si eliges a alguien que aún no usa White Noise, un aviso te lo indica y te ofrece la opción **Invitar**. Haz clic en ella y elige cómo compartir la invitación para descargar la app.
 
 ## Acepta o rechaza una invitación
 

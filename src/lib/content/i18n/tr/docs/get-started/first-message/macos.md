@@ -1,6 +1,6 @@
 # Mesaj gönderin
 
-Her iki kişinin de White Noise’u ya da uyumlu başka bir Marmot istemcisini kurmuş ve ağa bağlamış olması gerekir. Nostr açık anahtarı (`npub` ile başlayan adres) kişiyi tanımlar. Sohbet başlatabilmeniz için karşı tarafın uygulamasının davet anahtarlarını da yayımlaması gerekir. Bir sorun çıkarsa [Davet sorunları](/docs/troubleshooting/invitations) kılavuzuna bakın.
+Hem sizin hem de arkadaşınızın White Noise’u ya da uyumlu başka bir Marmot istemcisini kurmuş ve ağa bağlamış olması gerekir. Arkadaşınızın Nostr’daki adresi, `npub` ile başlayan açık anahtarıdır. Sohbet başlatabilmeniz için arkadaşınızın uygulaması da davet anahtarları yayımlamalı. Anahtarlar yayımlanamazsa [Davet sorunları](/docs/troubleshooting/invitations) sayfasına bakın.
 
 Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
@@ -8,11 +8,11 @@ Bu kılavuz [incelenen macOS kaynak koduna](/docs/compatibility#macos) dayanır.
 
 1. **Dosya > Yeni Sohbet…** komutunu seçin veya Komut-N tuşlarına basın. Sohbet listesinin üstündeki **Yeni sohbet** düğmesini de tıklayabilirsiniz.
 2. **Ad veya npub** alanına bir ad yazın ya da bir Nostr adresi (örneğin name@example.com), npub veya profil bağlantısı yapıştırın.
-3. Kişiyi seçin. Takip ettiğiniz kişiler **Kişiler** başlığı altında görünür. White Noise’un bulduğu diğer kişiler, yine **Kişiler** başlığını taşıyan ayrı listede görünür.
+3. Arkadaşınızı seçin. Takip ettiğiniz kişiler **Kişiler** başlığı altında görünür. White Noise’un bulduğu diğer kişiler, yine **Kişiler** başlığını taşıyan ayrı listede görünür.
 
-White Noise kişiyi ararken panelde **Ağınızda aranıyor...** yazar. **Eşleşme yok** yazarsa adresi kişiyle doğrulayın. **Arama tamamlanamadı.** uyarısını görürseniz bağlantınızı kontrol edin ve **Yeniden dene** düğmesini tıklayın.
+White Noise arkadaşınızı ararken panelde **Ağınızda aranıyor...** yazar. **Eşleşme yok** yazarsa adresi onunla doğrulayın. **Arama tamamlanamadı.** uyarısını görürseniz bağlantınızı kontrol edin ve **Yeniden dene** düğmesini tıklayın.
 
-Bu kişiyle zaten bir sohbetiniz varsa White Noise, **… ile yapılan görüşmeler** başlığında kişinin adını gösterir. Bir görüşmeyi sürdürmek için listeden seçin veya **Yeni görüşme başlat** düğmesini tıklayın.
+Arkadaşınızla zaten bir sohbetiniz varsa White Noise, **… ile yapılan görüşmeler** başlığında adını gösterir. Bir görüşmeyi sürdürmek için listeden seçin veya **Yeni görüşme başlat** düğmesini tıklayın.
 
 <figure><a href="/docs/macos/new-chat.svg"><img src="/docs/macos/new-chat.svg" alt="Yapay bir profil için kişi arama sonucunu gösteren macOS için White Noise Yeni Sohbet arama paneli." loading="lazy" width="1040" height="700" /></a><figcaption class="type-small">Birini bulmak için Yeni Sohbet’e bir npub yapıştırın veya bir ad yazın. Büyütmek için görsele tıklayın.</figcaption></figure>
 
@@ -31,7 +31,7 @@ Görüşmede **Bu kullanıcıyı engellediniz** yazıyorsa engeli kaldırana kad
 
 ## Yeni birini davet edin
 
-Seçtiğiniz kişi henüz White Noise kullanmıyorsa bir uyarıyla birlikte **Davet etmek** seçeneği görünür. Bu seçeneği tıklayın ve kişiyi uygulamayı indirmeye nasıl davet edeceğinizi seçin.
+Seçtiğiniz biri henüz White Noise kullanmıyorsa bunu belirten bir uyarı ve **Davet etmek** seçeneği görünür. Bu seçeneği tıklayın ve uygulamayı indirme davetini nasıl paylaşacağınızı seçin.
 
 ## Daveti kabul edin veya reddedin
 

@@ -7,8 +7,8 @@ En iOS encuentras personas e inicias conversaciones desde la lista de chats. Bus
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Pantalla Nuevo chat con Nuevo grupo, Escanear código QR y un campo de búsqueda de nombre o npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Busca por nombre o npub en la parte inferior, o elige Escanear código QR. Este ejemplo no tiene contactos existentes. Selecciona la imagen para ampliarla.</figcaption></figure>
 
 1. En la lista de chats, toca **Nuevo mensaje** para abrir la pantalla **Nuevo chat**.
-2. Busca a la persona, o toca **Escanear código QR** y escanea el código de su perfil, y luego selecciónala.
-3. Si ya tienes una conversación con esta persona, White Noise te pregunta cuál continuar. Tócala, o toca **Iniciar nueva conversación**.
+2. Busca a tu amigo o toca **Escanear código QR** y escanea el código de su perfil. Después, selecciónalo.
+3. Si ya tienes una conversación con él, White Noise te pregunta cuál continuar. Tócala, o toca **Iniciar nueva conversación**.
 
 Resultado esperado: se abre la conversación. Cuando buscas por dirección de Nostr, una insignia **Verificado** marca una dirección que White Noise ha confirmado.
 
@@ -26,7 +26,7 @@ Un grupo que empieza solo contigo necesita un nombre. Los grupos sin nombre mues
 
 ## Comparte el perfil de alguien en un chat
 
-**Al elegir a una persona, su perfil se envía de inmediato.** El mensaje contiene su nombre público y su npub, nunca un apodo privado que le hayas puesto.
+**Al elegir a alguien, su perfil se envía de inmediato.** El mensaje contiene su nombre público y su npub, nunca un apodo privado que le hayas puesto.
 
 1. En un chat, toca **+** en el campo de mensaje y luego toca **User** (usuario).
 2. En **Personas**, elige a alguien o busca por nombre, npub o dirección NIP-05.
@@ -39,7 +39,7 @@ Toca la tarjeta de perfil en la parte superior de **Configuración** para abrir 
 
 ## Soluciona problemas comunes
 
-- Si una búsqueda de dirección no da resultados, revisa la ortografía o pide a la persona que comparta la URL o el código QR de su perfil.
+- Si una búsqueda de dirección no da resultados, revisa la ortografía o pide a tu amigo que comparta la URL o el código QR de su perfil.
 - Si White Noise informa de que no pudo comprobar una dirección, revisa tu conexión y toca **Reintentar**.
 - Si un chat no se inicia, toca **Reintentar**.
 - Cuando un chat aparece como no disponible, puede que aún se esté sincronizando. Espera un momento y toca **Reintentar**.

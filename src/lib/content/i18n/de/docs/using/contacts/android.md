@@ -5,8 +5,8 @@ Kontakte helfen dir, Personen zu finden und Unterhaltungen mit ihnen zu beginnen
 ## Jemanden finden
 
 1. Öffne **Neue Nachricht** und gib in **Name oder npub** einen Namen oder eine Kennung wie eine npub oder eine Nostr-Adresse ein. Tippe auf **Einfügen**, um einen kopierten Schlüssel oder Link einzufügen.
-2. Um stattdessen einen Code zu verwenden, tippe auf **Mit QR verbinden** und scanne den Profil-QR-Code der Person.
-3. Wähle die Person aus den Ergebnissen aus.
+2. Um stattdessen einen Code zu verwenden, tippe auf **Mit QR verbinden** und scanne den Profil-QR-Code der anderen Person.
+3. Wähle das gesuchte Profil aus den Ergebnissen aus.
 
 Die Ergebnisse erscheinen in vier Gruppen: **Personen in Chats**, **Gefolgt**, **Netzwerkergebnisse** und **Auf diesem Gerät**. Die Markierung **Du folgst** kennzeichnet Personen, denen du bereits folgst. Eine Adresse mit der Markierung **Adresse nicht verifiziert** wartet noch auf die Bestätigung durch White Noise; wenn diese Prüfung fehlschlägt, tippe auf **Erneut versuchen**, um sie noch einmal auszuführen.
 
@@ -16,7 +16,7 @@ Um neue Personen dazuzuholen, tippe auf **Freund einladen** und teile die Einlad
 
 Der Bildschirm **Nutzerprofil** zeigt Namen und Bilder der Person, eine eventuelle **Verifizierte Nostr-Adresse** und die Lightning-Adresse. Tippe auf **Nachricht**, um zu chatten. Tippe auf den öffentlichen Schlüssel, um den vollständigen Schlüssel zu kopieren; es erscheint **Kopiert**. Unter **Profilaktionen** findest du:
 
-- **Kontakt hinzufügen** folgt der Person, und **Kontakt entfernen** beendet das Folgen.
+- Mit **Kontakt hinzufügen** folgst du dieser Person, und mit **Kontakt entfernen** folgst du ihr nicht mehr.
 - **Gruppe erstellen** legt eine Gruppe mit ihr an. **Zu einer Gruppe hinzufügen** listet die Gruppen auf, die du verwaltest und denen sie noch beitreten kann; wähle Gruppen aus und tippe auf **Zu Gruppen hinzufügen**.
 - **Gemeinsame Gruppen** listet die Gruppen auf, in denen ihr beide seid.
 - **In Gruppen zum Admin machen** macht sie in Gruppen, die du verwaltest und in denen sie bereits Mitglied ist, zum Admin.

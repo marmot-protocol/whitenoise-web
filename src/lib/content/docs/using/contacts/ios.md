@@ -7,8 +7,8 @@ On iOS you find people and start conversations from the chat list. Search or sca
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="New Chat screen with New Group, Scan QR Code and a name or npub search field." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Search by name or npub at the bottom, or choose Scan QR Code. This example has no existing contacts. Select the image to enlarge.</figcaption></figure>
 
 1. In the chat list, tap **New Message** to open the **New Chat** screen.
-2. Search for the person, or tap **Scan QR Code** and scan their profile code, then select them.
-3. If you already have a conversation with this person, White Noise asks which one to continue. Tap it, or tap **Start new conversation**.
+2. Search for your friend, or tap **Scan QR Code** and scan their profile code, then select them.
+3. If you already have a conversation with them, White Noise asks which one to continue. Tap it, or tap **Start new conversation**.
 
 Expected result: the conversation opens. When you search by Nostr address, a **Verified** badge marks an address White Noise has confirmed.
 
@@ -26,7 +26,7 @@ A group that starts with just you needs a name. Unnamed groups display their mem
 
 ## Share someone's profile in a chat
 
-**Choosing a person sends their profile right away.** The message holds their public name and npub, never a private nickname you gave them.
+**Choosing someone sends their profile right away.** The message holds their public name and npub, never a private nickname you gave them.
 
 1. In a chat, tap **+** in the composer, then tap **User**.
 2. Under **People**, pick someone, or search by name, npub or NIP-05 address.
@@ -39,7 +39,7 @@ Tap the profile card at the top of **Settings** to open **Share & Connect**, whe
 
 ## Fix common problems
 
-- If an address search comes up empty, check the spelling or ask the person to share their profile URL or QR code.
+- If an address search comes up empty, check the spelling or ask your friend to share their profile URL or QR code.
 - If White Noise reports that it couldn't check an address, check your connection and tap **Retry**.
 - If a chat fails to start, tap **Retry**.
 - When a chat shows as unavailable, it may still be syncing. Wait a moment, then tap **Retry**.

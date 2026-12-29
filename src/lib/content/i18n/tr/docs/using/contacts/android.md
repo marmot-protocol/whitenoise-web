@@ -5,8 +5,8 @@ Kişiler, insanları bulmanıza ve onlarla görüşme başlatmanıza yardımcı 
 ## Birini bulun
 
 1. **Yeni mesaj**'ı açın ve **Ad veya npub** alanına bir ad ya da npub veya Nostr adresi gibi bir tanımlayıcı girin. Kopyaladığınız bir anahtarı veya bağlantıyı eklemek için **Yapıştır**'a dokunun.
-2. Bunun yerine bir kod kullanmak için **QR koduyla bağlan**'a dokunun ve kişinin profil QR kodunu tarayın.
-3. Sonuçlardan kişiyi seçin.
+2. Bunun yerine bir kod kullanmak için **QR koduyla bağlan**'a dokunun ve arkadaşınızın profil QR kodunu tarayın.
+3. Sonuçlardan arkadaşınızı seçin.
 
 Sonuçlar dört grupta görünür: **Sohbetlerdeki kişiler**, **Takip ediliyor**, **Ağ sonuçları** ve **Bu cihazda**. Zaten takip ettiğiniz kişileri **Takip ediyorsunuz** etiketi işaretler. **Adres doğrulanmadı** etiketli bir adres, White Noise'un onu doğrulamasını hâlâ bekliyor demektir; bu denetim başarısız olursa yeniden çalıştırmak için **Tekrar dene**'ye dokunun.
 
@@ -16,7 +16,7 @@ White Noise’a yeni birini davet etmek için **Bir arkadaşını davet et**'e d
 
 **Kullanıcı profili** ekranı kişinin adını, resimlerini, varsa **Doğrulanmış Nostr adresi**'ni ve Lightning adresini gösterir. Sohbet etmek için **Mesaj**'a dokunun. Anahtarın tamamını kopyalamak için açık anahtarına dokunun; **Kopyalandı** görünür. **Profil işlemleri** altında:
 
-- **Kişi ekle** kişiyi takip eder, **Kişiyi kaldır** takibi bırakır.
+- **Kişi ekle** ile arkadaşınızı takip etmeye başlarsınız, **Kişiyi kaldır** ile takibi bırakırsınız.
 - **Grubu başlat** onunla bir grup oluşturur. **Bir gruba ekle**, yönettiğiniz ve kişinin hâlâ katılabileceği grupları listeler; grupları seçin ve **Gruplara ekle**'ye dokunun.
 - **Ortak gruplar** ortak olduğunuz grupları listeler.
 - **Gruplarda yönetici yap**, yönettiğiniz ve kişinin zaten üye olduğu gruplarda onu yönetici yapar.

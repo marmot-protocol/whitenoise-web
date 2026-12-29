@@ -5,8 +5,8 @@ Start chats and send text, custom emoji, stickers, voice messages, profiles and 
 ## Start a chat
 
 1. In the chat list, tap **New Message** to open the new chat screen.
-2. Search for a person or tap **Scan QR Code**, and note that an address that has been confirmed shows **Verified**.
-3. Choose the person, and if you already have chats with them, either pick one to continue or tap **Start new conversation**.
+2. Search for a friend or tap **Scan QR Code**, and note that an address that has been confirmed shows **Verified**.
+3. Choose your friend, and if you already have chats with them, either pick one to continue or tap **Start new conversation**.
 
 A new chat shows **Send the first message to get started.** In a group that shows **Only you are here**, tap **Add members**. If someone isn't on White Noise yet, tap **Invite to White Noise**, then **Share Invite**.
 
@@ -70,7 +70,7 @@ Received stickers may show **Tap to load sticker** or **Tap to retry**. Automati
 
 ## Share a profile
 
-**Selecting a person sends their profile card immediately.** Tap **+**, then **User**. Pick someone under **People**, or search with **Name, npub, or NIP-05**. The card carries their public profile name and `npub`; nicknames you set privately aren't included. Tap a profile card in a chat to open that profile.
+**Selecting someone sends their profile card immediately.** Tap **+**, then **User**. Pick a friend under **People**, or search with **Name, npub, or NIP-05**. The card carries their public profile name and `npub`; nicknames you set privately aren't included. Tap a profile card in a chat to open that profile.
 
 A contact card (vCard) someone sends shows the contact's name and details in the message. Tap it to see the phone numbers and email addresses inside. To share a contact from your phone, tap **+**, then **Contact**, and pick the contact. Its card is added to your draft until you send.
 

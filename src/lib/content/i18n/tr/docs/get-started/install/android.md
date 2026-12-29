@@ -4,18 +4,18 @@ Android için White Noise, Android 11 ve üzerinde çalışır. Kurduktan sonra 
 
 ## Uygulamayı edinin
 
-1. Android'de White Noise'u [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android) üzerinden kurmanızı öneririz.
-2. White Noise sayfasında **İndir**'i seçin ve Zapstore'un kurulum yönergelerini izleyin. Zapstore'da telefonunuz için bir sürüm yoksa başka bir indirme seçeneği kullanın.
-3. Google Play'i kullanmak veya GitHub'dan indirmek isterseniz bu seçenekler için [İndir](/download) sayfasına bakın.
+1. White Noise'u önerdiğimiz [Zapstore](https://zapstore.dev/apps/dev.ipf.whitenoise.android) üzerinden ya da [Google Play](https://play.google.com/store/apps/details?id=dev.ipf.whitenoise.android)'den veya [GitHub](https://github.com/marmot-protocol/whitenoise-android/releases/latest)'dan edinin.
+2. Zapstore ve Google Play: White Noise sayfasından kurun. Mağazada telefonunuz için bir sürüm yoksa başka bir seçenek kullanın.
+3. GitHub: `.apk` ile biten dosyayı indirin ve açın. Android, tarayıcınızdan kurulum yapmaya izin vermenizi isteyebilir.
 4. White Noise’u açın.
 
-**Beklenen sonuç:** yeni kurulumda önerilen bir adla birlikte karşılama mesajı görünür. [Yeni kurulumdan sonra başlayın](#start-on-a-new-install) bölümüne bakın. Diğer durumlarda karşılama ekranında **Kayıt ol** ve **Giriş yap** görünür. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Tekrar dene**'ye dokunun.
+**Beklenen sonuç:** Uygulama ilk kez açıldığında sizi samimi bir başlangıç ekranı karşılar. Sizin için “Scarlet Penguin” gibi rastgele seçilmiş bir ad hazırdır. [White Noise ilk kez açıldığında](#first-time-opening-white-noise) bölümüne bakın. Oturumunuz hâlâ açıksa sohbetleriniz hemen açılır. Uygulamayı daha önce kullandıysanız veya telefonunuzda uygulamaya ait veriler zaten varsa ama oturumunuz kapalıysa **Kayıt ol** ve **Giriş yap** seçeneklerinin yer aldığı bir karşılama ekranı görürsünüz. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Tekrar dene**'ye dokunun.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Giriş Yap ve Kayıt Ol seçeneklerini içeren karşılama ekranı." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Yeni bir profil için Kayıt Ol'u, var olan bir kimlik için Giriş Yap'ı seçin. Büyütmek için görsele dokunun.</figcaption></figure>
 
-## Yeni kurulumdan sonra başlayın
+## White Noise ilk kez açıldığında
 
-Yeni bir kurulumda White Noise sizi önerilen bir adla karşılar ve **Sohbete hazırsın. Evet, bu kadar hızlı.** mesajını gösterir. Henüz hiçbir şey oluşturulmaz veya yayımlanmaz.
+White Noise uygulamasını ilk kez açtığınızda sizin için “Scarlet Penguin” gibi rastgele bir ad zaten hazırdır. Ekranda **Sohbete hazırsın. Evet, bu kadar hızlı.** yazar. Henüz hiçbir şey oluşturulmaz veya yayımlanmaz.
 
 **White Noise hesabınızı oluşturur oluşturmaz bu ad herkese açık profilinizin bir parçası olur.** Önce adı değiştirmek için karşılama mesajına dokunup **Adı değiştir** ekranını açın, **Ad** alanını düzenleyin veya başka bir öneri alın, ardından **Kaydet** düğmesine dokunun. Hesap oluşturulana kadar ad yalnızca bu cihazda saklanır.
 
@@ -42,7 +42,7 @@ Mevcut hesabınızı kullanmak için **Mevcut hesabı kullan** düğmesine dokun
 3. İsterseniz **Hakkında** metni ekleyin veya **Fotoğraf ekle**'ye dokunup **Fotoğraflardan seç** ya da **Dosyalardan seç**'i seçin. **Web’de resim bul**, aramanızı ve IP adresinizi DuckDuckGo'ya ve görsel barındıran sitelere gönderir; bundan kaçınmak için cihazınızdan bir görsel seçin. Ayarlamak için **Fotoğrafı değiştir** veya **Fotoğrafı kaldır**'ı kullanın.
 4. **Kayıt ol**'a dokunun, ardından White Noise **Kimlik oluşturuluyor**, **Yükleniyor…** ve **Profil yayınlanıyor…** gösterirken bekleyin.
 
-<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Fotoğraf Ekle ve boş bir Ad alanı bulunan Kayıt Ol formu." loading="lazy" width="360" height="365" /></a><figcaption class="type-small">İsterseniz bir profil fotoğrafı ekleyin, ardından insanların göreceği adı girin. Büyütmek için görsele dokunun.</figcaption></figure>
+<figure><a href="/docs/android/sign-up.svg"><img src="/docs/android/sign-up.svg" alt="Kayıt Ol formunda Fotoğraf Ekle, “Scarlet Penguin” yazılı bir Ad alanı ve İsim öner düğmesi görünüyor." loading="lazy" width="1080" height="1400" /></a><figcaption class="type-small">White Noise rastgele bir ad önerir. Bunu kullanabilir veya istediğiniz herhangi bir adı yazabilirsiniz. Hangisini seçerseniz insanların göreceği ad o olur. Büyütmek için görseli seçin.</figcaption></figure>
 
 Kimlik oluşturma durursa bağlantınızı kontrol edin ve **Kayıt ol**'a yeniden dokunun. Kimliğiniz oluşturulduysa ancak fotoğraf yükleme veya profil yayımlama yarıda kaldıysa aynı kimliği koruyan **Tekrar dene**'ye dokunun. Kimliği koruyan **Bu değişiklikler olmadan devam et**'i de seçebilirsiniz; profilinizi daha sonra [Profiller](/docs/using/profiles/android) bölümünden düzenleyin.
 

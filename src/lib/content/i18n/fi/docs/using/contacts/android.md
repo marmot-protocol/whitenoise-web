@@ -5,8 +5,8 @@ Yhteystietojen avulla löydät ihmisiä ja voit aloittaa keskusteluja heidän ka
 ## Etsi joku
 
 1. Avaa **Uusi viesti** ja kirjoita kenttään **Nimi tai npub** nimi tai tunniste, kuten npub tai Nostr-osoite. Napauta **Liitä**, jos haluat liittää kopioimasi avaimen tai linkin.
-2. Jos haluat käyttää koodia, napauta **Yhdistä QR-koodilla** ja skannaa henkilön profiilin QR-koodi.
-3. Valitse henkilö tuloksista.
+2. Jos haluat käyttää koodia, napauta **Yhdistä QR-koodilla** ja skannaa ystäväsi profiilin QR-koodi.
+3. Valitse ystäväsi tuloksista.
 
 Tulokset näkyvät neljässä ryhmässä: **Henkilöt keskusteluissa**, **Seuratut**, **Verkon tulokset** ja **Tällä laitteella**. Tunniste **Seuraat** merkitsee henkilöt, joita jo seuraat. Osoite, jossa on tunniste **Osoitetta ei vahvistettu**, odottaa yhä White Noisen vahvistusta, ja jos tarkistus epäonnistuu, napauta **Yritä uudelleen**, niin tarkistus tehdään uudelleen.
 
@@ -16,7 +16,7 @@ Voit tuoda mukaan uuden henkilön napauttamalla **Kutsu ystävä** ja jakamalla 
 
 **Käyttäjäprofiili**-näkymässä näkyvät henkilön nimi, kuvat, mahdollinen **Vahvistettu Nostr-osoite** ja Lightning-osoite. Napauta **Viesti**, niin voit keskustella. Voit kopioida koko avaimen napauttamalla hänen julkista avaintaan; näkyviin tulee **Kopioitu**. Kohdassa **Profiilin toiminnot**:
 
-- **Lisää yhteystieto** alkaa seurata henkilöä, ja **Poista yhteystieto** lopettaa seuraamisen.
+- Valitsemalla **Lisää yhteystieto** alat seurata ystävääsi. Valitsemalla **Poista yhteystieto** lopetat hänen seuraamisensa.
 - **Aloita ryhmä** luo ryhmän hänen kanssaan. **Lisää ryhmään** listaa ryhmät, joita ylläpidät ja joihin hän voi vielä liittyä; valitse ryhmät ja napauta **Lisää ryhmiin**.
 - **Yhteiset ryhmät** listaa ryhmät, joissa olette molemmat.
 - **Tee ylläpitäjäksi ryhmissä** antaa hänelle ylläpitäjän oikeudet ryhmissä, joita ylläpidät ja joissa hän on jo jäsen.

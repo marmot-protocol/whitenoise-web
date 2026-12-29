@@ -6,7 +6,7 @@ El texto sigue la versión `v2026.11.27-build.2` (consulta [Compatibilidad](/doc
 
 ## Abre un contacto e inicia un chat
 
-1. Selecciona a una persona en la lista People.
+1. Selecciona a un amigo en la lista People.
 2. Revisa su nombre y su clave pública. La página también muestra el estado del paquete de claves, los relés en común y los grupos en común cuando están disponibles.
 3. Haz clic en **Start chat**.
 
@@ -20,7 +20,7 @@ Un nombre para mostrar no es un identificador único. Compara la clave pública 
 2. Escribe una etiqueta en **Nickname**.
 3. Pulsa Enter para guardarla.
 
-El apodo solo cambia cómo aparece la persona en tu equipo. Su perfil público de Nostr sigue igual. Para quitar el apodo, vacía el campo y pulsa Enter. Los apodos se quedan en este dispositivo, pero se incluyen en las exportaciones de contactos. Guarda esas exportaciones en privado.
+El apodo solo cambia cómo aparece tu amigo en tu equipo. Su perfil público de Nostr sigue igual. Para quitar el apodo, vacía el campo y pulsa Enter. Los apodos se quedan en este dispositivo, pero se incluyen en las exportaciones de contactos. Trata esas exportaciones como información privada.
 
 ## Añade una nota y una foto privadas
 
@@ -57,7 +57,7 @@ Estos botones aparecen cuando tienes contactos. La exportación solo incluye la 
 2. Elige una exportación de contactos `.csv` o `.json`.
 3. Espera a que aparezca **Contacts imported:** con el número de contactos añadidos, omitidos y que no se pudieron importar.
 
-Los contactos existentes y las claves públicas duplicadas se omiten y se mantienen como estaban. El nombre del perfil público se obtiene de Nostr y se conserva aunque el archivo tenga otro nombre.
+Los contactos existentes y las claves públicas duplicadas se omiten y se mantienen como estaban. El nombre publicado en cada perfil se obtiene de Nostr. Los nombres importados no lo sustituyen.
 
 Usa como modelo una exportación de White Noise para escritorio. Los CSV necesitan el encabezado exacto `name,npub,nickname,blocked` y un `true` o `false` en la columna de bloqueo. Los JSON necesitan una lista de registros con exactamente `name`, `npub` y `nickname` (texto) y `blocked` (valor booleano). Cada clave pública debe ser un `npub` válido.
 

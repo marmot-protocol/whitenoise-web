@@ -1,6 +1,6 @@
 # Contatos
 
-No Mac, seus contatos são as pessoas que você segue. Elas aparecem em **Contatos** quando você inicia uma conversa. No painel de informações de cada pessoa, você pode enviar uma mensagem a ela, segui-la, dar um apelido ou bloqueá-la.
+No Mac, seus contatos são as pessoas que você segue. Elas aparecem em **Contatos** quando você inicia uma conversa. No painel de informações de cada uma, você pode enviar uma mensagem a ela, segui-la, dar um apelido ou bloqueá-la.
 
 O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ O texto segue o [código-fonte revisado do White Noise para macOS](/docs/compati
 
 1. Escolha **Arquivo > Nova conversa…** ou pressione Command + N.
 2. Em **Nome ou npub**, digite um nome ou cole um endereço Nostr, um npub ou um link de perfil.
-3. Escolha a pessoa em **Contatos** ou **Pessoas**. O selo **Verificado** indica que o White Noise confirmou o endereço Nostr dela.
+3. Escolha seu amigo em **Contatos** ou **Pessoas**. O selo **Verificado** indica que o White Noise confirmou o endereço Nostr dele.
 
 Se a pessoa ainda não usa o White Noise, clique em **Convidar** para compartilhar um convite para baixar o app.
 
@@ -23,7 +23,7 @@ O painel mostra o nome e a chave pública da pessoa. **Copiar npub** copia a cha
 
 ## Definir um apelido
 
-O apelido substitui o nome de perfil da pessoa nas suas conversas. Só você vê o apelido, neste Mac.
+O apelido substitui o nome de perfil do seu amigo nas suas conversas. Só você vê o apelido, neste Mac.
 
 1. No painel de informações da pessoa, clique na linha **Apelido**.
 2. Digite um apelido e clique em **Salvar**.
@@ -32,7 +32,7 @@ Para voltar a mostrar o nome do perfil, abra a linha novamente e clique em **Rem
 
 ## Grupos em comum
 
-**Grupos em comum** mostra os grupos de que você e a pessoa participam. Para adicioná-la a outro grupo, clique em **Adicionar a um grupo…** e escolha o grupo. Você só pode adicionar pessoas aos grupos que administra.
+**Grupos em comum** mostra os grupos de que você e seu amigo participam. Para adicioná-lo a outro grupo, clique em **Adicionar a um grupo…** e escolha o grupo. Você só pode adicionar pessoas aos grupos que administra.
 
 ## Bloquear uma pessoa
 

@@ -5,8 +5,8 @@ Les contacts vous aident à retrouver des personnes et à engager des conversati
 ## Trouver quelqu’un
 
 1. Ouvrez **Nouveau message** et, dans **Nom ou npub**, saisissez un nom ou un identifiant tel qu’un npub ou une adresse Nostr. Touchez **Coller** pour insérer une clé ou un lien que vous avez copié.
-2. Pour utiliser un code à la place, touchez **Se connecter avec un QR** et scannez le QR code de profil de la personne.
-3. Choisissez la personne dans les résultats.
+2. Pour utiliser un code à la place, touchez **Se connecter avec un QR** et scannez le QR code de profil de votre ami.
+3. Choisissez votre ami dans les résultats.
 
 Les résultats apparaissent en quatre groupes : **Personnes dans les discussions**, **Abonnements**, **Résultats du réseau** et **Sur cet appareil**. Une étiquette **Vous suivez** marque les personnes que vous suivez déjà. Une adresse marquée **Adresse non vérifiée** attend encore que White Noise la confirme ; si cette vérification échoue, touchez **Réessayer** pour la relancer.
 
@@ -16,7 +16,7 @@ Pour faire venir une nouvelle personne, touchez **Inviter un ami** et partagez l
 
 L’écran **Profil utilisateur** affiche le nom de la personne, ses images, toute **Adresse Nostr vérifiée** et son adresse Lightning. Touchez **Message** pour discuter. Touchez sa clé publique pour copier la clé complète ; **Copié** s’affiche. Sous **Actions du profil** :
 
-- Touchez **Ajouter le contact** pour suivre la personne ou **Retirer le contact** pour ne plus la suivre.
+- Touchez **Ajouter le contact** pour suivre votre ami ou **Retirer le contact** pour ne plus le suivre.
 - **Créer un groupe** crée un groupe avec elle. **Ajouter à un groupe** liste les groupes que vous administrez et qu’elle peut encore rejoindre ; sélectionnez des groupes et touchez **Ajouter aux groupes**.
 - **Groupes en commun** liste les groupes que vous partagez.
 - **Nommer administrateur dans des groupes** la promeut dans les groupes que vous administrez où elle est déjà membre.

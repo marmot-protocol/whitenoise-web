@@ -6,7 +6,7 @@ As instruções seguem a versão `v2026.11.27-build.2` (veja [compatibilidade](/
 
 ## Abrir um contato e iniciar uma conversa
 
-1. Selecione uma pessoa na lista People.
+1. Selecione um amigo na lista People.
 2. Revise o nome e a chave pública. A página também mostra o estado do pacote de chaves, os relays em comum e os grupos em comum, quando disponíveis.
 3. Clique em **Start chat** (Iniciar chat).
 
@@ -20,7 +20,7 @@ Um nome de exibição não é um identificador único. Compare a chave pública 
 2. Digite um rótulo em **Nickname** (Apelido).
 3. Pressione Enter para salvar.
 
-O apelido muda o nome que você vê no dispositivo. O perfil público da pessoa no Nostr permanece igual. Limpe o campo e pressione Enter para remover o apelido. Os apelidos ficam neste dispositivo, mas fazem parte das exportações de contatos. Mantenha os arquivos exportados em um local privado.
+O apelido muda o nome que você vê no dispositivo. O perfil público do seu amigo no Nostr permanece igual. Limpe o campo e pressione Enter para remover o apelido. Os apelidos ficam neste dispositivo, mas fazem parte das exportações de contatos. Por isso, trate o arquivo exportado como privado.
 
 ## Adicionar uma nota e uma foto privadas
 
@@ -57,7 +57,7 @@ Esses botões aparecem quando você tem contatos. A exportação contém a lista
 2. Escolha uma exportação de contatos `.csv` ou `.json`.
 3. Aguarde **Contacts imported:** com o número de contatos adicionados, ignorados e com falha.
 
-A importação ignora contatos existentes e chaves públicas duplicadas, que ficam como estavam. Os nomes importados não substituem o nome público do perfil da pessoa, obtido no Nostr.
+A importação ignora contatos existentes e chaves públicas duplicadas, que ficam como estavam. Os nomes importados não substituem o nome público do perfil de alguém, obtido no Nostr.
 
 Use um arquivo exportado pelo White Noise para computador como modelo. Arquivos CSV precisam do cabeçalho exato `name,npub,nickname,blocked`, com `true` ou `false` na coluna de bloqueio. Arquivos JSON precisam de um array de registros com exatamente `name`, `npub`, `nickname` (strings) e `blocked` (um booleano). Cada chave pública precisa ser um `npub` válido.
 

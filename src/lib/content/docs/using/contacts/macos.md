@@ -1,6 +1,6 @@
 # Contacts
 
-On a Mac, your contacts are the people you follow. They appear under **Contacts** when you start a new chat, and each person has an info pane where you can message, follow, rename or block them.
+On a Mac, your contacts are the people you follow. They appear under **Contacts** when you start a new chat, and each one has an info pane where you can message, follow, rename or block them.
 
 Text follows the [reviewed macOS source](/docs/compatibility#macos).
 
@@ -8,7 +8,7 @@ Text follows the [reviewed macOS source](/docs/compatibility#macos).
 
 1. Choose **File > New Chat…** or press Command-N.
 2. In **Name or npub**, type a name, or paste a Nostr address, an npub or a profile link.
-3. Choose the person from **Contacts** or **People**. A **Verified** badge means White Noise confirmed their Nostr address.
+3. Choose your friend from **Contacts** or **People**. A **Verified** badge means White Noise confirmed their Nostr address.
 
 If they aren't on White Noise yet, click **Invite** to share an invitation to download the app.
 
@@ -23,7 +23,7 @@ The pane shows their name and public key. **Copy npub** copies the key, **Messag
 
 ## Set a nickname
 
-A nickname replaces the person's profile name in your chats. Only you see it, on this Mac.
+A nickname replaces your friend's profile name in your chats. Only you see it, on this Mac.
 
 1. In their info pane, click the **Nickname** row.
 2. Type a nickname and click **Save**.
@@ -32,7 +32,7 @@ To go back to their profile name, open the row again and click **Remove**.
 
 ## Groups in common
 
-**Groups in Common** lists the groups you share with this person. To add them to another group, click **Add to Group…** and choose a group. You can add people only to groups where you're an admin.
+**Groups in Common** lists the groups you share with your friend. To add them to another group, click **Add to Group…** and choose a group. You can add people only to groups where you're an admin.
 
 ## Block someone
 

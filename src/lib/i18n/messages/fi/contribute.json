@@ -14,13 +14,14 @@
     "ways": {
         "build": {
             "title": "Kehitä kanssamme.",
-            "description": "Korjaa sovelluksen virhe, paranna Marmot-kirjastoja tai kehitä oma sovellus, joka toimii White Noisen kanssa.",
+            "description": "Korjaa sovelluksen virhe, paranna Marmot-kirjastoja tai kehitä oma sovellus, joka toimii White Noisen kanssa. Lue alla olevat oppaamme tai selaa koko avointa lähdekoodia GitHubissa.",
             "link": "Kehittäjille"
         },
         "community": {
             "title": "Liity yhteisöön.",
-            "description": "Testaa julkaisua, anna palautetta, käännä sovellusta tai auta suunnittelussa ja kirjoittamisessa. Ohjelmointitaitoja ei tarvita.",
-            "link": "Liity Signalissa"
+            "description": "Auta testaamalla, antamalla palautetta, kääntämällä, suunnittelemalla tai kirjoittamalla. Ohjelmointitaitoja ei tarvita. Kirjoita White Noise Supportille, niin lisäämme sinut yhteisöryhmään.",
+            "link": "Keskustele White Noise Supportin kanssa",
+            "key": "White Noise Supportin julkinen avain"
         }
     },
     "donate": {

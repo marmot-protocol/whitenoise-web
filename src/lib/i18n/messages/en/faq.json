@@ -27,7 +27,7 @@
                 },
                 "startChat": {
                     "question": "How do I start or join a chat?",
-                    "answer": "To start a chat, use the other person’s profile link or QR code. If a friend sent you a download link, set up White Noise and send them your public profile link. Open their invitation in Chats and tap Accept.",
+                    "answer": "To start a chat, use your friend’s profile link or QR code. If a friend sent you a download link, set up White Noise and send them your public profile link. Open their invitation in Chats and tap Accept.",
                     "link": "See how to start a chat"
                 },
                 "missingInvitation": {

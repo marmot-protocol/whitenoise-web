@@ -7,8 +7,8 @@ Unter iOS findest du Personen und beginnst Unterhaltungen in der Chatliste. Such
 <figure><a href="/docs/ios/new-message.svg"><img src="/docs/ios/new-message.svg" alt="Der Bildschirm „Neuer Chat“ mit „Neue Gruppe“, „QR-Code scannen“ und einem Suchfeld für Name oder npub." loading="lazy" width="1206" height="2340" /></a><figcaption class="type-small">Suche unten nach Name oder npub oder wähle „QR-Code scannen“. In diesem Beispiel gibt es noch keine Kontakte. Wähle das Bild aus, um es zu vergrößern.</figcaption></figure>
 
 1. Tippe in der Chatliste auf **Neue Nachricht**, um den Bildschirm **Neuer Chat** zu öffnen.
-2. Suche nach der Person oder tippe auf **QR-Code scannen** und scanne ihren Profilcode; wähle sie dann aus.
-3. Wenn du bereits eine Unterhaltung mit dieser Person hast, fragt White Noise, welche du fortsetzen möchtest. Tippe darauf oder tippe auf **Beginnen Sie ein neues Gespräch**.
+2. Suche nach jemandem aus deinem Freundeskreis oder tippe auf **QR-Code scannen** und scanne den Profilcode dieser Person. Wähle dann das Profil aus.
+3. Wenn ihr bereits eine gemeinsame Unterhaltung habt, fragt White Noise, welche du fortsetzen möchtest. Tippe auf die gewünschte Unterhaltung oder auf **Beginnen Sie ein neues Gespräch**.
 
 Erwartetes Ergebnis: Die Unterhaltung öffnet sich. Wenn du nach einer Nostr-Adresse suchst, markiert ein Abzeichen **Verifiziert** eine Adresse, die White Noise bestätigt hat.
 
@@ -26,7 +26,7 @@ Eine Gruppe, die nur mit dir beginnt, braucht einen Namen. Gruppen ohne Namen ze
 
 ## Profil einer Person in einem Chat teilen
 
-**Wenn du eine Person auswählst, wird ihr Profil sofort gesendet.** Die Nachricht enthält ihren öffentlichen Namen und ihren npub, nie einen privaten Spitznamen, den du ihr gegeben hast.
+**Wenn du jemanden auswählst, wird das Profil sofort gesendet.** Die Nachricht enthält den öffentlichen Namen und den npub, nie einen privaten Spitznamen, den du vergeben hast.
 
 1. Tippe in einem Chat im Nachrichtenfeld auf **+** und dann auf **User** (Person).
 2. Wähle unter **Personen** jemanden aus, oder suche nach Name, npub oder NIP-05-Adresse.
@@ -39,7 +39,7 @@ Tippe oben in den **Einstellungen** auf die Profilkarte, um **Teilen & Verbinden
 
 ## Häufige Probleme beheben
 
-- Wenn eine Adresssuche nichts findet, prüfe die Schreibweise oder bitte die Person, ihre Profil-URL oder ihren QR-Code zu teilen.
+- Wenn eine Adresssuche nichts findet, prüfe die Schreibweise oder bitte die andere Person, ihre Profil-URL oder ihren QR-Code mit dir zu teilen.
 - Wenn White Noise meldet, dass eine Adresse nicht geprüft werden konnte, prüfe deine Verbindung und tippe auf **Erneut versuchen**.
 - Wenn ein Chat nicht gestartet werden kann, tippe auf **Erneut versuchen**.
 - Wenn ein Chat als nicht verfügbar angezeigt wird, wird er möglicherweise noch synchronisiert. Warte einen Moment und tippe dann auf **Erneut versuchen**.

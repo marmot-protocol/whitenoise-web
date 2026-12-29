@@ -3,384 +3,337 @@
         "id": "chats",
         "url": "/docs/android/chats.png",
         "platform": "android",
-        "build": "CI preview for PR 3879",
-        "source": "f2e491ccc2350fcc2e5fb0a0fda0d0c70e9a2221",
-        "workflow": "https://github.com/marmot-protocol/whitenoise-android/actions/runs/44066889046",
-        "apkSha256": "40baa268a360f4516543818f48bacc7efaf5e777940f3e643ad54f08d01cb3b0",
-        "imageSha256": "ca3ebc358fcfa6938d8cccce8c9467ce45641af8277b7e5734d0d1dfc4b77dcb",
-        "language": "English",
-        "sdk": "37",
-        "fixture": "synthetic accounts",
-        "verification": "navigated-device; delivery not tested during capture",
-        "cleanupVerified": true,
-        "theme": "light",
+        "kind": "source-render",
+        "imageSha256": "4b251f70ba7e989d0d2484c3cc04c0cf8735282e0b081d068eae9b9fcbe164fa",
         "dimensions": {
             "width": 1080,
-            "height": 2400
+            "height": 2340
         },
-        "device": "Pixel 6a",
-        "capturedAt": "2026-11-17",
+        "capturedAt": "2026-12-28",
+        "language": "English",
+        "theme": "light",
+        "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+        "sourceImage": null,
+        "reviewedAt": "2026-12-28",
+        "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsEn",
+        "qualifiers": "en-rUS-w360dp-h780dp-xxhdpi",
+        "fixture": "fictional chats from docs-guide-chats.json",
+        "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
         "guides": ["get-started/first-message/android"],
         "presentation": {
             "url": "/docs/android/chats.svg",
             "crop": {
-                "x": 790,
-                "y": 2080,
-                "width": 270,
-                "height": 250
+                "x": 0,
+                "y": 0,
+                "width": 1080,
+                "height": 2340
             },
-            "highlights": [
-                {
-                    "x": 912,
-                    "y": 2195,
-                    "width": 126,
-                    "height": 126
-                }
-            ],
-            "description": "On Chats, tap the pencil button in the lower-right corner to start a message.",
-            "alt": "New Message pencil button outlined on the Chats screen."
+            "highlights": [],
+            "arrow": {
+                "x": 560,
+                "y": 1880,
+                "tipX": 870,
+                "tipY": 2140
+            },
+            "description": "Tap the pencil button in the lower-right corner of Chats to start a message.",
+            "alt": "The Chats screen lists conversations with family, friends and an AI agent, and a drawn arrow points to the round-cornered pencil button in the lower-right corner."
         },
         "locales": {
             "de": {
-                "imageSha256": "67b06372049419b0a3c70615849108a9e9da87501db31bc1f1258066a045c609",
+                "imageSha256": "023c36e1aca57006fad2e74e99ba4096babd82b8bd7c15e2901363187c02403f",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "German",
-                "appLocale": "de",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "de",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsDe",
+                "qualifiers": "de-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Stift-Schaltfläche „Neue Nachricht“ auf dem Bildschirm „Unterhaltungen“ hervorgehoben."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "Der Bildschirm „Unterhaltungen“ zeigt Gespräche mit Familie, Freunden und einem KI-Agenten, und ein gezeichneter Pfeil zeigt auf den Stift-Button mit abgerundeten Ecken unten rechts."
                 }
             },
             "es": {
-                "imageSha256": "636befdb751c92e1cd02001ba2b713a4e6d41fa5b6186d9f997b34c16eb5219d",
+                "imageSha256": "e8578270539315b14d03cdede4cb2b45abfde776e5fd79c3926be50618a7d401",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Spanish",
-                "appLocale": "es",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "es",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsEs",
+                "qualifiers": "es-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Botón de lápiz «Nuevo mensaje» resaltado en la pantalla «Conversaciones»."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "La pantalla Conversaciones muestra una lista de chats con la familia, amigos y un agente de IA, y una flecha dibujada señala el botón de lápiz de bordes redondeados en la esquina inferior derecha."
                 }
             },
             "fr": {
-                "imageSha256": "b544e1cf5428e47cb084a7bf2f62cfc734525b624a703cdf10ad227205045c23",
+                "imageSha256": "c43de9baed0179991df9a34ce7aa36c168688aab1e617f1a7d2cbbe9b8820401",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "French",
-                "appLocale": "fr",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "fr",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsFr",
+                "qualifiers": "fr-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Bouton crayon « Nouveau message » mis en évidence sur l’écran « Discussions »."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "L’écran Discussions liste des conversations avec la famille, des amis et un agent IA, et une flèche dessinée pointe vers le bouton crayon aux coins arrondis en bas à droite."
                 }
             },
             "it": {
-                "imageSha256": "6b54858b86f3f16bae34040db161f300feca0d5a48e2de388cacb4cad3fb6d1e",
+                "imageSha256": "c273c0d523eac8ac95d2701461f09a2fdc3b538fe336afdbcf162f64e4e16dd9",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Italian",
-                "appLocale": "it",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "it",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsIt",
+                "qualifiers": "it-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Pulsante a matita «Nuovo messaggio» evidenziato nella schermata «Conversazioni»."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "La schermata Conversazioni elenca le chat con la famiglia, gli amici e un agente IA; una freccia disegnata indica il pulsante dagli angoli arrotondati con l'icona della matita in basso a destra."
                 }
             },
             "pt": {
-                "imageSha256": "d11949bf5f7401bf90b6e13c1b8d2f4c8e03eba7d841856a96df3df065c081cd",
+                "imageSha256": "deda74762902d90de8f0fe518c899074408f93d9dda1d304253f7b7c9fc261f7",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Portuguese (Brazil)",
-                "appLocale": "pt-BR",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "pt",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsPt",
+                "qualifiers": "pt-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Botão de lápis “Nova mensagem” destacado na tela “Conversas”."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "A tela Conversas lista conversas com familiares, amigos e um agente de IA. Uma seta desenhada aponta para o botão de cantos arredondados com ícone de lápis no canto inferior direito."
                 }
             },
             "ru": {
-                "imageSha256": "40cd25eb004cf1acc4fe82fe9a9b5f090d01b74ad4b096973d1a63abd0d607f1",
+                "imageSha256": "af519c28ff3fb0cf3da08016a2ba714a6e7f96246e7e054f8a8eff67faa091e2",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Russian",
-                "appLocale": "ru",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "ru",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsRu",
+                "qualifiers": "ru-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "Кнопка с карандашом «Новое сообщение» выделена на экране «Чаты»."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "На экране «Чаты» показан список переписок с семьёй, друзьями и ИИ-агентом, а нарисованная стрелка указывает на кнопку со скруглёнными углами и значком карандаша в правом нижнем углу."
                 }
             },
             "tr": {
-                "imageSha256": "56e5dc1c1e9992843168709e9793bbdfcf41cdac316fe6aff7d7f3f799b6427a",
+                "imageSha256": "fbaed804cdffc1dcb4b45d3756236a7eae635b5e48714274ef80eefeeaccea40",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Turkish",
-                "appLocale": "tr",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "tr",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsTr",
+                "qualifiers": "tr-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "“Sohbetler” ekranında “Yeni mesaj” kalem düğmesi vurgulanmış."
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "Sohbetler ekranında aile, arkadaşlar ve bir yapay zekâ ajanıyla yapılan görüşmeler listeleniyor; çizilmiş bir ok, sağ alt köşedeki yuvarlak köşeli kalem düğmesini gösteriyor."
                 }
             },
             "zh": {
-                "imageSha256": "509e1c2ac3c36d892f5193fe322c34892f26b2de4e3937435f7577f03cc512a3",
+                "imageSha256": "299207b26f87b4be48e68e3d57bd2aeaa25eea10b13334a0742d2561fbb30474",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Chinese (Simplified)",
-                "appLocale": "zh-CN",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "zh",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsZh",
+                "qualifiers": "zh-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "“聊天”界面上突出显示的“新消息”铅笔按钮。"
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "聊天界面列出了与家人、朋友和 AI 智能体的对话。图中画了一个箭头，指向右下角带铅笔图标的圆角按钮。"
                 }
             },
             "zh-hant": {
-                "imageSha256": "a496adc13c087f5844994da1bcae0c84c6cde82eb81534f7124cd5ec5c3c21b3",
+                "imageSha256": "0b76d7b26544ceed2cc57c8d8ef49fc1dfcd7ffd4bbda5d098c84abca64a8841",
                 "dimensions": {
                     "width": 1080,
-                    "height": 2400
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "apkSha256": "b0c195ec04bbc4ff018e100b763d685560be5f0e4259745fc9db3fe11648181a",
-                "cleanupVerified": true,
-                "build": "CI preview for PR 4289 (2026.11.17-preview-pr4289-8b599fe)",
-                "source": "8b599fe3902c0f99ea78eccca190b55eec40d868",
-                "workflow": null,
-                "buildNote": "The English images use the PR 3879 preview. The installed PR 4289 preview shows the same controls used in these guides. The APK digest was measured on the device.",
-                "language": "Chinese (Traditional)",
-                "appLocale": "zh-Hant-TW",
-                "sdk": "37",
-                "device": "Pixel 6a",
+                "capturedAt": "2026-12-28",
+                "language": "zh-hant",
                 "theme": "light",
-                "fixture": "synthetic accounts",
-                "verification": "navigated-device; delivery not tested during capture",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+                "sourceImage": null,
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#chatsZhHant",
+                "qualifiers": "b+zh+Hant-w360dp-h780dp-xxhdpi",
+                "fixture": "fictional chats from docs-guide-chats.json",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
-                        "x": 790,
-                        "y": 2080,
-                        "width": 270,
-                        "height": 250
+                        "x": 0,
+                        "y": 0,
+                        "width": 1080,
+                        "height": 2340
                     },
-                    "highlights": [
-                        {
-                            "x": 912,
-                            "y": 2195,
-                            "width": 126,
-                            "height": 126
-                        }
-                    ],
-                    "alt": "「聊天」畫面上醒目標示的「新訊息」鉛筆按鈕。"
+                    "highlights": [],
+                    "arrow": {
+                        "x": 560,
+                        "y": 1880,
+                        "tipX": 870,
+                        "tipY": 2140
+                    },
+                    "alt": "「聊天」畫面列出與家人、朋友和 AI 代理的對話，圖上畫了一個箭頭，指向右下角帶有鉛筆圖示的圓角按鈕。"
                 }
             }
         }
@@ -4306,263 +4259,276 @@
         "url": "/docs/android/sign-up.png",
         "platform": "android",
         "kind": "source-render",
-        "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
-        "sourceImage": "https://github.com/marmot-protocol/whitenoise-android/blob/045fd9be34aa05de3347a9337622c6a671a8a703/app/src/test/snapshots/signup_empty_name.png",
-        "imageSha256": "0a1ecd08ccc9f4fcbe82c28c07370e2d37f6fdddeaa7bde7a7512aa25dca1d88",
+        "imageSha256": "8d0c7c3e10d1db89f5877d18acaad7a06cf78b781ade3d0471ae45f993e7b775",
+        "dimensions": {
+            "width": 1080,
+            "height": 2340
+        },
+        "capturedAt": "2026-12-28",
         "language": "English",
         "theme": "light",
-        "dimensions": {
-            "width": 360,
-            "height": 780
-        },
-        "verification": "Checked-in native app screenshot-test reference; no device or account-setup execution claim",
-        "reviewedAt": "2026-11-17",
+        "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
+        "sourceImage": null,
+        "reviewedAt": "2026-12-28",
+        "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpEn",
+        "qualifiers": "en-rUS-w360dp-h780dp-xxhdpi",
+        "fixture": "random name from the word lists of the app's name generator",
+        "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
         "guides": ["get-started/install/android"],
         "presentation": {
             "url": "/docs/android/sign-up.svg",
             "crop": {
                 "x": 0,
                 "y": 0,
-                "width": 360,
-                "height": 365
+                "width": 1080,
+                "height": 1400
             },
             "highlights": [],
-            "description": "Add a profile photo if you want one, then enter the name people will see.",
-            "alt": "Sign Up form with Add Photo and an empty Name field."
+            "description": "White Noise suggests a random name. You can keep it or type any name you like. Whichever you choose is the name people will see.",
+            "alt": "The Sign Up form shows Add photo, a Name field filled with “Scarlet Penguin” and a Suggest name button."
         },
         "locales": {
             "de": {
-                "imageSha256": "12aa8f5f6503d89f19bacc81630677863733e4f4a6ecfa1d6c461b48e878c9e2",
+                "imageSha256": "9fc14e7ddcea518872ba99c199d32744381f258b6d8fecee069fd94bdd2f24b6",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "de",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "de-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpDe",
+                "qualifiers": "de-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Registrierungsformular mit „Foto hinzufügen“ und einem leeren Feld „Name“."
+                    "alt": "Das Registrierungsformular zeigt „Foto hinzufügen“, ein mit „Scarlet Penguin“ ausgefülltes Feld „Name“ und einen Button „Namen vorschlagen“."
                 }
             },
             "es": {
-                "imageSha256": "5cb1ab4dfef2b7d62ca21b09e15a975f5e447fc35c577cc074f22c665c3dfa91",
+                "imageSha256": "3f046cd1e936bec05cd17b2524e3df5ad7706b823a5ef8d33a53317a84a648a5",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "es",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "es-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpEs",
+                "qualifiers": "es-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Formulario de registro con Añadir foto y un campo Nombre vacío."
+                    "alt": "El formulario de registro muestra Añadir foto, un campo Nombre completado con «Scarlet Penguin» y un botón Sugerir nombre."
                 }
             },
             "fr": {
-                "imageSha256": "e621ee90972f3e7a0dfc7c12c08f98c806bb38e29e50841b34e1aa3dfaf6af83",
+                "imageSha256": "a6568fae62ef9f609f334d4f6b400b466946edba499d1c107208ad5c22f41a44",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "fr",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "fr-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpFr",
+                "qualifiers": "fr-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Formulaire d’inscription avec Ajouter une photo et un champ Nom vide."
+                    "alt": "Le formulaire d’inscription affiche Ajouter une photo, un champ Nom rempli avec « Scarlet Penguin » et un bouton Suggérer un nom."
                 }
             },
             "it": {
-                "imageSha256": "428e86a2a13e12c3d60a70e707462df8d445b6fddd7ed2c3917a467c1cbc1586",
+                "imageSha256": "0a126bf9c337dd54281ac2cc6f552f5b88d23aa5e1cf9f23ee7eedfb6ef3708e",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "it",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "it-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpIt",
+                "qualifiers": "it-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Modulo Registrati con Aggiungi foto e un campo Nome vuoto."
+                    "alt": "Il modulo Registrati mostra Aggiungi foto, un campo Nome compilato con “Scarlet Penguin” e un pulsante Suggerisci nome."
                 }
             },
             "pt": {
-                "imageSha256": "928bd4b5ccd42bedb351e0ee35606567fe7f6b41b1700ad9de8fc82a0dea6451",
+                "imageSha256": "485d37a80e897bf604e72274cc3a30520b4676e6150ed1351df906bc799220b0",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "language": "pt-BR",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "capturedAt": "2026-12-28",
+                "language": "pt",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "pt-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpPt",
+                "qualifiers": "pt-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Formulário de cadastro com Adicionar foto e um campo Nome vazio."
+                    "alt": "O formulário de cadastro mostra Adicionar foto, um campo Nome preenchido com “Scarlet Penguin” e um botão Sugerir nome."
                 }
             },
             "ru": {
-                "imageSha256": "e053a3d66bed9779e878b34801cb59b5906c9a8b3d2fa2feb8be3cd57f461db8",
+                "imageSha256": "a55481605d5a81f8ae94a81ad38acbc65ef86ac15df1f566a59350d495995168",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "ru",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "ru-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpRu",
+                "qualifiers": "ru-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Форма регистрации с кнопкой «Добавить фото» и пустым полем «Имя»."
+                    "alt": "Форма регистрации с кнопкой «Добавить фото», полем «Имя», в котором указано «Scarlet Penguin», и кнопкой «Предложить имя»."
                 }
             },
             "tr": {
-                "imageSha256": "c4fcc59bfbf6fb21f9ae2e89a8010ecccaeb72f80663b4f9c1e1b37efc4c09d8",
+                "imageSha256": "85c1ee040c622bddb4c411898dd6b4034e63ac79cabfd99e0a77d8eef284b088",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
+                "capturedAt": "2026-12-28",
                 "language": "tr",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "tr-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpTr",
+                "qualifiers": "tr-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "Fotoğraf Ekle ve boş bir Ad alanı bulunan Kayıt Ol formu."
+                    "alt": "Kayıt Ol formunda Fotoğraf Ekle, “Scarlet Penguin” yazılı bir Ad alanı ve İsim öner düğmesi görünüyor."
                 }
             },
             "zh": {
-                "imageSha256": "753ef6da8ef50b36beb2a3851b6116d2c3fa8138e6ef827b5f288d0d6cf0785c",
+                "imageSha256": "5b537aab3bb6c4feca5c6acc779dd15c210474e7f6412c5b223e0dae6bcf66f5",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "language": "zh-Hans",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "capturedAt": "2026-12-28",
+                "language": "zh",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "zh-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpZh",
+                "qualifiers": "zh-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "注册表单，包含“添加图片”和空的“名称”栏。"
+                    "alt": "注册表单显示“添加图片”、填有“Scarlet Penguin”的“名称”栏和“建议名称”按钮。"
                 }
             },
             "zh-hant": {
-                "imageSha256": "fa2a502f759c10e6d87b5cf86a1d4c0af96a0e23c82f8d51b16407d1f4b8a287",
+                "imageSha256": "e6cd68ae3e2d651bcf52f2d2523764e036b0c140a9b85ecd92e0483e4bdf7555",
                 "dimensions": {
-                    "width": 360,
-                    "height": 780
+                    "width": 1080,
+                    "height": 2340
                 },
-                "capturedAt": "2026-12-01",
-                "language": "zh-Hant",
-                "source": "045fd9be34aa05de3347a9337622c6a671a8a703",
+                "capturedAt": "2026-12-28",
+                "language": "zh-hant",
+                "theme": "light",
+                "source": "4592e561224c36fb64edfa797d43fc59323b39c1",
                 "sourceImage": null,
-                "reviewedAt": "2026-12-01",
-                "test": "dev.ipf.whitenoise.android.ui.onboarding.SignUpScreenshotTest#emptyName",
-                "qualifiers": "b+zh+Hant-w360dp-h780dp-mdpi",
-                "fixture": "synthetic screenshot-test fixture using the app label resource",
-                "verification": "Visually inspected Robolectric render of the pinned Android source",
+                "reviewedAt": "2026-12-28",
+                "test": "dev.ipf.whitenoise.android.ui.screenshot.DocsGuideScreenshotTest#signUpZhHant",
+                "qualifiers": "b+zh+Hant-w360dp-h780dp-xxhdpi",
+                "fixture": "random name from the word lists of the app's name generator",
+                "verification": "Visually inspected Robolectric render of the pinned Android source; no device execution claim",
                 "presentation": {
                     "crop": {
                         "x": 0,
                         "y": 0,
-                        "width": 360,
-                        "height": 365
+                        "width": 1080,
+                        "height": 1400
                     },
                     "highlights": [],
-                    "alt": "「註冊」表單，有「新增圖片」和空白的「名稱」欄位。"
+                    "alt": "「註冊」表單顯示「新增圖片」、已填入「Scarlet Penguin」的「名稱」欄位，以及「建議名稱」按鈕。"
                 }
             }
         }

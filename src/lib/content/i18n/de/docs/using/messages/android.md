@@ -8,9 +8,9 @@ Auf dieser Seite startest du Chats und sendest Nachrichten und lernst, was du mi
 
 1. Tippe auf **Neue Nachricht**, um den Bildschirm zu öffnen, auf dem du auswählst, mit wem du sprechen möchtest.
 2. Suche unter **Name oder npub**, das einen npub, einen Profillink oder einen öffentlichen Schlüssel in Hex akzeptiert, oder tippe auf **Mit QR verbinden**, um den Code einer Person zu scannen.
-3. Wähle eine Person aus den Ergebnissen, und der Chat öffnet sich mit der Bestätigung **Chat erstellt**.
+3. Wähle in den Ergebnissen aus, wem du schreiben möchtest. Der Chat öffnet sich mit der Bestätigung **Chat erstellt**.
 
-Wenn die Person neu bei White Noise ist, tippe auf **Freund einladen** und teile die Einladung, die den Download-Link für White Noise enthält.
+Wenn die andere Person neu bei White Noise ist, tippe auf **Freund einladen** und teile die Einladung, die den Download-Link für White Noise enthält.
 
 ## Schreiben und senden
 
@@ -184,7 +184,7 @@ Wenn du hier einen Chat löschst, wird er von diesem Gerät entfernt. Für ander
 
 - **Auf diesem Gerät löschen**: entfernt den Chat und seine Nachrichten von diesem Gerät. **Dadurch verlässt du den Chat nicht.** Für alle anderen darin ändert sich nichts.
 - **Verlassen und löschen**: verlässt die Gruppe und löscht ihren Verlauf von diesem Gerät. Die anderen Mitglieder bleiben, und für einen erneuten Beitritt brauchst du eine neue Einladung.
-- **Gruppe löschen** oder **Chat löschen**: erscheint dort, wo es für den jeweiligen Chat zutrifft. Bei einem Direktchat wird die andere Person nicht benachrichtigt.
+- **Gruppe löschen** oder **Chat löschen**: erscheint dort, wo es für den jeweiligen Chat zutrifft. Bei einem Direktchat wird sonst niemand benachrichtigt.
 
 Um mehrere Chats zu bearbeiten, wähle **Auswählen**. Die Leiste **Chats auswählen** bietet **Alle auswählen** oder **Auswahl aufheben**, zeigt an, wie viele ausgewählt sind, und hat dieselben Aktionen plus **Schließen**. Beim Löschen mehrerer Chats fragt die App „N Chats löschen? Dadurch verlässt du sie nicht.“ Danach meldet ein Ergebnisdialog „N von M Unterhaltungen verarbeitet“ und sortiert sie als **Geändert**, **Bereits erfüllt**, **Übersprungen (nicht verfügbar)**, **Fehlgeschlagen**, **Nicht gestartet** oder **Unbestätigt**. Tippe auf **Ergebnisse prüfen**, um die Chats zu prüfen, deren Ergebnis unklar ist.
 
@@ -198,7 +198,7 @@ Solange dein Telefon gesperrt ist oder White Noise auf die Geräteauthentifizier
 
 ## Einen Chat-Link teilen
 
-Tippe in den Chatdetails einer Gruppe auf **Chat-Link kopieren**. Der Link sieht aus wie `marmot://chat/` gefolgt von der Gruppen-ID, und **Kopiert** bestätigt das Kopieren. Er öffnet den Chat für Personen, die bereits darin sind. Er fügt niemanden hinzu. Ein Direktchat teilt stattdessen den Profillink der Person.
+Tippe in den Chatdetails einer Gruppe auf **Chat-Link kopieren**. Der Link beginnt mit `marmot://chat/`, gefolgt von der Gruppen-ID. **Kopiert** bestätigt das Kopieren. Der Link öffnet den Chat für Personen, die bereits Mitglied sind. Er fügt niemanden hinzu. Bei einem Direktchat teilst du stattdessen den Profillink deines Gegenübers.
 
 Wenn ein Link, den du öffnest, „Dieser Chat-Link ist ungültig“ oder „Chat nicht gefunden“ zeigt, bitte den Absender um einen neuen. Bei mehreren Profilen fragt **Chat öffnen in**, welches verwendet werden soll.
 

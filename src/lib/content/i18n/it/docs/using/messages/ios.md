@@ -5,8 +5,8 @@ Avvia chat e invia testo, emoji personalizzate, sticker, messaggi vocali, profil
 ## Avviare una chat
 
 1. Nell'elenco delle chat, tocca **Nuovo messaggio** per aprire la schermata della nuova chat.
-2. Cerca una persona o tocca **Scansiona codice QR**, e tieni presente che un indirizzo confermato mostra **Verificato**.
-3. Scegli la persona e, se hai già delle chat con lei, scegline una per continuare oppure tocca **Inizia una nuova conversazione**.
+2. Cerca un amico o tocca **Scansiona codice QR**. Gli indirizzi confermati sono contrassegnati con **Verificato**.
+3. Scegli il tuo amico e, se hai già delle chat con lui, scegline una per continuare oppure tocca **Inizia una nuova conversazione**.
 
 Una nuova chat mostra **Invia il primo messaggio per iniziare.** In un gruppo che mostra **Solo tu sei qui**, tocca **Aggiungi membri**. Se qualcuno non è ancora su White Noise, tocca **Invita su White Noise**, poi **Condividi invito**.
 
@@ -70,7 +70,7 @@ Gli sticker ricevuti possono mostrare **Tocca per caricare lo sticker** o **Tocc
 
 ## Condividere un profilo
 
-**Quando selezioni una persona, la sua scheda del profilo viene inviata subito.** Tocca **+**, poi **User** (utente). Scegli qualcuno sotto **Persone**, oppure cerca con **Name, npub, or NIP-05** (nome, npub o NIP-05). La scheda contiene il nome del suo profilo pubblico e il suo `npub`; i soprannomi che hai impostato privatamente non sono inclusi. Tocca una scheda del profilo in una chat per aprire quel profilo.
+**Quando selezioni qualcuno, la sua scheda del profilo viene inviata subito.** Tocca **+**, poi **User** (utente). Scegli un amico sotto **Persone**, oppure cerca con **Name, npub, or NIP-05** (nome, npub o NIP-05). La scheda contiene il nome del suo profilo pubblico e il suo `npub`; i soprannomi che hai impostato privatamente non sono inclusi. Tocca una scheda del profilo in una chat per aprire quel profilo.
 
 Una scheda contatto (vCard) che qualcuno invia mostra nel messaggio il nome e i dettagli del contatto. Toccala per vedere i numeri di telefono e gli indirizzi email che contiene. Per condividere un contatto dal tuo telefono, tocca **+**, poi **Contatto**, e scegli il contatto. La sua scheda viene aggiunta alla bozza finché non invii.
 

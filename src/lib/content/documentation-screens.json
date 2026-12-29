@@ -6,7 +6,7 @@
             "platform": "android",
             "id": "ChatsScreen",
             "source": "https://github.com/marmot-protocol/whitenoise-android/blob/a9e483251263dc3d31e32530527958b93eb4e98f/app/src/main/java/dev/ipf/whitenoise/android/ui/chats/ChatsScreen.kt",
-            "guide": "/docs/get-started/first-message/android#find-the-person",
+            "guide": "/docs/get-started/first-message/android#find-your-friend",
             "visual": "chats",
             "reason": "A verified Android capture illustrates this destination."
         },

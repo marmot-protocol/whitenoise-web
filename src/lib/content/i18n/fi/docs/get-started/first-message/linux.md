@@ -1,6 +1,6 @@
 # Lähetä viesti
 
-Molemmilla on oltava White Noise tai jokin toinen yhteensopiva Marmot-sovellus, jossa on yhdistetty tili ja julkaistut kutsuavaimet. Henkilön tunnistaa Nostr-julkisesta avaimesta, joka alkaa merkeillä `npub`. Pelkkä Nostr-profiili ei tarkoita, että henkilö voi vastaanottaa salattuja keskustelukutsuja.
+Sekä sinulla että ystävälläsi on oltava White Noise tai jokin toinen yhteensopiva Marmot-sovellus. Kummankin tilin on oltava yhteydessä verkkoon, ja kummallakin on oltava julkaistut kutsuavaimet. Hänet tunnistaa julkisesta Nostr-avaimesta, joka alkaa merkeillä `npub`. Pelkkä Nostr-profiili ei tarkoita, että hän voi vastaanottaa salattuja keskustelukutsuja.
 
 Ohje vastaa julkaisua `v2026.11.27-build.2` (katso [yhteensopivuus](/docs/compatibility#linux-and-windows)) ja koskee Windowsia ja Linuxia. Kuvakaappauksissa näkyy Linux-versio `v2026.10.6-build.1` ja keinotekoista testidataa ilman verkkoyhteyttä. Viestien toimitusta eri asiakasohjelmien välillä ja täyttä palautusta ei ole tarkistettu.
 
@@ -16,9 +16,9 @@ Pidä etäallekirjoittaja auki ja hyväksy pyynnöt siellä, jos tilisi käyttä
 
 1. Valitse **New chat** Chats-näkymässä tai tarkistuslistassa.
 2. Kirjoita kenttään **Search by name or Nostr address, or paste a public key...** yhteystiedon nimi tai Nostr-osoite, esimerkiksi `name@example.com`, tai liitä hänen `npub`-avaimensa.
-3. Valitse henkilö. Kun olet liittänyt avaimen tai löytänyt osoitteen, näkyviin tulee **Start chat** tai **Open chat**, jos sinulla on jo keskustelu hänen kanssaan. White Noise luo ja avaa keskustelun.
+3. Valitse ystäväsi. Kun olet liittänyt avaimen tai löytänyt osoitteen, näkyviin tulee **Start chat**. Jos sinulla on jo keskustelu hänen kanssaan, näkyviin tulee sen sijaan **Open chat**. White Noise luo ja avaa keskustelun.
 
-Jos haussa näkyy **This key has a typo.**, vertaa jokaista merkkiä alkuperäiseen avaimeen. Voit myös avata henkilön yhteystietosivun ja valita **Start chat**. Katso [Yhteystiedot](/docs/using/contacts/linux), jos haluat tallentaa henkilön.
+Jos haussa näkyy **This key has a typo.**, vertaa jokaista merkkiä alkuperäiseen avaimeen. Voit myös avata ystävän yhteystietosivun ja valita **Start chat**. Katso [Yhteystiedot](/docs/using/contacts/linux), jos haluat tallentaa henkilön.
 
 Varmista julkinen avain luotettavan kanavan kautta ennen kuin aloitat keskustelun sen avulla. Kuka tahansa voi julkaista profiilin tutulla nimellä ja kuvalla.
 
@@ -26,12 +26,12 @@ Varmista julkinen avain luotettavan kanavan kautta ennen kuin aloitat keskustelu
 
 1. Valitse **New chat** -näkymässä **New group**.
 2. Anna ryhmälle nimi kenttään **Group name**. Kuva, **Description** ja **Disappearing messages** ovat valinnaisia.
-3. Etsi kohdassa **Members** yhteystietoja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista löytynyt henkilö.
+3. Etsi kohdassa **Members** yhteystietoja tai liitä yksi tai useita julkisia avaimia ja valitse **Add**. Jos käytät Nostr-osoitetta, valitse **Look up** ja tarkista, kenet se löytää.
 4. Valitse **Create group**.
 
 Ryhmässä täytyy olla sinun lisäksesi vähintään yksi jäsen. Katso hallintaohjeet oppaasta [Ryhmät](/docs/using/groups/linux).
 
-Jos ryhmän luonti epäonnistuu, koska henkilöllä ei ole kutsuavainta, pyydä häntä avaamaan yhteensopiva asiakasohjelmansa, muodostamaan yhteys releisiin ja julkaisemaan avainpaketti.
+Jos ryhmän luonti epäonnistuu, koska jollakulla ei ole kutsuavainta, pyydä häntä avaamaan yhteensopiva asiakasohjelmansa, muodostamaan yhteys releisiin ja julkaisemaan avainpaketti.
 
 ## Lähetä ensimmäinen viesti
 
@@ -39,7 +39,7 @@ Jos ryhmän luonti epäonnistuu, koska henkilöllä ei ole kutsuavainta, pyydä 
 2. Kirjoita kenttään **Send a message...**.
 3. Lähetä painamalla **Enter**. Tee rivinvaihto näppäimillä **Shift+Enter**.
 
-Tekstisi tulee näkyviin keskusteluun. Paikallinen lähetystulos ei todista, että vastaanottaja on saanut tai lukenut viestin. Ilman verkkoyhteyttä kirjoitetut viestit odottavat laitteen lähetysjonossa, kunnes yhteys palaa. Holvin tai tilin poistaminen ei korjaa yhteysongelmaa, ja se hävittää vielä jonossa olevat viestit.
+Odotettu tulos: tekstisi tulee näkyviin keskusteluun. Tällä laitteella näkyvä lähetystila ei todista, että kukaan olisi saanut tai lukenut viestin. Ilman verkkoyhteyttä kirjoitetut viestit odottavat tämän laitteen lähetysjonossa, kunnes yhteys palaa. Holvin tai tilin poistaminen ei korjaa yhteysongelmaa, ja se hävittää vielä jonossa olevat viestit.
 
 Jos näet ilmoituksen **You can't send messages to someone you blocked.**, tarkista henkilön identiteetti ja valitse **Unblock** vain, jos haluat jatkaa suoraa viestintää. Jos lähetys epäonnistuu muusta syystä, säilytä virhetiedot ja katso [Toimitusongelmat](/docs/troubleshooting/delivery) ja [diagnostiikka](/docs/settings/linux/diagnostics).
 

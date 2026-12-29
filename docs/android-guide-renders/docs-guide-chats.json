@@ -1,0 +1,376 @@
+{
+    "en": [
+        {
+            "title": "Family",
+            "sender": "Mom",
+            "text": "Dinner at six on Sunday?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "See you at the café at ten!"
+        },
+        {
+            "title": "Weekend hikers",
+            "sender": "Leo",
+            "text": "I found a trail with a waterfall"
+        },
+        {
+            "title": "My agent",
+            "text": "Your packing list is ready."
+        },
+        {
+            "title": "Grandma",
+            "text": "The recipe worked. Thank you!"
+        },
+        {
+            "title": "Book club",
+            "sender": "Nora",
+            "text": "Chapter seven surprised me"
+        },
+        {
+            "title": "Sam",
+            "text": "On my way"
+        }
+    ],
+    "de": [
+        {
+            "title": "Familie",
+            "sender": "Mama",
+            "text": "Sonntag um sechs zum Essen?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "Bis um zehn im Café!"
+        },
+        {
+            "title": "Wandern am Wochenende",
+            "sender": "Leo",
+            "text": "Hab einen Weg mit Wasserfall gefunden"
+        },
+        {
+            "title": "Mein Agent",
+            "text": "Deine Packliste ist fertig."
+        },
+        {
+            "title": "Oma",
+            "text": "Das Rezept hat geklappt. Danke!"
+        },
+        {
+            "title": "Buchclub",
+            "sender": "Nora",
+            "text": "Kapitel sieben hat mich überrascht"
+        },
+        {
+            "title": "Sam",
+            "text": "Bin unterwegs"
+        }
+    ],
+    "es": [
+        {
+            "title": "Familia",
+            "sender": "Mamá",
+            "text": "¿Cenamos el domingo a las seis?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "¡Nos vemos en el café a las diez!"
+        },
+        {
+            "title": "Rutas de fin de semana",
+            "sender": "Leo",
+            "text": "Encontré un sendero con cascada"
+        },
+        {
+            "title": "Mi agente",
+            "text": "Tu lista de equipaje está preparada."
+        },
+        {
+            "title": "Abuela",
+            "text": "La receta salió bien. ¡Gracias!"
+        },
+        {
+            "title": "Club de lectura",
+            "sender": "Nora",
+            "text": "Me sorprendió el capítulo siete"
+        },
+        {
+            "title": "Sam",
+            "text": "Voy en camino"
+        }
+    ],
+    "fi": [
+        {
+            "title": "Perhe",
+            "sender": "Äiti",
+            "text": "Syödäänkö sunnuntaina kuudelta?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "Nähdään kahvilassa kymmeneltä!"
+        },
+        {
+            "title": "Viikonloppuretkeilijät",
+            "sender": "Leo",
+            "text": "Löysin reitin, jossa on vesiputous"
+        },
+        {
+            "title": "Oma agentti",
+            "text": "Pakkauslistasi on valmis."
+        },
+        {
+            "title": "Mummo",
+            "text": "Resepti toimi. Kiitos!"
+        },
+        {
+            "title": "Lukupiiri",
+            "sender": "Nora",
+            "text": "Seitsemäs luku yllätti minut"
+        },
+        {
+            "title": "Sam",
+            "text": "Matkalla"
+        }
+    ],
+    "fr": [
+        {
+            "title": "Famille",
+            "sender": "Maman",
+            "text": "On dîne dimanche à 18 h ?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "On se voit au café à 10 h !"
+        },
+        {
+            "title": "Rando du week-end",
+            "sender": "Léo",
+            "text": "J’ai trouvé un sentier avec une cascade"
+        },
+        {
+            "title": "Mon agent",
+            "text": "Votre liste pour la valise est prête."
+        },
+        {
+            "title": "Mamie",
+            "text": "La recette a bien marché. Merci !"
+        },
+        {
+            "title": "Club de lecture",
+            "sender": "Nora",
+            "text": "Le chapitre 7 m’a surprise"
+        },
+        {
+            "title": "Sam",
+            "text": "Je suis en route"
+        }
+    ],
+    "it": [
+        {
+            "title": "Famiglia",
+            "sender": "Mamma",
+            "text": "Domenica cena alle sei?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "Ci vediamo al bar alle dieci!"
+        },
+        {
+            "title": "Escursioni del weekend",
+            "sender": "Leo",
+            "text": "Ho trovato un sentiero con una cascata"
+        },
+        {
+            "title": "Il mio agente",
+            "text": "La tua lista per la valigia è pronta."
+        },
+        {
+            "title": "Nonna",
+            "text": "La ricetta è riuscita. Grazie!"
+        },
+        {
+            "title": "Club del libro",
+            "sender": "Nora",
+            "text": "Il capitolo sette mi ha sorpresa"
+        },
+        {
+            "title": "Sam",
+            "text": "Sto arrivando"
+        }
+    ],
+    "pt": [
+        {
+            "title": "Família",
+            "sender": "Mãe",
+            "text": "Jantar domingo às seis?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "Te vejo no café às dez!"
+        },
+        {
+            "title": "Trilhas de fim de semana",
+            "sender": "Leo",
+            "text": "Achei uma trilha com cachoeira"
+        },
+        {
+            "title": "Meu agente",
+            "text": "Sua lista para a mala está pronta."
+        },
+        {
+            "title": "Vó",
+            "text": "A receita deu certo. Obrigada!"
+        },
+        {
+            "title": "Clube do livro",
+            "sender": "Nora",
+            "text": "O capítulo sete me surpreendeu"
+        },
+        {
+            "title": "Sam",
+            "text": "Estou a caminho"
+        }
+    ],
+    "ru": [
+        {
+            "title": "Семья",
+            "sender": "Мама",
+            "text": "Ужинаем в воскресенье в шесть?",
+            "unread": 2
+        },
+        {
+            "title": "Майя",
+            "text": "Увидимся в кафе в десять!"
+        },
+        {
+            "title": "Походы на выходных",
+            "sender": "Лео",
+            "text": "Нашёл тропу к водопаду"
+        },
+        {
+            "title": "Мой агент",
+            "text": "Список вещей в поездку готов."
+        },
+        {
+            "title": "Бабушка",
+            "text": "Рецепт удался. Спасибо!"
+        },
+        {
+            "title": "Книжный клуб",
+            "sender": "Нора",
+            "text": "Седьмая глава меня удивила"
+        },
+        {
+            "title": "Сэм",
+            "text": "Уже в пути"
+        }
+    ],
+    "tr": [
+        {
+            "title": "Aile",
+            "sender": "Annem",
+            "text": "Pazar 6'da yemek yiyelim mi?",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "10'da kafede görüşürüz!"
+        },
+        {
+            "title": "Hafta sonu yürüyüşü",
+            "sender": "Leo",
+            "text": "Şelaleli bir parkur buldum"
+        },
+        {
+            "title": "Yapay zeka ajanım",
+            "text": "Valiz listeniz hazır."
+        },
+        {
+            "title": "Anneannem",
+            "text": "Tarif tuttu. Teşekkür ederim!"
+        },
+        {
+            "title": "Kitap kulübü",
+            "sender": "Nora",
+            "text": "Yedinci bölüm beni şaşırttı"
+        },
+        {
+            "title": "Sam",
+            "text": "Yoldayım"
+        }
+    ],
+    "zh": [
+        {
+            "title": "一家人",
+            "sender": "妈妈",
+            "text": "周日六点吃晚饭？",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "十点咖啡馆见！"
+        },
+        {
+            "title": "周末徒步",
+            "sender": "Leo",
+            "text": "我找到一条有瀑布的路线"
+        },
+        {
+            "title": "我的智能体",
+            "text": "你的行李清单准备好了。"
+        },
+        {
+            "title": "奶奶",
+            "text": "按这个菜谱做成功了，谢谢！"
+        },
+        {
+            "title": "读书会",
+            "sender": "Nora",
+            "text": "第七章真让我意外"
+        },
+        {
+            "title": "Sam",
+            "text": "在路上了"
+        }
+    ],
+    "zh-hant": [
+        {
+            "title": "一家人",
+            "sender": "媽媽",
+            "text": "週日六點吃晚餐嗎？",
+            "unread": 2
+        },
+        {
+            "title": "Maya",
+            "text": "十點咖啡廳見！"
+        },
+        {
+            "title": "週末爬山團",
+            "sender": "Leo",
+            "text": "我找到一條有瀑布的步道"
+        },
+        {
+            "title": "我的 AI 代理",
+            "text": "你的行李清單準備好了。"
+        },
+        {
+            "title": "阿嬤",
+            "text": "照食譜做成功了，謝謝你！"
+        },
+        {
+            "title": "讀書會",
+            "sender": "Nora",
+            "text": "第七章讓我很意外"
+        },
+        {
+            "title": "Sam",
+            "text": "在路上了"
+        }
+    ]
+}
