@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { access, readFile } from "node:fs/promises";
 
-import { documentationImage, localizedCaptures } from "./documentation-images.mjs";
+import { arrowPoints, documentationImage, localizedCaptures } from "./documentation-images.mjs";
 
 const root = new URL("../", import.meta.url);
 const readJson = async (path) => JSON.parse(await readFile(new URL(path, root), "utf8"));
@@ -175,11 +175,8 @@ const guideRenderTest = await readFile(
     "utf8"
 );
 
-function assertArrowInside({ x, y, tipX, tipY }, crop, label) {
-    for (const [pointX, pointY] of [
-        [x, y],
-        [tipX, tipY],
-    ])
+function assertArrowInside(arrow, crop, label) {
+    for (const [pointX, pointY] of arrowPoints(arrow))
         assert(
             pointX >= crop.x &&
                 pointY >= crop.y &&

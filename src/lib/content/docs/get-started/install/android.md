@@ -9,7 +9,7 @@ White Noise for Android runs on Android 11 or later. After you install it, you c
 3. GitHub: download the file that ends in `.apk` and open it. Android may ask you to allow installs from your browser.
 4. Open White Noise.
 
-**Expected result:** The app opens to a friendly screen with a random name ready for you, like "Scarlet Penguin." See [First time opening White Noise](#first-time-opening-white-noise). If you used the app before, or your phone already has data from it, you see a welcome screen with **Sign up** and **Sign in** instead. If the app shows a connection problem, connect to Wi-Fi or mobile data and tap **Retry**.
+**Expected result:** The first time you use the app, it opens to a friendly screen with a random name ready for you, like "Scarlet Penguin." See [First time opening White Noise](#first-time-opening-white-noise). If you're still signed in, your chats open right away. If you used the app before or your phone already has data from it, but you're signed out, you see a welcome screen with **Sign up** and **Sign in**. If the app shows a connection problem, connect to Wi-Fi or mobile data and tap **Retry**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Welcome screen with Sign In and Sign Up choices." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Choose Sign Up for a new profile or Sign In for an existing identity. Select the image to enlarge.</figcaption></figure>
 

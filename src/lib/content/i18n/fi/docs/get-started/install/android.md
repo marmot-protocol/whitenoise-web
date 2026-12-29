@@ -9,7 +9,7 @@ White Noise for Android toimii Android 11:ssä tai uudemmassa. Asennuksen jälke
 3. GitHub: lataa `.apk`-päätteinen tiedosto ja avaa se. Android saattaa pyytää sinua sallimaan asennukset selaimestasi.
 4. Avaa White Noise.
 
-**Odotettu tulos:** sovellus avautuu kutsuvaan näkymään, jossa sinulle on jo valmiina satunnainen nimi, kuten ”Scarlet Penguin”. Katso [White Noisen avaaminen ensimmäistä kertaa](#first-time-opening-white-noise). Jos olet käyttänyt sovellusta aiemmin tai puhelimessasi on jo sen tietoja, näet sen sijaan tervetulonäkymän, jossa näkyvät **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fi- tai mobiiliverkkoon ja napauta **Yritä uudelleen**.
+**Odotettu tulos:** ensimmäisellä kerralla sovellus avautuu kutsuvaan näkymään, jossa sinulle on jo valmiina satunnainen nimi, kuten ”Scarlet Penguin”. Katso [White Noisen avaaminen ensimmäistä kertaa](#first-time-opening-white-noise). Jos olet edelleen kirjautuneena sisään, keskustelusi avautuvat heti. Jos olet käyttänyt sovellusta aiemmin tai puhelimessasi on jo sen tietoja, mutta olet kirjautunut ulos, näet tervetulonäkymän, jossa näkyvät **Rekisteröidy** ja **Kirjaudu sisään**. Jos sovellus ilmoittaa yhteysongelmasta, muodosta yhteys Wi-Fi- tai mobiiliverkkoon ja napauta **Yritä uudelleen**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Tervetulonäkymä, jossa on vaihtoehdot Kirjaudu sisään ja Rekisteröidy." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Valitse Rekisteröidy uutta profiilia varten tai Kirjaudu sisään, jos sinulla on jo identiteetti. Suurenna kuva valitsemalla se.</figcaption></figure>
 

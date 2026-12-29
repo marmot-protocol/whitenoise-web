@@ -9,7 +9,7 @@ O White Noise para Android funciona no Android 11 ou posterior. Depois de instal
 3. GitHub: baixe e abra o arquivo que termina em `.apk`. O Android pode pedir que você permita instalações a partir do seu navegador.
 4. Abra o White Noise.
 
-**Resultado esperado:** o app abre em uma tela acolhedora que já mostra um nome aleatório, como “Scarlet Penguin”. Veja [Ao abrir o White Noise pela primeira vez](#first-time-opening-white-noise). Se você já usou o app ou se o seu celular já tem dados do White Noise, aparece uma tela de boas-vindas com **Cadastrar** e **Entrar**. Se o app mostrar um problema de conexão, conecte-se ao Wi-Fi ou ative os dados móveis e toque em **Tentar novamente**.
+**Resultado esperado:** na primeira vez que você usa o app, ele abre em uma tela acolhedora que já mostra um nome aleatório, como “Scarlet Penguin”. Veja [Ao abrir o White Noise pela primeira vez](#first-time-opening-white-noise). Se você ainda estiver com a sessão iniciada, suas conversas abrem direto. Se você já usou o app ou se o seu celular já tem dados do White Noise, mas você saiu da conta, aparece uma tela de boas-vindas com **Cadastrar** e **Entrar**. Se o app mostrar um problema de conexão, conecte-se ao Wi-Fi ou ative os dados móveis e toque em **Tentar novamente**.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Tela de boas-vindas com as opções Entrar e Cadastrar." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Escolha Cadastrar para um perfil novo ou Entrar para uma identidade existente. Selecione a imagem para ampliar.</figcaption></figure>
 

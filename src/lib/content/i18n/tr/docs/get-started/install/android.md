@@ -9,7 +9,7 @@ Android için White Noise, Android 11 ve üzerinde çalışır. Kurduktan sonra 
 3. GitHub: `.apk` ile biten dosyayı indirin ve açın. Android, tarayıcınızdan kurulum yapmaya izin vermenizi isteyebilir.
 4. White Noise’u açın.
 
-**Beklenen sonuç:** Uygulama açıldığında sizi samimi bir başlangıç ekranı karşılar. Sizin için “Scarlet Penguin” gibi rastgele seçilmiş bir ad hazırdır. [White Noise ilk kez açıldığında](#first-time-opening-white-noise) bölümüne bakın. Uygulamayı daha önce kullandıysanız veya telefonunuzda uygulamaya ait veriler zaten varsa bunun yerine **Kayıt ol** ve **Giriş yap** seçeneklerinin yer aldığı bir karşılama ekranı görürsünüz. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Tekrar dene**'ye dokunun.
+**Beklenen sonuç:** Uygulama ilk kez açıldığında sizi samimi bir başlangıç ekranı karşılar. Sizin için “Scarlet Penguin” gibi rastgele seçilmiş bir ad hazırdır. [White Noise ilk kez açıldığında](#first-time-opening-white-noise) bölümüne bakın. Oturumunuz hâlâ açıksa sohbetleriniz hemen açılır. Uygulamayı daha önce kullandıysanız veya telefonunuzda uygulamaya ait veriler zaten varsa ama oturumunuz kapalıysa **Kayıt ol** ve **Giriş yap** seçeneklerinin yer aldığı bir karşılama ekranı görürsünüz. Uygulama bir bağlantı sorunu bildirirse Wi-Fi'ye veya mobil veriye bağlanın ve **Tekrar dene**'ye dokunun.
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="Giriş Yap ve Kayıt Ol seçeneklerini içeren karşılama ekranı." loading="lazy" width="360" height="160" /></a><figcaption class="type-small">Yeni bir profil için Kayıt Ol'u, var olan bir kimlik için Giriş Yap'ı seçin. Büyütmek için görsele dokunun.</figcaption></figure>
 

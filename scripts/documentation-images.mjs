@@ -26,13 +26,23 @@ export function localizedCaptures(capture) {
     }));
 }
 
-/** Draws a straight arrow from (x, y) to its tip, outlined in white so it reads on any screen. */
-function arrowShape({ x, y, tipX, tipY }) {
+/** Every point an arrow draws: its start, its tip and the two ends of its head. */
+export function arrowPoints({ x, y, tipX, tipY }) {
     const length = Math.hypot(tipX - x, tipY - y);
+    if (!(length > 0 && Number.isFinite(length)))
+        throw new Error("An arrow needs a start and a different tip");
     const [dx, dy] = [(tipX - x) / length, (tipY - y) / length];
-    const barb = (side) =>
-        `${Math.round(tipX - 60 * dx - side * 48 * dy)} ${Math.round(tipY - 60 * dy + side * 48 * dx)}`;
-    const path = `M${x} ${y}L${tipX} ${tipY}M${barb(1)}L${tipX} ${tipY}L${barb(-1)}`;
+    const barb = (side) => [
+        Math.round(tipX - 60 * dx - side * 48 * dy),
+        Math.round(tipY - 60 * dy + side * 48 * dx),
+    ];
+    return [[x, y], [tipX, tipY], barb(1), barb(-1)];
+}
+
+/** Draws a straight arrow from (x, y) to its tip, outlined in white so it reads on any screen. */
+function arrowShape(arrow) {
+    const [start, tip, left, right] = arrowPoints(arrow).map((point) => point.join(" "));
+    const path = `M${start}L${tip}M${left}L${tip}L${right}`;
     const line = (color, width) =>
         `<path d="${path}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
     return line("#fff", 36) + line("#111", 18);

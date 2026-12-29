@@ -9,7 +9,7 @@ White Noise for Android 需要 Android 11 或更高版本。安装之后，你�
 3. GitHub：下载以 `.apk` 结尾的文件并打开。Android 可能会要求你允许从浏览器安装应用。
 4. 打开 White Noise。
 
-**预期结果：** 应用打开后会显示一个友好的界面，并为你准备好一个随机名称，例如“Scarlet Penguin”。参阅[首次打开 White Noise](#first-time-opening-white-noise)。如果你之前用过这个应用，或者手机里已有它的数据，则会看到带有**注册**和**登录**的欢迎界面。如果应用提示连接问题，请连接到 Wi-Fi 或移动数据网络，然后点按**重试**。
+**预期结果：** 第一次使用时，应用打开后会显示一个友好的界面，并为你准备好一个随机名称，例如“Scarlet Penguin”。参阅[首次打开 White Noise](#first-time-opening-white-noise)。如果你还保持登录状态，你的聊天会直接打开。如果你之前用过这个应用，或者手机里已有它的数据，但已退出登录，则会看到带有**注册**和**登录**的欢迎界面。如果应用提示连接问题，请连接到 Wi-Fi 或移动数据网络，然后点按**重试**。
 
 <figure><a href="/docs/android/welcome.svg"><img src="/docs/android/welcome.svg" alt="欢迎界面，提供“登录”和“注册”两个选项。" loading="lazy" width="360" height="160" /></a><figcaption class="type-small">创建新的个人资料请选择“注册”，使用已有身份请选择“登录”。点选图片可放大。</figcaption></figure>
 
