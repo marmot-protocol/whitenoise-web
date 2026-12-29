@@ -12,7 +12,7 @@ Du brauchst White Noise auf deinem Handy, eine funktionierende Agent-Laufzeitumg
 
 Du kannst auch den unten verlinkten Anleitungen zur manuellen Einrichtung folgen.
 
-[Vollständige Einrichtungsdokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/README.md)
+[Vollständige Einrichtungsdokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#installing-an-agent)
 
 ## Hermes
 
@@ -21,10 +21,10 @@ Nutze diesen Connector, wenn du bereits Hermes betreibst. Er fügt White Noise z
 Installiere das Marmot-Plugin, folge den Anweisungen zum Neustart des Gateways und füge den Agenten dann in White Noise hinzu.
 
 ```agent-setup
-Connect this Hermes installation to White Noise through Marmot. Read the current connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
+Connect this Hermes installation to White Noise through Marmot. Read the current connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
 ```
 
-[Vollständige Hermes-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/hermes/marmot/README.md)
+[Vollständige Hermes-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#hermes-and-openclaw)
 
 ## OpenClaw
 
@@ -33,10 +33,10 @@ Nutze diesen Connector, wenn du bereits OpenClaw betreibst. Er fügt White Noise
 Installiere das Kanal-Plugin und starte das Gateway neu, wenn du dazu aufgefordert wirst. Lade den Agenten anschließend in deine Unterhaltung ein.
 
 ```agent-setup
-Connect this OpenClaw instance to White Noise through Marmot. Read the current connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
+Connect this OpenClaw instance to White Noise through Marmot. Read the current connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
 ```
 
-[Vollständige OpenClaw-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/openclaw/marmot/README.md)
+[Vollständige OpenClaw-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#hermes-and-openclaw)
 
 ## Codex
 
@@ -45,10 +45,10 @@ Nutze diesen Connector, um über White Noise mit Codex zu arbeiten. Codex muss b
 Füge den Agenten nach der Einrichtung in White Noise hinzu. Ein Arbeitsverzeichnis wählst du mit einer Nachricht aus, die seinen Pfad enthält, zum Beispiel `/path/to/project`.
 
 ```agent-setup
-Connect this Codex setup to White Noise through Marmot. Read the Codex harness guide at https://github.com/marmot-protocol/mdk/blob/master/integrations/codex/marmot/README.md and the connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Confirm that Codex CLI is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
+Connect this Codex setup to White Noise through Marmot. Read the Codex harness guide at https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses and the connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Confirm that Codex CLI is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
 ```
 
-[Vollständige Codex-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/codex/marmot/README.md)
+[Vollständige Codex-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses)
 
 ## Claude
 
@@ -57,10 +57,10 @@ Nutze diesen Connector, um über White Noise mit Claude Code zu arbeiten. Claude
 Füge den Agenten nach der Einrichtung in White Noise hinzu. Wähle ein vertrauenswürdiges Projektverzeichnis in deinem Home-Ordner aus und sende dann eine reine Textnachricht zum Testen.
 
 ```agent-setup
-Connect this Claude Code setup to White Noise through Marmot. Read the Claude harness guide at https://github.com/marmot-protocol/mdk/blob/master/integrations/claude/marmot/README.md and the connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Confirm that Claude Code 2.1.0 or newer is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a text-only test message.
+Connect this Claude Code setup to White Noise through Marmot. Read the Claude harness guide at https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses and the connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Confirm that Claude Code 2.1.0 or newer is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a text-only test message.
 ```
 
-[Vollständige Claude-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/claude/marmot/README.md)
+[Vollständige Claude-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses)
 
 ## OpenCode
 
@@ -69,10 +69,10 @@ Nutze diesen Connector, um über White Noise mit OpenCode zu arbeiten. OpenCode 
 Füge den Agenten in White Noise hinzu und wähle das Projektverzeichnis aus, in dem er arbeiten soll.
 
 ```agent-setup
-Connect this OpenCode setup to White Noise through Marmot. Read the current connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
+Connect this OpenCode setup to White Noise through Marmot. Read the current connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, install and verify the connector, then reply with your agent public key.
 ```
 
-[Vollständige OpenCode-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/opencode/marmot/README.md)
+[Vollständige OpenCode-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses)
 
 ## Pi
 
@@ -81,10 +81,10 @@ Nutze diesen Connector, um über White Noise mit Pi zu arbeiten. Pi muss bereits
 Füge den Agenten nach der Einrichtung in White Noise hinzu und sende eine Testnachricht von dem Konto, das du autorisiert hast.
 
 ```agent-setup
-Connect this Pi setup to White Noise through Marmot. Read the Pi harness guide at https://github.com/marmot-protocol/mdk/blob/master/integrations/pi/marmot/README.md and the connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Confirm that Pi is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
+Connect this Pi setup to White Noise through Marmot. Read the Pi harness guide at https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses and the connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Confirm that Pi is installed and authenticated. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
 ```
 
-[Vollständige Pi-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/pi/marmot/README.md)
+[Vollständige Pi-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses)
 
 ## Goose
 
@@ -93,7 +93,7 @@ Nutze diesen Connector, um über White Noise mit Goose zu arbeiten. Goose CLI mu
 Füge den Agenten nach der Einrichtung in White Noise hinzu und sende eine Testnachricht von dem Konto, das du autorisiert hast.
 
 ```agent-setup
-Connect this Goose setup to White Noise through Marmot. Read the Goose harness guide at https://github.com/marmot-protocol/mdk/blob/master/integrations/goose/marmot/README.md and the connector guide at https://github.com/marmot-protocol/mdk/blob/master/crates/agent-connector/README.md. Explain how the connector works and what installation will change. Confirm that Goose CLI 1.53.0 or newer is installed and configured with a provider. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
+Connect this Goose setup to White Noise through Marmot. Read the Goose harness guide at https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses and the connector guide at https://raw.githubusercontent.com/marmot-protocol/marmot-agents/canary/INSTALL.md. Explain how the connector works and what installation will change. Confirm that Goose CLI 1.53.0 or newer is installed and configured with a provider. Ask me for my White Noise public key (npub), then propose setup for that account. Ask for my approval before making changes. After approval, use the documented verified installation flow, reply with your agent public key, and ask me to send a test message.
 ```
 
-[Vollständige Goose-Dokumentation auf GitHub](https://github.com/marmot-protocol/mdk/blob/master/integrations/goose/marmot/README.md)
+[Vollständige Goose-Dokumentation auf GitHub](https://github.com/marmot-protocol/marmot-agents/blob/canary/README.md#supported-harnesses)
